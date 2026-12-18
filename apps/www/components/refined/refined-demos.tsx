@@ -25,6 +25,7 @@ import {
   Workflow,
 } from "lucide-react";
 import { cn } from "@/lib/utils";
+import { HEIGHT_2, RefinedDemo2 } from "@/components/refined/refined-demos-2";
 import { BackToTop } from "@/registry/dahomey/ui/refined/back-to-top";
 import { Banner, TrialBanner } from "@/registry/dahomey/ui/refined/banner";
 import { CtaStages } from "@/registry/dahomey/ui/refined/cta-stages";
@@ -45,6 +46,9 @@ import { KanbanIcon } from "@/registry/dahomey/ui/animated-icon/kanban";
 import { CalendarCheckIcon } from "@/registry/dahomey/ui/animated-icon/calendar-check";
 import { ChatTextIcon } from "@/registry/dahomey/ui/animated-icon/chat-text";
 import { SCREEN_HEIGHT, ScreenDemo } from "@/components/refined/screen-demos";
+import { SCREEN_ITEMS } from "@/lib/refined/items-screens";
+
+const SCREEN_SLUGS = new Set(SCREEN_ITEMS.map((i) => i.slug));
 
 const noop = () => () => {};
 const useMounted = () => React.useSyncExternalStore(noop, () => true, () => false);
@@ -72,7 +76,7 @@ const HEIGHT: Record<string, number> = {
 /** A live demo of one item of the showcase family. */
 export function RefinedDemo({ slug }: { slug: string }) {
   const mounted = useMounted();
-  if (!mounted) return <div aria-hidden="true" className="rounded-xl bg-surface-1" style={{ height: HEIGHT[slug] ?? SCREEN_HEIGHT[slug] ?? 320 }} />;
+  if (!mounted) return <div aria-hidden="true" className="rounded-xl bg-surface-1" style={{ height: HEIGHT[slug] ?? SCREEN_HEIGHT[slug] ?? HEIGHT_2[slug] ?? 320 }} />;
   return <Demo slug={slug} />;
 }
 
@@ -111,7 +115,7 @@ function Demo({ slug }: { slug: string }) {
     case "mockup-workflow":
       return <WorkflowDemo />;
     default:
-      return <ScreenDemo slug={slug} />;
+      return SCREEN_SLUGS.has(slug) ? <ScreenDemo slug={slug} /> : <RefinedDemo2 slug={slug} />;
   }
 }
 

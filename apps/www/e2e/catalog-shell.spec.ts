@@ -39,6 +39,7 @@ const CATALOGUES = [
   { path: "/conformite-formation/quiz", entry: /^Conformité et formation/, panel: "Conformité et formation", pick: null, picked: null },
   { path: "/vitrine", entry: /^Vitrine et navigation/, panel: "Vitrine et navigation", pick: null, picked: null },
   { path: "/vitrine/mega-menu", entry: /^Vitrine et navigation/, panel: "Vitrine et navigation", pick: null, picked: null },
+  { path: "/vitrine/file-manager", entry: /^Vitrine et navigation/, panel: "Vitrine et navigation", pick: null, picked: null },
   { path: "/sons?categorie=jingles", entry: /^Jingles/, crumb: "Sons", panel: "Catégories", pick: "sound-cat-voice", picked: "Voix" },
   { path: "/mascottes", entry: /^Mascottes/, panel: "Mascottes", pick: null, picked: null },
   { path: "/sections", entry: /^Sections marketing/, panel: "Sections marketing", pick: null, picked: null },
@@ -85,7 +86,7 @@ test.describe("catalogue shell", () => {
       const main = (await page.getByRole("main").boundingBox())!;
       expect(box.x).toBeGreaterThanOrEqual(side.x + side.width);
       expect(main.x).toBeGreaterThanOrEqual(box.x + box.width);
-      if (c.path !== "/diagrammes/tool-calling" && c.path !== "/agenda/calendar-week" && c.path !== "/signature/signature-pad" && c.path !== "/graphiques/chart-area" && c.path !== "/ia/chat-thread" && c.path !== "/donnees/data-table" && c.path !== "/coque/team-members" && c.path !== "/icones-animees/animated-icon-bell" && c.path !== "/gestion/kanban" && c.path !== "/vitrine/mega-menu" && c.path !== "/conformite-formation/quiz" && c.path !== "/editeur/rich-editor" && c.path !== "/sections/faq-chat") {
+      if (c.path !== "/diagrammes/tool-calling" && c.path !== "/agenda/calendar-week" && c.path !== "/signature/signature-pad" && c.path !== "/graphiques/chart-area" && c.path !== "/ia/chat-thread" && c.path !== "/donnees/data-table" && c.path !== "/coque/team-members" && c.path !== "/icones-animees/animated-icon-bell" && c.path !== "/gestion/kanban" && c.path !== "/vitrine/mega-menu" && c.path !== "/vitrine/file-manager" && c.path !== "/conformite-formation/quiz" && c.path !== "/editeur/rich-editor" && c.path !== "/sections/faq-chat") {
         await expect(page.getByRole("navigation", { name: "Fil d'Ariane" }).locator('[aria-current="page"]')).toHaveText("crumb" in c ? c.crumb : c.entry);
       }
     });
