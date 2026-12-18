@@ -1,6 +1,8 @@
 # Dahomey Design
 
-React components with a Beninese signature, installed with the shadcn CLI. Contemporary in their base, Dahomey in their details: the signs of Fa draw the loaders and avatars, Ifa is an animated orb with eyes for AI assistants, and a silver hairline marks what stands out.
+**6,800+ React components, sections, blocks and app screens to build sites and apps that look designed, not generated.** Give your AI coding agent one prompt and it searches the whole `@dahomey` library, picks the right piece for each part of your project and installs it with the shadcn CLI: landing pages, dashboards, editors, forms, charts, animations.
+
+Contemporary in their base, Dahomey in their details: the signs of Fa draw the loaders and avatars, Ifa is an animated orb with eyes for AI assistants, and a silver hairline marks what stands out.
 
 The components are source files you copy into your project: you read them, change them, they are yours. React 19, Tailwind CSS v4, TypeScript, [Base UI](https://base-ui.com) for the interactive parts and three.js for the orb.
 

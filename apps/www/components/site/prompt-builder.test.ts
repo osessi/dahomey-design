@@ -56,7 +56,9 @@ describe("buildRegistryPrompt", () => {
   it("declares the registry, points at its index and carries the palette", () => {
     const prompt = buildRegistryPrompt({ primary: "#123456", brand2: "#abcdef", brand3: "#0f0f0f" });
     expect(prompt).toContain(`"registries": { "@dahomey": "${registry.homepage}/r/{name}.json" }`);
-    expect(prompt).toContain(`${registry.homepage}/r/registry.json`);
+    expect(prompt).toContain(`${registry.homepage}/llms.txt`);
+    expect(prompt).toContain(`${registry.homepage}/llms-full.txt`);
+    expect(prompt).toContain("search @dahomey");
     expect(prompt).toContain("shadcn@latest add @dahomey/<nom>");
     for (const hex of ["#123456", "#abcdef", "#0f0f0f"]) expect(prompt).toContain(hex);
   });

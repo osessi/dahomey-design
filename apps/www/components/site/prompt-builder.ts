@@ -40,11 +40,12 @@ function themeLines(palette: Palette): string[] {
  */
 export function buildRegistryPrompt(palette: Palette): string {
   return [
-    "Utilise Dahomey Design (registre shadcn @dahomey) dans mon projet React 19 + Tailwind v4.",
-    `1. Si components.json ne déclare pas encore le registre @dahomey, ajoute-y : ${REGISTRIES_ENTRY}`,
-    `2. Les éléments disponibles sont listés dans ${SITE_URL}/r/registry.json : choisis ceux qui servent ma demande.`,
-    "3. Installe-les avec la CLI shadcn, par le gestionnaire de paquets du projet : shadcn@latest add @dahomey/<nom>",
-    "4. Les fichiers arrivent dans components/dahomey/ : importe depuis \"@/components/dahomey/<nom>\", sans toucher aux composants de components/ui/.",
+    "Construis l'interface de mon projet (site, application ou logiciel, React 19 + Tailwind v4) avec Dahomey Design, le registre shadcn @dahomey, pour qu'elle ait l'air dessinée par un studio, pas générée.",
+    `1. Lis d'abord ${SITE_URL}/llms.txt : il présente le registre et ses sections. La liste complète des éléments est dans ${SITE_URL}/llms-full.txt.`,
+    `2. Si components.json ne déclare pas encore le registre @dahomey, ajoute-y : ${REGISTRIES_ENTRY}`,
+    "3. Découpe ma demande en parties (en-tête, héros, preuves, fonctionnalités, tarifs, tableau de bord, formulaires, pied de page…). Pour chacune, cherche dans le registre (shadcn@latest search @dahomey -q <mot>, en anglais et en français) et choisis l'élément le plus adapté. N'écris une interface à la main que si rien ne convient.",
+    "4. Installe-les avec la CLI shadcn, par le gestionnaire de paquets du projet : shadcn@latest add @dahomey/<nom>. Les fichiers arrivent dans components/dahomey/ ; ne touche pas aux composants de components/ui/.",
+    "5. Remplace tous les textes d'exemple par les vrais contenus de mon projet, garde une seule hiérarchie typographique et un seul thème, puis vérifie que le projet compile.",
     ...themeLines(palette),
   ].join("\n");
 }
