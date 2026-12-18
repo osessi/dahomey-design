@@ -44,12 +44,20 @@ export function balance(entries: LedgerEntry[]) {
 }
 
 const amount = (minor: number) => (minor / 100).toFixed(2).replace(".", ",");
-const quote = (s: string) => (/[;"\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s);
+/**
+ * A text cell made safe for spreadsheets: a cell that starts like a formula (= + - @, tab, CR)
+ * gets a leading quote so it is read as text, then the cell is quoted when it holds ; " CR or LF.
+ */
+export function csvText(value: string): string {
+  const s = /^[=+\-@\t\r]/.test(value) ? `'${value}` : value;
+  return /[;"\r\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
+}
 
 /** A semicolon CSV with French decimals, one line per entry line. */
 export function toCsv(entries: LedgerEntry[]): string {
   const head = "Date;Journal;N° écriture;Compte;Libellé du compte;Libellé;Pièce;Débit;Crédit";
-  const lines = entries.map((e) => [e.date, e.journal, e.number, e.account, e.accountLabel ?? "", e.label, e.piece ?? "", amount(e.debit), amount(e.credit)].map((v) => quote(String(v))).join(";"));
+  // Text cells go through the guard; amounts are numbers we format ourselves, so negatives stay numbers.
+  const lines = entries.map((e) => [...[e.date, e.journal, e.number, e.account, e.accountLabel ?? "", e.label, e.piece ?? ""].map(csvText), amount(e.debit), amount(e.credit)].join(";"));
   return [head, ...lines].join("\r\n");
 }
 
