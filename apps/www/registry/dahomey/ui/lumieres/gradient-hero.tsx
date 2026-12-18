@@ -43,7 +43,7 @@ export function GradientHero({
   actions,
   backdrop = "mesh",
   colors,
-  grain = 0.2,
+  grain = 0.08,
   align = "center",
   level = 1,
   className,
