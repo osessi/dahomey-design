@@ -68,10 +68,17 @@ export function matchRanges(text: string, query: string): [number, number][] {
   return merged;
 }
 
-/** Rows as CSV (RFC 4180): fields with the separator, quotes or line breaks are quoted. */
+/**
+ * Rows as CSV (RFC 4180): fields with the separator, quotes or line breaks are quoted. A text cell
+ * that starts like a formula (= + - @, tab, return) is neutralised against CSV injection: a single
+ * quote goes in front and the cell is always quoted, so a spreadsheet shows it as text and never
+ * runs it. Real numbers (typed as numbers) stay numbers, negative ones included.
+ */
 export function toCsv(rows: (string | number | null | undefined)[][], separator = ","): string {
   const cell = (v: string | number | null | undefined) => {
-    const s = v === null || v === undefined ? "" : String(v);
+    if (typeof v === "number") return Number.isFinite(v) ? String(v) : "";
+    const s = v === null || v === undefined ? "" : v;
+    if (/^[=+\-@\t\r]/.test(s)) return `"'${s.replace(/"/g, '""')}"`;
     return /["\n\r]/.test(s) || s.includes(separator) ? `"${s.replace(/"/g, '""')}"` : s;
   };
   return rows.map((r) => r.map(cell).join(separator)).join("\r\n");
