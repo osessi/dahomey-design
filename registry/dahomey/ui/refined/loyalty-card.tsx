@@ -134,9 +134,13 @@ export function LoyaltyCard({
             );
           })}
         </div>
-        <div aria-hidden="true" className="mt-1 flex justify-between font-mono text-[10px] text-muted-foreground uppercase">
-          {sorted.map((tier) => (
-            <span key={tier.name} className={cn(points >= tier.from && "text-foreground")}>
+        <div aria-hidden="true" className="relative mt-1 h-3.5 font-mono text-[10px] text-muted-foreground uppercase">
+          {sorted.map((tier, i) => (
+            <span
+              key={tier.name}
+              className={cn("absolute top-0 whitespace-nowrap", points >= tier.from && "text-foreground")}
+              style={{ left: `${(tier.from / max) * 100}%`, transform: i === 0 ? undefined : i === sorted.length - 1 ? "translateX(-100%)" : "translateX(-50%)" }}
+            >
               {tier.name}
             </span>
           ))}
@@ -149,7 +153,7 @@ export function LoyaltyCard({
           <p className="sr-only">
             {t.stamps(Math.min(stamps, stampsGoal), stampsGoal)}. {stampReward ? t.stampsHint(stampsGoal - Math.min(stamps, stampsGoal), stampReward) : ""}
           </p>
-          <div aria-hidden="true" className="grid grid-cols-10 gap-1.5">
+          <div aria-hidden="true" className="grid max-w-[320px] grid-cols-10 gap-1.5">
             {Array.from({ length: stampsGoal }, (_, i) => {
               const on = i < stamps;
               const last = i === stampsGoal - 1;
@@ -163,6 +167,7 @@ export function LoyaltyCard({
                   )}
                   style={{ transitionDelay: fill && !reduced ? `${200 + i * 60}ms` : undefined }}
                 >
+                  {!last && on ? <span className="size-1.5 rotate-45 bg-primary-foreground" /> : null}
                   {last ? (
                     on ? (
                       <Rosette size={14} color="var(--primary-foreground)" className="[&_path:last-child]:stroke-[var(--primary)]" />

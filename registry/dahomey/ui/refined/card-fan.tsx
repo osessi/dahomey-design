@@ -33,7 +33,7 @@ export function CardFan({
   defaultIndex,
   label,
   cardWidth = 220,
-  spread = 9,
+  spread = 7,
   onSelect,
   locale = "fr",
   className,
@@ -56,10 +56,16 @@ export function CardFan({
   const [active, setActive] = React.useState(() => defaultIndex ?? Math.floor((cards.length - 1) / 2));
   const stage = React.useRef<HTMLDivElement>(null);
   const [width, setWidth] = React.useState(cardWidth);
+  const [reach, setReach] = React.useState(3);
   React.useEffect(() => {
     const el = stage.current;
     if (!el) return;
-    const read = () => setWidth(Math.min(cardWidth, Math.max(120, el.clientWidth * 0.46)));
+    const read = () => {
+      const w = Math.min(cardWidth, Math.max(140, el.clientWidth * 0.36));
+      setWidth(w);
+      // As many neighbours a side as fit inside the stage, so no card is cut by its edge.
+      setReach(Math.max(1, Math.min(3, Math.floor((el.clientWidth / 2 - w * 0.7) / (w * 0.34)))));
+    };
     read();
     if (typeof ResizeObserver === "undefined") return;
     const ro = new ResizeObserver(read);
@@ -103,7 +109,7 @@ export function CardFan({
       <div
         ref={stage}
         className="relative mx-auto w-full touch-pan-y overflow-hidden select-none"
-        style={{ height: height + 70 }}
+        style={{ height: height + 96 }}
         onPointerDown={onPointerDown}
         onPointerUp={onPointerUp}
         onPointerCancel={() => (drag.current = null)}
@@ -113,7 +119,7 @@ export function CardFan({
           let offset = i - active;
           if (offset > cards.length / 2) offset -= cards.length;
           if (offset < -cards.length / 2) offset += cards.length;
-          const pose = fanPose(offset, { spread, step: width * 0.3 });
+          const pose = fanPose(offset, { spread, step: width * 0.34, reach });
           const isActive = offset === 0;
           return (
             <div
