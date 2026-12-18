@@ -1011,6 +1011,1305 @@
           "animated"
         ]
       }
+    },
+    {
+      "name": "floating-contact",
+      "type": "registry:ui",
+      "title": "Floating contact",
+      "description": "A contact button in a corner that opens a small card: who answers, whether they are available now (from opening hours in the team's time zone), then one plain link per channel (messaging, e-mail, phone, booking). Disclosure pattern, Escape and outside click close, arrows move between channels.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/refined/kit-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/kit-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/refined-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/floating-contact.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/floating-contact.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#64655b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#8c8f84"
+        }
+      },
+      "meta": {
+        "title": "Floating contact",
+        "description": "A contact button in a corner that opens a small card: who answers, whether they are available now (from opening hours in the team's time zone), then one plain link per channel (messaging, e-mail, phone, booking). Disclosure pattern, Escape and outside click close, arrows move between channels.",
+        "category": "navigation",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-18",
+        "tags": [
+          "contact",
+          "fab",
+          "support",
+          "hours"
+        ]
+      }
+    },
+    {
+      "name": "smooth-scroll",
+      "type": "registry:ui",
+      "title": "Smooth scroll",
+      "description": "Lenis-based wheel smoothing for the window or one scrolling element, with a useSmoothScroll() hook. Off under prefers-reduced-motion, keyboard and touch stay native, in-page anchors glide and move the focus to their target, data-scroll-native zones keep native scrolling.",
+      "dependencies": [
+        "lenis"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/refined/refined-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/smooth-scroll.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/smooth-scroll.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#64655b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#8c8f84"
+        }
+      },
+      "meta": {
+        "title": "Smooth scroll",
+        "description": "Lenis-based wheel smoothing for the window or one scrolling element, with a useSmoothScroll() hook. Off under prefers-reduced-motion, keyboard and touch stay native, in-page anchors glide and move the focus to their target, data-scroll-native zones keep native scrolling.",
+        "category": "navigation",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-18",
+        "tags": [
+          "scroll",
+          "lenis",
+          "anchors"
+        ]
+      }
+    },
+    {
+      "name": "blog-kit",
+      "type": "registry:ui",
+      "title": "Blog kit",
+      "description": "A blog in pieces: BlogIndex (section filters, a lead article, two beside it, compact rows), ArticleCard (feature or row), ArticleReader (reading bar, sticky contents that follow the reading, readable measure), PullQuote and ArticleFigure. Reading time computed when not given.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/refined/refined-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/kit-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/kit-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/refined-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/blog-kit.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/blog-kit.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#64655b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#8c8f84"
+        }
+      },
+      "meta": {
+        "title": "Blog kit",
+        "description": "A blog in pieces: BlogIndex (section filters, a lead article, two beside it, compact rows), ArticleCard (feature or row), ArticleReader (reading bar, sticky contents that follow the reading, readable measure), PullQuote and ArticleFigure. Reading time computed when not given.",
+        "category": "sections",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-18",
+        "tags": [
+          "blog",
+          "article",
+          "reader",
+          "index"
+        ]
+      }
+    },
+    {
+      "name": "card-fan",
+      "type": "registry:ui",
+      "title": "Card fan",
+      "description": "Cards spread like a hand of cards: the active one upright in front, its neighbours turned and set back. Arrows, a click on a side card, a swipe or the arrow keys bring another to the front; wraps around. Carousel semantics with slide labels and a polite live line.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/refined/refined-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/kit-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/kit-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/refined-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/card-fan.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/card-fan.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#64655b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#8c8f84"
+        }
+      },
+      "meta": {
+        "title": "Card fan",
+        "description": "Cards spread like a hand of cards: the active one upright in front, its neighbours turned and set back. Arrows, a click on a side card, a swipe or the arrow keys bring another to the front; wraps around. Carousel semantics with slide labels and a polite live line.",
+        "category": "sections",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-18",
+        "tags": [
+          "carousel",
+          "fan",
+          "cards",
+          "gallery"
+        ]
+      }
+    },
+    {
+      "name": "text-hover-outline",
+      "type": "registry:ui",
+      "title": "Text hover outline",
+      "description": "A big word drawn as a hairline outline; around the pointer the outline turns to the theme colour inside a soft-edged disc that trails it. Draws itself once on appear. An image named by its text; no draw-in and no trailing under prefers-reduced-motion.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/refined/refined-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/text-hover-outline.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/text-hover-outline.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#64655b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#8c8f84"
+        }
+      },
+      "meta": {
+        "title": "Text hover outline",
+        "description": "A big word drawn as a hairline outline; around the pointer the outline turns to the theme colour inside a soft-edged disc that trails it. Draws itself once on appear. An image named by its text; no draw-in and no trailing under prefers-reduced-motion.",
+        "category": "effets",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-18",
+        "tags": [
+          "text",
+          "hover",
+          "outline",
+          "svg",
+          "mask"
+        ]
+      }
+    },
+    {
+      "name": "cursor-mask-reveal",
+      "type": "registry:ui",
+      "title": "Cursor mask reveal",
+      "description": "Two layers in one frame: under the pointer a round lens opens onto the hidden layer and follows it, widening over data-reveal-grow elements. A toggle button reveals the whole layer for keyboard and touch; the hidden layer is inert and hidden from assistive tech until revealed.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/refined/refined-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/cursor-mask-reveal.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/cursor-mask-reveal.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#64655b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#8c8f84"
+        }
+      },
+      "meta": {
+        "title": "Cursor mask reveal",
+        "description": "Two layers in one frame: under the pointer a round lens opens onto the hidden layer and follows it, widening over data-reveal-grow elements. A toggle button reveals the whole layer for keyboard and touch; the hidden layer is inert and hidden from assistive tech until revealed.",
+        "category": "effets",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-18",
+        "tags": [
+          "mask",
+          "reveal",
+          "cursor",
+          "lens"
+        ]
+      }
+    },
+    {
+      "name": "ai-island",
+      "type": "registry:ui",
+      "title": "AI island",
+      "description": "An assistant's presence as one pill that changes shape with its state: idle, listening (level and clock), thinking (current step and count), answer (a card with actions, collapsible, Escape collapses) and error (retry). State said politely; instant shape changes under prefers-reduced-motion.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/refined/refined-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/refined-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/ai-island.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/ai-island.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#64655b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#8c8f84"
+        }
+      },
+      "meta": {
+        "title": "AI island",
+        "description": "An assistant's presence as one pill that changes shape with its state: idle, listening (level and clock), thinking (current step and count), answer (a card with actions, collapsible, Escape collapses) and error (retry). State said politely; instant shape changes under prefers-reduced-motion.",
+        "category": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-18",
+        "tags": [
+          "ai",
+          "assistant",
+          "island",
+          "status"
+        ]
+      }
+    },
+    {
+      "name": "device-frame",
+      "type": "registry:ui",
+      "title": "Device frame",
+      "description": "A drawn phone, tablet, browser window or laptop that lays its content out at the real screen size (390x844, 1280x800...) and scales it to the frame width. An image named by label with inert content by default; interactive keeps the content reachable.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/refined/device-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/device-frame.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#64655b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#8c8f84"
+        }
+      },
+      "meta": {
+        "title": "Device frame",
+        "description": "A drawn phone, tablet, browser window or laptop that lays its content out at the real screen size (390x844, 1280x800...) and scales it to the frame width. An image named by label with inert content by default; interactive keeps the content reachable.",
+        "category": "maquettes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-18",
+        "tags": [
+          "mockup",
+          "device",
+          "phone",
+          "browser"
+        ]
+      }
+    },
+    {
+      "name": "plan-picker",
+      "type": "registry:ui",
+      "title": "Plan picker",
+      "description": "Changing plans in an app: monthly or yearly billing, a seat count, the plans as one radio group (arrows skip plans too small for the seats), and a summary of the seat total, what is billed and when, and the yearly saving. Amounts in minor units.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/refined/refined-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/kit-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/kit-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/refined-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/plan-picker.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/plan-picker.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#64655b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#8c8f84"
+        }
+      },
+      "meta": {
+        "title": "Plan picker",
+        "description": "Changing plans in an app: monthly or yearly billing, a seat count, the plans as one radio group (arrows skip plans too small for the seats), and a summary of the seat total, what is billed and when, and the yearly saving. Amounts in minor units.",
+        "category": "abonnement",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-18",
+        "tags": [
+          "billing",
+          "plans",
+          "pricing",
+          "seats"
+        ]
+      }
+    },
+    {
+      "name": "cancel-flow",
+      "type": "registry:ui",
+      "title": "Cancel flow",
+      "description": "Cancelling a subscription in two honest steps in a modal dialog: a reason (radio group and optional comment), then an offer that fits the reason or straight to a confirmation that says what happens and when. Cancelling is always one click away on the second step.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/refined/refined-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/cancel-flow.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/cancel-flow.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#64655b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#8c8f84"
+        }
+      },
+      "meta": {
+        "title": "Cancel flow",
+        "description": "Cancelling a subscription in two honest steps in a modal dialog: a reason (radio group and optional comment), then an offer that fits the reason or straight to a confirmation that says what happens and when. Cancelling is always one click away on the second step.",
+        "category": "abonnement",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-18",
+        "tags": [
+          "billing",
+          "cancel",
+          "retention",
+          "dialog"
+        ]
+      }
+    },
+    {
+      "name": "credit-packs",
+      "type": "registry:ui",
+      "title": "Credit packs",
+      "description": "Usage credits: the month's balance as a ruled meter with the auto top-up threshold marked, top-up packs as a radio group with price per hundred and computed saving, an auto top-up switch with its threshold select, and a buy button that states the charge.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/refined/refined-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/kit-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/kit-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/refined-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/credit-packs.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/credit-packs.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#64655b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#8c8f84"
+        }
+      },
+      "meta": {
+        "title": "Credit packs",
+        "description": "Usage credits: the month's balance as a ruled meter with the auto top-up threshold marked, top-up packs as a radio group with price per hundred and computed saving, an auto top-up switch with its threshold select, and a buy button that states the charge.",
+        "category": "abonnement",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-18",
+        "tags": [
+          "billing",
+          "credits",
+          "usage",
+          "top-up"
+        ]
+      }
+    },
+    {
+      "name": "loyalty-card",
+      "type": "registry:ui",
+      "title": "Loyalty card",
+      "description": "A member's tier and points, the way to the next tier on a ruled bar with every tier marked, a stamp row with its reward and the perks, unlocked or not. Fills once on view; still under prefers-reduced-motion.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/refined/kit-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/kit-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/refined-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/loyalty-card.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/loyalty-card.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#64655b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#8c8f84"
+        }
+      },
+      "meta": {
+        "title": "Loyalty card",
+        "description": "A member's tier and points, the way to the next tier on a ruled bar with every tier marked, a stamp row with its reward and the perks, unlocked or not. Fills once on view; still under prefers-reduced-motion.",
+        "category": "abonnement",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-18",
+        "tags": [
+          "loyalty",
+          "points",
+          "tiers",
+          "stamps"
+        ]
+      }
+    },
+    {
+      "name": "referral-card",
+      "type": "registry:ui",
+      "title": "Referral card",
+      "description": "Inviting people: what both sides get, three steps, the personal link with a copy button that confirms, share links (e-mail, messaging, system share sheet when available), the counts so far and each invite with its written status.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/refined/refined-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/referral-card.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/referral-card.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#64655b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#8c8f84"
+        }
+      },
+      "meta": {
+        "title": "Referral card",
+        "description": "Inviting people: what both sides get, three steps, the personal link with a copy button that confirms, share links (e-mail, messaging, system share sheet when available), the counts so far and each invite with its written status.",
+        "category": "abonnement",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-18",
+        "tags": [
+          "referral",
+          "invite",
+          "share",
+          "growth"
+        ]
+      }
+    },
+    {
+      "name": "file-manager",
+      "type": "registry:ui",
+      "title": "File manager",
+      "description": "A file manager on a plain data tree: folder tree widget, path breadcrumb, search, grid or list view, the folder contents as one listbox (2D arrows in the grid, Enter opens, Backspace goes up) and a details panel with preview, kind, size, date and author.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/refined/kit-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/kit-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/refined-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/file-manager.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/file-manager.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#64655b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#8c8f84"
+        }
+      },
+      "meta": {
+        "title": "File manager",
+        "description": "A file manager on a plain data tree: folder tree widget, path breadcrumb, search, grid or list view, the folder contents as one listbox (2D arrows in the grid, Enter opens, Backspace goes up) and a details panel with preview, kind, size, date and author.",
+        "category": "ecrans",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-18",
+        "tags": [
+          "files",
+          "folders",
+          "tree",
+          "drive"
+        ]
+      }
+    },
+    {
+      "name": "activity-feed",
+      "type": "registry:ui",
+      "title": "Activity feed",
+      "description": "A document's history beside its attachments: events grouped by day, newest first, with their mark, actor, text and time; comments quoted in full; payment and signature end on the rosette. Comment box, attach, download and remove, with announcements.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/refined/kit-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/kit-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/refined-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/activity-feed.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/activity-feed.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#64655b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#8c8f84"
+        }
+      },
+      "meta": {
+        "title": "Activity feed",
+        "description": "A document's history beside its attachments: events grouped by day, newest first, with their mark, actor, text and time; comments quoted in full; payment and signature end on the rosette. Comment box, attach, download and remove, with announcements.",
+        "category": "ecrans",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-18",
+        "tags": [
+          "activity",
+          "timeline",
+          "attachments",
+          "comments"
+        ]
+      }
+    },
+    {
+      "name": "pipeline-bar",
+      "type": "registry:ui",
+      "title": "Pipeline bar",
+      "description": "A segmented bar of how many items sit at each stage: widths follow the counts with a minimum for non-empty stages, steps of the theme colour, each segment a toggle button that filters, and a legend that repeats labels and counts.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/refined/kit-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/kit-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/refined-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/pipeline-bar.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/pipeline-bar.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#64655b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#8c8f84"
+        }
+      },
+      "meta": {
+        "title": "Pipeline bar",
+        "description": "A segmented bar of how many items sit at each stage: widths follow the counts with a minimum for non-empty stages, steps of the theme colour, each segment a toggle button that filters, and a legend that repeats labels and counts.",
+        "category": "ecrans",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-18",
+        "tags": [
+          "pipeline",
+          "stages",
+          "progress",
+          "filter"
+        ]
+      }
+    },
+    {
+      "name": "step-timeline",
+      "type": "registry:ui",
+      "title": "Step timeline",
+      "description": "A vertical path of steps on a rail: rosette when done, icon ringed in the theme colour when current, hairline ring ahead, cross when blocked. Each step opens (disclosure) on its description, checklist and actions; the rail fills to the current step.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/refined/refined-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/step-timeline.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/step-timeline.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#64655b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#8c8f84"
+        }
+      },
+      "meta": {
+        "title": "Step timeline",
+        "description": "A vertical path of steps on a rail: rosette when done, icon ringed in the theme colour when current, hairline ring ahead, cross when blocked. Each step opens (disclosure) on its description, checklist and actions; the rail fills to the current step.",
+        "category": "ecrans",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-18",
+        "tags": [
+          "steps",
+          "timeline",
+          "process",
+          "checklist"
+        ]
+      }
+    },
+    {
+      "name": "org-chart",
+      "type": "registry:ui",
+      "title": "Org chart",
+      "description": "An editable org chart: cards joined top-down by hairlines, each marked with its role type (a theme colour and a word). A tree widget: arrows move, Enter edits in place, Insert or + adds a report, Delete removes (reports move up). Controlled or not; read-only mode.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/refined/kit-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/kit-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/refined-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/org-chart.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/org-chart.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#64655b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#8c8f84"
+        }
+      },
+      "meta": {
+        "title": "Org chart",
+        "description": "An editable org chart: cards joined top-down by hairlines, each marked with its role type (a theme colour and a word). A tree widget: arrows move, Enter edits in place, Insert or + adds a report, Delete removes (reports move up). Controlled or not; read-only mode.",
+        "category": "ecrans",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-18",
+        "tags": [
+          "org",
+          "team",
+          "tree",
+          "roles"
+        ]
+      }
+    },
+    {
+      "name": "video-room",
+      "type": "registry:ui",
+      "title": "Video room",
+      "description": "A virtual classroom: top bar (title, live clock, head count), stage (shared screen or speaker), tile rail with speaking, muted and raised-hand states, chat or people panel, and a toolbar of toggle buttons. The connection report dialog computes each person's time and attendance from their real joins.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/refined/refined-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/kit-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/kit-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/refined-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/video-room.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/video-room.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#64655b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#8c8f84"
+        }
+      },
+      "meta": {
+        "title": "Video room",
+        "description": "A virtual classroom: top bar (title, live clock, head count), stage (shared screen or speaker), tile rail with speaking, muted and raised-hand states, chat or people panel, and a toolbar of toggle buttons. The connection report dialog computes each person's time and attendance from their real joins.",
+        "category": "ecrans",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-18",
+        "tags": [
+          "video",
+          "classroom",
+          "meeting",
+          "attendance"
+        ]
+      }
+    },
+    {
+      "name": "review-stars",
+      "type": "registry:ui",
+      "title": "Review stars",
+      "description": "Stars to display (fractions included), a star rating to give as a radio group with a word per value, and a review list with the average, a distribution that filters, verified marks, a helpful toggle and the team's reply.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/refined/kit-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/kit-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/refined-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/review-stars.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/review-stars.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#64655b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#8c8f84"
+        }
+      },
+      "meta": {
+        "title": "Review stars",
+        "description": "Stars to display (fractions included), a star rating to give as a radio group with a word per value, and a review list with the average, a distribution that filters, verified marks, a helpful toggle and the team's reply.",
+        "category": "ecrans",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-18",
+        "tags": [
+          "reviews",
+          "rating",
+          "stars",
+          "feedback"
+        ]
+      }
+    },
+    {
+      "name": "public-schedule",
+      "type": "registry:ui",
+      "title": "Public schedule",
+      "description": "A public calendar of sessions for one month: month switcher, topic filters, a strip of the month's days that jumps to days with sessions, then sessions by day with time, length, place, a seat gauge (only 2 left, full) and a booking or waiting-list link.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/refined/kit-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/kit-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/refined-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/public-schedule.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/public-schedule.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#64655b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#8c8f84"
+        }
+      },
+      "meta": {
+        "title": "Public schedule",
+        "description": "A public calendar of sessions for one month: month switcher, topic filters, a strip of the month's days that jumps to days with sessions, then sessions by day with time, length, place, a seat gauge (only 2 left, full) and a booking or waiting-list link.",
+        "category": "ecrans",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-18",
+        "tags": [
+          "schedule",
+          "sessions",
+          "calendar",
+          "booking"
+        ]
+      }
     }
   ]
 }
