@@ -1011,6 +1011,1271 @@
           "animated"
         ]
       }
+    },
+    {
+      "name": "unit-price-card",
+      "type": "registry:ui",
+      "title": "Unit price card",
+      "description": "A pricing card for a product sold by the unit: one price per unit, a monthly or yearly switch that states what the year saves, a quantity stepper that writes the total, what one unit includes (with the rosette) and the call to action. Prices in integer minor units; radiogroup and stepper fully keyboard operable.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/refined/refined-screens-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-screens-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/refined-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/unit-price-card.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/unit-price-card.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#64655b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#8c8f84"
+        }
+      },
+      "meta": {
+        "title": "Unit price card",
+        "description": "A pricing card for a product sold by the unit: one price per unit, a monthly or yearly switch that states what the year saves, a quantity stepper that writes the total, what one unit includes (with the rosette) and the call to action. Prices in integer minor units; radiogroup and stepper fully keyboard operable.",
+        "category": "sections",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-18",
+        "tags": [
+          "pricing",
+          "card",
+          "unit",
+          "seats",
+          "billing"
+        ]
+      }
+    },
+    {
+      "name": "legal-page",
+      "type": "registry:ui",
+      "title": "Legal page",
+      "description": "The frame of a legal page (terms, privacy, legal notice): a readable measure, the last-updated date, numbered sections with a copy-link button each, and a contents list that follows the reading, beside the text when there is room and folded above it when not. Prints clean.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/refined/refined-screens-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-screens-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/refined-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/legal-page.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/legal-page.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#64655b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#8c8f84"
+        }
+      },
+      "meta": {
+        "title": "Legal page",
+        "description": "The frame of a legal page (terms, privacy, legal notice): a readable measure, the last-updated date, numbered sections with a copy-link button each, and a contents list that follows the reading, beside the text when there is room and folded above it when not. Prints clean.",
+        "category": "sections",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-18",
+        "tags": [
+          "legal",
+          "terms",
+          "privacy",
+          "toc",
+          "page"
+        ]
+      }
+    },
+    {
+      "name": "feature-carousel",
+      "type": "registry:ui",
+      "title": "Feature carousel",
+      "description": "A feature tour: a tab list of features beside one large view; the chosen feature opens its description and a hairline fills while it plays, then the next one comes. Pauses on hover, focus, off screen, in a hidden tab and with its own button; fades only under prefers-reduced-motion.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/refined/refined-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/feature-carousel.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/feature-carousel.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#64655b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#8c8f84"
+        }
+      },
+      "meta": {
+        "title": "Feature carousel",
+        "description": "A feature tour: a tab list of features beside one large view; the chosen feature opens its description and a hairline fills while it plays, then the next one comes. Pauses on hover, focus, off screen, in a hidden tab and with its own button; fades only under prefers-reduced-motion.",
+        "category": "sections",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-18",
+        "tags": [
+          "features",
+          "carousel",
+          "tabs",
+          "autoplay",
+          "landing"
+        ]
+      }
+    },
+    {
+      "name": "hero-kenburns",
+      "type": "registry:ui",
+      "title": "Ken Burns hero",
+      "description": "A hero over a photo slideshow: each photo zooms and drifts slowly, never the same way twice in a row, then fades into the next. The words sit on a solid plate (no veil, no glass) with the counter, caption, controls and key figures. Pauses off screen and on its button; photos only fade, by hand, under prefers-reduced-motion.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/refined/refined-screens-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-screens-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/refined-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/hero-kenburns.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/hero-kenburns.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#64655b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#8c8f84"
+        }
+      },
+      "meta": {
+        "title": "Ken Burns hero",
+        "description": "A hero over a photo slideshow: each photo zooms and drifts slowly, never the same way twice in a row, then fades into the next. The words sit on a solid plate (no veil, no glass) with the counter, caption, controls and key figures. Pauses off screen and on its button; photos only fade, by hand, under prefers-reduced-motion.",
+        "category": "sections",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-18",
+        "tags": [
+          "hero",
+          "slideshow",
+          "photos",
+          "ken burns",
+          "landing"
+        ]
+      }
+    },
+    {
+      "name": "fact-grid",
+      "type": "registry:ui",
+      "title": "Fact grid",
+      "description": "A grid of facts and always-on capabilities: index, a figure that counts up once in view, what it means and its source; always-on cells carry a small beating mark. Hairlines between cells, figures written in full for assistive tech.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/refined/refined-screens-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-screens-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/refined-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/fact-grid.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/fact-grid.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#64655b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#8c8f84"
+        }
+      },
+      "meta": {
+        "title": "Fact grid",
+        "description": "A grid of facts and always-on capabilities: index, a figure that counts up once in view, what it means and its source; always-on cells carry a small beating mark. Hairlines between cells, figures written in full for assistive tech.",
+        "category": "sections",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-18",
+        "tags": [
+          "facts",
+          "stats",
+          "figures",
+          "grid",
+          "always-on"
+        ]
+      }
+    },
+    {
+      "name": "id-badge",
+      "type": "registry:ui",
+      "title": "ID badge",
+      "description": "An ID badge hanging on its strap: take it and throw it, nudge it with the arrow keys, it settles with a damped swing; with drop it falls in from above when first seen. IdBadgeDrop drops a person's badge under an avatar on hover, focus or tap. Code bars drawn from the badge number; fades only under prefers-reduced-motion.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/refined/refined-screens-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-screens-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/refined-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/id-badge.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/id-badge.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#64655b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#8c8f84"
+        }
+      },
+      "meta": {
+        "title": "ID badge",
+        "description": "An ID badge hanging on its strap: take it and throw it, nudge it with the arrow keys, it settles with a damped swing; with drop it falls in from above when first seen. IdBadgeDrop drops a person's badge under an avatar on hover, focus or tap. Code bars drawn from the badge number; fades only under prefers-reduced-motion.",
+        "category": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-18",
+        "tags": [
+          "badge",
+          "lanyard",
+          "physics",
+          "avatar",
+          "animated"
+        ]
+      }
+    },
+    {
+      "name": "text-outline-reveal",
+      "type": "registry:ui",
+      "title": "Text outline reveal",
+      "description": "A large word drawn as an outline that traces itself in once; a solid disc follows the pointer and fills the letters under it, the theme colour on its rim. As a link, keyboard focus fills the whole word. No halo, no glow.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/refined/refined-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/text-outline-reveal.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/text-outline-reveal.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#64655b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#8c8f84"
+        }
+      },
+      "meta": {
+        "title": "Text outline reveal",
+        "description": "A large word drawn as an outline that traces itself in once; a solid disc follows the pointer and fills the letters under it, the theme colour on its rim. As a link, keyboard focus fills the whole word. No halo, no glow.",
+        "category": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-18",
+        "tags": [
+          "text",
+          "hover",
+          "outline",
+          "svg",
+          "effect"
+        ]
+      }
+    },
+    {
+      "name": "connector-beams",
+      "type": "registry:ui",
+      "title": "Connector beams",
+      "description": "Lines that join the boxes of a diagram: mark boxes with data-node, list the links, and solid hairlines are measured and redrawn on resize; a short pulse in the theme colour travels each line, and pointing at or focusing a box lights its lines. Pulses rest off screen and under prefers-reduced-motion.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/refined/refined-screens-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-screens-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/refined-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/connector-beams.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/connector-beams.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#64655b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#8c8f84"
+        }
+      },
+      "meta": {
+        "title": "Connector beams",
+        "description": "Lines that join the boxes of a diagram: mark boxes with data-node, list the links, and solid hairlines are measured and redrawn on resize; a short pulse in the theme colour travels each line, and pointing at or focusing a box lights its lines. Pulses rest off screen and under prefers-reduced-motion.",
+        "category": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-18",
+        "tags": [
+          "beam",
+          "connector",
+          "diagram",
+          "integrations",
+          "svg"
+        ]
+      }
+    },
+    {
+      "name": "bounce-loader",
+      "type": "registry:ui",
+      "title": "Bounce loader",
+      "description": "A loader of balls dropped on a line that bounce like real balls (each bounce keeps part of its speed, shortens and quickens, squash on impact), worked out once and played by the browser; several balls drop in a wave. A status with its label; still under prefers-reduced-motion.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/refined/refined-screens-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-screens-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/refined-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/bounce-loader.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/bounce-loader.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#64655b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#8c8f84"
+        }
+      },
+      "meta": {
+        "title": "Bounce loader",
+        "description": "A loader of balls dropped on a line that bounce like real balls (each bounce keeps part of its speed, shortens and quickens, squash on impact), worked out once and played by the browser; several balls drop in a wave. A status with its label; still under prefers-reduced-motion.",
+        "category": "composants",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-18",
+        "tags": [
+          "loader",
+          "bounce",
+          "physics",
+          "status",
+          "spinner"
+        ]
+      }
+    },
+    {
+      "name": "event-timeline",
+      "type": "registry:ui",
+      "title": "Event timeline",
+      "description": "A timeline of events grouped by day (today, yesterday, then the date): a rail with a mark per event in its type's colour, mono times, actors and details that open in place; type chips filter with counts, and new events slide in at the top.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/refined/refined-screens-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-screens-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/refined-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/event-timeline.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/event-timeline.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#64655b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#8c8f84"
+        }
+      },
+      "meta": {
+        "title": "Event timeline",
+        "description": "A timeline of events grouped by day (today, yesterday, then the date): a rail with a mark per event in its type's colour, mono times, actors and details that open in place; type chips filter with counts, and new events slide in at the top.",
+        "category": "composants",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-18",
+        "tags": [
+          "timeline",
+          "events",
+          "activity",
+          "log",
+          "feed"
+        ]
+      }
+    },
+    {
+      "name": "directory-search",
+      "type": "registry:ui",
+      "title": "Directory search",
+      "description": "A searchable directory: one field matching every word against names, roles, places and tags (accents and case ignored) with highlights, group chips with counts, a tag filter, and a CSV export of exactly what is shown. Result count announced.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/refined/refined-screens-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-screens-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/refined-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/directory-search.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/directory-search.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#64655b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#8c8f84"
+        }
+      },
+      "meta": {
+        "title": "Directory search",
+        "description": "A searchable directory: one field matching every word against names, roles, places and tags (accents and case ignored) with highlights, group chips with counts, a tag filter, and a CSV export of exactly what is shown. Result count announced.",
+        "category": "composants",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-18",
+        "tags": [
+          "directory",
+          "search",
+          "filter",
+          "export",
+          "csv"
+        ]
+      }
+    },
+    {
+      "name": "einvoice-viewer",
+      "type": "registry:ui",
+      "title": "E-invoice viewer",
+      "description": "A reader for an electronic invoice (Factur-X, EN 16931): the invoice as people read it with VAT broken down rate by rate, its structured data as a readable CII XML extract, and the checks a buyer runs before booking it (totals, dates, SIREN Luhn, VAT key, IBAN mod 97), each with the rosette when it passes.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/refined/refined-screens-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-screens-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/refined-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/einvoice-viewer.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/einvoice-viewer.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#64655b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#8c8f84"
+        }
+      },
+      "meta": {
+        "title": "E-invoice viewer",
+        "description": "A reader for an electronic invoice (Factur-X, EN 16931): the invoice as people read it with VAT broken down rate by rate, its structured data as a readable CII XML extract, and the checks a buyer runs before booking it (totals, dates, SIREN Luhn, VAT key, IBAN mod 97), each with the rosette when it passes.",
+        "category": "composants",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-18",
+        "tags": [
+          "invoice",
+          "e-invoice",
+          "factur-x",
+          "vat",
+          "compliance"
+        ]
+      }
+    },
+    {
+      "name": "invoice-history",
+      "type": "registry:ui",
+      "title": "Invoice history",
+      "description": "A billing history: invoices by year, newest first (sortable), with status marks (the rosette for paid), amounts and downloads; paid and still-due totals above. A real table when wide, two-line cards when narrow.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/refined/refined-screens-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-screens-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/refined-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/invoice-history.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/invoice-history.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#64655b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#8c8f84"
+        }
+      },
+      "meta": {
+        "title": "Invoice history",
+        "description": "A billing history: invoices by year, newest first (sortable), with status marks (the rosette for paid), amounts and downloads; paid and still-due totals above. A real table when wide, two-line cards when narrow.",
+        "category": "composants",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-18",
+        "tags": [
+          "billing",
+          "invoices",
+          "history",
+          "table",
+          "download"
+        ]
+      }
+    },
+    {
+      "name": "payment-failure",
+      "type": "registry:ui",
+      "title": "Payment failure",
+      "description": "What a customer sees when a subscription payment fails: which payment, the bank's reason in plain words, the card on file, the retries made and the next one on a rail ending at the suspension date, and two actions: change card or retry now (with progress, then the rosette or the refusal). Neutral surface, one destructive mark.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/refined/refined-screens-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-screens-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/refined-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/payment-failure.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/payment-failure.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#64655b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#8c8f84"
+        }
+      },
+      "meta": {
+        "title": "Payment failure",
+        "description": "What a customer sees when a subscription payment fails: which payment, the bank's reason in plain words, the card on file, the retries made and the next one on a rail ending at the suspension date, and two actions: change card or retry now (with progress, then the rosette or the refusal). Neutral surface, one destructive mark.",
+        "category": "composants",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-18",
+        "tags": [
+          "billing",
+          "payment",
+          "dunning",
+          "subscription",
+          "retry"
+        ]
+      }
+    },
+    {
+      "name": "file-preview",
+      "type": "registry:ui",
+      "title": "File preview",
+      "description": "A file preview in a native modal dialog: name, kind, size and date in the bar; zoomable images; PDFs in the browser's reader; text, audio and video in place; any other file as a card with its download. Arrows move between files, Escape closes. FileGallery adds the thumbnail grid.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/refined/refined-screens-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-screens-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/refined-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/file-preview.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/file-preview.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#64655b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#8c8f84"
+        }
+      },
+      "meta": {
+        "title": "File preview",
+        "description": "A file preview in a native modal dialog: name, kind, size and date in the bar; zoomable images; PDFs in the browser's reader; text, audio and video in place; any other file as a card with its download. Arrows move between files, Escape closes. FileGallery adds the thumbnail grid.",
+        "category": "composants",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-18",
+        "tags": [
+          "file",
+          "preview",
+          "dialog",
+          "pdf",
+          "gallery"
+        ]
+      }
+    },
+    {
+      "name": "support-launcher",
+      "type": "registry:ui",
+      "title": "Support launcher",
+      "description": "A support launcher: a round corner button with its unread count that opens a non-modal panel with two tabs, the conversation with the team (who is there, usual reply time, a composer) and the help articles with search. Escape closes, focus back on the button; any chat backend through onSend and messages.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/refined/refined-screens-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-screens-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/refined-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/support-launcher.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/support-launcher.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#64655b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#8c8f84"
+        }
+      },
+      "meta": {
+        "title": "Support launcher",
+        "description": "A support launcher: a round corner button with its unread count that opens a non-modal panel with two tabs, the conversation with the team (who is there, usual reply time, a composer) and the help articles with search. Escape closes, focus back on the button; any chat backend through onSend and messages.",
+        "category": "composants",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-18",
+        "tags": [
+          "support",
+          "chat",
+          "help",
+          "launcher",
+          "widget"
+        ]
+      }
+    },
+    {
+      "name": "review-board",
+      "type": "registry:ui",
+      "title": "Review board",
+      "description": "A board to review proposals one at a time: the top card of a pile, keep or discard (sent right or left), undo, and the two piles filling at the side. Keyboard shortcuts (R/K or Right, E/D or Left, Z), each choice announced, a summary at the end.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/refined/refined-screens-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-screens-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/refined-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/review-board.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/review-board.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#64655b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#8c8f84"
+        }
+      },
+      "meta": {
+        "title": "Review board",
+        "description": "A board to review proposals one at a time: the top card of a pile, keep or discard (sent right or left), undo, and the two piles filling at the side. Keyboard shortcuts (R/K or Right, E/D or Left, Z), each choice announced, a summary at the end.",
+        "category": "composants",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-18",
+        "tags": [
+          "review",
+          "approval",
+          "triage",
+          "cards",
+          "keyboard"
+        ]
+      }
+    },
+    {
+      "name": "voice-picker",
+      "type": "registry:ui",
+      "title": "Voice picker",
+      "description": "A voice picker for a voice agent: each voice a card with name, language and traits, a button to hear its sample and the radio that chooses it. One sample plays at a time, a ring fills as it plays, playback stops when leaving the page. Radiogroup pattern.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/refined/refined-screens-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-screens-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/refined-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/voice-picker.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/voice-picker.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#64655b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#8c8f84"
+        }
+      },
+      "meta": {
+        "title": "Voice picker",
+        "description": "A voice picker for a voice agent: each voice a card with name, language and traits, a button to hear its sample and the radio that chooses it. One sample plays at a time, a ring fills as it plays, playback stops when leaving the page. Radiogroup pattern.",
+        "category": "composants",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-18",
+        "tags": [
+          "voice",
+          "audio",
+          "agent",
+          "radio",
+          "preview"
+        ]
+      }
+    },
+    {
+      "name": "image-annotations",
+      "type": "registry:ui",
+      "title": "Image annotations",
+      "description": "An image read by an analysis: boxes over the photo by category, legend chips that show and hide each category with its count, and the list of regions beside it; pointing at or focusing a box lights its row and back, choosing one opens its details and confidence.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/refined/refined-screens-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-screens-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/refined-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/image-annotations.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/image-annotations.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#64655b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#8c8f84"
+        }
+      },
+      "meta": {
+        "title": "Image annotations",
+        "description": "An image read by an analysis: boxes over the photo by category, legend chips that show and hide each category with its count, and the list of regions beside it; pointing at or focusing a box lights its row and back, choosing one opens its details and confidence.",
+        "category": "composants",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-18",
+        "tags": [
+          "image",
+          "annotations",
+          "analysis",
+          "boxes",
+          "vision"
+        ]
+      }
+    },
+    {
+      "name": "document-registry",
+      "type": "registry:ui",
+      "title": "Document registry",
+      "description": "A register of the documents an organisation must keep: each one's state worked out from its dates (up to date, expires soon, expired, missing, no expiry), a health bar and chips that filter, the most urgent first, earlier versions in place and a file-new-version action.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/refined/refined-screens-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-screens-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/refined-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/document-registry.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/document-registry.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#64655b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#8c8f84"
+        }
+      },
+      "meta": {
+        "title": "Document registry",
+        "description": "A register of the documents an organisation must keep: each one's state worked out from its dates (up to date, expires soon, expired, missing, no expiry), a health bar and chips that filter, the most urgent first, earlier versions in place and a file-new-version action.",
+        "category": "composants",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-18",
+        "tags": [
+          "documents",
+          "registry",
+          "compliance",
+          "expiry",
+          "versions"
+        ]
+      }
     }
   ]
 }
