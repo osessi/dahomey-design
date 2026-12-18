@@ -35,19 +35,17 @@ export const DEGRADE_ITEMS: DegradeItem[] = [
     sub: "an-arriere-plans",
     title: "Dégradé maillé animé",
     titleEn: "Animated mesh gradient",
-    lead: "Des points de couleur qui dérivent lentement, mêlés en OKLab, pliés par un bruit fractal, avec un grain de pellicule. WebGL brut, sans dépendance ; une version CSS du même maillage s'affiche avant le premier rendu et sans WebGL.",
-    leadEn: "Colour points drifting slowly, blended in OKLab, folded by fractal noise, with film grain. Raw WebGL, no dependency; a CSS version of the same mesh shows before the first frame and without WebGL.",
+    lead: "De larges masses de couleur qui dérivent très lentement, mêlées en OKLab, à peine pliées par un bruit doux, avec un grain fin et un tramage contre les bandes. WebGL brut, sans dépendance ; une version CSS du même maillage s'affiche avant le premier rendu et sans WebGL.",
+    leadEn: "Wide masses of colour drifting very slowly, blended in OKLab, gently bent by soft noise, with fine grain and dithering against banding. Raw WebGL, no dependency; a CSS version of the same mesh shows before the first frame and without WebGL.",
     origin: ORIGIN,
     usage: `import { MeshGradient } from "@/components/dahomey/lumieres/mesh-gradient"
 
 <div className="relative h-[480px]">
   <MeshGradient
     className="absolute inset-0"
-    colors={["#c4521a", "#6f60e6", "#f2e8dc", "#3d9a8b"]}
-    speed={0.35}
-    noiseScale={1.1}
-    distortion={0.5}
-    grain={0.22}
+    // Sans colors : le fond de la page et une masse de la couleur du thème.
+    colors={["#2a1a14", "#2a1a14", "#2a1a14", "#a5502a", "#3b2f4a"]}
+    points={[{ x: 100, y: 0 }, { x: 0, y: 100 }, { x: 55, y: 55 }, { x: -6, y: -14 }, { x: 106, y: 112 }]}
   />
 </div>`,
     a11y: [
@@ -58,11 +56,11 @@ export const DEGRADE_ITEMS: DegradeItem[] = [
     ],
     api: [
       COLORS,
-      { prop: "points", type: "{ x, y }[]", text: "La place de chaque couleur, en pourcentage ; sinon une répartition tirée de seed." },
-      { prop: "speed", type: "number", default: "0.35", text: "Vitesse de la dérive : 0 immobile, 1 vif." },
-      { prop: "noiseScale", type: "number", default: "1.1", text: "Taille des plis : sous 1 larges et lents, au-dessus de 2 serrés." },
-      { prop: "distortion", type: "number", default: "0.5", text: "Force des plis, de 0 à 1." },
-      { prop: "grain", type: "number", default: "0.22", text: "Grain de pellicule, de 0 à 1." },
+      { prop: "points", type: "{ x, y }[]", text: "La place de chaque couleur, en pourcentage (de -50 à 150 : hors du cadre, la couleur entre par le bord) ; sinon une répartition tirée de seed." },
+      { prop: "speed", type: "number", default: "0.12", text: "Vitesse de la dérive : 0 immobile, 1 vif." },
+      { prop: "noiseScale", type: "number", default: "0.8", text: "Taille des plis : sous 1 larges et lents, au-dessus de 2 serrés." },
+      { prop: "distortion", type: "number", default: "0.4", text: "Force des plis, de 0 à 1." },
+      { prop: "grain", type: "number", default: "0.12", text: "Grain fin, de 0 à 1 ; le tramage contre les bandes est toujours là." },
       { prop: "seed / animate / maxDpr", type: "number / boolean / number", default: "1 / true / 2", text: "La répartition, l'animation, la densité maximale." },
       CLASS,
     ],
@@ -97,14 +95,14 @@ export const DEGRADE_ITEMS: DegradeItem[] = [
     sub: "an-fonds-motifs",
     title: "Bibliothèque de dégradés",
     titleEn: "Gradient library",
-    lead: "78 dégradés calculés en OKLCH : 22 linéaires, 12 radiaux, 10 coniques, 14 maillés et 20 tirés des dix thèmes Dahomey. Des jetons par nom (CSS, style, classes Tailwind) et la boîte à outils : sortie CSS, Tailwind et JSX, JSON, palettes harmonieuses, extraction.",
-    leadEn: "78 gradients computed in OKLCH: 22 linear, 12 radial, 10 conic, 14 mesh and 20 from the ten Dahomey themes. Tokens by name (CSS, style, Tailwind classes) and the toolkit: CSS, Tailwind and JSX output, JSON, harmonious palettes, extraction.",
+    lead: "Des dégradés calmes, calculés en OKLCH et rangés par ambiance : aube, latérite et terre cuite, indigo et nuit, lagune, papier et ivoire, subtils pour l'interface, et les dix thèmes Dahomey, en clair et en sombre. Palettes serrées, une seule masse de couleur, interpolation OKLab. Des jetons par nom et la boîte à outils : CSS, Tailwind, JSX, JSON, palettes harmonieuses, extraction.",
+    leadEn: "Calm gradients computed in OKLCH and sorted by mood: dawn, laterite and terracotta, indigo and night, lagoon, paper and ivory, subtle ones for interfaces, and the ten Dahomey themes, light and dark. Tight palettes, one mass of colour, OKLab interpolation. Tokens by name and the toolkit: CSS, Tailwind, JSX, JSON, harmonious palettes, extraction.",
     origin: ORIGIN,
     usage: `import { presetStyle, presetTailwind, themeGradientCss } from "@/components/dahomey/lumieres/gradient-presets"
 import { gradientCss, harmonious, gradientFromColors } from "@/components/dahomey/lumieres/gradient-core"
 
-<div style={presetStyle("laterite-chaude")} />
-<div className={presetTailwind("lagune-calme")} />
+<div style={presetStyle("laterite-nuit")} />
+<div className={presetTailwind("eau-calme")} />
 <div style={{ background: themeGradientCss("mesh") }} />   // suit le thème
 
 const g = gradientFromColors(harmonious("triadic", 4, 42), "linear", { angle: 120 })
@@ -112,11 +110,11 @@ gradientCss(g) // "linear-gradient(120deg, …)"`,
     a11y: [
       "Chaque préréglage dit si le texte posé dessus doit être sombre ou clair (ink), d'après sa luminance moyenne.",
       "Les sorties CSS ajoutent une couleur unie avant le dégradé, pour les navigateurs anciens.",
-      "Les milieux de dégradé sont recalculés en OKLab : pas de zone grise boueuse entre deux teintes éloignées.",
+      "Interpolation en OKLab (in oklab) ; pour les navigateurs anciens, une version sRGB avec des milieux recalculés en OKLab : jamais de milieu gris ou boueux.",
       "L'import JSON n'accepte que des couleurs simples (hex, var(), fonctions de couleur numériques) : rien d'injectable.",
     ],
     api: [
-      { prop: "GRADIENT_PRESETS", type: "GradientPreset[]", text: "slug, name { fr, en }, series (libre | dahomey), gradient, ink." },
+      { prop: "GRADIENT_PRESETS / MOODS", type: "GradientPreset[]", text: "slug, name { fr, en }, mood, tone (light | dark), gradient, ink ; les ambiances et leurs noms." },
       { prop: "presetCss / presetStyle / presetTailwind", type: "(slug) => string | object", text: "Un préréglage en valeur CSS, en objet style ou en classes Tailwind." },
       { prop: "themeGradientCss", type: "(kind, angle?) => string", text: "Un dégradé fait des variables du thème : il change avec le thème." },
       { prop: "gradientCss / gradientTailwind / gradientJsx", type: "(gradient) => string", text: "Les sorties d'un dégradé quelconque." },
@@ -130,8 +128,8 @@ gradientCss(g) // "linear-gradient(120deg, …)"`,
     sub: "an-fonds-motifs",
     title: "Galerie de dégradés",
     titleEn: "Gradient gallery",
-    lead: "La bibliothèque en vignettes : un filtre par type et par série, et sous chaque dégradé deux boutons qui copient son CSS ou ses classes Tailwind en un clic. Avec onPick, chaque vignette ouvre le dégradé dans votre éditeur.",
-    leadEn: "The library as swatches: a filter by kind and series, and under each gradient two buttons that copy its CSS or its Tailwind classes in one click. With onPick, each swatch opens the gradient in your editor.",
+    lead: "La bibliothèque en vignettes : un filtre par ambiance, et sous chaque dégradé deux boutons qui copient son CSS ou ses classes Tailwind en un clic. Avec onPick, chaque vignette ouvre le dégradé dans votre éditeur.",
+    leadEn: "The library as swatches: a filter by mood, and under each gradient two buttons that copy its CSS or its Tailwind classes in one click. With onPick, each swatch opens the gradient in your editor.",
     origin: ORIGIN,
     usage: `import { GradientGallery } from "@/components/dahomey/lumieres/gradient-gallery"
 

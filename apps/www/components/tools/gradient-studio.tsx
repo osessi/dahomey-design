@@ -84,10 +84,10 @@ const T = {
     rule: "Règle de teinte",
     rules: { analogous: "Analogue", complementary: "Complémentaire", triadic: "Triade", split: "Fendue", monochrome: "Ton sur ton" } as Record<HarmonyRule, string>,
     count: "Couleurs",
-    dark: "Sombre",
+    dark: "Version sombre",
     roll: "Tirer au sort",
     palette: "Depuis une palette",
-    themes: "Thèmes Dahomey",
+    themes: "Thèmes Dahomey (clair, ou sombre si la version sombre est cochée)",
     scales: "Échelles de couleur",
     scalePick: "Choisir une échelle",
     image: "Depuis une image",
@@ -161,10 +161,10 @@ const T = {
     rule: "Hue rule",
     rules: { analogous: "Analogous", complementary: "Complementary", triadic: "Triadic", split: "Split", monochrome: "Monochrome" } as Record<HarmonyRule, string>,
     count: "Colours",
-    dark: "Dark",
+    dark: "Dark version",
     roll: "Roll",
     palette: "From a palette",
-    themes: "Dahomey themes",
+    themes: "Dahomey themes (light, or dark when the dark version is on)",
     scales: "Colour scales",
     scalePick: "Pick a scale",
     image: "From an image",
@@ -200,8 +200,8 @@ const T = {
   },
 };
 
-const START = getPreset("theme-laterite") ?? GRADIENT_PRESETS[0];
-const DEFAULT_MESH: Mesh = { speed: 0.35, noiseScale: 1.1, distortion: 0.5, grain: 0.22, animate: true, seed: 1 };
+const START = getPreset("laterite-nuit") ?? GRADIENT_PRESETS[0];
+const DEFAULT_MESH: Mesh = { speed: 0.12, noiseScale: 0.8, distortion: 0.4, grain: 0.12, animate: true, seed: 1 };
 
 const clamp = (v: number, lo: number, hi: number) => Math.min(hi, Math.max(lo, v));
 const pct = (v: number) => Math.round(clamp(v, 0, 100) * 10) / 10;
@@ -251,7 +251,7 @@ export function GradientStudio() {
   const [sample, setSample] = useState(t.sample);
   const [tab, setTab] = useState<CodeTab>("css");
   const [rule, setRule] = useState<HarmonyRule>("analogous");
-  const [count, setCount] = useState(4);
+  const [count, setCount] = useState(3);
   const [dark, setDark] = useState(false);
   const [roll, setRoll] = useState(17);
   const [status, setStatus] = useState("");
@@ -628,7 +628,13 @@ export function GradientStudio() {
                     <li key={id}>
                       <button
                         type="button"
-                        onClick={() => applyColors([...p.colors], p.label[locale])}
+                        onClick={() => {
+                          const preset = getPreset(dark ? `theme-${id}` : `theme-${id}-jour`);
+                          if (!preset) return;
+                          edit(g.kind === "mesh" ? preset.gradient : gradientFromColors(gradientColors(preset.gradient).slice(-3), g.kind, { angle: g.kind === "linear" ? g.angle : 135 }));
+                          setName(preset.name[locale]);
+                          setSel(0);
+                        }}
                         aria-label={p.label[locale]}
                         title={p.label[locale]}
                         className="grid h-9 w-full grid-cols-3 overflow-hidden rounded-md outline-none focus-visible:ring-2 focus-visible:ring-ring"

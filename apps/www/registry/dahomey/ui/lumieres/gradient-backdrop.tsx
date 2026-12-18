@@ -16,32 +16,32 @@ export type BackdropVariant = "aube" | "horizon" | "lagune" | "halo" | "voile" |
 export const BACKDROPS: Record<BackdropVariant, { label: { fr: string; en: string }; layers: Layer[]; dark?: boolean }> = {
   aube: {
     label: { fr: "Aube", en: "Dawn" },
-    layers: [{ background: `radial-gradient(120% 70% at 50% -10%, ${tint(P, 38)}, transparent 62%), radial-gradient(60% 50% at 95% 0%, ${tint(B2, 22)}, transparent 70%)` }],
+    layers: [{ background: `radial-gradient(in oklab 120% 70% at 50% -10%, ${tint(P, 30)}, ${tint(P, 10)} 40%, transparent 68%)` }],
   },
   horizon: {
     label: { fr: "Horizon", en: "Horizon" },
-    layers: [{ background: `radial-gradient(140% 60% at 50% 115%, ${tint(P, 45)}, ${tint(B2, 18)} 40%, transparent 72%), linear-gradient(to top, ${tint(P, 8)}, transparent 40%)` }],
+    layers: [{ background: `radial-gradient(in oklab 140% 60% at 50% 115%, ${tint(P, 40)}, ${tint(P, 14)} 42%, transparent 72%), linear-gradient(in oklab to top, ${tint(P, 6)}, transparent 40%)` }],
   },
   lagune: {
     label: { fr: "Lagune", en: "Lagoon" },
     layers: [
       {
-        background: `radial-gradient(70% 60% at 0% 0%, ${tint(B3, 30)}, transparent 70%), radial-gradient(70% 70% at 100% 100%, ${tint(B2, 26)}, transparent 70%), radial-gradient(50% 40% at 70% 20%, ${tint(P, 14)}, transparent 70%)`,
+        background: `radial-gradient(in oklab 75% 65% at 0% 0%, ${tint(B3, 24)}, transparent 72%), radial-gradient(in oklab 70% 70% at 100% 100%, ${tint(B3, 14)}, transparent 72%)`,
       },
     ],
   },
   halo: {
     label: { fr: "Halo", en: "Halo" },
-    layers: [{ background: `radial-gradient(circle at 50% 42%, ${tint(P, 30)} 0%, ${tint(B2, 12)} 28%, transparent 56%)` }],
+    layers: [{ background: `radial-gradient(in oklab circle at 50% 42%, ${tint(P, 26)} 0%, ${tint(P, 9)} 30%, transparent 58%)` }],
   },
   voile: {
     label: { fr: "Voile", en: "Veil" },
-    layers: [{ background: `linear-gradient(135deg, ${tint(P, 16)}, ${tint(B2, 10)} 45%, transparent 75%), linear-gradient(315deg, ${tint(B3, 12)}, transparent 40%)` }],
+    layers: [{ background: `linear-gradient(in oklab 160deg, ${tint(P, 14)}, ${tint(P, 5)} 40%, transparent 70%)` }],
   },
   grille: {
     label: { fr: "Grille", en: "Grid" },
     layers: [
-      { background: `radial-gradient(90% 60% at 50% 0%, ${tint(P, 26)}, transparent 70%)` },
+      { background: `radial-gradient(in oklab 90% 60% at 50% 0%, ${tint(P, 22)}, transparent 70%)` },
       {
         background: `radial-gradient(circle at center, color-mix(in oklab, var(--foreground) 18%, transparent) 1px, transparent 1.6px)`,
         size: "22px 22px",
@@ -52,9 +52,9 @@ export const BACKDROPS: Record<BackdropVariant, { label: { fr: string; en: strin
   plis: {
     label: { fr: "Plis", en: "Folds" },
     layers: [
-      { background: `radial-gradient(100% 70% at 50% 0%, ${tint(P, 20)}, transparent 70%)` },
+      { background: `radial-gradient(in oklab 100% 70% at 50% 0%, ${tint(P, 18)}, transparent 70%)` },
       {
-        background: `repeating-linear-gradient(100deg, transparent 0%, ${tint(P, 12)} 4%, transparent 9%, ${tint(B2, 9)} 13%, transparent 18%)`,
+        background: `repeating-linear-gradient(100deg, transparent 0%, ${tint(P, 9)} 4%, transparent 9%, ${tint(P, 6)} 13%, transparent 18%)`,
         mask: "linear-gradient(to bottom, black, transparent 80%)",
         blur: 18,
       },
@@ -64,7 +64,7 @@ export const BACKDROPS: Record<BackdropVariant, { label: { fr: string; en: strin
     label: { fr: "Maille", en: "Mesh" },
     layers: [
       {
-        background: `radial-gradient(at 15% 20%, ${tint(P, 40)} 0px, transparent 50%), radial-gradient(at 85% 15%, ${tint(B2, 35)} 0px, transparent 50%), radial-gradient(at 75% 85%, ${tint(B3, 32)} 0px, transparent 50%), radial-gradient(at 20% 90%, ${tint(P, 22)} 0px, transparent 50%)`,
+        background: `radial-gradient(in oklab 70% 80% at 0% 0%, ${tint(P, 34)}, ${tint(P, 12)} 45%, transparent 80%), radial-gradient(in oklab 60% 70% at 100% 100%, ${tint(B2, 16)}, transparent 75%)`,
       },
     ],
   },
@@ -73,7 +73,7 @@ export const BACKDROPS: Record<BackdropVariant, { label: { fr: string; en: strin
     dark: true,
     layers: [
       {
-        background: `radial-gradient(80% 60% at 20% 0%, color-mix(in oklab, ${P} 42%, transparent), transparent 70%), radial-gradient(70% 60% at 90% 100%, color-mix(in oklab, ${B2} 34%, transparent), transparent 70%), color-mix(in oklab, ${P} 6%, #0b0c10)`,
+        background: `radial-gradient(in oklab 80% 60% at 15% -5%, color-mix(in oklab, ${P} 38%, transparent), color-mix(in oklab, ${P} 12%, transparent) 45%, transparent 75%), radial-gradient(in oklab 60% 50% at 95% 105%, color-mix(in oklab, ${B2} 16%, transparent), transparent 75%), color-mix(in oklab, ${P} 5%, #0c0c0e)`,
       },
     ],
   },

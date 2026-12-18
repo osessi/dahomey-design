@@ -42,7 +42,7 @@ function MeshDemo({ locale }: { locale: Locale }) {
         </div>
       </div>
       <div className="grid grid-cols-3 gap-3">
-        {["lagune-a-l-aube", "minuit-bleu", "marche-dantokpa"].map((slug) => (
+        {["lagune-matin", "indigo-encre", "laterite-nuit"].map((slug) => (
           <div key={slug} className="grid gap-1.5">
             <MeshGradientCss colors={colorsOf(slug)} points={getPreset(slug)!.gradient.points} className="aspect-[4/3] rounded-lg" />
             <Caption>{getPreset(slug)!.name[locale]}</Caption>
@@ -54,7 +54,7 @@ function MeshDemo({ locale }: { locale: Locale }) {
 }
 
 function MeshCssDemo({ locale }: { locale: Locale }) {
-  const slugs = ["nacre", "terre-cuite", "eau-profonde", "jardin-de-the", "fleur-de-bissap", "theme-kente"];
+  const slugs = ["aube-ivoire", "terre-cuite-claire", "brume-indigo", "lagune-nuit", "fumee-sombre", "theme-kente"];
   return (
     <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">
       {slugs.map((slug) => {
@@ -70,15 +70,15 @@ function MeshCssDemo({ locale }: { locale: Locale }) {
 }
 
 function PresetsDemo({ locale }: { locale: Locale }) {
-  const themes = GRADIENT_PRESETS.filter((p) => p.series === "dahomey" && !p.slug.endsWith("-voile"));
-  const free = ["laterite-chaude", "crepuscule", "soleil-bas", "rosace", "eclipse", "wax"];
+  const themes = GRADIENT_PRESETS.filter((p) => p.mood === "dahomey" && p.tone === "dark");
+  const free = ["aube-rosee", "sable-chaud", "four-a-pain", "halo-nocturne", "eau-calme", "coton"];
   return (
     <div className="grid gap-5">
       <div className="grid grid-cols-5 gap-2">
         {themes.map((p) => (
           <div key={p.slug} className="grid gap-1">
             <div className="aspect-square rounded-lg" style={{ background: presetCss(p.slug) }} />
-            <Caption>{p.name[locale].split(",")[0]}</Caption>
+            <Caption>{p.name[locale].replace(/^Thème |, sombre$| theme, dark$/g, "")}</Caption>
           </div>
         ))}
       </div>
@@ -88,7 +88,7 @@ function PresetsDemo({ locale }: { locale: Locale }) {
         ))}
       </div>
       <pre className="overflow-x-auto rounded-lg bg-surface-2 p-3 font-mono text-[11.5px] leading-relaxed text-muted-foreground">
-        {`<div style={presetStyle("laterite-chaude")} />\n<div className={presetTailwind("crepuscule")} />\n<div style={{ background: themeGradientCss("mesh") }} />`}
+        {`<div style={presetStyle("laterite-nuit")} />\n<div className={presetTailwind("aube-rosee")} />\n<div style={{ background: themeGradientCss("mesh") }} />`}
       </pre>
     </div>
   );
@@ -102,9 +102,9 @@ function TextDemo({ locale }: { locale: Locale }) {
         <GradientText animate>{locale === "fr" ? "respirent" : "breathe"}</GradientText>
       </h3>
       <p className="text-2xl font-semibold tracking-tight">
-        <GradientText colors={colorsOf("crepuscule")}>{locale === "fr" ? "Crépuscule, immobile" : "Dusk, still"}</GradientText>
+        <GradientText colors={["oklch(0.52 0.14 280)", "oklch(0.62 0.09 235)"]}>{locale === "fr" ? "Indigo, immobile" : "Indigo, still"}</GradientText>
         <span className="mx-3 text-muted-foreground">·</span>
-        <GradientText colors={colorsOf("laterite-chaude")} angle={0}>
+        <GradientText colors={["oklch(0.5 0.13 38)", "oklch(0.68 0.12 62)"]} angle={0}>
           {locale === "fr" ? "Latérite, vertical" : "Laterite, vertical"}
         </GradientText>
       </p>
@@ -204,7 +204,7 @@ function HeroDemo({ locale }: { locale: Locale }) {
 }
 
 function GrainDemo({ locale }: { locale: Locale }) {
-  const bg = presetCss("crepuscule");
+  const bg = presetCss("four-a-pain");
   const tile = (label: string, grain?: React.ReactNode) => (
     <div className="relative isolate aspect-[4/3] overflow-hidden rounded-xl" style={{ background: bg }}>
       {grain}
