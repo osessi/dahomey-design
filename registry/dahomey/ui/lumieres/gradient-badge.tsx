@@ -4,7 +4,7 @@ import { cn } from "@/lib/utils";
 export type GradientBadgeVariant = "fill" | "soft" | "outline";
 
 const FROM = "var(--primary)";
-const TO = "color-mix(in oklab, var(--brand-2, var(--primary)) 70%, var(--primary))";
+const TO = "color-mix(in oklab, var(--primary) 72%, #fff4e6)";
 
 const VARIANTS: Record<GradientBadgeVariant, { className: string; style: React.CSSProperties }> = {
   fill: { className: "text-primary-foreground", style: { backgroundImage: `linear-gradient(100deg, ${FROM}, ${TO})` } },

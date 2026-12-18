@@ -4,11 +4,11 @@ import * as React from "react";
 import { cn } from "@/lib/utils";
 import { useShouldAnimate } from "@/components/dahomey/lumieres/gradient-hooks";
 
-/** The primary, a lighter step of it and a touch of the second colour: one family of hues. */
+/** The primary and two steps of it: one family of hues. */
 const THEME_BORDER = [
   "var(--primary)",
   "color-mix(in oklab, var(--primary) 45%, var(--background))",
-  "color-mix(in oklab, var(--primary) 60%, var(--brand-2, var(--primary)))",
+  "color-mix(in oklab, var(--primary) 60%, var(--foreground))",
 ];
 
 export type GradientBorderProps = {

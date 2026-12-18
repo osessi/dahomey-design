@@ -6,9 +6,9 @@ import { cn } from "@/lib/utils";
 export type GradientButtonVariant = "fill" | "outline" | "soft";
 export type GradientButtonSize = "sm" | "md" | "lg";
 
-/** The theme's colours, pulled slightly towards each other so the fill stays calm. */
+/** The theme's primary and a lighter, warmer step of it: one hue, so the fill stays calm. */
 const FROM = "var(--primary)";
-const TO = "color-mix(in oklab, var(--brand-2, var(--primary)) 70%, var(--primary))";
+const TO = "color-mix(in oklab, var(--primary) 72%, #fff4e6)";
 
 const SIZES: Record<GradientButtonSize, string> = {
   sm: "h-8 gap-1.5 px-3 text-[13px] [&_svg]:size-3.5",
@@ -23,7 +23,7 @@ const VARIANTS: Record<GradientButtonVariant, { className: string; style: React.
   // A two-colour fill that slides a little on hover, a light top edge, no coloured shadow.
   fill: {
     className: "bg-[length:200%_100%] bg-[position:0%_50%] text-primary-foreground shadow-[inset_0_1px_0_rgb(255_255_255/0.22),inset_0_-1px_0_rgb(0_0_0/0.12)] hover:bg-[position:100%_50%]",
-    style: { backgroundImage: `linear-gradient(100deg, ${FROM}, ${TO}, ${FROM})` },
+    style: { backgroundImage: `linear-gradient(in oklab 100deg, ${FROM}, ${TO}, ${FROM})` },
   },
   // A gradient hairline, the label in the text colour.
   outline: {

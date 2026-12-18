@@ -4,12 +4,12 @@ import * as React from "react";
 import { cn } from "@/lib/utils";
 import { useShouldAnimate } from "@/components/dahomey/lumieres/gradient-hooks";
 
-/** The theme's primary drifting a little towards its second colour: close hues, no rainbow. */
-const THEME_TEXT = ["var(--primary)", "color-mix(in oklab, var(--primary) 55%, var(--brand-2, var(--primary)))"];
+/** The theme's primary easing towards the text colour: one hue, no rainbow. */
+const THEME_TEXT = ["var(--primary)", "color-mix(in oklab, var(--primary) 62%, var(--foreground))"];
 
 export type GradientTextProps = {
   children: React.ReactNode;
-  /** 2 to 8 CSS colours. Defaults to the theme's primary and a touch of its second colour. */
+  /** 2 to 8 CSS colours. Defaults to the theme's primary easing towards the text colour. */
   colors?: string[];
   /** Direction, in degrees. */
   angle?: number;
