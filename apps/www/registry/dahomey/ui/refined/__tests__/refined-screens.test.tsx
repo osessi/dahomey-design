@@ -36,10 +36,6 @@ interface DomMatchers<R = unknown> {
   toHaveValue(value: number | string): R;
   toBeVisible(): R;
 }
-declare module "vitest" {
-  // eslint-disable-next-line @typescript-eslint/no-empty-object-type
-  interface Assertion<T = any> extends DomMatchers<T> {}
-}
 const result = (pass: boolean, what: string) => ({ pass, message: () => (pass ? `expected not ${what}` : `expected ${what}`) });
 expect.extend({
   toHaveAttribute: (el: Element, name: string, value?: string) =>
@@ -58,6 +54,9 @@ expect.extend({
     return result(visible, "visible");
   },
 });
+
+/** expect() with the DOM matchers above, typed. */
+const dom = (el: unknown) => expect(el) as unknown as DomMatchers<void> & { not: DomMatchers<void> };
 
 const AXE = { rules: { region: { enabled: false } } };
 const violations = async (el: Element) => (await axe(el, AXE)).violations.map((v) => `${v.id}: ${v.nodes.map((n) => n.target.join(" ")).join(", ")}`);
@@ -88,19 +87,19 @@ describe("page sections", () => {
     const user = userEvent.setup();
     const { container } = render(<UnitPriceCard unit={{ one: "agent", many: "agents" }} prices={{ monthly: 4900, annual: 49000 }} includes={["Répond jour et nuit"]} max={3} action={{ label: "Essayer", href: "#e" }} />);
     const monthly = screen.getByRole("radio", { name: "Mensuel" });
-    expect(monthly).toHaveAttribute("aria-checked", "true");
+    dom(monthly).toHaveAttribute("aria-checked", "true");
     monthly.focus();
     await user.keyboard("{ArrowRight}");
-    expect(screen.getByRole("radio", { name: /Annuel/ })).toHaveAttribute("aria-checked", "true");
-    expect(screen.getByRole("radio", { name: /Annuel/ })).toHaveFocus();
+    dom(screen.getByRole("radio", { name: /Annuel/ })).toHaveAttribute("aria-checked", "true");
+    dom(screen.getByRole("radio", { name: /Annuel/ })).toHaveFocus();
     expect(container.textContent).toMatch(/98\s€ d.économie par agent/);
     const more = screen.getByRole("button", { name: "Ajouter un" });
     await user.click(more);
     await user.click(more);
-    expect(more).toBeDisabled();
-    expect(screen.getByRole("spinbutton", { name: "Nombre" })).toHaveValue(3);
+    dom(more).toBeDisabled();
+    dom(screen.getByRole("spinbutton", { name: "Nombre" })).toHaveValue(3);
     expect(container.querySelector("output")?.textContent).toMatch(/1\s470\s€/);
-    expect(screen.getByRole("link", { name: "Essayer" })).toHaveAttribute("href", "#e");
+    dom(screen.getByRole("link", { name: "Essayer" })).toHaveAttribute("href", "#e");
     expect(await violations(container)).toEqual([]);
   });
 
@@ -119,11 +118,11 @@ describe("page sections", () => {
       />,
     );
     const nav = screen.getByRole("navigation", { name: "Sommaire" });
-    expect(within(nav).getByRole("link", { name: /Objet/ })).toHaveAttribute("aria-current", "location");
-    expect(screen.getByText(/4 nov\. 2026/)).toBeInTheDocument();
+    dom(within(nav).getByRole("link", { name: /Objet/ })).toHaveAttribute("aria-current", "location");
+    dom(screen.getByText(/4 nov\. 2026/)).toBeInTheDocument();
     await act(async () => fireEvent.click(screen.getByRole("button", { name: /Copier le lien de la section « Compte »/ })));
     expect(write).toHaveBeenCalledWith(expect.stringMatching(/#compte$/));
-    expect(screen.getByRole("status")).toHaveTextContent("Lien copié");
+    dom(screen.getByRole("status")).toHaveTextContent("Lien copié");
     expect(await violations(container)).toEqual([]);
   });
 
@@ -138,14 +137,14 @@ describe("page sections", () => {
       />,
     );
     const tabs = screen.getAllByRole("tab");
-    expect(tabs[0]).toHaveAttribute("aria-selected", "true");
+    dom(tabs[0]).toHaveAttribute("aria-selected", "true");
     tabs[0].focus();
     await user.keyboard("{ArrowDown}");
-    expect(tabs[1]).toHaveAttribute("aria-selected", "true");
-    expect(screen.getByRole("tabpanel")).toHaveAttribute("aria-labelledby", tabs[1].id);
+    dom(tabs[1]).toHaveAttribute("aria-selected", "true");
+    dom(screen.getByRole("tabpanel")).toHaveAttribute("aria-labelledby", tabs[1].id);
     const pause = screen.getByRole("button", { name: "Mettre en pause" });
     await user.click(pause);
-    expect(screen.getByRole("button", { name: "Lire" })).toHaveAttribute("aria-pressed", "true");
+    dom(screen.getByRole("button", { name: "Lire" })).toHaveAttribute("aria-pressed", "true");
     expect(await violations(container)).toEqual([]);
   });
 
@@ -161,13 +160,13 @@ describe("page sections", () => {
         stats={[{ value: "14", label: "circuits" }]}
       />,
     );
-    expect(screen.getByRole("region", { name: "Le lac et la côte" })).toHaveAttribute("aria-roledescription", "carousel");
-    expect(screen.getByRole("img", { name: "Maisons sur pilotis" })).toBeInTheDocument();
+    dom(screen.getByRole("region", { name: "Le lac et la côte" })).toHaveAttribute("aria-roledescription", "carousel");
+    dom(screen.getByRole("img", { name: "Maisons sur pilotis" })).toBeInTheDocument();
     expect(screen.queryByRole("img", { name: "Une plage" })).toBeNull();
     await user.click(screen.getByRole("button", { name: "Photo suivante" }));
-    expect(screen.getByRole("img", { name: "Une plage" })).toBeInTheDocument();
+    dom(screen.getByRole("img", { name: "Une plage" })).toBeInTheDocument();
     expect(container.textContent).toContain("Ouidah");
-    expect(screen.getByRole("button", { name: "Mettre le diaporama en pause" })).toBeInTheDocument();
+    dom(screen.getByRole("button", { name: "Mettre le diaporama en pause" })).toBeInTheDocument();
     expect(await violations(container)).toEqual([]);
   });
 
@@ -181,7 +180,7 @@ describe("page sections", () => {
       />,
     );
     expect(container.querySelector(".sr-only")?.textContent).toMatch(/99,95 %/);
-    expect(screen.getByText("En continu")).toBeInTheDocument();
+    dom(screen.getByText("En continu")).toBeInTheDocument();
     expect(screen.getAllByRole("listitem")).toHaveLength(2);
     expect(await violations(container)).toEqual([]);
   });
@@ -201,22 +200,22 @@ describe("effects", () => {
         </IdBadgeDrop>
       </div>,
     );
-    expect(screen.getByRole("group", { name: "Badge de Awa Mensah" })).toHaveAttribute("tabindex", "0");
+    dom(screen.getByRole("group", { name: "Badge de Awa Mensah" })).toHaveAttribute("tabindex", "0");
     const trigger = screen.getByRole("button", { name: "Voir le badge de Koffi Agbodjan" });
-    expect(trigger).toHaveAttribute("aria-expanded", "false");
+    dom(trigger).toHaveAttribute("aria-expanded", "false");
     await user.click(trigger);
-    expect(trigger).toHaveAttribute("aria-expanded", "true");
-    expect(screen.getByRole("group", { name: "Badge de Koffi Agbodjan" })).toBeInTheDocument();
+    dom(trigger).toHaveAttribute("aria-expanded", "true");
+    dom(screen.getByRole("group", { name: "Badge de Koffi Agbodjan" })).toBeInTheDocument();
     await user.keyboard("{Escape}");
-    expect(trigger).toHaveAttribute("aria-expanded", "false");
-    expect(trigger).toHaveFocus();
+    dom(trigger).toHaveAttribute("aria-expanded", "false");
+    dom(trigger).toHaveFocus();
     expect(await violations(container)).toEqual([]);
   });
 
   it("text outline reveal: the word names the drawing; as a link it is focusable", async () => {
     const { container } = render(<TextOutlineReveal text="Dahomey" href="#a" />);
-    expect(screen.getByRole("img", { name: "Dahomey" })).toBeInTheDocument();
-    expect(screen.getByRole("link")).toHaveAttribute("href", "#a");
+    dom(screen.getByRole("img", { name: "Dahomey" })).toBeInTheDocument();
+    dom(screen.getByRole("link")).toHaveAttribute("href", "#a");
     expect(await violations(container)).toEqual([]);
   });
 
@@ -231,14 +230,14 @@ describe("effects", () => {
         </div>
       </ConnectorBeams>,
     );
-    expect(screen.getByRole("group", { name: "Sources" })).toBeInTheDocument();
-    expect(container.querySelector("svg")).toHaveAttribute("aria-hidden", "true");
+    dom(screen.getByRole("group", { name: "Sources" })).toBeInTheDocument();
+    dom(container.querySelector("svg")).toHaveAttribute("aria-hidden", "true");
     expect(await violations(container)).toEqual([]);
   });
 
   it("bounce loader: a status with its label, balls hidden", async () => {
     const { container } = render(<BounceLoader balls={3} label="Chargement des cours" />);
-    expect(screen.getByRole("status")).toHaveTextContent("Chargement des cours");
+    dom(screen.getByRole("status")).toHaveTextContent("Chargement des cours");
     expect(container.querySelectorAll("[aria-hidden] > span.rounded-full")).toHaveLength(3);
     expect(await violations(container)).toEqual([]);
   });
@@ -257,15 +256,15 @@ describe("app screens", () => {
         ]}
       />,
     );
-    expect(screen.getByRole("heading", { name: "Aujourd'hui" })).toBeInTheDocument();
-    expect(screen.getByRole("heading", { name: "Hier" })).toBeInTheDocument();
+    dom(screen.getByRole("heading", { name: "Aujourd'hui" })).toBeInTheDocument();
+    dom(screen.getByRole("heading", { name: "Hier" })).toBeInTheDocument();
     const row = screen.getByRole("button", { name: /Convention signée/ });
     await user.click(row);
-    expect(row).toHaveAttribute("aria-expanded", "true");
-    expect(screen.getByText("Signature vérifiée.")).toBeVisible();
+    dom(row).toHaveAttribute("aria-expanded", "true");
+    dom(screen.getByText("Signature vérifiée.")).toBeVisible();
     await user.click(screen.getByRole("button", { name: /Paiements/ }));
     expect(screen.queryByText("Virement reçu")).toBeNull();
-    expect(screen.getByText("1 évènement")).toBeInTheDocument();
+    dom(screen.getByText("1 évènement")).toBeInTheDocument();
     expect(await violations(container)).toEqual([]);
   });
 
@@ -282,7 +281,7 @@ describe("app screens", () => {
       />,
     );
     await user.type(screen.getByRole("searchbox", { name: "Rechercher" }), "elodie");
-    expect(screen.getByText("1 sur 2 fiches")).toBeInTheDocument();
+    dom(screen.getByText("1 sur 2 fiches")).toBeInTheDocument();
     expect(container.querySelector("mark")?.textContent).toBe("Élodie");
     await user.click(screen.getByRole("button", { name: "Exporter en CSV" }));
     const [csv, rows] = onExport.mock.calls[0];
@@ -290,7 +289,7 @@ describe("app screens", () => {
     expect(csv.split("\r\n")[1]).toMatch(/^Élodie Hounkpè,Formatrice/);
     await user.click(screen.getByRole("button", { name: "Tout effacer" }));
     await user.click(screen.getByRole("button", { name: /Ouémé/ }));
-    expect(screen.getByText("Koffi Agbodjan")).toBeInTheDocument();
+    dom(screen.getByText("Koffi Agbodjan")).toBeInTheDocument();
     expect(await violations(container)).toEqual([]);
   });
 
@@ -316,8 +315,8 @@ describe("app screens", () => {
     const tabs = screen.getAllByRole("tab");
     tabs[0].focus();
     await user.keyboard("{End}");
-    expect(tabs[2]).toHaveAttribute("aria-selected", "true");
-    expect(screen.getByRole("tabpanel", { name: /Contrôles/ })).toHaveTextContent("Conforme : Les totaux déclarés suivent les lignes");
+    dom(tabs[2]).toHaveAttribute("aria-selected", "true");
+    dom(screen.getByRole("tabpanel", { name: /Contrôles/ })).toHaveTextContent("Conforme : Les totaux déclarés suivent les lignes");
     await user.keyboard("{ArrowLeft}");
     expect(screen.getByLabelText("XML").textContent).toContain("<ram:GrandTotalAmount>1749.90</ram:GrandTotalAmount>");
     expect(await violations(container)).toEqual([]);
@@ -337,7 +336,7 @@ describe("app screens", () => {
       />,
     );
     expect(screen.getAllByRole("row")).toHaveLength(3);
-    expect(screen.getByRole("columnheader", { name: /Date/ })).toHaveAttribute("aria-sort", "descending");
+    dom(screen.getByRole("columnheader", { name: /Date/ })).toHaveAttribute("aria-sort", "descending");
     await user.click(screen.getByRole("button", { name: "Télécharger la facture F-11" }));
     expect(onDownload).toHaveBeenCalledWith(expect.objectContaining({ number: "F-11" }));
     await user.click(screen.getByRole("button", { name: "Toutes" }));
@@ -366,9 +365,9 @@ describe("app screens", () => {
     expect(screen.getAllByRole("listitem")).toHaveLength(3);
     expect(container.textContent).toContain("dans 10 jours");
     await user.click(screen.getByRole("button", { name: "Réessayer maintenant" }));
-    expect(screen.getByRole("button", { name: "Nouvelle tentative…" })).toHaveAttribute("aria-busy", "true");
+    dom(screen.getByRole("button", { name: "Nouvelle tentative…" })).toHaveAttribute("aria-busy", "true");
     await act(async () => resolve(false));
-    expect(screen.getByRole("status")).toHaveTextContent(/refuse encore/);
+    dom(screen.getByRole("status")).toHaveTextContent(/refuse encore/);
     expect(await violations(container)).toEqual([]);
   });
 
@@ -384,13 +383,13 @@ describe("app screens", () => {
     );
     await user.click(screen.getByRole("button", { name: /Ouvrir l'aperçu de maison\.webp/ }));
     const dialog = container.querySelector("dialog")!;
-    expect(dialog).toHaveAttribute("open");
-    expect(within(dialog).getByRole("heading", { name: "maison.webp" })).toBeInTheDocument();
+    dom(dialog).toHaveAttribute("open");
+    dom(within(dialog).getByRole("heading", { name: "maison.webp" })).toBeInTheDocument();
     fireEvent.keyDown(dialog, { key: "ArrowRight" });
-    expect(within(dialog).getByRole("heading", { name: "notes.md" })).toBeInTheDocument();
-    expect(within(dialog).getByText("Bonjour")).toBeInTheDocument();
+    dom(within(dialog).getByRole("heading", { name: "notes.md" })).toBeInTheDocument();
+    dom(within(dialog).getByText("Bonjour")).toBeInTheDocument();
     await user.click(within(dialog).getByRole("button", { name: "Fermer l'aperçu" }));
-    expect(dialog).not.toHaveAttribute("open");
+    dom(dialog).not.toHaveAttribute("open");
     expect(await violations(container)).toEqual([]);
   });
 
@@ -400,15 +399,15 @@ describe("app screens", () => {
     const { container } = render(<SupportLauncher position="absolute" unread={2} messages={[{ id: "1", from: "team", text: "Bonjour", at: "2026-12-18T09:00:00" }]} onSend={onSend} articles={[{ id: "a", title: "Changer de carte", href: "#c" }]} />);
     const button = screen.getByRole("button", { name: "Ouvrir l'aide, 2 messages non lus" });
     await user.click(button);
-    expect(screen.getByRole("dialog")).toBeInTheDocument();
-    await act(async () => new Promise((r) => requestAnimationFrame(r)));
+    dom(screen.getByRole("dialog")).toBeInTheDocument();
+    await act(async () => new Promise<void>((r) => requestAnimationFrame(() => r())));
     await user.type(screen.getByRole("textbox", { name: "Écris ton message…" }), "Une question{Enter}");
     expect(onSend).toHaveBeenCalledWith("Une question");
     await user.click(screen.getByRole("tab", { name: "Aide" }));
-    expect(screen.getByRole("link", { name: /Changer de carte/ })).toBeInTheDocument();
+    dom(screen.getByRole("link", { name: /Changer de carte/ })).toBeInTheDocument();
     expect(await violations(container)).toEqual([]);
     await user.keyboard("{Escape}");
-    expect(screen.getByRole("button", { name: "Ouvrir l'aide" })).toHaveFocus();
+    dom(screen.getByRole("button", { name: "Ouvrir l'aide" })).toHaveFocus();
   });
 
   it("review board: keys keep and discard, undo, piles and summary", async () => {
@@ -426,13 +425,13 @@ describe("app screens", () => {
     const board = screen.getByRole("group", { name: "Propositions à trier" });
     board.focus();
     await user.keyboard("r");
-    expect(screen.getByRole("status")).toHaveTextContent("« Fractions » retenue");
+    dom(screen.getByRole("status")).toHaveTextContent("« Fractions » retenue");
     await user.keyboard("z");
-    expect(screen.getByRole("status")).toHaveTextContent("Dernier choix annulé");
+    dom(screen.getByRole("status")).toHaveTextContent("Dernier choix annulé");
     await user.keyboard("{ArrowRight}");
     await user.keyboard("e");
-    expect(within(screen.getByRole("region", { name: "Retenues" })).getByText("Fractions")).toBeInTheDocument();
-    expect(within(screen.getByRole("region", { name: "Écartées" })).getByText("Dialogue")).toBeInTheDocument();
+    dom(within(screen.getByRole("region", { name: "Retenues" })).getByText("Fractions")).toBeInTheDocument();
+    dom(within(screen.getByRole("region", { name: "Écartées" })).getByText("Dialogue")).toBeInTheDocument();
     expect(onDone).toHaveBeenCalledWith([
       { id: "a", decision: "keep" },
       { id: "b", decision: "discard" },
@@ -453,14 +452,14 @@ describe("app screens", () => {
       />,
     );
     const claire = screen.getByRole("radio", { name: /Claire/ });
-    expect(claire).toHaveAttribute("aria-checked", "true");
+    dom(claire).toHaveAttribute("aria-checked", "true");
     claire.focus();
     await user.keyboard("{ArrowDown}");
-    expect(screen.getByRole("radio", { name: /Hugo/ })).toHaveAttribute("aria-checked", "true");
+    dom(screen.getByRole("radio", { name: /Hugo/ })).toHaveAttribute("aria-checked", "true");
     await user.click(screen.getByRole("button", { name: "Écouter Claire" }));
-    expect(screen.getByRole("button", { name: "Arrêter Claire" })).toHaveAttribute("aria-pressed", "true");
+    dom(screen.getByRole("button", { name: "Arrêter Claire" })).toHaveAttribute("aria-pressed", "true");
     await user.click(screen.getByRole("button", { name: "Écouter Hugo" }));
-    expect(screen.getByRole("button", { name: "Écouter Claire" })).toHaveAttribute("aria-pressed", "false");
+    dom(screen.getByRole("button", { name: "Écouter Claire" })).toHaveAttribute("aria-pressed", "false");
     expect(play).toHaveBeenCalledTimes(2);
     expect(await violations(container)).toEqual([]);
   });
@@ -479,10 +478,10 @@ describe("app screens", () => {
       />,
     );
     await user.click(screen.getByRole("button", { name: "Pilotis, Structure" }));
-    expect(screen.getByText("À surveiller.")).toBeInTheDocument();
+    dom(screen.getByText("À surveiller.")).toBeInTheDocument();
     await user.click(screen.getByRole("button", { name: /^Toiture/ }));
     expect(screen.queryByRole("button", { name: "Toit de chaume, Toiture" })).toBeNull();
-    expect(screen.getByText("1 zone")).toBeInTheDocument();
+    dom(screen.getByText("1 zone")).toBeInTheDocument();
     expect(await violations(container)).toEqual([]);
   });
 
@@ -500,14 +499,14 @@ describe("app screens", () => {
       />,
     );
     const items = screen.getAllByRole("listitem");
-    expect(items[0]).toHaveTextContent("Kbis");
-    expect(items[0]).toHaveTextContent("Expiré");
-    expect(items[1]).toHaveTextContent("13 jours");
+    dom(items[0]).toHaveTextContent("Kbis");
+    dom(items[0]).toHaveTextContent("Expiré");
+    dom(items[1]).toHaveTextContent("13 jours");
     await user.click(screen.getByRole("button", { name: "Voir les versions de Assurance" }));
-    expect(screen.getByText("v3")).toBeVisible();
+    dom(screen.getByText("v3")).toBeVisible();
     await user.click(screen.getByRole("button", { name: /Sans échéance/ }));
     expect(screen.queryByText("Kbis")).toBeNull();
-    expect(screen.getByRole("button", { name: "Déposer une nouvelle version de Règlement" })).toBeInTheDocument();
+    dom(screen.getByRole("button", { name: "Déposer une nouvelle version de Règlement" })).toBeInTheDocument();
     expect(await violations(container)).toEqual([]);
   });
 });
