@@ -95,7 +95,7 @@ export function GradientGallery({ presets = GRADIENT_PRESETS, onPick, selected, 
   };
 
   return (
-    <div className={cn("grid gap-4", className)}>
+    <div className={cn("grid min-w-0 grid-cols-[minmax(0,1fr)] gap-4", className)}>
       {filters && (
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div role="radiogroup" aria-label={t.group} className="flex flex-wrap gap-1 rounded-full bg-surface-2 p-1">
@@ -120,7 +120,7 @@ export function GradientGallery({ presets = GRADIENT_PRESETS, onPick, selected, 
           <p className="font-mono text-[11px] text-muted-foreground">{t.count(shown.length)}</p>
         </div>
       )}
-      <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
+      <ul className="grid grid-cols-[repeat(2,minmax(0,1fr))] gap-3 sm:grid-cols-[repeat(3,minmax(0,1fr))] lg:grid-cols-[repeat(4,minmax(0,1fr))]">
         {shown.map((p) => {
           const title = p.name[locale];
           const css = gradientCss(p.gradient);
@@ -128,7 +128,7 @@ export function GradientGallery({ presets = GRADIENT_PRESETS, onPick, selected, 
             <span aria-hidden className="block aspect-[4/3] w-full rounded-[10px] shadow-[inset_0_0_0_1px_rgb(0_0_0/0.06)] transition-transform duration-500 ease-out group-hover:scale-[1.015] motion-reduce:transition-none" style={{ background: css }} />
           );
           return (
-            <li key={p.slug} className={cn("group grid gap-2 rounded-xl bg-surface-1 p-2 transition-colors", selected === p.slug && "ring-2 ring-ring")}>
+            <li key={p.slug} className={cn("group grid min-w-0 grid-cols-[minmax(0,1fr)] gap-2 rounded-xl bg-surface-1 p-2 transition-colors", selected === p.slug && "ring-2 ring-ring")}>
               {onPick ? (
                 <button type="button" onClick={() => onPick(p)} aria-label={t.pick(title)} aria-pressed={selected === p.slug} className="overflow-hidden rounded-[10px] outline-none focus-visible:ring-2 focus-visible:ring-ring">
                   {swatch}
@@ -136,8 +136,8 @@ export function GradientGallery({ presets = GRADIENT_PRESETS, onPick, selected, 
               ) : (
                 swatch
               )}
-              <div className="flex items-start justify-between gap-2 px-1">
-                <div className="min-w-0">
+              <div className="flex flex-wrap items-start justify-between gap-x-2 gap-y-1.5 px-1">
+                <div className="min-w-0 flex-1 basis-[7.5rem]">
                   <p className="truncate text-[13px] font-medium">{title}</p>
                   <p className="font-mono text-[10.5px] text-muted-foreground">
                     {t.kinds[p.gradient.kind]} · {p.tone === "light" ? t.light : t.dark}

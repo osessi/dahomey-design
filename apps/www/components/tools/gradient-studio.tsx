@@ -394,7 +394,7 @@ export function GradientStudio() {
 
         <div className="grid grid-cols-[minmax(0,1fr)] items-start gap-5 lg:grid-cols-[minmax(0,1fr)_minmax(300px,360px)]">
           {/* ------------------------------------------------ stage, stops, export */}
-          <section aria-label={t.previewLabel} className="grid min-w-0 gap-3">
+          <section aria-label={t.previewLabel} className="grid min-w-0 grid-cols-[minmax(0,1fr)] gap-3">
             <div ref={stageRef} className="relative aspect-[4/3] overflow-hidden rounded-2xl bg-surface-1 sm:aspect-[16/10]" data-testid="gradient-stage">
               {preview === "frame" ? (
                 isMesh ? (
@@ -534,7 +534,7 @@ export function GradientStudio() {
                   <CopyButton text={code} label={`${t.copy} ${t.tabs[tab]}`} caption={t.copy} />
                 </div>
               </div>
-              <div className="grid gap-1.5">
+              <div className="grid min-w-0 grid-cols-[minmax(0,1fr)] gap-1.5">
                 <p className="text-xs text-muted-foreground">{t.installLead(item)}</p>
                 <CommandRow command={installCommand("pnpm", item)} label={t.install} />
               </div>
@@ -545,7 +545,7 @@ export function GradientStudio() {
           </section>
 
           {/* ------------------------------------------------ controls */}
-          <div className="grid min-w-0 gap-3 lg:sticky lg:top-4">
+          <div className="grid min-w-0 grid-cols-[minmax(0,1fr)] gap-3 lg:sticky lg:top-4">
             <Panel title={t.kindLabel}>
               <Segmented
                 label={t.kindLabel}
@@ -647,7 +647,7 @@ export function GradientStudio() {
                 })}
               </ul>
               <ScaleSelect onPick={(slug, label) => applyColors(scaleColors(slug), label)} t={t} />
-              <div className="grid gap-1.5">
+              <div className="grid min-w-0 grid-cols-[minmax(0,1fr)] gap-1.5">
                 <Button variant="soft" size="sm" className="w-fit text-xs" onClick={() => imageInput.current?.click()}>
                   <ImageUp aria-hidden /> {t.image}
                 </Button>
@@ -683,7 +683,7 @@ export function GradientStudio() {
         </div>
 
         {/* ------------------------------------------------ library */}
-        <section aria-labelledby="bibliotheque" className="mt-16 grid gap-4">
+        <section aria-labelledby="bibliotheque" className="mt-16 grid grid-cols-[minmax(0,1fr)] gap-4">
           <div className="max-w-[720px]">
             <h2 id="bibliotheque" className="text-[24px] font-semibold tracking-[-0.025em]">
               {t.library}
@@ -694,16 +694,16 @@ export function GradientStudio() {
         </section>
 
         {/* ------------------------------------------------ components */}
-        <section aria-labelledby="composants" className="mt-16 grid gap-4">
+        <section aria-labelledby="composants" className="mt-16 grid grid-cols-[minmax(0,1fr)] gap-4">
           <div className="max-w-[720px]">
             <h2 id="composants" className="text-[24px] font-semibold tracking-[-0.025em]">
               {t.components}
             </h2>
             <p className="mt-1 text-muted-foreground">{t.componentsLead}</p>
           </div>
-          <div className="grid gap-10">
+          <div className="grid grid-cols-[minmax(0,1fr)] gap-10">
             {DEGRADE_ITEMS.map((item) => (
-              <article key={item.slug} id={item.slug} aria-labelledby={`${item.slug}-titre`} className="grid scroll-mt-20 gap-3" data-testid="degrade-item">
+              <article key={item.slug} id={item.slug} aria-labelledby={`${item.slug}-titre`} className="grid min-w-0 scroll-mt-20 grid-cols-[minmax(0,1fr)] gap-3" data-testid="degrade-item">
                 <div className="flex flex-wrap items-end justify-between gap-3">
                   <div className="max-w-[680px]">
                     <h3 id={`${item.slug}-titre`} className="text-lg font-semibold tracking-[-0.02em]">
@@ -713,7 +713,7 @@ export function GradientStudio() {
                   </div>
                   <CommandRow command={installCommand("pnpm", item.slug)} label={`${t.install} ${item.slug}`} className="w-full sm:w-[360px]" />
                 </div>
-                <div className="rounded-2xl bg-[var(--panel,var(--surface-1))] p-3 sm:p-4">
+                <div className="min-w-0 rounded-2xl bg-[var(--panel,var(--surface-1))] p-3 sm:p-4">
                   <LazyMount>
                     <DegradeDemo slug={item.slug} />
                   </LazyMount>
@@ -731,7 +731,7 @@ export function GradientStudio() {
 
 function Panel({ title, aside, children }: { title: string; aside?: string; children: ReactNode }) {
   return (
-    <section className="grid gap-3 rounded-xl bg-surface-1 p-3.5" aria-label={title}>
+    <section className="grid min-w-0 grid-cols-[minmax(0,1fr)] gap-3 rounded-xl bg-surface-1 p-3.5" aria-label={title}>
       <h2 className="flex items-center justify-between text-[13px] font-semibold">
         {title}
         {aside && <span className="font-mono text-[11px] font-normal text-muted-foreground">{aside}</span>}
@@ -940,7 +940,7 @@ function StopTrack({
     track.current.querySelector<HTMLButtonElement>(`[data-stop="${selected}"]`)?.focus();
   }, [selected]);
   return (
-    <div className="grid gap-1.5">
+    <div className="grid min-w-0 grid-cols-[minmax(0,1fr)] gap-1.5">
       <div
         ref={track}
         className="relative h-11 cursor-copy rounded-lg shadow-[inset_0_0_0_1px_rgb(0_0_0/0.1)]"
