@@ -1,6 +1,6 @@
 # Dahomey Design
 
-**React and Next.js components, sections, blocks and app screens to build sites and apps that look like a $10,000 studio build, not generated.** Give your AI coding agent one prompt and it searches the whole `@dahomey` library, picks the right piece for each part of your project and installs it with the shadcn CLI: landing pages, dashboards, editors, forms, charts, animations.
+**All you need to build sites and apps that look like a $10,000 studio build, not generated.** 10,000+ React and Next.js components, sections and app screens, plus illustrations, icons, animations, charts, maps and sounds. Give your AI coding agent one prompt and it searches the whole library, picks the right piece for each part of your project and installs it with the shadcn CLI.
 
 Contemporary in their base, Dahomey in their details: the signs of Fa draw the loaders and avatars, Ifa is an animated orb with eyes for AI assistants, and a silver hairline marks what stands out.
 
