@@ -133,7 +133,7 @@ export function FloatingContact({
       onBlur={(e) => {
         if (open && !e.currentTarget.contains(e.relatedTarget as Node | null) && e.relatedTarget) close(false);
       }}
-      className={cn(position, "bottom-4 z-40 flex flex-col gap-3 sm:bottom-6", side === "right" ? "right-4 items-end sm:right-6" : "left-4 items-start sm:left-6", className)}
+      className={cn(position, "bottom-4 z-40 flex max-w-[calc(100%-2rem)] flex-col gap-3 sm:bottom-6", side === "right" ? "right-4 items-end sm:right-6" : "left-4 items-start sm:left-6", className)}
     >
       <div
         ref={panel}
@@ -142,7 +142,7 @@ export function FloatingContact({
         aria-label={label ?? t.open}
         hidden={!open}
         className={cn(
-          "relative w-[320px] max-w-[calc(100vw-2rem)] bg-[var(--surface-1,var(--card))] text-foreground shadow-[0_24px_48px_-24px_rgb(0_0_0/0.5),inset_0_0_0_1px_color-mix(in_srgb,var(--foreground)_10%,transparent)]",
+          "relative w-[320px] max-w-full bg-[var(--surface-1,var(--card))] text-foreground shadow-[0_24px_48px_-24px_rgb(0_0_0/0.5),inset_0_0_0_1px_color-mix(in_srgb,var(--foreground)_10%,transparent)]",
           !reduced && "motion-safe:animate-[fc-in_180ms_cubic-bezier(0.2,0.8,0.2,1)]",
           side === "right" ? "origin-bottom-right" : "origin-bottom-left",
         )}

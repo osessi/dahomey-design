@@ -578,7 +578,7 @@ function IslandDemo() {
         onRetry={() => pick("thinking")}
         answer={
           <>
-            Les trois factures de novembre font <strong className="font-semibold text-[#f5f6f0]">412 500 F</strong>, soit 7 500 F de plus que le devis : la livraison du 18 n&apos;était pas prévue.
+            Les trois factures de novembre font <strong className="font-semibold text-[#f5f6f0]">412 500 F</strong>, soit 7 500 F de plus que le devis : la livraison du 18 n&apos;était pas prévue.
           </>
         }
         actions={[
