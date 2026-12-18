@@ -54,7 +54,7 @@ export type LightRailsSettings = {
 export const LIGHT_RAILS_DEFAULTS: LightRailsSettings = {
   shape: "fan",
   motion: "trails",
-  colors: ["#2c3cff", "#7d8bff", "#ffd2e4", "#7d8bff", "#2c3cff"],
+  colors: ["#2a36a8", "#6d7de6", "#f2d6e2", "#6d7de6", "#2a36a8"],
   background: "#05061a",
   rails: 56,
   thickness: 1.1,
@@ -240,6 +240,19 @@ const float TAU = 6.28318530718;
 float hash(float n) { return fract(sin(n * 91.3458 + uSeed * 47.853) * 43758.5453); }
 float hash2(vec2 p) { return fract(sin(dot(p, vec2(12.9898, 78.233))) * 43758.5453); }
 
+/* OKLab to linear sRGB: the stops are interpolated in OKLab, where a blend keeps its lightness
+   and never passes through grey or a muddy middle. */
+vec3 oklabToLinear(vec3 c) {
+  float l = c.x + 0.3963377774 * c.y + 0.2158037573 * c.z;
+  float m = c.x - 0.1055613458 * c.y - 0.0638541728 * c.z;
+  float s = c.x - 0.0894841775 * c.y - 1.2914855480 * c.z;
+  l = l * l * l; m = m * m * m; s = s * s * s;
+  return max(vec3(
+    4.0767416621 * l - 3.3077115913 * m + 0.2309699292 * s,
+    -1.2684380046 * l + 2.6097574011 * m - 0.3413193965 * s,
+    -0.0041960863 * l - 0.7034186147 * m + 1.7076147010 * s), 0.0);
+}
+
 vec3 ramp(float x) {
   float n = uStopCount - 1.0;
   float f = clamp(x, 0.0, 1.0) * n;
@@ -249,16 +262,17 @@ vec3 ramp(float x) {
     if (fi > n) break;
     c = mix(c, uStops[i], smoothstep(fi - 1.0, fi, f));
   }
-  return c;
+  return oklabToLinear(c);
 }
 
-/* One layer of the figure at q: rail coordinate g (and gAlt, the same field with its angular seam
-   moved elsewhere), position v along the rails, colour coordinate c, presence env. */
-void field(vec2 q, float layer, float t, out float g, out float gAlt, out float v, out float c, out float env) {
+/* One layer of the figure at q: rail coordinate g, its change per device pixel wa when it must be
+   computed by hand (an angle jumps at its seam, where screen derivatives would lie; 0 otherwise),
+   position v along the rails, colour coordinate c, presence env. */
+void field(vec2 q, float layer, float t, out float g, out float wa, out float v, out float c, out float env) {
   float N = uCount;
   float flow = uMotion > 0.5 && uMotion < 1.5 ? 1.0 : 0.0;
   float drift = t * 0.35 * flow;
-  gAlt = 0.0;
+  wa = 0.0;
   if (uShape < 0.5) {
     // fan: rails fall from a point above the frame and open like a bell
     float y = 0.62 - q.y;
@@ -272,12 +286,12 @@ void field(vec2 q, float layer, float t, out float g, out float gAlt, out float 
   } else if (uShape < 1.5) {
     // spiral: logarithmic arms around the centre
     float r = length(q);
-    float tw = mix(0.35, 2.4, uSpread);
+    float tw = mix(0.06, 0.9, uSpread);
     float lr = tw * log(r + 1e-4) - drift * 0.12;
     float a1 = atan(q.y, q.x) / TAU;
-    float a2 = atan(-q.y, -q.x) / TAU + 0.5;
     g = (a1 + lr) * N;
-    gAlt = (a2 + lr) * N;
+    vec2 grad = (vec2(-q.y, q.x) / TAU + tw * q) / max(r * r, 1e-6);
+    wa = N * (abs(grad.x) + abs(grad.y)) / min(uRes.x, uRes.y);
     v = r * 1.6;
     c = clamp(r / 0.78, 0.0, 1.0);
     env = smoothstep(0.015, 0.13, r) * smoothstep(0.98, 0.42, r);
@@ -290,7 +304,7 @@ void field(vec2 q, float layer, float t, out float g, out float gAlt, out float 
     float r0 = 0.07, r1 = 0.86;
     float k = (r - r0) / (r1 - r0);
     g = k * N;
-    v = a / TAU * 3.0;
+    v = a / TAU * (10.0 / 3.0); // one orbit: whole periods of every motion term (0.9, 0.3 per unit)
     c = clamp(k, 0.0, 1.0);
     env = smoothstep(-0.02, 0.06, k) * smoothstep(1.02, 0.78, k) * mix(0.5, 1.0, smoothstep(-0.12, 0.12, -p.y));
   } else if (uShape < 3.5) {
@@ -336,7 +350,6 @@ void field(vec2 q, float layer, float t, out float g, out float gAlt, out float 
     c = x * 0.5 + 0.5;
     env = smoothstep(1.03, 0.8, abs(x));
   }
-  if (gAlt == 0.0) gAlt = g;
 }
 
 void main() {
@@ -354,13 +367,15 @@ void main() {
   for (int L = 0; L < 2; L++) {
     float layer = float(L);
     if (L == 1 && (uShape < 4.5 || uShape > 5.5)) break;
-    float g, gAlt, v, c, env;
-    field(q, layer, t, g, gAlt, v, c, env);
+    float g, wa, v, c, env;
+    field(q, layer, t, g, wa, v, c, env);
     // derivatives first, while every pixel of the quad still runs the same code
-    float w = max(min(fwidth(g), fwidth(gAlt)), 1e-5);
+    float N = uCount;
+    float fw = fwidth(g);
+    float w = max(wa > 0.0 ? wa : fw, 1e-5);
     if (env <= 0.0005) continue;
 
-    float id = floor(g) + layer * 997.0;
+    float id = mod(floor(g), N) + layer * 997.0;
     float h1 = hash(id), h2 = hash(id + 17.31), h3 = hash(id + 41.97), h4 = hash(id + 73.13);
     float dpx = abs(fract(g) - 0.5) / w;
 
@@ -375,6 +390,7 @@ void main() {
 
     float b = mix(0.28, 1.0, h1 * h1);
     if (h1 > 0.94) b = 1.55;
+    if (uInk > 0.5) b = mix(0.6, 1.0, b);
 
     float m = 1.0;
     if (uMotion < 0.5) {
@@ -383,9 +399,9 @@ void main() {
       float has = step(0.32, h4);
       m = 0.2 + has * 1.6 * tail;
     } else if (uMotion < 1.5) {
-      m = 0.72 + 0.28 * sin(v * 5.5 - t * (1.2 + h2) + h4 * TAU);
+      m = 0.72 + 0.28 * sin(TAU * 0.9 * v - t * (1.2 + h2) + h4 * TAU);
     } else if (uMotion < 2.5) {
-      float wave = 0.5 + 0.5 * sin(t * 2.0 - c * 6.5 - v * 1.2 + h4 * 1.2);
+      float wave = 0.5 + 0.5 * sin(t * 2.0 - c * 6.5 - TAU * 0.3 * v + h4 * 1.2);
       m = 0.3 + 0.95 * wave * wave;
     }
 
@@ -404,6 +420,13 @@ void main() {
     lightC += mix(sc, vec3(1.0), 0.5) * star;
     lightI += star;
   }
+  // the low sun the rays come from
+  if (uShape > 3.5 && uShape < 4.5) {
+    float r = length(q - vec2(0.0, -0.66));
+    float sun = exp(-r * 7.0) * 0.9 + exp(-r * 2.2) * 0.12;
+    lightC += mix(ramp(0.5), vec3(1.0), 0.35) * sun;
+    lightI += sun;
+  }
   // the horizon line itself
   if (uShape > 2.5 && uShape < 3.5) {
     float hl = exp(-abs(q.y - 0.06) * 140.0) * 0.6 + exp(-abs(q.y - 0.06) * 18.0) * 0.12;
@@ -418,14 +441,17 @@ void main() {
   vec3 col;
   if (uInk > 0.5) {
     vec3 ink = L / max(I, 1e-4);
-    col = mix(uBg, ink, 1.0 - exp(-I * 1.15));
+    col = mix(uBg, ink, 1.0 - exp(-I * 3.2));
   } else {
     col = 1.0 - (1.0 - uBg) * exp(-L * 1.2);
   }
 
-  col = pow(max(col, 0.0), vec3(1.0 / 2.2));
+  col = max(col, 0.0);
+  col = mix(col * 12.92, 1.055 * pow(col, vec3(1.0 / 2.4)) - 0.055, step(0.0031308, col));
+  // film grain, then a triangular dither of one 8-bit step so slow gradients never band
   float n = hash2(frag + fract(t * 7.13) * 113.0) - 0.5;
-  col += n * (uGrain * 0.11 + 1.0 / 255.0);
+  float d = hash2(frag * 1.37 + 17.0) + hash2(frag * 0.71 + 59.0) - 1.0;
+  col += n * uGrain * 0.11 + d / 255.0;
   FRAG_OUT = vec4(clamp(col, 0.0, 1.0), 1.0);
 }
 `;
@@ -469,7 +495,16 @@ function compile(gl: GL, type: number, source: string): WebGLShader | null {
   return shader;
 }
 
-const toLinear = (x: number) => Math.pow(x, 2.2);
+const toLinear = (x: number) => (x <= 0.04045 ? x / 12.92 : ((x + 0.055) / 1.055) ** 2.4);
+
+/** sRGB (0..1) to OKLab (Björn Ottosson's matrices). */
+export function srgbToOklab([r, g, b]: [number, number, number]): [number, number, number] {
+  const [lr, lg, lb] = [toLinear(r), toLinear(g), toLinear(b)];
+  const l = Math.cbrt(0.4122214708 * lr + 0.5363325363 * lg + 0.0514459929 * lb);
+  const m = Math.cbrt(0.2119034982 * lr + 0.6806995451 * lg + 0.1073969566 * lb);
+  const s = Math.cbrt(0.0883024619 * lr + 0.2817188376 * lg + 0.6299787005 * lb);
+  return [0.2104542553 * l + 0.793617785 * m - 0.0040720468 * s, 1.9779984951 * l - 2.428592205 * m + 0.4505937099 * s, 0.0259040371 * l + 0.7827717662 * m - 0.808675766 * s];
+}
 
 /** A renderer on `canvas`, or null when WebGL is unavailable (the caller shows the CSS fallback). */
 export function createLightRailsRenderer(canvas: HTMLCanvasElement, options: { preserveDrawingBuffer?: boolean } = {}): LightRailsRenderer | null {
@@ -523,8 +558,8 @@ export function createLightRailsRenderer(canvas: HTMLCanvasElement, options: { p
       const colors = s.colors.slice(0, 6);
       stops.fill(0);
       colors.forEach((hex, i) => {
-        const rgb = parseHex(hex) ?? [1, 1, 1];
-        for (let k = 0; k < 3; k++) stops[i * 3 + k] = toLinear(rgb[k]);
+        const lab = srgbToOklab(parseHex(hex) ?? [1, 1, 1]);
+        for (let k = 0; k < 3; k++) stops[i * 3 + k] = lab[k];
       });
       ctx.uniform2f(u.uRes, canvas.width, canvas.height);
       ctx.uniform1f(u.uTime, time);

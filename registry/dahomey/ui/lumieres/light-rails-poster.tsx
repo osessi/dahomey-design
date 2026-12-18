@@ -29,7 +29,7 @@ export function LightRailsPoster({ kicker, title, date, dateTime = "2027-05-14",
   return (
     <article className={cn("relative isolate flex aspect-[4/5] w-full flex-col overflow-hidden bg-[#0c0507] text-[#fbf4ea] [container-type:inline-size]", className)}>
       <LightRails {...(light?.preset ? light : { preset: "soleil-levant", y: 0.55, spread: 0.7, ...light })} className="absolute inset-0" />
-      <div aria-hidden="true" className="absolute inset-0" style={{ background: "linear-gradient(180deg, transparent 0%, transparent 34%, rgb(12 5 7 / 0.78) 56%, rgb(12 5 7 / 0.96) 72%)" }} />
+      <div aria-hidden="true" className="absolute inset-0" style={{ background: "linear-gradient(180deg, rgb(12 5 7 / 0.82) 0%, rgb(12 5 7 / 0.35) 13%, transparent 24%, transparent 36%, rgb(12 5 7 / 0.78) 56%, rgb(12 5 7 / 0.96) 72%)" }} />
       <header className="relative flex items-start justify-between gap-4 p-[6cqw] font-mono text-[max(11px,2.6cqw)] tracking-[0.12em] uppercase">
         <span>{kicker ?? copy.kicker}</span>
         <span aria-hidden="true">N° 04</span>
