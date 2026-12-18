@@ -1,6 +1,7 @@
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import registry from "../../registry-lumieres.json";
+import degrades from "../../registry-lumieres-degrades.json";
 import { LUMIERE_COUNT, LUMIERE_ITEMS, LUMIERE_SECTIONS, lumiereCopy } from "./items";
 import taxonomy from "../usage/taxonomy.json";
 
@@ -8,8 +9,8 @@ const HOME = "https://design.dahomey.dev/r/";
 
 describe("Light items", () => {
   it("lists exactly the items of registry-lumieres.json", () => {
-    expect(LUMIERE_ITEMS.map((i) => i.slug).sort()).toEqual(registry.items.map((i) => i.name).sort());
-    expect(LUMIERE_COUNT).toBe(registry.items.length);
+    expect(LUMIERE_ITEMS.map((i) => i.slug).sort()).toEqual([...registry.items, ...degrades.items].map((i) => i.name).sort());
+    expect(LUMIERE_COUNT).toBe(registry.items.length + degrades.items.length);
   });
 
   it("ships files that exist, into components/dahomey/lumieres", () => {
@@ -52,7 +53,7 @@ describe("Light items", () => {
 
   it("names no registry item that another registry file already names", () => {
     const names = registry.items.map((i) => i.name);
-    for (const file of readdirSync(".").filter((f) => /^registry(-.+)?\.json$/.test(f) && f !== "registry-lumieres.json")) {
+    for (const file of readdirSync(".").filter((f) => /^registry(-.+)?\.json$/.test(f) && f !== "registry-lumieres.json" && f !== "registry-lumieres-degrades.json")) {
       const other = JSON.parse(readFileSync(file, "utf8")) as { items: { name: string }[] };
       for (const i of other.items) expect(names).not.toContain(i.name);
     }

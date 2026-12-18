@@ -7,8 +7,8 @@ import { LUMIERE_ITEMS, LUMIERE_SECTIONS, lumiereCopy, lumiereHref } from "@/lib
 export async function generateMetadata({ params }: PageProps<"/[locale]/lumieres">): Promise<Metadata> {
   const { locale } = await params;
   return locale === "fr"
-    ? { title: "Lumières", description: "Rails de lumière en WebGL (éventail, spirale, cosmos, horizon, rayons, faisceaux, ondes), gabarits prêts à installer et studio de réglage avec export PNG, JSON et vidéo." }
-    : { title: "Light", description: "WebGL light rails (fan, spiral, cosmos, horizon, rays, beams, waves), ready-to-install templates and a tuning studio with PNG, JSON and video export." };
+    ? { title: "Lumières", description: "Rails de lumière en WebGL (éventail, spirale, cosmos, horizon, rayons, faisceaux, ondes), gabarits prêts à installer et studio de réglage avec export PNG, JSON et vidéo ; dégradés maillés, 57 préréglages et générateur de dégradés." }
+    : { title: "Light", description: "WebGL light rails (fan, spiral, cosmos, horizon, rays, beams, waves), ready-to-install templates and a tuning studio with PNG, JSON and video export; mesh gradients, 57 presets and a gradient generator." };
 }
 
 /** The section demos, in the order the page shows them. */
@@ -18,6 +18,13 @@ const SHOWCASE: Record<string, { slugs: string[]; hint: { fr: string; en: string
     hint: {
       fr: "Change de préréglage : la figure, les couleurs et le mouvement suivent. Tout s'arrête hors de l'écran ; sous mouvement réduit, une image fixe.",
       en: "Switch presets: the figure, colours and motion follow. Everything stops off screen; with reduced motion, a still frame.",
+    },
+  },
+  degrades: {
+    slugs: ["mesh-gradient", "gradient-hero"],
+    hint: {
+      fr: "Des masses de couleur larges et lentes, mêlées en OKLab, avec un grain fin. Le générateur règle tout et copie le CSS, la classe Tailwind ou le JSX.",
+      en: "Wide, slow masses of colour blended in OKLab with fine grain. The generator tunes everything and copies the CSS, the Tailwind class or the JSX.",
     },
   },
 };
@@ -32,10 +39,14 @@ export default async function LumieresPage({ params }: PageProps<"/[locale]/lumi
         <h1 className="mt-2 text-[32px] leading-tight font-semibold tracking-[-0.03em]">{fr ? "Lumières" : "Light"}</h1>
         <p className="mt-2 text-muted-foreground">
           {fr
-            ? `${LUMIERE_ITEMS.length} pièces de lumière : des rails tracés par un shader WebGL, des gabarits prêts à installer avec un vrai texte lisible par-dessus, et un studio pour tout régler puis exporter l'image, les réglages, le code ou une vidéo.`
-            : `${LUMIERE_ITEMS.length} light pieces: rails drawn by a WebGL shader, ready-to-install templates with real readable copy on top, and a studio to tune everything, then export the image, the settings, the code or a video.`}{" "}
+            ? `${LUMIERE_ITEMS.length} pièces de lumière : des rails tracés par un shader WebGL, des dégradés maillés et une bibliothèque de dégradés calmes, des gabarits prêts à installer avec un vrai texte lisible par-dessus, et deux studios pour tout régler puis exporter.`
+            : `${LUMIERE_ITEMS.length} light pieces: rails drawn by a WebGL shader, mesh gradients and a library of calm gradients, ready-to-install templates with real readable copy on top, and two studios to tune everything, then export.`}{" "}
           <Link href="/outils/lumiere" className="font-medium text-foreground underline underline-offset-4">
-            {fr ? "Ouvrir le studio" : "Open the studio"}
+            {fr ? "Studio de lumière" : "Light studio"}
+          </Link>
+          {" · "}
+          <Link href="/outils/degrades" className="font-medium text-foreground underline underline-offset-4">
+            {fr ? "Générateur de dégradés" : "Gradient generator"}
           </Link>
         </p>
       </header>

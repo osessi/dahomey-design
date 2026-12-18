@@ -3,6 +3,7 @@
 import * as React from "react";
 import { Link } from "@/i18n/navigation";
 import { cn } from "@/lib/utils";
+import { DEGRADE_SLUGS, DegradeDemo } from "@/components/lumieres/degrade-demos";
 import { LIGHT_RAILS_PRESETS, LightRails, type LightRailsPresetId } from "@/registry/dahomey/ui/lumieres/light-rails";
 import { LightRailsBand } from "@/registry/dahomey/ui/lumieres/light-rails-band";
 import { LightRailsHero } from "@/registry/dahomey/ui/lumieres/light-rails-hero";
@@ -47,6 +48,7 @@ function RailsDemo({ locale }: { locale: Locale }) {
 
 export function LumiereDemo({ slug, locale = "fr" }: { slug: string; locale?: string }) {
   const lang: Locale = locale === "fr" ? "fr" : "en";
+  if (DEGRADE_SLUGS.has(slug)) return <DegradeDemo slug={slug} />;
   switch (slug) {
     case "light-rails":
       return <RailsDemo locale={lang} />;

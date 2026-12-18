@@ -4,6 +4,7 @@
  * against the registry file.
  */
 import type { ItemProp } from "@/components/site/item-docs";
+import { DEGRADE_ITEMS } from "./items-degrades";
 
 export type LumiereSection = "rails" | "degrades";
 
@@ -283,8 +284,22 @@ const RAIL_ITEMS: LumiereItem[] = [
   },
 ];
 
-// The gradients part comes from its own file: LUMIERE_ITEMS = [...RAIL_ITEMS, ...DEGRADE_ITEMS].
-export const LUMIERE_ITEMS: LumiereItem[] = [...RAIL_ITEMS];
+/** The gradients half (lib/lumieres/items-degrades.ts), in this family's shape. */
+const GRADIENT_ITEMS: LumiereItem[] = DEGRADE_ITEMS.map((d) => ({
+  slug: d.slug,
+  section: "degrades",
+  sub: d.sub,
+  title: d.title,
+  lead: d.lead,
+  origin: d.origin,
+  usage: d.usage,
+  a11y: d.a11y,
+  api: d.api,
+  en: { title: d.titleEn, lead: d.leadEn, origin: "An original Dahomey creation: colours computed in OKLCH, no file or preset taken from elsewhere.", a11y: d.a11y, api: d.api.map((p) => p.text) },
+}));
+
+export const RAIL_COUNT = RAIL_ITEMS.length;
+export const LUMIERE_ITEMS: LumiereItem[] = [...RAIL_ITEMS, ...GRADIENT_ITEMS];
 
 export const LUMIERE_COUNT = LUMIERE_ITEMS.length;
 

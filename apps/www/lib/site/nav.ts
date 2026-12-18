@@ -246,6 +246,7 @@ const CATALOGUE_CRUMBS: Record<string, string[]> = {
   "/mascottes": ["Avatars", "Mascottes"],
   "/outils/formes": ["Outils", "Studio de formes"],
   "/outils/lumiere": ["Outils", "Studio de lumière"],
+  "/outils/degrades": ["Outils", "Studio de dégradés"],
   "/illustrations": ["Illustrations", "Illustrations libres"],
 };
 
