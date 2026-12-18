@@ -6,8 +6,24 @@ import { MAX_COLORS, MIN_COLORS, meshLayers, meshLayout } from "@/components/dah
 import { usePageVisible, useInView, useReducedMotion, useThemeVersion } from "@/components/dahomey/lumieres/gradient-hooks";
 import { createMeshRenderer, resolveColor, type MeshRenderer } from "@/components/dahomey/lumieres/mesh-gradient-gl";
 
-/** The theme's own colours: the mesh follows the theme when no colours are given. */
-export const THEME_MESH_COLORS = ["var(--primary)", "var(--brand-2, var(--primary))", "var(--background)", "var(--brand-3, var(--primary))"];
+/**
+ * The theme's own mesh, used when no colours are given: the page colour as a calm ground, one soft
+ * mass of the primary entering from the top left, a quiet touch of the second colour bottom right.
+ */
+export const THEME_MESH_COLORS = [
+  "var(--background)",
+  "var(--background)",
+  "var(--background)",
+  "color-mix(in oklab, var(--primary) 78%, var(--background))",
+  "color-mix(in oklab, var(--brand-2, var(--primary)) 32%, var(--background))",
+];
+export const THEME_MESH_POINTS = [
+  { x: 100, y: 0 },
+  { x: 0, y: 100 },
+  { x: 55, y: 55 },
+  { x: -6, y: -14 },
+  { x: 106, y: 112 },
+];
 
 export type MeshGradientProps = {
   /** 2 to 8 CSS colours: hex, var(--token), oklch()… Defaults to the theme's colours. */
@@ -40,8 +56,8 @@ export type MeshGradientProps = {
  * releases its WebGL context when it unmounts.
  */
 export function MeshGradient({
-  colors = THEME_MESH_COLORS,
-  points,
+  colors: colorsProp,
+  points: pointsProp,
   speed = 0.12,
   noiseScale = 0.8,
   distortion = 0.4,
@@ -57,6 +73,8 @@ export function MeshGradient({
   const renderer = React.useRef<MeshRenderer | null>(null);
   const [ready, setReady] = React.useState(false);
   const [failed, setFailed] = React.useState(false);
+  const colors = colorsProp ?? THEME_MESH_COLORS;
+  const points = colorsProp ? pointsProp : (pointsProp ?? THEME_MESH_POINTS);
   const reduced = useReducedMotion();
   const visible = usePageVisible();
   const inView = useInView(host);

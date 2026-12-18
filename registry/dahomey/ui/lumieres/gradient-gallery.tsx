@@ -3,13 +3,13 @@
 import * as React from "react";
 import { cn } from "@/lib/utils";
 import { gradientCss, gradientDeclaration, gradientTailwind, type GradientKind } from "@/components/dahomey/lumieres/gradient-core";
-import { GRADIENT_PRESETS, type GradientPreset } from "@/components/dahomey/lumieres/gradient-presets";
+import { GRADIENT_PRESETS, MOODS, type GradientMood, type GradientPreset } from "@/components/dahomey/lumieres/gradient-presets";
 
-type Filter = "all" | GradientKind | "dahomey";
+type Filter = "all" | GradientMood;
 
 const TEXT = {
   fr: {
-    filters: { all: "Tous", dahomey: "Thèmes Dahomey", linear: "Linéaires", radial: "Radiaux", conic: "Coniques", mesh: "Maillages" } as Record<Filter, string>,
+    all: "Tous",
     kinds: { linear: "linéaire", radial: "radial", conic: "conique", mesh: "maillage" } as Record<GradientKind, string>,
     group: "Filtrer les dégradés",
     css: "CSS",
@@ -21,9 +21,11 @@ const TEXT = {
     done: "Copié",
     failed: "Copie refusée par le navigateur",
     count: (n: number) => `${n} dégradés`,
+    light: "clair",
+    dark: "sombre",
   },
   en: {
-    filters: { all: "All", dahomey: "Dahomey themes", linear: "Linear", radial: "Radial", conic: "Conic", mesh: "Mesh" } as Record<Filter, string>,
+    all: "All",
     kinds: { linear: "linear", radial: "radial", conic: "conic", mesh: "mesh" } as Record<GradientKind, string>,
     group: "Filter gradients",
     css: "CSS",
@@ -35,10 +37,12 @@ const TEXT = {
     done: "Copied",
     failed: "The browser refused the copy",
     count: (n: number) => `${n} gradients`,
+    light: "light",
+    dark: "dark",
   },
 };
 
-const FILTERS: Filter[] = ["all", "dahomey", "linear", "radial", "conic", "mesh"];
+const FILTERS: Filter[] = ["all", ...MOODS.map((m) => m.id)];
 
 export type GradientGalleryProps = {
   presets?: GradientPreset[];
@@ -65,7 +69,8 @@ export function GradientGallery({ presets = GRADIENT_PRESETS, onPick, selected, 
   const timer = React.useRef<number>(undefined);
   React.useEffect(() => () => window.clearTimeout(timer.current), []);
 
-  const shown = presets.filter((p) => filter === "all" || (filter === "dahomey" ? p.series === "dahomey" : p.gradient.kind === filter && p.series === "libre"));
+  const shown = presets.filter((p) => filter === "all" || p.mood === filter);
+  const label = (f: Filter) => (f === "all" ? t.all : (MOODS.find((m) => m.id === f)?.label[locale] ?? f));
 
   const copy = async (key: string, text: string, message: string) => {
     try {
@@ -108,7 +113,7 @@ export function GradientGallery({ presets = GRADIENT_PRESETS, onPick, selected, 
                 onKeyDown={(e) => onKey(e, i)}
                 className="h-7 rounded-full px-3 text-xs text-muted-foreground outline-none transition-colors hover:text-foreground focus-visible:ring-2 focus-visible:ring-ring aria-checked:bg-background aria-checked:text-foreground aria-checked:shadow-sm motion-reduce:transition-none"
               >
-                {t.filters[f]}
+                {label(f)}
               </button>
             ))}
           </div>
@@ -117,7 +122,7 @@ export function GradientGallery({ presets = GRADIENT_PRESETS, onPick, selected, 
       )}
       <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
         {shown.map((p) => {
-          const label = p.name[locale];
+          const title = p.name[locale];
           const css = gradientCss(p.gradient);
           const swatch = (
             <span aria-hidden className="block aspect-[4/3] w-full rounded-[10px] shadow-[inset_0_0_0_1px_rgb(0_0_0/0.06)] transition-transform duration-500 ease-out group-hover:scale-[1.015] motion-reduce:transition-none" style={{ background: css }} />
@@ -125,7 +130,7 @@ export function GradientGallery({ presets = GRADIENT_PRESETS, onPick, selected, 
           return (
             <li key={p.slug} className={cn("group grid gap-2 rounded-xl bg-surface-1 p-2 transition-colors", selected === p.slug && "ring-2 ring-ring")}>
               {onPick ? (
-                <button type="button" onClick={() => onPick(p)} aria-label={t.pick(label)} aria-pressed={selected === p.slug} className="overflow-hidden rounded-[10px] outline-none focus-visible:ring-2 focus-visible:ring-ring">
+                <button type="button" onClick={() => onPick(p)} aria-label={t.pick(title)} aria-pressed={selected === p.slug} className="overflow-hidden rounded-[10px] outline-none focus-visible:ring-2 focus-visible:ring-ring">
                   {swatch}
                 </button>
               ) : (
@@ -133,21 +138,23 @@ export function GradientGallery({ presets = GRADIENT_PRESETS, onPick, selected, 
               )}
               <div className="flex items-start justify-between gap-2 px-1">
                 <div className="min-w-0">
-                  <p className="truncate text-[13px] font-medium">{label}</p>
-                  <p className="font-mono text-[10.5px] text-muted-foreground">{t.kinds[p.gradient.kind]}</p>
+                  <p className="truncate text-[13px] font-medium">{title}</p>
+                  <p className="font-mono text-[10.5px] text-muted-foreground">
+                    {t.kinds[p.gradient.kind]} · {p.tone === "light" ? t.light : t.dark}
+                  </p>
                 </div>
                 <div className="flex shrink-0 gap-1">
                   {(
                     [
-                      ["css", t.css, gradientDeclaration(p.gradient), t.copyCss(label)],
-                      ["tw", t.tailwind, gradientTailwind(p.gradient), t.copyTw(label)],
+                      ["css", t.css, gradientDeclaration(p.gradient), t.copyCss(title)],
+                      ["tw", t.tailwind, gradientTailwind(p.gradient), t.copyTw(title)],
                     ] as const
                   ).map(([kind, word, text, aria]) => (
                     <button
                       key={kind}
                       type="button"
                       aria-label={aria}
-                      onClick={() => copy(`${p.slug}-${kind}`, text, t.copied(label, word))}
+                      onClick={() => copy(`${p.slug}-${kind}`, text, t.copied(title, word))}
                       className="h-6 rounded-md bg-surface-2 px-1.5 font-mono text-[10.5px] text-muted-foreground outline-none transition-colors hover:bg-surface-3 hover:text-foreground focus-visible:ring-2 focus-visible:ring-ring motion-reduce:transition-none"
                     >
                       {flash === `${p.slug}-${kind}` ? t.done : word}

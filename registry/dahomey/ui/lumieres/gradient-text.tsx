@@ -4,12 +4,12 @@ import * as React from "react";
 import { cn } from "@/lib/utils";
 import { useShouldAnimate } from "@/components/dahomey/lumieres/gradient-hooks";
 
-/** The theme's colours, so the text follows the theme. */
-const THEME_TEXT = ["var(--primary)", "var(--brand-2, var(--primary))", "var(--brand-3, var(--primary))"];
+/** The theme's primary drifting a little towards its second colour: close hues, no rainbow. */
+const THEME_TEXT = ["var(--primary)", "color-mix(in oklab, var(--primary) 55%, var(--brand-2, var(--primary)))"];
 
 export type GradientTextProps = {
   children: React.ReactNode;
-  /** 2 to 8 CSS colours. Defaults to the theme's three colours. */
+  /** 2 to 8 CSS colours. Defaults to the theme's primary and a touch of its second colour. */
   colors?: string[];
   /** Direction, in degrees. */
   angle?: number;
@@ -33,7 +33,7 @@ export function GradientText({ children, colors = THEME_TEXT, angle = 90, animat
   const run = useShouldAnimate(ref, animate);
   // Animated: the list closes on its first colour and the paint is twice as wide, so it can slide.
   const list = animate ? [...colors, colors[0]] : colors;
-  const background = `linear-gradient(${angle}deg, ${list.join(", ")})`;
+  const background = `linear-gradient(in oklab ${angle}deg, ${list.join(", ")})`;
 
   React.useEffect(() => {
     const el = ref.current;

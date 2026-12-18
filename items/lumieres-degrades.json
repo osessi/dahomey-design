@@ -7,7 +7,7 @@
       "name": "mesh-gradient",
       "type": "registry:ui",
       "title": "Mesh gradient",
-      "description": "An animated mesh gradient in raw WebGL: 2 to 8 colour points drifting on slow orbits, blended in OKLab, folded by fractal noise (domain warp), with film grain. Settings: colours, speed, noise scale, distortion, grain, seed. Retina-sharp (DPR capped at 2), pauses off screen and in a hidden tab, one still frame under prefers-reduced-motion, a CSS mesh of the same colours before the first frame and without WebGL; the WebGL context is released on unmount. No dependency.",
+      "description": "An animated mesh gradient in raw WebGL: wide masses of colour drifting very slowly, blended in OKLab, gently bent by soft value noise, with fine grain and a triangular dither against banding. Points may sit outside the frame so colour enters from an edge. Without colours it uses the page background and one soft mass of the theme's primary. Settings: colours (2 to 8), points, speed, noise scale, distortion, grain, seed. Retina-sharp (DPR capped at 2), pauses off screen and in a hidden tab, one still frame under prefers-reduced-motion, a CSS mesh of the same colours before the first frame and without WebGL; the WebGL context is released on unmount. No dependency.",
       "files": [
         {
           "path": "registry/dahomey/ui/lumieres/gradient-core.ts",
@@ -55,7 +55,7 @@
       },
       "meta": {
         "title": "Mesh gradient",
-        "description": "An animated mesh gradient in raw WebGL: 2 to 8 colour points drifting on slow orbits, blended in OKLab, folded by fractal noise (domain warp), with film grain. Settings: colours, speed, noise scale, distortion, grain, seed. Retina-sharp (DPR capped at 2), pauses off screen and in a hidden tab, one still frame under prefers-reduced-motion, a CSS mesh of the same colours before the first frame and without WebGL; the WebGL context is released on unmount. No dependency.",
+        "description": "An animated mesh gradient in raw WebGL: wide masses of colour drifting very slowly, blended in OKLab, gently bent by soft value noise, with fine grain and a triangular dither against banding. Points may sit outside the frame so colour enters from an edge. Without colours it uses the page background and one soft mass of the theme's primary. Settings: colours (2 to 8), points, speed, noise scale, distortion, grain, seed. Retina-sharp (DPR capped at 2), pauses off screen and in a hidden tab, one still frame under prefers-reduced-motion, a CSS mesh of the same colours before the first frame and without WebGL; the WebGL context is released on unmount. No dependency.",
         "category": "effets",
         "pro": false,
         "isNew": true,
@@ -76,7 +76,7 @@
       "name": "mesh-gradient-css",
       "type": "registry:ui",
       "title": "CSS mesh gradient",
-      "description": "A still mesh gradient in pure CSS: one radial layer per colour over the first, server-rendered, no script. Theme variables work, so it can follow the theme. Ships meshGradientCss() for the background value alone.",
+      "description": "A still mesh gradient in pure CSS: soft radial pools interpolated in OKLab whose strength eases out, over the first colour; server-rendered, no script. Theme variables work, so it can follow the theme. Ships meshGradientCss() for the background value alone.",
       "files": [
         {
           "path": "registry/dahomey/ui/lumieres/gradient-core.ts",
@@ -114,7 +114,7 @@
       },
       "meta": {
         "title": "CSS mesh gradient",
-        "description": "A still mesh gradient in pure CSS: one radial layer per colour over the first, server-rendered, no script. Theme variables work, so it can follow the theme. Ships meshGradientCss() for the background value alone.",
+        "description": "A still mesh gradient in pure CSS: soft radial pools interpolated in OKLab whose strength eases out, over the first colour; server-rendered, no script. Theme variables work, so it can follow the theme. Ships meshGradientCss() for the background value alone.",
         "category": "effets",
         "pro": false,
         "isNew": true,
@@ -132,7 +132,7 @@
       "name": "gradient-presets",
       "type": "registry:ui",
       "title": "Gradient presets",
-      "description": "78 gradients computed in OKLCH (22 linear, 12 radial, 10 conic, 14 mesh, 20 from the ten Dahomey themes) as tokens: presetCss, presetStyle, presetTailwind, themeGradientCss (follows the theme). With the toolkit: CSS, Tailwind and JSX output with OKLab-smoothed midpoints, checked JSON import and export, harmonious palettes by hue rule, palette extraction from an image (k-means in OKLab).",
+      "description": "A curated gradient library computed in OKLCH and sorted by mood (dawn, laterite and terracotta, indigo and night, lagoon, paper and ivory, subtle interface backgrounds, and the ten Dahomey themes), each in light and dark: tight palettes, one mass of colour, calm grounds. Tokens: presetCss, presetStyle, presetTailwind, themeGradientCss (follows the theme). With the toolkit: CSS (in oklab, with an sRGB fallback), Tailwind and JSX output, checked JSON import and export, calm harmonious palettes by hue rule, palette extraction from an image (k-means in OKLab).",
       "files": [
         {
           "path": "registry/dahomey/ui/lumieres/gradient-core.ts",
@@ -170,7 +170,7 @@
       },
       "meta": {
         "title": "Gradient presets",
-        "description": "78 gradients computed in OKLCH (22 linear, 12 radial, 10 conic, 14 mesh, 20 from the ten Dahomey themes) as tokens: presetCss, presetStyle, presetTailwind, themeGradientCss (follows the theme). With the toolkit: CSS, Tailwind and JSX output with OKLab-smoothed midpoints, checked JSON import and export, harmonious palettes by hue rule, palette extraction from an image (k-means in OKLab).",
+        "description": "A curated gradient library computed in OKLCH and sorted by mood (dawn, laterite and terracotta, indigo and night, lagoon, paper and ivory, subtle interface backgrounds, and the ten Dahomey themes), each in light and dark: tight palettes, one mass of colour, calm grounds. Tokens: presetCss, presetStyle, presetTailwind, themeGradientCss (follows the theme). With the toolkit: CSS (in oklab, with an sRGB fallback), Tailwind and JSX output, checked JSON import and export, calm harmonious palettes by hue rule, palette extraction from an image (k-means in OKLab).",
         "category": "effets",
         "pro": false,
         "isNew": true,
@@ -190,7 +190,7 @@
       "name": "gradient-gallery",
       "type": "registry:ui",
       "title": "Gradient gallery",
-      "description": "A gallery of the gradient presets with one-click copy of each one's CSS or Tailwind classes, a filter by kind and series (radio group), copies announced to screen readers, and an optional onPick to open a gradient in an editor. French or English.",
+      "description": "A gallery of the gradient presets with one-click copy of each one's CSS or Tailwind classes, a filter by mood (radio group), copies announced to screen readers, and an optional onPick to open a gradient in an editor. French or English.",
       "files": [
         {
           "path": "registry/dahomey/ui/lumieres/gradient-core.ts",
@@ -233,7 +233,7 @@
       },
       "meta": {
         "title": "Gradient gallery",
-        "description": "A gallery of the gradient presets with one-click copy of each one's CSS or Tailwind classes, a filter by kind and series (radio group), copies announced to screen readers, and an optional onPick to open a gradient in an editor. French or English.",
+        "description": "A gallery of the gradient presets with one-click copy of each one's CSS or Tailwind classes, a filter by mood (radio group), copies announced to screen readers, and an optional onPick to open a gradient in an editor. French or English.",
         "category": "effets",
         "pro": false,
         "isNew": true,

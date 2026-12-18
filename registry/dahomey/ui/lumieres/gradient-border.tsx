@@ -4,11 +4,16 @@ import * as React from "react";
 import { cn } from "@/lib/utils";
 import { useShouldAnimate } from "@/components/dahomey/lumieres/gradient-hooks";
 
-const THEME_BORDER = ["var(--primary)", "var(--brand-2, var(--primary))", "var(--brand-3, var(--primary))"];
+/** The primary, a lighter step of it and a touch of the second colour: one family of hues. */
+const THEME_BORDER = [
+  "var(--primary)",
+  "color-mix(in oklab, var(--primary) 45%, var(--background))",
+  "color-mix(in oklab, var(--primary) 60%, var(--brand-2, var(--primary)))",
+];
 
 export type GradientBorderProps = {
   children: React.ReactNode;
-  /** 2 to 8 CSS colours. Defaults to the theme's three colours. */
+  /** 2 to 8 CSS colours. Defaults to shades of the theme's primary. */
   colors?: string[];
   /** Border width, in px. */
   width?: number;
@@ -45,8 +50,8 @@ export function GradientBorder({ children, colors = THEME_BORDER, width = 1, rad
     return () => ro.disconnect();
   }, [width]);
   const ring = arc
-    ? `conic-gradient(from 0deg, transparent 0deg, transparent 250deg, ${colors.map((c, i) => `${c} ${250 + ((i + 1) / colors.length) * 100}deg`).join(", ")}, transparent 360deg)`
-    : `conic-gradient(from 0deg, ${[...colors, colors[0]].join(", ")})`;
+    ? `conic-gradient(in oklab from 0deg, transparent 0deg, transparent 250deg, ${colors.map((c, i) => `${c} ${250 + ((i + 1) / colors.length) * 100}deg`).join(", ")}, transparent 360deg)`
+    : `conic-gradient(in oklab from 0deg, ${[...colors, colors[0]].join(", ")})`;
 
   React.useEffect(() => {
     const el = spin.current;
