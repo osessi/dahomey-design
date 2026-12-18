@@ -1,0 +1,669 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dahomey",
+  "homepage": "https://design.dahomey.dev",
+  "items": [
+    {
+      "name": "mesh-gradient",
+      "type": "registry:ui",
+      "title": "Mesh gradient",
+      "description": "An animated mesh gradient in raw WebGL: 2 to 8 colour points drifting on slow orbits, blended in OKLab, folded by fractal noise (domain warp), with film grain. Settings: colours, speed, noise scale, distortion, grain, seed. Retina-sharp (DPR capped at 2), pauses off screen and in a hidden tab, one still frame under prefers-reduced-motion, a CSS mesh of the same colours before the first frame and without WebGL; the WebGL context is released on unmount. No dependency.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/lumieres/gradient-core.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/lumieres/gradient-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/lumieres/gradient-hooks.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/lumieres/gradient-hooks.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/lumieres/mesh-gradient-gl.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/lumieres/mesh-gradient-gl.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/lumieres/mesh-gradient.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/lumieres/mesh-gradient.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Mesh gradient",
+        "description": "An animated mesh gradient in raw WebGL: 2 to 8 colour points drifting on slow orbits, blended in OKLab, folded by fractal noise (domain warp), with film grain. Settings: colours, speed, noise scale, distortion, grain, seed. Retina-sharp (DPR capped at 2), pauses off screen and in a hidden tab, one still frame under prefers-reduced-motion, a CSS mesh of the same colours before the first frame and without WebGL; the WebGL context is released on unmount. No dependency.",
+        "category": "effets",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-18",
+        "tags": [
+          "gradient",
+          "mesh",
+          "webgl",
+          "shader",
+          "background",
+          "grain",
+          "noise",
+          "animated"
+        ]
+      }
+    },
+    {
+      "name": "mesh-gradient-css",
+      "type": "registry:ui",
+      "title": "CSS mesh gradient",
+      "description": "A still mesh gradient in pure CSS: one radial layer per colour over the first, server-rendered, no script. Theme variables work, so it can follow the theme. Ships meshGradientCss() for the background value alone.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/lumieres/gradient-core.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/lumieres/gradient-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/lumieres/mesh-gradient-css.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/lumieres/mesh-gradient-css.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "CSS mesh gradient",
+        "description": "A still mesh gradient in pure CSS: one radial layer per colour over the first, server-rendered, no script. Theme variables work, so it can follow the theme. Ships meshGradientCss() for the background value alone.",
+        "category": "effets",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-18",
+        "tags": [
+          "gradient",
+          "mesh",
+          "css",
+          "background",
+          "static"
+        ]
+      }
+    },
+    {
+      "name": "gradient-presets",
+      "type": "registry:ui",
+      "title": "Gradient presets",
+      "description": "78 gradients computed in OKLCH (22 linear, 12 radial, 10 conic, 14 mesh, 20 from the ten Dahomey themes) as tokens: presetCss, presetStyle, presetTailwind, themeGradientCss (follows the theme). With the toolkit: CSS, Tailwind and JSX output with OKLab-smoothed midpoints, checked JSON import and export, harmonious palettes by hue rule, palette extraction from an image (k-means in OKLab).",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/lumieres/gradient-core.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/lumieres/gradient-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/lumieres/gradient-presets.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/lumieres/gradient-presets.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Gradient presets",
+        "description": "78 gradients computed in OKLCH (22 linear, 12 radial, 10 conic, 14 mesh, 20 from the ten Dahomey themes) as tokens: presetCss, presetStyle, presetTailwind, themeGradientCss (follows the theme). With the toolkit: CSS, Tailwind and JSX output with OKLab-smoothed midpoints, checked JSON import and export, harmonious palettes by hue rule, palette extraction from an image (k-means in OKLab).",
+        "category": "effets",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-18",
+        "tags": [
+          "gradient",
+          "presets",
+          "tokens",
+          "oklch",
+          "palette",
+          "tailwind",
+          "css"
+        ]
+      }
+    },
+    {
+      "name": "gradient-gallery",
+      "type": "registry:ui",
+      "title": "Gradient gallery",
+      "description": "A gallery of the gradient presets with one-click copy of each one's CSS or Tailwind classes, a filter by kind and series (radio group), copies announced to screen readers, and an optional onPick to open a gradient in an editor. French or English.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/lumieres/gradient-core.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/lumieres/gradient-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/lumieres/gradient-presets.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/lumieres/gradient-presets.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/lumieres/gradient-gallery.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/lumieres/gradient-gallery.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Gradient gallery",
+        "description": "A gallery of the gradient presets with one-click copy of each one's CSS or Tailwind classes, a filter by kind and series (radio group), copies announced to screen readers, and an optional onPick to open a gradient in an editor. French or English.",
+        "category": "effets",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-18",
+        "tags": [
+          "gradient",
+          "gallery",
+          "copy",
+          "tailwind",
+          "css",
+          "swatches"
+        ]
+      }
+    },
+    {
+      "name": "gradient-text",
+      "type": "registry:ui",
+      "title": "Gradient text",
+      "description": "Text painted with a gradient (background-clip: text), still or animated: the colours glide back and forth. Real, selectable text; system text colour in forced-colours mode; stops under reduced motion, off screen and in a hidden tab. Theme colours by default.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/lumieres/gradient-hooks.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/lumieres/gradient-hooks.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/lumieres/gradient-text.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/lumieres/gradient-text.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Gradient text",
+        "description": "Text painted with a gradient (background-clip: text), still or animated: the colours glide back and forth. Real, selectable text; system text colour in forced-colours mode; stops under reduced motion, off screen and in a hidden tab. Theme colours by default.",
+        "category": "effets",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-18",
+        "tags": [
+          "gradient",
+          "text",
+          "heading",
+          "animated",
+          "typography"
+        ]
+      }
+    },
+    {
+      "name": "gradient-border",
+      "type": "registry:ui",
+      "title": "Gradient border",
+      "description": "A thin gradient frame around any content at any radius: a conic gradient behind a padded surface. Can turn slowly (a transform) or light only a travelling arc. Stops under reduced motion, off screen and in a hidden tab; a system border in forced-colours mode.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/lumieres/gradient-hooks.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/lumieres/gradient-hooks.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/lumieres/gradient-border.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/lumieres/gradient-border.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Gradient border",
+        "description": "A thin gradient frame around any content at any radius: a conic gradient behind a padded surface. Can turn slowly (a transform) or light only a travelling arc. Stops under reduced motion, off screen and in a hidden tab; a system border in forced-colours mode.",
+        "category": "blocs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-18",
+        "tags": [
+          "gradient",
+          "border",
+          "frame",
+          "card",
+          "conic",
+          "animated"
+        ]
+      }
+    },
+    {
+      "name": "gradient-button",
+      "type": "registry:ui",
+      "title": "Gradient button",
+      "description": "A sober gradient button: the theme's primary drifting towards its second colour, a light top edge, the fill sliding a little on hover. Fill, gradient outline or soft; a button or a link (href); focus ring, disabled state, no coloured shadow.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/lumieres/gradient-button.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/lumieres/gradient-button.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Gradient button",
+        "description": "A sober gradient button: the theme's primary drifting towards its second colour, a light top edge, the fill sliding a little on hover. Fill, gradient outline or soft; a button or a link (href); focus ring, disabled state, no coloured shadow.",
+        "category": "blocs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-18",
+        "tags": [
+          "gradient",
+          "button",
+          "cta",
+          "link"
+        ]
+      }
+    },
+    {
+      "name": "gradient-badge",
+      "type": "registry:ui",
+      "title": "Gradient badge",
+      "description": "A small gradient badge for New, Beta or a plan name: a calm fill, a faint tint or a gradient hairline, with an optional dot. No animation.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/lumieres/gradient-badge.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/lumieres/gradient-badge.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Gradient badge",
+        "description": "A small gradient badge for New, Beta or a plan name: a calm fill, a faint tint or a gradient hairline, with an optional dot. No animation.",
+        "category": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-18",
+        "tags": [
+          "gradient",
+          "badge",
+          "label",
+          "pill"
+        ]
+      }
+    },
+    {
+      "name": "gradient-backdrop",
+      "type": "registry:ui",
+      "title": "Gradient section backgrounds",
+      "description": "Nine gradient backgrounds for page sections (dawn, horizon, lagoon, halo, veil, grid, folds, mesh, nocturne) made only of the theme's CSS variables, so they follow the theme in light and dark. GradientBackdrop (the layer) and GradientSection (a section with padding); optional bottom fade and film grain. No script.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/lumieres/gradient-hooks.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/lumieres/gradient-hooks.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/lumieres/grain-overlay.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/lumieres/grain-overlay.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/lumieres/gradient-backdrop.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/lumieres/gradient-backdrop.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Gradient section backgrounds",
+        "description": "Nine gradient backgrounds for page sections (dawn, horizon, lagoon, halo, veil, grid, folds, mesh, nocturne) made only of the theme's CSS variables, so they follow the theme in light and dark. GradientBackdrop (the layer) and GradientSection (a section with padding); optional bottom fade and film grain. No script.",
+        "category": "blocs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-18",
+        "tags": [
+          "gradient",
+          "background",
+          "section",
+          "backdrop",
+          "theme"
+        ]
+      }
+    },
+    {
+      "name": "gradient-hero",
+      "type": "registry:ui",
+      "title": "Gradient hero",
+      "description": "A landing hero on an animated WebGL mesh gradient (or one of the nine section backgrounds): a page-coloured veil that keeps the text readable, the title with a gradient-painted part, the lead and the actions. Real heading; the mesh pauses off screen, in a hidden tab and under reduced motion.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/lumieres/gradient-core.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/lumieres/gradient-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/lumieres/gradient-hooks.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/lumieres/gradient-hooks.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/lumieres/mesh-gradient-gl.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/lumieres/mesh-gradient-gl.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/lumieres/mesh-gradient.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/lumieres/mesh-gradient.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/lumieres/grain-overlay.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/lumieres/grain-overlay.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/lumieres/gradient-backdrop.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/lumieres/gradient-backdrop.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/lumieres/gradient-text.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/lumieres/gradient-text.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/lumieres/gradient-hero.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/lumieres/gradient-hero.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Gradient hero",
+        "description": "A landing hero on an animated WebGL mesh gradient (or one of the nine section backgrounds): a page-coloured veil that keeps the text readable, the title with a gradient-painted part, the lead and the actions. Real heading; the mesh pauses off screen, in a hidden tab and under reduced motion.",
+        "category": "blocs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-18",
+        "tags": [
+          "gradient",
+          "hero",
+          "landing",
+          "mesh",
+          "webgl",
+          "header"
+        ]
+      }
+    },
+    {
+      "name": "grain-overlay",
+      "type": "registry:ui",
+      "title": "Grain overlay",
+      "description": "A film grain layer over a gradient, a photo or a flat colour: an SVG noise tile (feTurbulence), no image, no canvas. Three sizes, five blend modes, optional film flicker that stops under reduced motion, off screen and in a hidden tab. Decoration only.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/lumieres/gradient-hooks.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/lumieres/gradient-hooks.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/lumieres/grain-overlay.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/lumieres/grain-overlay.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Grain overlay",
+        "description": "A film grain layer over a gradient, a photo or a flat colour: an SVG noise tile (feTurbulence), no image, no canvas. Three sizes, five blend modes, optional film flicker that stops under reduced motion, off screen and in a hidden tab. Decoration only.",
+        "category": "effets",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-18",
+        "tags": [
+          "grain",
+          "noise",
+          "texture",
+          "film",
+          "overlay"
+        ]
+      }
+    }
+  ]
+}
