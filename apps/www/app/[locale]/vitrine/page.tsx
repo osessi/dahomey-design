@@ -21,7 +21,7 @@ const SHOWCASE: Record<string, { slugs: string[]; hint: string }> = {
   ...SCREEN_SHOWCASE,
   effets: { slugs: ["text-hover-outline", "cursor-mask-reveal"], hint: "Passe le pointeur sur le mot, puis dans le cadre : une lentille ouvre sur la couche cachée ; le bouton révèle tout." },
   abonnement: { slugs: ["plan-picker", "credit-packs"], hint: "Change la période et les sièges : le récapitulatif suit. Les recharges disent leur prix aux cent et leur économie." },
-  ecrans: { slugs: ["file-manager", "org-chart", "public-schedule"], hint: "Tout se pilote au clavier : flèches dans l'arbre et la grille, Entrée pour ouvrir ou modifier une carte." },
+  ecrans: { slugs: ["trace-player", "workflow-builder", "file-manager", "org-chart"], hint: "Des écrans d'application complets, données en props : fais glisser la tête de lecture, flèches dans l'arbre et la grille, Entrée pour ouvrir une carte." },
   outils: { slugs: ["gantt", "usage-caps"], hint: "Glisse une barre ou étire-la par un bout ; change un plafond : la projection et le statut suivent." },
 };
 
