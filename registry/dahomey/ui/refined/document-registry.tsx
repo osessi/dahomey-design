@@ -211,7 +211,9 @@ export function DocumentRegistry({
                           <path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
                         </svg>
                       </button>
-                    ) : null}
+                    ) : (
+                      <span aria-hidden="true" className="size-8" />
+                    )}
                   </div>
                 </div>
                 {doc.history?.length ? (

@@ -161,9 +161,8 @@ export function PaymentFailure({
                     <span aria-hidden="true" className={cn("relative mt-0.5 size-[9px] translate-x-[3.5px] rotate-45 @[36rem]:mt-[3px] @[36rem]:translate-x-0", mark)} />
                     <span className="grid gap-0.5">
                       <span className="text-[13px] font-medium">{s.label}</span>
-                      <span className="font-mono text-[11px] text-muted-foreground tabular-nums">
-                        {shortDate(s.at, locale)} · <span className={s.result === "failed" || s.result === "end" ? "text-foreground" : undefined}>{status}</span>
-                      </span>
+                      <span className="font-mono text-[11px] text-muted-foreground tabular-nums">{shortDate(s.at, locale)}</span>
+                      <span className={cn("text-[12px]", s.result === "failed" ? "text-destructive" : s.result === "end" ? "text-foreground" : "text-muted-foreground")}>{status}</span>
                     </span>
                   </li>
                 );

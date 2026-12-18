@@ -170,7 +170,7 @@ export function DirectorySearch({
             <path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
           </svg>
         </label>
-        <button type="button" onClick={exportCsv} disabled={!results.length} className={cn("flex h-10 items-center justify-center gap-2 rounded-lg bg-foreground px-3.5 text-[13.5px] font-medium text-background disabled:opacity-40", FOCUS)}>
+        <button type="button" onClick={exportCsv} disabled={!results.length} className={cn("flex h-10 items-center justify-center gap-2 rounded-lg bg-[var(--surface-2,var(--muted))] px-3.5 text-[13.5px] font-medium hover:bg-[var(--surface-3,var(--muted))] disabled:opacity-40", FOCUS)}>
           <svg viewBox="0 0 16 16" aria-hidden="true" className="size-3.5">
             <path d="M8 2.5v7.5M5 7l3 3 3-3M3 12.5h10" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
           </svg>

@@ -162,7 +162,7 @@ export function ReviewBoard({
                   className="relative grid content-start gap-3 rounded-xl bg-background p-5 shadow-[0_0_0_1px_color-mix(in_srgb,var(--foreground)_10%,transparent)]"
                 >
                   <div className="grid gap-1">
-                    {current.meta ? <p className="font-mono text-[10.5px] tracking-[0.06em] text-muted-foreground uppercase">{current.meta}</p> : null}
+                    {current.meta ? <p className="font-mono text-[11px] text-muted-foreground">{current.meta}</p> : null}
                     <h3 id={`${ids}-title-${current.id}`} className="text-[18px] leading-snug font-semibold tracking-[-0.02em]">
                       {current.title}
                     </h3>

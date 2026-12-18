@@ -116,10 +116,10 @@ export function ImageAnnotations({
                 >
                   <span
                     aria-hidden="true"
-                    className={cn("absolute top-1 left-1 flex max-w-[calc(100%-8px)] items-center gap-1 truncate rounded-[3px] bg-background px-1.5 py-0.5 text-left font-mono text-[10px] leading-tight font-medium text-foreground transition-opacity", lit ? "opacity-100" : "opacity-0 group-hover/box:opacity-100 @[36rem]:opacity-100")}
+                    className={cn("pointer-events-none absolute left-[-1.5px] z-[1] flex items-center gap-1 rounded-[3px] bg-background px-1.5 py-0.5 text-left font-mono text-[10px] leading-tight font-medium whitespace-nowrap text-foreground shadow-[0_0_0_1px_color-mix(in_srgb,var(--foreground)_14%,transparent)] transition-opacity", a.box.y < 8 ? "top-1 left-1" : "bottom-full mb-1", lit ? "opacity-100" : "opacity-0")}
                   >
                     <span className="size-1.5 shrink-0 rounded-[1px]" style={{ background: c?.color ?? "var(--primary)" }} />
-                    <span className="truncate">{a.label}</span>
+                    <span>{a.label}</span>
                   </span>
                 </button>
               );
