@@ -44,6 +44,7 @@ import { TrustSeals } from "@/registry/dahomey/ui/refined/trust-seals";
 import { KanbanIcon } from "@/registry/dahomey/ui/animated-icon/kanban";
 import { CalendarCheckIcon } from "@/registry/dahomey/ui/animated-icon/calendar-check";
 import { ChatTextIcon } from "@/registry/dahomey/ui/animated-icon/chat-text";
+import { SCREEN_HEIGHTS, ScreenDemo } from "@/components/refined/refined-demos-screens";
 
 const noop = () => () => {};
 const useMounted = () => React.useSyncExternalStore(noop, () => true, () => false);
@@ -71,7 +72,7 @@ const HEIGHT: Record<string, number> = {
 /** A live demo of one item of the showcase family. */
 export function RefinedDemo({ slug }: { slug: string }) {
   const mounted = useMounted();
-  if (!mounted) return <div aria-hidden="true" className="rounded-xl bg-surface-1" style={{ height: HEIGHT[slug] ?? 320 }} />;
+  if (!mounted) return <div aria-hidden="true" className="rounded-xl bg-surface-1" style={{ height: HEIGHT[slug] ?? SCREEN_HEIGHTS[slug] ?? 320 }} />;
   return <Demo slug={slug} />;
 }
 
@@ -110,7 +111,7 @@ function Demo({ slug }: { slug: string }) {
     case "mockup-workflow":
       return <WorkflowDemo />;
     default:
-      return null;
+      return <ScreenDemo slug={slug} />;
   }
 }
 

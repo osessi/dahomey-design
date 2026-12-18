@@ -17,6 +17,8 @@ const SHOWCASE: Record<string, { slugs: string[]; hint: string }> = {
   sections: { slugs: ["hero-3d", "pain-points", "cta-stages"], hint: "Change l'état du robot, survole une corvée, regarde le parcours s'allumer : tout s'arrête hors de l'écran." },
   affichage: { slugs: ["live-card", "step-list"], hint: "La carte se met en pause sous le pointeur et par son bouton ; les étapes se retournent au survol et au clavier." },
   maquettes: { slugs: ["mockup-pipeline", "mockup-invoice"], hint: "Des écrans qui jouent seuls, à l'échelle de leur conteneur, données en props." },
+  effets: { slugs: ["id-badge", "connector-beams"], hint: "Prends le badge et lance-le ; survole un bloc du schéma pour allumer ses liens." },
+  ecrans: { slugs: ["einvoice-viewer", "review-board"], hint: "Des écrans d'app complets : passe d'un onglet à l'autre, trie les propositions au clavier (R, E, Z)." },
 };
 
 export default function VitrinePage() {
@@ -40,9 +42,9 @@ export default function VitrinePage() {
               {s.label}
               <span className="font-mono text-[12px] font-normal text-muted-foreground">{items.length}</span>
             </h2>
-            <p className="mt-1 text-[13px] text-muted-foreground">{show.hint}</p>
+            {show ? <p className="mt-1 text-[13px] text-muted-foreground">{show.hint}</p> : null}
             <div className="mt-3 grid gap-3">
-              {show.slugs.map((slug) => (
+              {(show?.slugs ?? []).map((slug) => (
                 <div key={slug} className="min-w-0 rounded-2xl bg-[var(--panel)] p-2 sm:p-3" data-testid={`refined-demo-${slug}`}>
                   <RefinedDemo slug={slug} />
                 </div>
