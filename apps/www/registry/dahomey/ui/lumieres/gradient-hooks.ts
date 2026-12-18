@@ -37,14 +37,11 @@ export function usePageVisible(): boolean {
 
 /** Whether an element is on screen (with a margin); true without IntersectionObserver. */
 export function useInView<T extends Element>(ref: React.RefObject<T | null>, rootMargin = "120px"): boolean {
-  const [inView, setInView] = React.useState(false);
+  // Without IntersectionObserver (old browsers, tests) the element counts as on screen.
+  const [inView, setInView] = React.useState(() => typeof window !== "undefined" && typeof IntersectionObserver === "undefined");
   React.useEffect(() => {
     const el = ref.current;
-    if (!el) return;
-    if (typeof IntersectionObserver === "undefined") {
-      setInView(true);
-      return;
-    }
+    if (!el || typeof IntersectionObserver === "undefined") return;
     const io = new IntersectionObserver(([entry]) => setInView(entry.isIntersecting), { rootMargin });
     io.observe(el);
     return () => io.disconnect();

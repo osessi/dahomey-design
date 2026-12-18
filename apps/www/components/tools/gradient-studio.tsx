@@ -840,8 +840,9 @@ function ColorRow({
   onRemove?: () => void;
   t: (typeof T)["fr"];
 }) {
-  const [draft, setDraft] = useState(color);
-  useEffect(() => setDraft(color), [color]);
+  // What is typed, until it is a colour; it follows the colour when the colour changes elsewhere.
+  const [typed, setTyped] = useState({ for: color, text: color });
+  const draft = typed.for === color ? typed.text : color;
   const hex = isHex(color) ? (color.length === 4 ? `#${color.slice(1).replace(/./g, (c) => c + c)}` : color) : "#808080";
   const id = useId();
   return (
@@ -860,11 +861,12 @@ function ColorRow({
             value={draft}
             spellCheck={false}
             onChange={(e) => {
-              setDraft(e.target.value);
               const v = e.target.value.trim();
-              if (isHex(v)) onColor(v.startsWith("#") ? v.toLowerCase() : `#${v.toLowerCase()}`);
+              const next = isHex(v) ? (v.startsWith("#") ? v.toLowerCase() : `#${v.toLowerCase()}`) : null;
+              setTyped({ for: next ?? color, text: e.target.value });
+              if (next) onColor(next);
             }}
-            onBlur={() => setDraft(color)}
+            onBlur={() => setTyped({ for: color, text: color })}
             className="h-9 w-[104px] rounded-md bg-background px-2.5 font-mono text-[13px] outline-none focus-visible:ring-2 focus-visible:ring-ring"
           />
         </div>
@@ -1116,11 +1118,10 @@ function AngleDial({ value, onChange, label, unit }: { value: number; onChange: 
 /** Mounts its children once they come near the viewport (WebGL demos stay off until then). */
 function LazyMount({ children }: { children: ReactNode }) {
   const ref = useRef<HTMLDivElement>(null);
-  const [on, setOn] = useState(false);
+  const [on, setOn] = useState(() => typeof window !== "undefined" && typeof IntersectionObserver === "undefined");
   useEffect(() => {
     const el = ref.current;
-    if (!el) return;
-    if (typeof IntersectionObserver === "undefined") return setOn(true);
+    if (!el || typeof IntersectionObserver === "undefined") return;
     const io = new IntersectionObserver(([e]) => e.isIntersecting && (setOn(true), io.disconnect()), { rootMargin: "400px" });
     io.observe(el);
     return () => io.disconnect();
