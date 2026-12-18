@@ -211,6 +211,9 @@ function convert(g: Gradient, kind: GradientKind, seed: number): Gradient {
   let colors = gradientColors(g);
   // A conic ring closes on its first colour; drop the repeat when leaving it.
   if (g.kind === "conic" && colors.length > 2 && colors[0] === colors[colors.length - 1]) colors = colors.slice(0, -1);
+  // A mesh repeats its ground colour; a line of stops needs it once.
+  const unique = colors.filter((c, i) => colors.indexOf(c) === i);
+  if (unique.length >= 2) colors = unique;
   const next = gradientFromColors(colors, kind, { angle: g.kind === "linear" ? g.angle : 135, seed });
   return normalizeGradient({ ...next, center: g.center, shape: g.shape, angle: kind === "conic" ? (g.kind === "conic" ? g.angle : 0) : next.angle });
 }
