@@ -136,7 +136,7 @@ function Release({ steps }: { steps: string[] }) {
       <path d={d} stroke={LINE} strokeWidth={1.5} fill="none" />
       {xs.map((x, i) => (
         <g key={x}>
-          <circle cx={x} cy={92} r={9} stroke={LINE} strokeWidth={1.2} style={{ animation: `fi-node-${i} 5s linear infinite` }} />
+          <circle cx={x} cy={92} r={9} fill={SOFT} stroke={LINE} strokeWidth={1.2} style={{ animation: `fi-node-${i} 5s linear infinite` }} />
           <text x={x} y={124} textAnchor="middle" fontSize={9.5} fontFamily="var(--font-mono, monospace)" fill="var(--muted-foreground)">
             {steps[i]}
           </text>
