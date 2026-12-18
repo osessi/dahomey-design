@@ -355,7 +355,7 @@ function Node({ id, icon, label, hub }: { id: string; icon: React.ReactNode; lab
       )}
     >
       {icon}
-      {label}
+      <span className={hub ? undefined : "sr-only sm:not-sr-only"}>{label}</span>
     </div>
   );
 }
@@ -373,15 +373,15 @@ function ConnectorDemo() {
           { from: "hub", to: "sign" },
           { from: "hub", to: "notif" },
         ]}
-        className="mx-auto grid max-w-[640px] grid-cols-[1fr_auto_1fr] items-center gap-x-10 gap-y-6 sm:gap-x-20"
+        className="mx-auto grid max-w-[640px] grid-cols-[auto_auto_auto] items-center justify-between gap-x-6 gap-y-6 sm:grid-cols-[1fr_auto_1fr] sm:gap-x-20"
       >
-        <div className="grid gap-5">
+        <div className="grid justify-items-start gap-5">
           <Node id="agenda" icon={<CalendarClock />} label="Agenda" />
           <Node id="mail" icon={<Mail />} label="Boîte mail" />
           <Node id="pay" icon={<CreditCard />} label="Paiements" />
         </div>
         <Node id="hub" hub icon={<BellRing />} label="Relances" />
-        <div className="grid gap-5">
+        <div className="grid justify-items-end gap-5 sm:justify-items-stretch">
           <Node id="crm" icon={<Users />} label="Clients" />
           <Node id="sign" icon={<FileSignature />} label="Signature" />
           <Node id="notif" icon={<MessageSquareText />} label="Messages" />

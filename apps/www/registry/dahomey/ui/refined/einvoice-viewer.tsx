@@ -191,8 +191,19 @@ export function EInvoiceViewer({ invoice, locale = "fr", className }: { invoice:
             <dd className="tabular-nums">{shortDate(invoice.dueAt, locale)}</dd>
           </div>
         </dl>
-        <div className="-mx-4 overflow-x-auto px-4 @[40rem]:mx-0 @[40rem]:px-0">
-          <table className="w-full min-w-[520px] text-[13px]">
+        <ul className="grid border-y border-[color-mix(in_srgb,var(--foreground)_10%,transparent)] @[34rem]:hidden">
+          {invoice.lines.map((l, i) => (
+            <li key={i} className="grid grid-cols-[minmax(0,1fr)_auto] gap-x-3 gap-y-0.5 border-b border-[color-mix(in_srgb,var(--foreground)_6%,transparent)] py-2.5 text-[13px] last:border-b-0">
+              <span>{l.label}</span>
+              <span className="text-right tabular-nums">{m(lineNet(l))}</span>
+              <span className="col-span-2 font-mono text-[11px] text-muted-foreground tabular-nums">
+                {l.quantity} × {m(l.unit)} · {t.rate} {pct(l.vat)}
+              </span>
+            </li>
+          ))}
+        </ul>
+        <div className="hidden @[34rem]:block">
+          <table className="w-full text-[13px]">
             <thead>
               <tr className="border-b border-[color-mix(in_srgb,var(--foreground)_12%,transparent)] text-left font-mono text-[10.5px] tracking-[0.06em] text-muted-foreground uppercase">
                 <th scope="col" className="py-2 pr-3 font-normal">{t.item}</th>

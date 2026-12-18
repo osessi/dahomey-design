@@ -176,9 +176,8 @@ export function InvoiceHistory({
                 key={inv.id}
                 className="grid grid-cols-[minmax(0,1fr)_auto_auto] items-center gap-x-3 gap-y-0.5 border-b border-[color-mix(in_srgb,var(--foreground)_7%,transparent)] py-3 @[36rem]:table-row @[36rem]:py-0"
               >
-                <td className="order-3 col-start-1 font-mono text-[11.5px] text-muted-foreground tabular-nums @[36rem]:py-3 @[36rem]:pr-3 @[36rem]:text-[12.5px] @[36rem]:text-foreground">
+                <td className="order-3 col-start-1 font-mono text-[11.5px] whitespace-nowrap text-muted-foreground tabular-nums @[36rem]:py-3 @[36rem]:pr-3 @[36rem]:text-[12.5px] @[36rem]:text-foreground">
                   <time dateTime={inv.date}>{shortDate(inv.date, locale)}</time>
-                  <span className="@[36rem]:hidden"> · {inv.number}</span>
                 </td>
                 <td className="hidden font-mono text-[12px] text-muted-foreground @[36rem]:table-cell @[36rem]:py-3 @[36rem]:pr-3">{inv.number}</td>
                 <td className="order-1 col-start-1 truncate @[36rem]:max-w-[16rem] @[36rem]:py-3 @[36rem]:pr-3">{inv.description ?? "—"}</td>
