@@ -83,7 +83,7 @@ export function chipLayout(inputs: string[], outputs: string[], direction: "acro
     ];
     return { W, H, chip, left, right, traces, pins: { in: lp.map((y) => [chip.x, y]), out: rp.map((y) => [chip.x + chip.w, y]) } };
   }
-  const W = 340;
+  const W = 360;
   const H = 330;
   const chip: Box = { x: W / 2 - 64, y: 122, w: 128, h: 86 };
   const row = (labels: string[], y: number): Box[] => {
@@ -257,8 +257,8 @@ export function ChipDiagram({
         {[...L.left.map((b, i) => ({ b, text: inputs[i], side: "in" })), ...L.right.map((b, i) => ({ b, text: outputs[i], side: "out" }))].map(({ b, text, side }, i) => (
           <g key={`m${i}`}>
             <rect x={b.x} y={b.y} width={b.w} height={b.h} rx="7" fill="var(--surface-1, var(--card))" stroke={hair} />
-            <circle cx={b.x + 12} cy={b.y + b.h / 2} r="2.5" fill={side === "in" ? "var(--primary)" : "var(--brand-3)"} />
-            <text x={b.x + 21} y={b.y + b.h / 2 + 4} fontSize={narrow ? 11 : 12.5} fill="var(--foreground)">
+            {narrow ? null : <circle cx={b.x + 12} cy={b.y + b.h / 2} r="2.5" fill={side === "in" ? "var(--primary)" : "var(--brand-3)"} />}
+            <text x={narrow ? b.x + b.w / 2 : b.x + 21} y={b.y + b.h / 2 + 4} textAnchor={narrow ? "middle" : "start"} fontSize={narrow ? 10.5 : 12.5} fill="var(--foreground)">
               {text}
             </text>
           </g>

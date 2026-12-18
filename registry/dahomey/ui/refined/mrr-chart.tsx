@@ -186,7 +186,7 @@ export function MrrChart({
               className={cn(
                 "absolute -translate-x-1/2 font-mono text-[10px] tabular-nums",
                 i === active ? "text-foreground" : "text-muted-foreground",
-                n > 8 && i % 2 === 1 && i !== active && "hidden @[560px]:inline",
+                n > 8 && i !== active && ((n - 1 - i) % 2 === 1 || Math.abs(i - active) === 1) && "hidden @[560px]:inline",
               )}
               style={{ left: `${x(i)}%` }}
             >

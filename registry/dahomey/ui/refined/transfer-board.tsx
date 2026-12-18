@@ -107,8 +107,15 @@ export function TransferBoard({
           ))}
         </div>
         <div aria-hidden="true" className="relative mt-1 h-4">
-          {hours.map((h) => (
-            <span key={h} className="absolute -translate-x-1/2 font-mono text-[10px] text-muted-foreground first:translate-x-0 last:-translate-x-full" style={{ left: pos(h) }}>
+          {hours.map((h, i) => (
+            <span
+              key={h}
+              className={cn(
+                "absolute -translate-x-1/2 font-mono text-[10px] text-muted-foreground first:translate-x-0 last:-translate-x-full",
+                i % 2 === 1 && "hidden @[480px]:inline",
+              )}
+              style={{ left: pos(h) }}
+            >
               {clock(h)}
             </span>
           ))}

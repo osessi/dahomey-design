@@ -111,18 +111,18 @@ export function ProgressReport({
       aria-label={`${pupil}, ${period}`}
       className={cn("@container w-full rounded-xl bg-[var(--surface-1,var(--card))] p-4 sm:p-6 print:bg-white print:text-black", className)}
     >
-      <header className="flex flex-wrap items-center gap-4">
+      <header className="grid grid-cols-[44px_minmax(0,1fr)] items-center gap-x-4 gap-y-3 @[460px]:grid-cols-[44px_minmax(0,1fr)_auto]">
         <Initials name={pupil} size={44} />
-        <div className="min-w-0 flex-1">
+        <div className="min-w-0">
           <h3 className="text-[19px] font-semibold tracking-[-0.02em]">{pupil}</h3>
           <p className="font-mono text-[11px] tracking-[0.02em] text-muted-foreground">
             {group ? `${group} · ` : ""}
             {period}
           </p>
         </div>
-        <div className="text-right">
+        <div className="col-span-2 flex flex-wrap items-baseline justify-between gap-x-3 rounded-lg bg-[var(--surface-2,var(--muted))] px-3 py-2 @[460px]:col-span-1 @[460px]:block @[460px]:bg-transparent @[460px]:p-0 @[460px]:text-right">
           <p className="font-mono text-[10.5px] tracking-[0.06em] text-muted-foreground uppercase">{t.overall}</p>
-          <p className="flex items-baseline justify-end gap-1.5">
+          <p className="flex items-baseline gap-1.5 @[460px]:justify-end">
             <span className="text-[30px] leading-none font-semibold tracking-[-0.03em] tabular-nums">{fmt(overall, locale)}</span>
             <span className="font-mono text-[12px] text-muted-foreground">/ {scale}</span>
           </p>
