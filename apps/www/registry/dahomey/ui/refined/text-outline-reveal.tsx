@@ -94,7 +94,7 @@ export function TextOutlineReveal({
           <circle cx={cx} cy={cy} r={r} fill="white" style={{ transition: reduced ? "none" : "r 380ms cubic-bezier(0.2,0.8,0.2,1)" }} />
         </mask>
         <mask id={`${id}-ring`}>
-          <circle cx={cx} cy={cy} r={r} fill="none" stroke="white" strokeWidth={r > 0 && !focused ? 26 : 0} style={{ transition: reduced ? "none" : "r 380ms cubic-bezier(0.2,0.8,0.2,1)" }} />
+          <circle cx={cx} cy={cy} r={r} fill="none" stroke="white" strokeWidth={r > 0 && !focused ? 14 : 0} style={{ transition: reduced ? "none" : "r 380ms cubic-bezier(0.2,0.8,0.2,1)" }} />
         </mask>
       </defs>
       {/* The outline that draws itself in. */}
