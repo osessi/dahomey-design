@@ -107,7 +107,7 @@ export function PublicSchedule({
   };
 
   return (
-    <div className={cn("grid gap-4 text-foreground", className)}>
+    <div className={cn("grid grid-cols-[minmax(0,1fr)] gap-4 text-foreground", className)}>
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div className="flex items-center gap-1">
           <button
@@ -206,14 +206,14 @@ export function PublicSchedule({
                   <span className="font-mono text-[10px] tracking-[0.1em] text-muted-foreground uppercase">{date.toLocaleDateString(tag, { weekday: "short" })}</span>
                   <span className="text-[26px] leading-tight font-semibold tracking-[-0.03em] tabular-nums">{date.getDate()}</span>
                 </div>
-                <ul className="grid gap-3">
+                <ul className="grid min-w-0 gap-3">
                   {list.map((s) => {
                     const tone = seatTone(s.seatsLeft, s.seats);
                     const used = 1 - s.seatsLeft / Math.max(1, s.seats);
                     return (
                       <li key={s.id} className="grid gap-3 sm:grid-cols-[minmax(0,1fr)_auto] sm:items-center">
                         <div className="min-w-0">
-                          <p className="flex items-center gap-2 font-mono text-[10px] tracking-[0.08em] text-muted-foreground uppercase">
+                          <p className="flex flex-wrap items-center gap-x-2 gap-y-0.5 font-mono text-[10px] tracking-[0.08em] text-muted-foreground uppercase">
                             {s.category}
                             <Mark size={4} outline />
                             {new Date(s.start).toLocaleTimeString(tag, { hour: "2-digit", minute: "2-digit" })} · {s.duration}

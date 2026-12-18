@@ -269,6 +269,12 @@ export function OrgChart({
   const [editing, setEditing] = React.useState<string | null>(null);
   const [announce, setAnnounce] = React.useState("");
   const nodes = React.useRef(new Map<string, HTMLElement>());
+  const scroller = React.useRef<HTMLDivElement>(null);
+  // A chart wider than its frame opens centred on the top of the tree.
+  React.useEffect(() => {
+    const el = scroller.current;
+    if (el && el.scrollWidth > el.clientWidth) el.scrollLeft = (el.scrollWidth - el.clientWidth) / 2;
+  }, []);
   const uid = React.useId();
   const hintId = `${uid}-hint`;
 
@@ -342,7 +348,7 @@ export function OrgChart({
             {editable ? t.hint : t.readOnly}
           </p>
         </div>
-        <div className="overflow-x-auto rounded-xl bg-[var(--surface-2,var(--muted))] p-6 [scrollbar-width:thin]">
+        <div ref={scroller} className="overflow-x-auto rounded-xl bg-[var(--surface-2,var(--muted))] p-6 [scrollbar-width:thin]">
           <div role="tree" aria-label={t.chart} className="mx-auto flex w-max min-w-full justify-center pt-2">
             <OrgBranch node={tree} level={1} pos={1} size={1} />
           </div>

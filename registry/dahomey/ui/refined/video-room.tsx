@@ -237,7 +237,7 @@ export function VideoRoom({
       className={cn("@container flex min-h-[520px] flex-col overflow-hidden rounded-xl bg-[#0d0e0b] text-[#f5f6f0] [color-scheme:dark]", className)}
     >
       <header className="flex flex-wrap items-center gap-x-4 gap-y-2 border-b border-white/[0.08] px-4 py-2.5">
-        <h3 className="min-w-0 flex-1 truncate text-[14px] font-semibold tracking-[-0.01em]">{title}</h3>
+        <h3 className="min-w-0 basis-full truncate text-[14px] font-semibold tracking-[-0.01em] @lg:flex-1 @lg:basis-auto">{title}</h3>
         <span className="flex items-center gap-1.5 font-mono text-[11px] text-[#9da095]">
           <span aria-hidden="true" className="size-1.5 rounded-full bg-[#e0692b] motion-safe:animate-pulse" />
           {t.live} · <span className="tabular-nums">{formatElapsed(now - startedAt)}</span>
@@ -419,7 +419,7 @@ export function VideoRoom({
         <button type="button" aria-pressed={!!self?.hand} aria-label={t.hand} title={t.hand} onClick={() => update((p) => ({ ...p, hand: !p.hand }))} className={control(!!self?.hand)}>
           {icon(ICON.hand)}
         </button>
-        <span aria-hidden="true" className="mx-1 h-6 w-px bg-white/[0.12]" />
+        <span aria-hidden="true" className="mx-1 hidden h-6 w-px bg-white/[0.12] @md:block" />
         <button
           type="button"
           aria-pressed={panel === "chat"}
@@ -442,7 +442,7 @@ export function VideoRoom({
         >
           {icon(ICON.list)}
         </button>
-        <span aria-hidden="true" className="mx-1 h-6 w-px bg-white/[0.12]" />
+        <span aria-hidden="true" className="mx-1 hidden h-6 w-px bg-white/[0.12] @md:block" />
         <button type="button" onClick={onLeave} className={cn(control(false, true), "w-auto gap-2 px-4 sm:w-auto")}>
           <span className="flex items-center gap-2 text-[13px] font-medium">
             {icon(ICON.leave)}

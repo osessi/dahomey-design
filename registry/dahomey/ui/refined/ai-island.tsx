@@ -84,7 +84,7 @@ export function AiIsland({
     : { initial: { opacity: 0, filter: "blur(2px)" }, animate: { opacity: 1, filter: "blur(0px)" }, exit: { opacity: 0, transition: { duration: 0.08 } }, transition: { duration: 0.22, delay: 0.06 } };
 
   return (
-    <div className={cn("flex w-full justify-center", className)} onKeyDown={(e) => e.key === "Escape" && expanded && (setCollapsed(true), e.stopPropagation())}>
+    <div className={cn("@container flex w-full min-w-0 justify-center", className)} onKeyDown={(e) => e.key === "Escape" && expanded && (setCollapsed(true), e.stopPropagation())}>
       <p className="sr-only" aria-live="polite">
         {said}
       </p>
@@ -136,7 +136,7 @@ export function AiIsland({
               <style>{"@keyframes island-level{from{transform:scaleY(.35)}to{transform:scaleY(1)}}"}</style>
             </motion.div>
           ) : state === "thinking" ? (
-            <motion.div key="thinking" {...fade} className="flex h-11 max-w-[min(420px,calc(100vw-3rem))] items-center gap-3 pr-4 pl-3.5">
+            <motion.div key="thinking" {...fade} className="flex h-11 max-w-[min(420px,100cqw)] items-center gap-3 pr-4 pl-3.5">
               <svg viewBox="0 0 20 20" aria-hidden="true" className={cn("size-4 shrink-0", !reduced && "animate-spin [animation-duration:1.1s]")}>
                 <circle cx="10" cy="10" r="7.5" fill="none" stroke="rgb(255 255 255 / 0.16)" strokeWidth="2" />
                 <path d="M10 2.5a7.5 7.5 0 0 1 7.5 7.5" fill="none" stroke="var(--primary)" strokeWidth="2" strokeLinecap="round" />
@@ -167,7 +167,7 @@ export function AiIsland({
               ) : null}
             </motion.div>
           ) : expanded ? (
-            <motion.div key="answer" {...fade} className="w-[min(400px,calc(100vw-2.5rem))] p-4" id={cardId}>
+            <motion.div key="answer" {...fade} className="w-[min(400px,100cqw)] p-4" id={cardId}>
               <div className="flex items-center gap-2">
                 <Rosette size={16} />
                 <span className="text-[13px] font-semibold">{name}</span>
