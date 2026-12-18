@@ -49,38 +49,27 @@ uniform float uWarp;
 uniform float uGrain;
 uniform float uSeed;
 
+// A hash without sin(), stable at every precision (after Dave Hoskins' hash12, written anew).
 float hash(vec2 p) {
-  p = fract(p * vec2(123.34, 456.21));
-  p += dot(p, p + 45.32);
-  return fract(p.x * p.y);
+  vec3 p3 = fract(vec3(p.xyx) * 0.1031);
+  p3 += dot(p3, p3.yzx + 33.33);
+  return fract((p3.x + p3.y) * p3.z);
 }
 
-vec2 slope(vec2 cell) {
-  float a = hash(cell + uSeed) * 6.2831853;
-  return vec2(cos(a), sin(a));
-}
-
-// Gradient noise with a quintic fade, about -0.7..0.7.
+// Smooth value noise, 0..1, quintic fade: wide, slow folds with no edge.
 float noise(vec2 p) {
   vec2 i = floor(p);
   vec2 f = fract(p);
   vec2 u = f * f * f * (f * (f * 6.0 - 15.0) + 10.0);
-  float a = dot(slope(i), f);
-  float b = dot(slope(i + vec2(1.0, 0.0)), f - vec2(1.0, 0.0));
-  float c = dot(slope(i + vec2(0.0, 1.0)), f - vec2(0.0, 1.0));
-  float d = dot(slope(i + vec2(1.0, 1.0)), f - vec2(1.0, 1.0));
+  float a = hash(i + uSeed);
+  float b = hash(i + vec2(1.0, 0.0) + uSeed);
+  float c = hash(i + vec2(0.0, 1.0) + uSeed);
+  float d = hash(i + vec2(1.0, 1.0) + uSeed);
   return mix(mix(a, b, u.x), mix(c, d, u.x), u.y);
 }
 
-float fbm(vec2 p) {
-  float s = 0.0;
-  float a = 0.5;
-  for (int i = 0; i < 4; i++) {
-    s += a * noise(p);
-    p = p * 2.03 + vec2(1.7, 9.2);
-    a *= 0.5;
-  }
-  return s;
+float field(vec2 p) {
+  return 0.65 * noise(p) + 0.35 * noise(p * 1.9 + vec2(3.1, 7.4));
 }
 
 float toGamma(float c) {
@@ -108,11 +97,11 @@ void main() {
   vec2 p = vec2(uv.x * aspect, uv.y);
   float t = uTime;
 
-  // Domain warp: noise bends the plane, a second pass bends it again.
-  vec2 q = vec2(fbm(p * uNoise + vec2(0.0, t * 0.06)), fbm(p * uNoise + vec2(5.2, 1.3) - vec2(t * 0.05, 0.0)));
-  vec2 r = vec2(fbm(p * uNoise + 2.0 * q + vec2(1.7, 9.2) + t * 0.03), fbm(p * uNoise + 2.0 * q + vec2(8.3, 2.8) - t * 0.04));
-  p += uWarp * 0.42 * r;
+  // One gentle warp: two slow, wide noise fields push the plane a little.
+  vec2 bend = vec2(field(p * uNoise + vec2(0.0, t * 0.05)), field(p * uNoise + vec2(4.1, 1.7) - vec2(t * 0.04, 0.0))) - 0.5;
+  p += uWarp * 0.35 * bend;
 
+  // Inverse-distance blend in OKLab: wide soft masses, no edges.
   vec3 acc = vec3(0.0);
   float w = 0.0;
   for (int i = 0; i < ${MAX_COLORS}; i++) {
@@ -124,10 +113,10 @@ void main() {
   }
   vec3 rgb = oklabToSrgb(acc / w);
 
-  // Film grain at 24 frames a second, then a faint dither against banding.
-  float g = hash(gl_FragCoord.xy + floor(t * 24.0) * vec2(17.0, 31.0)) - 0.5;
-  rgb += g * uGrain * 0.16;
-  rgb += (hash(gl_FragCoord.xy * 1.7 + 3.0) - 0.5) / 255.0;
+  // Fine, discreet grain, then a triangular dither of one level against banding.
+  float g = hash(gl_FragCoord.xy + fract(floor(t * 24.0) * 0.618) * 113.0) - 0.5;
+  rgb += g * uGrain * 0.07;
+  rgb += (hash(gl_FragCoord.xy + 17.0) + hash(gl_FragCoord.xy * 1.3 + 41.0) - 1.0) / 255.0;
   gl_FragColor = vec4(clamp(rgb, 0.0, 1.0), 1.0);
 }
 `;
@@ -136,11 +125,11 @@ void main() {
 export function driftPoints(base: { x: number; y: number }[], t: number, seed: number): [number, number][] {
   const rand = seededRandom(seed * 7919 + 13);
   return base.map((p) => {
-    const fx = 0.11 + rand() * 0.16;
-    const fy = 0.09 + rand() * 0.16;
+    const fx = 0.07 + rand() * 0.08;
+    const fy = 0.06 + rand() * 0.08;
     const px = rand() * Math.PI * 2;
     const py = rand() * Math.PI * 2;
-    const amp = 0.06 + rand() * 0.06;
+    const amp = 0.035 + rand() * 0.035;
     return [p.x / 100 + Math.sin(t * fx + px) * amp, p.y / 100 + Math.cos(t * fy + py) * amp];
   });
 }
