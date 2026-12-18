@@ -541,14 +541,19 @@ export function LightStudio() {
             </Panel>
 
             <Panel title={t.shape}>
-              <Segmented
-                label={t.shape}
-                options={LIGHT_RAILS_SHAPES.map((s) => ({ value: s, label: t.shapes[s] }))}
-                value={settings.shape}
-                onChange={(shape) => set({ shape })}
-                radio
-                className="flex w-full flex-wrap"
-              />
+              <div role="group" aria-label={t.shape} className="grid grid-cols-4 gap-1">
+                {LIGHT_RAILS_SHAPES.map((shape) => (
+                  <button
+                    key={shape}
+                    type="button"
+                    aria-pressed={settings.shape === shape}
+                    onClick={() => set({ shape })}
+                    className="h-8 truncate rounded-md bg-surface-2 px-1.5 text-xs text-muted-foreground outline-none transition-colors hover:text-foreground focus-visible:ring-2 focus-visible:ring-ring aria-pressed:bg-surface-3 aria-pressed:font-medium aria-pressed:text-foreground motion-reduce:transition-none"
+                  >
+                    {t.shapes[shape]}
+                  </button>
+                ))}
+              </div>
             </Panel>
 
             <Panel title={t.motion}>
@@ -642,7 +647,7 @@ function Panel({ title, aside, children }: { title: string; aside?: string; chil
 
 function Group({ title, children }: { title: string; children: ReactNode }) {
   return (
-    <fieldset className="grid content-start gap-2 rounded-lg bg-surface-2/50 p-3">
+    <fieldset className="grid min-w-0 content-start gap-2 rounded-lg bg-surface-2/50 p-3">
       <legend className="float-left mb-1 text-xs font-semibold">{title}</legend>
       {children}
     </fieldset>

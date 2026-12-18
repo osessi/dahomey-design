@@ -300,7 +300,7 @@ void field(vec2 q, float layer, float t, out float g, out float wa, out float v,
     float tilt = mix(0.92, 0.22, uSpread);
     vec2 p = vec2(q.x, q.y / tilt);
     float a = atan(p.y, p.x);
-    float r = length(p) + 0.012 * sin(a * 3.0 + uSeed) + 0.006 * flow * sin(a * 2.0 - drift * 2.0);
+    float r = length(p) + 0.018 * length(p) * sin(a * 3.0 + uSeed) + 0.006 * flow * sin(a * 2.0 - drift * 2.0);
     float r0 = 0.07, r1 = 0.86;
     float k = (r - r0) / (r1 - r0);
     g = k * N;

@@ -56,6 +56,8 @@ export function LightRailsHero({ eyebrow, title, lead, primary, secondary, as: H
             : "linear-gradient(90deg, rgb(3 4 16 / 0.92) 0%, rgb(3 4 16 / 0.78) 38%, rgb(3 4 16 / 0.15) 72%, transparent 100%)",
         }}
       />
+      {/* Below md the copy spans the width: the veil covers it all. */}
+      <div aria-hidden="true" className="absolute inset-0 md:hidden" style={{ background: "rgb(3 4 16 / 0.62)" }} />
       <div className={cn("relative mx-auto flex min-h-[560px] w-full max-w-6xl flex-col justify-center gap-6 px-6 py-20 sm:px-10 md:min-h-[640px]", centered && "items-center text-center")}>
         <p className="font-mono text-[12px] tracking-[0.12em] text-[#c9cbe6] uppercase">{eyebrow ?? copy.eyebrow}</p>
         <Heading className={cn("max-w-[15ch] text-[40px] leading-[1.02] font-semibold tracking-[-0.035em] text-balance sm:text-[56px] md:text-[68px]", centered && "max-w-[18ch]")}>{title ?? copy.title}</Heading>
