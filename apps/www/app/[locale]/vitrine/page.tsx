@@ -17,6 +17,9 @@ const SHOWCASE: Record<string, { slugs: string[]; hint: string }> = {
   sections: { slugs: ["hero-3d", "pain-points", "cta-stages"], hint: "Change l'état du robot, survole une corvée, regarde le parcours s'allumer : tout s'arrête hors de l'écran." },
   affichage: { slugs: ["live-card", "step-list"], hint: "La carte se met en pause sous le pointeur et par son bouton ; les étapes se retournent au survol et au clavier." },
   maquettes: { slugs: ["mockup-pipeline", "mockup-invoice"], hint: "Des écrans qui jouent seuls, à l'échelle de leur conteneur, données en props." },
+  effets: { slugs: ["text-hover-outline", "cursor-mask-reveal"], hint: "Passe le pointeur sur le mot, puis dans le cadre : une lentille ouvre sur la couche cachée ; le bouton révèle tout." },
+  abonnement: { slugs: ["plan-picker", "credit-packs"], hint: "Change la période et les sièges : le récapitulatif suit. Les recharges disent leur prix aux cent et leur économie." },
+  ecrans: { slugs: ["file-manager", "org-chart", "public-schedule"], hint: "Tout se pilote au clavier : flèches dans l'arbre et la grille, Entrée pour ouvrir ou modifier une carte." },
 };
 
 export default function VitrinePage() {

@@ -5,8 +5,9 @@
  * was a good idea in an earlier site but not good enough to take as it was.
  */
 import type { ItemProp } from "@/components/site/item-docs";
+import { REFINED_ITEMS_2 } from "./items-2";
 
-export type RefinedSection = "navigation" | "annonces" | "sections" | "affichage" | "maquettes";
+export type RefinedSection = "navigation" | "annonces" | "sections" | "affichage" | "maquettes" | "effets" | "abonnement" | "ecrans";
 
 export const REFINED_SECTIONS: { id: RefinedSection; label: string }[] = [
   { id: "navigation", label: "Navigation" },
@@ -14,6 +15,9 @@ export const REFINED_SECTIONS: { id: RefinedSection; label: string }[] = [
   { id: "sections", label: "Sections de page" },
   { id: "affichage", label: "Cartes et repères" },
   { id: "maquettes", label: "Maquettes produit" },
+  { id: "effets", label: "Effets de texte et de curseur" },
+  { id: "abonnement", label: "Abonnement et fidélité" },
+  { id: "ecrans", label: "Écrans d'app" },
 ];
 
 export type RefinedItem = {
@@ -502,6 +506,8 @@ const play = useRef<GlyphHandle>(null)
     ],
   },
 ];
+
+REFINED_ITEMS.push(...REFINED_ITEMS_2);
 
 export const REFINED_COUNT = REFINED_ITEMS.length;
 

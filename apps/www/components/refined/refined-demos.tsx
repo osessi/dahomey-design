@@ -25,6 +25,7 @@ import {
   Workflow,
 } from "lucide-react";
 import { cn } from "@/lib/utils";
+import { HEIGHT_2, RefinedDemo2 } from "@/components/refined/refined-demos-2";
 import { BackToTop } from "@/registry/dahomey/ui/refined/back-to-top";
 import { Banner, TrialBanner } from "@/registry/dahomey/ui/refined/banner";
 import { CtaStages } from "@/registry/dahomey/ui/refined/cta-stages";
@@ -71,7 +72,7 @@ const HEIGHT: Record<string, number> = {
 /** A live demo of one item of the showcase family. */
 export function RefinedDemo({ slug }: { slug: string }) {
   const mounted = useMounted();
-  if (!mounted) return <div aria-hidden="true" className="rounded-xl bg-surface-1" style={{ height: HEIGHT[slug] ?? 320 }} />;
+  if (!mounted) return <div aria-hidden="true" className="rounded-xl bg-surface-1" style={{ height: HEIGHT[slug] ?? HEIGHT_2[slug] ?? 320 }} />;
   return <Demo slug={slug} />;
 }
 
@@ -110,7 +111,7 @@ function Demo({ slug }: { slug: string }) {
     case "mockup-workflow":
       return <WorkflowDemo />;
     default:
-      return null;
+      return <RefinedDemo2 slug={slug} />;
   }
 }
 
