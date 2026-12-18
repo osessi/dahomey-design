@@ -12,6 +12,21 @@ const TEXT = {
   en: { updated: "Last updated", contents: "Contents", print: "Print", copy: "Copy the section's link", copied: "Link copied", top: "Back to top", reading: (n: number) => `${n} min read` },
 };
 
+/** Reading time in whole minutes (at least one), at about 220 words a minute. */
+export function readingTime(words: number): number {
+  return Math.max(1, Math.round(words / 220));
+}
+/** The same, under the name the earlier version exported. */
+export const readingMinutes = readingTime;
+
+function countWords(node: React.ReactNode): number {
+  if (node == null || typeof node === "boolean") return 0;
+  if (typeof node === "string" || typeof node === "number") return String(node).split(/\s+/).filter(Boolean).length;
+  if (Array.isArray(node)) return node.reduce<number>((n, c) => n + countWords(c), 0);
+  if (React.isValidElement<{ children?: React.ReactNode }>(node)) return countWords(node.props.children);
+  return 0;
+}
+
 /** The nearest ancestor that scrolls, or null for the window. */
 function scrollParent(el: HTMLElement | null): HTMLElement | null {
   for (let p = el?.parentElement ?? null; p; p = p.parentElement) {
@@ -35,6 +50,7 @@ export function LegalPage({
   readingMinutes,
   printable = true,
   updateHash = true,
+  stickyTop = 16,
   locale = "fr",
   className,
 }: {
@@ -43,11 +59,13 @@ export function LegalPage({
   updatedAt: string;
   intro?: React.ReactNode;
   sections: LegalSection[];
-  /** Reading time shown under the title. */
+  /** Reading time shown under the title; counted from the text when left out. */
   readingMinutes?: number;
   printable?: boolean;
   /** Writes the section in the address bar when the contents list is used. */
   updateHash?: boolean;
+  /** The room left above the sticky contents and the headings reached from it, in px (under a fixed header). */
+  stickyTop?: number;
   locale?: Locale;
   className?: string;
 }) {
@@ -55,6 +73,10 @@ export function LegalPage({
   const root = React.useRef<HTMLElement>(null);
   const [active, setActive] = React.useState(sections[0]?.id);
   const [copied, setCopied] = React.useState<string | null>(null);
+  const minutes = React.useMemo(
+    () => readingMinutes ?? readingTime(sections.reduce((n, s) => n + countWords(s.content) + countWords(s.title), countWords(intro))),
+    [readingMinutes, sections, intro],
+  );
 
   React.useEffect(() => {
     const el = root.current;
@@ -67,11 +89,11 @@ export function LegalPage({
         const first = sections.find((s) => seen.get(s.id));
         if (first) setActive(first.id);
       },
-      { root: scrollParent(el), rootMargin: "0px 0px -55% 0px", threshold: 0 },
+      { root: scrollParent(el), rootMargin: `-${stickyTop}px 0px -55% 0px`, threshold: 0 },
     );
     heads.forEach((h) => io.observe(h));
     return () => io.disconnect();
-  }, [sections]);
+  }, [sections, stickyTop]);
 
   const go = (id: string) => (e: React.MouseEvent) => {
     const target = root.current?.querySelector<HTMLElement>(`[data-legal-section="${CSS.escape(id)}"]`);
@@ -118,14 +140,14 @@ export function LegalPage({
 
   return (
     <article ref={root} className={cn("@container text-foreground", className)}>
-      <div className="grid gap-x-12 gap-y-8 @[56rem]:grid-cols-[13rem_minmax(0,1fr)]">
-        <header className="grid gap-4 @[56rem]:col-start-2">
+      <div className="grid gap-x-8 gap-y-8 @[56rem]:gap-x-12 @[40rem]:grid-cols-[12rem_minmax(0,1fr)] @[56rem]:grid-cols-[14rem_minmax(0,1fr)]">
+        <header className="grid gap-4 @[40rem]:col-start-2">
           <p className="flex flex-wrap items-center gap-x-3 gap-y-1 font-mono text-[11px] tracking-[0.08em] text-muted-foreground uppercase">
             <span className="flex items-center gap-2">
               <Mark size={6} />
               {t.updated} <time dateTime={updatedAt}>{shortDate(updatedAt, locale)}</time>
             </span>
-            {readingMinutes ? <span>{t.reading(readingMinutes)}</span> : null}
+            <span>{t.reading(minutes)}</span>
           </p>
           <h1 className="max-w-[20ch] text-[clamp(2rem,5cqi,3rem)] leading-[1.05] font-semibold tracking-[-0.035em] text-balance">{title}</h1>
           {intro ? <div className="max-w-[44rem] text-[16.5px] leading-relaxed text-pretty text-muted-foreground">{intro}</div> : null}
@@ -141,11 +163,11 @@ export function LegalPage({
           ) : null}
         </header>
 
-        <nav aria-label={t.contents} className="print:hidden @[56rem]:col-start-1 @[56rem]:row-span-2 @[56rem]:row-start-1">
-          <details open className="group/details rounded-lg bg-[var(--surface-1,var(--card))] p-2 @[56rem]:sticky @[56rem]:top-4 @[56rem]:bg-transparent @[56rem]:p-0">
+        <nav aria-label={t.contents} className="print:hidden @[40rem]:col-start-1 @[40rem]:row-span-2 @[40rem]:row-start-1">
+          <details open style={{ top: stickyTop }} className="group/details rounded-lg bg-[var(--surface-1,var(--card))] p-2 @[40rem]:sticky @[40rem]:bg-transparent @[40rem]:p-0">
             <summary className={cn("flex cursor-pointer list-none items-center justify-between rounded-md px-2 py-1.5 font-mono text-[11px] tracking-[0.08em] text-muted-foreground uppercase [&::-webkit-details-marker]:hidden", FOCUS)}>
               {t.contents}
-              <svg viewBox="0 0 16 16" aria-hidden="true" className="size-3 transition-transform group-open/details:rotate-180 motion-reduce:transition-none @[56rem]:hidden">
+              <svg viewBox="0 0 16 16" aria-hidden="true" className="size-3 transition-transform group-open/details:rotate-180 motion-reduce:transition-none @[40rem]:hidden">
                 <path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
               </svg>
             </summary>
@@ -153,9 +175,9 @@ export function LegalPage({
           </details>
         </nav>
 
-        <div className="grid max-w-[44rem] gap-12 @[56rem]:col-start-2">
+        <div className="grid max-w-[44rem] gap-12 @[40rem]:col-start-2">
           {sections.map((s, i) => (
-            <section key={s.id} id={s.id} data-legal-section={s.id} aria-labelledby={`${s.id}-h`} className="grid scroll-mt-6 gap-3">
+            <section key={s.id} id={s.id} data-legal-section={s.id} aria-labelledby={`${s.id}-h`} style={{ scrollMarginTop: stickyTop + 8 }} className="grid gap-3">
               <div className="group/h flex items-baseline gap-3 border-t border-[color-mix(in_srgb,var(--foreground)_10%,transparent)] pt-5">
                 <span aria-hidden="true" className="font-mono text-[12px] text-primary tabular-nums">
                   {String(i + 1).padStart(2, "0")}
