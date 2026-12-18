@@ -148,7 +148,7 @@ export function TracePlayer({
       }}
       className={cn("@container w-full overflow-hidden rounded-xl bg-[var(--surface-1,var(--card))]", className)}
     >
-      <div className="flex items-center gap-3 border-b border-[color-mix(in_srgb,var(--foreground)_10%,transparent)] px-3 py-2.5 sm:px-4">
+      <div className="flex flex-wrap items-center gap-x-3 gap-y-2 border-b border-[color-mix(in_srgb,var(--foreground)_10%,transparent)] px-3 py-2.5 sm:px-4">
         <button
           type="button"
           onClick={toggle}
@@ -184,18 +184,18 @@ export function TracePlayer({
             setPlaying(false);
             setTime(Number(e.target.value));
           }}
-          className="h-1 w-[34%] max-w-[260px] min-w-[96px] cursor-pointer accent-[var(--primary)]"
+          className="order-last h-1 w-full cursor-pointer accent-[var(--primary)] @[520px]:order-none @[520px]:w-[34%] @[520px]:max-w-[260px]"
         />
       </div>
 
       <div className="grid @[720px]:grid-cols-[minmax(0,1fr)_minmax(0,300px)]">
         <div className="relative min-w-0">
           {/* The time axis. */}
-          <div aria-hidden="true" className="relative ml-[46%] h-7 border-b border-[color-mix(in_srgb,var(--foreground)_8%,transparent)] @[520px]:ml-[40%]">
+          <div aria-hidden="true" className="relative ml-[56%] h-7 border-b border-[color-mix(in_srgb,var(--foreground)_8%,transparent)] @[520px]:ml-[40%]">
             {ticks.map((v) => (
               <span
                 key={v}
-                className="absolute top-2 -translate-x-1/2 font-mono text-[9.5px] text-muted-foreground first:translate-x-0 last:-translate-x-full"
+                className="absolute top-2 -translate-x-1/2 font-mono text-[9.5px] whitespace-nowrap text-muted-foreground first:translate-x-0 last:-translate-x-full"
                 style={{ left: `${(v / total) * 100}%` }}
               >
                 {formatMs(v, locale)}
@@ -218,7 +218,7 @@ export function TracePlayer({
                       setTime(s.start + 1);
                     }}
                     className={cn(
-                      "grid w-full grid-cols-[46%_minmax(0,1fr)] items-center text-left outline-none focus-visible:bg-[var(--surface-2,var(--muted))] @[520px]:grid-cols-[40%_minmax(0,1fr)]",
+                      "grid w-full grid-cols-[56%_minmax(0,1fr)] items-center text-left outline-none focus-visible:bg-[var(--surface-2,var(--muted))] @[520px]:grid-cols-[40%_minmax(0,1fr)]",
                       on && "bg-[var(--surface-2,var(--muted))]",
                     )}
                   >
@@ -267,7 +267,7 @@ export function TracePlayer({
               );
             })}
             {/* The playhead. */}
-            <span aria-hidden="true" className="pointer-events-none absolute inset-y-0 right-3 left-[46%] @[520px]:left-[40%]">
+            <span aria-hidden="true" className="pointer-events-none absolute inset-y-0 right-3 left-[56%] @[520px]:left-[40%]">
               <span className="absolute inset-y-0 w-px bg-foreground" style={{ left: `${(shownTime / total) * 100}%` }} />
             </span>
           </ul>

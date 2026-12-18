@@ -280,7 +280,7 @@ export function CallLog({
                     </svg>
                   </button>
                   <span className="font-mono text-[11px] text-muted-foreground tabular-nums">{mmss(time)}</span>
-                  <div className="relative h-8 min-w-[120px] flex-1">
+                  <div className="relative h-8 min-w-[72px] flex-1">
                     {/* Each turn as a tick on the track, coloured by who speaks. */}
                     <span aria-hidden="true" className="absolute inset-x-0 top-1/2 h-4 -translate-y-1/2">
                       {turns.map((tn, i) => (
