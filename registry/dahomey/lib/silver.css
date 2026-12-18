@@ -1,0 +1,54 @@
+/* Declares Tailwind's layer order first, so the rules below stay in
+   `components` (under utilities) whichever stylesheet the page loads first. */
+@layer theme, base, components, utilities;
+
+/*
+ * Dahomey silver hairline: a 1px ring whose highlight travels around the
+ * element. Add the class `dahomey-silver` to any element with a border
+ * radius. The ring is drawn by ::after, so the element keeps its own
+ * background and padding. Tones follow --foreground; override them with
+ * --dahomey-silver-hi, --dahomey-silver-mid and --dahomey-silver-lo.
+ * No animation under prefers-reduced-motion.
+ */
+@property --dahomey-angle {
+  syntax: "<angle>";
+  inherits: false;
+  initial-value: 0deg;
+}
+
+@keyframes dahomey-silver-spin {
+  to {
+    --dahomey-angle: 360deg;
+  }
+}
+
+@layer components {
+  .dahomey-silver {
+    position: relative;
+  }
+
+  .dahomey-silver::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    padding: 1px;
+    pointer-events: none;
+    --dahomey-silver-ring-hi: var(--dahomey-silver-hi, color-mix(in srgb, var(--foreground, currentColor) 80%, transparent));
+    --dahomey-silver-ring-mid: var(--dahomey-silver-mid, color-mix(in srgb, var(--foreground, currentColor) 30%, transparent));
+    --dahomey-silver-ring-lo: var(--dahomey-silver-lo, color-mix(in srgb, var(--foreground, currentColor) 8%, transparent));
+    background: conic-gradient(from var(--dahomey-angle), var(--dahomey-silver-ring-lo) 0%, var(--dahomey-silver-ring-hi) 7%, var(--dahomey-silver-ring-lo) 19%, var(--dahomey-silver-ring-lo) 44%, var(--dahomey-silver-ring-mid) 55%, var(--dahomey-silver-ring-lo) 66%);
+    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor;
+    mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    mask-composite: exclude;
+    animation: dahomey-silver-spin 5s linear infinite;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .dahomey-silver::after {
+      animation: none;
+      --dahomey-angle: 300deg;
+    }
+  }
+}

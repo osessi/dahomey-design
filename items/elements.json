@@ -1,0 +1,1231 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dahomey",
+  "homepage": "https://design.dahomey.dev",
+  "items": [
+    {
+      "name": "elements-agent-context",
+      "type": "registry:ui",
+      "title": "Contexte d’un agent",
+      "description": "Ce qu’un agent sait de la personne et de la tâche : profil, préférences, fichiers et instructions, repliables.",
+      "dependencies": [
+        "@radix-ui/react-collapsible",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/elements/ai-agent-context.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/elements/ai-agent-context.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Compound component for context visualization. Sub-components: AiAgentContext, AiAgentContextHeader, AiAgentContextContent, AiAgentContextEntry, AiAgentContextGroup, AiAgentContextEmpty. Supports editing primitive values.",
+      "meta": {
+        "title": "Contexte d’un agent",
+        "description": "Ce qu’un agent sait de la personne et de la tâche : profil, préférences, fichiers et instructions, repliables.",
+        "category": "composants",
+        "source": "elements",
+        "family": "ia",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2025 Crafter Station"
+      }
+    },
+    {
+      "name": "elements-agent-roster",
+      "type": "registry:ui",
+      "title": "Équipe d’agents",
+      "description": "Liste des agents d’un système, leur rôle, leur état et leurs outils.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/elements/ai-agent-roster.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/elements/ai-agent-roster.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Compound component for agent directories. Sub-components: AiAgentRoster, AiAgentRosterHeader, AiAgentRosterContent, AiAgentCard, AiAgentRosterEmpty. Agent statuses: active, idle, busy, offline.",
+      "meta": {
+        "title": "Équipe d’agents",
+        "description": "Liste des agents d’un système, leur rôle, leur état et leurs outils.",
+        "category": "composants",
+        "source": "elements",
+        "family": "ia",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2025 Crafter Station"
+      }
+    },
+    {
+      "name": "elements-agent-status",
+      "type": "registry:ui",
+      "title": "État d’un agent",
+      "description": "Statut en direct d’un agent : en veille, en réflexion, en action, en erreur, avec sa tâche.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/elements/ai-agent-status.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/elements/ai-agent-status.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Compound component for agent status display. Variants: badge (compact) and card (detailed). States: idle, thinking, acting, waiting, done, handoff. Shows animated pulse when active and handoff indicator when transferring.",
+      "meta": {
+        "title": "État d’un agent",
+        "description": "Statut en direct d’un agent : en veille, en réflexion, en action, en erreur, avec sa tâche.",
+        "category": "composants",
+        "source": "elements",
+        "family": "ia",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2025 Crafter Station"
+      }
+    },
+    {
+      "name": "elements-api-response-viewer",
+      "type": "registry:ui",
+      "title": "Visionneuse de réponse d’API",
+      "description": "Statut, durée, en-têtes et corps d’une réponse d’API, en onglets.",
+      "files": [
+        {
+          "path": "registry/dahomey/elements/api-response-viewer.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/elements/api-response-viewer.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Status badge with color-coded HTTP codes, collapsible JSON body, headers table, and timing waterfall.",
+      "meta": {
+        "title": "Visionneuse de réponse d’API",
+        "description": "Statut, durée, en-têtes et corps d’une réponse d’API, en onglets.",
+        "category": "composants",
+        "source": "elements",
+        "family": "dev",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2025 Crafter Station"
+      }
+    },
+    {
+      "name": "elements-cli-output",
+      "type": "registry:ui",
+      "title": "Sortie de terminal",
+      "description": "Lignes de commande et de sortie colorées par type, avec copie.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/elements/cli-output.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/elements/cli-output.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "ANSI color parsing, auto-scroll, max lines limit, copy/clear controls, timestamp display.",
+      "meta": {
+        "title": "Sortie de terminal",
+        "description": "Lignes de commande et de sortie colorées par type, avec copie.",
+        "category": "composants",
+        "source": "elements",
+        "family": "dev",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2025 Crafter Station"
+      }
+    },
+    {
+      "name": "elements-code-diff-viewer",
+      "type": "registry:ui",
+      "title": "Visionneuse de différences de code",
+      "description": "Avant et après d’un fichier, lignes ajoutées et retirées, coloration syntaxique.",
+      "dependencies": [
+        "shiki"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/elements/code-diff-viewer.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/elements/code-diff-viewer.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Unified or split view modes, line numbers, and Shiki-powered syntax highlighting for any language.",
+      "meta": {
+        "title": "Visionneuse de différences de code",
+        "description": "Avant et après d’un fichier, lignes ajoutées et retirées, coloration syntaxique.",
+        "category": "composants",
+        "source": "elements",
+        "family": "dev",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2025 Crafter Station"
+      }
+    },
+    {
+      "name": "elements-env-editor",
+      "type": "registry:ui",
+      "title": "Éditeur de variables d’environnement",
+      "description": "Clés et valeurs masquées, ajout, révélation et copie, détection des secrets.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/elements/env-editor.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/elements/env-editor.tsx"
+        }
+      ],
+      "docs": "Key-value editing grid, password masking, .env file import/export, add/remove variables.",
+      "meta": {
+        "title": "Éditeur de variables d’environnement",
+        "description": "Clés et valeurs masquées, ajout, révélation et copie, détection des secrets.",
+        "category": "composants",
+        "source": "elements",
+        "family": "dev",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2025 Crafter Station"
+      }
+    },
+    {
+      "name": "elements-error-boundary-ui",
+      "type": "registry:ui",
+      "title": "Écran d’erreur d’application",
+      "description": "Message d’erreur, pile repliable, réessayer et signaler.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/elements/error-boundary-ui.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/elements/error-boundary-ui.tsx"
+        }
+      ],
+      "docs": "Stack trace parsing, retry button, copy error, dev/prod modes with different verbosity.",
+      "meta": {
+        "title": "Écran d’erreur d’application",
+        "description": "Message d’erreur, pile repliable, réessayer et signaler.",
+        "category": "composants",
+        "source": "elements",
+        "family": "dev",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2025 Crafter Station"
+      }
+    },
+    {
+      "name": "elements-guardrails",
+      "type": "registry:ui",
+      "title": "Garde-fous d’un agent",
+      "description": "Règles de sécurité vérifiées sur une réponse : passées, signalées ou bloquées.",
+      "dependencies": [
+        "@radix-ui/react-collapsible",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/elements/ai-guardrails.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/elements/ai-guardrails.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Compound component for guardrail displays. Sub-components: AiGuardrails, AiGuardrailsHeader, AiGuardrailsContent, AiGuardrailCheck, AiGuardrailDiff, AiGuardrailsEmpty. Check statuses: blocked, modified, approved, pending.",
+      "meta": {
+        "title": "Garde-fous d’un agent",
+        "description": "Règles de sécurité vérifiées sur une réponse : passées, signalées ou bloquées.",
+        "category": "composants",
+        "source": "elements",
+        "family": "ia",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2025 Crafter Station"
+      }
+    },
+    {
+      "name": "elements-handoff-chain",
+      "type": "registry:ui",
+      "title": "Chaîne de passation entre agents",
+      "description": "Les agents qui se passent une tâche, étape par étape, avec le motif de chaque passage.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/elements/ai-handoff-chain.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/elements/ai-handoff-chain.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Compound component for displaying agent handoff sequences. Features: chain visualization with arrows, active agent highlighting, hover for handoff reason, selectable nodes for details, and optional timeline view.",
+      "meta": {
+        "title": "Chaîne de passation entre agents",
+        "description": "Les agents qui se passent une tâche, étape par étape, avec le motif de chaque passage.",
+        "category": "composants",
+        "source": "elements",
+        "family": "ia",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2025 Crafter Station"
+      }
+    },
+    {
+      "name": "elements-json-viewer",
+      "type": "registry:ui",
+      "title": "Visionneuse JSON",
+      "description": "Arbre JSON repliable avec types colorés, recherche et copie.",
+      "files": [
+        {
+          "path": "registry/dahomey/elements/json-viewer.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/elements/json-viewer.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Collapsible tree view with type-based coloring, search filter, and copy JSONPath on hover.",
+      "meta": {
+        "title": "Visionneuse JSON",
+        "description": "Arbre JSON repliable avec types colorés, recherche et copie.",
+        "category": "composants",
+        "source": "elements",
+        "family": "dev",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2025 Crafter Station"
+      }
+    },
+    {
+      "name": "elements-latency-meter",
+      "type": "registry:ui",
+      "title": "Mesure de latence d’un modèle",
+      "description": "Temps jusqu’au premier jeton, total et comparaison entre modèles.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/elements/ai-latency-meter.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/elements/ai-latency-meter.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Compound component for visualizing AI response latency. Performance levels: fast (<1s, green), moderate (<3s, yellow), slow (>3s, red). Shows TTFB (time to first byte) and total duration. Supports compact (inline badge) and expanded (full bar chart) variants with loading animation.",
+      "meta": {
+        "title": "Mesure de latence d’un modèle",
+        "description": "Temps jusqu’au premier jeton, total et comparaison entre modèles.",
+        "category": "composants",
+        "source": "elements",
+        "family": "ia",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2025 Crafter Station"
+      }
+    },
+    {
+      "name": "elements-loader-cli-spinner",
+      "type": "registry:block",
+      "title": "Indicateurs de terminal",
+      "description": "Animations de chargement en caractères de terminal, à plusieurs styles.",
+      "files": [
+        {
+          "path": "registry/dahomey/elements/loader-cli-spinner.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/elements/loader-cli-spinner.tsx"
+        },
+        {
+          "path": "registry/dahomey/elements/cli-spinner-data.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/elements/cli-spinner-data.ts"
+        }
+      ],
+      "docs": "Single component exposing 90 classic terminal spinner variants via a `variant` prop. Frames adapted from sindresorhus/cli-spinners (MIT). Use `speed` to scale the animation, `paused` to freeze, and `size` for font-sized scaling. The component renders as a single monospace glyph wrapped in `role=status` for a11y.",
+      "meta": {
+        "title": "Indicateurs de terminal",
+        "description": "Animations de chargement en caractères de terminal, à plusieurs styles.",
+        "category": "composants",
+        "source": "elements",
+        "family": "chargements",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2025 Crafter Station"
+      }
+    },
+    {
+      "name": "elements-loader-glitch-text",
+      "type": "registry:block",
+      "title": "Texte de chargement brouillé",
+      "description": "Un mot de chargement qui se brouille et se recompose.",
+      "files": [
+        {
+          "path": "registry/dahomey/elements/loader-glitch-text.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/elements/loader-glitch-text.tsx"
+        }
+      ],
+      "docs": "Cyberpunk-style glitch text loader with channel split, scan-line overlay, and random character scramble. Intensity levels: subtle, medium, heavy.",
+      "meta": {
+        "title": "Texte de chargement brouillé",
+        "description": "Un mot de chargement qui se brouille et se recompose.",
+        "category": "composants",
+        "source": "elements",
+        "family": "chargements",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2025 Crafter Station",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "elements-loader-helix",
+      "type": "registry:block",
+      "title": "Chargement en double hélice",
+      "description": "Des points tournent en double hélice.",
+      "files": [
+        {
+          "path": "registry/dahomey/elements/loader-helix.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/elements/loader-helix.tsx"
+        }
+      ],
+      "docs": "DNA helix loader with interleaved sinusoidal dot paths. Variants: dna (two strands + rungs), ribbon (gradient), minimal (dots only). CSS-only.",
+      "meta": {
+        "title": "Chargement en double hélice",
+        "description": "Des points tournent en double hélice.",
+        "category": "composants",
+        "source": "elements",
+        "family": "chargements",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2025 Crafter Station"
+      }
+    },
+    {
+      "name": "elements-loader-morphing-blob",
+      "type": "registry:block",
+      "title": "Chargement en forme qui se transforme",
+      "description": "Une forme qui change lentement de contour pendant l’attente.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/elements/loader-morphing-blob.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/elements/loader-morphing-blob.tsx"
+        }
+      ],
+      "docs": "Liquid sphere loader with smooth organic deformation, specular highlights, and depth shadows. Variants: mercury (metallic), aurora (iridescent), monochrome (themed). Sizes: sm/md/lg.",
+      "meta": {
+        "title": "Chargement en forme qui se transforme",
+        "description": "Une forme qui change lentement de contour pendant l’attente.",
+        "category": "composants",
+        "source": "elements",
+        "family": "chargements",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2025 Crafter Station",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "elements-loader-terminal-decode",
+      "type": "registry:block",
+      "title": "Décodage de terminal",
+      "description": "Un texte se décode caractère par caractère pendant le chargement.",
+      "files": [
+        {
+          "path": "registry/dahomey/elements/loader-terminal-decode.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/elements/loader-terminal-decode.tsx"
+        }
+      ],
+      "docs": "Cipher-cracking text decoder with configurable charset (symbols, binary, hex), speed, and loop behavior. Monospace terminal aesthetic.",
+      "meta": {
+        "title": "Décodage de terminal",
+        "description": "Un texte se décode caractère par caractère pendant le chargement.",
+        "category": "composants",
+        "source": "elements",
+        "family": "chargements",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2025 Crafter Station"
+      }
+    },
+    {
+      "name": "elements-memory-viewer",
+      "type": "registry:ui",
+      "title": "Mémoire d’un agent",
+      "description": "Souvenirs d’un agent rangés par type, avec date et importance.",
+      "dependencies": [
+        "@radix-ui/react-collapsible",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/elements/ai-memory-viewer.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/elements/ai-memory-viewer.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Compound component for memory management. Memory types: working, history, system. Sources: user, system, conversation. Features: collapsible sections, search/filter, add/remove items, timestamps, and compact variant.",
+      "meta": {
+        "title": "Mémoire d’un agent",
+        "description": "Souvenirs d’un agent rangés par type, avec date et importance.",
+        "category": "composants",
+        "source": "elements",
+        "family": "ia",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2025 Crafter Station"
+      }
+    },
+    {
+      "name": "elements-og-image-explorer",
+      "type": "registry:block",
+      "title": "Explorateur d’images de partage",
+      "description": "Les images Open Graph d’un site, classées par section, avec leur aperçu.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/elements/og-image-explorer.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/elements/og-image-explorer.tsx"
+        },
+        {
+          "path": "registry/dahomey/elements/og-category-section.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/elements/og-category-section.tsx"
+        },
+        {
+          "path": "registry/dahomey/elements/og-image-card.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/elements/og-image-card.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Configure the `routes` prop with your app's routes and OG image URLs. The component auto-groups by route category and shows green/red borders for loaded/broken images.",
+      "meta": {
+        "title": "Explorateur d’images de partage",
+        "description": "Les images Open Graph d’un site, classées par section, avec leur aperçu.",
+        "category": "composants",
+        "source": "elements",
+        "family": "dev",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2025 Crafter Station"
+      }
+    },
+    {
+      "name": "elements-pipeline",
+      "type": "registry:ui",
+      "title": "Pipeline d’étapes",
+      "description": "Étapes d’un traitement avec leur état, leur durée et leur détail repliable.",
+      "dependencies": [
+        "@radix-ui/react-collapsible",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/elements/ai-pipeline.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/elements/ai-pipeline.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Compound component for pipeline visualization. Orientations: horizontal, vertical. Stage states: pending, active, completed, error. Features progress bar, animated connectors, expandable stage details, and compact variant.",
+      "meta": {
+        "title": "Pipeline d’étapes",
+        "description": "Étapes d’un traitement avec leur état, leur durée et leur détail repliable.",
+        "category": "composants",
+        "source": "elements",
+        "family": "ia",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2025 Crafter Station"
+      }
+    },
+    {
+      "name": "elements-prompt-diff",
+      "type": "registry:ui",
+      "title": "Différences entre deux consignes",
+      "description": "Deux versions d’une consigne comparées, mots ajoutés et retirés.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/elements/ai-prompt-diff.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/elements/ai-prompt-diff.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "A compound component for comparing prompts. Supports unified and side-by-side diff views with LCS-based diff algorithm. Use AiPromptDiff as root with AiPromptDiffHeader, AiPromptDiffViewToggle, AiPromptDiffContent, and AiPromptDiffCopyButton sub-components.",
+      "meta": {
+        "title": "Différences entre deux consignes",
+        "description": "Deux versions d’une consigne comparées, mots ajoutés et retirés.",
+        "category": "composants",
+        "source": "elements",
+        "family": "ia",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2025 Crafter Station"
+      }
+    },
+    {
+      "name": "elements-request-inspector",
+      "type": "registry:ui",
+      "title": "Inspecteur de requête",
+      "description": "Requête et réponse d’un appel de modèle : paramètres, jetons, durée et contenu.",
+      "dependencies": [
+        "@radix-ui/react-collapsible",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/elements/ai-request-inspector.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/elements/ai-request-inspector.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Compound component for inspecting AI API requests. Features collapsible request/response sections, JSON formatting with copy-to-clipboard, HTTP method and URL display, status code badges with color coding (green: 2xx, yellow: 3xx, red: 4xx/5xx), duration and timestamp display.",
+      "meta": {
+        "title": "Inspecteur de requête",
+        "description": "Requête et réponse d’un appel de modèle : paramètres, jetons, durée et contenu.",
+        "category": "composants",
+        "source": "elements",
+        "family": "ia",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2025 Crafter Station"
+      }
+    },
+    {
+      "name": "elements-routing-indicator",
+      "type": "registry:ui",
+      "title": "Indicateur de routage",
+      "description": "Vers quel agent ou modèle une demande a été envoyée, et pourquoi.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/elements/ai-routing-indicator.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/elements/ai-routing-indicator.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Compound component for routing visualization. Sub-components: AiRoutingIndicator, AiRoutingIndicatorHeader, AiRoutingIndicatorContent, AiRoutingInput, AiRoutingFlow, AiRoutingIndicatorEmpty, AiRoutingMatch. Supports animated routing state.",
+      "meta": {
+        "title": "Indicateur de routage",
+        "description": "Vers quel agent ou modèle une demande a été envoyée, et pourquoi.",
+        "category": "composants",
+        "source": "elements",
+        "family": "ia",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2025 Crafter Station"
+      }
+    },
+    {
+      "name": "elements-schema-viewer",
+      "type": "registry:ui",
+      "title": "Visionneuse de schéma",
+      "description": "Champs d’un schéma avec types, contraintes et imbrication.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/elements/schema-viewer.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/elements/schema-viewer.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Collapsible tree view, type badges, required indicators, constraints display, example values.",
+      "meta": {
+        "title": "Visionneuse de schéma",
+        "description": "Champs d’un schéma avec types, contraintes et imbrication.",
+        "category": "composants",
+        "source": "elements",
+        "family": "dev",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2025 Crafter Station"
+      }
+    },
+    {
+      "name": "elements-stream-debugger",
+      "type": "registry:ui",
+      "title": "Débogueur de flux",
+      "description": "Les morceaux d’une réponse en flux, horodatés, avec leur débit.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/elements/ai-stream-debugger.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/elements/ai-stream-debugger.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Compound component for debugging AI streaming responses. Chunk types: text, tool_call, tool_result, error, finish. Features auto-scroll with pause/resume, clear button, live/paused status indicator, configurable max chunks. Each chunk shows millisecond-precision timestamps.",
+      "meta": {
+        "title": "Débogueur de flux",
+        "description": "Les morceaux d’une réponse en flux, horodatés, avec leur débit.",
+        "category": "composants",
+        "source": "elements",
+        "family": "ia",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2025 Crafter Station"
+      }
+    },
+    {
+      "name": "elements-tool-inspector",
+      "type": "registry:ui",
+      "title": "Inspecteur d’outil",
+      "description": "Paramètres, résultat et durée d’un appel d’outil, en détail.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/elements/ai-tool-inspector.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/elements/ai-tool-inspector.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "A compound component for debugging AI tool calls. Features include tool name and description display, input/output JSON with copy functionality, execution time tracking, and status indicators (pending, running, success, error). Use AiToolInspector as the root with AiToolInspectorHeader, AiToolInspectorList, and AiToolInspectorItem sub-components.",
+      "meta": {
+        "title": "Inspecteur d’outil",
+        "description": "Paramètres, résultat et durée d’un appel d’outil, en détail.",
+        "category": "composants",
+        "source": "elements",
+        "family": "ia",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2025 Crafter Station"
+      }
+    },
+    {
+      "name": "elements-webhook-tester",
+      "type": "registry:ui",
+      "title": "Testeur de webhooks",
+      "description": "Envoyer un webhook, voir les livraisons, leurs en-têtes et leur réponse.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/elements/webhook-tester.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/elements/webhook-tester.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Complete request builder: method selector, URL input, headers editor, JSON body, response display.",
+      "meta": {
+        "title": "Testeur de webhooks",
+        "description": "Envoyer un webhook, voir les livraisons, leurs en-têtes et leur réponse.",
+        "category": "composants",
+        "source": "elements",
+        "family": "dev",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2025 Crafter Station"
+      }
+    }
+  ]
+}

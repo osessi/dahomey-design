@@ -1,0 +1,493 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dahomey",
+  "homepage": "https://design.dahomey.dev",
+  "items": [
+    {
+      "name": "map-core",
+      "type": "registry:ui",
+      "title": "Map core",
+      "description": "Shared model of the map family: the MapData format (TopoJSON in WGS 84 with regions and neighbouring land, from Natural Earth), oblique Equal Earth, Mercator and orthographic projections centred on the map, fitting to a frame, decoding regions and borders, quantile and equal-interval classes with flat theme fills, square-root bubble scale, great-circle interpolation and screen-space point clustering. No React.",
+      "dependencies": [
+        "d3-geo",
+        "topojson-client"
+      ],
+      "devDependencies": [
+        "@types/d3-geo",
+        "@types/topojson-client",
+        "@types/topojson-specification",
+        "@types/geojson"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/maps/map-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/maps/map-core.ts"
+        }
+      ],
+      "meta": {
+        "title": "Map core",
+        "description": "Shared model of the map family: the MapData format (TopoJSON in WGS 84 with regions and neighbouring land, from Natural Earth), oblique Equal Earth, Mercator and orthographic projections centred on the map, fitting to a frame, decoding regions and borders, quantile and equal-interval classes with flat theme fills, square-root bubble scale, great-circle interpolation and screen-space point clustering. No React.",
+        "category": "maps",
+        "core": true,
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "map",
+          "geo",
+          "projection",
+          "topojson",
+          "natural earth"
+        ]
+      }
+    },
+    {
+      "name": "map",
+      "type": "registry:ui",
+      "title": "Map",
+      "description": "Base map: regions and neighbouring land as flat theme fills, oblique Equal Earth, Mercator or a draggable globe; pan and zoom (drag, Ctrl/⌘ + wheel, pinch, double click, buttons, + − 0 keys) with a short tween; keyboard focus that moves to the nearest region in the arrow's direction; region names where they fit; a hover state shared with layers and the tooltip; and a list of the regions as an alternative to the drawing. Layers (markers, bubbles, flows) draw in map units through useMap().",
+      "dependencies": [
+        "d3-geo"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/map-core.json"
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "files": [
+        {
+          "path": "registry/dahomey/ui/maps/map.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/maps/map.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Map",
+        "description": "Base map: regions and neighbouring land as flat theme fills, oblique Equal Earth, Mercator or a draggable globe; pan and zoom (drag, Ctrl/⌘ + wheel, pinch, double click, buttons, + − 0 keys) with a short tween; keyboard focus that moves to the nearest region in the arrow's direction; region names where they fit; a hover state shared with layers and the tooltip; and a list of the regions as an alternative to the drawing. Layers (markers, bubbles, flows) draw in map units through useMap().",
+        "category": "maps",
+        "core": false,
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "map",
+          "carte",
+          "zoom",
+          "pan",
+          "keyboard"
+        ]
+      }
+    },
+    {
+      "name": "map-tooltip",
+      "type": "registry:ui",
+      "title": "Map tooltip",
+      "description": "Map tooltip: follows the pointer over a region, marker, bubble or flow, and anchors on the region that has keyboard focus; stays inside the frame and flips below near the top. Default content is the title and a detail line; pass a render function for custom content. Hidden from assistive technologies because the focused element's name already carries the same text.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/map.json"
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "files": [
+        {
+          "path": "registry/dahomey/ui/maps/map-tooltip.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/maps/map-tooltip.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Map tooltip",
+        "description": "Map tooltip: follows the pointer over a region, marker, bubble or flow, and anchors on the region that has keyboard focus; stays inside the frame and flips below near the top. Default content is the title and a detail line; pass a render function for custom content. Hidden from assistive technologies because the focused element's name already carries the same text.",
+        "category": "maps",
+        "core": false,
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "map",
+          "tooltip",
+          "hover"
+        ]
+      }
+    },
+    {
+      "name": "choropleth",
+      "type": "registry:ui",
+      "title": "Choropleth",
+      "description": "Choropleth: regions filled by the class of their value (quantiles or equal intervals, 2 to 9 classes) in flat steps of the theme accent; a legend of classes with their ranges, where pointing at or pressing a class brings its regions forward; « Sans donnée » for missing values; tooltip with the formatted value; and a table of regions sorted by value as the list alternative.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/map.json",
+        "https://design.dahomey.dev/r/map-tooltip.json"
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "files": [
+        {
+          "path": "registry/dahomey/ui/maps/choropleth.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/maps/choropleth.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Choropleth",
+        "description": "Choropleth: regions filled by the class of their value (quantiles or equal intervals, 2 to 9 classes) in flat steps of the theme accent; a legend of classes with their ranges, where pointing at or pressing a class brings its regions forward; « Sans donnée » for missing values; tooltip with the formatted value; and a table of regions sorted by value as the list alternative.",
+        "category": "maps",
+        "core": false,
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "map",
+          "choropleth",
+          "legend",
+          "data",
+          "statistics"
+        ]
+      }
+    },
+    {
+      "name": "map-markers",
+      "type": "registry:ui",
+      "title": "Map markers",
+      "description": "Map markers: points by longitude and latitude, gathered into clusters when closer than a pixel radius (biggest first), a cluster zooms onto its members when pressed; major points drawn as a ring; labels placed beside markers where they do not collide, by weight; constant size under zoom; large touch targets; roving focus with the arrows, Enter to open.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/map.json"
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "files": [
+        {
+          "path": "registry/dahomey/ui/maps/map-markers.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/maps/map-markers.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Map markers",
+        "description": "Map markers: points by longitude and latitude, gathered into clusters when closer than a pixel radius (biggest first), a cluster zooms onto its members when pressed; major points drawn as a ring; labels placed beside markers where they do not collide, by weight; constant size under zoom; large touch targets; roving focus with the arrows, Enter to open.",
+        "category": "maps",
+        "core": false,
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "map",
+          "markers",
+          "cluster",
+          "points",
+          "places"
+        ]
+      }
+    },
+    {
+      "name": "region-select",
+      "type": "registry:ui",
+      "title": "Region select",
+      "description": "Region select: click (or Enter, Space) to add or remove regions; the regions are the options of a multi-select listbox; a live summary of the selection with a clear button; the same choice from a checkbox list under the map; controlled (value) or uncontrolled (defaultValue), with an optional maximum (1 for a single choice).",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/map.json",
+        "https://design.dahomey.dev/r/map-tooltip.json"
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "files": [
+        {
+          "path": "registry/dahomey/ui/maps/region-select.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/maps/region-select.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Region select",
+        "description": "Region select: click (or Enter, Space) to add or remove regions; the regions are the options of a multi-select listbox; a live summary of the selection with a clear button; the same choice from a checkbox list under the map; controlled (value) or uncontrolled (defaultValue), with an optional maximum (1 for a single choice).",
+        "category": "maps",
+        "core": false,
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "map",
+          "select",
+          "form",
+          "regions",
+          "multi-select"
+        ]
+      }
+    },
+    {
+      "name": "bubble-map",
+      "type": "registry:ui",
+      "title": "Bubble map",
+      "description": "Bubble map: proportional circles whose area follows the value (square-root scale), largest drawn first so small ones stay on top, constant size under zoom, a size legend with three round reference values, tooltip with the formatted value, and a table sorted by value as the list alternative.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/map.json",
+        "https://design.dahomey.dev/r/map-tooltip.json"
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "files": [
+        {
+          "path": "registry/dahomey/ui/maps/bubble-map.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/maps/bubble-map.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Bubble map",
+        "description": "Bubble map: proportional circles whose area follows the value (square-root scale), largest drawn first so small ones stay on top, constant size under zoom, a size legend with three round reference values, tooltip with the formatted value, and a table sorted by value as the list alternative.",
+        "category": "maps",
+        "core": false,
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "map",
+          "bubble",
+          "proportional symbols",
+          "data"
+        ]
+      }
+    },
+    {
+      "name": "globe",
+      "type": "registry:ui",
+      "title": "Globe",
+      "description": "Globe: orthographic world that turns slowly on its own, spins when dragged (with inertia) or with the arrow keys, pauses with a button, highlights regions in the accent and shows markers on the visible side only. It animates only while on screen and while the page is visible, and stays still under prefers-reduced-motion. Updated in place each frame, without a React render.",
+      "dependencies": [
+        "d3-geo"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/map-core.json"
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "files": [
+        {
+          "path": "registry/dahomey/ui/maps/globe.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/maps/globe.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Globe",
+        "description": "Globe: orthographic world that turns slowly on its own, spins when dragged (with inertia) or with the arrow keys, pauses with a button, highlights regions in the accent and shows markers on the visible side only. It animates only while on screen and while the page is visible, and stays still under prefers-reduced-motion. Updated in place each frame, without a React render.",
+        "category": "maps",
+        "core": false,
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "map",
+          "globe",
+          "orthographic",
+          "3d",
+          "rotate"
+        ]
+      }
+    },
+    {
+      "name": "flow-map",
+      "type": "registry:ui",
+      "title": "Flow map",
+      "description": "Flow map: curved arcs from origin to destination, width following the value (square root), an arrowhead at the end, and a pulse travelling along each arc (SVG, staggered); still under prefers-reduced-motion. Endpoints drawn once, tooltip on each arc, and a table of flows as the list alternative.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/map.json",
+        "https://design.dahomey.dev/r/map-tooltip.json"
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "files": [
+        {
+          "path": "registry/dahomey/ui/maps/flow-map.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/maps/flow-map.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Flow map",
+        "description": "Flow map: curved arcs from origin to destination, width following the value (square root), an arrowhead at the end, and a pulse travelling along each arc (SVG, staggered); still under prefers-reduced-motion. Endpoints drawn once, tooltip on each arc, and a table of flows as the list alternative.",
+        "category": "maps",
+        "core": false,
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "map",
+          "flow",
+          "arcs",
+          "routes",
+          "animation"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,2088 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dahomey",
+  "homepage": "https://design.dahomey.dev",
+  "items": [
+    {
+      "name": "fa-sign",
+      "type": "registry:ui",
+      "title": "Fa sign",
+      "description": "Draws any of the 256 signs of Fa, the divination system of Benin: two columns of four marks, each single (I) or double (II). Give the sign by index, by pattern (`pattern=\"2222 1111\"`, left column then right) or by its Fon name, right column first (`name=\"Gbe-Yeku\"`, `name=\"Gbe-Medji\"`). Flat SVG in currentColor, any size; changing the sign morphs the marks smoothly. Ships the sign model: the 16 principal signs (DU) with their Fon and Yoruba names and sources, readDu, signFromName, signFromPattern, signFromString (deterministic sign for any string), signToIndex, signFromIndex, signToBits, and faSignToSvg for a standalone SVG.",
+      "files": [
+        {
+          "path": "registry/dahomey/lib/fa.ts",
+          "type": "registry:lib"
+        },
+        {
+          "path": "registry/dahomey/ui/fa-sign.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/fa-sign.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Fa sign",
+        "description": "Draws any of the 256 signs of Fa, the divination system of Benin: two columns of four marks, each single (I) or double (II). Give the sign by index, by pattern (`pattern=\"2222 1111\"`, left column then right) or by its Fon name, right column first (`name=\"Gbe-Yeku\"`, `name=\"Gbe-Medji\"`). Flat SVG in currentColor, any size; changing the sign morphs the marks smoothly. Ships the sign model: the 16 principal signs (DU) with their Fon and Yoruba names and sources, readDu, signFromName, signFromPattern, signFromString (deterministic sign for any string), signToIndex, signFromIndex, signToBits, and faSignToSvg for a standalone SVG.",
+        "category": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-02",
+        "tags": [
+          "fa",
+          "sign",
+          "glyph",
+          "icon",
+          "svg",
+          "pattern",
+          "identicon",
+          "hash",
+          "deterministic",
+          "benin",
+          "dahomey",
+          "signature",
+          "du",
+          "medji",
+          "ifa",
+          "odu",
+          "256"
+        ]
+      }
+    },
+    {
+      "name": "fa-loader",
+      "type": "registry:ui",
+      "title": "Fa loader",
+      "description": "A loading indicator drawn as a Fa sign: its eight marks light up one after the other while the sign morphs into the next one, walking through all 256 signs. role=\"status\" with an accessible label, three sizes (sm, md, lg), theme primary colour by default or any colour; under prefers-reduced-motion it shows one fixed sign, with no animation. Use it in buttons, cards and page loading states.",
+      "files": [
+        {
+          "path": "registry/dahomey/lib/fa.ts",
+          "type": "registry:lib"
+        },
+        {
+          "path": "registry/dahomey/ui/fa-sign.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/fa-sign.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/fa-loader.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/fa-loader.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Fa loader",
+        "description": "A loading indicator drawn as a Fa sign: its eight marks light up one after the other while the sign morphs into the next one, walking through all 256 signs. role=\"status\" with an accessible label, three sizes (sm, md, lg), theme primary colour by default or any colour; under prefers-reduced-motion it shows one fixed sign, with no animation. Use it in buttons, cards and page loading states.",
+        "category": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-02",
+        "tags": [
+          "loader",
+          "spinner",
+          "loading",
+          "progress",
+          "status",
+          "busy",
+          "pending",
+          "animation",
+          "fa",
+          "signature"
+        ]
+      }
+    },
+    {
+      "name": "avatar-du",
+      "type": "registry:ui",
+      "title": "Avatar Dù",
+      "description": "A deterministic avatar: any seed (name, email, user id) always gives the same Fa sign, on a tint of one of the theme's three brand colours (primary, brand-2, brand-3). Rounded square, four sizes (sm, md, lg, xl), optional initials, accessible name. No image to store or upload; a placeholder or identicon replacement for user lists, comments and profiles.",
+      "files": [
+        {
+          "path": "registry/dahomey/lib/fa.ts",
+          "type": "registry:lib"
+        },
+        {
+          "path": "registry/dahomey/ui/fa-sign.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/fa-sign.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/avatar-du.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/avatar-du.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Avatar Dù",
+        "description": "A deterministic avatar: any seed (name, email, user id) always gives the same Fa sign, on a tint of one of the theme's three brand colours (primary, brand-2, brand-3). Rounded square, four sizes (sm, md, lg, xl), optional initials, accessible name. No image to store or upload; a placeholder or identicon replacement for user lists, comments and profiles.",
+        "category": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-02",
+        "tags": [
+          "avatar",
+          "identicon",
+          "profile",
+          "user",
+          "placeholder",
+          "initials",
+          "deterministic",
+          "hash",
+          "fa",
+          "signature"
+        ]
+      }
+    },
+    {
+      "name": "orb",
+      "type": "registry:ui",
+      "title": "Ifa orb",
+      "description": "Ifa orb: an interactive WebGL (three.js) orb with eyes that expresses an AI assistant's state. Complete component: one Orb driven by the `state` prop across all 7 states (sleeping, listening, thinking, consulting, acting, confirming, speaking), with three eye styles, a breathing or still rest, six named palettes or the live theme colours, an optional slow colour drift, and a static SVG fallback when WebGL2 is unavailable or reduced motion is requested. Props: `eyes` ('soft' default, 'almond', 'pills'), `rest` ('breathe' default, or 'still': only the eyes blink at rest), `palette` ('theme' default: the live --primary/--brand-2; or 'indigo', 'violet', 'blue', 'laterite', 'kente', 'ouidah'; or two hex colours), `drift` (the inks glide indigo → violet → blue over 30 s, frozen under reduced motion).",
+      "dependencies": [
+        "three"
+      ],
+      "devDependencies": [
+        "@types/three"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/orb/orb.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/orb/orb.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/orb/orb-fallback.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/orb/orb-fallback.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/orb/renderer.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/orb/renderer.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/orb/look.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/orb/look.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/orb/shaders.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/orb/shaders.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Ifa orb",
+        "description": "Ifa orb: an interactive WebGL (three.js) orb with eyes that expresses an AI assistant's state. Complete component: one Orb driven by the `state` prop across all 7 states (sleeping, listening, thinking, consulting, acting, confirming, speaking), with three eye styles, a breathing or still rest, six named palettes or the live theme colours, an optional slow colour drift, and a static SVG fallback when WebGL2 is unavailable or reduced motion is requested. Props: `eyes` ('soft' default, 'almond', 'pills'), `rest` ('breathe' default, or 'still': only the eyes blink at rest), `palette` ('theme' default: the live --primary/--brand-2; or 'indigo', 'violet', 'blue', 'laterite', 'kente', 'ouidah'; or two hex colours), `drift` (the inks glide indigo → violet → blue over 30 s, frozen under reduced motion).",
+        "category": "effets",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-02",
+        "tags": [
+          "orb",
+          "ifa",
+          "three",
+          "webgl",
+          "shader",
+          "ai",
+          "agent",
+          "assistant",
+          "voice",
+          "state",
+          "status",
+          "indicator",
+          "avatar",
+          "animation",
+          "interactive",
+          "all-states",
+          "state-machine",
+          "gaze",
+          "eyes",
+          "reduced-motion",
+          "fallback",
+          "palette",
+          "colors",
+          "drift",
+          "breathing",
+          "customizable"
+        ]
+      }
+    },
+    {
+      "name": "orb-sleeping",
+      "type": "registry:ui",
+      "title": "Ifa orb, sleeping",
+      "description": "The Ifa orb fixed on its `sleeping` state. Dormant look. Use when the assistant is idle or waiting to be woken. Standalone per-state component: ships the shared orb core, no state prop needed. Accepts the same look props as Orb: `eyes`, `rest`, `palette` and `drift`.",
+      "dependencies": [
+        "three"
+      ],
+      "devDependencies": [
+        "@types/three"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/orb/orb.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/orb/orb.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/orb/orb-fallback.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/orb/orb-fallback.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/orb/renderer.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/orb/renderer.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/orb/look.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/orb/look.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/orb/shaders.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/orb/shaders.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/orb/orb-sleeping.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/orb/orb-sleeping.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Ifa orb, sleeping",
+        "description": "The Ifa orb fixed on its `sleeping` state. Dormant look. Use when the assistant is idle or waiting to be woken. Standalone per-state component: ships the shared orb core, no state prop needed. Accepts the same look props as Orb: `eyes`, `rest`, `palette` and `drift`.",
+        "category": "effets",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-02",
+        "tags": [
+          "orb",
+          "ifa",
+          "three",
+          "webgl",
+          "shader",
+          "ai",
+          "agent",
+          "assistant",
+          "voice",
+          "state",
+          "status",
+          "indicator",
+          "avatar",
+          "animation",
+          "interactive",
+          "sleeping",
+          "single-state",
+          "eyes",
+          "palette",
+          "colors",
+          "drift",
+          "breathing",
+          "customizable"
+        ]
+      }
+    },
+    {
+      "name": "orb-listening",
+      "type": "registry:ui",
+      "title": "Ifa orb, listening",
+      "description": "The Ifa orb fixed on its `listening` state. Attentive look. Use while capturing voice or text input from the user. Standalone per-state component: ships the shared orb core, no state prop needed. Accepts the same look props as Orb: `eyes`, `rest`, `palette` and `drift`.",
+      "dependencies": [
+        "three"
+      ],
+      "devDependencies": [
+        "@types/three"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/orb/orb.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/orb/orb.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/orb/orb-fallback.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/orb/orb-fallback.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/orb/renderer.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/orb/renderer.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/orb/look.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/orb/look.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/orb/shaders.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/orb/shaders.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/orb/orb-listening.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/orb/orb-listening.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Ifa orb, listening",
+        "description": "The Ifa orb fixed on its `listening` state. Attentive look. Use while capturing voice or text input from the user. Standalone per-state component: ships the shared orb core, no state prop needed. Accepts the same look props as Orb: `eyes`, `rest`, `palette` and `drift`.",
+        "category": "effets",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-02",
+        "tags": [
+          "orb",
+          "ifa",
+          "three",
+          "webgl",
+          "shader",
+          "ai",
+          "agent",
+          "assistant",
+          "voice",
+          "state",
+          "status",
+          "indicator",
+          "avatar",
+          "animation",
+          "interactive",
+          "listening",
+          "single-state",
+          "eyes",
+          "palette",
+          "colors",
+          "drift",
+          "breathing",
+          "customizable"
+        ]
+      }
+    },
+    {
+      "name": "orb-thinking",
+      "type": "registry:ui",
+      "title": "Ifa orb, thinking",
+      "description": "The Ifa orb fixed on its `thinking` state. Reasoning look. Use while the model is generating or processing a request. Standalone per-state component: ships the shared orb core, no state prop needed. Accepts the same look props as Orb: `eyes`, `rest`, `palette` and `drift`.",
+      "dependencies": [
+        "three"
+      ],
+      "devDependencies": [
+        "@types/three"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/orb/orb.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/orb/orb.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/orb/orb-fallback.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/orb/orb-fallback.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/orb/renderer.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/orb/renderer.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/orb/look.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/orb/look.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/orb/shaders.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/orb/shaders.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/orb/orb-thinking.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/orb/orb-thinking.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Ifa orb, thinking",
+        "description": "The Ifa orb fixed on its `thinking` state. Reasoning look. Use while the model is generating or processing a request. Standalone per-state component: ships the shared orb core, no state prop needed. Accepts the same look props as Orb: `eyes`, `rest`, `palette` and `drift`.",
+        "category": "effets",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-02",
+        "tags": [
+          "orb",
+          "ifa",
+          "three",
+          "webgl",
+          "shader",
+          "ai",
+          "agent",
+          "assistant",
+          "voice",
+          "state",
+          "status",
+          "indicator",
+          "avatar",
+          "animation",
+          "interactive",
+          "thinking",
+          "single-state",
+          "eyes",
+          "palette",
+          "colors",
+          "drift",
+          "breathing",
+          "customizable"
+        ]
+      }
+    },
+    {
+      "name": "orb-consulting",
+      "type": "registry:ui",
+      "title": "Ifa orb, consulting",
+      "description": "The Ifa orb fixed on its `consulting` state. Look-up look. Use while the assistant searches or retrieves context (RAG, web, files). Standalone per-state component: ships the shared orb core, no state prop needed. Accepts the same look props as Orb: `eyes`, `rest`, `palette` and `drift`.",
+      "dependencies": [
+        "three"
+      ],
+      "devDependencies": [
+        "@types/three"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/orb/orb.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/orb/orb.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/orb/orb-fallback.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/orb/orb-fallback.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/orb/renderer.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/orb/renderer.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/orb/look.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/orb/look.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/orb/shaders.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/orb/shaders.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/orb/orb-consulting.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/orb/orb-consulting.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Ifa orb, consulting",
+        "description": "The Ifa orb fixed on its `consulting` state. Look-up look. Use while the assistant searches or retrieves context (RAG, web, files). Standalone per-state component: ships the shared orb core, no state prop needed. Accepts the same look props as Orb: `eyes`, `rest`, `palette` and `drift`.",
+        "category": "effets",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-02",
+        "tags": [
+          "orb",
+          "ifa",
+          "three",
+          "webgl",
+          "shader",
+          "ai",
+          "agent",
+          "assistant",
+          "voice",
+          "state",
+          "status",
+          "indicator",
+          "avatar",
+          "animation",
+          "interactive",
+          "consulting",
+          "single-state",
+          "eyes",
+          "palette",
+          "colors",
+          "drift",
+          "breathing",
+          "customizable"
+        ]
+      }
+    },
+    {
+      "name": "orb-acting",
+      "type": "registry:ui",
+      "title": "Ifa orb, acting",
+      "description": "The Ifa orb fixed on its `acting` state. Working look. Use while the assistant runs tools or performs actions on the user's behalf. Standalone per-state component: ships the shared orb core, no state prop needed. Accepts the same look props as Orb: `eyes`, `rest`, `palette` and `drift`.",
+      "dependencies": [
+        "three"
+      ],
+      "devDependencies": [
+        "@types/three"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/orb/orb.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/orb/orb.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/orb/orb-fallback.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/orb/orb-fallback.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/orb/renderer.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/orb/renderer.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/orb/look.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/orb/look.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/orb/shaders.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/orb/shaders.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/orb/orb-acting.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/orb/orb-acting.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Ifa orb, acting",
+        "description": "The Ifa orb fixed on its `acting` state. Working look. Use while the assistant runs tools or performs actions on the user's behalf. Standalone per-state component: ships the shared orb core, no state prop needed. Accepts the same look props as Orb: `eyes`, `rest`, `palette` and `drift`.",
+        "category": "effets",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-02",
+        "tags": [
+          "orb",
+          "ifa",
+          "three",
+          "webgl",
+          "shader",
+          "ai",
+          "agent",
+          "assistant",
+          "voice",
+          "state",
+          "status",
+          "indicator",
+          "avatar",
+          "animation",
+          "interactive",
+          "acting",
+          "single-state",
+          "eyes",
+          "palette",
+          "colors",
+          "drift",
+          "breathing",
+          "customizable"
+        ]
+      }
+    },
+    {
+      "name": "orb-confirming",
+      "type": "registry:ui",
+      "title": "Ifa orb, confirming",
+      "description": "The Ifa orb fixed on its `confirming` state. Asking look. Use when the assistant needs the user to approve or deny an action before continuing. Standalone per-state component: ships the shared orb core, no state prop needed. Accepts the same look props as Orb: `eyes`, `rest`, `palette` and `drift`.",
+      "dependencies": [
+        "three"
+      ],
+      "devDependencies": [
+        "@types/three"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/orb/orb.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/orb/orb.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/orb/orb-fallback.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/orb/orb-fallback.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/orb/renderer.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/orb/renderer.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/orb/look.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/orb/look.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/orb/shaders.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/orb/shaders.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/orb/orb-confirming.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/orb/orb-confirming.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Ifa orb, confirming",
+        "description": "The Ifa orb fixed on its `confirming` state. Asking look. Use when the assistant needs the user to approve or deny an action before continuing. Standalone per-state component: ships the shared orb core, no state prop needed. Accepts the same look props as Orb: `eyes`, `rest`, `palette` and `drift`.",
+        "category": "effets",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-02",
+        "tags": [
+          "orb",
+          "ifa",
+          "three",
+          "webgl",
+          "shader",
+          "ai",
+          "agent",
+          "assistant",
+          "voice",
+          "state",
+          "status",
+          "indicator",
+          "avatar",
+          "animation",
+          "interactive",
+          "confirming",
+          "single-state",
+          "eyes",
+          "palette",
+          "colors",
+          "drift",
+          "breathing",
+          "customizable"
+        ]
+      }
+    },
+    {
+      "name": "orb-speaking",
+      "type": "registry:ui",
+      "title": "Ifa orb, speaking",
+      "description": "The Ifa orb fixed on its `speaking` state. Speaking look. Use while the assistant answers aloud or streams its reply. Standalone per-state component: ships the shared orb core, no state prop needed. Accepts the same look props as Orb: `eyes`, `rest`, `palette` and `drift`.",
+      "dependencies": [
+        "three"
+      ],
+      "devDependencies": [
+        "@types/three"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/orb/orb.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/orb/orb.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/orb/orb-fallback.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/orb/orb-fallback.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/orb/renderer.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/orb/renderer.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/orb/look.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/orb/look.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/orb/shaders.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/orb/shaders.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/orb/orb-speaking.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/orb/orb-speaking.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Ifa orb, speaking",
+        "description": "The Ifa orb fixed on its `speaking` state. Speaking look. Use while the assistant answers aloud or streams its reply. Standalone per-state component: ships the shared orb core, no state prop needed. Accepts the same look props as Orb: `eyes`, `rest`, `palette` and `drift`.",
+        "category": "effets",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-02",
+        "tags": [
+          "orb",
+          "ifa",
+          "three",
+          "webgl",
+          "shader",
+          "ai",
+          "agent",
+          "assistant",
+          "voice",
+          "state",
+          "status",
+          "indicator",
+          "avatar",
+          "animation",
+          "interactive",
+          "speaking",
+          "single-state",
+          "eyes",
+          "palette",
+          "colors",
+          "drift",
+          "breathing",
+          "customizable"
+        ]
+      }
+    },
+    {
+      "name": "silver",
+      "type": "registry:lib",
+      "title": "Silver hairline",
+      "description": "The Dahomey silver hairline: a 1px ring whose highlight really travels around the element (an animated @property --dahomey-angle driving a conic gradient). Installs lib/silver.css: import it once (import \"@/lib/silver.css\" in a layout with the Next.js App Router, or in _app with the Pages Router) and add the class dahomey-silver to any rounded element. The ring is drawn by ::after, so the element keeps its own background. Tones follow --foreground and can be overridden (--dahomey-silver-hi, --dahomey-silver-mid, --dahomey-silver-lo). No animation under prefers-reduced-motion. Reserved for premium accents: no glow, no gradient fill. Components that use it (Button silver) ship and import it themselves.",
+      "files": [
+        {
+          "path": "registry/dahomey/lib/silver.css",
+          "type": "registry:lib"
+        }
+      ],
+      "meta": {
+        "title": "Silver hairline",
+        "description": "The Dahomey silver hairline: a 1px ring whose highlight really travels around the element (an animated @property --dahomey-angle driving a conic gradient). Installs lib/silver.css: import it once (import \"@/lib/silver.css\" in a layout with the Next.js App Router, or in _app with the Pages Router) and add the class dahomey-silver to any rounded element. The ring is drawn by ::after, so the element keeps its own background. Tones follow --foreground and can be overridden (--dahomey-silver-hi, --dahomey-silver-mid, --dahomey-silver-lo). No animation under prefers-reduced-motion. Reserved for premium accents: no glow, no gradient fill. Components that use it (Button silver) ship and import it themselves.",
+        "category": "effets",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-02",
+        "tags": [
+          "silver",
+          "hairline",
+          "border",
+          "ring",
+          "outline",
+          "shine",
+          "sheen",
+          "premium",
+          "highlight",
+          "animated",
+          "conic-gradient",
+          "css",
+          "utility",
+          "reduced-motion",
+          "signature"
+        ]
+      }
+    },
+    {
+      "name": "button",
+      "type": "registry:ui",
+      "title": "Button",
+      "description": "Button with eight variants: primary, secondary (brand 2), tonal, silver, soft (quiet fill), link, icon (square at every size) and destructive. Also keeps the shadcn names and meanings: default, ghost (transparent, fills on hover), outline (hairline border), so shadcn components that call buttonVariants look right. Sizes xs, sm, md, lg, plus default, icon, icon-xs, icon-sm and icon-lg. Flat fills, no shadow, hover darkens the fill. `loading` shows a Fa loader in place of the label, keeps the width, sets aria-busy and blocks clicks while keeping keyboard focus. `shortcut` (\"Enter\", \"mod+k\", \"shift+?\") shows a key hint, sets aria-keyshortcuts and clicks the button from the keyboard; plain keys are left to focused fields, and hidden or inert buttons never fire. The silver variant carries the animated silver hairline from lib/silver.css, which button.tsx imports: this needs the Next.js App Router (with the Pages Router, import lib/silver.css in _app). Built on Base UI Button; buttonVariants styles links.",
+      "dependencies": [
+        "@base-ui/react",
+        "class-variance-authority"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/button.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/button.tsx"
+        },
+        {
+          "path": "registry/dahomey/lib/fa.ts",
+          "type": "registry:lib"
+        },
+        {
+          "path": "registry/dahomey/ui/fa-sign.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/fa-sign.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/fa-loader.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/fa-loader.tsx"
+        },
+        {
+          "path": "registry/dahomey/lib/silver.css",
+          "type": "registry:lib"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Button",
+        "description": "Button with eight variants: primary, secondary (brand 2), tonal, silver, soft (quiet fill), link, icon (square at every size) and destructive. Also keeps the shadcn names and meanings: default, ghost (transparent, fills on hover), outline (hairline border), so shadcn components that call buttonVariants look right. Sizes xs, sm, md, lg, plus default, icon, icon-xs, icon-sm and icon-lg. Flat fills, no shadow, hover darkens the fill. `loading` shows a Fa loader in place of the label, keeps the width, sets aria-busy and blocks clicks while keeping keyboard focus. `shortcut` (\"Enter\", \"mod+k\", \"shift+?\") shows a key hint, sets aria-keyshortcuts and clicks the button from the keyboard; plain keys are left to focused fields, and hidden or inert buttons never fire. The silver variant carries the animated silver hairline from lib/silver.css, which button.tsx imports: this needs the Next.js App Router (with the Pages Router, import lib/silver.css in _app). Built on Base UI Button; buttonVariants styles links.",
+        "category": "formulaires",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-02",
+        "tags": [
+          "button",
+          "cta",
+          "action",
+          "submit",
+          "variants",
+          "primary",
+          "secondary",
+          "soft",
+          "tonal",
+          "silver",
+          "ghost",
+          "link",
+          "icon-button",
+          "destructive",
+          "loading",
+          "spinner",
+          "busy",
+          "shortcut",
+          "hotkey",
+          "keyboard",
+          "kbd",
+          "aria-keyshortcuts",
+          "base-ui",
+          "form"
+        ]
+      }
+    },
+    {
+      "name": "input",
+      "type": "registry:ui",
+      "title": "Input",
+      "description": "Text input on a translucent tone instead of a border, so it reads on any surface. 40px high to line up with buttons, crisp focus ring in the theme colour (no glow), red ring when aria-invalid, styled file picker. Works with Label through htmlFor. Built on Base UI Input, drop-in for the shadcn Input.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/input.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/input.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Input",
+        "description": "Text input on a translucent tone instead of a border, so it reads on any surface. 40px high to line up with buttons, crisp focus ring in the theme colour (no glow), red ring when aria-invalid, styled file picker. Works with Label through htmlFor. Built on Base UI Input, drop-in for the shadcn Input.",
+        "category": "formulaires",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-02",
+        "tags": [
+          "input",
+          "text-field",
+          "textbox",
+          "field",
+          "form",
+          "email",
+          "password",
+          "search",
+          "file",
+          "aria-invalid",
+          "validation",
+          "focus-ring",
+          "base-ui"
+        ]
+      }
+    },
+    {
+      "name": "textarea",
+      "type": "registry:ui",
+      "title": "Textarea",
+      "description": "Multi-line text field with the same surface as Input: translucent tone, crisp focus ring, red ring when aria-invalid. Grows with its content (field-sizing: content) from three lines, still resizable vertically. Drop-in for the shadcn Textarea.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/textarea.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/textarea.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Textarea",
+        "description": "Multi-line text field with the same surface as Input: translucent tone, crisp focus ring, red ring when aria-invalid. Grows with its content (field-sizing: content) from three lines, still resizable vertically. Drop-in for the shadcn Textarea.",
+        "category": "formulaires",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-02",
+        "tags": [
+          "textarea",
+          "multiline",
+          "text-field",
+          "comment",
+          "message",
+          "auto-grow",
+          "autosize",
+          "field-sizing",
+          "form",
+          "aria-invalid"
+        ]
+      }
+    },
+    {
+      "name": "label",
+      "type": "registry:ui",
+      "title": "Label",
+      "description": "Form label in the Dahomey type scale. Point it at a field with htmlFor, or wrap a Checkbox, RadioGroupItem or Switch in it: clicking the text toggles the control, and disabled controls dim their label. Drop-in for the shadcn Label.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/label.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/label.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Label",
+        "description": "Form label in the Dahomey type scale. Point it at a field with htmlFor, or wrap a Checkbox, RadioGroupItem or Switch in it: clicking the text toggles the control, and disabled controls dim their label. Drop-in for the shadcn Label.",
+        "category": "formulaires",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-02",
+        "tags": [
+          "label",
+          "form",
+          "field",
+          "caption",
+          "accessibility",
+          "htmlFor",
+          "checkbox",
+          "switch",
+          "radio"
+        ]
+      }
+    },
+    {
+      "name": "checkbox",
+      "type": "registry:ui",
+      "title": "Checkbox",
+      "description": "Checkbox with a tick that draws itself in, and an indeterminate (mixed) state drawn as a dash. Flat 18px box on a translucent tone, theme colour when checked, larger invisible hit area, Space toggles it. No animation under prefers-reduced-motion. Built on Base UI Checkbox (checked, defaultChecked, indeterminate, onCheckedChange, name for forms), drop-in for the shadcn Checkbox.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/checkbox.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/checkbox.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Checkbox",
+        "description": "Checkbox with a tick that draws itself in, and an indeterminate (mixed) state drawn as a dash. Flat 18px box on a translucent tone, theme colour when checked, larger invisible hit area, Space toggles it. No animation under prefers-reduced-motion. Built on Base UI Checkbox (checked, defaultChecked, indeterminate, onCheckedChange, name for forms), drop-in for the shadcn Checkbox.",
+        "category": "formulaires",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-02",
+        "tags": [
+          "checkbox",
+          "check",
+          "tick",
+          "toggle",
+          "indeterminate",
+          "mixed",
+          "select-all",
+          "terms",
+          "consent",
+          "form",
+          "keyboard",
+          "animated",
+          "base-ui"
+        ]
+      }
+    },
+    {
+      "name": "radio-group",
+      "type": "registry:ui",
+      "title": "Radio group",
+      "description": "Radio group for picking one option: arrow keys move the selection, Tab leaves the group. Flat 18px dots on a translucent tone; the selected one fills with the theme colour and its centre grows in. No animation under prefers-reduced-motion. Built on Base UI RadioGroup and Radio (value, defaultValue, onValueChange), exports RadioGroup and RadioGroupItem like shadcn.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/radio-group.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/radio-group.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Radio group",
+        "description": "Radio group for picking one option: arrow keys move the selection, Tab leaves the group. Flat 18px dots on a translucent tone; the selected one fills with the theme colour and its centre grows in. No animation under prefers-reduced-motion. Built on Base UI RadioGroup and Radio (value, defaultValue, onValueChange), exports RadioGroup and RadioGroupItem like shadcn.",
+        "category": "formulaires",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-02",
+        "tags": [
+          "radio",
+          "radio-group",
+          "option",
+          "choice",
+          "single-select",
+          "plan",
+          "picker",
+          "form",
+          "keyboard",
+          "arrow-keys",
+          "base-ui"
+        ]
+      }
+    },
+    {
+      "name": "switch",
+      "type": "registry:ui",
+      "title": "Switch",
+      "description": "On/off switch, 36×20 (md) or 28×16 (sm). The thumb slides on an eased curve, the track fills with the theme colour when on. Space and Enter toggle it, larger invisible hit area, wraps in a Label. No animation under prefers-reduced-motion. Built on Base UI Switch (checked, defaultChecked, onCheckedChange), drop-in for the shadcn Switch.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/switch.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/switch.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Switch",
+        "description": "On/off switch, 36×20 (md) or 28×16 (sm). The thumb slides on an eased curve, the track fills with the theme colour when on. Space and Enter toggle it, larger invisible hit area, wraps in a Label. No animation under prefers-reduced-motion. Built on Base UI Switch (checked, defaultChecked, onCheckedChange), drop-in for the shadcn Switch.",
+        "category": "formulaires",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-02",
+        "tags": [
+          "switch",
+          "toggle",
+          "on-off",
+          "setting",
+          "preference",
+          "boolean",
+          "form",
+          "keyboard",
+          "animated",
+          "base-ui"
+        ]
+      }
+    },
+    {
+      "name": "select",
+      "type": "registry:ui",
+      "title": "Select",
+      "description": "Select menu: a trigger with the Input surface and a chevron that turns, a popup that fades and scales in from the trigger, groups with mono labels, separators, a check on the selected item in the theme colour, scroll arrows for long lists. Keyboard: arrows open and move, typing jumps to an item, Enter selects, Escape closes. Built on Base UI Select, exports the shadcn names (Select, SelectTrigger, SelectValue, SelectContent, SelectGroup, SelectLabel, SelectItem, SelectSeparator).",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/select.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/select.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Select",
+        "description": "Select menu: a trigger with the Input surface and a chevron that turns, a popup that fades and scales in from the trigger, groups with mono labels, separators, a check on the selected item in the theme colour, scroll arrows for long lists. Keyboard: arrows open and move, typing jumps to an item, Enter selects, Escape closes. Built on Base UI Select, exports the shadcn names (Select, SelectTrigger, SelectValue, SelectContent, SelectGroup, SelectLabel, SelectItem, SelectSeparator).",
+        "category": "formulaires",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-02",
+        "tags": [
+          "select",
+          "dropdown",
+          "picker",
+          "listbox",
+          "combobox",
+          "menu",
+          "options",
+          "choice",
+          "form",
+          "keyboard",
+          "typeahead",
+          "base-ui"
+        ]
+      }
+    },
+    {
+      "name": "tabs",
+      "type": "registry:ui",
+      "title": "Tabs",
+      "description": "Tabs whose active tile really slides from one tab to the next, measured from the tabs themselves, so it fits labels of any width. Arrow keys move and select, Home and End jump, focus loops. Two looks: a tray with a sliding tile, or bare tabs over a sliding bar in the primary colour. Horizontal or vertical; the indicator moves without sliding under prefers-reduced-motion and is placed before hydration, so it never appears late.",
+      "dependencies": [
+        "@base-ui/react",
+        "class-variance-authority"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/tabs.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/tabs.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Tabs",
+        "description": "Tabs whose active tile really slides from one tab to the next, measured from the tabs themselves, so it fits labels of any width. Arrow keys move and select, Home and End jump, focus loops. Two looks: a tray with a sliding tile, or bare tabs over a sliding bar in the primary colour. Horizontal or vertical; the indicator moves without sliding under prefers-reduced-motion and is placed before hydration, so it never appears late.",
+        "category": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-02",
+        "tags": [
+          "tabs",
+          "tab",
+          "indicator",
+          "sliding",
+          "animated",
+          "navigation",
+          "segmented",
+          "keyboard",
+          "aria",
+          "base-ui"
+        ]
+      }
+    },
+    {
+      "name": "accordion",
+      "type": "registry:ui",
+      "title": "Accordion",
+      "description": "Questions and answers that open in place: the panel height animates to its content and the chevron turns, both instant (no animation) under prefers-reduced-motion. Single or multiple open items, triggers inside headings, Enter and Space toggle. Items are divided by a hairline, never boxed.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/accordion.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/accordion.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Accordion",
+        "description": "Questions and answers that open in place: the panel height animates to its content and the chevron turns, both instant (no animation) under prefers-reduced-motion. Single or multiple open items, triggers inside headings, Enter and Space toggle. Items are divided by a hairline, never boxed.",
+        "category": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-02",
+        "tags": [
+          "accordion",
+          "collapsible",
+          "disclosure",
+          "faq",
+          "expand",
+          "collapse",
+          "keyboard",
+          "aria",
+          "base-ui"
+        ]
+      }
+    },
+    {
+      "name": "card",
+      "type": "registry:ui",
+      "title": "Card",
+      "description": "A flat surface one step above the page, with no border and no shadow. Header, title, description, an action slot on the right, content and a footer that sits on the next surface down instead of behind a dividing line. Default and compact spacing.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/card.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/card.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Card",
+        "description": "A flat surface one step above the page, with no border and no shadow. Header, title, description, an action slot on the right, content and a footer that sits on the next surface down instead of behind a dividing line. Default and compact spacing.",
+        "category": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-02",
+        "tags": [
+          "card",
+          "surface",
+          "container",
+          "panel",
+          "tile",
+          "layout",
+          "stats",
+          "dashboard"
+        ]
+      }
+    },
+    {
+      "name": "badge",
+      "type": "registry:ui",
+      "title": "Badge",
+      "description": "Small labels for status and metadata: primary, secondary, tonal, outline, destructive, ghost, link and silver, whose 1px silver hairline has a highlight that really turns. Tinted variants mix their text toward the foreground so it stays readable on every theme. Renders as a span, or as a link or any element through render.",
+      "dependencies": [
+        "@base-ui/react",
+        "class-variance-authority"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/badge.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/badge.tsx"
+        },
+        {
+          "path": "registry/dahomey/lib/silver.css",
+          "type": "registry:lib"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Badge",
+        "description": "Small labels for status and metadata: primary, secondary, tonal, outline, destructive, ghost, link and silver, whose 1px silver hairline has a highlight that really turns. Tinted variants mix their text toward the foreground so it stays readable on every theme. Renders as a span, or as a link or any element through render.",
+        "category": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-02",
+        "tags": [
+          "badge",
+          "tag",
+          "label",
+          "status",
+          "pill",
+          "chip",
+          "silver",
+          "new",
+          "pro"
+        ]
+      }
+    },
+    {
+      "name": "avatar",
+      "type": "registry:ui",
+      "title": "Avatar",
+      "description": "A round avatar that shows its image once it has loaded and falls back to initials otherwise, with no flash of a broken image. Three sizes, a status dot cut out from the page, and overlapping groups with a count.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/avatar.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/avatar.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Avatar",
+        "description": "A round avatar that shows its image once it has loaded and falls back to initials otherwise, with no flash of a broken image. Three sizes, a status dot cut out from the page, and overlapping groups with a count.",
+        "category": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-02",
+        "tags": [
+          "avatar",
+          "image",
+          "profile",
+          "user",
+          "initials",
+          "fallback",
+          "group",
+          "status",
+          "base-ui"
+        ]
+      }
+    },
+    {
+      "name": "table",
+      "type": "registry:ui",
+      "title": "Table",
+      "description": "A plain HTML table, styled: muted column headers, rows divided by a hairline, translucent fills for hover and selected rows so it reads on any surface, tabular figures, and horizontal scrolling inside its own container. Header, body, footer and caption.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/table.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/table.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Table",
+        "description": "A plain HTML table, styled: muted column headers, rows divided by a hairline, translucent fills for hover and selected rows so it reads on any surface, tabular figures, and horizontal scrolling inside its own container. Header, body, footer and caption.",
+        "category": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-02",
+        "tags": [
+          "table",
+          "data",
+          "rows",
+          "columns",
+          "grid",
+          "list",
+          "invoice",
+          "tabular"
+        ]
+      }
+    },
+    {
+      "name": "kbd",
+      "type": "registry:ui",
+      "title": "Kbd",
+      "description": "Keyboard keys and shortcuts in Geist Mono on a small key cap. Group keys into one shortcut; inside a filled button or a tooltip the key turns translucent and takes the text colour.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/kbd.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/kbd.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Kbd",
+        "description": "Keyboard keys and shortcuts in Geist Mono on a small key cap. Group keys into one shortcut; inside a filled button or a tooltip the key turns translucent and takes the text colour.",
+        "category": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-02",
+        "tags": [
+          "kbd",
+          "keyboard",
+          "shortcut",
+          "key",
+          "hotkey",
+          "command",
+          "hint"
+        ]
+      }
+    },
+    {
+      "name": "dialog",
+      "type": "registry:ui",
+      "title": "Dialog",
+      "description": "A modal window over a dimmed page, for focused tasks and confirmations. Built on Base UI: focus moves inside and is trapped, Escape and the close button dismiss it, focus returns to the trigger, page scroll is locked. Same parts as shadcn/ui (Dialog, DialogTrigger, DialogContent, DialogHeader, DialogTitle, DialogDescription, DialogFooter, DialogClose). Flat popover surface with no edge, blur or shadow; rises in and settles back down, and under prefers-reduced-motion its transitions are switched off, so it opens and closes at once.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/dialog.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/dialog.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Dialog",
+        "description": "A modal window over a dimmed page, for focused tasks and confirmations. Built on Base UI: focus moves inside and is trapped, Escape and the close button dismiss it, focus returns to the trigger, page scroll is locked. Same parts as shadcn/ui (Dialog, DialogTrigger, DialogContent, DialogHeader, DialogTitle, DialogDescription, DialogFooter, DialogClose). Flat popover surface with no edge, blur or shadow; rises in and settles back down, and under prefers-reduced-motion its transitions are switched off, so it opens and closes at once.",
+        "category": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-02",
+        "tags": [
+          "dialog",
+          "modal",
+          "overlay",
+          "popup",
+          "window",
+          "confirm",
+          "form",
+          "focus-trap",
+          "escape",
+          "base-ui",
+          "accessible",
+          "reduced-motion"
+        ]
+      }
+    },
+    {
+      "name": "tooltip",
+      "type": "registry:ui",
+      "title": "Tooltip",
+      "description": "A short label that appears next to a control on hover and on keyboard focus, and hides on Escape or blur. Built on Base UI with collision-aware placement on any side, an arrow and a shared provider delay so moving between tooltips is instant. Same parts as shadcn/ui (TooltipProvider, Tooltip, TooltipTrigger, TooltipContent). Inverted flat surface that reads on any background; fades and scales from its trigger; under prefers-reduced-motion its transitions are switched off, so it shows and hides at once.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/tooltip.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/tooltip.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Tooltip",
+        "description": "A short label that appears next to a control on hover and on keyboard focus, and hides on Escape or blur. Built on Base UI with collision-aware placement on any side, an arrow and a shared provider delay so moving between tooltips is instant. Same parts as shadcn/ui (TooltipProvider, Tooltip, TooltipTrigger, TooltipContent). Inverted flat surface that reads on any background; fades and scales from its trigger; under prefers-reduced-motion its transitions are switched off, so it shows and hides at once.",
+        "category": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-02",
+        "tags": [
+          "tooltip",
+          "hint",
+          "label",
+          "hover",
+          "focus",
+          "popover",
+          "icon-button",
+          "overlay",
+          "base-ui",
+          "accessible",
+          "reduced-motion"
+        ]
+      }
+    },
+    {
+      "name": "toast",
+      "type": "registry:ui",
+      "title": "Toast",
+      "description": "Stacked notifications with the Sonner-style API shadcn/ui uses: mount <Toaster /> once, then call toast(), toast.success(), toast.error(), toast.info(), toast.warning(), toast.loading(), toast.promise() and toast.dismiss() from anywhere. role=\"status\" (errors: role=\"alert\") inside a labelled live region, auto-dismiss with a configurable duration that pauses on hover and focus, one action button (Undo), swipe to dismiss, older toasts stack behind and spread on hover. Loading toasts show the Fa loader. Slides up in and out; under prefers-reduced-motion its transitions are switched off, so toasts appear and leave at once. Built on Base UI.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/lib/fa.ts",
+          "type": "registry:lib"
+        },
+        {
+          "path": "registry/dahomey/ui/fa-sign.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/fa-sign.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/fa-loader.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/fa-loader.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/toast.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/toast.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Toast",
+        "description": "Stacked notifications with the Sonner-style API shadcn/ui uses: mount <Toaster /> once, then call toast(), toast.success(), toast.error(), toast.info(), toast.warning(), toast.loading(), toast.promise() and toast.dismiss() from anywhere. role=\"status\" (errors: role=\"alert\") inside a labelled live region, auto-dismiss with a configurable duration that pauses on hover and focus, one action button (Undo), swipe to dismiss, older toasts stack behind and spread on hover. Loading toasts show the Fa loader. Slides up in and out; under prefers-reduced-motion its transitions are switched off, so toasts appear and leave at once. Built on Base UI.",
+        "category": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-02",
+        "tags": [
+          "toast",
+          "notification",
+          "snackbar",
+          "alert",
+          "status",
+          "feedback",
+          "message",
+          "sonner",
+          "undo",
+          "promise",
+          "loading",
+          "stack",
+          "swipe",
+          "base-ui",
+          "accessible",
+          "reduced-motion"
+        ]
+      }
+    },
+    {
+      "name": "bot-avatar",
+      "type": "registry:ui",
+      "title": "Bot 2D (lightweight)",
+      "description": "Generated bot avatars for AI agents and chatbots: any seed (an agent's name or id) always gives the same bot face, combining 10 heads, 10 eye styles (Ifa's almond eyes among them), 10 mouths, 10 antennae, 9 ear styles and 10 accessories, in the theme's colours (primary, brand-2, brand-3, foreground) or custom ones. Flat, line and duotone styles. It blinks, its eyes follow the pointer, and four states animate what the agent does: idle, thinking (glancing eyes, typing dots), speaking (equaliser mouth) and listening (sound waves, head tilt). Parts can be chosen by hand; under prefers-reduced-motion it stays still. Ships the model (botFromSeed, drawBot, botSvg, botReact) for SVG and React exports.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/bot-model.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bot-model.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/bot-avatar.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bot-avatar.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Bot 2D (lightweight)",
+        "description": "Generated bot avatars for AI agents and chatbots: any seed (an agent's name or id) always gives the same bot face, combining 10 heads, 10 eye styles (Ifa's almond eyes among them), 10 mouths, 10 antennae, 9 ear styles and 10 accessories, in the theme's colours (primary, brand-2, brand-3, foreground) or custom ones. Flat, line and duotone styles. It blinks, its eyes follow the pointer, and four states animate what the agent does: idle, thinking (glancing eyes, typing dots), speaking (equaliser mouth) and listening (sound waves, head tilt). Parts can be chosen by hand; under prefers-reduced-motion it stays still. Ships the model (botFromSeed, drawBot, botSvg, botReact) for SVG and React exports.",
+        "category": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-02",
+        "tags": [
+          "avatar",
+          "bot",
+          "robot",
+          "agent",
+          "ai",
+          "chatbot",
+          "assistant",
+          "identicon",
+          "generated",
+          "deterministic",
+          "seed",
+          "svg",
+          "animated",
+          "states",
+          "ifa"
+        ]
+      }
+    },
+    {
+      "name": "icon",
+      "type": "registry:ui",
+      "title": "Icon",
+      "description": "One component for thousands of icons, in every style: outline, filled or duotone, stroke weight 1 to 2.5, round or sharp corners, solid, dashed or dotted lines, any size, the text colour, a theme colour or any hex, and a --primary to --brand-2 gradient. Icons are data (install each one with @dahomey/icon-<set>-<name>, browse them on /icons); the style applies when they render, per icon or for a whole area with IconStyleProvider. Ships the pure engine renderIconSvg / buildIconTree, also usable without React.",
+      "files": [
+        {
+          "path": "registry/dahomey/lib/icon-engine.ts",
+          "type": "registry:lib"
+        },
+        {
+          "path": "registry/dahomey/ui/icon.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/icon.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Icon",
+        "description": "One component for thousands of icons, in every style: outline, filled or duotone, stroke weight 1 to 2.5, round or sharp corners, solid, dashed or dotted lines, any size, the text colour, a theme colour or any hex, and a --primary to --brand-2 gradient. Icons are data (install each one with @dahomey/icon-<set>-<name>, browse them on /icons); the style applies when they render, per icon or for a whole area with IconStyleProvider. Ships the pure engine renderIconSvg / buildIconTree, also usable without React.",
+        "category": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-02",
+        "tags": [
+          "icon",
+          "icons",
+          "svg",
+          "pictogram",
+          "glyph",
+          "outline",
+          "filled",
+          "duotone",
+          "stroke",
+          "gradient",
+          "lucide",
+          "tabler",
+          "phosphor",
+          "keyline",
+          "style"
+        ]
+      }
+    },
+    {
+      "name": "bot-3d",
+      "type": "registry:ui",
+      "title": "Bot 3D",
+      "description": "Living 3D bots for AI agents and chatbots, drawn in real time by WebGL (three.js): eight bodies (Ifa's glass orb as a head, a glazed ceramic cube with a screen face, a porcelain drone with a wraparound visor, a soft silicone blob with bead eyes, a glazed android with arms, a capsule head on a bellows neck, a retro CRT monitor on a swivel stand, a kinetic sphere of plates over a lit core), each with the eye styles that fit it (Ifa's almonds, round, pills, visor, dots, pixels, a lens) and its accessories (none, spring antenna, headphones), and a small variation of proportions, in the theme's colours (any CSS colour or var(--token)). Eyes and head follow the pointer, it blinks, floats and breathes, leans in on hover and reacts to a click; each body has its own idle personality and listening, thinking and speaking animations, driven by an optional audio level. Every bot on a page shares one WebGL renderer, renders only on screen, lighter under 120 px; a still frame under prefers-reduced-motion; renderBotPng exports a PNG of the scene. Props: `kind` ('orb' | 'cube' | 'drone' | 'blob' | 'android' | 'capsule' | 'monitor' | 'kinetic'), `eyes`, `accessory`, `variant` (-1..1), `state` ('idle' | 'listening' | 'thinking' | 'speaking'), `level` (number or function), `color`, `accent`, `size`, `onClick`, `label`, `fallbackSrc`.",
+      "dependencies": [
+        "three"
+      ],
+      "devDependencies": [
+        "@types/three"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/bot-3d/bot-3d.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bot-3d/bot-3d.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/bot-3d/stage.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bot-3d/stage.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/bot-3d/rigs.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bot-3d/rigs.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/bot-3d/materials.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bot-3d/materials.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/bot-3d/shaders.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bot-3d/shaders.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/bot-3d/motion.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bot-3d/motion.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/bot-3d/parts.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bot-3d/parts.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/bot-3d/body-blob.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bot-3d/body-blob.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/bot-3d/body-android.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bot-3d/body-android.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/bot-3d/body-capsule.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bot-3d/body-capsule.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/bot-3d/body-monitor.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bot-3d/body-monitor.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/bot-3d/body-kinetic.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bot-3d/body-kinetic.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Bot 3D",
+        "description": "Living 3D bots for AI agents and chatbots, drawn in real time by WebGL (three.js): three bodies (Ifa's glass orb as a head, a glazed ceramic cube with a screen face, a porcelain drone with a wraparound visor), four eye styles (Ifa's almonds, round, pills, visor), three accessories (none, spring antenna, headphones) and a small variation of proportions, in the theme's colours (any CSS colour or var(--token)). Eyes and head follow the pointer, it blinks, floats and breathes, leans in on hover and hops with happy eyes on click; listening (floor ripples), thinking (inner motion, dots) and speaking (waveform) animate from an optional audio level. Every bot on a page shares one WebGL renderer, renders only on screen, lighter under 120 px; a still frame under prefers-reduced-motion; renderBotPng exports a PNG of the scene. Props: `kind` ('orb' | 'cube' | 'drone'), `eyes`, `accessory`, `variant` (-1..1), `state` ('idle' | 'listening' | 'thinking' | 'speaking'), `level` (number or function), `color`, `accent`, `size`, `onClick`, `label`, `fallbackSrc`.",
+        "category": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "bot",
+          "robot",
+          "avatar",
+          "3d",
+          "three",
+          "webgl",
+          "agent",
+          "ai",
+          "chatbot",
+          "assistant",
+          "voice",
+          "states",
+          "eyes",
+          "gaze",
+          "ifa",
+          "orb",
+          "animated",
+          "interactive",
+          "reduced-motion",
+          "png"
+        ]
+      }
+    },
+    {
+      "name": "flag",
+      "type": "registry:ui",
+      "title": "Flag",
+      "description": "Flags in five shapes: 4:3 rectangle, square, circle, rounded square and a waving cloth (CSS, still under prefers-reduced-motion). Flags are data: install each one with @dahomey/flag-<code> (ISO 3166-1 alpha-2 such as bj, ISO 3166-2 such as us-tx, or a name such as african-union), then draw it with <Flag code=\"bj\" shape=\"circle\" />. Browse them on /drapeaux. No client JavaScript.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/flag.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/flag.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Flag",
+        "description": "Flags in five shapes: 4:3 rectangle, square, circle, rounded square and a waving cloth (CSS, still under prefers-reduced-motion). Flags are data: install each one with @dahomey/flag-<code> (ISO 3166-1 alpha-2 such as bj, ISO 3166-2 such as us-tx, or a name such as african-union), then draw it with <Flag code=\"bj\" shape=\"circle\" />. Browse them on /drapeaux. No client JavaScript.",
+        "category": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "flag",
+          "flags",
+          "drapeau",
+          "drapeaux",
+          "country",
+          "pays",
+          "iso",
+          "circle",
+          "wave",
+          "svg"
+        ]
+      }
+    }
+  ]
+}

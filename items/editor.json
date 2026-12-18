@@ -1,0 +1,366 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dahomey",
+  "homepage": "https://dahomey-design.vercel.app",
+  "items": [
+    {
+      "name": "rich-editor",
+      "type": "registry:ui",
+      "title": "Rich editor",
+      "description": "A Tiptap 3 rich text editor (free MIT extensions only): slash commands for blocks, @ mentions, a bubble menu for marks and links that refuses unsafe URLs, tables with a row, column and cell toolbar, Markdown shortcuts, word count, and a sanitised HTML export.",
+      "dependencies": [
+        "@tiptap/core",
+        "@tiptap/react",
+        "@tiptap/pm",
+        "@tiptap/starter-kit",
+        "@tiptap/extension-table",
+        "@tiptap/extension-mention",
+        "@tiptap/extension-placeholder",
+        "@tiptap/suggestion",
+        "@floating-ui/dom",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/editor/editor-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/editor/editor-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/editor/editor-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/editor/editor-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/editor/rich-editor.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/editor/rich-editor.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Rich editor",
+        "description": "A Tiptap 3 rich text editor (free MIT extensions only): slash commands for blocks, @ mentions, a bubble menu for marks and links that refuses unsafe URLs, tables with a row, column and cell toolbar, Markdown shortcuts, word count, and a sanitised HTML export.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-14",
+        "tags": [
+          "editor",
+          "rich text",
+          "tiptap",
+          "slash commands",
+          "mentions",
+          "table",
+          "wysiwyg"
+        ]
+      }
+    },
+    {
+      "name": "template-editor",
+      "type": "registry:ui",
+      "title": "Template editor",
+      "description": "A document template editor on Tiptap 3: variables typed with {{ or picked from a panel, if blocks with typed conditions, for-each loops, page breaks, and a preview filled with sample data by a bounded engine that never evaluates code; missing fields are flagged, HTML export is sanitised.",
+      "dependencies": [
+        "@tiptap/core",
+        "@tiptap/react",
+        "@tiptap/pm",
+        "@tiptap/starter-kit",
+        "@tiptap/extension-table",
+        "@tiptap/extension-mention",
+        "@tiptap/extension-placeholder",
+        "@tiptap/suggestion",
+        "@floating-ui/dom",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/editor/editor-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/editor/editor-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/editor/editor-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/editor/editor-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/editor/rich-editor.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/editor/rich-editor.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/editor/template-nodes.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/editor/template-nodes.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/editor/template-editor.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/editor/template-editor.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Template editor",
+        "description": "A document template editor on Tiptap 3: variables typed with {{ or picked from a panel, if blocks with typed conditions, for-each loops, page breaks, and a preview filled with sample data by a bounded engine that never evaluates code; missing fields are flagged, HTML export is sanitised.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-14",
+        "tags": [
+          "template",
+          "mail merge",
+          "variables",
+          "conditions",
+          "loops",
+          "documents",
+          "tiptap"
+        ]
+      }
+    },
+    {
+      "name": "slide-layouts",
+      "type": "registry:ui",
+      "title": "Slide layouts",
+      "description": "Nine 16:9 slide layouts (cover, section, key points, figures, quote, comparison, timeline, table, closing), each a zod schema with described, bounded fields and defaults, drawn at 1280 x 720 and scaled to its box; JSON Schema export for generation.",
+      "dependencies": [
+        "zod"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/editor/editor-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/editor/editor-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/editor/slide-layouts.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/editor/slide-layouts.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Slide layouts",
+        "description": "Nine 16:9 slide layouts (cover, section, key points, figures, quote, comparison, timeline, table, closing), each a zod schema with described, bounded fields and defaults, drawn at 1280 x 720 and scaled to its box; JSON Schema export for generation.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-14",
+        "tags": [
+          "slides",
+          "presentation",
+          "layouts",
+          "zod",
+          "json schema",
+          "deck"
+        ]
+      }
+    },
+    {
+      "name": "slide-editor",
+      "type": "registry:ui",
+      "title": "Slide editor",
+      "description": "A slide deck editor: a sortable list of slides (drag or keyboard, announced), the current slide on a canvas where a click opens the field, a form generated from the layout's zod schema with live character limits, add by layout, duplicate, delete and present.",
+      "dependencies": [
+        "@dnd-kit/core",
+        "@dnd-kit/sortable",
+        "@dnd-kit/utilities",
+        "@base-ui/react",
+        "zod",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/editor/editor-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/editor/editor-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/editor/editor-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/editor/editor-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/editor/slide-layouts.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/editor/slide-layouts.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/editor/presentation-mode.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/editor/presentation-mode.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/editor/slide-editor.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/editor/slide-editor.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Slide editor",
+        "description": "A slide deck editor: a sortable list of slides (drag or keyboard, announced), the current slide on a canvas where a click opens the field, a form generated from the layout's zod schema with live character limits, add by layout, duplicate, delete and present.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-14",
+        "tags": [
+          "slides",
+          "presentation",
+          "editor",
+          "dnd-kit",
+          "zod",
+          "deck"
+        ]
+      }
+    },
+    {
+      "name": "presentation-mode",
+      "type": "registry:ui",
+      "title": "Presentation mode",
+      "description": "Full-screen slides one at a time: arrows, Space, Page Up/Down, Home and End move, F toggles full screen, Escape leaves; click zones and swipe; controls fade when idle; focus kept inside and restored; each change announced; no motion under prefers-reduced-motion.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/editor/editor-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/editor/editor-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/editor/presentation-mode.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/editor/presentation-mode.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Presentation mode",
+        "description": "Full-screen slides one at a time: arrows, Space, Page Up/Down, Home and End move, F toggles full screen, Escape leaves; click zones and swipe; controls fade when idle; focus kept inside and restored; each change announced; no motion under prefers-reduced-motion.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-14",
+        "tags": [
+          "presentation",
+          "slideshow",
+          "fullscreen",
+          "keyboard",
+          "slides"
+        ]
+      }
+    }
+  ]
+}

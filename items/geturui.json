@@ -1,0 +1,3132 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dahomey",
+  "homepage": "https://design.dahomey.dev",
+  "items": [
+    {
+      "name": "geturui-badge",
+      "type": "registry:ui",
+      "title": "Animated Badge",
+      "description": "Small uppercase status label in nine tones, with an optional pulsing dot for live states and a lock glyph on Pro.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/geturui/ui/badge.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/geturui/ui/badge.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Animated Badge",
+        "description": "Small uppercase status label in nine tones, with an optional pulsing dot for live states and a lock glyph on Pro.",
+        "category": "composants",
+        "source": "geturui",
+        "family": "primitives",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 geturui.com"
+      }
+    },
+    {
+      "name": "geturui-blog-cards-editorial",
+      "type": "registry:ui",
+      "title": "Carte d'article éditoriale",
+      "description": "Carte d'article avec couverture typographique dessinée dont les calques bougent sous le pointeur, catégorie, extrait et signature.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/geturui/examples/blog-cards/editorial.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/geturui/examples/blog-cards/editorial.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Carte d'article éditoriale",
+        "description": "Carte d'article avec couverture typographique dessinée dont les calques bougent sous le pointeur, catégorie, extrait et signature.",
+        "category": "composants",
+        "source": "geturui",
+        "family": "contenus",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 geturui.com"
+      }
+    },
+    {
+      "name": "geturui-blog-cards-compact-list",
+      "type": "registry:ui",
+      "title": "Liste d'articles avec anneaux de lecture",
+      "description": "Liste d'articles avec anneaux de progression de lecture, surlignage qui glisse d'une ligne à l'autre et navigation aux flèches.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/geturui/examples/blog-cards/compact-list.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/geturui/examples/blog-cards/compact-list.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Liste d'articles avec anneaux de lecture",
+        "description": "Liste d'articles avec anneaux de progression de lecture, surlignage qui glisse d'une ligne à l'autre et navigation aux flèches.",
+        "category": "composants",
+        "source": "geturui",
+        "family": "contenus",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 geturui.com"
+      }
+    },
+    {
+      "name": "geturui-blog-cards-featured-split",
+      "type": "registry:ui",
+      "title": "Carte de série d'articles",
+      "description": "Carte partagée pour une série en plusieurs parties : on passe d'une partie à l'autre, l'illustration et le texte se fondent dans le sens du déplacement.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/geturui/examples/blog-cards/featured-split.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/geturui/examples/blog-cards/featured-split.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Carte de série d'articles",
+        "description": "Carte partagée pour une série en plusieurs parties : on passe d'une partie à l'autre, l'illustration et le texte se fondent dans le sens du déplacement.",
+        "category": "composants",
+        "source": "geturui",
+        "family": "contenus",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 geturui.com"
+      }
+    },
+    {
+      "name": "geturui-blog-cards-author",
+      "type": "registry:ui",
+      "title": "Carte d'article signée",
+      "description": "Carte centrée sur l'auteur avec citation en exergue, marque-page qui rebondit et compte, et action de copie du lien.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/geturui/examples/blog-cards/author.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/geturui/examples/blog-cards/author.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Carte d'article signée",
+        "description": "Carte centrée sur l'auteur avec citation en exergue, marque-page qui rebondit et compte, et action de copie du lien.",
+        "category": "composants",
+        "source": "geturui",
+        "family": "contenus",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 geturui.com"
+      }
+    },
+    {
+      "name": "geturui-accordion",
+      "type": "registry:ui",
+      "title": "Bouncy Accordion",
+      "description": "Single-open accordion whose panels open on a weighted height spring while the body rises out of a blur and the plus turns into a cross.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/geturui/ui/accordion.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/geturui/ui/accordion.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Bouncy Accordion",
+        "description": "Single-open accordion whose panels open on a weighted height spring while the body rises out of a blur and the plus turns into a cross.",
+        "category": "composants",
+        "source": "geturui",
+        "family": "primitives",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 geturui.com"
+      }
+    },
+    {
+      "name": "geturui-button",
+      "type": "registry:ui",
+      "title": "Button",
+      "description": "Pill button in twelve styles and five sizes with a spring press, leading and trailing icons, inline links whose underline draws in, a Spinner loading state, an async state machine and a magnetic hover.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/geturui-spinner.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/geturui/ui/button.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/geturui/ui/button.tsx"
+        },
+        {
+          "path": "registry/dahomey/geturui/ui/button-classes.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/geturui/ui/button-classes.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Button",
+        "description": "Pill button in twelve styles and five sizes with a spring press, leading and trailing icons, inline links whose underline draws in, a Spinner loading state, an async state machine and a magnetic hover.",
+        "category": "composants",
+        "source": "geturui",
+        "family": "primitives",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 geturui.com",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "geturui-chat-bubbles-support-thread",
+      "type": "registry:ui",
+      "title": "Conversation d'assistance",
+      "description": "Conversation avec le support : bulles groupées, réponses rapides en puces et indicateur de saisie avant chaque réponse.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/geturui/examples/chat-bubbles/support-thread.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/geturui/examples/chat-bubbles/support-thread.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Conversation d'assistance",
+        "description": "Conversation avec le support : bulles groupées, réponses rapides en puces et indicateur de saisie avant chaque réponse.",
+        "category": "composants",
+        "source": "geturui",
+        "family": "messagerie",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 geturui.com"
+      }
+    },
+    {
+      "name": "geturui-chat-bubbles-group-reactions",
+      "type": "registry:ui",
+      "title": "Discussion de groupe avec réactions",
+      "description": "Discussion de groupe : expéditeurs regroupés, réactions en pastilles dont le compte défile et sélecteur de réaction en ligne.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/geturui/examples/chat-bubbles/group-reactions.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/geturui/examples/chat-bubbles/group-reactions.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Discussion de groupe avec réactions",
+        "description": "Discussion de groupe : expéditeurs regroupés, réactions en pastilles dont le compte défile et sélecteur de réaction en ligne.",
+        "category": "composants",
+        "source": "geturui",
+        "family": "messagerie",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 geturui.com"
+      }
+    },
+    {
+      "name": "geturui-chat-bubbles-attachments",
+      "type": "registry:ui",
+      "title": "Messages avec pièces jointes et note vocale",
+      "description": "Message fichier avec téléchargement en anneau de progression et note vocale à forme d'onde avec lecture positionnable et vitesse.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/geturui/examples/chat-bubbles/attachments.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/geturui/examples/chat-bubbles/attachments.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Messages avec pièces jointes et note vocale",
+        "description": "Message fichier avec téléchargement en anneau de progression et note vocale à forme d'onde avec lecture positionnable et vitesse.",
+        "category": "composants",
+        "source": "geturui",
+        "family": "messagerie",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 geturui.com"
+      }
+    },
+    {
+      "name": "geturui-chat-bubbles-delivery-states",
+      "type": "registry:ui",
+      "title": "Messages avec états de remise",
+      "description": "Conversation privée où chaque message passe par envoi, envoyé, remis et lu, avec nouvel essai en cas d'échec.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/geturui/examples/chat-bubbles/delivery-states.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/geturui/examples/chat-bubbles/delivery-states.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Messages avec états de remise",
+        "description": "Conversation privée où chaque message passe par envoi, envoyé, remis et lu, avec nouvel essai en cas d'échec.",
+        "category": "composants",
+        "source": "geturui",
+        "family": "messagerie",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 geturui.com"
+      }
+    },
+    {
+      "name": "geturui-copy-button",
+      "type": "registry:ui",
+      "title": "Copy Button",
+      "description": "Icon button that copies a value to the clipboard and morphs its glyph into a check with a scale-and-blur swap.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/geturui/ui/copy-button.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/geturui/ui/copy-button.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Copy Button",
+        "description": "Icon button that copies a value to the clipboard and morphs its glyph into a check with a scale-and-blur swap.",
+        "category": "composants",
+        "source": "geturui",
+        "family": "primitives",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 geturui.com"
+      }
+    },
+    {
+      "name": "geturui-cta-banner",
+      "type": "registry:block",
+      "title": "Bandeau d'appel à l'action",
+      "description": "Grand panneau d'appel à l'action : titre, deux boutons et une mise en page centrée ou alignée à gauche.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/geturui-badge.json",
+        "https://design.dahomey.dev/r/geturui-button.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/geturui/blocks/cta-banner.tsx",
+          "type": "registry:block",
+          "target": "@components/dahomey/geturui/blocks/cta-banner.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Bandeau d'appel à l'action",
+        "description": "Grand panneau d'appel à l'action : titre, deux boutons et une mise en page centrée ou alignée à gauche.",
+        "category": "composants",
+        "source": "geturui",
+        "family": "blocs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 geturui.com"
+      }
+    },
+    {
+      "name": "geturui-faq-section",
+      "type": "registry:block",
+      "title": "Questions fréquentes avec carte de contact",
+      "description": "Section de questions fréquentes : titre, accordéon à ressort et carte « encore des questions ? » dont la pile d'avatars apparaît en rebondissant.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/geturui-accordion.json",
+        "https://design.dahomey.dev/r/geturui-button.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/geturui/blocks/faq-section.tsx",
+          "type": "registry:block",
+          "target": "@components/dahomey/geturui/blocks/faq-section.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Questions fréquentes avec carte de contact",
+        "description": "Section de questions fréquentes : titre, accordéon à ressort et carte « encore des questions ? » dont la pile d'avatars apparaît en rebondissant.",
+        "category": "composants",
+        "source": "geturui",
+        "family": "blocs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 geturui.com"
+      }
+    },
+    {
+      "name": "geturui-feature-grid",
+      "type": "registry:block",
+      "title": "Grille de fonctionnalités animées",
+      "description": "Grille de six fonctionnalités en bento, chaque case joue une petite animation vivante : commande tapée, bascule de thème, anneau de focus qui se déplace, compteur qui défile, barres à ressort, curseur qui clique.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/geturui-number-ticker.json",
+        "https://design.dahomey.dev/r/geturui-switch.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/geturui/blocks/feature-grid.tsx",
+          "type": "registry:block",
+          "target": "@components/dahomey/geturui/blocks/feature-grid.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Grille de fonctionnalités animées",
+        "description": "Grille de six fonctionnalités en bento, chaque case joue une petite animation vivante : commande tapée, bascule de thème, anneau de focus qui se déplace, compteur qui défile, barres à ressort, curseur qui clique.",
+        "category": "composants",
+        "source": "geturui",
+        "family": "blocs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 geturui.com"
+      }
+    },
+    {
+      "name": "geturui-field",
+      "type": "registry:ui",
+      "title": "Field",
+      "description": "Label, control and hint line with ids wired for screen readers; errors shake the control once and blur in under it.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/geturui/ui/field.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/geturui/ui/field.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Field",
+        "description": "Label, control and hint line with ids wired for screen readers; errors shake the control once and blur in under it.",
+        "category": "composants",
+        "source": "geturui",
+        "family": "primitives",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 geturui.com",
+        "review": [
+          "glow"
+        ]
+      }
+    },
+    {
+      "name": "geturui-footer-block",
+      "type": "registry:block",
+      "title": "Pied de page avec lettre d'information",
+      "description": "Pied de page : présentation de la marque, quatre colonnes de liens, champ d'inscription qui passe à un état de succès et ligne de base avec liens légaux et pastille d'état.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/geturui-badge.json",
+        "https://design.dahomey.dev/r/geturui-input.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/geturui/blocks/footer-block.tsx",
+          "type": "registry:block",
+          "target": "@components/dahomey/geturui/blocks/footer-block.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Pied de page avec lettre d'information",
+        "description": "Pied de page : présentation de la marque, quatre colonnes de liens, champ d'inscription qui passe à un état de succès et ligne de base avec liens légaux et pastille d'état.",
+        "category": "composants",
+        "source": "geturui",
+        "family": "blocs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 geturui.com"
+      }
+    },
+    {
+      "name": "geturui-hero-section",
+      "type": "registry:block",
+      "title": "Héros avec commande d'installation",
+      "description": "Héros marketing : pastille d'annonce qui pulse, titre révélé mot à mot avec un mot souligné, deux appels à l'action, commande d'installation à copier et capture produit faite de cartes d'interface animées.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/geturui-badge.json",
+        "https://design.dahomey.dev/r/geturui-button.json",
+        "https://design.dahomey.dev/r/geturui-copy-button.json",
+        "https://design.dahomey.dev/r/geturui-number-ticker.json",
+        "https://design.dahomey.dev/r/geturui-text-animation.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/geturui/blocks/hero-section.tsx",
+          "type": "registry:block",
+          "target": "@components/dahomey/geturui/blocks/hero-section.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Héros avec commande d'installation",
+        "description": "Héros marketing : pastille d'annonce qui pulse, titre révélé mot à mot avec un mot souligné, deux appels à l'action, commande d'installation à copier et capture produit faite de cartes d'interface animées.",
+        "category": "composants",
+        "source": "geturui",
+        "family": "blocs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 geturui.com"
+      }
+    },
+    {
+      "name": "geturui-input",
+      "type": "registry:ui",
+      "title": "Input",
+      "description": "Text field on a sunken well in three sizes with a volt focus halo, leading icon, joined text, select and button add-ons, a help tooltip, a clear button and a single shake when an error appears.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/geturui-field.json",
+        "https://design.dahomey.dev/r/geturui-tooltip.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/geturui/ui/input.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/geturui/ui/input.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Input",
+        "description": "Text field on a sunken well in three sizes with a volt focus halo, leading icon, joined text, select and button add-ons, a help tooltip, a clear button and a single shake when an error appears.",
+        "category": "composants",
+        "source": "geturui",
+        "family": "primitives",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 geturui.com"
+      }
+    },
+    {
+      "name": "geturui-integration-cards-connect-grid",
+      "type": "registry:ui",
+      "title": "Grille d'intégrations à connecter",
+      "description": "Grille d'applications avec filtres Toutes et Connectées, connexion qui tourne puis passe à Connectée, filtrage animé.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/geturui/examples/integration-cards/connect-grid.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/geturui/examples/integration-cards/connect-grid.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Grille d'intégrations à connecter",
+        "description": "Grille d'applications avec filtres Toutes et Connectées, connexion qui tourne puis passe à Connectée, filtrage animé.",
+        "category": "composants",
+        "source": "geturui",
+        "family": "tableaux",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 geturui.com"
+      }
+    },
+    {
+      "name": "geturui-integration-cards-detail",
+      "type": "registry:ui",
+      "title": "Autorisation d'une intégration",
+      "description": "Deux marques reliées, liste d'autorisations avec interrupteurs et portées obligatoires verrouillées, autorisation qui finit sur une coche dessinée.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/geturui/examples/integration-cards/detail.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/geturui/examples/integration-cards/detail.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Autorisation d'une intégration",
+        "description": "Deux marques reliées, liste d'autorisations avec interrupteurs et portées obligatoires verrouillées, autorisation qui finit sur une coche dessinée.",
+        "category": "composants",
+        "source": "geturui",
+        "family": "tableaux",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 geturui.com"
+      }
+    },
+    {
+      "name": "geturui-integration-cards-sync-status",
+      "type": "registry:ui",
+      "title": "État de synchronisation",
+      "description": "Santé d'une synchronisation : barres d'historique, avertissement d'échec qui se replie au nouvel essai, compteur d'enregistrements en direct et synchronisation automatique.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/geturui/examples/integration-cards/sync-status.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/geturui/examples/integration-cards/sync-status.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "État de synchronisation",
+        "description": "Santé d'une synchronisation : barres d'historique, avertissement d'échec qui se replie au nouvel essai, compteur d'enregistrements en direct et synchronisation automatique.",
+        "category": "composants",
+        "source": "geturui",
+        "family": "tableaux",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 geturui.com"
+      }
+    },
+    {
+      "name": "geturui-line-charts-multi-series",
+      "type": "registry:ui",
+      "title": "Courbes à plusieurs séries",
+      "description": "Jusqu'à quatre séries, la première en couleur et les autres neutres ou pointillées ; la légende masque une série et l'axe se réajuste au ressort, le réticule lit chaque courbe.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/geturui/examples/line-charts/multi-series.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/geturui/examples/line-charts/multi-series.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Courbes à plusieurs séries",
+        "description": "Jusqu'à quatre séries, la première en couleur et les autres neutres ou pointillées ; la légende masque une série et l'axe se réajuste au ressort, le réticule lit chaque courbe.",
+        "category": "composants",
+        "source": "geturui",
+        "family": "graphiques",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 geturui.com"
+      }
+    },
+    {
+      "name": "geturui-line-charts-gradient-metric",
+      "type": "registry:ui",
+      "title": "Courbe d'un indicateur avec pic et creux",
+      "description": "Un indicateur au-dessus d'une aire en aplat, pic et creux annotés, moyenne en repère et titre qui suit le réticule.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/geturui/examples/line-charts/gradient-metric.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/geturui/examples/line-charts/gradient-metric.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Courbe d'un indicateur avec pic et creux",
+        "description": "Un indicateur au-dessus d'une aire en aplat, pic et creux annotés, moyenne en repère et titre qui suit le réticule.",
+        "category": "composants",
+        "source": "geturui",
+        "family": "graphiques",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 geturui.com",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "geturui-line-charts-period-comparison",
+      "type": "registry:ui",
+      "title": "Comparaison de deux périodes",
+      "description": "La période en cours en trait plein face à la précédente en pointillés, l'écart ombré, avec onglets semaine, mois et trimestre qui transforment les deux courbes ensemble.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/geturui/examples/line-charts/period-comparison.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/geturui/examples/line-charts/period-comparison.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Comparaison de deux périodes",
+        "description": "La période en cours en trait plein face à la précédente en pointillés, l'écart ombré, avec onglets semaine, mois et trimestre qui transforment les deux courbes ensemble.",
+        "category": "composants",
+        "source": "geturui",
+        "family": "graphiques",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 geturui.com"
+      }
+    },
+    {
+      "name": "geturui-line-charts-step-annotations",
+      "type": "registry:ui",
+      "title": "Courbe en escalier annotée",
+      "description": "Courbe en escalier pour des valeurs qui changent par paliers, limite de formule en pointillés et notes numérotées qui ouvrent une bulle au survol ou au focus.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/geturui/examples/line-charts/step-annotations.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/geturui/examples/line-charts/step-annotations.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Courbe en escalier annotée",
+        "description": "Courbe en escalier pour des valeurs qui changent par paliers, limite de formule en pointillés et notes numérotées qui ouvrent une bulle au survol ou au focus.",
+        "category": "composants",
+        "source": "geturui",
+        "family": "graphiques",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 geturui.com",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "geturui-logo-cloud",
+      "type": "registry:block",
+      "title": "Logos clients en bandeau ou en grille",
+      "description": "Bande de logos clients en logotypes typographiques, en défilement continu ou en grille où chaque logo se soulève pour révéler une légende.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/geturui-marquee.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/geturui/blocks/logo-cloud.tsx",
+          "type": "registry:block",
+          "target": "@components/dahomey/geturui/blocks/logo-cloud.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Logos clients en bandeau ou en grille",
+        "description": "Bande de logos clients en logotypes typographiques, en défilement continu ou en grille où chaque logo se soulève pour révéler une légende.",
+        "category": "composants",
+        "source": "geturui",
+        "family": "blocs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 geturui.com"
+      }
+    },
+    {
+      "name": "geturui-marquee",
+      "type": "registry:ui",
+      "title": "Marquee",
+      "description": "Infinite horizontal scroller with faded edges that loops any content, runs in either direction and pauses on hover.",
+      "files": [
+        {
+          "path": "registry/dahomey/geturui/ui/marquee.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/geturui/ui/marquee.tsx"
+        }
+      ],
+      "css": {
+        "@keyframes gu-marquee": {
+          "to": {
+            "transform": "translateX(calc(-50% - 0.5rem))"
+          }
+        }
+      },
+      "meta": {
+        "title": "Marquee",
+        "description": "Infinite horizontal scroller with faded edges that loops any content, runs in either direction and pauses on hover.",
+        "category": "composants",
+        "source": "geturui",
+        "family": "primitives",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 geturui.com",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "geturui-number-ticker",
+      "type": "registry:ui",
+      "title": "Odometer Number",
+      "description": "Number that rolls each digit on its own spring reel, staggered left to right, when it scrolls into view or the value changes.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/geturui/ui/number-ticker.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/geturui/ui/number-ticker.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Odometer Number",
+        "description": "Number that rolls each digit on its own spring reel, staggered left to right, when it scrolls into view or the value changes.",
+        "category": "composants",
+        "source": "geturui",
+        "family": "primitives",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 geturui.com"
+      }
+    },
+    {
+      "name": "geturui-pricing-section",
+      "type": "registry:block",
+      "title": "Tarifs par siège avec remise au volume",
+      "description": "Tableau de tarifs : bascule mensuel/annuel, curseur de sièges avec paliers de remise, prix qui défilent chiffre par chiffre à chaque changement, formule mise en avant.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/geturui-badge.json",
+        "https://design.dahomey.dev/r/geturui-button.json",
+        "https://design.dahomey.dev/r/geturui-number-ticker.json",
+        "https://design.dahomey.dev/r/geturui-range-slider.json",
+        "https://design.dahomey.dev/r/geturui-tabs.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/geturui/blocks/pricing-section.tsx",
+          "type": "registry:block",
+          "target": "@components/dahomey/geturui/blocks/pricing-section.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Tarifs par siège avec remise au volume",
+        "description": "Tableau de tarifs : bascule mensuel/annuel, curseur de sièges avec paliers de remise, prix qui défilent chiffre par chiffre à chaque changement, formule mise en avant.",
+        "category": "composants",
+        "source": "geturui",
+        "family": "blocs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 geturui.com"
+      }
+    },
+    {
+      "name": "geturui-range-slider",
+      "type": "registry:ui",
+      "title": "Range Slider",
+      "description": "Slider with a volt fill, step ticks and a bar-shaped thumb that springs to each step and stretches while you drag.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/geturui/ui/range-slider.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/geturui/ui/range-slider.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Range Slider",
+        "description": "Slider with a volt fill, step ticks and a bar-shaped thumb that springs to each step and stretches while you drag.",
+        "category": "composants",
+        "source": "geturui",
+        "family": "primitives",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 geturui.com",
+        "review": [
+          "glow"
+        ]
+      }
+    },
+    {
+      "name": "geturui-review-cards-summary",
+      "type": "registry:ui",
+      "title": "Résumé des notes avec histogramme",
+      "description": "Note moyenne qui défile au-dessus d'un histogramme d'étoiles dont les barres poussent et filtrent la liste.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/geturui/examples/review-cards/summary.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/geturui/examples/review-cards/summary.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Résumé des notes avec histogramme",
+        "description": "Note moyenne qui défile au-dessus d'un histogramme d'étoiles dont les barres poussent et filtrent la liste.",
+        "category": "composants",
+        "source": "geturui",
+        "family": "contenus",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 geturui.com"
+      }
+    },
+    {
+      "name": "geturui-review-cards-quote",
+      "type": "registry:ui",
+      "title": "Avis vérifié mis en avant",
+      "description": "Avis vérifié unique : étoiles qui rebondissent, texte qui s'ouvre au ressort avec « Lire la suite » et bouton « utile ».",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/geturui/examples/review-cards/quote.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/geturui/examples/review-cards/quote.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Avis vérifié mis en avant",
+        "description": "Avis vérifié unique : étoiles qui rebondissent, texte qui s'ouvre au ressort avec « Lire la suite » et bouton « utile ».",
+        "category": "composants",
+        "source": "geturui",
+        "family": "contenus",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 geturui.com"
+      }
+    },
+    {
+      "name": "geturui-review-cards-write",
+      "type": "registry:ui",
+      "title": "Rédaction d'un avis",
+      "description": "Note en étoiles avec aperçu au survol, étiquettes rapides, zone de texte comptée et remerciement en fondu.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/geturui/examples/review-cards/write.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/geturui/examples/review-cards/write.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Rédaction d'un avis",
+        "description": "Note en étoiles avec aperçu au survol, étiquettes rapides, zone de texte comptée et remerciement en fondu.",
+        "category": "composants",
+        "source": "geturui",
+        "family": "contenus",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 geturui.com"
+      }
+    },
+    {
+      "name": "geturui-review-cards-compact",
+      "type": "registry:ui",
+      "title": "Liste d'avis compacte",
+      "description": "Lignes d'avis denses avec étoiles et votes « utile » optimistes dont le compte défile.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/geturui/examples/review-cards/compact.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/geturui/examples/review-cards/compact.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Liste d'avis compacte",
+        "description": "Lignes d'avis denses avec étoiles et votes « utile » optimistes dont le compte défile.",
+        "category": "composants",
+        "source": "geturui",
+        "family": "contenus",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 geturui.com"
+      }
+    },
+    {
+      "name": "geturui-review-cards-photos",
+      "type": "registry:ui",
+      "title": "Avis avec photos",
+      "description": "Avis avec une bande de photos dessinées ; une miniature s'agrandit en visionneuse dans la carte, aux flèches et à Échap.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/geturui/examples/review-cards/photos.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/geturui/examples/review-cards/photos.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Avis avec photos",
+        "description": "Avis avec une bande de photos dessinées ; une miniature s'agrandit en visionneuse dans la carte, aux flèches et à Échap.",
+        "category": "composants",
+        "source": "geturui",
+        "family": "contenus",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 geturui.com"
+      }
+    },
+    {
+      "name": "geturui-sign-up-form",
+      "type": "registry:block",
+      "title": "Carte d'inscription avec force du mot de passe",
+      "description": "Carte d'inscription : connexion unique, e-mail validé qui tremble en cas d'erreur, jauge animée de force du mot de passe, bouton à états et succès qui se dessine.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/geturui-button.json",
+        "https://design.dahomey.dev/r/geturui-input.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/geturui/blocks/sign-up-form.tsx",
+          "type": "registry:block",
+          "target": "@components/dahomey/geturui/blocks/sign-up-form.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Carte d'inscription avec force du mot de passe",
+        "description": "Carte d'inscription : connexion unique, e-mail validé qui tremble en cas d'erreur, jauge animée de force du mot de passe, bouton à états et succès qui se dessine.",
+        "category": "composants",
+        "source": "geturui",
+        "family": "blocs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 geturui.com"
+      }
+    },
+    {
+      "name": "geturui-social-posts-text-post",
+      "type": "registry:ui",
+      "title": "Publication texte",
+      "description": "Publication avec j'aime, partage et favori optimistes : les icônes rebondissent, le j'aime éclate et les compteurs défilent.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/geturui/examples/social-posts/text-post.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/geturui/examples/social-posts/text-post.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Publication texte",
+        "description": "Publication avec j'aime, partage et favori optimistes : les icônes rebondissent, le j'aime éclate et les compteurs défilent.",
+        "category": "composants",
+        "source": "geturui",
+        "family": "contenus",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 geturui.com"
+      }
+    },
+    {
+      "name": "geturui-social-posts-poll",
+      "type": "registry:ui",
+      "title": "Publication sondage",
+      "description": "Sondage : voter fait pousser les barres de résultat et défiler les pourcentages, avec le choix marqué et l'annulation.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/geturui/examples/social-posts/poll.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/geturui/examples/social-posts/poll.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Publication sondage",
+        "description": "Sondage : voter fait pousser les barres de résultat et défiler les pourcentages, avec le choix marqué et l'annulation.",
+        "category": "composants",
+        "source": "geturui",
+        "family": "contenus",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 geturui.com"
+      }
+    },
+    {
+      "name": "geturui-social-posts-link-preview",
+      "type": "registry:ui",
+      "title": "Publication avec aperçu de lien",
+      "description": "Publication au texte dépliable et aperçu de lien riche dont l'image dessinée glisse au survol, avec j'aime et copie du lien.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/geturui/examples/social-posts/link-preview.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/geturui/examples/social-posts/link-preview.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Publication avec aperçu de lien",
+        "description": "Publication au texte dépliable et aperçu de lien riche dont l'image dessinée glisse au survol, avec j'aime et copie du lien.",
+        "category": "composants",
+        "source": "geturui",
+        "family": "contenus",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 geturui.com"
+      }
+    },
+    {
+      "name": "geturui-sparkline-stats",
+      "type": "registry:ui",
+      "title": "Cartes d'indicateurs à mini-courbes",
+      "description": "Cartes d'indicateurs aux chiffres qui défilent, badge d'écart en hausse ou en baisse et mini-courbe qui se trace, avec réticule au survol ou aux flèches.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/geturui-number-ticker.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/geturui/charts/sparkline-stats.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/geturui/charts/sparkline-stats.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Cartes d'indicateurs à mini-courbes",
+        "description": "Cartes d'indicateurs aux chiffres qui défilent, badge d'écart en hausse ou en baisse et mini-courbe qui se trace, avec réticule au survol ou aux flèches.",
+        "category": "composants",
+        "source": "geturui",
+        "family": "graphiques",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 geturui.com",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "geturui-spinner",
+      "type": "registry:ui",
+      "title": "Spinner",
+      "description": "Loading indicator as a ring, dots or equaliser bars in five sizes; it announces itself as a status and slows to a pulse for reduced motion.",
+      "files": [
+        {
+          "path": "registry/dahomey/geturui/ui/spinner.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/geturui/ui/spinner.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Spinner",
+        "description": "Loading indicator as a ring, dots or equaliser bars in five sizes; it announces itself as a status and slows to a pulse for reduced motion.",
+        "category": "composants",
+        "source": "geturui",
+        "family": "primitives",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 geturui.com"
+      }
+    },
+    {
+      "name": "geturui-stat-cards-kpi",
+      "type": "registry:ui",
+      "title": "Carte d'indicateur avec répartition",
+      "description": "Chiffre principal qui défile avec son écart, et répartition qui s'ouvre au ressort en barre empilée.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/geturui/examples/stat-cards/kpi.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/geturui/examples/stat-cards/kpi.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Carte d'indicateur avec répartition",
+        "description": "Chiffre principal qui défile avec son écart, et répartition qui s'ouvre au ressort en barre empilée.",
+        "category": "composants",
+        "source": "geturui",
+        "family": "tableaux",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 geturui.com"
+      }
+    },
+    {
+      "name": "geturui-stat-cards-sparkline",
+      "type": "registry:ui",
+      "title": "Carte d'indicateur avec mini-courbe",
+      "description": "Onglets de période qui redessinent la courbe ; le pointeur ou les flèches parcourent chaque point et le chiffre se fond.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/geturui/examples/stat-cards/sparkline.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/geturui/examples/stat-cards/sparkline.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Carte d'indicateur avec mini-courbe",
+        "description": "Onglets de période qui redessinent la courbe ; le pointeur ou les flèches parcourent chaque point et le chiffre se fond.",
+        "category": "composants",
+        "source": "geturui",
+        "family": "tableaux",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 geturui.com",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "geturui-stat-cards-goal",
+      "type": "registry:ui",
+      "title": "Carte d'objectif en anneau",
+      "description": "Anneau de progression et pourcentage qui avancent à chaque étape ; les jalons se cochent et l'objectif passe à l'état atteint.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/geturui/examples/stat-cards/goal.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/geturui/examples/stat-cards/goal.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Carte d'objectif en anneau",
+        "description": "Anneau de progression et pourcentage qui avancent à chaque étape ; les jalons se cochent et l'objectif passe à l'état atteint.",
+        "category": "composants",
+        "source": "geturui",
+        "family": "tableaux",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 geturui.com"
+      }
+    },
+    {
+      "name": "geturui-stat-cards-comparison",
+      "type": "registry:ui",
+      "title": "Carte de comparaison de périodes",
+      "description": "Onglets d'indicateur qui changent deux barres de période à ressort pendant que l'écart se fond.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/geturui/examples/stat-cards/comparison.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/geturui/examples/stat-cards/comparison.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Carte de comparaison de périodes",
+        "description": "Onglets d'indicateur qui changent deux barres de période à ressort pendant que l'écart se fond.",
+        "category": "composants",
+        "source": "geturui",
+        "family": "tableaux",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 geturui.com"
+      }
+    },
+    {
+      "name": "geturui-stats-section",
+      "type": "registry:block",
+      "title": "Chiffres clés avec mini-courbes",
+      "description": "Quatre chiffres clés qui défilent chiffre par chiffre, chacun avec une mini-courbe qui se trace, remplit son aire et pose un point final à l'arrivée dans l'écran.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/geturui-number-ticker.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/geturui/blocks/stats-section.tsx",
+          "type": "registry:block",
+          "target": "@components/dahomey/geturui/blocks/stats-section.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Chiffres clés avec mini-courbes",
+        "description": "Quatre chiffres clés qui défilent chiffre par chiffre, chacun avec une mini-courbe qui se trace, remplit son aire et pose un point final à l'arrivée dans l'écran.",
+        "category": "composants",
+        "source": "geturui",
+        "family": "blocs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 geturui.com",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "geturui-switch",
+      "type": "registry:ui",
+      "title": "Switch",
+      "description": "Toggle switch whose thumb slides on a stiff spring and stretches while pressed.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/geturui/ui/switch.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/geturui/ui/switch.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Switch",
+        "description": "Toggle switch whose thumb slides on a stiff spring and stretches while pressed.",
+        "category": "composants",
+        "source": "geturui",
+        "family": "primitives",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 geturui.com"
+      }
+    },
+    {
+      "name": "geturui-switch-cards-notifications",
+      "type": "registry:ui",
+      "title": "Réglages de notifications",
+      "description": "Préférences e-mail et push par groupes ; le pouce s'étire à l'appui et une pastille « Enregistré » apparaît après chaque changement.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/geturui/examples/switch-cards/notifications.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/geturui/examples/switch-cards/notifications.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Réglages de notifications",
+        "description": "Préférences e-mail et push par groupes ; le pouce s'étire à l'appui et une pastille « Enregistré » apparaît après chaque changement.",
+        "category": "composants",
+        "source": "geturui",
+        "family": "reglages",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 geturui.com"
+      }
+    },
+    {
+      "name": "geturui-switch-cards-plan-features",
+      "type": "registry:ui",
+      "title": "Fonctions d'un espace par formule",
+      "description": "Bascules de fonctions d'un espace : les options filles s'ouvrent avec leur parent, une ligne verrouillée nomme sa formule, une barre d'enregistrement apparaît au premier changement.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/geturui/examples/switch-cards/plan-features.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/geturui/examples/switch-cards/plan-features.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Fonctions d'un espace par formule",
+        "description": "Bascules de fonctions d'un espace : les options filles s'ouvrent avec leur parent, une ligne verrouillée nomme sa formule, une barre d'enregistrement apparaît au premier changement.",
+        "category": "composants",
+        "source": "geturui",
+        "family": "reglages",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 geturui.com"
+      }
+    },
+    {
+      "name": "geturui-switch-cards-privacy",
+      "type": "registry:ui",
+      "title": "Réglages de confidentialité",
+      "description": "Interrupteurs de confidentialité et de sécurité avec badge Protégé ou À risque ; couper un réglage sensible demande d'abord une confirmation.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/geturui/examples/switch-cards/privacy.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/geturui/examples/switch-cards/privacy.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Réglages de confidentialité",
+        "description": "Interrupteurs de confidentialité et de sécurité avec badge Protégé ou À risque ; couper un réglage sensible demande d'abord une confirmation.",
+        "category": "composants",
+        "source": "geturui",
+        "family": "reglages",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 geturui.com"
+      }
+    },
+    {
+      "name": "geturui-tabs",
+      "type": "registry:ui",
+      "title": "Tabs",
+      "description": "Segmented tabs in pill, volt and underline styles; a shared spring indicator glides to the active tab and resizes to fit it.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/geturui/ui/tabs.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/geturui/ui/tabs.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Tabs",
+        "description": "Segmented tabs in pill, volt and underline styles; a shared spring indicator glides to the active tab and resizes to fit it.",
+        "category": "composants",
+        "source": "geturui",
+        "family": "primitives",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 geturui.com"
+      }
+    },
+    {
+      "name": "geturui-testimonials-wall",
+      "type": "registry:block",
+      "title": "Mur de témoignages défilant",
+      "description": "Mur de citations avec avatars à initiales : deux rangées qui défilent en sens contraire, ou une maçonnerie dont les cartes apparaissent au défilement.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/geturui-marquee.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/geturui/blocks/testimonials-wall.tsx",
+          "type": "registry:block",
+          "target": "@components/dahomey/geturui/blocks/testimonials-wall.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Mur de témoignages défilant",
+        "description": "Mur de citations avec avatars à initiales : deux rangées qui défilent en sens contraire, ou une maçonnerie dont les cartes apparaissent au défilement.",
+        "category": "composants",
+        "source": "geturui",
+        "family": "blocs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 geturui.com"
+      }
+    },
+    {
+      "name": "geturui-text-animation",
+      "type": "registry:ui",
+      "title": "Text Animation",
+      "description": "Four text effects: a word-by-word blur reveal with a volt underline, a shimmer sweep, a glyph scramble and a rotating word swap.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/geturui/ui/text-animation.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/geturui/ui/text-animation.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Text Animation",
+        "description": "Four text effects: a word-by-word blur reveal with a volt underline, a shimmer sweep, a glyph scramble and a rotating word swap.",
+        "category": "composants",
+        "source": "geturui",
+        "family": "primitives",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 geturui.com"
+      }
+    },
+    {
+      "name": "geturui-theme-switchers-segmented",
+      "type": "registry:ui",
+      "title": "Sélecteur de thème segmenté",
+      "description": "Clair, sombre et système avec un curseur qui glisse et une icône qui tourne à l'arrivée ; en texte ou en icônes seules.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/geturui/examples/theme-switchers/segmented.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/geturui/examples/theme-switchers/segmented.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Sélecteur de thème segmenté",
+        "description": "Clair, sombre et système avec un curseur qui glisse et une icône qui tourne à l'arrivée ; en texte ou en icônes seules.",
+        "category": "composants",
+        "source": "geturui",
+        "family": "reglages",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 geturui.com"
+      }
+    },
+    {
+      "name": "geturui-theme-switchers-appearance-card",
+      "type": "registry:ui",
+      "title": "Carte d'apparence",
+      "description": "Cartes de thème avec petites fenêtres dessinées dans les couleurs de chaque thème, sélection qui rebondit et curseur de taille de texte par paliers.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/geturui/examples/theme-switchers/appearance-card.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/geturui/examples/theme-switchers/appearance-card.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Carte d'apparence",
+        "description": "Cartes de thème avec petites fenêtres dessinées dans les couleurs de chaque thème, sélection qui rebondit et curseur de taille de texte par paliers.",
+        "category": "composants",
+        "source": "geturui",
+        "family": "reglages",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 geturui.com"
+      }
+    },
+    {
+      "name": "geturui-tooltip",
+      "type": "registry:ui",
+      "title": "Tooltip",
+      "description": "Hover and focus label rendered in a portal: it scales in from its trigger on a soft spring, flips to the side with room, carries a title, description, arrow and shortcut, and hands off instantly between neighbours.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/geturui/ui/tooltip.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/geturui/ui/tooltip.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Tooltip",
+        "description": "Hover and focus label rendered in a portal: it scales in from its trigger on a soft spring, flips to the side with room, carries a title, description, arrow and shortcut, and hands off instantly between neighbours.",
+        "category": "composants",
+        "source": "geturui",
+        "family": "primitives",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 geturui.com"
+      }
+    },
+    {
+      "name": "geturui-user-menus-avatar-dropdown",
+      "type": "registry:ui",
+      "title": "Menu de compte sous l'avatar",
+      "description": "Menu d'avatar de barre supérieure : changement d'espace dont la sélection glisse, ligne clair/sombre/système et raccourcis.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/geturui/examples/user-menus/avatar-dropdown.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/geturui/examples/user-menus/avatar-dropdown.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Menu de compte sous l'avatar",
+        "description": "Menu d'avatar de barre supérieure : changement d'espace dont la sélection glisse, ligne clair/sombre/système et raccourcis.",
+        "category": "composants",
+        "source": "geturui",
+        "family": "reglages",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 geturui.com"
+      }
+    },
+    {
+      "name": "geturui-user-menus-sidebar-footer",
+      "type": "registry:ui",
+      "title": "Menu de compte en pied de barre latérale",
+      "description": "Bouton utilisateur du bas de la barre latérale ; le menu s'ouvre vers le haut avec une jauge de sièges, et Flèche haut l'ouvre sur la dernière ligne.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/geturui/examples/user-menus/sidebar-footer.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/geturui/examples/user-menus/sidebar-footer.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Menu de compte en pied de barre latérale",
+        "description": "Bouton utilisateur du bas de la barre latérale ; le menu s'ouvre vers le haut avec une jauge de sièges, et Flèche haut l'ouvre sur la dernière ligne.",
+        "category": "composants",
+        "source": "geturui",
+        "family": "reglages",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 geturui.com"
+      }
+    },
+    {
+      "name": "geturui-user-menus-command-profile",
+      "type": "registry:ui",
+      "title": "Menu de profil avec recherche",
+      "description": "Menu de profil avec champ de recherche : on tape pour filtrer des actions groupées, le surlignage glisse et chaque action montre son raccourci.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/geturui/examples/user-menus/command-profile.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/geturui/examples/user-menus/command-profile.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Menu de profil avec recherche",
+        "description": "Menu de profil avec champ de recherche : on tape pour filtrer des actions groupées, le surlignage glisse et chaque action montre son raccourci.",
+        "category": "composants",
+        "source": "geturui",
+        "family": "reglages",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 geturui.com"
+      }
+    },
+    {
+      "name": "geturui-welcome-cards-today",
+      "type": "registry:ui",
+      "title": "Carte d'accueil du jour",
+      "description": "Salutation selon l'heure, chiffres du jour qui défilent en cascade et bande « à suivre » qu'on parcourt.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/geturui/examples/welcome-cards/today.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/geturui/examples/welcome-cards/today.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Carte d'accueil du jour",
+        "description": "Salutation selon l'heure, chiffres du jour qui défilent en cascade et bande « à suivre » qu'on parcourt.",
+        "category": "composants",
+        "source": "geturui",
+        "family": "tableaux",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 geturui.com"
+      }
+    },
+    {
+      "name": "geturui-welcome-cards-onboarding",
+      "type": "registry:ui",
+      "title": "Liste de démarrage",
+      "description": "Une étape ouverte à la fois : terminer une étape la coche, remplit son segment et passe à la suivante, puis la carte célèbre.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/geturui/examples/welcome-cards/onboarding.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/geturui/examples/welcome-cards/onboarding.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Liste de démarrage",
+        "description": "Une étape ouverte à la fois : terminer une étape la coche, remplit son segment et passe à la suivante, puis la carte célèbre.",
+        "category": "composants",
+        "source": "geturui",
+        "family": "tableaux",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 geturui.com"
+      }
+    },
+    {
+      "name": "geturui-welcome-cards-whats-new",
+      "type": "registry:ui",
+      "title": "Carte des nouveautés",
+      "description": "Carrousel de nouveautés à faire glisser, avec illustrations dessinées ; une fonction payante change le bouton en mise à niveau.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/geturui/examples/welcome-cards/whats-new.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/geturui/examples/welcome-cards/whats-new.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Carte des nouveautés",
+        "description": "Carrousel de nouveautés à faire glisser, avec illustrations dessinées ; une fonction payante change le bouton en mise à niveau.",
+        "category": "composants",
+        "source": "geturui",
+        "family": "tableaux",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 geturui.com"
+      }
+    }
+  ]
+}

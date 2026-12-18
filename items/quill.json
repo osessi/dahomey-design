@@ -1,0 +1,110 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dahomey",
+  "homepage": "https://design.dahomey.dev",
+  "items": [
+    {
+      "name": "quill-ai-popover",
+      "type": "registry:ui",
+      "title": "Suggestion d'IA sur un passage",
+      "description": "Une suggestion posée à côté du passage surligné qu'elle concerne : ce que l'IA a fait, le texte proposé, puis Ignorer, Réessayer ou Remplacer. Suit une sélection dans un éditeur.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/button.json",
+        "https://design.dahomey.dev/r/quill-popover.json",
+        "https://design.dahomey.dev/r/quill-ai-mark.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/quill/ai-popover.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/quill/ai-popover.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Suggestion d'IA sur un passage",
+        "description": "Une suggestion posée à côté du passage surligné qu'elle concerne : ce que l'IA a fait, le texte proposé, puis Ignorer, Réessayer ou Remplacer. Suit une sélection dans un éditeur.",
+        "category": "composants",
+        "source": "quill",
+        "family": "ia",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "No licence published by the author; imported with the owner's decision of 7 Dec 2026, author credited: Craftwell, https://www.quilldesignsystem.com"
+      }
+    },
+    {
+      "name": "quill-ai-mark",
+      "type": "registry:ui",
+      "title": "AI mark",
+      "description": "Quill's AI sparkle — the one icon that means AI, drawn in the AI gradient with a one-star cut for 16px and under.",
+      "files": [
+        {
+          "path": "registry/dahomey/quill/ai-mark.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/quill/ai-mark.tsx"
+        }
+      ],
+      "meta": {
+        "title": "AI mark",
+        "description": "Quill's AI sparkle — the one icon that means AI, drawn in the AI gradient with a one-star cut for 16px and under.",
+        "category": "composants",
+        "source": "quill",
+        "family": "ia",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "No licence published by the author; imported with the owner's decision of 7 Dec 2026, author credited: Craftwell, https://www.quilldesignsystem.com"
+      }
+    },
+    {
+      "name": "quill-popover",
+      "type": "registry:ui",
+      "title": "Popover (shadcn/ui)",
+      "description": "shadcn/ui's popover on Base UI, installed with the AI suggestion.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/quill/ui/popover.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/quill/ui/popover.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Popover (shadcn/ui)",
+        "description": "shadcn/ui's popover on Base UI, installed with the AI suggestion.",
+        "category": "composants",
+        "source": "quill",
+        "family": "ia",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2023 shadcn"
+      }
+    }
+  ]
+}

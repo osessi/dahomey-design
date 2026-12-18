@@ -1,0 +1,20 @@
+/*
+ * Equalizer bars, from Caliper UI (https://caliperui.site).
+ * Copyright (c) 2026 Caliper UI. MIT licence.
+ * Adapted for Dahomey Design: Dahomey tokens and paths. See THIRD_PARTY.md.
+ */
+/* equalizer-bars.tsx's styles; it imports this file. Edit freely. */
+@layer theme, base, components, utilities;
+
+@layer components {
+  /* Equalizer bars: each bar its own tempo, so they never line up; paused bars settle low. */
+  [data-slot="equalizer-bars"] { color: var(--cl-accent); }
+  [data-slot="equalizer-bars"] i { width: 3px; height: 100%; border-radius: 999px; background: currentColor; transform-origin: bottom; scale: 1 0.3; transition: scale var(--cl-duration-deliberate) var(--cl-ease-out); }
+  [data-slot="equalizer-bars"][data-playing] i { animation: eq-bounce calc(0.62s + var(--eq-i) * 0.17s) var(--cl-ease-in-out) calc(var(--eq-i) * -0.29s) infinite alternate; }
+  @media (prefers-reduced-motion: reduce) {
+    [data-slot="equalizer-bars"][data-playing] i { animation: none; }
+    [data-slot="equalizer-bars"][data-playing] i:nth-child(odd) { scale: 1 0.7; }
+    [data-slot="equalizer-bars"][data-playing] i:nth-child(even) { scale: 1 0.45; }
+  }
+  @keyframes eq-bounce { 0% { scale: 1 0.25; } 35% { scale: 1 0.9; } 60% { scale: 1 0.45; } 100% { scale: 1 1; } }
+}

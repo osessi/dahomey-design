@@ -1,0 +1,972 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dahomey",
+  "homepage": "https://dahomey-design.vercel.app",
+  "items": [
+    {
+      "name": "animated-icon",
+      "type": "registry:ui",
+      "title": "Animated icon",
+      "description": "The base of Dahomey's animated icons: the 256-unit Phosphor frame with its 16-unit pen (AnimatedGlyph), the useIconMotion hook (hover and focus, one play per hover, still under prefers-reduced-motion, imperative start and stop for touch), gestureIcon to animate any glyph that draws itself at a size (a Phosphor icon, your own logo) as one rigid object, and useIconTrigger so a button or a menu row plays the icon it holds.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://dahomey-design.vercel.app/r/motion-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/animated-icon/use-icon-motion.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/animated-icon/use-icon-motion.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/animated-icon/animated-icon.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/animated-icon/animated-icon.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Animated icon",
+        "description": "The base of Dahomey's animated icons: the 256-unit Phosphor frame with its 16-unit pen (AnimatedGlyph), the useIconMotion hook (hover and focus, one play per hover, still under prefers-reduced-motion, imperative start and stop for touch), gestureIcon to animate any glyph that draws itself at a size (a Phosphor icon, your own logo) as one rigid object, and useIconTrigger so a button or a menu row plays the icon it holds.",
+        "category": "icons",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-14",
+        "tags": [
+          "icons",
+          "animated",
+          "hover",
+          "motion",
+          "phosphor",
+          "hook"
+        ]
+      }
+    },
+    {
+      "name": "icon-by-keyword",
+      "type": "registry:lib",
+      "title": "Icon by keyword",
+      "description": "Picks an icon from the words of a label: \"Automatic payment reminders\" gets a receipt, \"CSV export\" an export arrow. French and English keywords, case and accents ignored, keywords matched at the start of a word (whole word when three letters or fewer), rules you can replace with your own icons (animated ones included). iconsForList chooses for a whole list at once, the most constrained lines first, so eight bullets about signatures do not all get the same icon. Default icons from Phosphor's server-safe build.",
+      "dependencies": [
+        "@phosphor-icons/react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/animated-icon/icon-by-keyword.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/animated-icon/icon-by-keyword.ts"
+        }
+      ],
+      "meta": {
+        "title": "Icon by keyword",
+        "description": "Picks an icon from the words of a label: \"Automatic payment reminders\" gets a receipt, \"CSV export\" an export arrow. French and English keywords, case and accents ignored, keywords matched at the start of a word (whole word when three letters or fewer), rules you can replace with your own icons (animated ones included). iconsForList chooses for a whole list at once, the most constrained lines first, so eight bullets about signatures do not all get the same icon. Default icons from Phosphor's server-safe build.",
+        "category": "icons",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-14",
+        "tags": [
+          "icons",
+          "keywords",
+          "phosphor",
+          "lists",
+          "features"
+        ]
+      }
+    },
+    {
+      "name": "animated-icon-bell",
+      "type": "registry:ui",
+      "title": "Animated bell icon",
+      "description": "Animated bell icon, drawn as strokes on Phosphor's geometry (MIT): the shell swings about its crown and the clapper follows inside it, a double pendulum (Iconimate geometry and keyframes, MIT). Plays once on hover or keyboard focus and rests, never loops; still under prefers-reduced-motion. A parent can play it through useIconTrigger or the ref (start, stop). Colour from currentColor.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://dahomey-design.vercel.app/r/animated-icon.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/animated-icon/bell.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/animated-icon/bell.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Animated bell icon",
+        "description": "Animated bell icon, drawn as strokes on Phosphor's geometry (MIT): the shell swings about its crown and the clapper follows inside it, a double pendulum (Iconimate geometry and keyframes, MIT). Plays once on hover or keyboard focus and rests, never loops; still under prefers-reduced-motion. A parent can play it through useIconTrigger or the ref (start, stop). Colour from currentColor.",
+        "category": "icons",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-14",
+        "tags": [
+          "icons",
+          "animated",
+          "bell",
+          "phosphor"
+        ]
+      }
+    },
+    {
+      "name": "animated-icon-envelope",
+      "type": "registry:ui",
+      "title": "Animated envelope icon",
+      "description": "Animated envelope icon, drawn as strokes on Phosphor's geometry (MIT): the flap lifts over its hinge and folds back; the apex is morphed, never scaled, so the pen keeps its width (Iconimate geometry, MIT). Plays once on hover or keyboard focus and rests, never loops; still under prefers-reduced-motion. A parent can play it through useIconTrigger or the ref (start, stop). Colour from currentColor.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://dahomey-design.vercel.app/r/animated-icon.json",
+        "https://dahomey-design.vercel.app/r/motion-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/animated-icon/envelope.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/animated-icon/envelope.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Animated envelope icon",
+        "description": "Animated envelope icon, drawn as strokes on Phosphor's geometry (MIT): the flap lifts over its hinge and folds back; the apex is morphed, never scaled, so the pen keeps its width (Iconimate geometry, MIT). Plays once on hover or keyboard focus and rests, never loops; still under prefers-reduced-motion. A parent can play it through useIconTrigger or the ref (start, stop). Colour from currentColor.",
+        "category": "icons",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-14",
+        "tags": [
+          "icons",
+          "animated",
+          "envelope",
+          "phosphor"
+        ]
+      }
+    },
+    {
+      "name": "animated-icon-house",
+      "type": "registry:ui",
+      "title": "Animated house icon",
+      "description": "Animated house icon, drawn as strokes on Phosphor's geometry (MIT): the roof draws up to a steeper pitch while the door swings in, both home on the same beat (Iconimate geometry, MIT). Plays once on hover or keyboard focus and rests, never loops; still under prefers-reduced-motion. A parent can play it through useIconTrigger or the ref (start, stop). Colour from currentColor.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://dahomey-design.vercel.app/r/animated-icon.json",
+        "https://dahomey-design.vercel.app/r/motion-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/animated-icon/house.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/animated-icon/house.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Animated house icon",
+        "description": "Animated house icon, drawn as strokes on Phosphor's geometry (MIT): the roof draws up to a steeper pitch while the door swings in, both home on the same beat (Iconimate geometry, MIT). Plays once on hover or keyboard focus and rests, never loops; still under prefers-reduced-motion. A parent can play it through useIconTrigger or the ref (start, stop). Colour from currentColor.",
+        "category": "icons",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-14",
+        "tags": [
+          "icons",
+          "animated",
+          "house",
+          "phosphor"
+        ]
+      }
+    },
+    {
+      "name": "animated-icon-gear",
+      "type": "registry:ui",
+      "title": "Animated gear icon",
+      "description": "Animated gear icon, drawn as strokes on Phosphor's geometry (MIT): hub and cog spin one revolution as one body, fast then settling on a quarter-tooth click (Iconimate geometry, MIT). Plays once on hover or keyboard focus and rests, never loops; still under prefers-reduced-motion. A parent can play it through useIconTrigger or the ref (start, stop). Colour from currentColor.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://dahomey-design.vercel.app/r/animated-icon.json",
+        "https://dahomey-design.vercel.app/r/motion-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/animated-icon/gear.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/animated-icon/gear.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Animated gear icon",
+        "description": "Animated gear icon, drawn as strokes on Phosphor's geometry (MIT): hub and cog spin one revolution as one body, fast then settling on a quarter-tooth click (Iconimate geometry, MIT). Plays once on hover or keyboard focus and rests, never loops; still under prefers-reduced-motion. A parent can play it through useIconTrigger or the ref (start, stop). Colour from currentColor.",
+        "category": "icons",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-14",
+        "tags": [
+          "icons",
+          "animated",
+          "gear",
+          "phosphor"
+        ]
+      }
+    },
+    {
+      "name": "animated-icon-globe",
+      "type": "registry:ui",
+      "title": "Animated globe icon",
+      "description": "Animated globe icon, drawn as strokes on Phosphor's geometry (MIT): the meridian lens narrows to a line and widens back, a half turn of the sphere (Iconimate geometry, MIT). Plays once on hover or keyboard focus and rests, never loops; still under prefers-reduced-motion. A parent can play it through useIconTrigger or the ref (start, stop). Colour from currentColor.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://dahomey-design.vercel.app/r/animated-icon.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/animated-icon/globe.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/animated-icon/globe.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Animated globe icon",
+        "description": "Animated globe icon, drawn as strokes on Phosphor's geometry (MIT): the meridian lens narrows to a line and widens back, a half turn of the sphere (Iconimate geometry, MIT). Plays once on hover or keyboard focus and rests, never loops; still under prefers-reduced-motion. A parent can play it through useIconTrigger or the ref (start, stop). Colour from currentColor.",
+        "category": "icons",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-14",
+        "tags": [
+          "icons",
+          "animated",
+          "globe",
+          "phosphor"
+        ]
+      }
+    },
+    {
+      "name": "animated-icon-magnifying-glass",
+      "type": "registry:ui",
+      "title": "Animated magnifying glass icon",
+      "description": "Animated magnifying glass icon, drawn as strokes on Phosphor's geometry (MIT): the glass sweeps a small loop around its centroid, a hand searching a page (Iconimate keyframes, MIT). Plays once on hover or keyboard focus and rests, never loops; still under prefers-reduced-motion. A parent can play it through useIconTrigger or the ref (start, stop). Colour from currentColor.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://dahomey-design.vercel.app/r/animated-icon.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/animated-icon/magnifying-glass.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/animated-icon/magnifying-glass.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Animated magnifying glass icon",
+        "description": "Animated magnifying glass icon, drawn as strokes on Phosphor's geometry (MIT): the glass sweeps a small loop around its centroid, a hand searching a page (Iconimate keyframes, MIT). Plays once on hover or keyboard focus and rests, never loops; still under prefers-reduced-motion. A parent can play it through useIconTrigger or the ref (start, stop). Colour from currentColor.",
+        "category": "icons",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-14",
+        "tags": [
+          "icons",
+          "animated",
+          "magnifying glass",
+          "phosphor"
+        ]
+      }
+    },
+    {
+      "name": "animated-icon-users-three",
+      "type": "registry:ui",
+      "title": "Animated users three icon",
+      "description": "Animated users three icon, drawn as strokes on Phosphor's geometry (MIT): each head tilts on its own neck in turn (Iconimate geometry, MIT). Plays once on hover or keyboard focus and rests, never loops; still under prefers-reduced-motion. A parent can play it through useIconTrigger or the ref (start, stop). Colour from currentColor.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://dahomey-design.vercel.app/r/animated-icon.json",
+        "https://dahomey-design.vercel.app/r/motion-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/animated-icon/users-three.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/animated-icon/users-three.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Animated users three icon",
+        "description": "Animated users three icon, drawn as strokes on Phosphor's geometry (MIT): each head tilts on its own neck in turn (Iconimate geometry, MIT). Plays once on hover or keyboard focus and rests, never loops; still under prefers-reduced-motion. A parent can play it through useIconTrigger or the ref (start, stop). Colour from currentColor.",
+        "category": "icons",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-14",
+        "tags": [
+          "icons",
+          "animated",
+          "users three",
+          "phosphor"
+        ]
+      }
+    },
+    {
+      "name": "animated-icon-kanban",
+      "type": "registry:ui",
+      "title": "Animated kanban icon",
+      "description": "Animated kanban icon, drawn as strokes on Phosphor's geometry (MIT): the short middle column grows to its neighbour's height and settles back: a card moved through the board. Plays once on hover or keyboard focus and rests, never loops; still under prefers-reduced-motion. A parent can play it through useIconTrigger or the ref (start, stop). Colour from currentColor.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://dahomey-design.vercel.app/r/animated-icon.json",
+        "https://dahomey-design.vercel.app/r/motion-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/animated-icon/kanban.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/animated-icon/kanban.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Animated kanban icon",
+        "description": "Animated kanban icon, drawn as strokes on Phosphor's geometry (MIT): the short middle column grows to its neighbour's height and settles back: a card moved through the board. Plays once on hover or keyboard focus and rests, never loops; still under prefers-reduced-motion. A parent can play it through useIconTrigger or the ref (start, stop). Colour from currentColor.",
+        "category": "icons",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-14",
+        "tags": [
+          "icons",
+          "animated",
+          "kanban",
+          "phosphor"
+        ]
+      }
+    },
+    {
+      "name": "animated-icon-database",
+      "type": "registry:ui",
+      "title": "Animated database icon",
+      "description": "Animated database icon, drawn as strokes on Phosphor's geometry (MIT): the two lower layers drop and settle in turn, the way a record lands on a stack. Plays once on hover or keyboard focus and rests, never loops; still under prefers-reduced-motion. A parent can play it through useIconTrigger or the ref (start, stop). Colour from currentColor.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://dahomey-design.vercel.app/r/animated-icon.json",
+        "https://dahomey-design.vercel.app/r/motion-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/animated-icon/database.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/animated-icon/database.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Animated database icon",
+        "description": "Animated database icon, drawn as strokes on Phosphor's geometry (MIT): the two lower layers drop and settle in turn, the way a record lands on a stack. Plays once on hover or keyboard focus and rests, never loops; still under prefers-reduced-motion. A parent can play it through useIconTrigger or the ref (start, stop). Colour from currentColor.",
+        "category": "icons",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-14",
+        "tags": [
+          "icons",
+          "animated",
+          "database",
+          "phosphor"
+        ]
+      }
+    },
+    {
+      "name": "animated-icon-broadcast",
+      "type": "registry:ui",
+      "title": "Animated broadcast icon",
+      "description": "Animated broadcast icon, drawn as strokes on Phosphor's geometry (MIT): the two rings of arcs expand from the source in turn; the dot never moves. Plays once on hover or keyboard focus and rests, never loops; still under prefers-reduced-motion. A parent can play it through useIconTrigger or the ref (start, stop). Colour from currentColor.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://dahomey-design.vercel.app/r/animated-icon.json",
+        "https://dahomey-design.vercel.app/r/motion-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/animated-icon/broadcast.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/animated-icon/broadcast.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Animated broadcast icon",
+        "description": "Animated broadcast icon, drawn as strokes on Phosphor's geometry (MIT): the two rings of arcs expand from the source in turn; the dot never moves. Plays once on hover or keyboard focus and rests, never loops; still under prefers-reduced-motion. A parent can play it through useIconTrigger or the ref (start, stop). Colour from currentColor.",
+        "category": "icons",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-14",
+        "tags": [
+          "icons",
+          "animated",
+          "broadcast",
+          "phosphor"
+        ]
+      }
+    },
+    {
+      "name": "animated-icon-chart-line-up",
+      "type": "registry:ui",
+      "title": "Animated chart line up icon",
+      "description": "Animated chart line up icon, drawn as strokes on Phosphor's geometry (MIT): the line loses height and climbs back to its peak, the arrowhead riding its end. Plays once on hover or keyboard focus and rests, never loops; still under prefers-reduced-motion. A parent can play it through useIconTrigger or the ref (start, stop). Colour from currentColor.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://dahomey-design.vercel.app/r/animated-icon.json",
+        "https://dahomey-design.vercel.app/r/motion-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/animated-icon/chart-line-up.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/animated-icon/chart-line-up.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Animated chart line up icon",
+        "description": "Animated chart line up icon, drawn as strokes on Phosphor's geometry (MIT): the line loses height and climbs back to its peak, the arrowhead riding its end. Plays once on hover or keyboard focus and rests, never loops; still under prefers-reduced-motion. A parent can play it through useIconTrigger or the ref (start, stop). Colour from currentColor.",
+        "category": "icons",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-14",
+        "tags": [
+          "icons",
+          "animated",
+          "chart line up",
+          "phosphor"
+        ]
+      }
+    },
+    {
+      "name": "animated-icon-credit-card",
+      "type": "registry:ui",
+      "title": "Animated credit card icon",
+      "description": "Animated credit card icon, drawn as strokes on Phosphor's geometry (MIT): the card slides through a reader and comes back, the embossed digits trailing by a beat. Plays once on hover or keyboard focus and rests, never loops; still under prefers-reduced-motion. A parent can play it through useIconTrigger or the ref (start, stop). Colour from currentColor.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://dahomey-design.vercel.app/r/animated-icon.json",
+        "https://dahomey-design.vercel.app/r/motion-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/animated-icon/credit-card.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/animated-icon/credit-card.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Animated credit card icon",
+        "description": "Animated credit card icon, drawn as strokes on Phosphor's geometry (MIT): the card slides through a reader and comes back, the embossed digits trailing by a beat. Plays once on hover or keyboard focus and rests, never loops; still under prefers-reduced-motion. A parent can play it through useIconTrigger or the ref (start, stop). Colour from currentColor.",
+        "category": "icons",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-14",
+        "tags": [
+          "icons",
+          "animated",
+          "credit card",
+          "phosphor"
+        ]
+      }
+    },
+    {
+      "name": "animated-icon-sidebar-simple",
+      "type": "registry:ui",
+      "title": "Animated sidebar icon",
+      "description": "Animated sidebar icon, drawn as strokes on Phosphor's geometry (MIT): the divider glides to the frame's edge and the panel fades; `intent` (collapse or expand) previews what the click will do. Plays once on hover or keyboard focus and rests, never loops; still under prefers-reduced-motion. A parent can play it through useIconTrigger or the ref (start, stop). Colour from currentColor.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://dahomey-design.vercel.app/r/animated-icon.json",
+        "https://dahomey-design.vercel.app/r/motion-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/animated-icon/sidebar-simple.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/animated-icon/sidebar-simple.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Animated sidebar icon",
+        "description": "Animated sidebar icon, drawn as strokes on Phosphor's geometry (MIT): the divider glides to the frame's edge and the panel fades; `intent` (collapse or expand) previews what the click will do. Plays once on hover or keyboard focus and rests, never loops; still under prefers-reduced-motion. A parent can play it through useIconTrigger or the ref (start, stop). Colour from currentColor.",
+        "category": "icons",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-14",
+        "tags": [
+          "icons",
+          "animated",
+          "sidebar simple",
+          "phosphor"
+        ]
+      }
+    },
+    {
+      "name": "animated-icon-phone",
+      "type": "registry:ui",
+      "title": "Animated phone icon",
+      "description": "Animated phone icon: Phosphor's own phone glyph (MIT), regular weight, with one gesture: the handset rings: a shake on its centre that fades out. Plays once on hover or keyboard focus and rests, never loops; still under prefers-reduced-motion. A parent can play it through useIconTrigger or the ref (start, stop). Colour from currentColor.",
+      "dependencies": [
+        "motion",
+        "@phosphor-icons/react"
+      ],
+      "registryDependencies": [
+        "https://dahomey-design.vercel.app/r/animated-icon.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/animated-icon/phone.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/animated-icon/phone.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Animated phone icon",
+        "description": "Animated phone icon: Phosphor's own phone glyph (MIT), regular weight, with one gesture: the handset rings: a shake on its centre that fades out. Plays once on hover or keyboard focus and rests, never loops; still under prefers-reduced-motion. A parent can play it through useIconTrigger or the ref (start, stop). Colour from currentColor.",
+        "category": "icons",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-14",
+        "tags": [
+          "icons",
+          "animated",
+          "phone",
+          "phosphor",
+          "gesture"
+        ]
+      }
+    },
+    {
+      "name": "animated-icon-chat-text",
+      "type": "registry:ui",
+      "title": "Animated chat text icon",
+      "description": "Animated chat text icon: Phosphor's own chat-text glyph (MIT), regular weight, with one gesture: the bubble leaves toward the top right and comes back. Plays once on hover or keyboard focus and rests, never loops; still under prefers-reduced-motion. A parent can play it through useIconTrigger or the ref (start, stop). Colour from currentColor.",
+      "dependencies": [
+        "motion",
+        "@phosphor-icons/react"
+      ],
+      "registryDependencies": [
+        "https://dahomey-design.vercel.app/r/animated-icon.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/animated-icon/chat-text.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/animated-icon/chat-text.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Animated chat text icon",
+        "description": "Animated chat text icon: Phosphor's own chat-text glyph (MIT), regular weight, with one gesture: the bubble leaves toward the top right and comes back. Plays once on hover or keyboard focus and rests, never loops; still under prefers-reduced-motion. A parent can play it through useIconTrigger or the ref (start, stop). Colour from currentColor.",
+        "category": "icons",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-14",
+        "tags": [
+          "icons",
+          "animated",
+          "chat text",
+          "phosphor",
+          "gesture"
+        ]
+      }
+    },
+    {
+      "name": "animated-icon-chats-circle",
+      "type": "registry:ui",
+      "title": "Animated chats circle icon",
+      "description": "Animated chats circle icon: Phosphor's own chats-circle glyph (MIT), regular weight, with one gesture: the bubbles lift and tip toward the reader: a reply arrives. Plays once on hover or keyboard focus and rests, never loops; still under prefers-reduced-motion. A parent can play it through useIconTrigger or the ref (start, stop). Colour from currentColor.",
+      "dependencies": [
+        "motion",
+        "@phosphor-icons/react"
+      ],
+      "registryDependencies": [
+        "https://dahomey-design.vercel.app/r/animated-icon.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/animated-icon/chats-circle.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/animated-icon/chats-circle.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Animated chats circle icon",
+        "description": "Animated chats circle icon: Phosphor's own chats-circle glyph (MIT), regular weight, with one gesture: the bubbles lift and tip toward the reader: a reply arrives. Plays once on hover or keyboard focus and rests, never loops; still under prefers-reduced-motion. A parent can play it through useIconTrigger or the ref (start, stop). Colour from currentColor.",
+        "category": "icons",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-14",
+        "tags": [
+          "icons",
+          "animated",
+          "chats circle",
+          "phosphor",
+          "gesture"
+        ]
+      }
+    },
+    {
+      "name": "animated-icon-envelope-simple",
+      "type": "registry:ui",
+      "title": "Animated envelope simple icon",
+      "description": "Animated envelope simple icon: Phosphor's own envelope-simple glyph (MIT), regular weight, with one gesture: the letter lifts away to the top right and comes home. Plays once on hover or keyboard focus and rests, never loops; still under prefers-reduced-motion. A parent can play it through useIconTrigger or the ref (start, stop). Colour from currentColor.",
+      "dependencies": [
+        "motion",
+        "@phosphor-icons/react"
+      ],
+      "registryDependencies": [
+        "https://dahomey-design.vercel.app/r/animated-icon.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/animated-icon/envelope-simple.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/animated-icon/envelope-simple.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Animated envelope simple icon",
+        "description": "Animated envelope simple icon: Phosphor's own envelope-simple glyph (MIT), regular weight, with one gesture: the letter lifts away to the top right and comes home. Plays once on hover or keyboard focus and rests, never loops; still under prefers-reduced-motion. A parent can play it through useIconTrigger or the ref (start, stop). Colour from currentColor.",
+        "category": "icons",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-14",
+        "tags": [
+          "icons",
+          "animated",
+          "envelope simple",
+          "phosphor",
+          "gesture"
+        ]
+      }
+    },
+    {
+      "name": "animated-icon-calendar-blank",
+      "type": "registry:ui",
+      "title": "Animated calendar icon",
+      "description": "Animated calendar icon: Phosphor's own calendar-blank glyph (MIT), regular weight, with one gesture: the page lifts from its binding and falls back. Plays once on hover or keyboard focus and rests, never loops; still under prefers-reduced-motion. A parent can play it through useIconTrigger or the ref (start, stop). Colour from currentColor.",
+      "dependencies": [
+        "motion",
+        "@phosphor-icons/react"
+      ],
+      "registryDependencies": [
+        "https://dahomey-design.vercel.app/r/animated-icon.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/animated-icon/calendar-blank.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/animated-icon/calendar-blank.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Animated calendar icon",
+        "description": "Animated calendar icon: Phosphor's own calendar-blank glyph (MIT), regular weight, with one gesture: the page lifts from its binding and falls back. Plays once on hover or keyboard focus and rests, never loops; still under prefers-reduced-motion. A parent can play it through useIconTrigger or the ref (start, stop). Colour from currentColor.",
+        "category": "icons",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-14",
+        "tags": [
+          "icons",
+          "animated",
+          "calendar blank",
+          "phosphor",
+          "gesture"
+        ]
+      }
+    },
+    {
+      "name": "animated-icon-calendar-check",
+      "type": "registry:ui",
+      "title": "Animated calendar check icon",
+      "description": "Animated calendar check icon: Phosphor's own calendar-check glyph (MIT), regular weight, with one gesture: the calendar hops once, as if stamped. Plays once on hover or keyboard focus and rests, never loops; still under prefers-reduced-motion. A parent can play it through useIconTrigger or the ref (start, stop). Colour from currentColor.",
+      "dependencies": [
+        "motion",
+        "@phosphor-icons/react"
+      ],
+      "registryDependencies": [
+        "https://dahomey-design.vercel.app/r/animated-icon.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/animated-icon/calendar-check.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/animated-icon/calendar-check.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Animated calendar check icon",
+        "description": "Animated calendar check icon: Phosphor's own calendar-check glyph (MIT), regular weight, with one gesture: the calendar hops once, as if stamped. Plays once on hover or keyboard focus and rests, never loops; still under prefers-reduced-motion. A parent can play it through useIconTrigger or the ref (start, stop). Colour from currentColor.",
+        "category": "icons",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-14",
+        "tags": [
+          "icons",
+          "animated",
+          "calendar check",
+          "phosphor",
+          "gesture"
+        ]
+      }
+    },
+    {
+      "name": "animated-icon-clock-counter-clockwise",
+      "type": "registry:ui",
+      "title": "Animated clock counter-clockwise icon",
+      "description": "Animated clock counter-clockwise icon: Phosphor's own clock-counter-clockwise glyph (MIT), regular weight, with one gesture: the clock turns back a notch and returns. Plays once on hover or keyboard focus and rests, never loops; still under prefers-reduced-motion. A parent can play it through useIconTrigger or the ref (start, stop). Colour from currentColor.",
+      "dependencies": [
+        "motion",
+        "@phosphor-icons/react"
+      ],
+      "registryDependencies": [
+        "https://dahomey-design.vercel.app/r/animated-icon.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/animated-icon/clock-counter-clockwise.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/animated-icon/clock-counter-clockwise.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Animated clock counter-clockwise icon",
+        "description": "Animated clock counter-clockwise icon: Phosphor's own clock-counter-clockwise glyph (MIT), regular weight, with one gesture: the clock turns back a notch and returns. Plays once on hover or keyboard focus and rests, never loops; still under prefers-reduced-motion. A parent can play it through useIconTrigger or the ref (start, stop). Colour from currentColor.",
+        "category": "icons",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-14",
+        "tags": [
+          "icons",
+          "animated",
+          "clock counter clockwise",
+          "phosphor",
+          "gesture"
+        ]
+      }
+    },
+    {
+      "name": "animated-icon-books",
+      "type": "registry:ui",
+      "title": "Animated books icon",
+      "description": "Animated books icon: Phosphor's own books glyph (MIT), regular weight, with one gesture: the row tips from its foot and settles on the shelf. Plays once on hover or keyboard focus and rests, never loops; still under prefers-reduced-motion. A parent can play it through useIconTrigger or the ref (start, stop). Colour from currentColor.",
+      "dependencies": [
+        "motion",
+        "@phosphor-icons/react"
+      ],
+      "registryDependencies": [
+        "https://dahomey-design.vercel.app/r/animated-icon.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/animated-icon/books.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/animated-icon/books.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Animated books icon",
+        "description": "Animated books icon: Phosphor's own books glyph (MIT), regular weight, with one gesture: the row tips from its foot and settles on the shelf. Plays once on hover or keyboard focus and rests, never loops; still under prefers-reduced-motion. A parent can play it through useIconTrigger or the ref (start, stop). Colour from currentColor.",
+        "category": "icons",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-14",
+        "tags": [
+          "icons",
+          "animated",
+          "books",
+          "phosphor",
+          "gesture"
+        ]
+      }
+    },
+    {
+      "name": "animated-icon-plugs",
+      "type": "registry:ui",
+      "title": "Animated plugs icon",
+      "description": "Animated plugs icon: Phosphor's own plugs glyph (MIT), regular weight, with one gesture: the two halves push together once and ease back. Plays once on hover or keyboard focus and rests, never loops; still under prefers-reduced-motion. A parent can play it through useIconTrigger or the ref (start, stop). Colour from currentColor.",
+      "dependencies": [
+        "motion",
+        "@phosphor-icons/react"
+      ],
+      "registryDependencies": [
+        "https://dahomey-design.vercel.app/r/animated-icon.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/animated-icon/plugs.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/animated-icon/plugs.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Animated plugs icon",
+        "description": "Animated plugs icon: Phosphor's own plugs glyph (MIT), regular weight, with one gesture: the two halves push together once and ease back. Plays once on hover or keyboard focus and rests, never loops; still under prefers-reduced-motion. A parent can play it through useIconTrigger or the ref (start, stop). Colour from currentColor.",
+        "category": "icons",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-14",
+        "tags": [
+          "icons",
+          "animated",
+          "plugs",
+          "phosphor",
+          "gesture"
+        ]
+      }
+    },
+    {
+      "name": "animated-icon-target",
+      "type": "registry:ui",
+      "title": "Animated target icon",
+      "description": "Animated target icon: Phosphor's own target glyph (MIT), regular weight, with one gesture: the target takes an impact from the bottom left and settles. Plays once on hover or keyboard focus and rests, never loops; still under prefers-reduced-motion. A parent can play it through useIconTrigger or the ref (start, stop). Colour from currentColor.",
+      "dependencies": [
+        "motion",
+        "@phosphor-icons/react"
+      ],
+      "registryDependencies": [
+        "https://dahomey-design.vercel.app/r/animated-icon.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/animated-icon/target.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/animated-icon/target.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Animated target icon",
+        "description": "Animated target icon: Phosphor's own target glyph (MIT), regular weight, with one gesture: the target takes an impact from the bottom left and settles. Plays once on hover or keyboard focus and rests, never loops; still under prefers-reduced-motion. A parent can play it through useIconTrigger or the ref (start, stop). Colour from currentColor.",
+        "category": "icons",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-14",
+        "tags": [
+          "icons",
+          "animated",
+          "target",
+          "phosphor",
+          "gesture"
+        ]
+      }
+    },
+    {
+      "name": "animated-icon-strategy",
+      "type": "registry:ui",
+      "title": "Animated strategy icon",
+      "description": "Animated strategy icon: Phosphor's own strategy glyph (MIT), regular weight, with one gesture: the board tilts as if a play were chalked across it. Plays once on hover or keyboard focus and rests, never loops; still under prefers-reduced-motion. A parent can play it through useIconTrigger or the ref (start, stop). Colour from currentColor.",
+      "dependencies": [
+        "motion",
+        "@phosphor-icons/react"
+      ],
+      "registryDependencies": [
+        "https://dahomey-design.vercel.app/r/animated-icon.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/animated-icon/strategy.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/animated-icon/strategy.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Animated strategy icon",
+        "description": "Animated strategy icon: Phosphor's own strategy glyph (MIT), regular weight, with one gesture: the board tilts as if a play were chalked across it. Plays once on hover or keyboard focus and rests, never loops; still under prefers-reduced-motion. A parent can play it through useIconTrigger or the ref (start, stop). Colour from currentColor.",
+        "category": "icons",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-14",
+        "tags": [
+          "icons",
+          "animated",
+          "strategy",
+          "phosphor",
+          "gesture"
+        ]
+      }
+    },
+    {
+      "name": "animated-icon-handshake",
+      "type": "registry:ui",
+      "title": "Animated handshake icon",
+      "description": "Animated handshake icon: Phosphor's own handshake glyph (MIT), regular weight, with one gesture: the hands go up and down twice, smaller each time. Plays once on hover or keyboard focus and rests, never loops; still under prefers-reduced-motion. A parent can play it through useIconTrigger or the ref (start, stop). Colour from currentColor.",
+      "dependencies": [
+        "motion",
+        "@phosphor-icons/react"
+      ],
+      "registryDependencies": [
+        "https://dahomey-design.vercel.app/r/animated-icon.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/animated-icon/handshake.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/animated-icon/handshake.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Animated handshake icon",
+        "description": "Animated handshake icon: Phosphor's own handshake glyph (MIT), regular weight, with one gesture: the hands go up and down twice, smaller each time. Plays once on hover or keyboard focus and rests, never loops; still under prefers-reduced-motion. A parent can play it through useIconTrigger or the ref (start, stop). Colour from currentColor.",
+        "category": "icons",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-14",
+        "tags": [
+          "icons",
+          "animated",
+          "handshake",
+          "phosphor",
+          "gesture"
+        ]
+      }
+    },
+    {
+      "name": "animated-icon-cursor-click",
+      "type": "registry:ui",
+      "title": "Animated cursor click icon",
+      "description": "Animated cursor click icon: Phosphor's own cursor-click glyph (MIT), regular weight, with one gesture: the pointer dips into the page and lifts. Plays once on hover or keyboard focus and rests, never loops; still under prefers-reduced-motion. A parent can play it through useIconTrigger or the ref (start, stop). Colour from currentColor.",
+      "dependencies": [
+        "motion",
+        "@phosphor-icons/react"
+      ],
+      "registryDependencies": [
+        "https://dahomey-design.vercel.app/r/animated-icon.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/animated-icon/cursor-click.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/animated-icon/cursor-click.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Animated cursor click icon",
+        "description": "Animated cursor click icon: Phosphor's own cursor-click glyph (MIT), regular weight, with one gesture: the pointer dips into the page and lifts. Plays once on hover or keyboard focus and rests, never loops; still under prefers-reduced-motion. A parent can play it through useIconTrigger or the ref (start, stop). Colour from currentColor.",
+        "category": "icons",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-14",
+        "tags": [
+          "icons",
+          "animated",
+          "cursor click",
+          "phosphor",
+          "gesture"
+        ]
+      }
+    }
+  ]
+}

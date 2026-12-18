@@ -1,0 +1,45 @@
+/*
+ * Caliper UI, shared/segmented-plate.css, from Caliper UI (https://caliperui.site).
+ * Copyright (c) 2026 Caliper UI. MIT licence.
+ * Adapted for Dahomey Design: Dahomey tokens and paths. See THIRD_PARTY.md.
+ */
+/* Shared by billing-toggle.tsx, segmented-control.tsx; each imports it. Edit freely. */
+@layer theme, base, components, utilities;
+
+@layer components {
+  /* Segmented control: one raised plate travels to the choice on the settle
+     curve and stretches 7% toward it mid-flight, so selection reads as one
+     object moving. Labels and the value change at once. */
+  [data-slot="segmented-indicator"] {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 0;
+    pointer-events: none;
+    transition:
+      transform 320ms var(--cl-ease-settle),
+      width 320ms var(--cl-ease-settle);
+  }
+  [data-slot="segmented-plate"] {
+    display: block;
+    width: 100%;
+    height: 100%;
+    /* Concentric with the track: its radius less the 3px inset. */
+    border-radius: calc(var(--cl-radius-touch) - 3px);
+    background: var(--cl-segment-plate);
+    box-shadow: var(--cl-segment-plate-shadow);
+  }
+  [data-slot="segmented-plate"][data-moved="true"] {
+    animation: caliper-plate-stretch 320ms var(--cl-ease-out);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    [data-slot="segmented-indicator"],
+    [data-slot="segmented-plate"] {
+      transition: none;
+    }
+    [data-slot="segmented-plate"][data-moved="true"] {
+      animation: none;
+    }
+  }
+}

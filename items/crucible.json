@@ -1,0 +1,973 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dahomey",
+  "homepage": "https://design.dahomey.dev",
+  "items": [
+    {
+      "name": "crucible-annals",
+      "type": "registry:block",
+      "title": "Journal des nouveautés sur une frise",
+      "description": "Versions sur une frise qui suit le défilement : version et date collantes, changements en pastilles Nouveau, Amélioré, Corrigé, Retiré, filtres et recherche qui surligne, abonnement en ligne.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/crucible-use-reduced-motion.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/crucible/annals.tsx",
+          "type": "registry:block",
+          "target": "@components/dahomey/crucible/annals.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Journal des nouveautés sur une frise",
+        "description": "Versions sur une frise qui suit le défilement : version et date collantes, changements en pastilles Nouveau, Amélioré, Corrigé, Retiré, filtres et recherche qui surligne, abonnement en ligne.",
+        "category": "composants",
+        "source": "crucible",
+        "family": "sections",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Crucible (crucibleui.com)",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "crucible-bitmap",
+      "type": "registry:ui",
+      "title": "Chargements en pixels 8 bits",
+      "description": "Une barre qui se remplit case par case, une bande qui défile et un radar en pixels qui saute d'une case à l'autre.",
+      "files": [
+        {
+          "path": "registry/dahomey/crucible/bitmap.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/crucible/bitmap.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Chargements en pixels 8 bits",
+        "description": "Une barre qui se remplit case par case, une bande qui défile et un radar en pixels qui saute d'une case à l'autre.",
+        "category": "composants",
+        "source": "crucible",
+        "family": "chargements",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Crucible (crucibleui.com)"
+      }
+    },
+    {
+      "name": "crucible-buoy",
+      "type": "registry:ui",
+      "title": "Bouton flottant à actions en arc",
+      "description": "Le bouton s'ouvre sur un arc de bulles d'action qui rebondissent et flottent ; navigation au clavier et Échap pour fermer.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/crucible-use-reduced-motion.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/crucible/buoy.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/crucible/buoy.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Bouton flottant à actions en arc",
+        "description": "Le bouton s'ouvre sur un arc de bulles d'action qui rebondissent et flottent ; navigation au clavier et Échap pour fermer.",
+        "category": "composants",
+        "source": "crucible",
+        "family": "navigation",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Crucible (crucibleui.com)"
+      }
+    },
+    {
+      "name": "crucible-casement",
+      "type": "registry:ui",
+      "title": "Cartes qui s'ouvrent en fenêtre",
+      "description": "Chaque carte se déploie en fenêtre centrée par une vraie transition d'élément partagé ; piège du focus, Échap et clic à l'extérieur.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/crucible-use-reduced-motion.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/crucible/casement.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/crucible/casement.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Cartes qui s'ouvrent en fenêtre",
+        "description": "Chaque carte se déploie en fenêtre centrée par une vraie transition d'élément partagé ; piège du focus, Échap et clic à l'extérieur.",
+        "category": "composants",
+        "source": "crucible",
+        "family": "cartes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Crucible (crucibleui.com)",
+        "review": [
+          "gradient",
+          "glass"
+        ]
+      }
+    },
+    {
+      "name": "crucible-conduit",
+      "type": "registry:ui",
+      "title": "Faisceau entre deux éléments",
+      "description": "Une trace animée relie deux éléments de la page par une courbe et arrive sur la cible ; elle suit les redimensionnements.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/crucible-use-reduced-motion.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/crucible/conduit.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/crucible/conduit.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Faisceau entre deux éléments",
+        "description": "Une trace animée relie deux éléments de la page par une courbe et arrive sur la cible ; elle suit les redimensionnements.",
+        "category": "composants",
+        "source": "crucible",
+        "family": "effets",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Crucible (crucibleui.com)",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "crucible-detent",
+      "type": "registry:ui",
+      "title": "Onglets à pastille glissante",
+      "description": "Pièce de Crucible utilisée par la section équipe.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/crucible-use-reduced-motion.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/crucible/detent.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/crucible/detent.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Onglets à pastille glissante",
+        "description": "Pièce de Crucible utilisée par la section équipe.",
+        "category": "composants",
+        "source": "crucible",
+        "family": "pieces",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Crucible (crucibleui.com)",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "crucible-guild",
+      "type": "registry:block",
+      "title": "Section équipe et mission",
+      "description": "Mission, chiffres qui roulent sur des tambours, équipe filtrée par pôle aux portraits génératifs qui se colorent au survol, et liste de valeurs dont les filets se tracent.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/crucible-tally.json",
+        "https://design.dahomey.dev/r/crucible-detent.json",
+        "https://design.dahomey.dev/r/crucible-use-reduced-motion.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/crucible/guild.tsx",
+          "type": "registry:block",
+          "target": "@components/dahomey/crucible/guild.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Section équipe et mission",
+        "description": "Mission, chiffres qui roulent sur des tambours, équipe filtrée par pôle aux portraits génératifs qui se colorent au survol, et liste de valeurs dont les filets se tracent.",
+        "category": "composants",
+        "source": "crucible",
+        "family": "sections",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Crucible (crucibleui.com)",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "crucible-gyre",
+      "type": "registry:ui",
+      "title": "Texte qui suit un tracé",
+      "description": "Le texte défile en boucle sur un cercle, une vague ou un huit ; le défilement l'accélère ou l'inverse, on le fait glisser avec inertie.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/crucible-use-reduced-motion.json",
+        "https://design.dahomey.dev/r/crucible-use-visibility-pause.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/crucible/gyre.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/crucible/gyre.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Texte qui suit un tracé",
+        "description": "Le texte défile en boucle sur un cercle, une vague ou un huit ; le défilement l'accélère ou l'inverse, on le fait glisser avec inertie.",
+        "category": "composants",
+        "source": "crucible",
+        "family": "texte",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Crucible (crucibleui.com)"
+      }
+    },
+    {
+      "name": "crucible-millrace",
+      "type": "registry:ui",
+      "title": "Bandeau défilant qui suit la vitesse du défilement",
+      "description": "Un bandeau sans fin dont la vitesse et l'inclinaison suivent le défilement de la page ; le texte au trait se remplit quand on défile vite.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/crucible-use-reduced-motion.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/crucible/millrace.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/crucible/millrace.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Bandeau défilant qui suit la vitesse du défilement",
+        "description": "Un bandeau sans fin dont la vitesse et l'inclinaison suivent le défilement de la page ; le texte au trait se remplit quand on défile vite.",
+        "category": "composants",
+        "source": "crucible",
+        "family": "defilement",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Crucible (crucibleui.com)"
+      }
+    },
+    {
+      "name": "crucible-pantograph",
+      "type": "registry:ui",
+      "title": "Menu déroulant à panneau partagé",
+      "description": "Un seul panneau glisse et se redimensionne d'un onglet à l'autre au lieu de se fermer et se rouvrir, avec un repère qui suit l'onglet actif.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/crucible-use-reduced-motion.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/crucible/pantograph.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/crucible/pantograph.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Menu déroulant à panneau partagé",
+        "description": "Un seul panneau glisse et se redimensionne d'un onglet à l'autre au lieu de se fermer et se rouvrir, avec un repère qui suit l'onglet actif.",
+        "category": "composants",
+        "source": "crucible",
+        "family": "navigation",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Crucible (crucibleui.com)",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "crucible-parley",
+      "type": "registry:block",
+      "title": "Contact qui oriente avant de demander",
+      "description": "Des pastilles de sujet (ventes, aide, presse, autre) remodèlent le formulaire ; validation à la sortie du champ, envoi avec coche tracée, canaux à copier et carte du bureau.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/crucible-use-reduced-motion.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/crucible/parley.tsx",
+          "type": "registry:block",
+          "target": "@components/dahomey/crucible/parley.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Contact qui oriente avant de demander",
+        "description": "Des pastilles de sujet (ventes, aide, presse, autre) remodèlent le formulaire ; validation à la sortie du champ, envoi avec coche tracée, canaux à copier et carte du bureau.",
+        "category": "composants",
+        "source": "crucible",
+        "family": "sections",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Crucible (crucibleui.com)",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "crucible-pennant",
+      "type": "registry:block",
+      "title": "Bandeau d'annonce et consentement aux cookies",
+      "description": "Bandeau fin qui fait défiler des annonces avec compte à rebours et se replie quand on le ferme ; carte de cookies non modale avec accepter, refuser et réglages.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/crucible-use-reduced-motion.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/crucible/pennant.tsx",
+          "type": "registry:block",
+          "target": "@components/dahomey/crucible/pennant.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Bandeau d'annonce et consentement aux cookies",
+        "description": "Bandeau fin qui fait défiler des annonces avec compte à rebours et se replie quand on le ferme ; carte de cookies non modale avec accepter, refuser et réglages.",
+        "category": "composants",
+        "source": "crucible",
+        "family": "sections",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Crucible (crucibleui.com)"
+      }
+    },
+    {
+      "name": "crucible-piston",
+      "type": "registry:ui",
+      "title": "Bouton d'envoi qui gère son attente",
+      "description": "Libellé et indicateur glissent sur un axe, la largeur respire, une coche se trace au succès ; un échec secoue le bouton et propose de réessayer.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/crucible-use-reduced-motion.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/crucible/piston.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/crucible/piston.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Bouton d'envoi qui gère son attente",
+        "description": "Libellé et indicateur glissent sur un axe, la largeur respire, une coche se trace au succès ; un échec secoue le bouton et propose de réessayer.",
+        "category": "composants",
+        "source": "crucible",
+        "family": "boutons",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Crucible (crucibleui.com)"
+      }
+    },
+    {
+      "name": "crucible-quench",
+      "type": "registry:ui",
+      "title": "Bouton à onde de choc au clic",
+      "description": "Une onde fine part du point exact du clic avec un cœur refroidi et des étincelles éjectées ; au clavier, elle part du centre.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/crucible-use-reduced-motion.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/crucible/quench.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/crucible/quench.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Bouton à onde de choc au clic",
+        "description": "Une onde fine part du point exact du clic avec un cœur refroidi et des étincelles éjectées ; au clavier, elle part du centre.",
+        "category": "composants",
+        "source": "crucible",
+        "family": "boutons",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Crucible (crucibleui.com)"
+      }
+    },
+    {
+      "name": "crucible-ripple",
+      "type": "registry:ui",
+      "title": "Bouton à onde d'encre",
+      "description": "Une onde d'encre éclot au point de contact, avec un léger enfoncement à ressort ; les ondes successives se superposent.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/crucible-use-reduced-motion.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/crucible/ripple.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/crucible/ripple.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Bouton à onde d'encre",
+        "description": "Une onde d'encre éclot au point de contact, avec un léger enfoncement à ressort ; les ondes successives se superposent.",
+        "category": "composants",
+        "source": "crucible",
+        "family": "boutons",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Crucible (crucibleui.com)",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "crucible-sightline",
+      "type": "registry:ui",
+      "title": "Média qui s'ouvre en plein écran au défilement",
+      "description": "Section épinglée : une carte média grandit jusqu'au plein cadre à travers une ouverture arrondie, et la légende suit son bord.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/crucible-use-reduced-motion.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/crucible/sightline.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/crucible/sightline.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Média qui s'ouvre en plein écran au défilement",
+        "description": "Section épinglée : une carte média grandit jusqu'au plein cadre à travers une ouverture arrondie, et la légende suit son bord.",
+        "category": "composants",
+        "source": "crucible",
+        "family": "defilement",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Crucible (crucibleui.com)",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "crucible-stencil",
+      "type": "registry:ui",
+      "title": "Titre peint au pochoir",
+      "description": "Un titre peint à la bombe à travers un pochoir découpé, avec grain, voile et coulures, puis la plaque se soulève ; glisser ajoute une couche.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/crucible-use-visibility-pause.json",
+        "https://design.dahomey.dev/r/crucible-use-reduced-motion.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/crucible/stencil.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/crucible/stencil.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Titre peint au pochoir",
+        "description": "Un titre peint à la bombe à travers un pochoir découpé, avec grain, voile et coulures, puis la plaque se soulève ; glisser ajoute une couche.",
+        "category": "composants",
+        "source": "crucible",
+        "family": "texte",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Crucible (crucibleui.com)",
+        "review": [
+          "gradient",
+          "canvas colours"
+        ]
+      }
+    },
+    {
+      "name": "crucible-swell",
+      "type": "registry:ui",
+      "title": "Lignes en houle",
+      "description": "Des rangées de lignes ondulent sur un champ de bruit, une houle traverse toutes les huit secondes et le pointeur pousse les vagues.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/crucible-use-visibility-pause.json",
+        "https://design.dahomey.dev/r/crucible-use-reduced-motion.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/crucible/swell.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/crucible/swell.tsx"
+        },
+        {
+          "path": "registry/dahomey/crucible/kit/canvas-tokens.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/crucible/kit/canvas-tokens.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Lignes en houle",
+        "description": "Des rangées de lignes ondulent sur un champ de bruit, une houle traverse toutes les huit secondes et le pointeur pousse les vagues.",
+        "category": "composants",
+        "source": "crucible",
+        "family": "fonds",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Crucible (crucibleui.com)",
+        "review": [
+          "canvas colours"
+        ]
+      }
+    },
+    {
+      "name": "crucible-tally",
+      "type": "registry:ui",
+      "title": "Nombre à tambours",
+      "description": "Pièce de Crucible utilisée par la section équipe.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/crucible-use-reduced-motion.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/crucible/tally.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/crucible/tally.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Nombre à tambours",
+        "description": "Pièce de Crucible utilisée par la section équipe.",
+        "category": "composants",
+        "source": "crucible",
+        "family": "pieces",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Crucible (crucibleui.com)",
+        "review": [
+          "gradient",
+          "glow"
+        ]
+      }
+    },
+    {
+      "name": "crucible-use-reduced-motion",
+      "type": "registry:hook",
+      "title": "Préférence de mouvement réduit",
+      "description": "Crochet commun aux éléments Crucible.",
+      "files": [
+        {
+          "path": "registry/dahomey/crucible/hooks/use-reduced-motion.ts",
+          "type": "registry:hook",
+          "target": "@components/dahomey/crucible/hooks/use-reduced-motion.ts"
+        }
+      ],
+      "meta": {
+        "title": "Préférence de mouvement réduit",
+        "description": "Crochet commun aux éléments Crucible.",
+        "category": "composants",
+        "source": "crucible",
+        "family": "pieces",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Crucible (crucibleui.com)"
+      }
+    },
+    {
+      "name": "crucible-use-visibility-pause",
+      "type": "registry:hook",
+      "title": "Pause hors écran",
+      "description": "Crochet commun aux éléments Crucible animés sur canevas.",
+      "files": [
+        {
+          "path": "registry/dahomey/crucible/hooks/use-visibility-pause.ts",
+          "type": "registry:hook",
+          "target": "@components/dahomey/crucible/hooks/use-visibility-pause.ts"
+        }
+      ],
+      "meta": {
+        "title": "Pause hors écran",
+        "description": "Crochet commun aux éléments Crucible animés sur canevas.",
+        "category": "composants",
+        "source": "crucible",
+        "family": "pieces",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Crucible (crucibleui.com)"
+      }
+    },
+    {
+      "name": "crucible-winnow",
+      "type": "registry:ui",
+      "title": "Recherche dont le texte s'envole en grains",
+      "description": "L'invite change en glissant vers le haut ; à l'envoi, le texte tapé se défait en grains qui s'envolent et vident le champ.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/crucible-use-reduced-motion.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/crucible/winnow.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/crucible/winnow.tsx"
+        },
+        {
+          "path": "registry/dahomey/crucible/kit/canvas-tokens.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/crucible/kit/canvas-tokens.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Recherche dont le texte s'envole en grains",
+        "description": "L'invite change en glissant vers le haut ; à l'envoi, le texte tapé se défait en grains qui s'envolent et vident le champ.",
+        "category": "composants",
+        "source": "crucible",
+        "family": "champs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Crucible (crucibleui.com)",
+        "review": [
+          "canvas colours"
+        ]
+      }
+    }
+  ]
+}

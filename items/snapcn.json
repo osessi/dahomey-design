@@ -1,0 +1,1535 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dahomey",
+  "homepage": "https://design.dahomey.dev",
+  "items": [
+    {
+      "name": "snapcn-snap-cn-ui",
+      "type": "registry:lib",
+      "title": "snapcn UI Core",
+      "description": "Le socle des compositions snapcn : thème, couleurs, mouvement, chronologie et polices.",
+      "dependencies": [
+        "remotion",
+        "culori"
+      ],
+      "devDependencies": [
+        "@types/culori"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/snapcn/lib/timeline.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/snapcn/lib/timeline.ts"
+        },
+        {
+          "path": "registry/dahomey/snapcn/lib/theme.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/snapcn/lib/theme.ts"
+        },
+        {
+          "path": "registry/dahomey/snapcn/lib/fonts.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/snapcn/lib/fonts.ts"
+        },
+        {
+          "path": "registry/dahomey/snapcn/lib/color.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/snapcn/lib/color.ts"
+        },
+        {
+          "path": "registry/dahomey/snapcn/lib/motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/snapcn/lib/motion.ts"
+        },
+        {
+          "path": "registry/dahomey/snapcn/lib/item.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/snapcn/lib/item.tsx"
+        },
+        {
+          "path": "registry/dahomey/snapcn/lib/types.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/snapcn/lib/types.ts"
+        },
+        {
+          "path": "registry/dahomey/snapcn/lib/index.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/snapcn/lib/index.ts"
+        },
+        {
+          "path": "registry/dahomey/snapcn/lib/local-fonts.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/snapcn/lib/local-fonts.ts"
+        }
+      ],
+      "docs": "Docs and props: https://snapcn.dev/docs?ref=cli — snapcn components paint from a shadcn token set in lib/snap-cn-ui/theme.ts. Its defaults are shadcn's, so they will already sit correctly next to your Button and Input. To point them at your own palette instead, wrap your compositions in <SnapCnUIProvider theme={{ primary: '#...', ... }} mode=\"dark\">, or pass the same `theme`/`mode` props to a single component. Use concrete hex/oklch values, not var(--primary) — a Remotion render has none of your app's CSS.",
+      "meta": {
+        "title": "snapcn UI Core",
+        "description": "Le socle des compositions snapcn : thème, couleurs, mouvement, chronologie et polices.",
+        "category": "video",
+        "source": "snapcn",
+        "family": "outils",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Sri Nath (snap-cn)"
+      }
+    },
+    {
+      "name": "snapcn-caret",
+      "type": "registry:ui",
+      "title": "UI Caret",
+      "description": "Le curseur de saisie qui clignote dans les compositions.",
+      "dependencies": [
+        "remotion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/snapcn/caret.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/snapcn/caret.tsx"
+        }
+      ],
+      "docs": "Docs and props: https://snapcn.dev/docs?ref=cli — it paints with `color`, which defaults to `currentColor`, and takes no `mode`.",
+      "meta": {
+        "title": "UI Caret",
+        "description": "Le curseur de saisie qui clignote dans les compositions.",
+        "category": "video",
+        "source": "snapcn",
+        "family": "outils",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Sri Nath (snap-cn)"
+      }
+    },
+    {
+      "name": "snapcn-input",
+      "type": "registry:ui",
+      "title": "UI Input",
+      "description": "Le champ de saisie animé des compositions de consigne.",
+      "dependencies": [
+        "remotion",
+        "class-variance-authority"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/snapcn-snap-cn-ui.json",
+        "https://design.dahomey.dev/r/snapcn-caret.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/snapcn/input.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/snapcn/input.tsx"
+        },
+        {
+          "path": "registry/dahomey/snapcn/use-input-transition.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/snapcn/use-input-transition.ts"
+        }
+      ],
+      "docs": "Docs and props: https://snapcn.dev/docs?ref=cli — pass `theme` (or wrap the composition in `SnapCnUIProvider`) to repaint it; it takes no `mode`.",
+      "meta": {
+        "title": "UI Input",
+        "description": "Le champ de saisie animé des compositions de consigne.",
+        "category": "video",
+        "source": "snapcn",
+        "family": "outils",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Sri Nath (snap-cn)"
+      }
+    },
+    {
+      "name": "snapcn-answer-highlight",
+      "type": "registry:ui",
+      "title": "Réponse d'assistant surlignée",
+      "description": "Une question, une réponse qui s'écrit, puis une phrase sélectionnée et un mot mis en avant.",
+      "dependencies": [
+        "remotion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/snapcn-snap-cn-ui.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/snapcn/answer-highlight.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/snapcn/answer-highlight.tsx"
+        },
+        {
+          "path": "registry/dahomey/snapcn/lib/local-fonts.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/snapcn/lib/local-fonts.ts"
+        }
+      ],
+      "docs": "Docs and props: https://snapcn.dev/docs/ai-input/answer-highlight?ref=cli — pass mode=\"dark\" if you are rendering onto a dark frame — these default to shadcn's light palette and a bare Remotion render is black.",
+      "meta": {
+        "title": "Réponse d'assistant surlignée",
+        "description": "Une question, une réponse qui s'écrit, puis une phrase sélectionnée et un mot mis en avant.",
+        "category": "video",
+        "source": "snapcn",
+        "family": "ia",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Sri Nath (snap-cn)",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "snapcn-agent-steps",
+      "type": "registry:ui",
+      "title": "Étapes d'un agent qui travaille",
+      "description": "Un journal de tâches en direct : chaque étape tourne, puis se coche, jusqu'au résultat.",
+      "dependencies": [
+        "remotion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/snapcn-snap-cn-ui.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/snapcn/agent-steps.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/snapcn/agent-steps.tsx"
+        },
+        {
+          "path": "registry/dahomey/snapcn/lib/local-fonts.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/snapcn/lib/local-fonts.ts"
+        }
+      ],
+      "docs": "Docs and props: https://snapcn.dev/docs/ai-input/agent-steps?ref=cli — pass mode=\"dark\" if you are rendering onto a dark frame — these default to shadcn's light palette and a bare Remotion render is black.",
+      "meta": {
+        "title": "Étapes d'un agent qui travaille",
+        "description": "Un journal de tâches en direct : chaque étape tourne, puis se coche, jusqu'au résultat.",
+        "category": "video",
+        "source": "snapcn",
+        "family": "ia",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Sri Nath (snap-cn)",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "snapcn-answer-stream",
+      "type": "registry:ui",
+      "title": "Réponse d'IA qui s'écrit",
+      "description": "De l'envoi de la question à la réponse qui arrive mot à mot, avec son titre.",
+      "dependencies": [
+        "remotion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/snapcn-snap-cn-ui.json",
+        "https://design.dahomey.dev/r/snapcn-input.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/snapcn/answer-stream.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/snapcn/answer-stream.tsx"
+        },
+        {
+          "path": "registry/dahomey/snapcn/lib/local-fonts.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/snapcn/lib/local-fonts.ts"
+        }
+      ],
+      "docs": "Docs and props: https://snapcn.dev/docs/ai-input/answer-stream?ref=cli — pass mode=\"dark\" if you are rendering onto a dark frame — these default to shadcn's light palette and a bare Remotion render is black.",
+      "meta": {
+        "title": "Réponse d'IA qui s'écrit",
+        "description": "De l'envoi de la question à la réponse qui arrive mot à mot, avec son titre.",
+        "category": "video",
+        "source": "snapcn",
+        "family": "ia",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Sri Nath (snap-cn)"
+      }
+    },
+    {
+      "name": "snapcn-text-reveal",
+      "type": "registry:ui",
+      "title": "Texte révélé mot à mot",
+      "description": "Révélation mot par mot ou lettre par lettre, avec flou, glissement ou rebond.",
+      "dependencies": [
+        "remotion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/snapcn-snap-cn-ui.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/snapcn/text-reveal.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/snapcn/text-reveal.tsx"
+        }
+      ],
+      "docs": "Docs and props: https://snapcn.dev/docs/text/text-reveal?ref=cli — pass mode=\"dark\" if you are rendering onto a dark frame — these default to shadcn's light palette and a bare Remotion render is black.",
+      "meta": {
+        "title": "Texte révélé mot à mot",
+        "description": "Révélation mot par mot ou lettre par lettre, avec flou, glissement ou rebond.",
+        "category": "video",
+        "source": "snapcn",
+        "family": "texte",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Sri Nath (snap-cn)"
+      }
+    },
+    {
+      "name": "snapcn-text-highlight",
+      "type": "registry:ui",
+      "title": "Mot surligné, souligné ou barré",
+      "description": "Un surligneur, un soulignement ou une rature passent sur un mot.",
+      "dependencies": [
+        "remotion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/snapcn-snap-cn-ui.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/snapcn/text-highlight.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/snapcn/text-highlight.tsx"
+        }
+      ],
+      "docs": "Docs and props: https://snapcn.dev/docs/text/text-highlight?ref=cli — pass mode=\"dark\" if you are rendering onto a dark frame — these default to shadcn's light palette and a bare Remotion render is black.",
+      "meta": {
+        "title": "Mot surligné, souligné ou barré",
+        "description": "Un surligneur, un soulignement ou une rature passent sur un mot.",
+        "category": "video",
+        "source": "snapcn",
+        "family": "texte",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Sri Nath (snap-cn)",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "snapcn-text-rewrite",
+      "type": "registry:ui",
+      "title": "Ligne qui se réécrit",
+      "description": "Une ligne tapée efface sa fin et la réécrit.",
+      "dependencies": [
+        "remotion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/snapcn-snap-cn-ui.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/snapcn/text-rewrite.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/snapcn/text-rewrite.tsx"
+        },
+        {
+          "path": "registry/dahomey/snapcn/lib/local-fonts.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/snapcn/lib/local-fonts.ts"
+        }
+      ],
+      "docs": "Docs and props: https://snapcn.dev/docs/text/text-rewrite?ref=cli — pass mode=\"dark\" if you are rendering onto a dark frame — these default to shadcn's light palette and a bare Remotion render is black.",
+      "meta": {
+        "title": "Ligne qui se réécrit",
+        "description": "Une ligne tapée efface sa fin et la réécrit.",
+        "category": "video",
+        "source": "snapcn",
+        "family": "texte",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Sri Nath (snap-cn)",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "snapcn-text-select",
+      "type": "registry:ui",
+      "title": "Ligne tapée puis sélectionnée",
+      "description": "Une ligne s'écrit mot par mot, puis se fait sélectionner.",
+      "dependencies": [
+        "remotion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/snapcn-snap-cn-ui.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/snapcn/text-select.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/snapcn/text-select.tsx"
+        },
+        {
+          "path": "registry/dahomey/snapcn/lib/local-fonts.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/snapcn/lib/local-fonts.ts"
+        }
+      ],
+      "docs": "Docs and props: https://snapcn.dev/docs/text/text-select?ref=cli — pass mode=\"dark\" if you are rendering onto a dark frame — these default to shadcn's light palette and a bare Remotion render is black.",
+      "meta": {
+        "title": "Ligne tapée puis sélectionnée",
+        "description": "Une ligne s'écrit mot par mot, puis se fait sélectionner.",
+        "category": "video",
+        "source": "snapcn",
+        "family": "texte",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Sri Nath (snap-cn)",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "snapcn-text-swap",
+      "type": "registry:ui",
+      "title": "Titre qui remplace une ligne",
+      "description": "Un titre tournant qui remplace une ligne par une autre.",
+      "dependencies": [
+        "remotion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/snapcn-snap-cn-ui.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/snapcn/text-swap.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/snapcn/text-swap.tsx"
+        }
+      ],
+      "docs": "Docs and props: https://snapcn.dev/docs/text/text-swap?ref=cli — pass mode=\"dark\" if you are rendering onto a dark frame — these default to shadcn's light palette and a bare Remotion render is black.",
+      "meta": {
+        "title": "Titre qui remplace une ligne",
+        "description": "Un titre tournant qui remplace une ligne par une autre.",
+        "category": "video",
+        "source": "snapcn",
+        "family": "texte",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Sri Nath (snap-cn)"
+      }
+    },
+    {
+      "name": "snapcn-text-swell",
+      "type": "registry:ui",
+      "title": "Titre en vague de lettres",
+      "description": "Le premier mot rebondit en vague de lettres, le reste suit.",
+      "dependencies": [
+        "remotion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/snapcn-snap-cn-ui.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/snapcn/text-swell.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/snapcn/text-swell.tsx"
+        }
+      ],
+      "docs": "Docs and props: https://snapcn.dev/docs/text/text-swell?ref=cli — pass mode=\"dark\" if you are rendering onto a dark frame — these default to shadcn's light palette and a bare Remotion render is black.",
+      "meta": {
+        "title": "Titre en vague de lettres",
+        "description": "Le premier mot rebondit en vague de lettres, le reste suit.",
+        "category": "video",
+        "source": "snapcn",
+        "family": "texte",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Sri Nath (snap-cn)"
+      }
+    },
+    {
+      "name": "snapcn-text-build",
+      "type": "registry:ui",
+      "title": "Phrase construite mot à mot",
+      "description": "Les mots entrent un par un et la ligne reste centrée.",
+      "dependencies": [
+        "remotion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/snapcn-snap-cn-ui.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/snapcn/text-build.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/snapcn/text-build.tsx"
+        }
+      ],
+      "docs": "Docs and props: https://snapcn.dev/docs/text/text-build?ref=cli — pass mode=\"dark\" if you are rendering onto a dark frame — these default to shadcn's light palette and a bare Remotion render is black.",
+      "meta": {
+        "title": "Phrase construite mot à mot",
+        "description": "Les mots entrent un par un et la ligne reste centrée.",
+        "category": "video",
+        "source": "snapcn",
+        "family": "texte",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Sri Nath (snap-cn)",
+        "review": [
+          "canvas colours"
+        ]
+      }
+    },
+    {
+      "name": "snapcn-word-flip",
+      "type": "registry:ui",
+      "title": "Mot qui pivote en 3D",
+      "description": "Un titre se tape, puis un mot pivote en 3D pour en montrer un autre.",
+      "dependencies": [
+        "remotion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/snapcn-snap-cn-ui.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/snapcn/word-flip.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/snapcn/word-flip.tsx"
+        }
+      ],
+      "docs": "Docs and props: https://snapcn.dev/docs/text/word-flip?ref=cli — pass mode=\"dark\" if you are rendering onto a dark frame — these default to shadcn's light palette and a bare Remotion render is black.",
+      "meta": {
+        "title": "Mot qui pivote en 3D",
+        "description": "Un titre se tape, puis un mot pivote en 3D pour en montrer un autre.",
+        "category": "video",
+        "source": "snapcn",
+        "family": "texte",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Sri Nath (snap-cn)",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "snapcn-word-captions",
+      "type": "registry:ui",
+      "title": "Sous-titres mot par mot",
+      "description": "Des sous-titres animés où chaque mot surgit, en boîte ou en pilule.",
+      "dependencies": [
+        "remotion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/snapcn-snap-cn-ui.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/snapcn/word-captions.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/snapcn/word-captions.tsx"
+        },
+        {
+          "path": "registry/dahomey/snapcn/lib/local-fonts.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/snapcn/lib/local-fonts.ts"
+        }
+      ],
+      "docs": "Docs and props: https://snapcn.dev/docs/captions/word-captions?ref=cli — pass mode=\"dark\" if you are rendering onto a dark frame — these default to shadcn's light palette and a bare Remotion render is black.",
+      "meta": {
+        "title": "Sous-titres mot par mot",
+        "description": "Des sous-titres animés où chaque mot surgit, en boîte ou en pilule.",
+        "category": "video",
+        "source": "snapcn",
+        "family": "sous-titres",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Sri Nath (snap-cn)"
+      }
+    },
+    {
+      "name": "snapcn-karaoke-captions",
+      "type": "registry:ui",
+      "title": "Sous-titres karaoké",
+      "description": "Une ligne de sous-titres où chaque mot s'allume au moment où il est dit.",
+      "dependencies": [
+        "remotion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/snapcn-snap-cn-ui.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/snapcn/karaoke-captions.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/snapcn/karaoke-captions.tsx"
+        },
+        {
+          "path": "registry/dahomey/snapcn/lib/local-fonts.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/snapcn/lib/local-fonts.ts"
+        }
+      ],
+      "docs": "Docs and props: https://snapcn.dev/docs/captions/karaoke-captions?ref=cli — pass mode=\"dark\" if you are rendering onto a dark frame — these default to shadcn's light palette and a bare Remotion render is black.",
+      "meta": {
+        "title": "Sous-titres karaoké",
+        "description": "Une ligne de sous-titres où chaque mot s'allume au moment où il est dit.",
+        "category": "video",
+        "source": "snapcn",
+        "family": "sous-titres",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Sri Nath (snap-cn)"
+      }
+    },
+    {
+      "name": "snapcn-logo-assemble",
+      "type": "registry:ui",
+      "title": "Logo assemblé par des images en orbite",
+      "description": "Des cartes d'images tournent puis se referment sur le logo et le nom.",
+      "dependencies": [
+        "remotion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/snapcn-snap-cn-ui.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/snapcn/logo-assemble.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/snapcn/logo-assemble.tsx"
+        }
+      ],
+      "docs": "Docs and props: https://snapcn.dev/docs/logos/logo-assemble?ref=cli — pass mode=\"dark\" if you are rendering onto a dark frame — these default to shadcn's light palette and a bare Remotion render is black.",
+      "meta": {
+        "title": "Logo assemblé par des images en orbite",
+        "description": "Des cartes d'images tournent puis se referment sur le logo et le nom.",
+        "category": "video",
+        "source": "snapcn",
+        "family": "logos",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Sri Nath (snap-cn)"
+      }
+    },
+    {
+      "name": "snapcn-logo-flicker",
+      "type": "registry:ui",
+      "title": "Logo révélé par un défilé d'images",
+      "description": "Des images défilent très vite au centre puis s'arrêtent sur le logo.",
+      "dependencies": [
+        "remotion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/snapcn-snap-cn-ui.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/snapcn/logo-flicker.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/snapcn/logo-flicker.tsx"
+        }
+      ],
+      "docs": "Docs and props: https://snapcn.dev/docs/logos/logo-flicker?ref=cli — pass mode=\"dark\" if you are rendering onto a dark frame — these default to shadcn's light palette and a bare Remotion render is black.",
+      "meta": {
+        "title": "Logo révélé par un défilé d'images",
+        "description": "Des images défilent très vite au centre puis s'arrêtent sur le logo.",
+        "category": "video",
+        "source": "snapcn",
+        "family": "logos",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Sri Nath (snap-cn)"
+      }
+    },
+    {
+      "name": "snapcn-screen-recording",
+      "type": "registry:ui",
+      "title": "Enregistrement d'écran recadré et zoomé",
+      "description": "Une capture de démonstration recadrée, avec des zooms automatiques.",
+      "dependencies": [
+        "remotion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/snapcn-snap-cn-ui.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/snapcn/screen-recording.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/snapcn/screen-recording.tsx"
+        }
+      ],
+      "docs": "Docs and props: https://snapcn.dev/docs/screens/screen-recording?ref=cli — pass mode=\"dark\" if you are rendering onto a dark frame — these default to shadcn's light palette and a bare Remotion render is black.",
+      "meta": {
+        "title": "Enregistrement d'écran recadré et zoomé",
+        "description": "Une capture de démonstration recadrée, avec des zooms automatiques.",
+        "category": "video",
+        "source": "snapcn",
+        "family": "ecrans",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Sri Nath (snap-cn)"
+      }
+    },
+    {
+      "name": "snapcn-count-grid",
+      "type": "registry:ui",
+      "title": "Grille de vignettes et compteur",
+      "description": "Les vignettes se multiplient pendant que le compteur saute d'un nombre à l'autre.",
+      "dependencies": [
+        "remotion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/snapcn-snap-cn-ui.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/snapcn/count-grid.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/snapcn/count-grid.tsx"
+        },
+        {
+          "path": "registry/dahomey/snapcn/lib/local-fonts.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/snapcn/lib/local-fonts.ts"
+        }
+      ],
+      "docs": "Docs and props: https://snapcn.dev/docs/scenes/count-grid?ref=cli — pass cards an array of image URLs and from/to/noun for the label.",
+      "meta": {
+        "title": "Grille de vignettes et compteur",
+        "description": "Les vignettes se multiplient pendant que le compteur saute d'un nombre à l'autre.",
+        "category": "video",
+        "source": "snapcn",
+        "family": "scenes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Sri Nath (snap-cn)",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "snapcn-cursor-track",
+      "type": "registry:ui",
+      "title": "Curseur qui se déplace et clique",
+      "description": "Un pointeur de souris synthétique qui parcourt une interface et clique. Installé avec « Curseur qui clique un bouton d'action ».",
+      "dependencies": [
+        "remotion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/snapcn-snap-cn-ui.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/snapcn/cursor-track.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/snapcn/cursor-track.tsx"
+        }
+      ],
+      "docs": "Docs and props: https://snapcn.dev/docs/screens/cursor-track?ref=cli — pass mode=\"dark\" if you are rendering onto a dark frame — these default to shadcn's light palette and a bare Remotion render is black.",
+      "meta": {
+        "title": "Curseur qui se déplace et clique",
+        "description": "Un pointeur de souris synthétique qui parcourt une interface et clique. Installé avec « Curseur qui clique un bouton d'action ».",
+        "category": "video",
+        "source": "snapcn",
+        "family": "curseur",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Sri Nath (snap-cn)"
+      }
+    },
+    {
+      "name": "snapcn-punch-lines",
+      "type": "registry:ui",
+      "title": "Phrases chocs en cartons",
+      "description": "Des affirmations en grand qui se coupent net d'un temps à l'autre.",
+      "dependencies": [
+        "remotion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/snapcn-snap-cn-ui.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/snapcn/punch-lines.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/snapcn/punch-lines.tsx"
+        },
+        {
+          "path": "registry/dahomey/snapcn/lib/local-fonts.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/snapcn/lib/local-fonts.ts"
+        }
+      ],
+      "docs": "Docs and props: https://snapcn.dev/docs/text/punch-lines?ref=cli — pass mode=\"dark\" if you are rendering onto a dark frame — these default to shadcn's light palette and a bare Remotion render is black.",
+      "meta": {
+        "title": "Phrases chocs en cartons",
+        "description": "Des affirmations en grand qui se coupent net d'un temps à l'autre.",
+        "category": "video",
+        "source": "snapcn",
+        "family": "texte",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Sri Nath (snap-cn)",
+        "review": [
+          "canvas colours"
+        ]
+      }
+    },
+    {
+      "name": "snapcn-orbit-gallery",
+      "type": "registry:ui",
+      "title": "Galerie en spirale autour d'un titre",
+      "description": "Des photos s'enroulent vers le centre autour d'un titre et d'un bouton.",
+      "dependencies": [
+        "remotion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/snapcn-snap-cn-ui.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/snapcn/orbit-gallery.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/snapcn/orbit-gallery.tsx"
+        }
+      ],
+      "docs": "Docs and props: https://snapcn.dev/docs/scenes/orbit-gallery?ref=cli — pass mode=\"dark\" if you are rendering onto a dark frame — these default to shadcn's light palette and a bare Remotion render is black.",
+      "meta": {
+        "title": "Galerie en spirale autour d'un titre",
+        "description": "Des photos s'enroulent vers le centre autour d'un titre et d'un bouton.",
+        "category": "video",
+        "source": "snapcn",
+        "family": "scenes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Sri Nath (snap-cn)",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "snapcn-hero-launch",
+      "type": "registry:ui",
+      "title": "Héros de lancement de produit",
+      "description": "Une scène de lancement : la commande d'installation, puis les vidéos du produit.",
+      "dependencies": [
+        "remotion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/snapcn-snap-cn-ui.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/snapcn/hero-launch.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/snapcn/hero-launch.tsx"
+        },
+        {
+          "path": "registry/dahomey/snapcn/lib/local-fonts.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/snapcn/lib/local-fonts.ts"
+        }
+      ],
+      "docs": "Docs and props: https://snapcn.dev/docs/scenes/hero-launch?ref=cli — pass mode=\"dark\" if you are rendering onto a dark frame — these default to shadcn's light palette and a bare Remotion render is black.",
+      "meta": {
+        "title": "Héros de lancement de produit",
+        "description": "Une scène de lancement : la commande d'installation, puis les vidéos du produit.",
+        "category": "video",
+        "source": "snapcn",
+        "family": "scenes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Sri Nath (snap-cn)",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "snapcn-moodboard-reveal",
+      "type": "registry:ui",
+      "title": "Planche d'inspiration traversée",
+      "description": "Un titre animé, puis un vol à travers une planche d'images jusqu'à la photo principale.",
+      "dependencies": [
+        "remotion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/snapcn-snap-cn-ui.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/snapcn/moodboard-reveal.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/snapcn/moodboard-reveal.tsx"
+        }
+      ],
+      "docs": "Docs and props: https://snapcn.dev/docs/scenes/moodboard-reveal?ref=cli — this scene spans light and dark by design, so it takes no `mode` — pass `theme` to repaint it.",
+      "meta": {
+        "title": "Planche d'inspiration traversée",
+        "description": "Un titre animé, puis un vol à travers une planche d'images jusqu'à la photo principale.",
+        "category": "video",
+        "source": "snapcn",
+        "family": "scenes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Sri Nath (snap-cn)",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "snapcn-reel-collage",
+      "type": "registry:ui",
+      "title": "Bobine de photos qui se ferme en collage",
+      "description": "Une image passe dans une bobine rapide entre deux légendes puis forme un collage.",
+      "dependencies": [
+        "remotion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/snapcn-snap-cn-ui.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/snapcn/reel-collage.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/snapcn/reel-collage.tsx"
+        }
+      ],
+      "docs": "Docs and props: https://snapcn.dev/docs/scenes/reel-collage?ref=cli — the page, glow and flush are props; the captions take the theme's foreground.",
+      "meta": {
+        "title": "Bobine de photos qui se ferme en collage",
+        "description": "Une image passe dans une bobine rapide entre deux légendes puis forme un collage.",
+        "category": "video",
+        "source": "snapcn",
+        "family": "scenes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Sri Nath (snap-cn)"
+      }
+    },
+    {
+      "name": "snapcn-portal-intro",
+      "type": "registry:ui",
+      "title": "Phrase qui s'ouvre sur une image",
+      "description": "Les mots montent un à un, puis la ligne s'ouvre sur une image et le nom.",
+      "dependencies": [
+        "remotion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/snapcn-snap-cn-ui.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/snapcn/portal-intro.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/snapcn/portal-intro.tsx"
+        }
+      ],
+      "docs": "Docs and props: https://snapcn.dev/docs/scenes/portal-intro?ref=cli — pass mode=\"dark\" if you are rendering onto a dark frame; the picture, title and mark are props.",
+      "meta": {
+        "title": "Phrase qui s'ouvre sur une image",
+        "description": "Les mots montent un à un, puis la ligne s'ouvre sur une image et le nom.",
+        "category": "video",
+        "source": "snapcn",
+        "family": "scenes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Sri Nath (snap-cn)",
+        "review": [
+          "canvas colours"
+        ]
+      }
+    },
+    {
+      "name": "snapcn-dot-bloom",
+      "type": "registry:ui",
+      "title": "Transition en trame de points",
+      "description": "Des points blancs éclatent sur le plan sortant pendant qu'il se lave vers le suivant.",
+      "dependencies": [
+        "remotion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/snapcn/dot-bloom.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/snapcn/dot-bloom.tsx"
+        }
+      ],
+      "docs": "Docs and props: https://snapcn.dev/docs/transitions/dot-bloom?ref=cli — lay it over both shots and cut under it at DOT_BLOOM_CUT, where the cream covers the frame.",
+      "meta": {
+        "title": "Transition en trame de points",
+        "description": "Des points blancs éclatent sur le plan sortant pendant qu'il se lave vers le suivant.",
+        "category": "video",
+        "source": "snapcn",
+        "family": "transitions",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Sri Nath (snap-cn)",
+        "review": [
+          "canvas colours"
+        ]
+      }
+    },
+    {
+      "name": "snapcn-hello-zoom",
+      "type": "registry:ui",
+      "title": "Bonjour, puis plongée dans les lettres",
+      "description": "Des mots clignotent, une ligne s'écrit, puis la caméra plonge à travers ses lettres.",
+      "dependencies": [
+        "remotion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/snapcn-snap-cn-ui.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/snapcn/hello-zoom/index.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/snapcn/hello-zoom/index.tsx"
+        },
+        {
+          "path": "registry/dahomey/snapcn/lib/local-fonts.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/snapcn/lib/local-fonts.ts"
+        }
+      ],
+      "docs": "Docs and props: https://snapcn.dev/docs/text/hello-zoom?ref=cli — 75 frames at 30fps.",
+      "meta": {
+        "title": "Bonjour, puis plongée dans les lettres",
+        "description": "Des mots clignotent, une ligne s'écrit, puis la caméra plonge à travers ses lettres.",
+        "category": "video",
+        "source": "snapcn",
+        "family": "texte",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Sri Nath (snap-cn)",
+        "review": [
+          "canvas colours"
+        ]
+      }
+    },
+    {
+      "name": "snapcn-spec-sweep",
+      "type": "registry:ui",
+      "title": "Promesse soulignée en balayage",
+      "description": "Une ligne arrive mot à mot pendant qu'un surlignage la parcourt.",
+      "dependencies": [
+        "remotion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/snapcn-snap-cn-ui.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/snapcn/spec-sweep/index.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/snapcn/spec-sweep/index.tsx"
+        },
+        {
+          "path": "registry/dahomey/snapcn/spec-sweep/data.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/snapcn/spec-sweep/data.ts"
+        },
+        {
+          "path": "registry/dahomey/snapcn/lib/local-fonts.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/snapcn/lib/local-fonts.ts"
+        }
+      ],
+      "docs": "Docs and props: https://snapcn.dev/docs/text/spec-sweep?ref=cli — 75 frames at 30fps.",
+      "meta": {
+        "title": "Promesse soulignée en balayage",
+        "description": "Une ligne arrive mot à mot pendant qu'un surlignage la parcourt.",
+        "category": "video",
+        "source": "snapcn",
+        "family": "texte",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Sri Nath (snap-cn)",
+        "review": [
+          "gradient",
+          "canvas colours"
+        ]
+      }
+    },
+    {
+      "name": "snapcn-drop-line",
+      "type": "registry:ui",
+      "title": "Mots coupés puis chute du dernier",
+      "description": "Les mots passent carte par carte, puis le dernier s'enfonce sous son point.",
+      "dependencies": [
+        "remotion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/snapcn-snap-cn-ui.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/snapcn/drop-line/index.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/snapcn/drop-line/index.tsx"
+        },
+        {
+          "path": "registry/dahomey/snapcn/drop-line/data.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/snapcn/drop-line/data.ts"
+        },
+        {
+          "path": "registry/dahomey/snapcn/lib/local-fonts.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/snapcn/lib/local-fonts.ts"
+        }
+      ],
+      "docs": "Docs and props: https://snapcn.dev/docs/text/drop-line?ref=cli — 38 frames at 30fps.",
+      "meta": {
+        "title": "Mots coupés puis chute du dernier",
+        "description": "Les mots passent carte par carte, puis le dernier s'enfonce sous son point.",
+        "category": "video",
+        "source": "snapcn",
+        "family": "texte",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Sri Nath (snap-cn)",
+        "review": [
+          "canvas colours"
+        ]
+      }
+    },
+    {
+      "name": "snapcn-bloom-lockup",
+      "type": "registry:ui",
+      "title": "Logo sur un mur de réalisations",
+      "description": "Un mur d'images s'ouvre autour du logo, puis le nom et l'adresse se posent.",
+      "dependencies": [
+        "remotion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/snapcn-snap-cn-ui.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/snapcn/bloom-lockup/index.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/snapcn/bloom-lockup/index.tsx"
+        },
+        {
+          "path": "registry/dahomey/snapcn/bloom-lockup/data.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/snapcn/bloom-lockup/data.ts"
+        },
+        {
+          "path": "registry/dahomey/snapcn/lib/local-fonts.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/snapcn/lib/local-fonts.ts"
+        }
+      ],
+      "docs": "Docs and props: https://snapcn.dev/docs/scenes/bloom-lockup?ref=cli — 120 frames at 30fps; paints its own background. Pass your logo as SVG paths (logo={{ width, height, shapes }}) and your screens as images.",
+      "meta": {
+        "title": "Logo sur un mur de réalisations",
+        "description": "Un mur d'images s'ouvre autour du logo, puis le nom et l'adresse se posent.",
+        "category": "video",
+        "source": "snapcn",
+        "family": "scenes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Sri Nath (snap-cn)",
+        "review": [
+          "canvas colours"
+        ]
+      }
+    },
+    {
+      "name": "snapcn-gather-lockup",
+      "type": "registry:ui",
+      "title": "Logo qui rassemble un mur d'images",
+      "description": "Un mur d'images sous une ligne de texte se rassemble vers le logo.",
+      "dependencies": [
+        "remotion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/snapcn-snap-cn-ui.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/snapcn/gather-lockup/index.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/snapcn/gather-lockup/index.tsx"
+        },
+        {
+          "path": "registry/dahomey/snapcn/gather-lockup/data.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/snapcn/gather-lockup/data.ts"
+        },
+        {
+          "path": "registry/dahomey/snapcn/lib/local-fonts.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/snapcn/lib/local-fonts.ts"
+        }
+      ],
+      "docs": "Docs and props: https://snapcn.dev/docs/scenes/gather-lockup?ref=cli — 60 frames at 24fps; paints its own background. Pass 15 images, and your logo as SVG paths (logo={{ width, height, shapes }}).",
+      "meta": {
+        "title": "Logo qui rassemble un mur d'images",
+        "description": "Un mur d'images sous une ligne de texte se rassemble vers le logo.",
+        "category": "video",
+        "source": "snapcn",
+        "family": "scenes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Sri Nath (snap-cn)"
+      }
+    },
+    {
+      "name": "snapcn-sky-lockup",
+      "type": "registry:ui",
+      "title": "Promesse qui se défait en logo",
+      "description": "Une promesse se défait mot à mot, puis le nom se pose.",
+      "dependencies": [
+        "remotion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/snapcn-snap-cn-ui.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/snapcn/sky-lockup/index.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/snapcn/sky-lockup/index.tsx"
+        },
+        {
+          "path": "registry/dahomey/snapcn/sky-lockup/data.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/snapcn/sky-lockup/data.ts"
+        },
+        {
+          "path": "registry/dahomey/snapcn/lib/local-fonts.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/snapcn/lib/local-fonts.ts"
+        }
+      ],
+      "docs": "Docs and props: https://snapcn.dev/docs/scenes/sky-lockup?ref=cli — 57 frames at 30fps; paints its own background. Pass your logo as SVG paths (logo={{ width, height, shapes }}).",
+      "meta": {
+        "title": "Promesse qui se défait en logo",
+        "description": "Une promesse se défait mot à mot, puis le nom se pose.",
+        "category": "video",
+        "source": "snapcn",
+        "family": "scenes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Sri Nath (snap-cn)",
+        "review": [
+          "gradient",
+          "canvas colours"
+        ]
+      }
+    },
+    {
+      "name": "snapcn-search-typing",
+      "type": "registry:ui",
+      "title": "Recherche qui s'écrit",
+      "description": "Un champ de recherche large où la question se tape lettre à lettre.",
+      "dependencies": [
+        "remotion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/snapcn-snap-cn-ui.json",
+        "https://design.dahomey.dev/r/snapcn-caret.json",
+        "https://design.dahomey.dev/r/snapcn-input.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/snapcn/search-typing.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/snapcn/search-typing.tsx"
+        },
+        {
+          "path": "registry/dahomey/snapcn/lib/local-fonts.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/snapcn/lib/local-fonts.ts"
+        }
+      ],
+      "docs": "Docs and props: https://snapcn.dev/docs/ai-input/search-typing?ref=cli — pass mode=\"dark\" if you are rendering onto a dark frame — these default to shadcn's light palette and a bare Remotion render is black.",
+      "meta": {
+        "title": "Recherche qui s'écrit",
+        "description": "Un champ de recherche large où la question se tape lettre à lettre.",
+        "category": "video",
+        "source": "snapcn",
+        "family": "ia",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Sri Nath (snap-cn)",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "snapcn-type-morph",
+      "type": "registry:ui",
+      "title": "Machine à écrire qui se transforme",
+      "description": "Un titre se tape avec son curseur, puis se transforme lettre par lettre.",
+      "dependencies": [
+        "remotion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/snapcn-snap-cn-ui.json",
+        "https://design.dahomey.dev/r/snapcn-text-reveal.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/snapcn/type-morph.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/snapcn/type-morph.tsx"
+        },
+        {
+          "path": "registry/dahomey/snapcn/type-morph-timeline.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/snapcn/type-morph-timeline.ts"
+        },
+        {
+          "path": "registry/dahomey/snapcn/lib/local-fonts.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/snapcn/lib/local-fonts.ts"
+        }
+      ],
+      "docs": "Docs and props: https://snapcn.dev/docs/text/type-morph?ref=cli — pass mode=\"dark\" if you are rendering onto a dark frame — these default to shadcn's light palette and a bare Remotion render is black.",
+      "meta": {
+        "title": "Machine à écrire qui se transforme",
+        "description": "Un titre se tape avec son curseur, puis se transforme lettre par lettre.",
+        "category": "video",
+        "source": "snapcn",
+        "family": "texte",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Sri Nath (snap-cn)"
+      }
+    },
+    {
+      "name": "snapcn-word-gather",
+      "type": "registry:ui",
+      "title": "Mots qui se rassemblent en phrase",
+      "description": "Les mots arrivent dans le désordre puis se rangent dans la ligne.",
+      "dependencies": [
+        "remotion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/snapcn-snap-cn-ui.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/snapcn/word-gather.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/snapcn/word-gather.tsx"
+        },
+        {
+          "path": "registry/dahomey/snapcn/lib/local-fonts.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/snapcn/lib/local-fonts.ts"
+        }
+      ],
+      "docs": "Docs and props: https://snapcn.dev/docs/text/word-gather?ref=cli — text is the sentence and its first word is the one that holds the frame alone; maxWidth is where the line breaks, in card pixels; accent is the colour a word wears while it is still travelling. Pass mode=\"dark\" if you are rendering onto a dark frame — these default to shadcn's light palette.",
+      "meta": {
+        "title": "Mots qui se rassemblent en phrase",
+        "description": "Les mots arrivent dans le désordre puis se rangent dans la ligne.",
+        "category": "video",
+        "source": "snapcn",
+        "family": "texte",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Sri Nath (snap-cn)",
+        "review": [
+          "canvas colours"
+        ]
+      }
+    },
+    {
+      "name": "snapcn-word-wheel",
+      "type": "registry:ui",
+      "title": "Roue de mots à rouleau",
+      "description": "Une colonne de mots tourne comme un rouleau de machine à sous et s'arrête sur un mot.",
+      "dependencies": [
+        "remotion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/snapcn-snap-cn-ui.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/snapcn/word-wheel.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/snapcn/word-wheel.tsx"
+        },
+        {
+          "path": "registry/dahomey/snapcn/lib/local-fonts.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/snapcn/lib/local-fonts.ts"
+        }
+      ],
+      "docs": "Docs and props: https://snapcn.dev/docs/text/word-wheel?ref=cli — headline is the part of the line that never changes; words is the reel, comma separated, and its FIRST entry is the one the scene comes to rest on; spin is how many rows the reel travels, and left at the list's own length it turns exactly once and comes home. Pass mode=\"dark\" if you are rendering onto a dark frame — these default to shadcn's light palette.",
+      "meta": {
+        "title": "Roue de mots à rouleau",
+        "description": "Une colonne de mots tourne comme un rouleau de machine à sous et s'arrête sur un mot.",
+        "category": "video",
+        "source": "snapcn",
+        "family": "texte",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Sri Nath (snap-cn)"
+      }
+    },
+    {
+      "name": "snapcn-button-press",
+      "type": "registry:ui",
+      "title": "Curseur qui clique un bouton d'action",
+      "description": "Un curseur rejoint un bouton partagé, clique, et le bouton passe d'en cours à terminé.",
+      "dependencies": [
+        "remotion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/snapcn-snap-cn-ui.json",
+        "https://design.dahomey.dev/r/snapcn-cursor-track.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/snapcn/button-press.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/snapcn/button-press.tsx"
+        },
+        {
+          "path": "registry/dahomey/snapcn/lib/local-fonts.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/snapcn/lib/local-fonts.ts"
+        }
+      ],
+      "docs": "Docs and props: https://snapcn.dev/docs/cursor/button-press?ref=cli — label, pending and done are the three states; width is fixed so the button never reflows. Pass mode=\"dark\" if you are rendering onto a dark frame — these default to shadcn's light palette.",
+      "meta": {
+        "title": "Curseur qui clique un bouton d'action",
+        "description": "Un curseur rejoint un bouton partagé, clique, et le bouton passe d'en cours à terminé.",
+        "category": "video",
+        "source": "snapcn",
+        "family": "curseur",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Sri Nath (snap-cn)"
+      }
+    },
+    {
+      "name": "snapcn-capture-reveal",
+      "type": "registry:ui",
+      "title": "Capture d'écran révélée",
+      "description": "Un titre, puis une notification compte la capture jusqu'à 100 % et dévoile la fenêtre.",
+      "dependencies": [
+        "remotion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/snapcn-snap-cn-ui.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/snapcn/capture-reveal.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/snapcn/capture-reveal.tsx"
+        },
+        {
+          "path": "registry/dahomey/snapcn/lib/local-fonts.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/snapcn/lib/local-fonts.ts"
+        }
+      ],
+      "docs": "Docs and props: https://snapcn.dev/docs/screens/capture-reveal?ref=cli — src is the screenshot in the window (laid in at full width, top first); headline breaks lines on |; capturing and copied are the two toast messages. Pass mode=\"dark\" if you are rendering onto a dark frame — these default to shadcn's light palette.",
+      "meta": {
+        "title": "Capture d'écran révélée",
+        "description": "Un titre, puis une notification compte la capture jusqu'à 100 % et dévoile la fenêtre.",
+        "category": "video",
+        "source": "snapcn",
+        "family": "ecrans",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Sri Nath (snap-cn)"
+      }
+    },
+    {
+      "name": "snapcn-channel-thread",
+      "type": "registry:ui",
+      "title": "Fil d'équipe qui se remplit",
+      "description": "Une messagerie d'équipe : les messages arrivent un à un, précédés des points de saisie.",
+      "dependencies": [
+        "remotion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/snapcn-snap-cn-ui.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/snapcn/channel-thread.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/snapcn/channel-thread.tsx"
+        },
+        {
+          "path": "registry/dahomey/snapcn/lib/local-fonts.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/snapcn/lib/local-fonts.ts"
+        }
+      ],
+      "docs": "Docs and props: https://snapcn.dev/docs/text/channel-thread?ref=cli — script is the conversation, groups split by `;` and a group's messages by `|`; people is one `name time` per group; beats is the frame each message lands on and opens is the frame its row appears, so a pause before someone answers is a number rather than a gap you have to guess at. avatars takes one image per group, split by `|` (not by comma — a data: URL has one of its own). Pass mode=\"dark\" if you are rendering onto a dark frame — these default to shadcn's light palette.",
+      "meta": {
+        "title": "Fil d'équipe qui se remplit",
+        "description": "Une messagerie d'équipe : les messages arrivent un à un, précédés des points de saisie.",
+        "category": "video",
+        "source": "snapcn",
+        "family": "social",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Sri Nath (snap-cn)"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1109 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dahomey",
+  "homepage": "https://design.dahomey.dev",
+  "items": [
+    {
+      "name": "chart-area",
+      "type": "registry:ui",
+      "title": "Area chart",
+      "description": "A quantity over time with a flat area under the line: one or more series, stacked or overlapping, a dashed series for a previous period, a goal line. Crosshair and tooltip, keyboard walk, drawn in once in view, theme colours, fr-FR numbers, a text summary and a hidden data table.",
+      "dependencies": [
+        "motion",
+        "d3-scale",
+        "d3-shape"
+      ],
+      "devDependencies": [
+        "@types/d3-scale",
+        "@types/d3-shape"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/motion/format-number.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/motion/format-number.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/charts/chart-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/charts/chart-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/charts/chart-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/charts/chart-frame.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/charts/cartesian.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/charts/cartesian.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/charts/chart-area.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/charts/chart-area.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Area chart",
+        "description": "A quantity over time with a flat area under the line: one or more series, stacked or overlapping, a dashed series for a previous period, a goal line. Crosshair and tooltip, keyboard walk, drawn in once in view, theme colours, fr-FR numbers, a text summary and a hidden data table.",
+        "category": "donnees",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "chart",
+          "graphique",
+          "dashboard",
+          "area",
+          "time series",
+          "fr"
+        ]
+      }
+    },
+    {
+      "name": "chart-line",
+      "type": "registry:ui",
+      "title": "Line chart",
+      "description": "Trends to compare: several series, dashed ones for a previous period or a forecast, dots and a goal line. Crosshair and tooltip, keyboard walk, entrance that respects reduced motion, theme colours, fr-FR numbers, text summary and hidden data table.",
+      "dependencies": [
+        "motion",
+        "d3-scale",
+        "d3-shape"
+      ],
+      "devDependencies": [
+        "@types/d3-scale",
+        "@types/d3-shape"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/motion/format-number.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/motion/format-number.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/charts/chart-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/charts/chart-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/charts/chart-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/charts/chart-frame.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/charts/cartesian.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/charts/cartesian.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/charts/chart-line.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/charts/chart-line.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Line chart",
+        "description": "Trends to compare: several series, dashed ones for a previous period or a forecast, dots and a goal line. Crosshair and tooltip, keyboard walk, entrance that respects reduced motion, theme colours, fr-FR numbers, text summary and hidden data table.",
+        "category": "donnees",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "chart",
+          "graphique",
+          "dashboard",
+          "line",
+          "trend",
+          "fr"
+        ]
+      }
+    },
+    {
+      "name": "chart-bar",
+      "type": "registry:ui",
+      "title": "Bar chart",
+      "description": "Values by category or period, grouped side by side or stacked with a hairline seam and a rounded top. The hovered band is highlighted, the rest steps back; tooltip with the stack total. Bars grow in once in view; theme colours, fr-FR numbers, text summary and hidden data table.",
+      "dependencies": [
+        "motion",
+        "d3-scale",
+        "d3-shape"
+      ],
+      "devDependencies": [
+        "@types/d3-scale",
+        "@types/d3-shape"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/motion/format-number.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/motion/format-number.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/charts/chart-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/charts/chart-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/charts/chart-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/charts/chart-frame.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/charts/cartesian.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/charts/cartesian.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/charts/chart-bar.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/charts/chart-bar.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Bar chart",
+        "description": "Values by category or period, grouped side by side or stacked with a hairline seam and a rounded top. The hovered band is highlighted, the rest steps back; tooltip with the stack total. Bars grow in once in view; theme colours, fr-FR numbers, text summary and hidden data table.",
+        "category": "donnees",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "chart",
+          "graphique",
+          "dashboard",
+          "bar",
+          "column",
+          "stacked",
+          "grouped",
+          "fr"
+        ]
+      }
+    },
+    {
+      "name": "sparkline",
+      "type": "registry:ui",
+      "title": "Sparkline",
+      "description": "A word-sized trend for a tile or a table row: a line with a flat area, a dot on the last value and an optional baseline at the first one. Fills its box and draws itself in.",
+      "dependencies": [
+        "motion",
+        "d3-scale",
+        "d3-shape"
+      ],
+      "devDependencies": [
+        "@types/d3-scale",
+        "@types/d3-shape"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/motion/format-number.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/motion/format-number.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/charts/chart-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/charts/chart-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/charts/chart-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/charts/chart-frame.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/charts/sparkline.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/charts/sparkline.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Sparkline",
+        "description": "A word-sized trend for a tile or a table row: a line with a flat area, a dot on the last value and an optional baseline at the first one. Fills its box and draws itself in.",
+        "category": "donnees",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "chart",
+          "graphique",
+          "dashboard",
+          "sparkline",
+          "trend",
+          "mini",
+          "fr"
+        ]
+      }
+    },
+    {
+      "name": "bar-list",
+      "type": "registry:ui",
+      "title": "Bar list",
+      "description": "A ranked list (top pages, countries, sources) where each row is its own flat bar, with the value and its share on the right. Rows can be links; a real list for screen readers; bars grow in one after the other.",
+      "dependencies": [
+        "motion",
+        "d3-scale",
+        "d3-shape"
+      ],
+      "devDependencies": [
+        "@types/d3-scale",
+        "@types/d3-shape"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/motion/format-number.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/motion/format-number.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/charts/chart-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/charts/chart-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/charts/chart-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/charts/chart-frame.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/charts/bar-list.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/charts/bar-list.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Bar list",
+        "description": "A ranked list (top pages, countries, sources) where each row is its own flat bar, with the value and its share on the right. Rows can be links; a real list for screen readers; bars grow in one after the other.",
+        "category": "donnees",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "chart",
+          "graphique",
+          "dashboard",
+          "ranking",
+          "top",
+          "list",
+          "fr"
+        ]
+      }
+    },
+    {
+      "name": "kpi-tile",
+      "type": "registry:ui",
+      "title": "KPI tile",
+      "description": "A key figure with its change over the previous period and its sparkline. Counts up once in view, change computed from the previous value or given, `invert` when lower is better, screen readers get the value and the change in words.",
+      "dependencies": [
+        "motion",
+        "d3-scale",
+        "d3-shape"
+      ],
+      "devDependencies": [
+        "@types/d3-scale",
+        "@types/d3-shape"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/motion/format-number.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/motion/format-number.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/charts/chart-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/charts/chart-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/charts/chart-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/charts/chart-frame.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/charts/sparkline.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/charts/sparkline.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/charts/kpi-tile.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/charts/kpi-tile.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "KPI tile",
+        "description": "A key figure with its change over the previous period and its sparkline. Counts up once in view, change computed from the previous value or given, `invert` when lower is better, screen readers get the value and the change in words.",
+        "category": "donnees",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "chart",
+          "graphique",
+          "dashboard",
+          "kpi",
+          "metric",
+          "stat",
+          "delta",
+          "fr"
+        ]
+      }
+    },
+    {
+      "name": "chart-donut",
+      "type": "registry:ui",
+      "title": "Donut chart",
+      "description": "Shares of a whole as a thin ring with rounded, spaced segments, the total in the middle and a legend with values and percentages that always add up to 100. Hover or arrow keys pick a segment; the ring sweeps in.",
+      "dependencies": [
+        "motion",
+        "d3-scale",
+        "d3-shape"
+      ],
+      "devDependencies": [
+        "@types/d3-scale",
+        "@types/d3-shape"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/motion/format-number.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/motion/format-number.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/charts/chart-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/charts/chart-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/charts/chart-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/charts/chart-frame.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/charts/chart-donut.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/charts/chart-donut.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Donut chart",
+        "description": "Shares of a whole as a thin ring with rounded, spaced segments, the total in the middle and a legend with values and percentages that always add up to 100. Hover or arrow keys pick a segment; the ring sweeps in.",
+        "category": "donnees",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "chart",
+          "graphique",
+          "dashboard",
+          "donut",
+          "pie",
+          "share",
+          "fr"
+        ]
+      }
+    },
+    {
+      "name": "chart-radial",
+      "type": "registry:ui",
+      "title": "Radial chart",
+      "description": "Concentric progress rings, one per series, each against its own track, with a legend of values. Rings sweep in; hover or arrow keys pick one.",
+      "dependencies": [
+        "motion",
+        "d3-scale",
+        "d3-shape"
+      ],
+      "devDependencies": [
+        "@types/d3-scale",
+        "@types/d3-shape"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/motion/format-number.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/motion/format-number.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/charts/chart-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/charts/chart-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/charts/chart-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/charts/chart-frame.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/charts/chart-radial.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/charts/chart-radial.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Radial chart",
+        "description": "Concentric progress rings, one per series, each against its own track, with a legend of values. Rings sweep in; hover or arrow keys pick one.",
+        "category": "donnees",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "chart",
+          "graphique",
+          "dashboard",
+          "radial",
+          "rings",
+          "progress",
+          "fr"
+        ]
+      }
+    },
+    {
+      "name": "chart-radar",
+      "type": "registry:ui",
+      "title": "Radar chart",
+      "description": "Several dimensions on spokes, one flat polygon per series over a hairline web. Hover or arrow keys walk the spokes with a tooltip of every series.",
+      "dependencies": [
+        "motion",
+        "d3-scale",
+        "d3-shape"
+      ],
+      "devDependencies": [
+        "@types/d3-scale",
+        "@types/d3-shape"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/motion/format-number.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/motion/format-number.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/charts/chart-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/charts/chart-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/charts/chart-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/charts/chart-frame.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/charts/chart-radar.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/charts/chart-radar.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Radar chart",
+        "description": "Several dimensions on spokes, one flat polygon per series over a hairline web. Hover or arrow keys walk the spokes with a tooltip of every series.",
+        "category": "donnees",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "chart",
+          "graphique",
+          "dashboard",
+          "radar",
+          "spider",
+          "skills",
+          "fr"
+        ]
+      }
+    },
+    {
+      "name": "progress-ring",
+      "type": "registry:ui",
+      "title": "Progress ring",
+      "description": "One value in a ring, with the percentage or your own content in the middle. A progressbar with its value in words; the ring fills in once in view.",
+      "dependencies": [
+        "motion",
+        "d3-scale",
+        "d3-shape"
+      ],
+      "devDependencies": [
+        "@types/d3-scale",
+        "@types/d3-shape"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/motion/format-number.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/motion/format-number.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/charts/chart-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/charts/chart-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/charts/chart-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/charts/chart-frame.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/charts/progress-ring.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/charts/progress-ring.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Progress ring",
+        "description": "One value in a ring, with the percentage or your own content in the middle. A progressbar with its value in words; the ring fills in once in view.",
+        "category": "donnees",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "chart",
+          "graphique",
+          "dashboard",
+          "progress",
+          "ring",
+          "circle",
+          "fr"
+        ]
+      }
+    },
+    {
+      "name": "gauge",
+      "type": "registry:ui",
+      "title": "Gauge",
+      "description": "A score on a 240° arc with threshold bands, a marker at the value and the figure in the middle. A meter for assistive technology; the arc sweeps in.",
+      "dependencies": [
+        "motion",
+        "d3-scale",
+        "d3-shape"
+      ],
+      "devDependencies": [
+        "@types/d3-scale",
+        "@types/d3-shape"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/motion/format-number.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/motion/format-number.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/charts/chart-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/charts/chart-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/charts/chart-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/charts/chart-frame.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/charts/gauge.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/charts/gauge.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Gauge",
+        "description": "A score on a 240° arc with threshold bands, a marker at the value and the figure in the middle. A meter for assistive technology; the arc sweeps in.",
+        "category": "donnees",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "chart",
+          "graphique",
+          "dashboard",
+          "gauge",
+          "score",
+          "meter",
+          "fr"
+        ]
+      }
+    },
+    {
+      "name": "heatmap",
+      "type": "registry:ui",
+      "title": "Calendar heatmap",
+      "description": "Activity per day over weeks, GitHub style: five levels of the theme colour, month and day labels, a legend, tooltip per day and arrow-key walk through the days. Scrolls to the latest week on narrow screens.",
+      "dependencies": [
+        "motion",
+        "d3-scale",
+        "d3-shape"
+      ],
+      "devDependencies": [
+        "@types/d3-scale",
+        "@types/d3-shape"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/motion/format-number.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/motion/format-number.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/charts/chart-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/charts/chart-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/charts/chart-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/charts/chart-frame.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/charts/heatmap.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/charts/heatmap.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Calendar heatmap",
+        "description": "Activity per day over weeks, GitHub style: five levels of the theme colour, month and day labels, a legend, tooltip per day and arrow-key walk through the days. Scrolls to the latest week on narrow screens.",
+        "category": "donnees",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "chart",
+          "graphique",
+          "dashboard",
+          "heatmap",
+          "calendar",
+          "activity",
+          "contributions",
+          "fr"
+        ]
+      }
+    },
+    {
+      "name": "sankey",
+      "type": "registry:ui",
+      "title": "Sankey diagram",
+      "description": "Flows between stages (sources to channels to outcomes) with flat links tinted by their source, labels and values beside the nodes. Hover or arrow keys pick a flow; the others step back.",
+      "dependencies": [
+        "motion",
+        "d3-scale",
+        "d3-shape",
+        "d3-sankey"
+      ],
+      "devDependencies": [
+        "@types/d3-scale",
+        "@types/d3-shape",
+        "@types/d3-sankey"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/motion/format-number.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/motion/format-number.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/charts/chart-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/charts/chart-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/charts/chart-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/charts/chart-frame.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/charts/sankey.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/charts/sankey.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Sankey diagram",
+        "description": "Flows between stages (sources to channels to outcomes) with flat links tinted by their source, labels and values beside the nodes. Hover or arrow keys pick a flow; the others step back.",
+        "category": "donnees",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "chart",
+          "graphique",
+          "dashboard",
+          "sankey",
+          "flow",
+          "funnel",
+          "fr"
+        ]
+      }
+    },
+    {
+      "name": "risk-matrix",
+      "type": "registry:ui",
+      "title": "Risk matrix",
+      "description": "Likelihood × impact grid with the count of risks per cell and three severity levels of the theme colour, inherent, residual and net views, and a cell that opens its risks. Adapted from Probo (MIT), notice kept.",
+      "dependencies": [
+        "motion",
+        "d3-scale",
+        "d3-shape"
+      ],
+      "devDependencies": [
+        "@types/d3-scale",
+        "@types/d3-shape"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/motion/format-number.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/motion/format-number.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/charts/chart-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/charts/chart-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/charts/chart-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/charts/chart-frame.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/charts/risk-matrix.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/charts/risk-matrix.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Risk matrix",
+        "description": "Likelihood × impact grid with the count of risks per cell and three severity levels of the theme colour, inherent, residual and net views, and a cell that opens its risks. Adapted from Probo (MIT), notice kept.",
+        "category": "donnees",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "chart",
+          "graphique",
+          "dashboard",
+          "risk",
+          "matrix",
+          "compliance",
+          "grc",
+          "fr"
+        ]
+      }
+    }
+  ]
+}

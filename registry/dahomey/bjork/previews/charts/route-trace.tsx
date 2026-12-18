@@ -1,0 +1,176 @@
+"use client";
+
+/**
+ * Route trace, from BJORK UI (https://ui.isaiahbjork.com).
+ * Copyright (c) 2026 Isaiah Bjork. MIT licence.
+ * Adapted for Dahomey Design: Dahomey tokens and paths. See THIRD_PARTY.md.
+ */
+
+import { useMemo, useState } from "react";
+import { usePreviewMode } from "../../use-preview-mode";
+import { SimpleComponentDemoPage, ShellRange, ShellSegmented, ShellSwitch } from "../demo-shell";
+import {
+  RouteTrace,
+  type RouteEdge,
+  type RouteNode,
+} from "../../charts/route-trace";
+import { getGalleryItem } from "../demo-shell";
+
+const item = getGalleryItem("route-trace");
+
+const NODES: RouteNode[] = [
+  { id: "client", label: "Client", sublabel: "web", col: 0, row: 1 },
+  { id: "edge", label: "Edge", sublabel: "cdn", col: 1, row: 1 },
+  { id: "gateway", label: "Gateway", sublabel: "api", col: 2, row: 1 },
+  { id: "auth", label: "Auth", sublabel: "sessions", col: 3, row: 0 },
+  { id: "search", label: "Search", sublabel: "index", col: 3, row: 1 },
+  { id: "billing", label: "Billing", sublabel: "invoices", col: 3, row: 2 },
+  { id: "postgres", label: "Postgres", sublabel: "primary", col: 4, row: 1 },
+];
+
+const EDGE_TEMPLATE: RouteEdge[] = [
+  { from: "client", to: "edge", throughput: 0.9 },
+  { from: "edge", to: "gateway", throughput: 0.85 },
+  { from: "gateway", to: "auth", throughput: 0.3 },
+  { from: "gateway", to: "search", throughput: 0.7 },
+  { from: "gateway", to: "billing", throughput: 0.2 },
+  { from: "search", to: "postgres", throughput: 0.6 },
+  { from: "billing", to: "postgres", throughput: 0.15 },
+  { from: "auth", to: "postgres", throughput: 0.25 },
+];
+
+// Five-node tile subset. Every edge is adjacent, so each one is a Z-route.
+const TILE_NODES: RouteNode[] = [
+  { id: "client", label: "Client", sublabel: "web", col: 0, row: 1 },
+  { id: "gateway", label: "Gateway", sublabel: "api", col: 1, row: 1 },
+  { id: "auth", label: "Auth", sublabel: "sessions", col: 2, row: 0 },
+  { id: "search", label: "Search", sublabel: "index", col: 2, row: 1 },
+  { id: "postgres", label: "Postgres", sublabel: "primary", col: 3, row: 1 },
+];
+
+const TILE_EDGES: RouteEdge[] = [
+  { from: "client", to: "gateway", throughput: 0.8 },
+  { from: "gateway", to: "auth", throughput: 0.3 },
+  { from: "gateway", to: "search", throughput: 0.6 },
+  { from: "auth", to: "postgres", throughput: 0.25 },
+  { from: "search", to: "postgres", throughput: 0.5 },
+];
+
+// Five columns at 124px. Where that can't hold labels at 10px, the diagram turns to flow top to bottom.
+const DEMO_CELL = { w: 124, h: 88 };
+
+const usageCode = `import { RouteTrace } from "../../charts/route-trace";
+
+<RouteTrace
+  nodes={[
+    { id: "client", label: "Client", col: 0, row: 1 },
+    { id: "gateway", label: "Gateway", col: 2, row: 1 },
+    { id: "auth", label: "Auth", col: 3, row: 0 },
+    { id: "search", label: "Search", col: 3, row: 1 },
+  ]}
+  edges={[
+    { from: "client", to: "gateway", throughput: 0.9 },
+    { from: "gateway", to: "auth", throughput: 0.3 },
+    { from: "gateway", to: "search", throughput: 0.7, status: "degraded" },
+  ]}
+  onNodeSelect={(id) => console.log(id)}
+/>`;
+
+function TileDemo() {
+  return (
+    <div className="flex w-[min(560px,calc(100vw-56px))] items-center justify-center overflow-hidden">
+      <RouteTrace nodes={TILE_NODES} edges={TILE_EDGES} attract ariaLabel="Route trace tile" />
+    </div>
+  );
+}
+
+export default function Page() {
+  const isPreview = usePreviewMode();
+  const [downIds, setDownIds] = useState<Record<string, boolean>>({});
+  const [searchThroughput, setSearchThroughput] = useState(0.7);
+  const [speed, setSpeed] = useState(1);
+  const [selectedId, setSelectedId] = useState<string | undefined>(undefined);
+
+  const nodes = useMemo<RouteNode[]>(() => {
+    if (isPreview) {
+      return NODES.map((n) => (n.id === "billing" ? { ...n, status: "down" } : n));
+    }
+    return NODES.map((n) => ({ ...n, status: downIds[n.id] ? "down" : "ok" }));
+  }, [isPreview, downIds]);
+
+  const edges = useMemo<RouteEdge[]>(
+    () =>
+      EDGE_TEMPLATE.map((e) =>
+        e.from === "gateway" && e.to === "search" ? { ...e, throughput: searchThroughput } : e,
+      ),
+    [searchThroughput],
+  );
+
+  const reset = () => {
+    setDownIds({});
+    setSearchThroughput(0.7);
+    setSpeed(1);
+  };
+
+  return (
+    <SimpleComponentDemoPage
+      item={item}
+      description="A live system diagram routed like a circuit board. Traffic shows as packets, and failure shows as silence. It always fits its container: wide spaces flow left to right, narrow ones turn the flow top to bottom. Arrow keys walk the services, and the line underneath reads the focused one's traffic."
+      dependencies={["motion/react"]}
+      usageCode={usageCode}
+      details={
+        <div className="flex flex-col gap-3">
+          <p className="font-mono text-[12px] text-[color:var(--bjork-text-muted)]">Tile, attract on</p>
+          <TileDemo />
+        </div>
+      }
+      previewScaleClassName="w-[320px]"
+      previewCaptureScaleClassName="w-[920px] scale-[0.82]"
+      optionsDefaultOpen={false}
+      onReset={reset}
+      controls={
+        <>
+          {NODES.map((n) => (
+            <ShellSwitch
+              key={n.id}
+              label={`${n.label} down`}
+              checked={Boolean(downIds[n.id])}
+              onCheckedChange={(down) => setDownIds((prev) => ({ ...prev, [n.id]: down }))}
+            />
+          ))}
+          <ShellRange
+            label="Traffic"
+            value={Math.round(searchThroughput * 100)}
+            min={0}
+            max={100}
+            displayValue={`${Math.round(searchThroughput * 100)}%`}
+            onChange={(v) => setSearchThroughput(v / 100)}
+          />
+          <ShellSegmented
+            label="Speed"
+            value={speed}
+            onChange={setSpeed}
+            options={[0.5, 1, 2].map((value) => ({ label: `${value}×`, value }))}
+          />
+        </>
+      }
+    >
+      <div className="flex w-full min-w-0 flex-col items-center gap-6">
+        <div className={isPreview ? "w-[min(920px,calc(100vw-56px))] min-w-0" : "w-[min(760px,calc(100vw-56px))] lg:w-[min(760px,calc(50vw-128px))] min-w-0"}>
+          <RouteTrace
+            className="w-full"
+            nodes={nodes}
+            edges={edges}
+            cell={DEMO_CELL}
+            speed={speed}
+            selectedId={selectedId}
+            onNodeSelect={setSelectedId}
+            ariaLabel="Route trace demo"
+            frozen={isPreview}
+            attract={false}
+          />
+        </div>
+      </div>
+    </SimpleComponentDemoPage>
+  );
+}

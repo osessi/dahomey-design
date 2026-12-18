@@ -1,0 +1,86 @@
+/*
+ * 0nlyType, from 0nlyType (https://thedirectors.agency/ui).
+ * Copyright (c) 2026 Sanjay Kumar. MIT licence.
+ * Adapted for Dahomey Design: Dahomey tokens and paths. See THIRD_PARTY.md.
+ */
+/* 0nlyType's tokens, bridged onto Dahomey's: paper, ink, accent and signal are Dahomey tokens, so the
+   components follow the theme (light and dark, the ten presets). Type, space and tempo are 0nlyType's. */
+:root {
+  interpolate-size: allow-keywords;
+  --ot-paper: var(--background);
+  --ot-ink: var(--foreground);
+  --ot-graphite: color-mix(in srgb, var(--foreground) 84%, var(--background));
+  --ot-pencil: var(--muted-foreground);
+  --ot-rule: color-mix(in srgb, var(--ot-ink) 14%, transparent);
+  --ot-rule-strong: color-mix(in srgb, var(--ot-ink) 42%, transparent);
+  --ot-accent: var(--primary);
+  --ot-signal: var(--destructive);
+  --ot-mark: color-mix(in srgb, var(--primary) 30%, var(--background));
+  --ot-on-mark: var(--foreground);
+  --font-ot-voice: "Archivo", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-ot-expression: "Bodoni Moda", "Bodoni 72", Didot, Georgia, serif;
+  --ot-expression-scale: 1.15;
+  --ot-expression-text-opsz: 6;
+  --ot-expression-text-variation: "opsz" var(--ot-expression-text-opsz);
+  --ot-expression-text-weight: 500;
+  --ot-expression-text-tracking: 0.012em;
+  --ot-expression-text-scale: 1.18;
+  --ot-pp: 0.8125rem;
+  --ot-pp-lh: 1.45;
+  --ot-pp-tr: 0.01em;
+  --ot-p: 1.0625rem;
+  --ot-p-lh: 1.6;
+  --ot-p-tr: 0em;
+  --ot-mp: 1.375rem;
+  --ot-mp-lh: 1.45;
+  --ot-mp-tr: -0.005em;
+  --ot-mf: 2rem;
+  --ot-mf-lh: 1.15;
+  --ot-mf-tr: -0.015em;
+  --ot-f: 3rem;
+  --ot-f-lh: 1.05;
+  --ot-f-tr: -0.025em;
+  --ot-ff: 4.5rem;
+  --ot-ff-lh: 0.95;
+  --ot-ff-tr: -0.035em;
+  --ot-fff: clamp(4rem, 11vw, 10rem);
+  --ot-fff-lh: 0.9;
+  --ot-fff-tr: -0.045em;
+  --ot-ffff: clamp(4rem, 17.5vw, 17rem);
+  --ot-ffff-lh: 0.82;
+  --ot-ffff-tr: -0.055em;
+  --ot-measure: 62ch;
+  --ot-space-1: 0.25rem;
+  --ot-space-2: 0.5rem;
+  --ot-space-3: 0.75rem;
+  --ot-space-4: 1.125rem;
+  --ot-space-5: 1.6875rem;
+  --ot-space-6: 2.5rem;
+  --ot-space-7: 3.75rem;
+  --ot-space-8: 5.625rem;
+  --ot-space-9: 8.4375rem;
+  --ot-space-10: 12.5rem;
+  --ot-hairline: 1px;
+  --ot-stroke: 1.5px;
+  --ot-dot: 7px;
+  --ot-gutter: 24px;
+  --ot-margin: clamp(20px, 5vw, 80px);
+  --ot-allegro: 160ms;
+  --ot-moderato: 320ms;
+  --ot-andante: 640ms;
+  --ot-adagio: 1400ms;
+  --ot-exhale: cubic-bezier(0.16, 1, 0.3, 1);
+  --ot-breath: cubic-bezier(0.65, 0, 0.35, 1);
+  --ot-spiccato: cubic-bezier(0.34, 1.5, 0.5, 1);
+  --ot-arpeggio: 36ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --ot-allegro: 1ms;
+    --ot-moderato: 1ms;
+    --ot-andante: 1ms;
+    --ot-adagio: 1ms;
+    --ot-arpeggio: 0ms;
+  }
+}

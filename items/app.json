@@ -1,0 +1,997 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dahomey",
+  "homepage": "https://design.dahomey.dev",
+  "items": [
+    {
+      "name": "app-shell",
+      "type": "registry:ui",
+      "title": "App shell",
+      "description": "The frame of an application: a 248 px sidebar that folds to a 60 px rail of glyphs (button or Cmd/Ctrl+B, kept in localStorage), a top bar and the workspace. Below a width of its own it becomes a drawer that closes when a link is followed or the path changes. Workspace switcher and account menu included.",
+      "dependencies": [
+        "motion",
+        "@base-ui/react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/app/app-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/app/app-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/app/app-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/app/app-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/app/nav-rail.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/app/nav-rail.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/app/app-shell.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/app/app-shell.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "App shell",
+        "description": "The frame of an application: a 248 px sidebar that folds to a 60 px rail of glyphs (button or Cmd/Ctrl+B, kept in localStorage), a top bar and the workspace. Below a width of its own it becomes a drawer that closes when a link is followed or the path changes. Workspace switcher and account menu included.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-09",
+        "tags": [
+          "shell",
+          "layout",
+          "sidebar",
+          "drawer",
+          "navigation",
+          "workspace"
+        ]
+      }
+    },
+    {
+      "name": "nav-rail",
+      "type": "registry:ui",
+      "title": "Navigation rail",
+      "description": "Navigation rows that move as one: a hover highlight that follows the pointer and the focus with a stiff spring, and a selected surface that slides to the current page (Motion shared layout). Counts that pop when they change, rows not available yet, a collapsed mode with tooltips, arrow keys between rows; cuts under reduced motion.",
+      "dependencies": [
+        "motion",
+        "@base-ui/react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/app/app-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/app/app-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/app/app-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/app/app-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/app/nav-rail.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/app/nav-rail.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Navigation rail",
+        "description": "Navigation rows that move as one: a hover highlight that follows the pointer and the focus with a stiff spring, and a selected surface that slides to the current page (Motion shared layout). Counts that pop when they change, rows not available yet, a collapsed mode with tooltips, arrow keys between rows; cuts under reduced motion.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-09",
+        "tags": [
+          "navigation",
+          "sidebar",
+          "rail",
+          "menu",
+          "shared layout"
+        ]
+      }
+    },
+    {
+      "name": "settings-layout",
+      "type": "registry:ui",
+      "title": "Settings layout",
+      "description": "The frame of a settings page: sections down the side as a vertical tab list whose selected surface slides, a row of tabs on a narrow screen, arrows Home and End between sections; titled sections with their own footer, setting rows with the control on the right, a danger tone.",
+      "dependencies": [
+        "motion",
+        "@base-ui/react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/app/app-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/app/app-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/app/app-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/app/app-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/app/settings-layout.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/app/settings-layout.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Settings layout",
+        "description": "The frame of a settings page: sections down the side as a vertical tab list whose selected surface slides, a row of tabs on a narrow screen, arrows Home and End between sections; titled sections with their own footer, setting rows with the control on the right, a danger tone.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-09",
+        "tags": [
+          "settings",
+          "preferences",
+          "tabs",
+          "form",
+          "layout"
+        ]
+      }
+    },
+    {
+      "name": "notification-preferences",
+      "type": "registry:ui",
+      "title": "Notification preferences",
+      "description": "Events by channel: one checkbox per pair, a mixed header box per channel, channels not set up greyed with the reason, security events locked on; quiet hours and e-mail digest. Cards of channel toggles on a phone.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/checkbox.json",
+        "https://design.dahomey.dev/r/switch.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/app/app-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/app/app-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/app/app-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/app/app-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/app/notification-preferences.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/app/notification-preferences.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Notification preferences",
+        "description": "Events by channel: one checkbox per pair, a mixed header box per channel, channels not set up greyed with the reason, security events locked on; quiet hours and e-mail digest. Cards of channel toggles on a phone.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-09",
+        "tags": [
+          "notifications",
+          "preferences",
+          "settings",
+          "channels",
+          "email",
+          "quiet hours"
+        ]
+      }
+    },
+    {
+      "name": "team-members",
+      "type": "registry:ui",
+      "title": "Team members",
+      "description": "The team with roles and seats: invite several addresses at once (checked as you type, one role, each role explained), change a role in place, resend or cancel an invitation, remove behind a confirmation. The last owner can never be removed or demoted.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/app/app-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/app/app-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/app/app-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/app/app-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/app/team-members.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/app/team-members.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Team members",
+        "description": "The team with roles and seats: invite several addresses at once (checked as you type, one role, each role explained), change a role in place, resend or cancel an invitation, remove behind a confirmation. The last owner can never be removed or demoted.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-09",
+        "tags": [
+          "team",
+          "members",
+          "roles",
+          "invitations",
+          "seats",
+          "settings"
+        ]
+      }
+    },
+    {
+      "name": "api-keys",
+      "type": "registry:ui",
+      "title": "API keys",
+      "description": "API keys with permissions, status, last use and expiry. Create with chosen scopes (sensitive ones marked); the secret is shown once, with copy, then dropped. Rotate with a grace period for the old key, revoke behind a confirmation. Secrets from your server, or the browser CSPRNG for a demo.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/checkbox.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/app/app-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/app/app-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/app/app-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/app/app-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/app/api-keys.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/app/api-keys.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "API keys",
+        "description": "API keys with permissions, status, last use and expiry. Create with chosen scopes (sensitive ones marked); the secret is shown once, with copy, then dropped. Rotate with a grace period for the old key, revoke behind a confirmation. Secrets from your server, or the browser CSPRNG for a demo.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-09",
+        "tags": [
+          "api",
+          "keys",
+          "tokens",
+          "developer",
+          "secret",
+          "settings"
+        ]
+      }
+    },
+    {
+      "name": "webhooks",
+      "type": "registry:ui",
+      "title": "Webhooks",
+      "description": "Webhook endpoints: events received, on/off, the last deliveries as a strip with the success rate, an in-place history with resend, a test event. Addresses checked (https, public, no password) with the reason in words; the signing secret shown once; a verification snippet.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/checkbox.json",
+        "https://design.dahomey.dev/r/switch.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/app/app-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/app/app-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/app/app-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/app/app-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/app/webhooks.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/app/webhooks.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Webhooks",
+        "description": "Webhook endpoints: events received, on/off, the last deliveries as a strip with the success rate, an in-place history with resend, a test event. Addresses checked (https, public, no password) with the reason in words; the signing secret shown once; a verification snippet.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-09",
+        "tags": [
+          "webhooks",
+          "developer",
+          "events",
+          "deliveries",
+          "signature",
+          "settings"
+        ]
+      }
+    },
+    {
+      "name": "audit-log",
+      "type": "registry:ui",
+      "title": "Audit log",
+      "description": "Who did what and when, grouped by day: nature of each action read from its verb, accent-insensitive search, filters by nature and by person, CSV export, and a side panel with the full record and the changed fields before and after.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/app/app-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/app/app-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/app/app-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/app/app-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/app/audit-log.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/app/audit-log.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Audit log",
+        "description": "Who did what and when, grouped by day: nature of each action read from its verb, accent-insensitive search, filters by nature and by person, CSV export, and a side panel with the full record and the changed fields before and after.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-09",
+        "tags": [
+          "audit",
+          "log",
+          "activity",
+          "history",
+          "security",
+          "export"
+        ]
+      }
+    },
+    {
+      "name": "notification-center",
+      "type": "registry:ui",
+      "title": "Notification center",
+      "description": "A bell with the unread count that swings once when a new notification arrives (announced in words), opening a panel grouped by day with All and Unread tabs, mark all as read, archive on each row, arrow keys between rows. NotificationList renders the same list on a page.",
+      "dependencies": [
+        "motion",
+        "@base-ui/react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/app/app-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/app/app-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/app/app-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/app/app-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/app/notification-center.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/app/notification-center.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Notification center",
+        "description": "A bell with the unread count that swings once when a new notification arrives (announced in words), opening a panel grouped by day with All and Unread tabs, mark all as read, archive on each row, arrow keys between rows. NotificationList renders the same list on a page.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-09",
+        "tags": [
+          "notifications",
+          "bell",
+          "inbox",
+          "popover",
+          "unread"
+        ]
+      }
+    },
+    {
+      "name": "setup-checklist",
+      "type": "registry:ui",
+      "title": "Setup checklist",
+      "description": "What is left to get started: a progress bar, steps done (rosette), current (with its action), pending and optional (not counted). Says when everything is ready and can be dismissed; folds to its header; a compact one-line variant for a dashboard.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/app/app-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/app/app-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/app/app-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/app/app-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/app/setup-checklist.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/app/setup-checklist.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Setup checklist",
+        "description": "What is left to get started: a progress bar, steps done (rosette), current (with its action), pending and optional (not counted). Says when everything is ready and can be dismissed; folds to its header; a compact one-line variant for a dashboard.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-09",
+        "tags": [
+          "onboarding",
+          "checklist",
+          "progress",
+          "getting started"
+        ]
+      }
+    },
+    {
+      "name": "onboarding-steps",
+      "type": "registry:ui",
+      "title": "Onboarding steps",
+      "description": "The stages of a setup: numbered bubbles joined by a line that fills, done stages as rosettes, one line over segments when narrow, every reached stage one click away. OnboardingFlow walks them with Back, Continue and Skip, a slide in the direction of travel, focus on each new title and a position you can store to resume.",
+      "dependencies": [
+        "motion",
+        "@base-ui/react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/app/app-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/app/app-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/app/app-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/app/app-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/app/onboarding-steps.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/app/onboarding-steps.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Onboarding steps",
+        "description": "The stages of a setup: numbered bubbles joined by a line that fills, done stages as rosettes, one line over segments when narrow, every reached stage one click away. OnboardingFlow walks them with Back, Continue and Skip, a slide in the direction of travel, focus on each new title and a position you can store to resume.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-09",
+        "tags": [
+          "onboarding",
+          "stepper",
+          "wizard",
+          "steps",
+          "progress"
+        ]
+      }
+    },
+    {
+      "name": "otp-input",
+      "type": "registry:ui",
+      "title": "OTP input",
+      "description": "A one-time code on a single real input under the cells: paste, SMS autofill and screen readers meet one field. Characters pop in, the focus frame glides from cell to cell, the caret blinks, a refused code shakes once; digits or letters, groups with a dash.",
+      "dependencies": [
+        "motion",
+        "@base-ui/react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/app/app-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/app/app-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/app/app-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/app/app-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/app/otp-input.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/app/otp-input.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "OTP input",
+        "description": "A one-time code on a single real input under the cells: paste, SMS autofill and screen readers meet one field. Characters pop in, the focus frame glides from cell to cell, the caret blinks, a refused code shakes once; digits or letters, groups with a dash.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-09",
+        "tags": [
+          "otp",
+          "code",
+          "verification",
+          "2fa",
+          "input",
+          "sms"
+        ]
+      }
+    },
+    {
+      "name": "unsaved-changes-bar",
+      "type": "registry:ui",
+      "title": "Unsaved changes bar",
+      "description": "A bar that floats up while a form has unsaved changes: Save (tracks a returned promise) and Discard, Cmd/Ctrl+S from anywhere, a warning before leaving the page, a nudge on demand, and a spacer so it never hides the last field.",
+      "dependencies": [
+        "motion",
+        "@base-ui/react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/app/app-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/app/app-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/app/app-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/app/app-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/app/unsaved-changes-bar.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/app/unsaved-changes-bar.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Unsaved changes bar",
+        "description": "A bar that floats up while a form has unsaved changes: Save (tracks a returned promise) and Discard, Cmd/Ctrl+S from anywhere, a warning before leaving the page, a nudge on demand, and a spacer so it never hides the last field.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-09",
+        "tags": [
+          "form",
+          "save",
+          "unsaved",
+          "dirty",
+          "floating bar"
+        ]
+      }
+    },
+    {
+      "name": "feature-gate",
+      "type": "registry:ui",
+      "title": "Feature gate",
+      "description": "Fail-closed access to a feature of a plan: nothing rendered until access is confirmed, a faded inert preview under a lock with the plan's benefits and one action (upgrade or activate) when refused, a retry when the check fails.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/app/app-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/app/app-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/app/app-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/app/app-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/app/feature-gate.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/app/feature-gate.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Feature gate",
+        "description": "Fail-closed access to a feature of a plan: nothing rendered until access is confirmed, a faded inert preview under a lock with the plan's benefits and one action (upgrade or activate) when refused, a retry when the check fails.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-09",
+        "tags": [
+          "paywall",
+          "plan",
+          "upgrade",
+          "access",
+          "lock",
+          "billing"
+        ]
+      }
+    },
+    {
+      "name": "success-burst",
+      "type": "registry:ui",
+      "title": "Success burst",
+      "description": "Success: the Dahomey rosette lands with a turn, its check draws in, flat confetti in the theme's colours bursts and falls (Web Animations API, replayable). Always said in words in a status region; still under reduced motion.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/app/app-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/app/app-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/app/app-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/app/app-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/app/success-burst.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/app/success-burst.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Success burst",
+        "description": "Success: the Dahomey rosette lands with a turn, its check draws in, flat confetti in the theme's colours bursts and falls (Web Animations API, replayable). Always said in words in a status region; still under reduced motion.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-09",
+        "tags": [
+          "success",
+          "confirmation",
+          "celebration",
+          "confetti",
+          "rosette"
+        ]
+      }
+    }
+  ]
+}

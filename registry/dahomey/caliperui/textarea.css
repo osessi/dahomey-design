@@ -1,0 +1,31 @@
+/*
+ * Textarea, from Caliper UI (https://caliperui.site).
+ * Copyright (c) 2026 Caliper UI. MIT licence.
+ * Adapted for Dahomey Design: Dahomey tokens and paths. See THIRD_PARTY.md.
+ */
+/* textarea.tsx's styles; it imports this file. Edit freely. */
+@layer theme, base, components, utilities;
+
+@layer components {
+  [data-slot="textarea"] {
+    transition-property: background-color, color, border-color;
+    transition-duration: var(--cl-duration-fast);
+    transition-timing-function: var(--cl-ease-out);
+  }
+
+  /* Recessed to fill. One ring for every field: 3:1 at rest, darker on
+     hover, a 2px ember ring with a soft halo on focus, danger when invalid.
+     Disabled and read-only drop into the sunken fill and stay legible. */
+  [data-slot="textarea"] {
+    border: 0;
+    background-color: var(--cl-field);
+    box-shadow: var(--cl-shadow-field);
+    transition: box-shadow var(--cl-duration-fast) var(--cl-ease-out);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    [data-slot="textarea"] {
+      transition: none;
+    }
+  }
+}

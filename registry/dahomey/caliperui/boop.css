@@ -1,0 +1,16 @@
+/*
+ * Boop, from Caliper UI (https://caliperui.site).
+ * Copyright (c) 2026 Caliper UI. MIT licence.
+ * Adapted for Dahomey Design: Dahomey tokens and paths. See THIRD_PARTY.md.
+ */
+/* boop.tsx's styles; it imports this file. Edit freely. */
+@layer theme, base, components, utilities;
+
+@layer components {
+  /* Boop: a quick push, then the settle curve springs it home. */
+  [data-slot="boop"] { transition: transform 0.6s var(--cl-ease-settle); }
+  [data-slot="boop"][data-on] { transform: translate(var(--boop-x), var(--boop-y)) rotate(var(--boop-r)) scale(var(--boop-s)); transition-duration: 0.14s; transition-timing-function: var(--cl-ease-out); }
+  @media (prefers-reduced-motion: reduce) {
+    [data-slot="boop"][data-slot] { transform: none; transition: none; }
+  }
+}

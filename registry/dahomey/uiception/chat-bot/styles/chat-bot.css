@@ -1,0 +1,195 @@
+/*
+ * Chat Bot, from uiception (https://uiception.com).
+ * Copyright (c) 2026 Jeffery Pippitt. MIT licence.
+ * Adapted for Dahomey Design: Dahomey tokens and paths. See THIRD_PARTY.md.
+ */
+/* chat-bot — theme tokens, reveal grid, keyframes, caret & stagger animations */
+
+.cb-root {
+  --cb-user-bubble-bg: var(--foreground);
+  --cb-user-bubble-text: var(--background);
+  --cb-bot-text: var(--foreground);
+  --cb-think-color: var(--muted-foreground);
+  --cb-input-bg: var(--background);
+  --cb-input-border: var(--background);
+  --cb-input-text: var(--foreground);
+  --cb-input-placeholder: var(--border);
+  --cb-input-cursor: var(--muted-foreground);
+  --cb-input-icon: var(--border);
+  --cb-send-bg: var(--foreground);
+  --cb-send-text: var(--background);
+  --cb-action-color: var(--border);
+  --cb-action-hover-bg: var(--background);
+  --cb-action-hover-color: var(--muted-foreground);
+  --cb-chip-border: var(--background);
+  --cb-chip-text: var(--muted-foreground);
+  --cb-chip-icon: var(--border);
+}
+
+:is(.dark, [data-theme="dark"]) .cb-root {
+  --cb-user-bubble-bg: var(--foreground);
+  --cb-user-bubble-text: var(--background);
+  --cb-bot-text: var(--background);
+  --cb-think-color: var(--muted-foreground);
+  --cb-input-bg: var(--foreground);
+  --cb-input-border: var(--foreground);
+  --cb-input-text: var(--background);
+  --cb-input-placeholder: var(--muted-foreground);
+  --cb-input-cursor: var(--muted-foreground);
+  --cb-input-icon: var(--muted-foreground);
+  --cb-send-bg: var(--background);
+  --cb-send-text: var(--foreground);
+  --cb-action-color: var(--muted-foreground);
+  --cb-action-hover-bg: var(--foreground);
+  --cb-action-hover-color: var(--border);
+  --cb-chip-border: var(--foreground);
+  --cb-chip-text: var(--border);
+  --cb-chip-icon: var(--muted-foreground);
+}
+
+.cb-reveal {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.cb-reveal--open {
+  grid-template-rows: 1fr;
+}
+
+.cb-reveal-inner {
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding-top: 0;
+  transition: padding-top 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.cb-reveal--open .cb-reveal-inner {
+  padding-top: 14px;
+}
+
+.cb-user-bubble {
+  animation: cb-bubble-in 0.45s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.cb-think-pulse {
+  animation: cb-think-pulse 2.2s ease-in-out infinite;
+}
+
+.cb-bot-cursor,
+.cb-input-cursor {
+  animation: cb-blink 0.9s step-start infinite;
+}
+
+.cb-action-btn {
+  animation: cb-fade-up 0.4s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.cb-action-btn:nth-child(1) {
+  animation-delay: 40ms;
+}
+.cb-action-btn:nth-child(2) {
+  animation-delay: 110ms;
+}
+.cb-action-btn:nth-child(3) {
+  animation-delay: 180ms;
+}
+.cb-action-btn:nth-child(4) {
+  animation-delay: 250ms;
+}
+.cb-action-btn:nth-child(5) {
+  animation-delay: 320ms;
+}
+
+.cb-chip {
+  animation: cb-chip-in 0.45s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.cb-chip:nth-child(1) {
+  animation-delay: 500ms;
+}
+.cb-chip:nth-child(2) {
+  animation-delay: 640ms;
+}
+
+.cb-spinner {
+  animation: cb-spin 0.65s linear infinite;
+}
+
+.cb-send-btn-active {
+  animation: cb-send-pulse 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes cb-bubble-in {
+  from {
+    opacity: 0;
+    transform: scale(0.91) translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes cb-chip-in {
+  from {
+    opacity: 0;
+    transform: translateX(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes cb-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes cb-blink {
+  0%,
+  45% {
+    opacity: 1;
+  }
+  55%,
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes cb-think-pulse {
+  0%,
+  100% {
+    opacity: 0.3;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@keyframes cb-send-pulse {
+  0% {
+    transform: scale(1);
+  }
+  40% {
+    transform: scale(0.76);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes cb-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

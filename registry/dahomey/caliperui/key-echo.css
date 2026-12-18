@@ -1,0 +1,18 @@
+/*
+ * Key echo, from Caliper UI (https://caliperui.site).
+ * Copyright (c) 2026 Caliper UI. MIT licence.
+ * Adapted for Dahomey Design: Dahomey tokens and paths. See THIRD_PARTY.md.
+ */
+/* key-echo.tsx's styles; it imports this file. Edit freely. */
+@layer theme, base, components, utilities;
+
+@layer components {
+  /* Key echo: caps rise in, a repeat bumps its count, and old combinations fade up and out. */
+  [data-slot="key-echo"] [data-slot="ke-combo"] { display: inline-flex; align-items: center; gap: 6px; padding: 6px 8px; border: 1px solid var(--border); border-radius: var(--cl-radius-control); background: var(--background); box-shadow: var(--cl-shadow-resting); animation: ke-in 0.28s var(--cl-ease-settle); }
+  [data-slot="key-echo"] [data-slot="ke-times"] { font-size: 12px; font-family: var(--font-sans); font-variant-numeric: tabular-nums; color: var(--muted-foreground); animation: ke-bump 0.25s var(--cl-ease-settle); }
+  @media (prefers-reduced-motion: reduce) {
+    [data-slot="key-echo"] :is([data-slot="ke-combo"], [data-slot="ke-times"]) { animation: none; }
+  }
+  @keyframes ke-in { from { opacity: 0; translate: 0 8px; scale: 0.94; } }
+  @keyframes ke-bump { from { scale: 1.3; } }
+}

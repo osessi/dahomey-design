@@ -1,0 +1,4310 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dahomey",
+  "homepage": "https://design.dahomey.dev",
+  "items": [
+    {
+      "name": "mdx-graph-frame",
+      "type": "registry:ui",
+      "title": "Cadre ASCII",
+      "description": "Le cadre en pointillés, son titre, ses coins et ses aides d'animation, que tous les composants mdxcn utilisent.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-frame.tsx"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-markdown.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-markdown.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-motion.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-clock.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-clock.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-arrow.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-arrow.tsx"
+        }
+      ],
+      "css": {
+        ":root": {
+          "--graph-accent": "color-mix(in oklab, var(--primary) 72%, var(--foreground))",
+          "--graph-accent-2": "var(--brand-2, oklch(0.58 0.14 70))",
+          "--graph-accent-3": "var(--brand-3, oklch(0.5 0.12 165))",
+          "--graph-frame": "color-mix(in oklab, var(--foreground) 34%, transparent)",
+          "--graph-muted": "var(--muted-foreground)",
+          "--graph-faint": "color-mix(in oklab, var(--foreground) 16%, transparent)",
+          "--contrast-14": "color-mix(in oklab, var(--foreground) 14%, var(--background))",
+          "--contrast-23": "color-mix(in oklab, var(--foreground) 23%, var(--background))",
+          "--contrast-45": "color-mix(in oklab, var(--foreground) 55%, var(--background))",
+          "--contrast-70": "color-mix(in oklab, var(--foreground) 80%, var(--background))"
+        },
+        "@utility graph-frame": {
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)",
+          "background-repeat": "repeat-x, repeat-y, repeat-x, repeat-y",
+          "background-position": "0 0, 100% 0, 0 100%, 0 0",
+          "background-size": "100% 1px, 1px 100%, 100% 1px, 1px 100%"
+        },
+        "@utility graph-rule": {
+          "height": "1px",
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility graph-rule-y": {
+          "width": "1px",
+          "background-image": "repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility text-graph-accent": {
+          "color": "var(--graph-accent)"
+        },
+        "@utility text-graph-accent-2": {
+          "color": "var(--graph-accent-2)"
+        },
+        "@utility text-graph-accent-3": {
+          "color": "var(--graph-accent-3)"
+        },
+        "@utility text-graph-frame": {
+          "color": "var(--graph-frame)"
+        },
+        "@utility text-graph-muted": {
+          "color": "var(--graph-muted)"
+        },
+        "@utility text-graph-faint": {
+          "color": "var(--graph-faint)"
+        },
+        "@utility decoration-graph-frame": {
+          "text-decoration-color": "var(--graph-frame)"
+        }
+      },
+      "docs": "Primitive used by every graph. Install this, or skip it — every other item includes it.",
+      "meta": {
+        "title": "Cadre ASCII",
+        "description": "Le cadre en pointillés, son titre, ses coins et ses aides d'animation, que tous les composants mdxcn utilisent.",
+        "category": "composants",
+        "source": "mdxcn",
+        "family": "contenu",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Keshav Bagaade"
+      }
+    },
+    {
+      "name": "mdx-callout",
+      "type": "registry:ui",
+      "title": "Encadré de note en caractères",
+      "description": "Note, astuce, avertissement ou danger entre deux paragraphes, dans un cadre en pointillés.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-frame.tsx"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-markdown.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-markdown.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-motion.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/callout/callout.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/mdxcn/callout/callout.tsx"
+        }
+      ],
+      "css": {
+        ":root": {
+          "--graph-accent": "color-mix(in oklab, var(--primary) 72%, var(--foreground))",
+          "--graph-accent-2": "var(--brand-2, oklch(0.58 0.14 70))",
+          "--graph-accent-3": "var(--brand-3, oklch(0.5 0.12 165))",
+          "--graph-frame": "color-mix(in oklab, var(--foreground) 34%, transparent)",
+          "--graph-muted": "var(--muted-foreground)",
+          "--graph-faint": "color-mix(in oklab, var(--foreground) 16%, transparent)",
+          "--contrast-14": "color-mix(in oklab, var(--foreground) 14%, var(--background))",
+          "--contrast-23": "color-mix(in oklab, var(--foreground) 23%, var(--background))",
+          "--contrast-45": "color-mix(in oklab, var(--foreground) 55%, var(--background))",
+          "--contrast-70": "color-mix(in oklab, var(--foreground) 80%, var(--background))"
+        },
+        "@utility graph-frame": {
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)",
+          "background-repeat": "repeat-x, repeat-y, repeat-x, repeat-y",
+          "background-position": "0 0, 100% 0, 0 100%, 0 0",
+          "background-size": "100% 1px, 1px 100%, 100% 1px, 1px 100%"
+        },
+        "@utility graph-rule": {
+          "height": "1px",
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility graph-rule-y": {
+          "width": "1px",
+          "background-image": "repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility text-graph-accent": {
+          "color": "var(--graph-accent)"
+        },
+        "@utility text-graph-accent-2": {
+          "color": "var(--graph-accent-2)"
+        },
+        "@utility text-graph-accent-3": {
+          "color": "var(--graph-accent-3)"
+        },
+        "@utility text-graph-frame": {
+          "color": "var(--graph-frame)"
+        },
+        "@utility text-graph-muted": {
+          "color": "var(--graph-muted)"
+        },
+        "@utility text-graph-faint": {
+          "color": "var(--graph-faint)"
+        },
+        "@utility decoration-graph-frame": {
+          "text-decoration-color": "var(--graph-frame)"
+        }
+      },
+      "meta": {
+        "title": "Encadré de note en caractères",
+        "description": "Note, astuce, avertissement ou danger entre deux paragraphes, dans un cadre en pointillés.",
+        "category": "composants",
+        "source": "mdxcn",
+        "family": "contenu",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Keshav Bagaade"
+      }
+    },
+    {
+      "name": "mdx-quote",
+      "type": "registry:ui",
+      "title": "Citation en exergue ASCII",
+      "description": "Citation mise en avant avec son auteur et sa source.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-frame.tsx"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-markdown.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-markdown.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-motion.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/quote/quote.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/mdxcn/quote/quote.tsx"
+        }
+      ],
+      "css": {
+        ":root": {
+          "--graph-accent": "color-mix(in oklab, var(--primary) 72%, var(--foreground))",
+          "--graph-accent-2": "var(--brand-2, oklch(0.58 0.14 70))",
+          "--graph-accent-3": "var(--brand-3, oklch(0.5 0.12 165))",
+          "--graph-frame": "color-mix(in oklab, var(--foreground) 34%, transparent)",
+          "--graph-muted": "var(--muted-foreground)",
+          "--graph-faint": "color-mix(in oklab, var(--foreground) 16%, transparent)",
+          "--contrast-14": "color-mix(in oklab, var(--foreground) 14%, var(--background))",
+          "--contrast-23": "color-mix(in oklab, var(--foreground) 23%, var(--background))",
+          "--contrast-45": "color-mix(in oklab, var(--foreground) 55%, var(--background))",
+          "--contrast-70": "color-mix(in oklab, var(--foreground) 80%, var(--background))"
+        },
+        "@utility graph-frame": {
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)",
+          "background-repeat": "repeat-x, repeat-y, repeat-x, repeat-y",
+          "background-position": "0 0, 100% 0, 0 100%, 0 0",
+          "background-size": "100% 1px, 1px 100%, 100% 1px, 1px 100%"
+        },
+        "@utility graph-rule": {
+          "height": "1px",
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility graph-rule-y": {
+          "width": "1px",
+          "background-image": "repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility text-graph-accent": {
+          "color": "var(--graph-accent)"
+        },
+        "@utility text-graph-accent-2": {
+          "color": "var(--graph-accent-2)"
+        },
+        "@utility text-graph-accent-3": {
+          "color": "var(--graph-accent-3)"
+        },
+        "@utility text-graph-frame": {
+          "color": "var(--graph-frame)"
+        },
+        "@utility text-graph-muted": {
+          "color": "var(--graph-muted)"
+        },
+        "@utility text-graph-faint": {
+          "color": "var(--graph-faint)"
+        },
+        "@utility decoration-graph-frame": {
+          "text-decoration-color": "var(--graph-frame)"
+        }
+      },
+      "meta": {
+        "title": "Citation en exergue ASCII",
+        "description": "Citation mise en avant avec son auteur et sa source.",
+        "category": "composants",
+        "source": "mdxcn",
+        "family": "contenu",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Keshav Bagaade"
+      }
+    },
+    {
+      "name": "mdx-steps",
+      "type": "registry:ui",
+      "title": "Étapes numérotées ASCII",
+      "description": "Procédure numérotée : chaque étape a un titre et un texte en Markdown.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-frame.tsx"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-markdown.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-markdown.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-motion.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/steps/steps.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/mdxcn/steps/steps.tsx"
+        }
+      ],
+      "css": {
+        ":root": {
+          "--graph-accent": "color-mix(in oklab, var(--primary) 72%, var(--foreground))",
+          "--graph-accent-2": "var(--brand-2, oklch(0.58 0.14 70))",
+          "--graph-accent-3": "var(--brand-3, oklch(0.5 0.12 165))",
+          "--graph-frame": "color-mix(in oklab, var(--foreground) 34%, transparent)",
+          "--graph-muted": "var(--muted-foreground)",
+          "--graph-faint": "color-mix(in oklab, var(--foreground) 16%, transparent)",
+          "--contrast-14": "color-mix(in oklab, var(--foreground) 14%, var(--background))",
+          "--contrast-23": "color-mix(in oklab, var(--foreground) 23%, var(--background))",
+          "--contrast-45": "color-mix(in oklab, var(--foreground) 55%, var(--background))",
+          "--contrast-70": "color-mix(in oklab, var(--foreground) 80%, var(--background))"
+        },
+        "@utility graph-frame": {
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)",
+          "background-repeat": "repeat-x, repeat-y, repeat-x, repeat-y",
+          "background-position": "0 0, 100% 0, 0 100%, 0 0",
+          "background-size": "100% 1px, 1px 100%, 100% 1px, 1px 100%"
+        },
+        "@utility graph-rule": {
+          "height": "1px",
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility graph-rule-y": {
+          "width": "1px",
+          "background-image": "repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility text-graph-accent": {
+          "color": "var(--graph-accent)"
+        },
+        "@utility text-graph-accent-2": {
+          "color": "var(--graph-accent-2)"
+        },
+        "@utility text-graph-accent-3": {
+          "color": "var(--graph-accent-3)"
+        },
+        "@utility text-graph-frame": {
+          "color": "var(--graph-frame)"
+        },
+        "@utility text-graph-muted": {
+          "color": "var(--graph-muted)"
+        },
+        "@utility text-graph-faint": {
+          "color": "var(--graph-faint)"
+        },
+        "@utility decoration-graph-frame": {
+          "text-decoration-color": "var(--graph-frame)"
+        }
+      },
+      "meta": {
+        "title": "Étapes numérotées ASCII",
+        "description": "Procédure numérotée : chaque étape a un titre et un texte en Markdown.",
+        "category": "composants",
+        "source": "mdxcn",
+        "family": "contenu",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Keshav Bagaade"
+      }
+    },
+    {
+      "name": "mdx-terminal",
+      "type": "registry:ui",
+      "title": "Session de terminal",
+      "description": "Session de terminal : les lignes en $ sont des commandes, le reste est la sortie.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-frame.tsx"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-markdown.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-markdown.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-motion.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/terminal/terminal.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/mdxcn/terminal/terminal.tsx"
+        }
+      ],
+      "css": {
+        ":root": {
+          "--graph-accent": "color-mix(in oklab, var(--primary) 72%, var(--foreground))",
+          "--graph-accent-2": "var(--brand-2, oklch(0.58 0.14 70))",
+          "--graph-accent-3": "var(--brand-3, oklch(0.5 0.12 165))",
+          "--graph-frame": "color-mix(in oklab, var(--foreground) 34%, transparent)",
+          "--graph-muted": "var(--muted-foreground)",
+          "--graph-faint": "color-mix(in oklab, var(--foreground) 16%, transparent)",
+          "--contrast-14": "color-mix(in oklab, var(--foreground) 14%, var(--background))",
+          "--contrast-23": "color-mix(in oklab, var(--foreground) 23%, var(--background))",
+          "--contrast-45": "color-mix(in oklab, var(--foreground) 55%, var(--background))",
+          "--contrast-70": "color-mix(in oklab, var(--foreground) 80%, var(--background))"
+        },
+        "@utility graph-frame": {
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)",
+          "background-repeat": "repeat-x, repeat-y, repeat-x, repeat-y",
+          "background-position": "0 0, 100% 0, 0 100%, 0 0",
+          "background-size": "100% 1px, 1px 100%, 100% 1px, 1px 100%"
+        },
+        "@utility graph-rule": {
+          "height": "1px",
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility graph-rule-y": {
+          "width": "1px",
+          "background-image": "repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility text-graph-accent": {
+          "color": "var(--graph-accent)"
+        },
+        "@utility text-graph-accent-2": {
+          "color": "var(--graph-accent-2)"
+        },
+        "@utility text-graph-accent-3": {
+          "color": "var(--graph-accent-3)"
+        },
+        "@utility text-graph-frame": {
+          "color": "var(--graph-frame)"
+        },
+        "@utility text-graph-muted": {
+          "color": "var(--graph-muted)"
+        },
+        "@utility text-graph-faint": {
+          "color": "var(--graph-faint)"
+        },
+        "@utility decoration-graph-frame": {
+          "text-decoration-color": "var(--graph-frame)"
+        }
+      },
+      "meta": {
+        "title": "Session de terminal",
+        "description": "Session de terminal : les lignes en $ sont des commandes, le reste est la sortie.",
+        "category": "composants",
+        "source": "mdxcn",
+        "family": "contenu",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Keshav Bagaade"
+      }
+    },
+    {
+      "name": "mdx-changelog",
+      "type": "registry:ui",
+      "title": "Notes de version ASCII",
+      "description": "Une version et ses changements marqués ajouté, modifié, corrigé ou retiré.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-frame.tsx"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-markdown.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-markdown.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-motion.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/changelog/changelog.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/mdxcn/changelog/changelog.tsx"
+        }
+      ],
+      "css": {
+        ":root": {
+          "--graph-accent": "color-mix(in oklab, var(--primary) 72%, var(--foreground))",
+          "--graph-accent-2": "var(--brand-2, oklch(0.58 0.14 70))",
+          "--graph-accent-3": "var(--brand-3, oklch(0.5 0.12 165))",
+          "--graph-frame": "color-mix(in oklab, var(--foreground) 34%, transparent)",
+          "--graph-muted": "var(--muted-foreground)",
+          "--graph-faint": "color-mix(in oklab, var(--foreground) 16%, transparent)",
+          "--contrast-14": "color-mix(in oklab, var(--foreground) 14%, var(--background))",
+          "--contrast-23": "color-mix(in oklab, var(--foreground) 23%, var(--background))",
+          "--contrast-45": "color-mix(in oklab, var(--foreground) 55%, var(--background))",
+          "--contrast-70": "color-mix(in oklab, var(--foreground) 80%, var(--background))"
+        },
+        "@utility graph-frame": {
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)",
+          "background-repeat": "repeat-x, repeat-y, repeat-x, repeat-y",
+          "background-position": "0 0, 100% 0, 0 100%, 0 0",
+          "background-size": "100% 1px, 1px 100%, 100% 1px, 1px 100%"
+        },
+        "@utility graph-rule": {
+          "height": "1px",
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility graph-rule-y": {
+          "width": "1px",
+          "background-image": "repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility text-graph-accent": {
+          "color": "var(--graph-accent)"
+        },
+        "@utility text-graph-accent-2": {
+          "color": "var(--graph-accent-2)"
+        },
+        "@utility text-graph-accent-3": {
+          "color": "var(--graph-accent-3)"
+        },
+        "@utility text-graph-frame": {
+          "color": "var(--graph-frame)"
+        },
+        "@utility text-graph-muted": {
+          "color": "var(--graph-muted)"
+        },
+        "@utility text-graph-faint": {
+          "color": "var(--graph-faint)"
+        },
+        "@utility decoration-graph-frame": {
+          "text-decoration-color": "var(--graph-frame)"
+        }
+      },
+      "meta": {
+        "title": "Notes de version ASCII",
+        "description": "Une version et ses changements marqués ajouté, modifié, corrigé ou retiré.",
+        "category": "composants",
+        "source": "mdxcn",
+        "family": "contenu",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Keshav Bagaade"
+      }
+    },
+    {
+      "name": "mdx-annotate",
+      "type": "registry:ui",
+      "title": "Code annoté",
+      "description": "Code avec des notes numérotées : des repères // (1) dans le bloc, puis une liste ordonnée.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-frame.tsx"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-markdown.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-markdown.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-motion.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/annotate/annotate.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/mdxcn/annotate/annotate.tsx"
+        }
+      ],
+      "css": {
+        ":root": {
+          "--graph-accent": "color-mix(in oklab, var(--primary) 72%, var(--foreground))",
+          "--graph-accent-2": "var(--brand-2, oklch(0.58 0.14 70))",
+          "--graph-accent-3": "var(--brand-3, oklch(0.5 0.12 165))",
+          "--graph-frame": "color-mix(in oklab, var(--foreground) 34%, transparent)",
+          "--graph-muted": "var(--muted-foreground)",
+          "--graph-faint": "color-mix(in oklab, var(--foreground) 16%, transparent)",
+          "--contrast-14": "color-mix(in oklab, var(--foreground) 14%, var(--background))",
+          "--contrast-23": "color-mix(in oklab, var(--foreground) 23%, var(--background))",
+          "--contrast-45": "color-mix(in oklab, var(--foreground) 55%, var(--background))",
+          "--contrast-70": "color-mix(in oklab, var(--foreground) 80%, var(--background))"
+        },
+        "@utility graph-frame": {
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)",
+          "background-repeat": "repeat-x, repeat-y, repeat-x, repeat-y",
+          "background-position": "0 0, 100% 0, 0 100%, 0 0",
+          "background-size": "100% 1px, 1px 100%, 100% 1px, 1px 100%"
+        },
+        "@utility graph-rule": {
+          "height": "1px",
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility graph-rule-y": {
+          "width": "1px",
+          "background-image": "repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility text-graph-accent": {
+          "color": "var(--graph-accent)"
+        },
+        "@utility text-graph-accent-2": {
+          "color": "var(--graph-accent-2)"
+        },
+        "@utility text-graph-accent-3": {
+          "color": "var(--graph-accent-3)"
+        },
+        "@utility text-graph-frame": {
+          "color": "var(--graph-frame)"
+        },
+        "@utility text-graph-muted": {
+          "color": "var(--graph-muted)"
+        },
+        "@utility text-graph-faint": {
+          "color": "var(--graph-faint)"
+        },
+        "@utility decoration-graph-frame": {
+          "text-decoration-color": "var(--graph-frame)"
+        }
+      },
+      "meta": {
+        "title": "Code annoté",
+        "description": "Code avec des notes numérotées : des repères // (1) dans le bloc, puis une liste ordonnée.",
+        "category": "composants",
+        "source": "mdxcn",
+        "family": "contenu",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Keshav Bagaade"
+      }
+    },
+    {
+      "name": "mdx-decision",
+      "type": "registry:ui",
+      "title": "Fiche de décision",
+      "description": "Une décision et les options écartées à côté : en gras le choix, en italique le refus.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-frame.tsx"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-markdown.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-markdown.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-motion.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/decision/decision.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/mdxcn/decision/decision.tsx"
+        }
+      ],
+      "css": {
+        ":root": {
+          "--graph-accent": "color-mix(in oklab, var(--primary) 72%, var(--foreground))",
+          "--graph-accent-2": "var(--brand-2, oklch(0.58 0.14 70))",
+          "--graph-accent-3": "var(--brand-3, oklch(0.5 0.12 165))",
+          "--graph-frame": "color-mix(in oklab, var(--foreground) 34%, transparent)",
+          "--graph-muted": "var(--muted-foreground)",
+          "--graph-faint": "color-mix(in oklab, var(--foreground) 16%, transparent)",
+          "--contrast-14": "color-mix(in oklab, var(--foreground) 14%, var(--background))",
+          "--contrast-23": "color-mix(in oklab, var(--foreground) 23%, var(--background))",
+          "--contrast-45": "color-mix(in oklab, var(--foreground) 55%, var(--background))",
+          "--contrast-70": "color-mix(in oklab, var(--foreground) 80%, var(--background))"
+        },
+        "@utility graph-frame": {
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)",
+          "background-repeat": "repeat-x, repeat-y, repeat-x, repeat-y",
+          "background-position": "0 0, 100% 0, 0 100%, 0 0",
+          "background-size": "100% 1px, 1px 100%, 100% 1px, 1px 100%"
+        },
+        "@utility graph-rule": {
+          "height": "1px",
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility graph-rule-y": {
+          "width": "1px",
+          "background-image": "repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility text-graph-accent": {
+          "color": "var(--graph-accent)"
+        },
+        "@utility text-graph-accent-2": {
+          "color": "var(--graph-accent-2)"
+        },
+        "@utility text-graph-accent-3": {
+          "color": "var(--graph-accent-3)"
+        },
+        "@utility text-graph-frame": {
+          "color": "var(--graph-frame)"
+        },
+        "@utility text-graph-muted": {
+          "color": "var(--graph-muted)"
+        },
+        "@utility text-graph-faint": {
+          "color": "var(--graph-faint)"
+        },
+        "@utility decoration-graph-frame": {
+          "text-decoration-color": "var(--graph-frame)"
+        }
+      },
+      "meta": {
+        "title": "Fiche de décision",
+        "description": "Une décision et les options écartées à côté : en gras le choix, en italique le refus.",
+        "category": "composants",
+        "source": "mdxcn",
+        "family": "contenu",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Keshav Bagaade"
+      }
+    },
+    {
+      "name": "mdx-chat",
+      "type": "registry:ui",
+      "title": "Conversation avec un agent",
+      "description": "Une conversation, tours de l'utilisateur et de l'agent, en caractères.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-frame.tsx"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-markdown.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-markdown.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-motion.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/chat/chat.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/mdxcn/chat/chat.tsx"
+        }
+      ],
+      "css": {
+        ":root": {
+          "--graph-accent": "color-mix(in oklab, var(--primary) 72%, var(--foreground))",
+          "--graph-accent-2": "var(--brand-2, oklch(0.58 0.14 70))",
+          "--graph-accent-3": "var(--brand-3, oklch(0.5 0.12 165))",
+          "--graph-frame": "color-mix(in oklab, var(--foreground) 34%, transparent)",
+          "--graph-muted": "var(--muted-foreground)",
+          "--graph-faint": "color-mix(in oklab, var(--foreground) 16%, transparent)",
+          "--contrast-14": "color-mix(in oklab, var(--foreground) 14%, var(--background))",
+          "--contrast-23": "color-mix(in oklab, var(--foreground) 23%, var(--background))",
+          "--contrast-45": "color-mix(in oklab, var(--foreground) 55%, var(--background))",
+          "--contrast-70": "color-mix(in oklab, var(--foreground) 80%, var(--background))"
+        },
+        "@utility graph-frame": {
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)",
+          "background-repeat": "repeat-x, repeat-y, repeat-x, repeat-y",
+          "background-position": "0 0, 100% 0, 0 100%, 0 0",
+          "background-size": "100% 1px, 1px 100%, 100% 1px, 1px 100%"
+        },
+        "@utility graph-rule": {
+          "height": "1px",
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility graph-rule-y": {
+          "width": "1px",
+          "background-image": "repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility text-graph-accent": {
+          "color": "var(--graph-accent)"
+        },
+        "@utility text-graph-accent-2": {
+          "color": "var(--graph-accent-2)"
+        },
+        "@utility text-graph-accent-3": {
+          "color": "var(--graph-accent-3)"
+        },
+        "@utility text-graph-frame": {
+          "color": "var(--graph-frame)"
+        },
+        "@utility text-graph-muted": {
+          "color": "var(--graph-muted)"
+        },
+        "@utility text-graph-faint": {
+          "color": "var(--graph-faint)"
+        },
+        "@utility decoration-graph-frame": {
+          "text-decoration-color": "var(--graph-frame)"
+        }
+      },
+      "meta": {
+        "title": "Conversation avec un agent",
+        "description": "Une conversation, tours de l'utilisateur et de l'agent, en caractères.",
+        "category": "composants",
+        "source": "mdxcn",
+        "family": "contenu",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Keshav Bagaade"
+      }
+    },
+    {
+      "name": "mdx-env",
+      "type": "registry:ui",
+      "title": "Variables d'environnement",
+      "description": "Les variables d'un fichier .env, commentées, les obligatoires marquées.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-frame.tsx"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-markdown.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-markdown.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-motion.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/env/env.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/mdxcn/env/env.tsx"
+        }
+      ],
+      "css": {
+        ":root": {
+          "--graph-accent": "color-mix(in oklab, var(--primary) 72%, var(--foreground))",
+          "--graph-accent-2": "var(--brand-2, oklch(0.58 0.14 70))",
+          "--graph-accent-3": "var(--brand-3, oklch(0.5 0.12 165))",
+          "--graph-frame": "color-mix(in oklab, var(--foreground) 34%, transparent)",
+          "--graph-muted": "var(--muted-foreground)",
+          "--graph-faint": "color-mix(in oklab, var(--foreground) 16%, transparent)",
+          "--contrast-14": "color-mix(in oklab, var(--foreground) 14%, var(--background))",
+          "--contrast-23": "color-mix(in oklab, var(--foreground) 23%, var(--background))",
+          "--contrast-45": "color-mix(in oklab, var(--foreground) 55%, var(--background))",
+          "--contrast-70": "color-mix(in oklab, var(--foreground) 80%, var(--background))"
+        },
+        "@utility graph-frame": {
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)",
+          "background-repeat": "repeat-x, repeat-y, repeat-x, repeat-y",
+          "background-position": "0 0, 100% 0, 0 100%, 0 0",
+          "background-size": "100% 1px, 1px 100%, 100% 1px, 1px 100%"
+        },
+        "@utility graph-rule": {
+          "height": "1px",
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility graph-rule-y": {
+          "width": "1px",
+          "background-image": "repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility text-graph-accent": {
+          "color": "var(--graph-accent)"
+        },
+        "@utility text-graph-accent-2": {
+          "color": "var(--graph-accent-2)"
+        },
+        "@utility text-graph-accent-3": {
+          "color": "var(--graph-accent-3)"
+        },
+        "@utility text-graph-frame": {
+          "color": "var(--graph-frame)"
+        },
+        "@utility text-graph-muted": {
+          "color": "var(--graph-muted)"
+        },
+        "@utility text-graph-faint": {
+          "color": "var(--graph-faint)"
+        },
+        "@utility decoration-graph-frame": {
+          "text-decoration-color": "var(--graph-frame)"
+        }
+      },
+      "meta": {
+        "title": "Variables d'environnement",
+        "description": "Les variables d'un fichier .env, commentées, les obligatoires marquées.",
+        "category": "composants",
+        "source": "mdxcn",
+        "family": "contenu",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Keshav Bagaade"
+      }
+    },
+    {
+      "name": "mdx-endpoint",
+      "type": "registry:ui",
+      "title": "Route d'API",
+      "description": "Une route d'API : méthode et chemin, tableau des paramètres, requête et réponse.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-frame.tsx"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-markdown.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-markdown.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-motion.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/endpoint/endpoint.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/mdxcn/endpoint/endpoint.tsx"
+        }
+      ],
+      "css": {
+        ":root": {
+          "--graph-accent": "color-mix(in oklab, var(--primary) 72%, var(--foreground))",
+          "--graph-accent-2": "var(--brand-2, oklch(0.58 0.14 70))",
+          "--graph-accent-3": "var(--brand-3, oklch(0.5 0.12 165))",
+          "--graph-frame": "color-mix(in oklab, var(--foreground) 34%, transparent)",
+          "--graph-muted": "var(--muted-foreground)",
+          "--graph-faint": "color-mix(in oklab, var(--foreground) 16%, transparent)",
+          "--contrast-14": "color-mix(in oklab, var(--foreground) 14%, var(--background))",
+          "--contrast-23": "color-mix(in oklab, var(--foreground) 23%, var(--background))",
+          "--contrast-45": "color-mix(in oklab, var(--foreground) 55%, var(--background))",
+          "--contrast-70": "color-mix(in oklab, var(--foreground) 80%, var(--background))"
+        },
+        "@utility graph-frame": {
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)",
+          "background-repeat": "repeat-x, repeat-y, repeat-x, repeat-y",
+          "background-position": "0 0, 100% 0, 0 100%, 0 0",
+          "background-size": "100% 1px, 1px 100%, 100% 1px, 1px 100%"
+        },
+        "@utility graph-rule": {
+          "height": "1px",
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility graph-rule-y": {
+          "width": "1px",
+          "background-image": "repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility text-graph-accent": {
+          "color": "var(--graph-accent)"
+        },
+        "@utility text-graph-accent-2": {
+          "color": "var(--graph-accent-2)"
+        },
+        "@utility text-graph-accent-3": {
+          "color": "var(--graph-accent-3)"
+        },
+        "@utility text-graph-frame": {
+          "color": "var(--graph-frame)"
+        },
+        "@utility text-graph-muted": {
+          "color": "var(--graph-muted)"
+        },
+        "@utility text-graph-faint": {
+          "color": "var(--graph-faint)"
+        },
+        "@utility decoration-graph-frame": {
+          "text-decoration-color": "var(--graph-frame)"
+        }
+      },
+      "meta": {
+        "title": "Route d'API",
+        "description": "Une route d'API : méthode et chemin, tableau des paramètres, requête et réponse.",
+        "category": "composants",
+        "source": "mdxcn",
+        "family": "contenu",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Keshav Bagaade"
+      }
+    },
+    {
+      "name": "mdx-keys",
+      "type": "registry:ui",
+      "title": "Raccourcis clavier ASCII",
+      "description": "Raccourcis clavier en touches dessinées : « ⌘K: chercher ».",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-frame.tsx"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-markdown.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-markdown.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-motion.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/keys/keys.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/mdxcn/keys/keys.tsx"
+        }
+      ],
+      "css": {
+        ":root": {
+          "--graph-accent": "color-mix(in oklab, var(--primary) 72%, var(--foreground))",
+          "--graph-accent-2": "var(--brand-2, oklch(0.58 0.14 70))",
+          "--graph-accent-3": "var(--brand-3, oklch(0.5 0.12 165))",
+          "--graph-frame": "color-mix(in oklab, var(--foreground) 34%, transparent)",
+          "--graph-muted": "var(--muted-foreground)",
+          "--graph-faint": "color-mix(in oklab, var(--foreground) 16%, transparent)",
+          "--contrast-14": "color-mix(in oklab, var(--foreground) 14%, var(--background))",
+          "--contrast-23": "color-mix(in oklab, var(--foreground) 23%, var(--background))",
+          "--contrast-45": "color-mix(in oklab, var(--foreground) 55%, var(--background))",
+          "--contrast-70": "color-mix(in oklab, var(--foreground) 80%, var(--background))"
+        },
+        "@utility graph-frame": {
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)",
+          "background-repeat": "repeat-x, repeat-y, repeat-x, repeat-y",
+          "background-position": "0 0, 100% 0, 0 100%, 0 0",
+          "background-size": "100% 1px, 1px 100%, 100% 1px, 1px 100%"
+        },
+        "@utility graph-rule": {
+          "height": "1px",
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility graph-rule-y": {
+          "width": "1px",
+          "background-image": "repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility text-graph-accent": {
+          "color": "var(--graph-accent)"
+        },
+        "@utility text-graph-accent-2": {
+          "color": "var(--graph-accent-2)"
+        },
+        "@utility text-graph-accent-3": {
+          "color": "var(--graph-accent-3)"
+        },
+        "@utility text-graph-frame": {
+          "color": "var(--graph-frame)"
+        },
+        "@utility text-graph-muted": {
+          "color": "var(--graph-muted)"
+        },
+        "@utility text-graph-faint": {
+          "color": "var(--graph-faint)"
+        },
+        "@utility decoration-graph-frame": {
+          "text-decoration-color": "var(--graph-frame)"
+        }
+      },
+      "meta": {
+        "title": "Raccourcis clavier ASCII",
+        "description": "Raccourcis clavier en touches dessinées : « ⌘K: chercher ».",
+        "category": "composants",
+        "source": "mdxcn",
+        "family": "contenu",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Keshav Bagaade"
+      }
+    },
+    {
+      "name": "mdx-faq",
+      "type": "registry:ui",
+      "title": "Questions fréquentes ASCII",
+      "description": "Questions et réponses écrites en Markdown, dans un cadre en pointillés.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-frame.tsx"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-markdown.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-markdown.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-motion.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/faq/faq.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/mdxcn/faq/faq.tsx"
+        }
+      ],
+      "css": {
+        ":root": {
+          "--graph-accent": "color-mix(in oklab, var(--primary) 72%, var(--foreground))",
+          "--graph-accent-2": "var(--brand-2, oklch(0.58 0.14 70))",
+          "--graph-accent-3": "var(--brand-3, oklch(0.5 0.12 165))",
+          "--graph-frame": "color-mix(in oklab, var(--foreground) 34%, transparent)",
+          "--graph-muted": "var(--muted-foreground)",
+          "--graph-faint": "color-mix(in oklab, var(--foreground) 16%, transparent)",
+          "--contrast-14": "color-mix(in oklab, var(--foreground) 14%, var(--background))",
+          "--contrast-23": "color-mix(in oklab, var(--foreground) 23%, var(--background))",
+          "--contrast-45": "color-mix(in oklab, var(--foreground) 55%, var(--background))",
+          "--contrast-70": "color-mix(in oklab, var(--foreground) 80%, var(--background))"
+        },
+        "@utility graph-frame": {
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)",
+          "background-repeat": "repeat-x, repeat-y, repeat-x, repeat-y",
+          "background-position": "0 0, 100% 0, 0 100%, 0 0",
+          "background-size": "100% 1px, 1px 100%, 100% 1px, 1px 100%"
+        },
+        "@utility graph-rule": {
+          "height": "1px",
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility graph-rule-y": {
+          "width": "1px",
+          "background-image": "repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility text-graph-accent": {
+          "color": "var(--graph-accent)"
+        },
+        "@utility text-graph-accent-2": {
+          "color": "var(--graph-accent-2)"
+        },
+        "@utility text-graph-accent-3": {
+          "color": "var(--graph-accent-3)"
+        },
+        "@utility text-graph-frame": {
+          "color": "var(--graph-frame)"
+        },
+        "@utility text-graph-muted": {
+          "color": "var(--graph-muted)"
+        },
+        "@utility text-graph-faint": {
+          "color": "var(--graph-faint)"
+        },
+        "@utility decoration-graph-frame": {
+          "text-decoration-color": "var(--graph-frame)"
+        }
+      },
+      "meta": {
+        "title": "Questions fréquentes ASCII",
+        "description": "Questions et réponses écrites en Markdown, dans un cadre en pointillés.",
+        "category": "composants",
+        "source": "mdxcn",
+        "family": "contenu",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Keshav Bagaade"
+      }
+    },
+    {
+      "name": "mdx-graph-table",
+      "type": "registry:ui",
+      "title": "Tableau encadré",
+      "description": "Tableau de données dans un cadre en pointillés, avec ligne de totaux.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-frame.tsx"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-markdown.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-markdown.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-motion.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-table/graph-table.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/mdxcn/graph-table/graph-table.tsx"
+        }
+      ],
+      "css": {
+        ":root": {
+          "--graph-accent": "color-mix(in oklab, var(--primary) 72%, var(--foreground))",
+          "--graph-accent-2": "var(--brand-2, oklch(0.58 0.14 70))",
+          "--graph-accent-3": "var(--brand-3, oklch(0.5 0.12 165))",
+          "--graph-frame": "color-mix(in oklab, var(--foreground) 34%, transparent)",
+          "--graph-muted": "var(--muted-foreground)",
+          "--graph-faint": "color-mix(in oklab, var(--foreground) 16%, transparent)",
+          "--contrast-14": "color-mix(in oklab, var(--foreground) 14%, var(--background))",
+          "--contrast-23": "color-mix(in oklab, var(--foreground) 23%, var(--background))",
+          "--contrast-45": "color-mix(in oklab, var(--foreground) 55%, var(--background))",
+          "--contrast-70": "color-mix(in oklab, var(--foreground) 80%, var(--background))"
+        },
+        "@utility graph-frame": {
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)",
+          "background-repeat": "repeat-x, repeat-y, repeat-x, repeat-y",
+          "background-position": "0 0, 100% 0, 0 100%, 0 0",
+          "background-size": "100% 1px, 1px 100%, 100% 1px, 1px 100%"
+        },
+        "@utility graph-rule": {
+          "height": "1px",
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility graph-rule-y": {
+          "width": "1px",
+          "background-image": "repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility text-graph-accent": {
+          "color": "var(--graph-accent)"
+        },
+        "@utility text-graph-accent-2": {
+          "color": "var(--graph-accent-2)"
+        },
+        "@utility text-graph-accent-3": {
+          "color": "var(--graph-accent-3)"
+        },
+        "@utility text-graph-frame": {
+          "color": "var(--graph-frame)"
+        },
+        "@utility text-graph-muted": {
+          "color": "var(--graph-muted)"
+        },
+        "@utility text-graph-faint": {
+          "color": "var(--graph-faint)"
+        },
+        "@utility decoration-graph-frame": {
+          "text-decoration-color": "var(--graph-frame)"
+        }
+      },
+      "meta": {
+        "title": "Tableau encadré",
+        "description": "Tableau de données dans un cadre en pointillés, avec ligne de totaux.",
+        "category": "composants",
+        "source": "mdxcn",
+        "family": "donnees",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Keshav Bagaade"
+      }
+    },
+    {
+      "name": "mdx-graph-sheet",
+      "type": "registry:ui",
+      "title": "Tableau groupé",
+      "description": "Tableau découpé en sections titrées.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-frame.tsx"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-markdown.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-markdown.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-motion.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-sheet/graph-sheet.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/mdxcn/graph-sheet/graph-sheet.tsx"
+        }
+      ],
+      "css": {
+        ":root": {
+          "--graph-accent": "color-mix(in oklab, var(--primary) 72%, var(--foreground))",
+          "--graph-accent-2": "var(--brand-2, oklch(0.58 0.14 70))",
+          "--graph-accent-3": "var(--brand-3, oklch(0.5 0.12 165))",
+          "--graph-frame": "color-mix(in oklab, var(--foreground) 34%, transparent)",
+          "--graph-muted": "var(--muted-foreground)",
+          "--graph-faint": "color-mix(in oklab, var(--foreground) 16%, transparent)",
+          "--contrast-14": "color-mix(in oklab, var(--foreground) 14%, var(--background))",
+          "--contrast-23": "color-mix(in oklab, var(--foreground) 23%, var(--background))",
+          "--contrast-45": "color-mix(in oklab, var(--foreground) 55%, var(--background))",
+          "--contrast-70": "color-mix(in oklab, var(--foreground) 80%, var(--background))"
+        },
+        "@utility graph-frame": {
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)",
+          "background-repeat": "repeat-x, repeat-y, repeat-x, repeat-y",
+          "background-position": "0 0, 100% 0, 0 100%, 0 0",
+          "background-size": "100% 1px, 1px 100%, 100% 1px, 1px 100%"
+        },
+        "@utility graph-rule": {
+          "height": "1px",
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility graph-rule-y": {
+          "width": "1px",
+          "background-image": "repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility text-graph-accent": {
+          "color": "var(--graph-accent)"
+        },
+        "@utility text-graph-accent-2": {
+          "color": "var(--graph-accent-2)"
+        },
+        "@utility text-graph-accent-3": {
+          "color": "var(--graph-accent-3)"
+        },
+        "@utility text-graph-frame": {
+          "color": "var(--graph-frame)"
+        },
+        "@utility text-graph-muted": {
+          "color": "var(--graph-muted)"
+        },
+        "@utility text-graph-faint": {
+          "color": "var(--graph-faint)"
+        },
+        "@utility decoration-graph-frame": {
+          "text-decoration-color": "var(--graph-frame)"
+        }
+      },
+      "meta": {
+        "title": "Tableau groupé",
+        "description": "Tableau découpé en sections titrées.",
+        "category": "composants",
+        "source": "mdxcn",
+        "family": "donnees",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Keshav Bagaade"
+      }
+    },
+    {
+      "name": "mdx-graph-flow",
+      "type": "registry:ui",
+      "title": "Schéma de processus",
+      "description": "Étapes d'un processus reliées par des flèches en pointillés.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-frame.tsx"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-markdown.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-markdown.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-motion.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-arrow.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-arrow.tsx"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-flow/graph-flow.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/mdxcn/graph-flow/graph-flow.tsx"
+        }
+      ],
+      "css": {
+        ":root": {
+          "--graph-accent": "color-mix(in oklab, var(--primary) 72%, var(--foreground))",
+          "--graph-accent-2": "var(--brand-2, oklch(0.58 0.14 70))",
+          "--graph-accent-3": "var(--brand-3, oklch(0.5 0.12 165))",
+          "--graph-frame": "color-mix(in oklab, var(--foreground) 34%, transparent)",
+          "--graph-muted": "var(--muted-foreground)",
+          "--graph-faint": "color-mix(in oklab, var(--foreground) 16%, transparent)",
+          "--contrast-14": "color-mix(in oklab, var(--foreground) 14%, var(--background))",
+          "--contrast-23": "color-mix(in oklab, var(--foreground) 23%, var(--background))",
+          "--contrast-45": "color-mix(in oklab, var(--foreground) 55%, var(--background))",
+          "--contrast-70": "color-mix(in oklab, var(--foreground) 80%, var(--background))"
+        },
+        "@utility graph-frame": {
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)",
+          "background-repeat": "repeat-x, repeat-y, repeat-x, repeat-y",
+          "background-position": "0 0, 100% 0, 0 100%, 0 0",
+          "background-size": "100% 1px, 1px 100%, 100% 1px, 1px 100%"
+        },
+        "@utility graph-rule": {
+          "height": "1px",
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility graph-rule-y": {
+          "width": "1px",
+          "background-image": "repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility text-graph-accent": {
+          "color": "var(--graph-accent)"
+        },
+        "@utility text-graph-accent-2": {
+          "color": "var(--graph-accent-2)"
+        },
+        "@utility text-graph-accent-3": {
+          "color": "var(--graph-accent-3)"
+        },
+        "@utility text-graph-frame": {
+          "color": "var(--graph-frame)"
+        },
+        "@utility text-graph-muted": {
+          "color": "var(--graph-muted)"
+        },
+        "@utility text-graph-faint": {
+          "color": "var(--graph-faint)"
+        },
+        "@utility decoration-graph-frame": {
+          "text-decoration-color": "var(--graph-frame)"
+        }
+      },
+      "meta": {
+        "title": "Schéma de processus",
+        "description": "Étapes d'un processus reliées par des flèches en pointillés.",
+        "category": "composants",
+        "source": "mdxcn",
+        "family": "schemas",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Keshav Bagaade"
+      }
+    },
+    {
+      "name": "mdx-graph-bars",
+      "type": "registry:ui",
+      "title": "Barres avant / après",
+      "description": "Comparaison de séries avant et après, en barres de caractères.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-frame.tsx"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-markdown.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-markdown.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-motion.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-arrow.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-arrow.tsx"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-bars/graph-bars.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/mdxcn/graph-bars/graph-bars.tsx"
+        }
+      ],
+      "css": {
+        ":root": {
+          "--graph-accent": "color-mix(in oklab, var(--primary) 72%, var(--foreground))",
+          "--graph-accent-2": "var(--brand-2, oklch(0.58 0.14 70))",
+          "--graph-accent-3": "var(--brand-3, oklch(0.5 0.12 165))",
+          "--graph-frame": "color-mix(in oklab, var(--foreground) 34%, transparent)",
+          "--graph-muted": "var(--muted-foreground)",
+          "--graph-faint": "color-mix(in oklab, var(--foreground) 16%, transparent)",
+          "--contrast-14": "color-mix(in oklab, var(--foreground) 14%, var(--background))",
+          "--contrast-23": "color-mix(in oklab, var(--foreground) 23%, var(--background))",
+          "--contrast-45": "color-mix(in oklab, var(--foreground) 55%, var(--background))",
+          "--contrast-70": "color-mix(in oklab, var(--foreground) 80%, var(--background))"
+        },
+        "@utility graph-frame": {
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)",
+          "background-repeat": "repeat-x, repeat-y, repeat-x, repeat-y",
+          "background-position": "0 0, 100% 0, 0 100%, 0 0",
+          "background-size": "100% 1px, 1px 100%, 100% 1px, 1px 100%"
+        },
+        "@utility graph-rule": {
+          "height": "1px",
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility graph-rule-y": {
+          "width": "1px",
+          "background-image": "repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility text-graph-accent": {
+          "color": "var(--graph-accent)"
+        },
+        "@utility text-graph-accent-2": {
+          "color": "var(--graph-accent-2)"
+        },
+        "@utility text-graph-accent-3": {
+          "color": "var(--graph-accent-3)"
+        },
+        "@utility text-graph-frame": {
+          "color": "var(--graph-frame)"
+        },
+        "@utility text-graph-muted": {
+          "color": "var(--graph-muted)"
+        },
+        "@utility text-graph-faint": {
+          "color": "var(--graph-faint)"
+        },
+        "@utility decoration-graph-frame": {
+          "text-decoration-color": "var(--graph-frame)"
+        }
+      },
+      "meta": {
+        "title": "Barres avant / après",
+        "description": "Comparaison de séries avant et après, en barres de caractères.",
+        "category": "composants",
+        "source": "mdxcn",
+        "family": "graphiques",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Keshav Bagaade"
+      }
+    },
+    {
+      "name": "mdx-graph-rank",
+      "type": "registry:ui",
+      "title": "Classement en barres",
+      "description": "Libellés classés avec une barre de caractères et un nombre à droite.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-frame.tsx"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-markdown.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-markdown.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-motion.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-rank/graph-rank.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/mdxcn/graph-rank/graph-rank.tsx"
+        }
+      ],
+      "css": {
+        ":root": {
+          "--graph-accent": "color-mix(in oklab, var(--primary) 72%, var(--foreground))",
+          "--graph-accent-2": "var(--brand-2, oklch(0.58 0.14 70))",
+          "--graph-accent-3": "var(--brand-3, oklch(0.5 0.12 165))",
+          "--graph-frame": "color-mix(in oklab, var(--foreground) 34%, transparent)",
+          "--graph-muted": "var(--muted-foreground)",
+          "--graph-faint": "color-mix(in oklab, var(--foreground) 16%, transparent)",
+          "--contrast-14": "color-mix(in oklab, var(--foreground) 14%, var(--background))",
+          "--contrast-23": "color-mix(in oklab, var(--foreground) 23%, var(--background))",
+          "--contrast-45": "color-mix(in oklab, var(--foreground) 55%, var(--background))",
+          "--contrast-70": "color-mix(in oklab, var(--foreground) 80%, var(--background))"
+        },
+        "@utility graph-frame": {
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)",
+          "background-repeat": "repeat-x, repeat-y, repeat-x, repeat-y",
+          "background-position": "0 0, 100% 0, 0 100%, 0 0",
+          "background-size": "100% 1px, 1px 100%, 100% 1px, 1px 100%"
+        },
+        "@utility graph-rule": {
+          "height": "1px",
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility graph-rule-y": {
+          "width": "1px",
+          "background-image": "repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility text-graph-accent": {
+          "color": "var(--graph-accent)"
+        },
+        "@utility text-graph-accent-2": {
+          "color": "var(--graph-accent-2)"
+        },
+        "@utility text-graph-accent-3": {
+          "color": "var(--graph-accent-3)"
+        },
+        "@utility text-graph-frame": {
+          "color": "var(--graph-frame)"
+        },
+        "@utility text-graph-muted": {
+          "color": "var(--graph-muted)"
+        },
+        "@utility text-graph-faint": {
+          "color": "var(--graph-faint)"
+        },
+        "@utility decoration-graph-frame": {
+          "text-decoration-color": "var(--graph-frame)"
+        }
+      },
+      "meta": {
+        "title": "Classement en barres",
+        "description": "Libellés classés avec une barre de caractères et un nombre à droite.",
+        "category": "composants",
+        "source": "mdxcn",
+        "family": "graphiques",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Keshav Bagaade"
+      }
+    },
+    {
+      "name": "mdx-graph-cells",
+      "type": "registry:ui",
+      "title": "Grilles de cellules",
+      "description": "Grilles de cellules pleines et vides pour comparer des densités.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-frame.tsx"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-markdown.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-markdown.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-motion.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-cells/graph-cells.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/mdxcn/graph-cells/graph-cells.tsx"
+        }
+      ],
+      "css": {
+        ":root": {
+          "--graph-accent": "color-mix(in oklab, var(--primary) 72%, var(--foreground))",
+          "--graph-accent-2": "var(--brand-2, oklch(0.58 0.14 70))",
+          "--graph-accent-3": "var(--brand-3, oklch(0.5 0.12 165))",
+          "--graph-frame": "color-mix(in oklab, var(--foreground) 34%, transparent)",
+          "--graph-muted": "var(--muted-foreground)",
+          "--graph-faint": "color-mix(in oklab, var(--foreground) 16%, transparent)",
+          "--contrast-14": "color-mix(in oklab, var(--foreground) 14%, var(--background))",
+          "--contrast-23": "color-mix(in oklab, var(--foreground) 23%, var(--background))",
+          "--contrast-45": "color-mix(in oklab, var(--foreground) 55%, var(--background))",
+          "--contrast-70": "color-mix(in oklab, var(--foreground) 80%, var(--background))"
+        },
+        "@utility graph-frame": {
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)",
+          "background-repeat": "repeat-x, repeat-y, repeat-x, repeat-y",
+          "background-position": "0 0, 100% 0, 0 100%, 0 0",
+          "background-size": "100% 1px, 1px 100%, 100% 1px, 1px 100%"
+        },
+        "@utility graph-rule": {
+          "height": "1px",
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility graph-rule-y": {
+          "width": "1px",
+          "background-image": "repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility text-graph-accent": {
+          "color": "var(--graph-accent)"
+        },
+        "@utility text-graph-accent-2": {
+          "color": "var(--graph-accent-2)"
+        },
+        "@utility text-graph-accent-3": {
+          "color": "var(--graph-accent-3)"
+        },
+        "@utility text-graph-frame": {
+          "color": "var(--graph-frame)"
+        },
+        "@utility text-graph-muted": {
+          "color": "var(--graph-muted)"
+        },
+        "@utility text-graph-faint": {
+          "color": "var(--graph-faint)"
+        },
+        "@utility decoration-graph-frame": {
+          "text-decoration-color": "var(--graph-frame)"
+        }
+      },
+      "meta": {
+        "title": "Grilles de cellules",
+        "description": "Grilles de cellules pleines et vides pour comparer des densités.",
+        "category": "composants",
+        "source": "mdxcn",
+        "family": "graphiques",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Keshav Bagaade"
+      }
+    },
+    {
+      "name": "mdx-graph-meter",
+      "type": "registry:ui",
+      "title": "Jauge en caractères",
+      "description": "Pourcentage dessiné en caractères, pas une barre de progression.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-frame.tsx"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-markdown.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-markdown.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-motion.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-meter/graph-meter.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/mdxcn/graph-meter/graph-meter.tsx"
+        }
+      ],
+      "css": {
+        ":root": {
+          "--graph-accent": "color-mix(in oklab, var(--primary) 72%, var(--foreground))",
+          "--graph-accent-2": "var(--brand-2, oklch(0.58 0.14 70))",
+          "--graph-accent-3": "var(--brand-3, oklch(0.5 0.12 165))",
+          "--graph-frame": "color-mix(in oklab, var(--foreground) 34%, transparent)",
+          "--graph-muted": "var(--muted-foreground)",
+          "--graph-faint": "color-mix(in oklab, var(--foreground) 16%, transparent)",
+          "--contrast-14": "color-mix(in oklab, var(--foreground) 14%, var(--background))",
+          "--contrast-23": "color-mix(in oklab, var(--foreground) 23%, var(--background))",
+          "--contrast-45": "color-mix(in oklab, var(--foreground) 55%, var(--background))",
+          "--contrast-70": "color-mix(in oklab, var(--foreground) 80%, var(--background))"
+        },
+        "@utility graph-frame": {
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)",
+          "background-repeat": "repeat-x, repeat-y, repeat-x, repeat-y",
+          "background-position": "0 0, 100% 0, 0 100%, 0 0",
+          "background-size": "100% 1px, 1px 100%, 100% 1px, 1px 100%"
+        },
+        "@utility graph-rule": {
+          "height": "1px",
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility graph-rule-y": {
+          "width": "1px",
+          "background-image": "repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility text-graph-accent": {
+          "color": "var(--graph-accent)"
+        },
+        "@utility text-graph-accent-2": {
+          "color": "var(--graph-accent-2)"
+        },
+        "@utility text-graph-accent-3": {
+          "color": "var(--graph-accent-3)"
+        },
+        "@utility text-graph-frame": {
+          "color": "var(--graph-frame)"
+        },
+        "@utility text-graph-muted": {
+          "color": "var(--graph-muted)"
+        },
+        "@utility text-graph-faint": {
+          "color": "var(--graph-faint)"
+        },
+        "@utility decoration-graph-frame": {
+          "text-decoration-color": "var(--graph-frame)"
+        }
+      },
+      "meta": {
+        "title": "Jauge en caractères",
+        "description": "Pourcentage dessiné en caractères, pas une barre de progression.",
+        "category": "composants",
+        "source": "mdxcn",
+        "family": "graphiques",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Keshav Bagaade"
+      }
+    },
+    {
+      "name": "mdx-graph-spark",
+      "type": "registry:ui",
+      "title": "Mini-courbe en blocs",
+      "description": "Mini-courbe faite de glyphes de blocs.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-frame.tsx"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-markdown.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-markdown.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-motion.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-spark/graph-spark.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/mdxcn/graph-spark/graph-spark.tsx"
+        }
+      ],
+      "css": {
+        ":root": {
+          "--graph-accent": "color-mix(in oklab, var(--primary) 72%, var(--foreground))",
+          "--graph-accent-2": "var(--brand-2, oklch(0.58 0.14 70))",
+          "--graph-accent-3": "var(--brand-3, oklch(0.5 0.12 165))",
+          "--graph-frame": "color-mix(in oklab, var(--foreground) 34%, transparent)",
+          "--graph-muted": "var(--muted-foreground)",
+          "--graph-faint": "color-mix(in oklab, var(--foreground) 16%, transparent)",
+          "--contrast-14": "color-mix(in oklab, var(--foreground) 14%, var(--background))",
+          "--contrast-23": "color-mix(in oklab, var(--foreground) 23%, var(--background))",
+          "--contrast-45": "color-mix(in oklab, var(--foreground) 55%, var(--background))",
+          "--contrast-70": "color-mix(in oklab, var(--foreground) 80%, var(--background))"
+        },
+        "@utility graph-frame": {
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)",
+          "background-repeat": "repeat-x, repeat-y, repeat-x, repeat-y",
+          "background-position": "0 0, 100% 0, 0 100%, 0 0",
+          "background-size": "100% 1px, 1px 100%, 100% 1px, 1px 100%"
+        },
+        "@utility graph-rule": {
+          "height": "1px",
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility graph-rule-y": {
+          "width": "1px",
+          "background-image": "repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility text-graph-accent": {
+          "color": "var(--graph-accent)"
+        },
+        "@utility text-graph-accent-2": {
+          "color": "var(--graph-accent-2)"
+        },
+        "@utility text-graph-accent-3": {
+          "color": "var(--graph-accent-3)"
+        },
+        "@utility text-graph-frame": {
+          "color": "var(--graph-frame)"
+        },
+        "@utility text-graph-muted": {
+          "color": "var(--graph-muted)"
+        },
+        "@utility text-graph-faint": {
+          "color": "var(--graph-faint)"
+        },
+        "@utility decoration-graph-frame": {
+          "text-decoration-color": "var(--graph-frame)"
+        }
+      },
+      "meta": {
+        "title": "Mini-courbe en blocs",
+        "description": "Mini-courbe faite de glyphes de blocs.",
+        "category": "composants",
+        "source": "mdxcn",
+        "family": "graphiques",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Keshav Bagaade"
+      }
+    },
+    {
+      "name": "mdx-graph-tree",
+      "type": "registry:ui",
+      "title": "Arborescence ASCII",
+      "description": "Arborescence de fichiers ou d'organisation, avec ses branches en glyphes.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-frame.tsx"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-markdown.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-markdown.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-motion.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-tree/graph-tree.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/mdxcn/graph-tree/graph-tree.tsx"
+        }
+      ],
+      "css": {
+        ":root": {
+          "--graph-accent": "color-mix(in oklab, var(--primary) 72%, var(--foreground))",
+          "--graph-accent-2": "var(--brand-2, oklch(0.58 0.14 70))",
+          "--graph-accent-3": "var(--brand-3, oklch(0.5 0.12 165))",
+          "--graph-frame": "color-mix(in oklab, var(--foreground) 34%, transparent)",
+          "--graph-muted": "var(--muted-foreground)",
+          "--graph-faint": "color-mix(in oklab, var(--foreground) 16%, transparent)",
+          "--contrast-14": "color-mix(in oklab, var(--foreground) 14%, var(--background))",
+          "--contrast-23": "color-mix(in oklab, var(--foreground) 23%, var(--background))",
+          "--contrast-45": "color-mix(in oklab, var(--foreground) 55%, var(--background))",
+          "--contrast-70": "color-mix(in oklab, var(--foreground) 80%, var(--background))"
+        },
+        "@utility graph-frame": {
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)",
+          "background-repeat": "repeat-x, repeat-y, repeat-x, repeat-y",
+          "background-position": "0 0, 100% 0, 0 100%, 0 0",
+          "background-size": "100% 1px, 1px 100%, 100% 1px, 1px 100%"
+        },
+        "@utility graph-rule": {
+          "height": "1px",
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility graph-rule-y": {
+          "width": "1px",
+          "background-image": "repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility text-graph-accent": {
+          "color": "var(--graph-accent)"
+        },
+        "@utility text-graph-accent-2": {
+          "color": "var(--graph-accent-2)"
+        },
+        "@utility text-graph-accent-3": {
+          "color": "var(--graph-accent-3)"
+        },
+        "@utility text-graph-frame": {
+          "color": "var(--graph-frame)"
+        },
+        "@utility text-graph-muted": {
+          "color": "var(--graph-muted)"
+        },
+        "@utility text-graph-faint": {
+          "color": "var(--graph-faint)"
+        },
+        "@utility decoration-graph-frame": {
+          "text-decoration-color": "var(--graph-frame)"
+        }
+      },
+      "meta": {
+        "title": "Arborescence ASCII",
+        "description": "Arborescence de fichiers ou d'organisation, avec ses branches en glyphes.",
+        "category": "composants",
+        "source": "mdxcn",
+        "family": "schemas",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Keshav Bagaade"
+      }
+    },
+    {
+      "name": "mdx-graph-timeline",
+      "type": "registry:ui",
+      "title": "Frise verticale",
+      "description": "Frise des étapes ; la ligne en cours prend l'accent.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-frame.tsx"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-markdown.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-markdown.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-motion.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-timeline/graph-timeline.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/mdxcn/graph-timeline/graph-timeline.tsx"
+        }
+      ],
+      "css": {
+        ":root": {
+          "--graph-accent": "color-mix(in oklab, var(--primary) 72%, var(--foreground))",
+          "--graph-accent-2": "var(--brand-2, oklch(0.58 0.14 70))",
+          "--graph-accent-3": "var(--brand-3, oklch(0.5 0.12 165))",
+          "--graph-frame": "color-mix(in oklab, var(--foreground) 34%, transparent)",
+          "--graph-muted": "var(--muted-foreground)",
+          "--graph-faint": "color-mix(in oklab, var(--foreground) 16%, transparent)",
+          "--contrast-14": "color-mix(in oklab, var(--foreground) 14%, var(--background))",
+          "--contrast-23": "color-mix(in oklab, var(--foreground) 23%, var(--background))",
+          "--contrast-45": "color-mix(in oklab, var(--foreground) 55%, var(--background))",
+          "--contrast-70": "color-mix(in oklab, var(--foreground) 80%, var(--background))"
+        },
+        "@utility graph-frame": {
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)",
+          "background-repeat": "repeat-x, repeat-y, repeat-x, repeat-y",
+          "background-position": "0 0, 100% 0, 0 100%, 0 0",
+          "background-size": "100% 1px, 1px 100%, 100% 1px, 1px 100%"
+        },
+        "@utility graph-rule": {
+          "height": "1px",
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility graph-rule-y": {
+          "width": "1px",
+          "background-image": "repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility text-graph-accent": {
+          "color": "var(--graph-accent)"
+        },
+        "@utility text-graph-accent-2": {
+          "color": "var(--graph-accent-2)"
+        },
+        "@utility text-graph-accent-3": {
+          "color": "var(--graph-accent-3)"
+        },
+        "@utility text-graph-frame": {
+          "color": "var(--graph-frame)"
+        },
+        "@utility text-graph-muted": {
+          "color": "var(--graph-muted)"
+        },
+        "@utility text-graph-faint": {
+          "color": "var(--graph-faint)"
+        },
+        "@utility decoration-graph-frame": {
+          "text-decoration-color": "var(--graph-frame)"
+        }
+      },
+      "meta": {
+        "title": "Frise verticale",
+        "description": "Frise des étapes ; la ligne en cours prend l'accent.",
+        "category": "composants",
+        "source": "mdxcn",
+        "family": "schemas",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Keshav Bagaade"
+      }
+    },
+    {
+      "name": "mdx-graph-check",
+      "type": "registry:ui",
+      "title": "Liste de contrôle",
+      "description": "Liste de tâches cochées [x] ou ouvertes [ ].",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-frame.tsx"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-markdown.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-markdown.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-motion.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-check/graph-check.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/mdxcn/graph-check/graph-check.tsx"
+        }
+      ],
+      "css": {
+        ":root": {
+          "--graph-accent": "color-mix(in oklab, var(--primary) 72%, var(--foreground))",
+          "--graph-accent-2": "var(--brand-2, oklch(0.58 0.14 70))",
+          "--graph-accent-3": "var(--brand-3, oklch(0.5 0.12 165))",
+          "--graph-frame": "color-mix(in oklab, var(--foreground) 34%, transparent)",
+          "--graph-muted": "var(--muted-foreground)",
+          "--graph-faint": "color-mix(in oklab, var(--foreground) 16%, transparent)",
+          "--contrast-14": "color-mix(in oklab, var(--foreground) 14%, var(--background))",
+          "--contrast-23": "color-mix(in oklab, var(--foreground) 23%, var(--background))",
+          "--contrast-45": "color-mix(in oklab, var(--foreground) 55%, var(--background))",
+          "--contrast-70": "color-mix(in oklab, var(--foreground) 80%, var(--background))"
+        },
+        "@utility graph-frame": {
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)",
+          "background-repeat": "repeat-x, repeat-y, repeat-x, repeat-y",
+          "background-position": "0 0, 100% 0, 0 100%, 0 0",
+          "background-size": "100% 1px, 1px 100%, 100% 1px, 1px 100%"
+        },
+        "@utility graph-rule": {
+          "height": "1px",
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility graph-rule-y": {
+          "width": "1px",
+          "background-image": "repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility text-graph-accent": {
+          "color": "var(--graph-accent)"
+        },
+        "@utility text-graph-accent-2": {
+          "color": "var(--graph-accent-2)"
+        },
+        "@utility text-graph-accent-3": {
+          "color": "var(--graph-accent-3)"
+        },
+        "@utility text-graph-frame": {
+          "color": "var(--graph-frame)"
+        },
+        "@utility text-graph-muted": {
+          "color": "var(--graph-muted)"
+        },
+        "@utility text-graph-faint": {
+          "color": "var(--graph-faint)"
+        },
+        "@utility decoration-graph-frame": {
+          "text-decoration-color": "var(--graph-frame)"
+        }
+      },
+      "meta": {
+        "title": "Liste de contrôle",
+        "description": "Liste de tâches cochées [x] ou ouvertes [ ].",
+        "category": "composants",
+        "source": "mdxcn",
+        "family": "schemas",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Keshav Bagaade"
+      }
+    },
+    {
+      "name": "mdx-graph-stack",
+      "type": "registry:ui",
+      "title": "Parts empilées",
+      "description": "Parts d'un tout : des glyphes distinguent les séries.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-frame.tsx"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-markdown.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-markdown.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-motion.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-stack/graph-stack.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/mdxcn/graph-stack/graph-stack.tsx"
+        }
+      ],
+      "css": {
+        ":root": {
+          "--graph-accent": "color-mix(in oklab, var(--primary) 72%, var(--foreground))",
+          "--graph-accent-2": "var(--brand-2, oklch(0.58 0.14 70))",
+          "--graph-accent-3": "var(--brand-3, oklch(0.5 0.12 165))",
+          "--graph-frame": "color-mix(in oklab, var(--foreground) 34%, transparent)",
+          "--graph-muted": "var(--muted-foreground)",
+          "--graph-faint": "color-mix(in oklab, var(--foreground) 16%, transparent)",
+          "--contrast-14": "color-mix(in oklab, var(--foreground) 14%, var(--background))",
+          "--contrast-23": "color-mix(in oklab, var(--foreground) 23%, var(--background))",
+          "--contrast-45": "color-mix(in oklab, var(--foreground) 55%, var(--background))",
+          "--contrast-70": "color-mix(in oklab, var(--foreground) 80%, var(--background))"
+        },
+        "@utility graph-frame": {
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)",
+          "background-repeat": "repeat-x, repeat-y, repeat-x, repeat-y",
+          "background-position": "0 0, 100% 0, 0 100%, 0 0",
+          "background-size": "100% 1px, 1px 100%, 100% 1px, 1px 100%"
+        },
+        "@utility graph-rule": {
+          "height": "1px",
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility graph-rule-y": {
+          "width": "1px",
+          "background-image": "repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility text-graph-accent": {
+          "color": "var(--graph-accent)"
+        },
+        "@utility text-graph-accent-2": {
+          "color": "var(--graph-accent-2)"
+        },
+        "@utility text-graph-accent-3": {
+          "color": "var(--graph-accent-3)"
+        },
+        "@utility text-graph-frame": {
+          "color": "var(--graph-frame)"
+        },
+        "@utility text-graph-muted": {
+          "color": "var(--graph-muted)"
+        },
+        "@utility text-graph-faint": {
+          "color": "var(--graph-faint)"
+        },
+        "@utility decoration-graph-frame": {
+          "text-decoration-color": "var(--graph-frame)"
+        }
+      },
+      "meta": {
+        "title": "Parts empilées",
+        "description": "Parts d'un tout : des glyphes distinguent les séries.",
+        "category": "composants",
+        "source": "mdxcn",
+        "family": "graphiques",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Keshav Bagaade"
+      }
+    },
+    {
+      "name": "mdx-graph-funnel",
+      "type": "registry:ui",
+      "title": "Entonnoir de conversion",
+      "description": "Étapes de conversion, en pourcentage de la première ligne.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-frame.tsx"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-markdown.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-markdown.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-motion.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-funnel/graph-funnel.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/mdxcn/graph-funnel/graph-funnel.tsx"
+        }
+      ],
+      "css": {
+        ":root": {
+          "--graph-accent": "color-mix(in oklab, var(--primary) 72%, var(--foreground))",
+          "--graph-accent-2": "var(--brand-2, oklch(0.58 0.14 70))",
+          "--graph-accent-3": "var(--brand-3, oklch(0.5 0.12 165))",
+          "--graph-frame": "color-mix(in oklab, var(--foreground) 34%, transparent)",
+          "--graph-muted": "var(--muted-foreground)",
+          "--graph-faint": "color-mix(in oklab, var(--foreground) 16%, transparent)",
+          "--contrast-14": "color-mix(in oklab, var(--foreground) 14%, var(--background))",
+          "--contrast-23": "color-mix(in oklab, var(--foreground) 23%, var(--background))",
+          "--contrast-45": "color-mix(in oklab, var(--foreground) 55%, var(--background))",
+          "--contrast-70": "color-mix(in oklab, var(--foreground) 80%, var(--background))"
+        },
+        "@utility graph-frame": {
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)",
+          "background-repeat": "repeat-x, repeat-y, repeat-x, repeat-y",
+          "background-position": "0 0, 100% 0, 0 100%, 0 0",
+          "background-size": "100% 1px, 1px 100%, 100% 1px, 1px 100%"
+        },
+        "@utility graph-rule": {
+          "height": "1px",
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility graph-rule-y": {
+          "width": "1px",
+          "background-image": "repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility text-graph-accent": {
+          "color": "var(--graph-accent)"
+        },
+        "@utility text-graph-accent-2": {
+          "color": "var(--graph-accent-2)"
+        },
+        "@utility text-graph-accent-3": {
+          "color": "var(--graph-accent-3)"
+        },
+        "@utility text-graph-frame": {
+          "color": "var(--graph-frame)"
+        },
+        "@utility text-graph-muted": {
+          "color": "var(--graph-muted)"
+        },
+        "@utility text-graph-faint": {
+          "color": "var(--graph-faint)"
+        },
+        "@utility decoration-graph-frame": {
+          "text-decoration-color": "var(--graph-frame)"
+        }
+      },
+      "meta": {
+        "title": "Entonnoir de conversion",
+        "description": "Étapes de conversion, en pourcentage de la première ligne.",
+        "category": "composants",
+        "source": "mdxcn",
+        "family": "graphiques",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Keshav Bagaade"
+      }
+    },
+    {
+      "name": "mdx-graph-gantt",
+      "type": "registry:ui",
+      "title": "Planning en barres",
+      "description": "Planning en tirets et en blocs, avec l'avancement.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-frame.tsx"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-markdown.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-markdown.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-motion.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-gantt/graph-gantt.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/mdxcn/graph-gantt/graph-gantt.tsx"
+        }
+      ],
+      "css": {
+        ":root": {
+          "--graph-accent": "color-mix(in oklab, var(--primary) 72%, var(--foreground))",
+          "--graph-accent-2": "var(--brand-2, oklch(0.58 0.14 70))",
+          "--graph-accent-3": "var(--brand-3, oklch(0.5 0.12 165))",
+          "--graph-frame": "color-mix(in oklab, var(--foreground) 34%, transparent)",
+          "--graph-muted": "var(--muted-foreground)",
+          "--graph-faint": "color-mix(in oklab, var(--foreground) 16%, transparent)",
+          "--contrast-14": "color-mix(in oklab, var(--foreground) 14%, var(--background))",
+          "--contrast-23": "color-mix(in oklab, var(--foreground) 23%, var(--background))",
+          "--contrast-45": "color-mix(in oklab, var(--foreground) 55%, var(--background))",
+          "--contrast-70": "color-mix(in oklab, var(--foreground) 80%, var(--background))"
+        },
+        "@utility graph-frame": {
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)",
+          "background-repeat": "repeat-x, repeat-y, repeat-x, repeat-y",
+          "background-position": "0 0, 100% 0, 0 100%, 0 0",
+          "background-size": "100% 1px, 1px 100%, 100% 1px, 1px 100%"
+        },
+        "@utility graph-rule": {
+          "height": "1px",
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility graph-rule-y": {
+          "width": "1px",
+          "background-image": "repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility text-graph-accent": {
+          "color": "var(--graph-accent)"
+        },
+        "@utility text-graph-accent-2": {
+          "color": "var(--graph-accent-2)"
+        },
+        "@utility text-graph-accent-3": {
+          "color": "var(--graph-accent-3)"
+        },
+        "@utility text-graph-frame": {
+          "color": "var(--graph-frame)"
+        },
+        "@utility text-graph-muted": {
+          "color": "var(--graph-muted)"
+        },
+        "@utility text-graph-faint": {
+          "color": "var(--graph-faint)"
+        },
+        "@utility decoration-graph-frame": {
+          "text-decoration-color": "var(--graph-frame)"
+        }
+      },
+      "meta": {
+        "title": "Planning en barres",
+        "description": "Planning en tirets et en blocs, avec l'avancement.",
+        "category": "composants",
+        "source": "mdxcn",
+        "family": "schemas",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Keshav Bagaade"
+      }
+    },
+    {
+      "name": "mdx-graph-board",
+      "type": "registry:ui",
+      "title": "Tableau de colonnes",
+      "description": "Colonnes de travail par titre : en gras le maintenant, en italique le prochain.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-frame.tsx"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-markdown.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-markdown.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-motion.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-board/graph-board.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/mdxcn/graph-board/graph-board.tsx"
+        }
+      ],
+      "css": {
+        ":root": {
+          "--graph-accent": "color-mix(in oklab, var(--primary) 72%, var(--foreground))",
+          "--graph-accent-2": "var(--brand-2, oklch(0.58 0.14 70))",
+          "--graph-accent-3": "var(--brand-3, oklch(0.5 0.12 165))",
+          "--graph-frame": "color-mix(in oklab, var(--foreground) 34%, transparent)",
+          "--graph-muted": "var(--muted-foreground)",
+          "--graph-faint": "color-mix(in oklab, var(--foreground) 16%, transparent)",
+          "--contrast-14": "color-mix(in oklab, var(--foreground) 14%, var(--background))",
+          "--contrast-23": "color-mix(in oklab, var(--foreground) 23%, var(--background))",
+          "--contrast-45": "color-mix(in oklab, var(--foreground) 55%, var(--background))",
+          "--contrast-70": "color-mix(in oklab, var(--foreground) 80%, var(--background))"
+        },
+        "@utility graph-frame": {
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)",
+          "background-repeat": "repeat-x, repeat-y, repeat-x, repeat-y",
+          "background-position": "0 0, 100% 0, 0 100%, 0 0",
+          "background-size": "100% 1px, 1px 100%, 100% 1px, 1px 100%"
+        },
+        "@utility graph-rule": {
+          "height": "1px",
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility graph-rule-y": {
+          "width": "1px",
+          "background-image": "repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility text-graph-accent": {
+          "color": "var(--graph-accent)"
+        },
+        "@utility text-graph-accent-2": {
+          "color": "var(--graph-accent-2)"
+        },
+        "@utility text-graph-accent-3": {
+          "color": "var(--graph-accent-3)"
+        },
+        "@utility text-graph-frame": {
+          "color": "var(--graph-frame)"
+        },
+        "@utility text-graph-muted": {
+          "color": "var(--graph-muted)"
+        },
+        "@utility text-graph-faint": {
+          "color": "var(--graph-faint)"
+        },
+        "@utility decoration-graph-frame": {
+          "text-decoration-color": "var(--graph-frame)"
+        }
+      },
+      "meta": {
+        "title": "Tableau de colonnes",
+        "description": "Colonnes de travail par titre : en gras le maintenant, en italique le prochain.",
+        "category": "composants",
+        "source": "mdxcn",
+        "family": "schemas",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Keshav Bagaade"
+      }
+    },
+    {
+      "name": "mdx-graph-plot",
+      "type": "registry:ui",
+      "title": "Courbe en colonnes",
+      "description": "Courbe ou aire faite de colonnes de caractères.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-frame.tsx"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-markdown.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-markdown.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-motion.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-plot/graph-plot.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/mdxcn/graph-plot/graph-plot.tsx"
+        }
+      ],
+      "css": {
+        ":root": {
+          "--graph-accent": "color-mix(in oklab, var(--primary) 72%, var(--foreground))",
+          "--graph-accent-2": "var(--brand-2, oklch(0.58 0.14 70))",
+          "--graph-accent-3": "var(--brand-3, oklch(0.5 0.12 165))",
+          "--graph-frame": "color-mix(in oklab, var(--foreground) 34%, transparent)",
+          "--graph-muted": "var(--muted-foreground)",
+          "--graph-faint": "color-mix(in oklab, var(--foreground) 16%, transparent)",
+          "--contrast-14": "color-mix(in oklab, var(--foreground) 14%, var(--background))",
+          "--contrast-23": "color-mix(in oklab, var(--foreground) 23%, var(--background))",
+          "--contrast-45": "color-mix(in oklab, var(--foreground) 55%, var(--background))",
+          "--contrast-70": "color-mix(in oklab, var(--foreground) 80%, var(--background))"
+        },
+        "@utility graph-frame": {
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)",
+          "background-repeat": "repeat-x, repeat-y, repeat-x, repeat-y",
+          "background-position": "0 0, 100% 0, 0 100%, 0 0",
+          "background-size": "100% 1px, 1px 100%, 100% 1px, 1px 100%"
+        },
+        "@utility graph-rule": {
+          "height": "1px",
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility graph-rule-y": {
+          "width": "1px",
+          "background-image": "repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility text-graph-accent": {
+          "color": "var(--graph-accent)"
+        },
+        "@utility text-graph-accent-2": {
+          "color": "var(--graph-accent-2)"
+        },
+        "@utility text-graph-accent-3": {
+          "color": "var(--graph-accent-3)"
+        },
+        "@utility text-graph-frame": {
+          "color": "var(--graph-frame)"
+        },
+        "@utility text-graph-muted": {
+          "color": "var(--graph-muted)"
+        },
+        "@utility text-graph-faint": {
+          "color": "var(--graph-faint)"
+        },
+        "@utility decoration-graph-frame": {
+          "text-decoration-color": "var(--graph-frame)"
+        }
+      },
+      "meta": {
+        "title": "Courbe en colonnes",
+        "description": "Courbe ou aire faite de colonnes de caractères.",
+        "category": "composants",
+        "source": "mdxcn",
+        "family": "graphiques",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Keshav Bagaade"
+      }
+    },
+    {
+      "name": "mdx-graph-waffle",
+      "type": "registry:ui",
+      "title": "Gaufre de 100 cases",
+      "description": "Cent cases ; la valeur dit combien sont allumées.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-frame.tsx"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-markdown.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-markdown.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-motion.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-waffle/graph-waffle.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/mdxcn/graph-waffle/graph-waffle.tsx"
+        }
+      ],
+      "css": {
+        ":root": {
+          "--graph-accent": "color-mix(in oklab, var(--primary) 72%, var(--foreground))",
+          "--graph-accent-2": "var(--brand-2, oklch(0.58 0.14 70))",
+          "--graph-accent-3": "var(--brand-3, oklch(0.5 0.12 165))",
+          "--graph-frame": "color-mix(in oklab, var(--foreground) 34%, transparent)",
+          "--graph-muted": "var(--muted-foreground)",
+          "--graph-faint": "color-mix(in oklab, var(--foreground) 16%, transparent)",
+          "--contrast-14": "color-mix(in oklab, var(--foreground) 14%, var(--background))",
+          "--contrast-23": "color-mix(in oklab, var(--foreground) 23%, var(--background))",
+          "--contrast-45": "color-mix(in oklab, var(--foreground) 55%, var(--background))",
+          "--contrast-70": "color-mix(in oklab, var(--foreground) 80%, var(--background))"
+        },
+        "@utility graph-frame": {
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)",
+          "background-repeat": "repeat-x, repeat-y, repeat-x, repeat-y",
+          "background-position": "0 0, 100% 0, 0 100%, 0 0",
+          "background-size": "100% 1px, 1px 100%, 100% 1px, 1px 100%"
+        },
+        "@utility graph-rule": {
+          "height": "1px",
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility graph-rule-y": {
+          "width": "1px",
+          "background-image": "repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility text-graph-accent": {
+          "color": "var(--graph-accent)"
+        },
+        "@utility text-graph-accent-2": {
+          "color": "var(--graph-accent-2)"
+        },
+        "@utility text-graph-accent-3": {
+          "color": "var(--graph-accent-3)"
+        },
+        "@utility text-graph-frame": {
+          "color": "var(--graph-frame)"
+        },
+        "@utility text-graph-muted": {
+          "color": "var(--graph-muted)"
+        },
+        "@utility text-graph-faint": {
+          "color": "var(--graph-faint)"
+        },
+        "@utility decoration-graph-frame": {
+          "text-decoration-color": "var(--graph-frame)"
+        }
+      },
+      "meta": {
+        "title": "Gaufre de 100 cases",
+        "description": "Cent cases ; la valeur dit combien sont allumées.",
+        "category": "composants",
+        "source": "mdxcn",
+        "family": "graphiques",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Keshav Bagaade"
+      }
+    },
+    {
+      "name": "mdx-graph-diff",
+      "type": "registry:ui",
+      "title": "Écart de valeurs",
+      "description": "Plus, moins, inchangé : un registre des écarts.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-frame.tsx"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-markdown.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-markdown.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-motion.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-diff/graph-diff.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/mdxcn/graph-diff/graph-diff.tsx"
+        }
+      ],
+      "css": {
+        ":root": {
+          "--graph-accent": "color-mix(in oklab, var(--primary) 72%, var(--foreground))",
+          "--graph-accent-2": "var(--brand-2, oklch(0.58 0.14 70))",
+          "--graph-accent-3": "var(--brand-3, oklch(0.5 0.12 165))",
+          "--graph-frame": "color-mix(in oklab, var(--foreground) 34%, transparent)",
+          "--graph-muted": "var(--muted-foreground)",
+          "--graph-faint": "color-mix(in oklab, var(--foreground) 16%, transparent)",
+          "--contrast-14": "color-mix(in oklab, var(--foreground) 14%, var(--background))",
+          "--contrast-23": "color-mix(in oklab, var(--foreground) 23%, var(--background))",
+          "--contrast-45": "color-mix(in oklab, var(--foreground) 55%, var(--background))",
+          "--contrast-70": "color-mix(in oklab, var(--foreground) 80%, var(--background))"
+        },
+        "@utility graph-frame": {
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)",
+          "background-repeat": "repeat-x, repeat-y, repeat-x, repeat-y",
+          "background-position": "0 0, 100% 0, 0 100%, 0 0",
+          "background-size": "100% 1px, 1px 100%, 100% 1px, 1px 100%"
+        },
+        "@utility graph-rule": {
+          "height": "1px",
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility graph-rule-y": {
+          "width": "1px",
+          "background-image": "repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility text-graph-accent": {
+          "color": "var(--graph-accent)"
+        },
+        "@utility text-graph-accent-2": {
+          "color": "var(--graph-accent-2)"
+        },
+        "@utility text-graph-accent-3": {
+          "color": "var(--graph-accent-3)"
+        },
+        "@utility text-graph-frame": {
+          "color": "var(--graph-frame)"
+        },
+        "@utility text-graph-muted": {
+          "color": "var(--graph-muted)"
+        },
+        "@utility text-graph-faint": {
+          "color": "var(--graph-faint)"
+        },
+        "@utility decoration-graph-frame": {
+          "text-decoration-color": "var(--graph-frame)"
+        }
+      },
+      "meta": {
+        "title": "Écart de valeurs",
+        "description": "Plus, moins, inchangé : un registre des écarts.",
+        "category": "composants",
+        "source": "mdxcn",
+        "family": "donnees",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Keshav Bagaade"
+      }
+    },
+    {
+      "name": "mdx-graph-invoice",
+      "type": "registry:ui",
+      "title": "Facture en caractères",
+      "description": "Facture ou devis : émetteur, client, lignes, totaux.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-frame.tsx"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-markdown.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-markdown.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-motion.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-invoice/graph-invoice.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/mdxcn/graph-invoice/graph-invoice.tsx"
+        }
+      ],
+      "css": {
+        ":root": {
+          "--graph-accent": "color-mix(in oklab, var(--primary) 72%, var(--foreground))",
+          "--graph-accent-2": "var(--brand-2, oklch(0.58 0.14 70))",
+          "--graph-accent-3": "var(--brand-3, oklch(0.5 0.12 165))",
+          "--graph-frame": "color-mix(in oklab, var(--foreground) 34%, transparent)",
+          "--graph-muted": "var(--muted-foreground)",
+          "--graph-faint": "color-mix(in oklab, var(--foreground) 16%, transparent)",
+          "--contrast-14": "color-mix(in oklab, var(--foreground) 14%, var(--background))",
+          "--contrast-23": "color-mix(in oklab, var(--foreground) 23%, var(--background))",
+          "--contrast-45": "color-mix(in oklab, var(--foreground) 55%, var(--background))",
+          "--contrast-70": "color-mix(in oklab, var(--foreground) 80%, var(--background))"
+        },
+        "@utility graph-frame": {
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)",
+          "background-repeat": "repeat-x, repeat-y, repeat-x, repeat-y",
+          "background-position": "0 0, 100% 0, 0 100%, 0 0",
+          "background-size": "100% 1px, 1px 100%, 100% 1px, 1px 100%"
+        },
+        "@utility graph-rule": {
+          "height": "1px",
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility graph-rule-y": {
+          "width": "1px",
+          "background-image": "repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility text-graph-accent": {
+          "color": "var(--graph-accent)"
+        },
+        "@utility text-graph-accent-2": {
+          "color": "var(--graph-accent-2)"
+        },
+        "@utility text-graph-accent-3": {
+          "color": "var(--graph-accent-3)"
+        },
+        "@utility text-graph-frame": {
+          "color": "var(--graph-frame)"
+        },
+        "@utility text-graph-muted": {
+          "color": "var(--graph-muted)"
+        },
+        "@utility text-graph-faint": {
+          "color": "var(--graph-faint)"
+        },
+        "@utility decoration-graph-frame": {
+          "text-decoration-color": "var(--graph-frame)"
+        }
+      },
+      "meta": {
+        "title": "Facture en caractères",
+        "description": "Facture ou devis : émetteur, client, lignes, totaux.",
+        "category": "composants",
+        "source": "mdxcn",
+        "family": "donnees",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Keshav Bagaade"
+      }
+    },
+    {
+      "name": "mdx-graph-compare",
+      "type": "registry:ui",
+      "title": "Matrice de fonctionnalités",
+      "description": "Comparaison de formules ; oui et non dessinés en ✓ et –.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-frame.tsx"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-markdown.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-markdown.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-motion.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-compare/graph-compare.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/mdxcn/graph-compare/graph-compare.tsx"
+        }
+      ],
+      "css": {
+        ":root": {
+          "--graph-accent": "color-mix(in oklab, var(--primary) 72%, var(--foreground))",
+          "--graph-accent-2": "var(--brand-2, oklch(0.58 0.14 70))",
+          "--graph-accent-3": "var(--brand-3, oklch(0.5 0.12 165))",
+          "--graph-frame": "color-mix(in oklab, var(--foreground) 34%, transparent)",
+          "--graph-muted": "var(--muted-foreground)",
+          "--graph-faint": "color-mix(in oklab, var(--foreground) 16%, transparent)",
+          "--contrast-14": "color-mix(in oklab, var(--foreground) 14%, var(--background))",
+          "--contrast-23": "color-mix(in oklab, var(--foreground) 23%, var(--background))",
+          "--contrast-45": "color-mix(in oklab, var(--foreground) 55%, var(--background))",
+          "--contrast-70": "color-mix(in oklab, var(--foreground) 80%, var(--background))"
+        },
+        "@utility graph-frame": {
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)",
+          "background-repeat": "repeat-x, repeat-y, repeat-x, repeat-y",
+          "background-position": "0 0, 100% 0, 0 100%, 0 0",
+          "background-size": "100% 1px, 1px 100%, 100% 1px, 1px 100%"
+        },
+        "@utility graph-rule": {
+          "height": "1px",
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility graph-rule-y": {
+          "width": "1px",
+          "background-image": "repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility text-graph-accent": {
+          "color": "var(--graph-accent)"
+        },
+        "@utility text-graph-accent-2": {
+          "color": "var(--graph-accent-2)"
+        },
+        "@utility text-graph-accent-3": {
+          "color": "var(--graph-accent-3)"
+        },
+        "@utility text-graph-frame": {
+          "color": "var(--graph-frame)"
+        },
+        "@utility text-graph-muted": {
+          "color": "var(--graph-muted)"
+        },
+        "@utility text-graph-faint": {
+          "color": "var(--graph-faint)"
+        },
+        "@utility decoration-graph-frame": {
+          "text-decoration-color": "var(--graph-frame)"
+        }
+      },
+      "meta": {
+        "title": "Matrice de fonctionnalités",
+        "description": "Comparaison de formules ; oui et non dessinés en ✓ et –.",
+        "category": "composants",
+        "source": "mdxcn",
+        "family": "donnees",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Keshav Bagaade"
+      }
+    },
+    {
+      "name": "mdx-graph-matrix",
+      "type": "registry:ui",
+      "title": "Matrice de confusion",
+      "description": "Nombres exacts sur deux axes.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-frame.tsx"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-markdown.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-markdown.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-motion.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-matrix/graph-matrix.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/mdxcn/graph-matrix/graph-matrix.tsx"
+        }
+      ],
+      "css": {
+        ":root": {
+          "--graph-accent": "color-mix(in oklab, var(--primary) 72%, var(--foreground))",
+          "--graph-accent-2": "var(--brand-2, oklch(0.58 0.14 70))",
+          "--graph-accent-3": "var(--brand-3, oklch(0.5 0.12 165))",
+          "--graph-frame": "color-mix(in oklab, var(--foreground) 34%, transparent)",
+          "--graph-muted": "var(--muted-foreground)",
+          "--graph-faint": "color-mix(in oklab, var(--foreground) 16%, transparent)",
+          "--contrast-14": "color-mix(in oklab, var(--foreground) 14%, var(--background))",
+          "--contrast-23": "color-mix(in oklab, var(--foreground) 23%, var(--background))",
+          "--contrast-45": "color-mix(in oklab, var(--foreground) 55%, var(--background))",
+          "--contrast-70": "color-mix(in oklab, var(--foreground) 80%, var(--background))"
+        },
+        "@utility graph-frame": {
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)",
+          "background-repeat": "repeat-x, repeat-y, repeat-x, repeat-y",
+          "background-position": "0 0, 100% 0, 0 100%, 0 0",
+          "background-size": "100% 1px, 1px 100%, 100% 1px, 1px 100%"
+        },
+        "@utility graph-rule": {
+          "height": "1px",
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility graph-rule-y": {
+          "width": "1px",
+          "background-image": "repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility text-graph-accent": {
+          "color": "var(--graph-accent)"
+        },
+        "@utility text-graph-accent-2": {
+          "color": "var(--graph-accent-2)"
+        },
+        "@utility text-graph-accent-3": {
+          "color": "var(--graph-accent-3)"
+        },
+        "@utility text-graph-frame": {
+          "color": "var(--graph-frame)"
+        },
+        "@utility text-graph-muted": {
+          "color": "var(--graph-muted)"
+        },
+        "@utility text-graph-faint": {
+          "color": "var(--graph-faint)"
+        },
+        "@utility decoration-graph-frame": {
+          "text-decoration-color": "var(--graph-frame)"
+        }
+      },
+      "meta": {
+        "title": "Matrice de confusion",
+        "description": "Nombres exacts sur deux axes.",
+        "category": "composants",
+        "source": "mdxcn",
+        "family": "donnees",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Keshav Bagaade"
+      }
+    },
+    {
+      "name": "mdx-graph-stat",
+      "type": "registry:ui",
+      "title": "Rangée de chiffres clés",
+      "description": "Une rangée de grands nombres avec leurs libellés.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-frame.tsx"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-markdown.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-markdown.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-motion.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-stat/graph-stat.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/mdxcn/graph-stat/graph-stat.tsx"
+        }
+      ],
+      "css": {
+        ":root": {
+          "--graph-accent": "color-mix(in oklab, var(--primary) 72%, var(--foreground))",
+          "--graph-accent-2": "var(--brand-2, oklch(0.58 0.14 70))",
+          "--graph-accent-3": "var(--brand-3, oklch(0.5 0.12 165))",
+          "--graph-frame": "color-mix(in oklab, var(--foreground) 34%, transparent)",
+          "--graph-muted": "var(--muted-foreground)",
+          "--graph-faint": "color-mix(in oklab, var(--foreground) 16%, transparent)",
+          "--contrast-14": "color-mix(in oklab, var(--foreground) 14%, var(--background))",
+          "--contrast-23": "color-mix(in oklab, var(--foreground) 23%, var(--background))",
+          "--contrast-45": "color-mix(in oklab, var(--foreground) 55%, var(--background))",
+          "--contrast-70": "color-mix(in oklab, var(--foreground) 80%, var(--background))"
+        },
+        "@utility graph-frame": {
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)",
+          "background-repeat": "repeat-x, repeat-y, repeat-x, repeat-y",
+          "background-position": "0 0, 100% 0, 0 100%, 0 0",
+          "background-size": "100% 1px, 1px 100%, 100% 1px, 1px 100%"
+        },
+        "@utility graph-rule": {
+          "height": "1px",
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility graph-rule-y": {
+          "width": "1px",
+          "background-image": "repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility text-graph-accent": {
+          "color": "var(--graph-accent)"
+        },
+        "@utility text-graph-accent-2": {
+          "color": "var(--graph-accent-2)"
+        },
+        "@utility text-graph-accent-3": {
+          "color": "var(--graph-accent-3)"
+        },
+        "@utility text-graph-frame": {
+          "color": "var(--graph-frame)"
+        },
+        "@utility text-graph-muted": {
+          "color": "var(--graph-muted)"
+        },
+        "@utility text-graph-faint": {
+          "color": "var(--graph-faint)"
+        },
+        "@utility decoration-graph-frame": {
+          "text-decoration-color": "var(--graph-frame)"
+        }
+      },
+      "meta": {
+        "title": "Rangée de chiffres clés",
+        "description": "Une rangée de grands nombres avec leurs libellés.",
+        "category": "composants",
+        "source": "mdxcn",
+        "family": "donnees",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Keshav Bagaade"
+      }
+    },
+    {
+      "name": "mdx-graph-kpi",
+      "type": "registry:ui",
+      "title": "Indicateur et mini-courbe",
+      "description": "Un grand nombre et une mini-courbe dessous.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-frame.tsx"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-markdown.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-markdown.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-motion.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-kpi/graph-kpi.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/mdxcn/graph-kpi/graph-kpi.tsx"
+        }
+      ],
+      "css": {
+        ":root": {
+          "--graph-accent": "color-mix(in oklab, var(--primary) 72%, var(--foreground))",
+          "--graph-accent-2": "var(--brand-2, oklch(0.58 0.14 70))",
+          "--graph-accent-3": "var(--brand-3, oklch(0.5 0.12 165))",
+          "--graph-frame": "color-mix(in oklab, var(--foreground) 34%, transparent)",
+          "--graph-muted": "var(--muted-foreground)",
+          "--graph-faint": "color-mix(in oklab, var(--foreground) 16%, transparent)",
+          "--contrast-14": "color-mix(in oklab, var(--foreground) 14%, var(--background))",
+          "--contrast-23": "color-mix(in oklab, var(--foreground) 23%, var(--background))",
+          "--contrast-45": "color-mix(in oklab, var(--foreground) 55%, var(--background))",
+          "--contrast-70": "color-mix(in oklab, var(--foreground) 80%, var(--background))"
+        },
+        "@utility graph-frame": {
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)",
+          "background-repeat": "repeat-x, repeat-y, repeat-x, repeat-y",
+          "background-position": "0 0, 100% 0, 0 100%, 0 0",
+          "background-size": "100% 1px, 1px 100%, 100% 1px, 1px 100%"
+        },
+        "@utility graph-rule": {
+          "height": "1px",
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility graph-rule-y": {
+          "width": "1px",
+          "background-image": "repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility text-graph-accent": {
+          "color": "var(--graph-accent)"
+        },
+        "@utility text-graph-accent-2": {
+          "color": "var(--graph-accent-2)"
+        },
+        "@utility text-graph-accent-3": {
+          "color": "var(--graph-accent-3)"
+        },
+        "@utility text-graph-frame": {
+          "color": "var(--graph-frame)"
+        },
+        "@utility text-graph-muted": {
+          "color": "var(--graph-muted)"
+        },
+        "@utility text-graph-faint": {
+          "color": "var(--graph-faint)"
+        },
+        "@utility decoration-graph-frame": {
+          "text-decoration-color": "var(--graph-frame)"
+        }
+      },
+      "meta": {
+        "title": "Indicateur et mini-courbe",
+        "description": "Un grand nombre et une mini-courbe dessous.",
+        "category": "composants",
+        "source": "mdxcn",
+        "family": "donnees",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Keshav Bagaade"
+      }
+    },
+    {
+      "name": "mdx-graph-spec",
+      "type": "registry:ui",
+      "title": "Fiche technique",
+      "description": "Libellés et valeurs alignés : fiche technique, étiquette, spécimen typographique.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-frame.tsx"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-markdown.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-markdown.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-motion.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-spec/graph-spec.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/mdxcn/graph-spec/graph-spec.tsx"
+        }
+      ],
+      "css": {
+        ":root": {
+          "--graph-accent": "color-mix(in oklab, var(--primary) 72%, var(--foreground))",
+          "--graph-accent-2": "var(--brand-2, oklch(0.58 0.14 70))",
+          "--graph-accent-3": "var(--brand-3, oklch(0.5 0.12 165))",
+          "--graph-frame": "color-mix(in oklab, var(--foreground) 34%, transparent)",
+          "--graph-muted": "var(--muted-foreground)",
+          "--graph-faint": "color-mix(in oklab, var(--foreground) 16%, transparent)",
+          "--contrast-14": "color-mix(in oklab, var(--foreground) 14%, var(--background))",
+          "--contrast-23": "color-mix(in oklab, var(--foreground) 23%, var(--background))",
+          "--contrast-45": "color-mix(in oklab, var(--foreground) 55%, var(--background))",
+          "--contrast-70": "color-mix(in oklab, var(--foreground) 80%, var(--background))"
+        },
+        "@utility graph-frame": {
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)",
+          "background-repeat": "repeat-x, repeat-y, repeat-x, repeat-y",
+          "background-position": "0 0, 100% 0, 0 100%, 0 0",
+          "background-size": "100% 1px, 1px 100%, 100% 1px, 1px 100%"
+        },
+        "@utility graph-rule": {
+          "height": "1px",
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility graph-rule-y": {
+          "width": "1px",
+          "background-image": "repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility text-graph-accent": {
+          "color": "var(--graph-accent)"
+        },
+        "@utility text-graph-accent-2": {
+          "color": "var(--graph-accent-2)"
+        },
+        "@utility text-graph-accent-3": {
+          "color": "var(--graph-accent-3)"
+        },
+        "@utility text-graph-frame": {
+          "color": "var(--graph-frame)"
+        },
+        "@utility text-graph-muted": {
+          "color": "var(--graph-muted)"
+        },
+        "@utility text-graph-faint": {
+          "color": "var(--graph-faint)"
+        },
+        "@utility decoration-graph-frame": {
+          "text-decoration-color": "var(--graph-frame)"
+        }
+      },
+      "meta": {
+        "title": "Fiche technique",
+        "description": "Libellés et valeurs alignés : fiche technique, étiquette, spécimen typographique.",
+        "category": "composants",
+        "source": "mdxcn",
+        "family": "donnees",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Keshav Bagaade"
+      }
+    },
+    {
+      "name": "mdx-graph-activity",
+      "type": "registry:ui",
+      "title": "Grille d'activité",
+      "description": "Grille de contributions par jour, à partir de comptes datés.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-frame.tsx"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-markdown.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-markdown.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-motion.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-activity/graph-activity.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/mdxcn/graph-activity/graph-activity.tsx"
+        }
+      ],
+      "css": {
+        ":root": {
+          "--graph-accent": "color-mix(in oklab, var(--primary) 72%, var(--foreground))",
+          "--graph-accent-2": "var(--brand-2, oklch(0.58 0.14 70))",
+          "--graph-accent-3": "var(--brand-3, oklch(0.5 0.12 165))",
+          "--graph-frame": "color-mix(in oklab, var(--foreground) 34%, transparent)",
+          "--graph-muted": "var(--muted-foreground)",
+          "--graph-faint": "color-mix(in oklab, var(--foreground) 16%, transparent)",
+          "--contrast-14": "color-mix(in oklab, var(--foreground) 14%, var(--background))",
+          "--contrast-23": "color-mix(in oklab, var(--foreground) 23%, var(--background))",
+          "--contrast-45": "color-mix(in oklab, var(--foreground) 55%, var(--background))",
+          "--contrast-70": "color-mix(in oklab, var(--foreground) 80%, var(--background))"
+        },
+        "@utility graph-frame": {
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)",
+          "background-repeat": "repeat-x, repeat-y, repeat-x, repeat-y",
+          "background-position": "0 0, 100% 0, 0 100%, 0 0",
+          "background-size": "100% 1px, 1px 100%, 100% 1px, 1px 100%"
+        },
+        "@utility graph-rule": {
+          "height": "1px",
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility graph-rule-y": {
+          "width": "1px",
+          "background-image": "repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility text-graph-accent": {
+          "color": "var(--graph-accent)"
+        },
+        "@utility text-graph-accent-2": {
+          "color": "var(--graph-accent-2)"
+        },
+        "@utility text-graph-accent-3": {
+          "color": "var(--graph-accent-3)"
+        },
+        "@utility text-graph-frame": {
+          "color": "var(--graph-frame)"
+        },
+        "@utility text-graph-muted": {
+          "color": "var(--graph-muted)"
+        },
+        "@utility text-graph-faint": {
+          "color": "var(--graph-faint)"
+        },
+        "@utility decoration-graph-frame": {
+          "text-decoration-color": "var(--graph-frame)"
+        }
+      },
+      "meta": {
+        "title": "Grille d'activité",
+        "description": "Grille de contributions par jour, à partir de comptes datés.",
+        "category": "composants",
+        "source": "mdxcn",
+        "family": "graphiques",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Keshav Bagaade"
+      }
+    },
+    {
+      "name": "mdx-graph-heatmap",
+      "type": "registry:ui",
+      "title": "Carte de chaleur ASCII",
+      "description": "Matrice d'intensité étiquetée, mêmes glyphes que la grille d'activité.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-frame.tsx"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-markdown.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-markdown.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-motion.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-heatmap/graph-heatmap.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/mdxcn/graph-heatmap/graph-heatmap.tsx"
+        }
+      ],
+      "css": {
+        ":root": {
+          "--graph-accent": "color-mix(in oklab, var(--primary) 72%, var(--foreground))",
+          "--graph-accent-2": "var(--brand-2, oklch(0.58 0.14 70))",
+          "--graph-accent-3": "var(--brand-3, oklch(0.5 0.12 165))",
+          "--graph-frame": "color-mix(in oklab, var(--foreground) 34%, transparent)",
+          "--graph-muted": "var(--muted-foreground)",
+          "--graph-faint": "color-mix(in oklab, var(--foreground) 16%, transparent)",
+          "--contrast-14": "color-mix(in oklab, var(--foreground) 14%, var(--background))",
+          "--contrast-23": "color-mix(in oklab, var(--foreground) 23%, var(--background))",
+          "--contrast-45": "color-mix(in oklab, var(--foreground) 55%, var(--background))",
+          "--contrast-70": "color-mix(in oklab, var(--foreground) 80%, var(--background))"
+        },
+        "@utility graph-frame": {
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)",
+          "background-repeat": "repeat-x, repeat-y, repeat-x, repeat-y",
+          "background-position": "0 0, 100% 0, 0 100%, 0 0",
+          "background-size": "100% 1px, 1px 100%, 100% 1px, 1px 100%"
+        },
+        "@utility graph-rule": {
+          "height": "1px",
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility graph-rule-y": {
+          "width": "1px",
+          "background-image": "repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility text-graph-accent": {
+          "color": "var(--graph-accent)"
+        },
+        "@utility text-graph-accent-2": {
+          "color": "var(--graph-accent-2)"
+        },
+        "@utility text-graph-accent-3": {
+          "color": "var(--graph-accent-3)"
+        },
+        "@utility text-graph-frame": {
+          "color": "var(--graph-frame)"
+        },
+        "@utility text-graph-muted": {
+          "color": "var(--graph-muted)"
+        },
+        "@utility text-graph-faint": {
+          "color": "var(--graph-faint)"
+        },
+        "@utility decoration-graph-frame": {
+          "text-decoration-color": "var(--graph-frame)"
+        }
+      },
+      "meta": {
+        "title": "Carte de chaleur ASCII",
+        "description": "Matrice d'intensité étiquetée, mêmes glyphes que la grille d'activité.",
+        "category": "composants",
+        "source": "mdxcn",
+        "family": "graphiques",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Keshav Bagaade"
+      }
+    },
+    {
+      "name": "mdx-graph-calendar",
+      "type": "registry:ui",
+      "title": "Calendrier du mois",
+      "description": "Un mois en sept colonnes, avec des jours marqués par l'accent.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-frame.tsx"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-markdown.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-markdown.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-motion.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-calendar/graph-calendar.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/mdxcn/graph-calendar/graph-calendar.tsx"
+        }
+      ],
+      "css": {
+        ":root": {
+          "--graph-accent": "color-mix(in oklab, var(--primary) 72%, var(--foreground))",
+          "--graph-accent-2": "var(--brand-2, oklch(0.58 0.14 70))",
+          "--graph-accent-3": "var(--brand-3, oklch(0.5 0.12 165))",
+          "--graph-frame": "color-mix(in oklab, var(--foreground) 34%, transparent)",
+          "--graph-muted": "var(--muted-foreground)",
+          "--graph-faint": "color-mix(in oklab, var(--foreground) 16%, transparent)",
+          "--contrast-14": "color-mix(in oklab, var(--foreground) 14%, var(--background))",
+          "--contrast-23": "color-mix(in oklab, var(--foreground) 23%, var(--background))",
+          "--contrast-45": "color-mix(in oklab, var(--foreground) 55%, var(--background))",
+          "--contrast-70": "color-mix(in oklab, var(--foreground) 80%, var(--background))"
+        },
+        "@utility graph-frame": {
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)",
+          "background-repeat": "repeat-x, repeat-y, repeat-x, repeat-y",
+          "background-position": "0 0, 100% 0, 0 100%, 0 0",
+          "background-size": "100% 1px, 1px 100%, 100% 1px, 1px 100%"
+        },
+        "@utility graph-rule": {
+          "height": "1px",
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility graph-rule-y": {
+          "width": "1px",
+          "background-image": "repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility text-graph-accent": {
+          "color": "var(--graph-accent)"
+        },
+        "@utility text-graph-accent-2": {
+          "color": "var(--graph-accent-2)"
+        },
+        "@utility text-graph-accent-3": {
+          "color": "var(--graph-accent-3)"
+        },
+        "@utility text-graph-frame": {
+          "color": "var(--graph-frame)"
+        },
+        "@utility text-graph-muted": {
+          "color": "var(--graph-muted)"
+        },
+        "@utility text-graph-faint": {
+          "color": "var(--graph-faint)"
+        },
+        "@utility decoration-graph-frame": {
+          "text-decoration-color": "var(--graph-frame)"
+        }
+      },
+      "meta": {
+        "title": "Calendrier du mois",
+        "description": "Un mois en sept colonnes, avec des jours marqués par l'accent.",
+        "category": "composants",
+        "source": "mdxcn",
+        "family": "temps",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Keshav Bagaade"
+      }
+    },
+    {
+      "name": "mdx-graph-waterfall",
+      "type": "registry:ui",
+      "title": "Cascade",
+      "description": "Total cumulé en barres flottantes : départ, entrées, sorties, arrivée.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-frame.tsx"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-markdown.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-markdown.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-motion.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-waterfall/graph-waterfall.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/mdxcn/graph-waterfall/graph-waterfall.tsx"
+        }
+      ],
+      "css": {
+        ":root": {
+          "--graph-accent": "color-mix(in oklab, var(--primary) 72%, var(--foreground))",
+          "--graph-accent-2": "var(--brand-2, oklch(0.58 0.14 70))",
+          "--graph-accent-3": "var(--brand-3, oklch(0.5 0.12 165))",
+          "--graph-frame": "color-mix(in oklab, var(--foreground) 34%, transparent)",
+          "--graph-muted": "var(--muted-foreground)",
+          "--graph-faint": "color-mix(in oklab, var(--foreground) 16%, transparent)",
+          "--contrast-14": "color-mix(in oklab, var(--foreground) 14%, var(--background))",
+          "--contrast-23": "color-mix(in oklab, var(--foreground) 23%, var(--background))",
+          "--contrast-45": "color-mix(in oklab, var(--foreground) 55%, var(--background))",
+          "--contrast-70": "color-mix(in oklab, var(--foreground) 80%, var(--background))"
+        },
+        "@utility graph-frame": {
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)",
+          "background-repeat": "repeat-x, repeat-y, repeat-x, repeat-y",
+          "background-position": "0 0, 100% 0, 0 100%, 0 0",
+          "background-size": "100% 1px, 1px 100%, 100% 1px, 1px 100%"
+        },
+        "@utility graph-rule": {
+          "height": "1px",
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility graph-rule-y": {
+          "width": "1px",
+          "background-image": "repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility text-graph-accent": {
+          "color": "var(--graph-accent)"
+        },
+        "@utility text-graph-accent-2": {
+          "color": "var(--graph-accent-2)"
+        },
+        "@utility text-graph-accent-3": {
+          "color": "var(--graph-accent-3)"
+        },
+        "@utility text-graph-frame": {
+          "color": "var(--graph-frame)"
+        },
+        "@utility text-graph-muted": {
+          "color": "var(--graph-muted)"
+        },
+        "@utility text-graph-faint": {
+          "color": "var(--graph-faint)"
+        },
+        "@utility decoration-graph-frame": {
+          "text-decoration-color": "var(--graph-frame)"
+        }
+      },
+      "meta": {
+        "title": "Cascade",
+        "description": "Total cumulé en barres flottantes : départ, entrées, sorties, arrivée.",
+        "category": "composants",
+        "source": "mdxcn",
+        "family": "graphiques",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Keshav Bagaade"
+      }
+    },
+    {
+      "name": "mdx-graph-uptime",
+      "type": "registry:ui",
+      "title": "Disponibilité par jour",
+      "description": "Un glyphe par jour : disponible, dégradé, en panne ou vide.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-frame.tsx"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-markdown.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-markdown.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-motion.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-uptime/graph-uptime.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/mdxcn/graph-uptime/graph-uptime.tsx"
+        }
+      ],
+      "css": {
+        ":root": {
+          "--graph-accent": "color-mix(in oklab, var(--primary) 72%, var(--foreground))",
+          "--graph-accent-2": "var(--brand-2, oklch(0.58 0.14 70))",
+          "--graph-accent-3": "var(--brand-3, oklch(0.5 0.12 165))",
+          "--graph-frame": "color-mix(in oklab, var(--foreground) 34%, transparent)",
+          "--graph-muted": "var(--muted-foreground)",
+          "--graph-faint": "color-mix(in oklab, var(--foreground) 16%, transparent)",
+          "--contrast-14": "color-mix(in oklab, var(--foreground) 14%, var(--background))",
+          "--contrast-23": "color-mix(in oklab, var(--foreground) 23%, var(--background))",
+          "--contrast-45": "color-mix(in oklab, var(--foreground) 55%, var(--background))",
+          "--contrast-70": "color-mix(in oklab, var(--foreground) 80%, var(--background))"
+        },
+        "@utility graph-frame": {
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)",
+          "background-repeat": "repeat-x, repeat-y, repeat-x, repeat-y",
+          "background-position": "0 0, 100% 0, 0 100%, 0 0",
+          "background-size": "100% 1px, 1px 100%, 100% 1px, 1px 100%"
+        },
+        "@utility graph-rule": {
+          "height": "1px",
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility graph-rule-y": {
+          "width": "1px",
+          "background-image": "repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility text-graph-accent": {
+          "color": "var(--graph-accent)"
+        },
+        "@utility text-graph-accent-2": {
+          "color": "var(--graph-accent-2)"
+        },
+        "@utility text-graph-accent-3": {
+          "color": "var(--graph-accent-3)"
+        },
+        "@utility text-graph-frame": {
+          "color": "var(--graph-frame)"
+        },
+        "@utility text-graph-muted": {
+          "color": "var(--graph-muted)"
+        },
+        "@utility text-graph-faint": {
+          "color": "var(--graph-faint)"
+        },
+        "@utility decoration-graph-frame": {
+          "text-decoration-color": "var(--graph-frame)"
+        }
+      },
+      "meta": {
+        "title": "Disponibilité par jour",
+        "description": "Un glyphe par jour : disponible, dégradé, en panne ou vide.",
+        "category": "composants",
+        "source": "mdxcn",
+        "family": "temps",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Keshav Bagaade"
+      }
+    },
+    {
+      "name": "mdx-graph-slope",
+      "type": "registry:ui",
+      "title": "Pente entre deux dates",
+      "description": "Deux valeurs par ligne reliées par une flèche.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-frame.tsx"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-markdown.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-markdown.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-motion.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-slope/graph-slope.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/mdxcn/graph-slope/graph-slope.tsx"
+        }
+      ],
+      "css": {
+        ":root": {
+          "--graph-accent": "color-mix(in oklab, var(--primary) 72%, var(--foreground))",
+          "--graph-accent-2": "var(--brand-2, oklch(0.58 0.14 70))",
+          "--graph-accent-3": "var(--brand-3, oklch(0.5 0.12 165))",
+          "--graph-frame": "color-mix(in oklab, var(--foreground) 34%, transparent)",
+          "--graph-muted": "var(--muted-foreground)",
+          "--graph-faint": "color-mix(in oklab, var(--foreground) 16%, transparent)",
+          "--contrast-14": "color-mix(in oklab, var(--foreground) 14%, var(--background))",
+          "--contrast-23": "color-mix(in oklab, var(--foreground) 23%, var(--background))",
+          "--contrast-45": "color-mix(in oklab, var(--foreground) 55%, var(--background))",
+          "--contrast-70": "color-mix(in oklab, var(--foreground) 80%, var(--background))"
+        },
+        "@utility graph-frame": {
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)",
+          "background-repeat": "repeat-x, repeat-y, repeat-x, repeat-y",
+          "background-position": "0 0, 100% 0, 0 100%, 0 0",
+          "background-size": "100% 1px, 1px 100%, 100% 1px, 1px 100%"
+        },
+        "@utility graph-rule": {
+          "height": "1px",
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility graph-rule-y": {
+          "width": "1px",
+          "background-image": "repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility text-graph-accent": {
+          "color": "var(--graph-accent)"
+        },
+        "@utility text-graph-accent-2": {
+          "color": "var(--graph-accent-2)"
+        },
+        "@utility text-graph-accent-3": {
+          "color": "var(--graph-accent-3)"
+        },
+        "@utility text-graph-frame": {
+          "color": "var(--graph-frame)"
+        },
+        "@utility text-graph-muted": {
+          "color": "var(--graph-muted)"
+        },
+        "@utility text-graph-faint": {
+          "color": "var(--graph-faint)"
+        },
+        "@utility decoration-graph-frame": {
+          "text-decoration-color": "var(--graph-frame)"
+        }
+      },
+      "meta": {
+        "title": "Pente entre deux dates",
+        "description": "Deux valeurs par ligne reliées par une flèche.",
+        "category": "composants",
+        "source": "mdxcn",
+        "family": "graphiques",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Keshav Bagaade"
+      }
+    },
+    {
+      "name": "mdx-graph-bullet",
+      "type": "registry:ui",
+      "title": "Réel contre objectif",
+      "description": "Valeur réelle et objectif sur la même piste ; le repère est l'objectif.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-frame.tsx"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-markdown.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-markdown.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-motion.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-bullet/graph-bullet.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/mdxcn/graph-bullet/graph-bullet.tsx"
+        }
+      ],
+      "css": {
+        ":root": {
+          "--graph-accent": "color-mix(in oklab, var(--primary) 72%, var(--foreground))",
+          "--graph-accent-2": "var(--brand-2, oklch(0.58 0.14 70))",
+          "--graph-accent-3": "var(--brand-3, oklch(0.5 0.12 165))",
+          "--graph-frame": "color-mix(in oklab, var(--foreground) 34%, transparent)",
+          "--graph-muted": "var(--muted-foreground)",
+          "--graph-faint": "color-mix(in oklab, var(--foreground) 16%, transparent)",
+          "--contrast-14": "color-mix(in oklab, var(--foreground) 14%, var(--background))",
+          "--contrast-23": "color-mix(in oklab, var(--foreground) 23%, var(--background))",
+          "--contrast-45": "color-mix(in oklab, var(--foreground) 55%, var(--background))",
+          "--contrast-70": "color-mix(in oklab, var(--foreground) 80%, var(--background))"
+        },
+        "@utility graph-frame": {
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)",
+          "background-repeat": "repeat-x, repeat-y, repeat-x, repeat-y",
+          "background-position": "0 0, 100% 0, 0 100%, 0 0",
+          "background-size": "100% 1px, 1px 100%, 100% 1px, 1px 100%"
+        },
+        "@utility graph-rule": {
+          "height": "1px",
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility graph-rule-y": {
+          "width": "1px",
+          "background-image": "repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility text-graph-accent": {
+          "color": "var(--graph-accent)"
+        },
+        "@utility text-graph-accent-2": {
+          "color": "var(--graph-accent-2)"
+        },
+        "@utility text-graph-accent-3": {
+          "color": "var(--graph-accent-3)"
+        },
+        "@utility text-graph-frame": {
+          "color": "var(--graph-frame)"
+        },
+        "@utility text-graph-muted": {
+          "color": "var(--graph-muted)"
+        },
+        "@utility text-graph-faint": {
+          "color": "var(--graph-faint)"
+        },
+        "@utility decoration-graph-frame": {
+          "text-decoration-color": "var(--graph-frame)"
+        }
+      },
+      "meta": {
+        "title": "Réel contre objectif",
+        "description": "Valeur réelle et objectif sur la même piste ; le repère est l'objectif.",
+        "category": "composants",
+        "source": "mdxcn",
+        "family": "graphiques",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Keshav Bagaade"
+      }
+    },
+    {
+      "name": "mdx-graph-score",
+      "type": "registry:ui",
+      "title": "Notes en points",
+      "description": "Notes en points, demi-points compris : « Documentation: 4/5 ».",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-frame.tsx"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-markdown.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-markdown.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-motion.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-score/graph-score.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/mdxcn/graph-score/graph-score.tsx"
+        }
+      ],
+      "css": {
+        ":root": {
+          "--graph-accent": "color-mix(in oklab, var(--primary) 72%, var(--foreground))",
+          "--graph-accent-2": "var(--brand-2, oklch(0.58 0.14 70))",
+          "--graph-accent-3": "var(--brand-3, oklch(0.5 0.12 165))",
+          "--graph-frame": "color-mix(in oklab, var(--foreground) 34%, transparent)",
+          "--graph-muted": "var(--muted-foreground)",
+          "--graph-faint": "color-mix(in oklab, var(--foreground) 16%, transparent)",
+          "--contrast-14": "color-mix(in oklab, var(--foreground) 14%, var(--background))",
+          "--contrast-23": "color-mix(in oklab, var(--foreground) 23%, var(--background))",
+          "--contrast-45": "color-mix(in oklab, var(--foreground) 55%, var(--background))",
+          "--contrast-70": "color-mix(in oklab, var(--foreground) 80%, var(--background))"
+        },
+        "@utility graph-frame": {
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)",
+          "background-repeat": "repeat-x, repeat-y, repeat-x, repeat-y",
+          "background-position": "0 0, 100% 0, 0 100%, 0 0",
+          "background-size": "100% 1px, 1px 100%, 100% 1px, 1px 100%"
+        },
+        "@utility graph-rule": {
+          "height": "1px",
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility graph-rule-y": {
+          "width": "1px",
+          "background-image": "repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility text-graph-accent": {
+          "color": "var(--graph-accent)"
+        },
+        "@utility text-graph-accent-2": {
+          "color": "var(--graph-accent-2)"
+        },
+        "@utility text-graph-accent-3": {
+          "color": "var(--graph-accent-3)"
+        },
+        "@utility text-graph-frame": {
+          "color": "var(--graph-frame)"
+        },
+        "@utility text-graph-muted": {
+          "color": "var(--graph-muted)"
+        },
+        "@utility text-graph-faint": {
+          "color": "var(--graph-faint)"
+        },
+        "@utility decoration-graph-frame": {
+          "text-decoration-color": "var(--graph-frame)"
+        }
+      },
+      "meta": {
+        "title": "Notes en points",
+        "description": "Notes en points, demi-points compris : « Documentation: 4/5 ».",
+        "category": "composants",
+        "source": "mdxcn",
+        "family": "graphiques",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Keshav Bagaade"
+      }
+    },
+    {
+      "name": "mdx-graph-timer",
+      "type": "registry:ui",
+      "title": "Chronomètre",
+      "description": "Temps écoulé, il y a combien, ou l'heure : mis à jour chaque seconde.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-frame.tsx"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-markdown.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-markdown.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-motion.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-clock.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-clock.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-timer/graph-timer.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/mdxcn/graph-timer/graph-timer.tsx"
+        }
+      ],
+      "css": {
+        ":root": {
+          "--graph-accent": "color-mix(in oklab, var(--primary) 72%, var(--foreground))",
+          "--graph-accent-2": "var(--brand-2, oklch(0.58 0.14 70))",
+          "--graph-accent-3": "var(--brand-3, oklch(0.5 0.12 165))",
+          "--graph-frame": "color-mix(in oklab, var(--foreground) 34%, transparent)",
+          "--graph-muted": "var(--muted-foreground)",
+          "--graph-faint": "color-mix(in oklab, var(--foreground) 16%, transparent)",
+          "--contrast-14": "color-mix(in oklab, var(--foreground) 14%, var(--background))",
+          "--contrast-23": "color-mix(in oklab, var(--foreground) 23%, var(--background))",
+          "--contrast-45": "color-mix(in oklab, var(--foreground) 55%, var(--background))",
+          "--contrast-70": "color-mix(in oklab, var(--foreground) 80%, var(--background))"
+        },
+        "@utility graph-frame": {
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)",
+          "background-repeat": "repeat-x, repeat-y, repeat-x, repeat-y",
+          "background-position": "0 0, 100% 0, 0 100%, 0 0",
+          "background-size": "100% 1px, 1px 100%, 100% 1px, 1px 100%"
+        },
+        "@utility graph-rule": {
+          "height": "1px",
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility graph-rule-y": {
+          "width": "1px",
+          "background-image": "repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility text-graph-accent": {
+          "color": "var(--graph-accent)"
+        },
+        "@utility text-graph-accent-2": {
+          "color": "var(--graph-accent-2)"
+        },
+        "@utility text-graph-accent-3": {
+          "color": "var(--graph-accent-3)"
+        },
+        "@utility text-graph-frame": {
+          "color": "var(--graph-frame)"
+        },
+        "@utility text-graph-muted": {
+          "color": "var(--graph-muted)"
+        },
+        "@utility text-graph-faint": {
+          "color": "var(--graph-faint)"
+        },
+        "@utility decoration-graph-frame": {
+          "text-decoration-color": "var(--graph-frame)"
+        }
+      },
+      "meta": {
+        "title": "Chronomètre",
+        "description": "Temps écoulé, il y a combien, ou l'heure : mis à jour chaque seconde.",
+        "category": "composants",
+        "source": "mdxcn",
+        "family": "temps",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Keshav Bagaade"
+      }
+    },
+    {
+      "name": "mdx-graph-countdown",
+      "type": "registry:ui",
+      "title": "Compte à rebours",
+      "description": "Temps restant jusqu'à une date, puis un court libellé.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-frame.tsx"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-markdown.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-markdown.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-motion.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-frame/graph-clock.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mdxcn/graph-frame/graph-clock.ts"
+        },
+        {
+          "path": "registry/dahomey/mdxcn/graph-countdown/graph-countdown.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/mdxcn/graph-countdown/graph-countdown.tsx"
+        }
+      ],
+      "css": {
+        ":root": {
+          "--graph-accent": "color-mix(in oklab, var(--primary) 72%, var(--foreground))",
+          "--graph-accent-2": "var(--brand-2, oklch(0.58 0.14 70))",
+          "--graph-accent-3": "var(--brand-3, oklch(0.5 0.12 165))",
+          "--graph-frame": "color-mix(in oklab, var(--foreground) 34%, transparent)",
+          "--graph-muted": "var(--muted-foreground)",
+          "--graph-faint": "color-mix(in oklab, var(--foreground) 16%, transparent)",
+          "--contrast-14": "color-mix(in oklab, var(--foreground) 14%, var(--background))",
+          "--contrast-23": "color-mix(in oklab, var(--foreground) 23%, var(--background))",
+          "--contrast-45": "color-mix(in oklab, var(--foreground) 55%, var(--background))",
+          "--contrast-70": "color-mix(in oklab, var(--foreground) 80%, var(--background))"
+        },
+        "@utility graph-frame": {
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)",
+          "background-repeat": "repeat-x, repeat-y, repeat-x, repeat-y",
+          "background-position": "0 0, 100% 0, 0 100%, 0 0",
+          "background-size": "100% 1px, 1px 100%, 100% 1px, 1px 100%"
+        },
+        "@utility graph-rule": {
+          "height": "1px",
+          "background-image": "repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility graph-rule-y": {
+          "width": "1px",
+          "background-image": "repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px)"
+        },
+        "@utility text-graph-accent": {
+          "color": "var(--graph-accent)"
+        },
+        "@utility text-graph-accent-2": {
+          "color": "var(--graph-accent-2)"
+        },
+        "@utility text-graph-accent-3": {
+          "color": "var(--graph-accent-3)"
+        },
+        "@utility text-graph-frame": {
+          "color": "var(--graph-frame)"
+        },
+        "@utility text-graph-muted": {
+          "color": "var(--graph-muted)"
+        },
+        "@utility text-graph-faint": {
+          "color": "var(--graph-faint)"
+        },
+        "@utility decoration-graph-frame": {
+          "text-decoration-color": "var(--graph-frame)"
+        }
+      },
+      "meta": {
+        "title": "Compte à rebours",
+        "description": "Temps restant jusqu'à une date, puis un court libellé.",
+        "category": "composants",
+        "source": "mdxcn",
+        "family": "temps",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Keshav Bagaade"
+      }
+    }
+  ]
+}

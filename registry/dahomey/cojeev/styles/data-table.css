@@ -1,0 +1,70 @@
+/*
+ * Data Table, from Cojeev UI (https://cojeev.com/ui).
+ * Copyright (c) 2026 Sanjay Kumar. MIT licence.
+ * Adapted for Dahomey Design: Dahomey tokens and paths. See THIRD_PARTY.md.
+ */
+@layer cojeev-states {
+[data-slot="data-table-filter-button"] {
+  box-shadow: inset 0 0 0 1px var(--v-edge);
+  min-height: 44px;
+  gap: var(--s-2);
+}
+[data-slot="data-table-filter-button"] > span:not(.v-btn__content) {
+  font-size: var(--fs-caps);
+  font-variant-numeric: tabular-nums;
+}
+[data-slot="data-table-filters"] {
+  flex-wrap: wrap;
+  overflow: visible;
+  padding: var(--s-1);
+}
+[data-slot="data-table"] .v-data-table__sort {
+  min-height: 44px;
+  padding: var(--s-2) var(--s-2);
+  font: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+  color: var(--v-text-2);
+  gap: var(--s-2);
+}
+[data-slot="data-table"]
+  th[aria-sort]:not([aria-sort="none"])
+  .v-data-table__sort {
+  color: var(--v-accent-ink);
+}
+[data-slot="data-table-empty"] {
+  white-space: normal;
+  border: 0;
+}
+[data-slot="data-table"] [data-slot="pagination"] {
+  font-size: var(--fs-small);
+  padding-block: var(--s-1);
+}
+[data-slot="data-table"] [data-slot="pagination"][data-composed] {
+  max-width: 360px;
+}
+[data-slot="data-table-filters"]:not(.v-glide)
+  [data-slot="data-table-filter-button"][aria-pressed="true"] {
+  background: var(--v-ink);
+  color: var(--v-on-ink);
+}
+:root[data-theme="dark"] [data-slot="data-table-filters"] [data-glide-active] {
+  color: var(--v-on-accent);
+}
+
+[data-slot="data-table-empty"] .v-state__word {
+  font-weight: var(--fw-semibold);
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+}
+[data-slot="data-table-empty"] .v-state__why {
+  color: var(--muted-foreground);
+  font-size: var(--fs-control);
+  max-width: 44ch;
+}
+:root[data-theme="dark"] [data-slot="data-table-empty"] .v-state__why {
+  color: var(--v-text-2);
+}
+
+}

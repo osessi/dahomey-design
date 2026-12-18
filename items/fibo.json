@@ -1,0 +1,1026 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dahomey",
+  "homepage": "https://design.dahomey.dev",
+  "items": [
+    {
+      "name": "fibo-annotated-text",
+      "type": "registry:ui",
+      "title": "Annotated text",
+      "description": "Hand-drawn marks on a word or phrase, from underlines and circles to a highlighter, plus sticker chips that can cycle through words.",
+      "dependencies": [
+        "motion",
+        "class-variance-authority"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/fibo/ui/annotated-text.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/fibo/ui/annotated-text.tsx"
+        },
+        {
+          "path": "registry/dahomey/fibo/lib/merge-refs.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/fibo/lib/merge-refs.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Annotated text",
+        "description": "Hand-drawn marks on a word or phrase, from underlines and circles to a highlighter, plus sticker chips that can cycle through words.",
+        "category": "composants",
+        "source": "fibo",
+        "family": "visuels",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Tori Bryan"
+      }
+    },
+    {
+      "name": "fibo-attachment",
+      "type": "registry:ui",
+      "title": "Attachment",
+      "description": "One added file as a chip or an image thumbnail, with its upload status and buttons to remove or retry.",
+      "dependencies": [
+        "class-variance-authority",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/fibo/ui/attachment.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/fibo/ui/attachment.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Attachment",
+        "description": "One added file as a chip or an image thumbnail, with its upload status and buttons to remove or retry.",
+        "category": "composants",
+        "source": "fibo",
+        "family": "visuels",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Tori Bryan"
+      }
+    },
+    {
+      "name": "fibo-avatar",
+      "type": "registry:ui",
+      "title": "Avatar",
+      "description": "A person's photo, or their initials when there's no photo.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/fibo/ui/avatar.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/fibo/ui/avatar.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Avatar",
+        "description": "A person's photo, or their initials when there's no photo.",
+        "category": "composants",
+        "source": "fibo",
+        "family": "visuels",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Tori Bryan"
+      }
+    },
+    {
+      "name": "fibo-badge",
+      "type": "registry:ui",
+      "title": "Badge",
+      "description": "A short label for status, category or count.",
+      "dependencies": [
+        "class-variance-authority"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/fibo/ui/badge.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/fibo/ui/badge.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Badge",
+        "description": "A short label for status, category or count.",
+        "category": "composants",
+        "source": "fibo",
+        "family": "visuels",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Tori Bryan"
+      }
+    },
+    {
+      "name": "fibo-button",
+      "type": "registry:ui",
+      "title": "Button",
+      "description": "Triggers an action or event on click.",
+      "dependencies": [
+        "@base-ui/react",
+        "class-variance-authority"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/fibo/ui/button.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/fibo/ui/button.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Button",
+        "description": "Triggers an action or event on click.",
+        "category": "composants",
+        "source": "fibo",
+        "family": "visuels",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Tori Bryan"
+      }
+    },
+    {
+      "name": "fibo-calendar",
+      "type": "registry:ui",
+      "title": "Calendar",
+      "description": "A month grid for picking a day or a range, with full keyboard use; pages side by side, scrolls on phones, or fills a page with a month of events.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/fibo-button.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/fibo/ui/calendar.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/fibo/ui/calendar.tsx"
+        },
+        {
+          "path": "registry/dahomey/fibo/lib/dates.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/fibo/lib/dates.ts"
+        },
+        {
+          "path": "registry/dahomey/fibo/lib/merge-refs.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/fibo/lib/merge-refs.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Calendar",
+        "description": "A month grid for picking a day or a range, with full keyboard use; pages side by side, scrolls on phones, or fills a page with a month of events.",
+        "category": "composants",
+        "source": "fibo",
+        "family": "visuels",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Tori Bryan"
+      }
+    },
+    {
+      "name": "fibo-command-menu",
+      "type": "registry:ui",
+      "title": "Command menu",
+      "description": "A Cmd+K palette with nested pages, recent commands, ranked search and a preview pane.",
+      "dependencies": [
+        "@base-ui/react",
+        "class-variance-authority",
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/fibo-badge.json",
+        "https://design.dahomey.dev/r/fibo-button.json",
+        "https://design.dahomey.dev/r/fibo-empty-state.json",
+        "https://design.dahomey.dev/r/fibo-input-group.json",
+        "https://design.dahomey.dev/r/fibo-kbd.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/fibo/ui/command-menu.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/fibo/ui/command-menu.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Command menu",
+        "description": "A Cmd+K palette with nested pages, recent commands, ranked search and a preview pane.",
+        "category": "composants",
+        "source": "fibo",
+        "family": "visuels",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Tori Bryan"
+      }
+    },
+    {
+      "name": "fibo-count",
+      "type": "registry:ui",
+      "title": "Count",
+      "description": "A number at a glance: capped at 99+, shortened to 1.2K or signed as +4, read out in full.",
+      "files": [
+        {
+          "path": "registry/dahomey/fibo/ui/count.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/fibo/ui/count.tsx"
+        },
+        {
+          "path": "registry/dahomey/fibo/lib/format-count.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/fibo/lib/format-count.ts"
+        }
+      ],
+      "meta": {
+        "title": "Count",
+        "description": "A number at a glance: capped at 99+, shortened to 1.2K or signed as +4, read out in full.",
+        "category": "composants",
+        "source": "fibo",
+        "family": "visuels",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Tori Bryan"
+      }
+    },
+    {
+      "name": "fibo-drop-zone",
+      "type": "registry:ui",
+      "title": "Drop zone",
+      "description": "Wraps an area people can drop files onto, with an overlay while they drag and files split by type.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/fibo/ui/drop-zone.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/fibo/ui/drop-zone.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Drop zone",
+        "description": "Wraps an area people can drop files onto, with an overlay while they drag and files split by type.",
+        "category": "composants",
+        "source": "fibo",
+        "family": "visuels",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Tori Bryan"
+      }
+    },
+    {
+      "name": "fibo-empty-state",
+      "type": "registry:ui",
+      "title": "Empty state",
+      "description": "What shows where content would be: a title, why it's empty, and what to do next.",
+      "dependencies": [
+        "class-variance-authority"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/fibo/ui/empty-state.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/fibo/ui/empty-state.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Empty state",
+        "description": "What shows where content would be: a title, why it's empty, and what to do next.",
+        "category": "composants",
+        "source": "fibo",
+        "family": "visuels",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Tori Bryan"
+      }
+    },
+    {
+      "name": "fibo-floating-nav",
+      "type": "registry:ui",
+      "title": "Navigation flottante de téléphone",
+      "description": "Une pastille de destinations au bas d'un écran de téléphone, qui s'écarte quand on fait défiler.",
+      "dependencies": [
+        "class-variance-authority",
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/fibo/ui/floating-nav.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/fibo/ui/floating-nav.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Navigation flottante de téléphone",
+        "description": "Une pastille de destinations au bas d'un écran de téléphone, qui s'écarte quand on fait défiler.",
+        "category": "composants",
+        "source": "fibo",
+        "family": "navigation",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Tori Bryan",
+        "review": [
+          "gradient",
+          "glass"
+        ]
+      }
+    },
+    {
+      "name": "fibo-input-group",
+      "type": "registry:ui",
+      "title": "Input group",
+      "description": "An input with an icon, text or button beside it, drawn as one field.",
+      "dependencies": [
+        "@base-ui/react",
+        "class-variance-authority"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/fibo/ui/input-group.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/fibo/ui/input-group.tsx"
+        },
+        {
+          "path": "registry/dahomey/fibo/lib/field-size.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/fibo/lib/field-size.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Input group",
+        "description": "An input with an icon, text or button beside it, drawn as one field.",
+        "category": "composants",
+        "source": "fibo",
+        "family": "visuels",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Tori Bryan"
+      }
+    },
+    {
+      "name": "fibo-integration-visual",
+      "type": "registry:ui",
+      "title": "Moyeu et outils connectés",
+      "description": "Un moyeu et les outils branchés dessus, avec des impulsions qui courent le long des liaisons.",
+      "dependencies": [
+        "@base-ui/react",
+        "motion",
+        "class-variance-authority",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/fibo/ui/integration-visual.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/fibo/ui/integration-visual.tsx"
+        },
+        {
+          "path": "registry/dahomey/fibo/lib/merge-refs.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/fibo/lib/merge-refs.ts"
+        }
+      ],
+      "meta": {
+        "title": "Moyeu et outils connectés",
+        "description": "Un moyeu et les outils branchés dessus, avec des impulsions qui courent le long des liaisons.",
+        "category": "composants",
+        "source": "fibo",
+        "family": "visuels",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Tori Bryan",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "fibo-jump-bar",
+      "type": "registry:ui",
+      "title": "Barre de saut aux messages non lus",
+      "description": "Emmène aux messages non lus, aux nouveaux messages plus bas ou au présent d'une conversation, avec « Marquer comme lu ».",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/fibo-button.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/fibo/ui/jump-bar.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/fibo/ui/jump-bar.tsx"
+        },
+        {
+          "path": "registry/dahomey/fibo/lib/format-count.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/fibo/lib/format-count.ts"
+        }
+      ],
+      "meta": {
+        "title": "Barre de saut aux messages non lus",
+        "description": "Emmène aux messages non lus, aux nouveaux messages plus bas ou au présent d'une conversation, avec « Marquer comme lu ».",
+        "category": "composants",
+        "source": "fibo",
+        "family": "conversation",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Tori Bryan"
+      }
+    },
+    {
+      "name": "fibo-kbd",
+      "type": "registry:ui",
+      "title": "Kbd",
+      "description": "Shows a key or a keyboard shortcut in text.",
+      "files": [
+        {
+          "path": "registry/dahomey/fibo/ui/kbd.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/fibo/ui/kbd.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Kbd",
+        "description": "Shows a key or a keyboard shortcut in text.",
+        "category": "composants",
+        "source": "fibo",
+        "family": "visuels",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Tori Bryan"
+      }
+    },
+    {
+      "name": "fibo-map-pin",
+      "type": "registry:ui",
+      "title": "Map pin",
+      "description": "A pin for a point on a map, with a preview that opens on click or tap.",
+      "dependencies": [
+        "@base-ui/react",
+        "class-variance-authority",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/fibo/ui/map-pin.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/fibo/ui/map-pin.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Map pin",
+        "description": "A pin for a point on a map, with a preview that opens on click or tap.",
+        "category": "composants",
+        "source": "fibo",
+        "family": "visuels",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Tori Bryan",
+        "review": [
+          "glow"
+        ]
+      }
+    },
+    {
+      "name": "fibo-pixel-snail",
+      "type": "registry:ui",
+      "title": "Escargot en pixels qui patiente",
+      "description": "Un escargot en pixels d'une seule couleur qui rampe en boucle pendant un chargement.",
+      "files": [
+        {
+          "path": "registry/dahomey/fibo/ui/pixel-snail.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/fibo/ui/pixel-snail.tsx"
+        },
+        {
+          "path": "registry/dahomey/fibo/lib/merge-refs.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/fibo/lib/merge-refs.ts"
+        },
+        {
+          "path": "registry/dahomey/fibo/lib/use-media-query.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/fibo/lib/use-media-query.ts"
+        }
+      ],
+      "meta": {
+        "title": "Escargot en pixels qui patiente",
+        "description": "Un escargot en pixels d'une seule couleur qui rampe en boucle pendant un chargement.",
+        "category": "composants",
+        "source": "fibo",
+        "family": "chargement",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Tori Bryan",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "fibo-reactions",
+      "type": "registry:ui",
+      "title": "Reactions",
+      "description": "Emoji responses to content, in one tap.",
+      "dependencies": [
+        "@base-ui/react",
+        "class-variance-authority",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/fibo-button.json",
+        "https://design.dahomey.dev/r/fibo-count.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/fibo/ui/reactions.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/fibo/ui/reactions.tsx"
+        },
+        {
+          "path": "registry/dahomey/fibo/lib/merge-refs.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/fibo/lib/merge-refs.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Reactions",
+        "description": "Emoji responses to content, in one tap.",
+        "category": "composants",
+        "source": "fibo",
+        "family": "visuels",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Tori Bryan",
+        "review": [
+          "glass"
+        ]
+      }
+    },
+    {
+      "name": "fibo-search-input",
+      "type": "registry:ui",
+      "title": "Search input",
+      "description": "A search box with a Cmd+K shortcut and a clear button, and a compact trigger for a header whose search opens in a command menu.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/fibo-button.json",
+        "https://design.dahomey.dev/r/fibo-input-group.json",
+        "https://design.dahomey.dev/r/fibo-kbd.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/fibo/ui/search-input.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/fibo/ui/search-input.tsx"
+        },
+        {
+          "path": "registry/dahomey/fibo/lib/field-size.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/fibo/lib/field-size.ts"
+        },
+        {
+          "path": "registry/dahomey/fibo/lib/merge-refs.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/fibo/lib/merge-refs.ts"
+        }
+      ],
+      "meta": {
+        "title": "Search input",
+        "description": "A search box with a Cmd+K shortcut and a clear button, and a compact trigger for a header whose search opens in a command menu.",
+        "category": "composants",
+        "source": "fibo",
+        "family": "visuels",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Tori Bryan"
+      }
+    },
+    {
+      "name": "fibo-status-dot",
+      "type": "registry:ui",
+      "title": "Status dot",
+      "description": "A small mark for whether someone is present, away or offline, told apart by shape.",
+      "dependencies": [
+        "class-variance-authority"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/fibo/ui/status-dot.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/fibo/ui/status-dot.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Status dot",
+        "description": "A small mark for whether someone is present, away or offline, told apart by shape.",
+        "category": "composants",
+        "source": "fibo",
+        "family": "visuels",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Tori Bryan"
+      }
+    },
+    {
+      "name": "fibo-sticker-avatar",
+      "type": "registry:ui",
+      "title": "Avatar découpé en autocollant",
+      "description": "Un avatar découpé comme un autocollant, bord de papier qui suit sa forme, inclinaison propre à chaque nom et statut dit par la forme.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/fibo-status-dot.json",
+        "https://design.dahomey.dev/r/fibo-count.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/fibo/ui/sticker-avatar.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/fibo/ui/sticker-avatar.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Avatar découpé en autocollant",
+        "description": "Un avatar découpé comme un autocollant, bord de papier qui suit sa forme, inclinaison propre à chaque nom et statut dit par la forme.",
+        "category": "composants",
+        "source": "fibo",
+        "family": "avatars",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Tori Bryan",
+        "review": [
+          "glow",
+          "canvas colours"
+        ]
+      }
+    },
+    {
+      "name": "fibo-table",
+      "type": "registry:ui",
+      "title": "Table",
+      "description": "Rows and columns of data, at one compact density.",
+      "files": [
+        {
+          "path": "registry/dahomey/fibo/ui/table.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/fibo/ui/table.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Table",
+        "description": "Rows and columns of data, at one compact density.",
+        "category": "composants",
+        "source": "fibo",
+        "family": "visuels",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Tori Bryan"
+      }
+    },
+    {
+      "name": "fibo-typing-indicator",
+      "type": "registry:ui",
+      "title": "Typing indicator",
+      "description": "Says who's typing in a conversation, naming up to three people.",
+      "files": [
+        {
+          "path": "registry/dahomey/fibo/ui/typing-indicator.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/fibo/ui/typing-indicator.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Typing indicator",
+        "description": "Says who's typing in a conversation, naming up to three people.",
+        "category": "composants",
+        "source": "fibo",
+        "family": "visuels",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Tori Bryan"
+      }
+    },
+    {
+      "name": "fibo-sitemap",
+      "type": "registry:block",
+      "title": "Plan du site lisible",
+      "description": "Un plan du site pour les gens : recherche d'une page, choix populaires et toutes les destinations par usage, en colonnes ou en cartes sur téléphone.",
+      "dependencies": [
+        "@base-ui/react",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/fibo-button.json",
+        "https://design.dahomey.dev/r/fibo-input-group.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/fibo/blocks/sitemap/data.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/fibo/blocks/sitemap/data.ts"
+        },
+        {
+          "path": "registry/dahomey/fibo/blocks/sitemap/parts.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/fibo/blocks/sitemap/parts.tsx"
+        },
+        {
+          "path": "registry/dahomey/fibo/blocks/sitemap/sitemap.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/fibo/blocks/sitemap/sitemap.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Plan du site lisible",
+        "description": "Un plan du site pour les gens : recherche d'une page, choix populaires et toutes les destinations par usage, en colonnes ou en cartes sur téléphone.",
+        "category": "composants",
+        "source": "fibo",
+        "family": "navigation",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Tori Bryan"
+      }
+    }
+  ]
+}

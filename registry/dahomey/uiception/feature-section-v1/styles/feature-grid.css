@@ -1,0 +1,47 @@
+/*
+ * Grille de fonctionnalités numérotées, from uiception (https://uiception.com).
+ * Copyright (c) 2026 Jeffery Pippitt. MIT licence.
+ * Adapted for Dahomey Design: Dahomey tokens and paths. See THIRD_PARTY.md.
+ */
+.fsv1-card-front,
+.fsv1-card-back {
+  transition:
+    transform 0.32s cubic-bezier(0.87, 0, 0.13, 1),
+    opacity 0.32s cubic-bezier(0.87, 0, 0.13, 1);
+  will-change: transform, opacity;
+}
+
+.fsv1-card-back {
+  transform: translateY(-100%);
+  opacity: 0;
+}
+
+.fsv1-card:hover .fsv1-card-front {
+  transform: translateY(100%);
+  opacity: 0;
+}
+
+.fsv1-card:hover .fsv1-card-back {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+.fsv1-card::after {
+  content: "";
+  position: absolute;
+  bottom: 0.35rem;
+  right: 0.35rem;
+  width: 0.55rem;
+  height: 0.55rem;
+  border-right: 1px dashed color-mix(in oklab, var(--foreground) 25%, transparent);
+  border-bottom: 1px dashed color-mix(in oklab, var(--foreground) 25%, transparent);
+  pointer-events: none;
+  z-index: 10;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fsv1-card-front,
+  .fsv1-card-back {
+    transition: none;
+  }
+}

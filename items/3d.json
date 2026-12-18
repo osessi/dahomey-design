@@ -1,0 +1,1044 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dahomey",
+  "homepage": "https://design.dahomey.dev",
+  "items": [
+    {
+      "name": "model-3d",
+      "type": "registry:ui",
+      "title": "Model 3D",
+      "description": "Interactive 3D models drawn live by WebGL (three.js) from meshopt-compressed .glb files, in the theme's colours: parts named dh_primary, dh_brand2 and dh_brand3 follow --primary, --brand-2 and --brand-3, wood, hide and Ifa's clouded glass are procedural. Loads when it nears the screen (three.js included); every model on the page shares one WebGL renderer. Idle sway, tilt toward the pointer, drag to turn with inertia, arrow keys, and a gesture on a named part (a lid opens, a drum beats) on hover, focus or tap. Material presets: auto, matte, glossy, glass, silver, clay. A still frame under prefers-reduced-motion; the fallback picture without WebGL. renderModel3DPng exports a PNG of the scene. Props: `src`, `fallbackSrc`, `label`, `size`, `preset`, `color`, `accent`, `third`, `interactive`, `turn`.",
+      "dependencies": [
+        "three"
+      ],
+      "devDependencies": [
+        "@types/three"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/model-3d/model-3d.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/model-3d/model-3d.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/model-3d/stage.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/model-3d/stage.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/model-3d/loader.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/model-3d/loader.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/model-3d/materials.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/model-3d/materials.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/model-3d/motion.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/model-3d/motion.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Model 3D",
+        "description": "Interactive 3D models drawn live by WebGL (three.js) from meshopt-compressed .glb files, in the theme's colours: parts named dh_primary, dh_brand2 and dh_brand3 follow --primary, --brand-2 and --brand-3, wood, hide and Ifa's clouded glass are procedural. Loads when it nears the screen (three.js included); every model on the page shares one WebGL renderer. Idle sway, tilt toward the pointer, drag to turn with inertia, arrow keys, and a gesture on a named part (a lid opens, a drum beats) on hover, focus or tap. Material presets: auto, matte, glossy, glass, silver, clay. A still frame under prefers-reduced-motion; the fallback picture without WebGL. renderModel3DPng exports a PNG of the scene. Props: `src`, `fallbackSrc`, `label`, `size`, `preset`, `color`, `accent`, `third`, `interactive`, `turn`.",
+        "category": "3d",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "3d",
+          "three",
+          "webgl",
+          "glb",
+          "gltf",
+          "model",
+          "interactive"
+        ]
+      }
+    },
+    {
+      "name": "3d-camera",
+      "type": "registry:ui",
+      "title": "Appareil photo",
+      "description": "Un appareil photo compact au capot argent et à l'objectif cerclé : le zoom sort au survol. (3D, tech)",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/model-3d.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/3d/camera.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/3d/camera.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Appareil photo",
+        "description": "Un appareil photo compact au capot argent et à l'objectif cerclé : le zoom sort au survol.",
+        "category": "3d",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "appareil photo",
+          "photo",
+          "caméra",
+          "image",
+          "camera",
+          "objectif"
+        ]
+      }
+    },
+    {
+      "name": "3d-headphones",
+      "type": "registry:ui",
+      "title": "Casque audio",
+      "description": "Un casque à arceau rembourré et coussinets moelleux : les écouteurs s'écartent au survol. (3D, tech)",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/model-3d.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/3d/headphones.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/3d/headphones.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Casque audio",
+        "description": "Un casque à arceau rembourré et coussinets moelleux : les écouteurs s'écartent au survol.",
+        "category": "3d",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "casque",
+          "audio",
+          "musique",
+          "son",
+          "podcast",
+          "headphones"
+        ]
+      }
+    },
+    {
+      "name": "3d-speaker",
+      "type": "registry:ui",
+      "title": "Enceinte",
+      "description": "Une enceinte connectée habillée de tissu, anneau lumineux et touches d'argent : elle bat la mesure au survol. (3D, tech)",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/model-3d.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/3d/speaker.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/3d/speaker.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Enceinte",
+        "description": "Une enceinte connectée habillée de tissu, anneau lumineux et touches d'argent : elle bat la mesure au survol.",
+        "category": "3d",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "enceinte",
+          "speaker",
+          "musique",
+          "son",
+          "assistant vocal",
+          "audio"
+        ]
+      }
+    },
+    {
+      "name": "3d-controller",
+      "type": "registry:ui",
+      "title": "Manette",
+      "description": "Une manette de jeu aux poignées arrondies, croix directionnelle et quatre boutons colorés : les joysticks s'inclinent au survol. (3D, tech)",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/model-3d.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/3d/controller.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/3d/controller.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Manette",
+        "description": "Une manette de jeu aux poignées arrondies, croix directionnelle et quatre boutons colorés : les joysticks s'inclinent au survol.",
+        "category": "3d",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "manette",
+          "jeu",
+          "gaming",
+          "console",
+          "controller",
+          "loisir"
+        ]
+      }
+    },
+    {
+      "name": "3d-microphone",
+      "type": "registry:ui",
+      "title": "Micro",
+      "description": "Un micro de studio à grille argentée sur pied : il s'incline vers toi au survol. (3D, tech)",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/model-3d.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/3d/microphone.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/3d/microphone.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Micro",
+        "description": "Un micro de studio à grille argentée sur pied : il s'incline vers toi au survol.",
+        "category": "3d",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "micro",
+          "microphone",
+          "podcast",
+          "voix",
+          "audio",
+          "enregistrement"
+        ]
+      }
+    },
+    {
+      "name": "3d-watch",
+      "type": "registry:ui",
+      "title": "Montre connectée",
+      "description": "Une montre connectée au boîtier arrondi, bracelet souple et cadran lumineux : les aiguilles tournent au survol. (3D, tech)",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/model-3d.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/3d/watch.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/3d/watch.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Montre connectée",
+        "description": "Une montre connectée au boîtier arrondi, bracelet souple et cadran lumineux : les aiguilles tournent au survol.",
+        "category": "3d",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "montre",
+          "watch",
+          "heure",
+          "temps",
+          "santé",
+          "connectée"
+        ]
+      }
+    },
+    {
+      "name": "3d-laptop",
+      "type": "registry:ui",
+      "title": "Ordinateur portable",
+      "description": "Un ordinateur portable à la coque satinée aux couleurs du thème, clavier et écran allumé : l'écran s'ouvre davantage au survol. (3D, tech)",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/model-3d.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/3d/laptop.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/3d/laptop.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Ordinateur portable",
+        "description": "Un ordinateur portable à la coque satinée aux couleurs du thème, clavier et écran allumé : l'écran s'ouvre davantage au survol.",
+        "category": "3d",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "ordinateur",
+          "laptop",
+          "portable",
+          "travail",
+          "code",
+          "tech",
+          "écran"
+        ]
+      }
+    },
+    {
+      "name": "3d-smartphone",
+      "type": "registry:ui",
+      "title": "Smartphone",
+      "description": "Un smartphone à coque satinée, écran allumé et modules de caméra : il pivote au survol pour montrer son dos. (3D, tech)",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/model-3d.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/3d/smartphone.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/3d/smartphone.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Smartphone",
+        "description": "Un smartphone à coque satinée, écran allumé et modules de caméra : il pivote au survol pour montrer son dos.",
+        "category": "3d",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "téléphone",
+          "smartphone",
+          "mobile",
+          "app",
+          "tech",
+          "écran"
+        ]
+      }
+    },
+    {
+      "name": "3d-mouse",
+      "type": "registry:ui",
+      "title": "Souris",
+      "description": "Une souris galbée aux couleurs du thème : la molette roule au survol. (3D, tech)",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/model-3d.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/3d/mouse.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/3d/mouse.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Souris",
+        "description": "Une souris galbée aux couleurs du thème : la molette roule au survol.",
+        "category": "3d",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "souris",
+          "mouse",
+          "ordinateur",
+          "clic",
+          "bureau",
+          "tech"
+        ]
+      }
+    },
+    {
+      "name": "3d-orb",
+      "type": "registry:ui",
+      "title": "Orbe Ifa",
+      "description": "La tête d'Ifa : une sphère de verre sombre nuageuse aux couleurs du thème, ses yeux en amande et la chaîne d'agumaga qui tourne autour. (3D, marque)",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/model-3d.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/3d/orb.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/3d/orb.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Orbe Ifa",
+        "description": "La tête d'Ifa : une sphère de verre sombre nuageuse aux couleurs du thème, ses yeux en amande et la chaîne d'agumaga qui tourne autour.",
+        "category": "3d",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "ifa",
+          "orbe",
+          "orb",
+          "agent",
+          "ia",
+          "assistant",
+          "tête",
+          "agumaga"
+        ]
+      }
+    },
+    {
+      "name": "3d-rosette",
+      "type": "registry:ui",
+      "title": "Rosette Dahomey",
+      "description": "La rosette de Dahomey Design : un insigne festonné cerclé d'argent, une étoile au cœur et deux rubans. Elle tourne au survol. (3D, marque)",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/model-3d.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/3d/rosette.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/3d/rosette.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Rosette Dahomey",
+        "description": "La rosette de Dahomey Design : un insigne festonné cerclé d'argent, une étoile au cœur et deux rubans. Elle tourne au survol.",
+        "category": "3d",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "rosette",
+          "badge",
+          "insigne",
+          "vérifié",
+          "récompense",
+          "dahomey",
+          "marque"
+        ]
+      }
+    },
+    {
+      "name": "3d-fa-sign",
+      "type": "registry:ui",
+      "title": "Signe du Fa",
+      "description": "Un signe du Fa tracé sur un plateau de divination sculpté : deux colonnes de quatre marques, simples ou doubles. Les marques se lèvent au survol. (3D, marque)",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/model-3d.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/3d/fa-sign.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/3d/fa-sign.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Signe du Fa",
+        "description": "Un signe du Fa tracé sur un plateau de divination sculpté : deux colonnes de quatre marques, simples ou doubles. Les marques se lèvent au survol.",
+        "category": "3d",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "fa",
+          "ifa",
+          "signe",
+          "divination",
+          "plateau",
+          "bénin",
+          "du"
+        ]
+      }
+    },
+    {
+      "name": "3d-bulb",
+      "type": "registry:ui",
+      "title": "Ampoule",
+      "description": "Une ampoule de verre dépoli sur culot d'acier, au filament aux couleurs du thème : elle s'illumine et vibre au survol. (3D, objets)",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/model-3d.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/3d/bulb.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/3d/bulb.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Ampoule",
+        "description": "Une ampoule de verre dépoli sur culot d'acier, au filament aux couleurs du thème : elle s'illumine et vibre au survol.",
+        "category": "3d",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "ampoule",
+          "idée",
+          "lumière",
+          "innovation",
+          "bulb",
+          "créativité"
+        ]
+      }
+    },
+    {
+      "name": "3d-gift",
+      "type": "registry:ui",
+      "title": "Cadeau",
+      "description": "Une boîte cadeau nouée d'un ruban plat : le couvercle se soulève au survol. (3D, objets)",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/model-3d.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/3d/gift.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/3d/gift.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Cadeau",
+        "description": "Une boîte cadeau nouée d'un ruban plat : le couvercle se soulève au survol.",
+        "category": "3d",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "cadeau",
+          "gift",
+          "offre",
+          "promo",
+          "récompense",
+          "fête"
+        ]
+      }
+    },
+    {
+      "name": "3d-padlock",
+      "type": "registry:ui",
+      "title": "Cadenas",
+      "description": "Un cadenas au corps aux couleurs du thème et à l'anse d'acier : il s'ouvre au survol. (3D, objets)",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/model-3d.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/3d/padlock.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/3d/padlock.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Cadenas",
+        "description": "Un cadenas au corps aux couleurs du thème et à l'anse d'acier : il s'ouvre au survol.",
+        "category": "3d",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "cadenas",
+          "sécurité",
+          "confidentialité",
+          "verrou",
+          "mot de passe",
+          "lock"
+        ]
+      }
+    },
+    {
+      "name": "3d-bell",
+      "type": "registry:ui",
+      "title": "Cloche",
+      "description": "Une cloche de notification aux couleurs du thème et son battant d'argent : elle sonne au survol. (3D, objets)",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/model-3d.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/3d/bell.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/3d/bell.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Cloche",
+        "description": "Une cloche de notification aux couleurs du thème et son battant d'argent : elle sonne au survol.",
+        "category": "3d",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "cloche",
+          "notification",
+          "alerte",
+          "rappel",
+          "bell",
+          "nouveau"
+        ]
+      }
+    },
+    {
+      "name": "3d-envelope",
+      "type": "registry:ui",
+      "title": "Enveloppe",
+      "description": "Une enveloppe fermée d'un cachet aux couleurs du thème : le rabat s'ouvre et la lettre sort au survol. (3D, objets)",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/model-3d.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/3d/envelope.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/3d/envelope.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Enveloppe",
+        "description": "Une enveloppe fermée d'un cachet aux couleurs du thème : le rabat s'ouvre et la lettre sort au survol.",
+        "category": "3d",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "enveloppe",
+          "email",
+          "message",
+          "courrier",
+          "newsletter",
+          "contact"
+        ]
+      }
+    },
+    {
+      "name": "3d-rocket",
+      "type": "registry:ui",
+      "title": "Fusée",
+      "description": "Une fusée au fuselage blanc, ailerons aux couleurs du thème et hublot cerclé d'argent : elle décolle au survol. (3D, objets)",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/model-3d.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/3d/rocket.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/3d/rocket.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Fusée",
+        "description": "Une fusée au fuselage blanc, ailerons aux couleurs du thème et hublot cerclé d'argent : elle décolle au survol.",
+        "category": "3d",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "fusée",
+          "lancement",
+          "startup",
+          "croissance",
+          "rocket",
+          "décollage"
+        ]
+      }
+    },
+    {
+      "name": "3d-magnifier",
+      "type": "registry:ui",
+      "title": "Loupe",
+      "description": "Une loupe à lentille de verre cerclée d'argent et manche aux couleurs du thème : elle se penche au survol. (3D, objets)",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/model-3d.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/3d/magnifier.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/3d/magnifier.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Loupe",
+        "description": "Une loupe à lentille de verre cerclée d'argent et manche aux couleurs du thème : elle se penche au survol.",
+        "category": "3d",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "loupe",
+          "recherche",
+          "search",
+          "trouver",
+          "zoom",
+          "analyse"
+        ]
+      }
+    },
+    {
+      "name": "3d-plant",
+      "type": "registry:ui",
+      "title": "Plante",
+      "description": "Une plante en pot émaillé aux couleurs du thème, aux larges feuilles : elles se balancent au survol. (3D, objets)",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/model-3d.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/3d/plant.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/3d/plant.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Plante",
+        "description": "Une plante en pot émaillé aux couleurs du thème, aux larges feuilles : elles se balancent au survol.",
+        "category": "3d",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "plante",
+          "pot",
+          "nature",
+          "croissance",
+          "déco",
+          "bureau"
+        ]
+      }
+    },
+    {
+      "name": "3d-cup",
+      "type": "registry:ui",
+      "title": "Tasse de café",
+      "description": "Une tasse en céramique émaillée aux couleurs du thème sur sa soucoupe, café fumant : elle se soulève au survol. (3D, objets)",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/model-3d.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/3d/cup.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/3d/cup.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Tasse de café",
+        "description": "Une tasse en céramique émaillée aux couleurs du thème sur sa soucoupe, café fumant : elle se soulève au survol.",
+        "category": "3d",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "tasse",
+          "café",
+          "pause",
+          "thé",
+          "boisson",
+          "cup"
+        ]
+      }
+    },
+    {
+      "name": "3d-trophy",
+      "type": "registry:ui",
+      "title": "Trophée",
+      "description": "Une coupe en argent poli à deux anses sur un socle aux couleurs du thème : elle tourne au survol. (3D, objets)",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/model-3d.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/3d/trophy.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/3d/trophy.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Trophée",
+        "description": "Une coupe en argent poli à deux anses sur un socle aux couleurs du thème : elle tourne au survol.",
+        "category": "3d",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "trophée",
+          "coupe",
+          "victoire",
+          "succès",
+          "récompense",
+          "objectif"
+        ]
+      }
+    },
+    {
+      "name": "3d-calabash",
+      "type": "registry:ui",
+      "title": "Calebasse",
+      "description": "Une calebasse ronde à couvercle, gravée de bandes et de chevrons aux couleurs du thème : le couvercle se soulève au survol. (3D, afrique)",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/model-3d.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/3d/calabash.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/3d/calabash.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Calebasse",
+        "description": "Une calebasse ronde à couvercle, gravée de bandes et de chevrons aux couleurs du thème : le couvercle se soulève au survol.",
+        "category": "3d",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "calebasse",
+          "gourde",
+          "afrique",
+          "bénin",
+          "artisanat",
+          "récipient"
+        ]
+      }
+    },
+    {
+      "name": "3d-jar",
+      "type": "registry:ui",
+      "title": "Canari",
+      "description": "Un canari, la jarre à eau en terre cuite, panse ronde et col évasé, incisée de cercles, sur son anneau tressé : il s'incline au survol. (3D, afrique)",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/model-3d.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/3d/jar.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/3d/jar.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Canari",
+        "description": "Un canari, la jarre à eau en terre cuite, panse ronde et col évasé, incisée de cercles, sur son anneau tressé : il s'incline au survol.",
+        "category": "3d",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "canari",
+          "jarre",
+          "poterie",
+          "terre cuite",
+          "eau",
+          "afrique"
+        ]
+      }
+    },
+    {
+      "name": "3d-hut",
+      "type": "registry:ui",
+      "title": "Case ronde",
+      "description": "Une case ronde aux murs de terre et à la bande peinte aux couleurs du thème, sous un toit de chaume conique : le toit se soulève au survol. (3D, afrique)",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/model-3d.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/3d/hut.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/3d/hut.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Case ronde",
+        "description": "Une case ronde aux murs de terre et à la bande peinte aux couleurs du thème, sous un toit de chaume conique : le toit se soulève au survol.",
+        "category": "3d",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "case",
+          "maison",
+          "habitat",
+          "village",
+          "afrique",
+          "architecture"
+        ]
+      }
+    },
+    {
+      "name": "3d-cowrie",
+      "type": "registry:ui",
+      "title": "Cauri",
+      "description": "Un cauri au dos laqué et à l'ouverture dentelée, posé sur un coussin aux couleurs du thème : il tourne au survol. (3D, afrique)",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/model-3d.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/3d/cowrie.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/3d/cowrie.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Cauri",
+        "description": "Un cauri au dos laqué et à l'ouverture dentelée, posé sur un coussin aux couleurs du thème : il tourne au survol.",
+        "category": "3d",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "cauri",
+          "coquillage",
+          "monnaie",
+          "divination",
+          "afrique",
+          "bénin"
+        ]
+      }
+    },
+    {
+      "name": "3d-djembe",
+      "type": "registry:ui",
+      "title": "Djembé",
+      "description": "Un djembé sculpté : fût de bois en calice, peau tendue, cordage tressé aux couleurs du thème. Il bat au survol. (3D, afrique)",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/model-3d.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/3d/djembe.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/3d/djembe.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Djembé",
+        "description": "Un djembé sculpté : fût de bois en calice, peau tendue, cordage tressé aux couleurs du thème. Il bat au survol.",
+        "category": "3d",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "djembé",
+          "djembe",
+          "tambour",
+          "musique",
+          "afrique",
+          "percussion",
+          "rythme"
+        ]
+      }
+    },
+    {
+      "name": "3d-kora",
+      "type": "registry:ui",
+      "title": "Kora",
+      "description": "Une kora : la grande calebasse tendue de peau, le long manche, le chevalet et l'éventail des vingt et une cordes. Les cordes vibrent au survol. (3D, afrique)",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/model-3d.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/3d/kora.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/3d/kora.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Kora",
+        "description": "Une kora : la grande calebasse tendue de peau, le long manche, le chevalet et l'éventail des vingt et une cordes. Les cordes vibrent au survol.",
+        "category": "3d",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "kora",
+          "harpe",
+          "musique",
+          "griot",
+          "afrique",
+          "mandingue",
+          "cordes"
+        ]
+      }
+    },
+    {
+      "name": "3d-mask",
+      "type": "registry:ui",
+      "title": "Masque géométrique",
+      "description": "Un masque géométrique sculpté sur son socle, aux bandes peintes aux couleurs du thème : une forme abstraite, sans copier de masque rituel. Il s'incline au survol. (3D, afrique)",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/model-3d.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/3d/mask.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/3d/mask.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Masque géométrique",
+        "description": "Un masque géométrique sculpté sur son socle, aux bandes peintes aux couleurs du thème : une forme abstraite, sans copier de masque rituel. Il s'incline au survol.",
+        "category": "3d",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "masque",
+          "sculpture",
+          "art",
+          "afrique",
+          "géométrique",
+          "bois"
+        ]
+      }
+    },
+    {
+      "name": "3d-stool",
+      "type": "registry:ui",
+      "title": "Tabouret sculpté",
+      "description": "Un tabouret sculpté d'une pièce : assise incurvée, colonne centrale et quatre piliers, une bande peinte aux couleurs du thème. Il tourne au survol. (3D, afrique)",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/model-3d.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/3d/stool.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/3d/stool.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Tabouret sculpté",
+        "description": "Un tabouret sculpté d'une pièce : assise incurvée, colonne centrale et quatre piliers, une bande peinte aux couleurs du thème. Il tourne au survol.",
+        "category": "3d",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "tabouret",
+          "siège",
+          "sculpture",
+          "bois",
+          "afrique",
+          "artisanat"
+        ]
+      }
+    }
+  ]
+}

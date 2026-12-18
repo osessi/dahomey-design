@@ -1,0 +1,821 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dahomey",
+  "homepage": "https://design.dahomey.dev",
+  "items": [
+    {
+      "name": "panelui-bar-picker",
+      "type": "registry:ui",
+      "title": "Sélecteur en colonnes de lumières",
+      "description": "Une courte série de valeurs en colonnes de petites lumières ; on en choisit une au clic ou au clavier.",
+      "dependencies": [
+        "@base-ui/react",
+        "tailwind-variants"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/panelui/bar-picker.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/panelui/bar-picker.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Sélecteur en colonnes de lumières",
+        "description": "Une courte série de valeurs en colonnes de petites lumières ; on en choisit une au clic ou au clavier.",
+        "category": "composants",
+        "source": "panelui",
+        "family": "controles",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Khalid Abdi"
+      }
+    },
+    {
+      "name": "panelui-button",
+      "type": "registry:ui",
+      "title": "Button",
+      "description": "Something to press, in the weight its action deserves, with a spinner for while it works.",
+      "dependencies": [
+        "@base-ui/react",
+        "tailwind-variants"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/panelui/button.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/panelui/button.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Button",
+        "description": "Something to press, in the weight its action deserves, with a spinner for while it works.",
+        "category": "composants",
+        "source": "panelui",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Khalid Abdi"
+      }
+    },
+    {
+      "name": "panelui-choice-cards",
+      "type": "registry:ui",
+      "title": "Cartes de choix illustrées",
+      "description": "Une option parmi quelques-unes, chacune montrée par un petit dessin de ce qu'elle fait.",
+      "dependencies": [
+        "@base-ui/react",
+        "tailwind-variants"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/panelui/choice-cards.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/panelui/choice-cards.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Cartes de choix illustrées",
+        "description": "Une option parmi quelques-unes, chacune montrée par un petit dessin de ce qu'elle fait.",
+        "category": "composants",
+        "source": "panelui",
+        "family": "controles",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Khalid Abdi"
+      }
+    },
+    {
+      "name": "panelui-command-dock",
+      "type": "registry:ui",
+      "title": "Recherche qui s'ouvre depuis un bouton",
+      "description": "Un petit bouton qui s'ouvre en champ de recherche ; les réponses arrivent dessous, une ligne après l'autre.",
+      "dependencies": [
+        "@base-ui/react",
+        "tailwind-variants"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/panelui/command-dock.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/panelui/command-dock.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Recherche qui s'ouvre depuis un bouton",
+        "description": "Un petit bouton qui s'ouvre en champ de recherche ; les réponses arrivent dessous, une ligne après l'autre.",
+        "category": "composants",
+        "source": "panelui",
+        "family": "ia",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Khalid Abdi"
+      }
+    },
+    {
+      "name": "panelui-exchange",
+      "type": "registry:ui",
+      "title": "Convertisseur de devises en deux cartes",
+      "description": "Un montant dans une devise et sa conversion dans une autre, en deux cartes qui échangent leur place.",
+      "dependencies": [
+        "tailwind-variants"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/panelui-scroll-area.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/panelui/exchange/index.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/panelui/exchange/index.tsx"
+        },
+        {
+          "path": "registry/dahomey/panelui/exchange/parse.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/panelui/exchange/parse.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Convertisseur de devises en deux cartes",
+        "description": "Un montant dans une devise et sa conversion dans une autre, en deux cartes qui échangent leur place.",
+        "category": "composants",
+        "source": "panelui",
+        "family": "finance",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Khalid Abdi",
+        "review": [
+          "canvas colours"
+        ]
+      }
+    },
+    {
+      "name": "panelui-inspector",
+      "type": "registry:ui",
+      "title": "Panneau d'inspection d'éditeur",
+      "description": "Le panneau de réglages à côté du canevas d'un éditeur : un rail d'icônes, chacune ouvrant une page de réglages titrés.",
+      "dependencies": [
+        "@base-ui/react",
+        "tailwind-variants"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/panelui/inspector.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/panelui/inspector.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Panneau d'inspection d'éditeur",
+        "description": "Le panneau de réglages à côté du canevas d'un éditeur : un rail d'icônes, chacune ouvrant une page de réglages titrés.",
+        "category": "composants",
+        "source": "panelui",
+        "family": "editeur",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Khalid Abdi"
+      }
+    },
+    {
+      "name": "panelui-micro",
+      "type": "registry:ui",
+      "title": "Pastilles de lecture et de contrôle",
+      "description": "Des pastilles qui tiennent une petite valeur ou un contrôle : un compteur et sa tendance, un anneau, un minutage, une lecture.",
+      "dependencies": [
+        "tailwind-variants"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/panelui-rolling-number.json",
+        "https://design.dahomey.dev/r/panelui-switch.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/panelui/micro.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/panelui/micro.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Pastilles de lecture et de contrôle",
+        "description": "Des pastilles qui tiennent une petite valeur ou un contrôle : un compteur et sa tendance, un anneau, un minutage, une lecture.",
+        "category": "composants",
+        "source": "panelui",
+        "family": "pastilles",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Khalid Abdi"
+      }
+    },
+    {
+      "name": "panelui-range-meter",
+      "type": "registry:ui",
+      "title": "Règle de mesure graduée",
+      "description": "Une valeur lue sur une règle de traits qui monte à l'endroit de la valeur, avec le nombre au-dessus ; réglable ou en lecture seule.",
+      "dependencies": [
+        "@base-ui/react",
+        "tailwind-variants"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/panelui/range-meter.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/panelui/range-meter.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Règle de mesure graduée",
+        "description": "Une valeur lue sur une règle de traits qui monte à l'endroit de la valeur, avec le nombre au-dessus ; réglable ou en lecture seule.",
+        "category": "composants",
+        "source": "panelui",
+        "family": "controles",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Khalid Abdi"
+      }
+    },
+    {
+      "name": "panelui-rolling-number",
+      "type": "registry:ui",
+      "title": "Rolling Number",
+      "description": "A number whose digits roll to their new values.",
+      "dependencies": [
+        "@base-ui/react",
+        "tailwind-variants"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/panelui/rolling-number.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/panelui/rolling-number.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Rolling Number",
+        "description": "A number whose digits roll to their new values.",
+        "category": "composants",
+        "source": "panelui",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Khalid Abdi"
+      }
+    },
+    {
+      "name": "panelui-scroll-area",
+      "type": "registry:ui",
+      "title": "Scroll Area",
+      "description": "A box that scrolls, with a thin scrollbar laid over its content in place of the browser's own.",
+      "dependencies": [
+        "@base-ui/react",
+        "tailwind-variants"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/panelui/scroll-area.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/panelui/scroll-area.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Scroll Area",
+        "description": "A box that scrolls, with a thin scrollbar laid over its content in place of the browser's own.",
+        "category": "composants",
+        "source": "panelui",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Khalid Abdi"
+      }
+    },
+    {
+      "name": "panelui-sheet",
+      "type": "registry:ui",
+      "title": "Sheet",
+      "description": "A panel that rises from an edge of the screen, floating clear of it, and leaves with a swipe.",
+      "dependencies": [
+        "@base-ui/react",
+        "tailwind-variants"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/panelui/sheet.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/panelui/sheet.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Sheet",
+        "description": "A panel that rises from an edge of the screen, floating clear of it, and leaves with a swipe.",
+        "category": "composants",
+        "source": "panelui",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Khalid Abdi",
+        "review": [
+          "glass"
+        ]
+      }
+    },
+    {
+      "name": "panelui-slider",
+      "type": "registry:ui",
+      "title": "Slider",
+      "description": "A number set by dragging along a track, with its name and value written inside it.",
+      "dependencies": [
+        "@base-ui/react",
+        "tailwind-variants"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/panelui/slider.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/panelui/slider.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Slider",
+        "description": "A number set by dragging along a track, with its name and value written inside it.",
+        "category": "composants",
+        "source": "panelui",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Khalid Abdi",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "panelui-switch",
+      "type": "registry:ui",
+      "title": "Switch",
+      "description": "On or off, for a setting that takes effect the moment it changes.",
+      "dependencies": [
+        "@base-ui/react",
+        "tailwind-variants"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/panelui/switch.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/panelui/switch.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Switch",
+        "description": "On or off, for a setting that takes effect the moment it changes.",
+        "category": "composants",
+        "source": "panelui",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Khalid Abdi"
+      }
+    },
+    {
+      "name": "panelui-thinking-orbs",
+      "type": "registry:ui",
+      "title": "Orbe de points qui pense",
+      "description": "Un essaim de points qui prend une forme différente pour chaque chose que fait l'agent : écouter, chercher, réfléchir, répondre.",
+      "dependencies": [
+        "@base-ui/react",
+        "tailwind-variants"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/panelui/thinking-orbs/index.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/panelui/thinking-orbs/index.tsx"
+        },
+        {
+          "path": "registry/dahomey/panelui/thinking-orbs/orbs.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/panelui/thinking-orbs/orbs.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Orbe de points qui pense",
+        "description": "Un essaim de points qui prend une forme différente pour chaque chose que fait l'agent : écouter, chercher, réfléchir, répondre.",
+        "category": "composants",
+        "source": "panelui",
+        "family": "ia",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Khalid Abdi",
+        "review": [
+          "canvas colours"
+        ]
+      }
+    },
+    {
+      "name": "panelui-timeline",
+      "type": "registry:ui",
+      "title": "Timeline",
+      "description": "Time laid out left to right: tracks of clips under a ruler, with a playhead.",
+      "dependencies": [
+        "@base-ui/react",
+        "tailwind-variants"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/panelui-slider.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/panelui/timeline.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/panelui/timeline.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Timeline",
+        "description": "Time laid out left to right: tracks of clips under a ruler, with a playhead.",
+        "category": "composants",
+        "source": "panelui",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Khalid Abdi",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "panelui-toolbar",
+      "type": "registry:ui",
+      "title": "Toolbar",
+      "description": "A strip of tools and actions for an editor, with one tool chosen at a time.",
+      "dependencies": [
+        "@base-ui/react",
+        "tailwind-variants"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/panelui/toolbar.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/panelui/toolbar.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Toolbar",
+        "description": "A strip of tools and actions for an editor, with one tool chosen at a time.",
+        "category": "composants",
+        "source": "panelui",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Khalid Abdi",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "panelui-workbench",
+      "type": "registry:ui",
+      "title": "Cadre d'éditeur complet",
+      "description": "Le cadre d'un éditeur : le canevas avec l'œuvre, une barre d'outils, l'inspecteur à côté et une frise en bas.",
+      "dependencies": [
+        "@base-ui/react",
+        "tailwind-variants"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/panelui-sheet.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/panelui/workbench.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/panelui/workbench.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Cadre d'éditeur complet",
+        "description": "Le cadre d'un éditeur : le canevas avec l'œuvre, une barre d'outils, l'inspecteur à côté et une frise en bas.",
+        "category": "composants",
+        "source": "panelui",
+        "family": "editeur",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Khalid Abdi",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "panelui-xy-pad",
+      "type": "registry:ui",
+      "title": "Pavé XY pour deux valeurs à la fois",
+      "description": "Deux nombres réglés d'un seul geste : un point qu'on déplace sur un champ à grille de points, avec axes et repères qui le suivent.",
+      "dependencies": [
+        "@base-ui/react",
+        "tailwind-variants"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/panelui/xy-pad.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/panelui/xy-pad.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Pavé XY pour deux valeurs à la fois",
+        "description": "Deux nombres réglés d'un seul geste : un point qu'on déplace sur un champ à grille de points, avec axes et repères qui le suivent.",
+        "category": "composants",
+        "source": "panelui",
+        "family": "controles",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Khalid Abdi"
+      }
+    }
+  ]
+}

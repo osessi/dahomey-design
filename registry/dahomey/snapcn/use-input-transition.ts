@@ -1,0 +1,75 @@
+"use client";
+
+/**
+ * UI Input, from snapcn (https://snapcn.dev).
+ * Copyright (c) 2026 Sri Nath (snap-cn). MIT licence.
+ * Adapted for Dahomey Design: Dahomey tokens and paths. See THIRD_PARTY.md.
+ */
+
+import {
+  type InputState,
+  type InputStyle,
+  inputStyle,
+  inputStyleContext,
+} from "./input";
+import {
+  easings,
+  mixOklch,
+  type SnapCnTheme,
+  type Step,
+  useSnapCnTheme,
+  useStateTransition,
+} from "./lib";
+
+export const DEFAULT_DURATION = 8;
+
+export function tweenInputStyle(
+  a: InputStyle,
+  b: InputStyle,
+  t: number,
+): InputStyle {
+  return {
+    ringWidth: a.ringWidth + (b.ringWidth - a.ringWidth) * t,
+    caretOpacity: a.caretOpacity + (b.caretOpacity - a.caretOpacity) * t,
+    valueReveal: a.valueReveal + (b.valueReveal - a.valueReveal) * t,
+    placeholderOpacity:
+      a.placeholderOpacity + (b.placeholderOpacity - a.placeholderOpacity) * t,
+    borderColor: mixOklch(a.borderColor, b.borderColor, t),
+    ringColor: mixOklch(a.ringColor, b.ringColor, t),
+    background: mixOklch(a.background, b.background, t),
+  };
+}
+
+export interface InputTransitionOptions {
+  theme?: Partial<SnapCnTheme>;
+  mode?: "light" | "dark";
+  primary?: string;
+  speed?: number;
+  defaultDuration?: number;
+}
+
+export function useInputTransition(
+  steps: Step<InputState>[],
+  opts: InputTransitionOptions = {},
+): InputStyle {
+  const {
+    theme: themeOverride,
+    mode,
+    primary,
+    speed = 1,
+    defaultDuration = DEFAULT_DURATION,
+  } = opts;
+  const theme = useSnapCnTheme(
+    { ...themeOverride, ...(primary ? { primary } : {}) },
+    mode,
+  );
+  const ctx = inputStyleContext(theme);
+  const { from, to, progress } = useStateTransition(
+    steps,
+    "idle",
+    speed,
+    defaultDuration,
+  );
+  const t = easings.out(progress);
+  return tweenInputStyle(inputStyle(from, ctx), inputStyle(to, ctx), t);
+}

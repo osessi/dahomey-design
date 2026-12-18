@@ -1,0 +1,1953 @@
+/*
+ * Wideset styles, from Wideset (https://wideset.co).
+ * Copyright 2026 Widelab. Apache-2.0 licence.
+ * Adapted for Dahomey Design: Dahomey tokens and paths. See THIRD_PARTY.md.
+ */
+/* Wideset tokens and utilities, drawn with Dahomey's tokens (see scripts/import-registry/sources/wideset-css.mjs). */
+@theme inline {
+  --background-color-ws-dynamic-danger-default: var(--ws-dynamic-fill-danger-default);
+  --outline-color-ws-dynamic-danger-default: var(--ws-dynamic-fill-danger-default);
+  --background-color-ws-dynamic-danger-disabled: var(--ws-dynamic-fill-danger-disabled);
+  --outline-color-ws-dynamic-danger-disabled: var(--ws-dynamic-fill-danger-disabled);
+  --background-color-ws-dynamic-danger-hover: var(--ws-dynamic-fill-danger-hover);
+  --outline-color-ws-dynamic-danger-hover: var(--ws-dynamic-fill-danger-hover);
+  --background-color-ws-dynamic-danger-pressed: var(--ws-dynamic-fill-danger-pressed);
+  --outline-color-ws-dynamic-danger-pressed: var(--ws-dynamic-fill-danger-pressed);
+  --background-color-ws-dynamic-danger-alpha-default: var(--ws-dynamic-fill-danger-alpha-default);
+  --outline-color-ws-dynamic-danger-alpha-default: var(--ws-dynamic-fill-danger-alpha-default);
+  --background-color-ws-dynamic-danger-alpha-hover: var(--ws-dynamic-fill-danger-alpha-hover);
+  --outline-color-ws-dynamic-danger-alpha-hover: var(--ws-dynamic-fill-danger-alpha-hover);
+  --background-color-ws-dynamic-danger-alpha-pressed: var(--ws-dynamic-fill-danger-alpha-pressed);
+  --outline-color-ws-dynamic-danger-alpha-pressed: var(--ws-dynamic-fill-danger-alpha-pressed);
+  --background-color-ws-dynamic-danger-alpha-strong-default: var( --ws-dynamic-fill-danger-alpha-strong-default );
+  --outline-color-ws-dynamic-danger-alpha-strong-default: var( --ws-dynamic-fill-danger-alpha-strong-default );
+  --background-color-ws-dynamic-danger-alpha-strong-hover: var( --ws-dynamic-fill-danger-alpha-strong-hover );
+  --outline-color-ws-dynamic-danger-alpha-strong-hover: var( --ws-dynamic-fill-danger-alpha-strong-hover );
+  --background-color-ws-dynamic-danger-alpha-strong-pressed: var( --ws-dynamic-fill-danger-alpha-strong-pressed );
+  --outline-color-ws-dynamic-danger-alpha-strong-pressed: var( --ws-dynamic-fill-danger-alpha-strong-pressed );
+  --background-color-ws-dynamic-inverse-default: var(--ws-dynamic-fill-inverse-default);
+  --outline-color-ws-dynamic-inverse-default: var(--ws-dynamic-fill-inverse-default);
+  --background-color-ws-dynamic-inverse-disabled: var(--ws-dynamic-fill-inverse-disabled);
+  --outline-color-ws-dynamic-inverse-disabled: var(--ws-dynamic-fill-inverse-disabled);
+  --background-color-ws-dynamic-inverse-hover: var(--ws-dynamic-fill-inverse-hover);
+  --outline-color-ws-dynamic-inverse-hover: var(--ws-dynamic-fill-inverse-hover);
+  --background-color-ws-dynamic-inverse-pressed: var(--ws-dynamic-fill-inverse-pressed);
+  --outline-color-ws-dynamic-inverse-pressed: var(--ws-dynamic-fill-inverse-pressed);
+  --background-color-ws-dynamic-inverse-alpha-default: var(--ws-dynamic-fill-inverse-alpha-default);
+  --outline-color-ws-dynamic-inverse-alpha-default: var(--ws-dynamic-fill-inverse-alpha-default);
+  --background-color-ws-dynamic-inverse-alpha-hover: var(--ws-dynamic-fill-inverse-alpha-hover);
+  --outline-color-ws-dynamic-inverse-alpha-hover: var(--ws-dynamic-fill-inverse-alpha-hover);
+  --background-color-ws-dynamic-inverse-alpha-pressed: var(--ws-dynamic-fill-inverse-alpha-pressed);
+  --outline-color-ws-dynamic-inverse-alpha-pressed: var(--ws-dynamic-fill-inverse-alpha-pressed);
+  --background-color-ws-dynamic-inverse-alpha-strong-default: var( --ws-dynamic-fill-inverse-alpha-strong-default );
+  --outline-color-ws-dynamic-inverse-alpha-strong-default: var( --ws-dynamic-fill-inverse-alpha-strong-default );
+  --background-color-ws-dynamic-inverse-alpha-strong-hover: var( --ws-dynamic-fill-inverse-alpha-strong-hover );
+  --outline-color-ws-dynamic-inverse-alpha-strong-hover: var( --ws-dynamic-fill-inverse-alpha-strong-hover );
+  --background-color-ws-dynamic-inverse-alpha-strong-pressed: var( --ws-dynamic-fill-inverse-alpha-strong-pressed );
+  --outline-color-ws-dynamic-inverse-alpha-strong-pressed: var( --ws-dynamic-fill-inverse-alpha-strong-pressed );
+  --background-color-ws-dynamic-primary-default: var(--ws-dynamic-fill-primary-default);
+  --outline-color-ws-dynamic-primary-default: var(--ws-dynamic-fill-primary-default);
+  --background-color-ws-dynamic-primary-disabled: var(--ws-dynamic-fill-primary-disabled);
+  --outline-color-ws-dynamic-primary-disabled: var(--ws-dynamic-fill-primary-disabled);
+  --background-color-ws-dynamic-primary-hover: var(--ws-dynamic-fill-primary-hover);
+  --outline-color-ws-dynamic-primary-hover: var(--ws-dynamic-fill-primary-hover);
+  --background-color-ws-dynamic-primary-pressed: var(--ws-dynamic-fill-primary-pressed);
+  --outline-color-ws-dynamic-primary-pressed: var(--ws-dynamic-fill-primary-pressed);
+  --background-color-ws-dynamic-primary-alpha-default: var(--ws-dynamic-fill-primary-alpha-default);
+  --outline-color-ws-dynamic-primary-alpha-default: var(--ws-dynamic-fill-primary-alpha-default);
+  --background-color-ws-dynamic-primary-alpha-hover: var(--ws-dynamic-fill-primary-alpha-hover);
+  --outline-color-ws-dynamic-primary-alpha-hover: var(--ws-dynamic-fill-primary-alpha-hover);
+  --background-color-ws-dynamic-primary-alpha-pressed: var(--ws-dynamic-fill-primary-alpha-pressed);
+  --outline-color-ws-dynamic-primary-alpha-pressed: var(--ws-dynamic-fill-primary-alpha-pressed);
+  --background-color-ws-dynamic-primary-alpha-strong-default: var( --ws-dynamic-fill-primary-alpha-strong-default );
+  --outline-color-ws-dynamic-primary-alpha-strong-default: var( --ws-dynamic-fill-primary-alpha-strong-default );
+  --background-color-ws-dynamic-primary-alpha-strong-hover: var( --ws-dynamic-fill-primary-alpha-strong-hover );
+  --outline-color-ws-dynamic-primary-alpha-strong-hover: var( --ws-dynamic-fill-primary-alpha-strong-hover );
+  --background-color-ws-dynamic-primary-alpha-strong-pressed: var( --ws-dynamic-fill-primary-alpha-strong-pressed );
+  --outline-color-ws-dynamic-primary-alpha-strong-pressed: var( --ws-dynamic-fill-primary-alpha-strong-pressed );
+  --background-color-ws-dynamic-secondary-default: var(--ws-dynamic-fill-secondary-default);
+  --outline-color-ws-dynamic-secondary-default: var(--ws-dynamic-fill-secondary-default);
+  --background-color-ws-dynamic-secondary-disabled: var(--ws-dynamic-fill-secondary-disabled);
+  --outline-color-ws-dynamic-secondary-disabled: var(--ws-dynamic-fill-secondary-disabled);
+  --background-color-ws-dynamic-secondary-hover: var(--ws-dynamic-fill-secondary-hover);
+  --outline-color-ws-dynamic-secondary-hover: var(--ws-dynamic-fill-secondary-hover);
+  --background-color-ws-dynamic-secondary-pressed: var(--ws-dynamic-fill-secondary-pressed);
+  --outline-color-ws-dynamic-secondary-pressed: var(--ws-dynamic-fill-secondary-pressed);
+  --background-color-ws-dynamic-secondary-alpha-default: var( --ws-dynamic-fill-secondary-alpha-default );
+  --outline-color-ws-dynamic-secondary-alpha-default: var( --ws-dynamic-fill-secondary-alpha-default );
+  --background-color-ws-dynamic-secondary-alpha-disabled: var( --ws-dynamic-fill-secondary-alpha-disabled );
+  --outline-color-ws-dynamic-secondary-alpha-disabled: var( --ws-dynamic-fill-secondary-alpha-disabled );
+  --background-color-ws-dynamic-secondary-alpha-hover: var(--ws-dynamic-fill-secondary-alpha-hover);
+  --outline-color-ws-dynamic-secondary-alpha-hover: var(--ws-dynamic-fill-secondary-alpha-hover);
+  --background-color-ws-dynamic-secondary-alpha-pressed: var( --ws-dynamic-fill-secondary-alpha-pressed );
+  --outline-color-ws-dynamic-secondary-alpha-pressed: var( --ws-dynamic-fill-secondary-alpha-pressed );
+  --background-color-ws-dynamic-secondary-alpha-strong-default: var( --ws-dynamic-fill-secondary-alpha-strong-default );
+  --outline-color-ws-dynamic-secondary-alpha-strong-default: var( --ws-dynamic-fill-secondary-alpha-strong-default );
+  --background-color-ws-dynamic-secondary-alpha-strong-hover: var( --ws-dynamic-fill-secondary-alpha-strong-hover );
+  --outline-color-ws-dynamic-secondary-alpha-strong-hover: var( --ws-dynamic-fill-secondary-alpha-strong-hover );
+  --background-color-ws-dynamic-secondary-alpha-strong-pressed: var( --ws-dynamic-fill-secondary-alpha-strong-pressed );
+  --outline-color-ws-dynamic-secondary-alpha-strong-pressed: var( --ws-dynamic-fill-secondary-alpha-strong-pressed );
+  --background-color-ws-dynamic-success-default: var(--ws-dynamic-fill-success-default);
+  --outline-color-ws-dynamic-success-default: var(--ws-dynamic-fill-success-default);
+  --background-color-ws-dynamic-success-disabled: var(--ws-dynamic-fill-success-disabled);
+  --outline-color-ws-dynamic-success-disabled: var(--ws-dynamic-fill-success-disabled);
+  --background-color-ws-dynamic-success-hover: var(--ws-dynamic-fill-success-hover);
+  --outline-color-ws-dynamic-success-hover: var(--ws-dynamic-fill-success-hover);
+  --background-color-ws-dynamic-success-pressed: var(--ws-dynamic-fill-success-pressed);
+  --outline-color-ws-dynamic-success-pressed: var(--ws-dynamic-fill-success-pressed);
+  --background-color-ws-dynamic-success-alpha-default: var(--ws-dynamic-fill-success-alpha-default);
+  --outline-color-ws-dynamic-success-alpha-default: var(--ws-dynamic-fill-success-alpha-default);
+  --background-color-ws-dynamic-success-alpha-hover: var(--ws-dynamic-fill-success-alpha-hover);
+  --outline-color-ws-dynamic-success-alpha-hover: var(--ws-dynamic-fill-success-alpha-hover);
+  --background-color-ws-dynamic-success-alpha-pressed: var(--ws-dynamic-fill-success-alpha-pressed);
+  --outline-color-ws-dynamic-success-alpha-pressed: var(--ws-dynamic-fill-success-alpha-pressed);
+  --background-color-ws-dynamic-success-alpha-strong-default: var( --ws-dynamic-fill-success-alpha-strong-default );
+  --outline-color-ws-dynamic-success-alpha-strong-default: var( --ws-dynamic-fill-success-alpha-strong-default );
+  --background-color-ws-dynamic-success-alpha-strong-hover: var( --ws-dynamic-fill-success-alpha-strong-hover );
+  --outline-color-ws-dynamic-success-alpha-strong-hover: var( --ws-dynamic-fill-success-alpha-strong-hover );
+  --background-color-ws-dynamic-success-alpha-strong-pressed: var( --ws-dynamic-fill-success-alpha-strong-pressed );
+  --outline-color-ws-dynamic-success-alpha-strong-pressed: var( --ws-dynamic-fill-success-alpha-strong-pressed );
+  --background-color-ws-dynamic-tertiary-default: var(--ws-dynamic-fill-tertiary-default);
+  --outline-color-ws-dynamic-tertiary-default: var(--ws-dynamic-fill-tertiary-default);
+  --background-color-ws-dynamic-tertiary-disabled: var(--ws-dynamic-fill-tertiary-disabled);
+  --outline-color-ws-dynamic-tertiary-disabled: var(--ws-dynamic-fill-tertiary-disabled);
+  --background-color-ws-dynamic-tertiary-hover: var(--ws-dynamic-fill-tertiary-hover);
+  --outline-color-ws-dynamic-tertiary-hover: var(--ws-dynamic-fill-tertiary-hover);
+  --background-color-ws-dynamic-tertiary-pressed: var(--ws-dynamic-fill-tertiary-pressed);
+  --outline-color-ws-dynamic-tertiary-pressed: var(--ws-dynamic-fill-tertiary-pressed);
+  --background-color-ws-dynamic-tertiary-alpha-default: var( --ws-dynamic-fill-tertiary-alpha-default );
+  --outline-color-ws-dynamic-tertiary-alpha-default: var(--ws-dynamic-fill-tertiary-alpha-default);
+  --background-color-ws-dynamic-tertiary-alpha-hover: var(--ws-dynamic-fill-tertiary-alpha-hover);
+  --outline-color-ws-dynamic-tertiary-alpha-hover: var(--ws-dynamic-fill-tertiary-alpha-hover);
+  --background-color-ws-dynamic-tertiary-alpha-pressed: var( --ws-dynamic-fill-tertiary-alpha-pressed );
+  --outline-color-ws-dynamic-tertiary-alpha-pressed: var(--ws-dynamic-fill-tertiary-alpha-pressed);
+  --background-color-ws-dynamic-tertiary-alpha-strong-default: var( --ws-dynamic-fill-tertiary-alpha-strong-default );
+  --outline-color-ws-dynamic-tertiary-alpha-strong-default: var( --ws-dynamic-fill-tertiary-alpha-strong-default );
+  --background-color-ws-dynamic-tertiary-alpha-strong-hover: var( --ws-dynamic-fill-tertiary-alpha-strong-hover );
+  --outline-color-ws-dynamic-tertiary-alpha-strong-hover: var( --ws-dynamic-fill-tertiary-alpha-strong-hover );
+  --background-color-ws-dynamic-tertiary-alpha-strong-pressed: var( --ws-dynamic-fill-tertiary-alpha-strong-pressed );
+  --outline-color-ws-dynamic-tertiary-alpha-strong-pressed: var( --ws-dynamic-fill-tertiary-alpha-strong-pressed );
+  --border-color-ws-dynamic-danger-default: var(--ws-dynamic-stroke-danger-default);
+  --border-color-ws-dynamic-danger-disabled: var(--ws-dynamic-stroke-danger-disabled);
+  --border-color-ws-dynamic-danger-hover: var(--ws-dynamic-stroke-danger-hover);
+  --border-color-ws-dynamic-danger-pressed: var(--ws-dynamic-stroke-danger-pressed);
+  --border-color-ws-dynamic-danger-strong-default: var(--ws-dynamic-stroke-danger-strong-default);
+  --outline-color-ws-dynamic-danger-strong-default: var(--ws-dynamic-stroke-danger-strong-default);
+  --border-color-ws-dynamic-danger-strong-disabled: var(--ws-dynamic-stroke-danger-strong-disabled);
+  --outline-color-ws-dynamic-danger-strong-disabled: var( --ws-dynamic-stroke-danger-strong-disabled );
+  --border-color-ws-dynamic-danger-strong-hover: var(--ws-dynamic-stroke-danger-strong-hover);
+  --outline-color-ws-dynamic-danger-strong-hover: var(--ws-dynamic-stroke-danger-strong-hover);
+  --border-color-ws-dynamic-danger-strong-pressed: var(--ws-dynamic-stroke-danger-strong-pressed);
+  --outline-color-ws-dynamic-danger-strong-pressed: var(--ws-dynamic-stroke-danger-strong-pressed);
+  --border-color-ws-dynamic-inverse-default: var(--ws-dynamic-stroke-inverse-default);
+  --border-color-ws-dynamic-inverse-disabled: var(--ws-dynamic-stroke-inverse-disabled);
+  --border-color-ws-dynamic-inverse-hover: var(--ws-dynamic-stroke-inverse-hover);
+  --border-color-ws-dynamic-inverse-pressed: var(--ws-dynamic-stroke-inverse-pressed);
+  --border-color-ws-dynamic-inverse-strong-default: var(--ws-dynamic-stroke-inverse-strong-default);
+  --outline-color-ws-dynamic-inverse-strong-default: var( --ws-dynamic-stroke-inverse-strong-default );
+  --border-color-ws-dynamic-inverse-strong-disabled: var( --ws-dynamic-stroke-inverse-strong-disabled );
+  --outline-color-ws-dynamic-inverse-strong-disabled: var( --ws-dynamic-stroke-inverse-strong-disabled );
+  --border-color-ws-dynamic-inverse-strong-hover: var(--ws-dynamic-stroke-inverse-strong-hover);
+  --outline-color-ws-dynamic-inverse-strong-hover: var(--ws-dynamic-stroke-inverse-strong-hover);
+  --border-color-ws-dynamic-inverse-strong-pressed: var(--ws-dynamic-stroke-inverse-strong-pressed);
+  --outline-color-ws-dynamic-inverse-strong-pressed: var( --ws-dynamic-stroke-inverse-strong-pressed );
+  --border-color-ws-dynamic-primary-default: var(--ws-dynamic-stroke-primary-default);
+  --border-color-ws-dynamic-primary-disabled: var(--ws-dynamic-stroke-primary-disabled);
+  --border-color-ws-dynamic-primary-hover: var(--ws-dynamic-stroke-primary-hover);
+  --border-color-ws-dynamic-primary-pressed: var(--ws-dynamic-stroke-primary-pressed);
+  --border-color-ws-dynamic-primary-strong-default: var(--ws-dynamic-stroke-primary-strong-default);
+  --outline-color-ws-dynamic-primary-strong-default: var( --ws-dynamic-stroke-primary-strong-default );
+  --border-color-ws-dynamic-primary-strong-disabled: var( --ws-dynamic-stroke-primary-strong-disabled );
+  --outline-color-ws-dynamic-primary-strong-disabled: var( --ws-dynamic-stroke-primary-strong-disabled );
+  --border-color-ws-dynamic-primary-strong-hover: var(--ws-dynamic-stroke-primary-strong-hover);
+  --outline-color-ws-dynamic-primary-strong-hover: var(--ws-dynamic-stroke-primary-strong-hover);
+  --border-color-ws-dynamic-primary-strong-pressed: var(--ws-dynamic-stroke-primary-strong-pressed);
+  --outline-color-ws-dynamic-primary-strong-pressed: var( --ws-dynamic-stroke-primary-strong-pressed );
+  --border-color-ws-dynamic-secondary-default: var(--ws-dynamic-stroke-secondary-default);
+  --border-color-ws-dynamic-secondary-disabled: var(--ws-dynamic-stroke-secondary-disabled);
+  --border-color-ws-dynamic-secondary-hover: var(--ws-dynamic-stroke-secondary-hover);
+  --border-color-ws-dynamic-secondary-pressed: var(--ws-dynamic-stroke-secondary-pressed);
+  --border-color-ws-dynamic-secondary-strong-default: var( --ws-dynamic-stroke-secondary-strong-default );
+  --outline-color-ws-dynamic-secondary-strong-default: var( --ws-dynamic-stroke-secondary-strong-default );
+  --border-color-ws-dynamic-secondary-strong-disabled: var( --ws-dynamic-stroke-secondary-strong-disabled );
+  --outline-color-ws-dynamic-secondary-strong-disabled: var( --ws-dynamic-stroke-secondary-strong-disabled );
+  --border-color-ws-dynamic-secondary-strong-hover: var(--ws-dynamic-stroke-secondary-strong-hover);
+  --outline-color-ws-dynamic-secondary-strong-hover: var( --ws-dynamic-stroke-secondary-strong-hover );
+  --border-color-ws-dynamic-secondary-strong-pressed: var( --ws-dynamic-stroke-secondary-strong-pressed );
+  --outline-color-ws-dynamic-secondary-strong-pressed: var( --ws-dynamic-stroke-secondary-strong-pressed );
+  --border-color-ws-dynamic-success-default: var(--ws-dynamic-stroke-success-default);
+  --border-color-ws-dynamic-success-disabled: var(--ws-dynamic-stroke-success-disabled);
+  --border-color-ws-dynamic-success-hover: var(--ws-dynamic-stroke-success-hover);
+  --border-color-ws-dynamic-success-pressed: var(--ws-dynamic-stroke-success-pressed);
+  --border-color-ws-dynamic-success-strong-default: var(--ws-dynamic-stroke-success-strong-default);
+  --outline-color-ws-dynamic-success-strong-default: var( --ws-dynamic-stroke-success-strong-default );
+  --border-color-ws-dynamic-success-strong-disabled: var( --ws-dynamic-stroke-success-strong-disabled );
+  --outline-color-ws-dynamic-success-strong-disabled: var( --ws-dynamic-stroke-success-strong-disabled );
+  --border-color-ws-dynamic-success-strong-hover: var(--ws-dynamic-stroke-success-strong-hover);
+  --outline-color-ws-dynamic-success-strong-hover: var(--ws-dynamic-stroke-success-strong-hover);
+  --border-color-ws-dynamic-success-strong-pressed: var(--ws-dynamic-stroke-success-strong-pressed);
+  --outline-color-ws-dynamic-success-strong-pressed: var( --ws-dynamic-stroke-success-strong-pressed );
+  --text-color-ws-dynamic-danger-default: var(--ws-dynamic-text-danger-default);
+  --decoration-ws-dynamic-danger-default: var(--ws-dynamic-text-danger-default);
+  --text-decoration-color-ws-dynamic-danger-default: var(--ws-dynamic-text-danger-default);
+  --fill-ws-dynamic-danger-default: var(--ws-dynamic-text-danger-default);
+  --stroke-ws-dynamic-danger-default: var(--ws-dynamic-text-danger-default);
+  --text-color-ws-dynamic-danger-disabled: var(--ws-dynamic-text-danger-disabled);
+  --decoration-ws-dynamic-danger-disabled: var(--ws-dynamic-text-danger-disabled);
+  --text-decoration-color-ws-dynamic-danger-disabled: var(--ws-dynamic-text-danger-disabled);
+  --fill-ws-dynamic-danger-disabled: var(--ws-dynamic-text-danger-disabled);
+  --stroke-ws-dynamic-danger-disabled: var(--ws-dynamic-text-danger-disabled);
+  --text-color-ws-dynamic-danger-hover: var(--ws-dynamic-text-danger-hover);
+  --decoration-ws-dynamic-danger-hover: var(--ws-dynamic-text-danger-hover);
+  --text-decoration-color-ws-dynamic-danger-hover: var(--ws-dynamic-text-danger-hover);
+  --fill-ws-dynamic-danger-hover: var(--ws-dynamic-text-danger-hover);
+  --stroke-ws-dynamic-danger-hover: var(--ws-dynamic-text-danger-hover);
+  --text-color-ws-dynamic-danger-pressed: var(--ws-dynamic-text-danger-pressed);
+  --decoration-ws-dynamic-danger-pressed: var(--ws-dynamic-text-danger-pressed);
+  --text-decoration-color-ws-dynamic-danger-pressed: var(--ws-dynamic-text-danger-pressed);
+  --fill-ws-dynamic-danger-pressed: var(--ws-dynamic-text-danger-pressed);
+  --stroke-ws-dynamic-danger-pressed: var(--ws-dynamic-text-danger-pressed);
+  --text-color-ws-dynamic-inverse-default: var(--ws-dynamic-text-inverse-default);
+  --decoration-ws-dynamic-inverse-default: var(--ws-dynamic-text-inverse-default);
+  --text-decoration-color-ws-dynamic-inverse-default: var(--ws-dynamic-text-inverse-default);
+  --fill-ws-dynamic-inverse-default: var(--ws-dynamic-text-inverse-default);
+  --stroke-ws-dynamic-inverse-default: var(--ws-dynamic-text-inverse-default);
+  --text-color-ws-dynamic-inverse-disabled: var(--ws-dynamic-text-inverse-disabled);
+  --decoration-ws-dynamic-inverse-disabled: var(--ws-dynamic-text-inverse-disabled);
+  --text-decoration-color-ws-dynamic-inverse-disabled: var(--ws-dynamic-text-inverse-disabled);
+  --fill-ws-dynamic-inverse-disabled: var(--ws-dynamic-text-inverse-disabled);
+  --stroke-ws-dynamic-inverse-disabled: var(--ws-dynamic-text-inverse-disabled);
+  --text-color-ws-dynamic-inverse-hover: var(--ws-dynamic-text-inverse-hover);
+  --decoration-ws-dynamic-inverse-hover: var(--ws-dynamic-text-inverse-hover);
+  --text-decoration-color-ws-dynamic-inverse-hover: var(--ws-dynamic-text-inverse-hover);
+  --fill-ws-dynamic-inverse-hover: var(--ws-dynamic-text-inverse-hover);
+  --stroke-ws-dynamic-inverse-hover: var(--ws-dynamic-text-inverse-hover);
+  --text-color-ws-dynamic-inverse-pressed: var(--ws-dynamic-text-inverse-pressed);
+  --decoration-ws-dynamic-inverse-pressed: var(--ws-dynamic-text-inverse-pressed);
+  --text-decoration-color-ws-dynamic-inverse-pressed: var(--ws-dynamic-text-inverse-pressed);
+  --fill-ws-dynamic-inverse-pressed: var(--ws-dynamic-text-inverse-pressed);
+  --stroke-ws-dynamic-inverse-pressed: var(--ws-dynamic-text-inverse-pressed);
+  --text-color-ws-dynamic-on-danger-default: var(--ws-dynamic-text-on-danger-default);
+  --decoration-ws-dynamic-on-danger-default: var(--ws-dynamic-text-on-danger-default);
+  --text-decoration-color-ws-dynamic-on-danger-default: var(--ws-dynamic-text-on-danger-default);
+  --fill-ws-dynamic-on-danger-default: var(--ws-dynamic-text-on-danger-default);
+  --stroke-ws-dynamic-on-danger-default: var(--ws-dynamic-text-on-danger-default);
+  --text-color-ws-dynamic-on-danger-disabled: var(--ws-dynamic-text-on-danger-disabled);
+  --decoration-ws-dynamic-on-danger-disabled: var(--ws-dynamic-text-on-danger-disabled);
+  --text-decoration-color-ws-dynamic-on-danger-disabled: var(--ws-dynamic-text-on-danger-disabled);
+  --fill-ws-dynamic-on-danger-disabled: var(--ws-dynamic-text-on-danger-disabled);
+  --stroke-ws-dynamic-on-danger-disabled: var(--ws-dynamic-text-on-danger-disabled);
+  --text-color-ws-dynamic-on-danger-hover: var(--ws-dynamic-text-on-danger-hover);
+  --decoration-ws-dynamic-on-danger-hover: var(--ws-dynamic-text-on-danger-hover);
+  --text-decoration-color-ws-dynamic-on-danger-hover: var(--ws-dynamic-text-on-danger-hover);
+  --fill-ws-dynamic-on-danger-hover: var(--ws-dynamic-text-on-danger-hover);
+  --stroke-ws-dynamic-on-danger-hover: var(--ws-dynamic-text-on-danger-hover);
+  --text-color-ws-dynamic-on-danger-pressed: var(--ws-dynamic-text-on-danger-pressed);
+  --decoration-ws-dynamic-on-danger-pressed: var(--ws-dynamic-text-on-danger-pressed);
+  --text-decoration-color-ws-dynamic-on-danger-pressed: var(--ws-dynamic-text-on-danger-pressed);
+  --fill-ws-dynamic-on-danger-pressed: var(--ws-dynamic-text-on-danger-pressed);
+  --stroke-ws-dynamic-on-danger-pressed: var(--ws-dynamic-text-on-danger-pressed);
+  --text-color-ws-dynamic-on-inverse-default: var(--ws-dynamic-text-on-inverse-default);
+  --decoration-ws-dynamic-on-inverse-default: var(--ws-dynamic-text-on-inverse-default);
+  --text-decoration-color-ws-dynamic-on-inverse-default: var(--ws-dynamic-text-on-inverse-default);
+  --fill-ws-dynamic-on-inverse-default: var(--ws-dynamic-text-on-inverse-default);
+  --stroke-ws-dynamic-on-inverse-default: var(--ws-dynamic-text-on-inverse-default);
+  --text-color-ws-dynamic-on-inverse-disabled: var(--ws-dynamic-text-on-inverse-disabled);
+  --decoration-ws-dynamic-on-inverse-disabled: var(--ws-dynamic-text-on-inverse-disabled);
+  --text-decoration-color-ws-dynamic-on-inverse-disabled: var( --ws-dynamic-text-on-inverse-disabled );
+  --fill-ws-dynamic-on-inverse-disabled: var(--ws-dynamic-text-on-inverse-disabled);
+  --stroke-ws-dynamic-on-inverse-disabled: var(--ws-dynamic-text-on-inverse-disabled);
+  --text-color-ws-dynamic-on-inverse-hover: var(--ws-dynamic-text-on-inverse-hover);
+  --decoration-ws-dynamic-on-inverse-hover: var(--ws-dynamic-text-on-inverse-hover);
+  --text-decoration-color-ws-dynamic-on-inverse-hover: var(--ws-dynamic-text-on-inverse-hover);
+  --fill-ws-dynamic-on-inverse-hover: var(--ws-dynamic-text-on-inverse-hover);
+  --stroke-ws-dynamic-on-inverse-hover: var(--ws-dynamic-text-on-inverse-hover);
+  --text-color-ws-dynamic-on-inverse-pressed: var(--ws-dynamic-text-on-inverse-pressed);
+  --decoration-ws-dynamic-on-inverse-pressed: var(--ws-dynamic-text-on-inverse-pressed);
+  --text-decoration-color-ws-dynamic-on-inverse-pressed: var(--ws-dynamic-text-on-inverse-pressed);
+  --fill-ws-dynamic-on-inverse-pressed: var(--ws-dynamic-text-on-inverse-pressed);
+  --stroke-ws-dynamic-on-inverse-pressed: var(--ws-dynamic-text-on-inverse-pressed);
+  --text-color-ws-dynamic-on-primary-default: var(--ws-dynamic-text-on-primary-default);
+  --decoration-ws-dynamic-on-primary-default: var(--ws-dynamic-text-on-primary-default);
+  --text-decoration-color-ws-dynamic-on-primary-default: var(--ws-dynamic-text-on-primary-default);
+  --fill-ws-dynamic-on-primary-default: var(--ws-dynamic-text-on-primary-default);
+  --stroke-ws-dynamic-on-primary-default: var(--ws-dynamic-text-on-primary-default);
+  --text-color-ws-dynamic-on-primary-disabled: var(--ws-dynamic-text-on-primary-disabled);
+  --decoration-ws-dynamic-on-primary-disabled: var(--ws-dynamic-text-on-primary-disabled);
+  --text-decoration-color-ws-dynamic-on-primary-disabled: var( --ws-dynamic-text-on-primary-disabled );
+  --fill-ws-dynamic-on-primary-disabled: var(--ws-dynamic-text-on-primary-disabled);
+  --stroke-ws-dynamic-on-primary-disabled: var(--ws-dynamic-text-on-primary-disabled);
+  --text-color-ws-dynamic-on-primary-hover: var(--ws-dynamic-text-on-primary-hover);
+  --decoration-ws-dynamic-on-primary-hover: var(--ws-dynamic-text-on-primary-hover);
+  --text-decoration-color-ws-dynamic-on-primary-hover: var(--ws-dynamic-text-on-primary-hover);
+  --fill-ws-dynamic-on-primary-hover: var(--ws-dynamic-text-on-primary-hover);
+  --stroke-ws-dynamic-on-primary-hover: var(--ws-dynamic-text-on-primary-hover);
+  --text-color-ws-dynamic-on-primary-pressed: var(--ws-dynamic-text-on-primary-pressed);
+  --decoration-ws-dynamic-on-primary-pressed: var(--ws-dynamic-text-on-primary-pressed);
+  --text-decoration-color-ws-dynamic-on-primary-pressed: var(--ws-dynamic-text-on-primary-pressed);
+  --fill-ws-dynamic-on-primary-pressed: var(--ws-dynamic-text-on-primary-pressed);
+  --stroke-ws-dynamic-on-primary-pressed: var(--ws-dynamic-text-on-primary-pressed);
+  --text-color-ws-dynamic-on-secondary-default: var(--ws-dynamic-text-on-secondary-default);
+  --decoration-ws-dynamic-on-secondary-default: var(--ws-dynamic-text-on-secondary-default);
+  --text-decoration-color-ws-dynamic-on-secondary-default: var( --ws-dynamic-text-on-secondary-default );
+  --fill-ws-dynamic-on-secondary-default: var(--ws-dynamic-text-on-secondary-default);
+  --stroke-ws-dynamic-on-secondary-default: var(--ws-dynamic-text-on-secondary-default);
+  --text-color-ws-dynamic-on-secondary-disabled: var(--ws-dynamic-text-on-secondary-disabled);
+  --decoration-ws-dynamic-on-secondary-disabled: var(--ws-dynamic-text-on-secondary-disabled);
+  --text-decoration-color-ws-dynamic-on-secondary-disabled: var( --ws-dynamic-text-on-secondary-disabled );
+  --fill-ws-dynamic-on-secondary-disabled: var(--ws-dynamic-text-on-secondary-disabled);
+  --stroke-ws-dynamic-on-secondary-disabled: var(--ws-dynamic-text-on-secondary-disabled);
+  --text-color-ws-dynamic-on-secondary-hover: var(--ws-dynamic-text-on-secondary-hover);
+  --decoration-ws-dynamic-on-secondary-hover: var(--ws-dynamic-text-on-secondary-hover);
+  --text-decoration-color-ws-dynamic-on-secondary-hover: var(--ws-dynamic-text-on-secondary-hover);
+  --fill-ws-dynamic-on-secondary-hover: var(--ws-dynamic-text-on-secondary-hover);
+  --stroke-ws-dynamic-on-secondary-hover: var(--ws-dynamic-text-on-secondary-hover);
+  --text-color-ws-dynamic-on-secondary-pressed: var(--ws-dynamic-text-on-secondary-pressed);
+  --decoration-ws-dynamic-on-secondary-pressed: var(--ws-dynamic-text-on-secondary-pressed);
+  --text-decoration-color-ws-dynamic-on-secondary-pressed: var( --ws-dynamic-text-on-secondary-pressed );
+  --fill-ws-dynamic-on-secondary-pressed: var(--ws-dynamic-text-on-secondary-pressed);
+  --stroke-ws-dynamic-on-secondary-pressed: var(--ws-dynamic-text-on-secondary-pressed);
+  --text-color-ws-dynamic-on-success-default: var(--ws-dynamic-text-on-success-default);
+  --decoration-ws-dynamic-on-success-default: var(--ws-dynamic-text-on-success-default);
+  --text-decoration-color-ws-dynamic-on-success-default: var(--ws-dynamic-text-on-success-default);
+  --fill-ws-dynamic-on-success-default: var(--ws-dynamic-text-on-success-default);
+  --stroke-ws-dynamic-on-success-default: var(--ws-dynamic-text-on-success-default);
+  --text-color-ws-dynamic-on-success-disabled: var(--ws-dynamic-text-on-success-disabled);
+  --decoration-ws-dynamic-on-success-disabled: var(--ws-dynamic-text-on-success-disabled);
+  --text-decoration-color-ws-dynamic-on-success-disabled: var( --ws-dynamic-text-on-success-disabled );
+  --fill-ws-dynamic-on-success-disabled: var(--ws-dynamic-text-on-success-disabled);
+  --stroke-ws-dynamic-on-success-disabled: var(--ws-dynamic-text-on-success-disabled);
+  --text-color-ws-dynamic-on-success-hover: var(--ws-dynamic-text-on-success-hover);
+  --decoration-ws-dynamic-on-success-hover: var(--ws-dynamic-text-on-success-hover);
+  --text-decoration-color-ws-dynamic-on-success-hover: var(--ws-dynamic-text-on-success-hover);
+  --fill-ws-dynamic-on-success-hover: var(--ws-dynamic-text-on-success-hover);
+  --stroke-ws-dynamic-on-success-hover: var(--ws-dynamic-text-on-success-hover);
+  --text-color-ws-dynamic-on-success-pressed: var(--ws-dynamic-text-on-success-pressed);
+  --decoration-ws-dynamic-on-success-pressed: var(--ws-dynamic-text-on-success-pressed);
+  --text-decoration-color-ws-dynamic-on-success-pressed: var(--ws-dynamic-text-on-success-pressed);
+  --fill-ws-dynamic-on-success-pressed: var(--ws-dynamic-text-on-success-pressed);
+  --stroke-ws-dynamic-on-success-pressed: var(--ws-dynamic-text-on-success-pressed);
+  --text-color-ws-dynamic-primary-default: var(--ws-dynamic-text-primary-default);
+  --decoration-ws-dynamic-primary-default: var(--ws-dynamic-text-primary-default);
+  --text-decoration-color-ws-dynamic-primary-default: var(--ws-dynamic-text-primary-default);
+  --fill-ws-dynamic-primary-default: var(--ws-dynamic-text-primary-default);
+  --stroke-ws-dynamic-primary-default: var(--ws-dynamic-text-primary-default);
+  --text-color-ws-dynamic-primary-disabled: var(--ws-dynamic-text-primary-disabled);
+  --decoration-ws-dynamic-primary-disabled: var(--ws-dynamic-text-primary-disabled);
+  --text-decoration-color-ws-dynamic-primary-disabled: var(--ws-dynamic-text-primary-disabled);
+  --fill-ws-dynamic-primary-disabled: var(--ws-dynamic-text-primary-disabled);
+  --stroke-ws-dynamic-primary-disabled: var(--ws-dynamic-text-primary-disabled);
+  --text-color-ws-dynamic-primary-hover: var(--ws-dynamic-text-primary-hover);
+  --decoration-ws-dynamic-primary-hover: var(--ws-dynamic-text-primary-hover);
+  --text-decoration-color-ws-dynamic-primary-hover: var(--ws-dynamic-text-primary-hover);
+  --fill-ws-dynamic-primary-hover: var(--ws-dynamic-text-primary-hover);
+  --stroke-ws-dynamic-primary-hover: var(--ws-dynamic-text-primary-hover);
+  --text-color-ws-dynamic-primary-pressed: var(--ws-dynamic-text-primary-pressed);
+  --decoration-ws-dynamic-primary-pressed: var(--ws-dynamic-text-primary-pressed);
+  --text-decoration-color-ws-dynamic-primary-pressed: var(--ws-dynamic-text-primary-pressed);
+  --fill-ws-dynamic-primary-pressed: var(--ws-dynamic-text-primary-pressed);
+  --stroke-ws-dynamic-primary-pressed: var(--ws-dynamic-text-primary-pressed);
+  --text-color-ws-dynamic-secondary-default: var(--ws-dynamic-text-secondary-default);
+  --decoration-ws-dynamic-secondary-default: var(--ws-dynamic-text-secondary-default);
+  --text-decoration-color-ws-dynamic-secondary-default: var(--ws-dynamic-text-secondary-default);
+  --fill-ws-dynamic-secondary-default: var(--ws-dynamic-text-secondary-default);
+  --stroke-ws-dynamic-secondary-default: var(--ws-dynamic-text-secondary-default);
+  --text-color-ws-dynamic-secondary-disabled: var(--ws-dynamic-text-secondary-disabled);
+  --decoration-ws-dynamic-secondary-disabled: var(--ws-dynamic-text-secondary-disabled);
+  --text-decoration-color-ws-dynamic-secondary-disabled: var(--ws-dynamic-text-secondary-disabled);
+  --fill-ws-dynamic-secondary-disabled: var(--ws-dynamic-text-secondary-disabled);
+  --stroke-ws-dynamic-secondary-disabled: var(--ws-dynamic-text-secondary-disabled);
+  --text-color-ws-dynamic-secondary-hover: var(--ws-dynamic-text-secondary-hover);
+  --decoration-ws-dynamic-secondary-hover: var(--ws-dynamic-text-secondary-hover);
+  --text-decoration-color-ws-dynamic-secondary-hover: var(--ws-dynamic-text-secondary-hover);
+  --fill-ws-dynamic-secondary-hover: var(--ws-dynamic-text-secondary-hover);
+  --stroke-ws-dynamic-secondary-hover: var(--ws-dynamic-text-secondary-hover);
+  --text-color-ws-dynamic-secondary-pressed: var(--ws-dynamic-text-secondary-pressed);
+  --decoration-ws-dynamic-secondary-pressed: var(--ws-dynamic-text-secondary-pressed);
+  --text-decoration-color-ws-dynamic-secondary-pressed: var(--ws-dynamic-text-secondary-pressed);
+  --fill-ws-dynamic-secondary-pressed: var(--ws-dynamic-text-secondary-pressed);
+  --stroke-ws-dynamic-secondary-pressed: var(--ws-dynamic-text-secondary-pressed);
+  --text-color-ws-dynamic-success-default: var(--ws-dynamic-text-success-default);
+  --decoration-ws-dynamic-success-default: var(--ws-dynamic-text-success-default);
+  --text-decoration-color-ws-dynamic-success-default: var(--ws-dynamic-text-success-default);
+  --fill-ws-dynamic-success-default: var(--ws-dynamic-text-success-default);
+  --stroke-ws-dynamic-success-default: var(--ws-dynamic-text-success-default);
+  --text-color-ws-dynamic-success-disabled: var(--ws-dynamic-text-success-disabled);
+  --decoration-ws-dynamic-success-disabled: var(--ws-dynamic-text-success-disabled);
+  --text-decoration-color-ws-dynamic-success-disabled: var(--ws-dynamic-text-success-disabled);
+  --fill-ws-dynamic-success-disabled: var(--ws-dynamic-text-success-disabled);
+  --stroke-ws-dynamic-success-disabled: var(--ws-dynamic-text-success-disabled);
+  --text-color-ws-dynamic-success-hover: var(--ws-dynamic-text-success-hover);
+  --decoration-ws-dynamic-success-hover: var(--ws-dynamic-text-success-hover);
+  --text-decoration-color-ws-dynamic-success-hover: var(--ws-dynamic-text-success-hover);
+  --fill-ws-dynamic-success-hover: var(--ws-dynamic-text-success-hover);
+  --stroke-ws-dynamic-success-hover: var(--ws-dynamic-text-success-hover);
+  --text-color-ws-dynamic-success-pressed: var(--ws-dynamic-text-success-pressed);
+  --decoration-ws-dynamic-success-pressed: var(--ws-dynamic-text-success-pressed);
+  --text-decoration-color-ws-dynamic-success-pressed: var(--ws-dynamic-text-success-pressed);
+  --fill-ws-dynamic-success-pressed: var(--ws-dynamic-text-success-pressed);
+  --stroke-ws-dynamic-success-pressed: var(--ws-dynamic-text-success-pressed);
+  --background-color-ws-non-semantic-blue-strong: var(--ws-non-semantic-fill-blue-strong);
+  --outline-color-ws-non-semantic-blue-strong: var(--ws-non-semantic-fill-blue-strong);
+  --background-color-ws-non-semantic-blue-subtle: var(--ws-non-semantic-fill-blue-subtle);
+  --outline-color-ws-non-semantic-blue-subtle: var(--ws-non-semantic-fill-blue-subtle);
+  --background-color-ws-non-semantic-brand-strong: var(--ws-non-semantic-fill-brand-strong);
+  --outline-color-ws-non-semantic-brand-strong: var(--ws-non-semantic-fill-brand-strong);
+  --background-color-ws-non-semantic-brand-subtle: var(--ws-non-semantic-fill-brand-subtle);
+  --outline-color-ws-non-semantic-brand-subtle: var(--ws-non-semantic-fill-brand-subtle);
+  --background-color-ws-non-semantic-cyan-strong: var(--ws-non-semantic-fill-cyan-strong);
+  --outline-color-ws-non-semantic-cyan-strong: var(--ws-non-semantic-fill-cyan-strong);
+  --background-color-ws-non-semantic-cyan-subtle: var(--ws-non-semantic-fill-cyan-subtle);
+  --outline-color-ws-non-semantic-cyan-subtle: var(--ws-non-semantic-fill-cyan-subtle);
+  --background-color-ws-non-semantic-green-strong: var(--ws-non-semantic-fill-green-strong);
+  --outline-color-ws-non-semantic-green-strong: var(--ws-non-semantic-fill-green-strong);
+  --background-color-ws-non-semantic-green-subtle: var(--ws-non-semantic-fill-green-subtle);
+  --outline-color-ws-non-semantic-green-subtle: var(--ws-non-semantic-fill-green-subtle);
+  --background-color-ws-non-semantic-indigo-strong: var(--ws-non-semantic-fill-indigo-strong);
+  --outline-color-ws-non-semantic-indigo-strong: var(--ws-non-semantic-fill-indigo-strong);
+  --background-color-ws-non-semantic-indigo-subtle: var(--ws-non-semantic-fill-indigo-subtle);
+  --outline-color-ws-non-semantic-indigo-subtle: var(--ws-non-semantic-fill-indigo-subtle);
+  --background-color-ws-non-semantic-lime-strong: var(--ws-non-semantic-fill-lime-strong);
+  --outline-color-ws-non-semantic-lime-strong: var(--ws-non-semantic-fill-lime-strong);
+  --background-color-ws-non-semantic-lime-subtle: var(--ws-non-semantic-fill-lime-subtle);
+  --outline-color-ws-non-semantic-lime-subtle: var(--ws-non-semantic-fill-lime-subtle);
+  --background-color-ws-non-semantic-orange-strong: var(--ws-non-semantic-fill-orange-strong);
+  --outline-color-ws-non-semantic-orange-strong: var(--ws-non-semantic-fill-orange-strong);
+  --background-color-ws-non-semantic-orange-subtle: var(--ws-non-semantic-fill-orange-subtle);
+  --outline-color-ws-non-semantic-orange-subtle: var(--ws-non-semantic-fill-orange-subtle);
+  --background-color-ws-non-semantic-pink-strong: var(--ws-non-semantic-fill-pink-strong);
+  --outline-color-ws-non-semantic-pink-strong: var(--ws-non-semantic-fill-pink-strong);
+  --background-color-ws-non-semantic-pink-subtle: var(--ws-non-semantic-fill-pink-subtle);
+  --outline-color-ws-non-semantic-pink-subtle: var(--ws-non-semantic-fill-pink-subtle);
+  --background-color-ws-non-semantic-purple-strong: var(--ws-non-semantic-fill-purple-strong);
+  --outline-color-ws-non-semantic-purple-strong: var(--ws-non-semantic-fill-purple-strong);
+  --background-color-ws-non-semantic-purple-subtle: var(--ws-non-semantic-fill-purple-subtle);
+  --outline-color-ws-non-semantic-purple-subtle: var(--ws-non-semantic-fill-purple-subtle);
+  --background-color-ws-non-semantic-red-strong: var(--ws-non-semantic-fill-red-strong);
+  --outline-color-ws-non-semantic-red-strong: var(--ws-non-semantic-fill-red-strong);
+  --background-color-ws-non-semantic-red-subtle: var(--ws-non-semantic-fill-red-subtle);
+  --outline-color-ws-non-semantic-red-subtle: var(--ws-non-semantic-fill-red-subtle);
+  --background-color-ws-non-semantic-teal-strong: var(--ws-non-semantic-fill-teal-strong);
+  --outline-color-ws-non-semantic-teal-strong: var(--ws-non-semantic-fill-teal-strong);
+  --background-color-ws-non-semantic-teal-subtle: var(--ws-non-semantic-fill-teal-subtle);
+  --outline-color-ws-non-semantic-teal-subtle: var(--ws-non-semantic-fill-teal-subtle);
+  --background-color-ws-non-semantic-violet-strong: var(--ws-non-semantic-fill-violet-strong);
+  --outline-color-ws-non-semantic-violet-strong: var(--ws-non-semantic-fill-violet-strong);
+  --background-color-ws-non-semantic-violet-subtle: var(--ws-non-semantic-fill-violet-subtle);
+  --outline-color-ws-non-semantic-violet-subtle: var(--ws-non-semantic-fill-violet-subtle);
+  --background-color-ws-non-semantic-yellow-strong: var(--ws-non-semantic-fill-yellow-strong);
+  --outline-color-ws-non-semantic-yellow-strong: var(--ws-non-semantic-fill-yellow-strong);
+  --background-color-ws-non-semantic-yellow-subtle: var(--ws-non-semantic-fill-yellow-subtle);
+  --outline-color-ws-non-semantic-yellow-subtle: var(--ws-non-semantic-fill-yellow-subtle);
+  --border-color-ws-non-semantic-blue-default: var(--ws-non-semantic-stroke-blue-default);
+  --outline-color-ws-non-semantic-blue-default: var(--ws-non-semantic-stroke-blue-default);
+  --border-color-ws-non-semantic-brand-default: var(--ws-non-semantic-stroke-brand-default);
+  --outline-color-ws-non-semantic-brand-default: var(--ws-non-semantic-stroke-brand-default);
+  --border-color-ws-non-semantic-cyan-default: var(--ws-non-semantic-stroke-cyan-default);
+  --outline-color-ws-non-semantic-cyan-default: var(--ws-non-semantic-stroke-cyan-default);
+  --border-color-ws-non-semantic-green-default: var(--ws-non-semantic-stroke-green-default);
+  --outline-color-ws-non-semantic-green-default: var(--ws-non-semantic-stroke-green-default);
+  --border-color-ws-non-semantic-indigo-default: var(--ws-non-semantic-stroke-indigo-default);
+  --outline-color-ws-non-semantic-indigo-default: var(--ws-non-semantic-stroke-indigo-default);
+  --border-color-ws-non-semantic-lime-default: var(--ws-non-semantic-stroke-lime-default);
+  --outline-color-ws-non-semantic-lime-default: var(--ws-non-semantic-stroke-lime-default);
+  --border-color-ws-non-semantic-orange-default: var(--ws-non-semantic-stroke-orange-default);
+  --outline-color-ws-non-semantic-orange-default: var(--ws-non-semantic-stroke-orange-default);
+  --border-color-ws-non-semantic-pink-default: var(--ws-non-semantic-stroke-pink-default);
+  --outline-color-ws-non-semantic-pink-default: var(--ws-non-semantic-stroke-pink-default);
+  --border-color-ws-non-semantic-purple-default: var(--ws-non-semantic-stroke-purple-default);
+  --outline-color-ws-non-semantic-purple-default: var(--ws-non-semantic-stroke-purple-default);
+  --border-color-ws-non-semantic-red-default: var(--ws-non-semantic-stroke-red-default);
+  --outline-color-ws-non-semantic-red-default: var(--ws-non-semantic-stroke-red-default);
+  --border-color-ws-non-semantic-teal-default: var(--ws-non-semantic-stroke-teal-default);
+  --outline-color-ws-non-semantic-teal-default: var(--ws-non-semantic-stroke-teal-default);
+  --border-color-ws-non-semantic-violet-default: var(--ws-non-semantic-stroke-violet-default);
+  --outline-color-ws-non-semantic-violet-default: var(--ws-non-semantic-stroke-violet-default);
+  --border-color-ws-non-semantic-yellow-default: var(--ws-non-semantic-stroke-yellow-default);
+  --outline-color-ws-non-semantic-yellow-default: var(--ws-non-semantic-stroke-yellow-default);
+  --text-color-ws-non-semantic-blue-on-strong: var(--ws-non-semantic-text-blue-on-strong);
+  --decoration-ws-non-semantic-blue-on-strong: var(--ws-non-semantic-text-blue-on-strong);
+  --text-decoration-color-ws-non-semantic-blue-on-strong: var( --ws-non-semantic-text-blue-on-strong );
+  --fill-ws-non-semantic-blue-on-strong: var(--ws-non-semantic-text-blue-on-strong);
+  --stroke-ws-non-semantic-blue-on-strong: var(--ws-non-semantic-text-blue-on-strong);
+  --text-color-ws-non-semantic-blue-on-subtle: var(--ws-non-semantic-text-blue-on-subtle);
+  --decoration-ws-non-semantic-blue-on-subtle: var(--ws-non-semantic-text-blue-on-subtle);
+  --text-decoration-color-ws-non-semantic-blue-on-subtle: var( --ws-non-semantic-text-blue-on-subtle );
+  --fill-ws-non-semantic-blue-on-subtle: var(--ws-non-semantic-text-blue-on-subtle);
+  --stroke-ws-non-semantic-blue-on-subtle: var(--ws-non-semantic-text-blue-on-subtle);
+  --text-color-ws-non-semantic-brand-on-strong: var(--ws-non-semantic-text-brand-on-strong);
+  --decoration-ws-non-semantic-brand-on-strong: var(--ws-non-semantic-text-brand-on-strong);
+  --text-decoration-color-ws-non-semantic-brand-on-strong: var( --ws-non-semantic-text-brand-on-strong );
+  --fill-ws-non-semantic-brand-on-strong: var(--ws-non-semantic-text-brand-on-strong);
+  --stroke-ws-non-semantic-brand-on-strong: var(--ws-non-semantic-text-brand-on-strong);
+  --text-color-ws-non-semantic-brand-on-subtle: var(--ws-non-semantic-text-brand-on-subtle);
+  --decoration-ws-non-semantic-brand-on-subtle: var(--ws-non-semantic-text-brand-on-subtle);
+  --text-decoration-color-ws-non-semantic-brand-on-subtle: var( --ws-non-semantic-text-brand-on-subtle );
+  --fill-ws-non-semantic-brand-on-subtle: var(--ws-non-semantic-text-brand-on-subtle);
+  --stroke-ws-non-semantic-brand-on-subtle: var(--ws-non-semantic-text-brand-on-subtle);
+  --text-color-ws-non-semantic-cyan-on-strong: var(--ws-non-semantic-text-cyan-on-strong);
+  --decoration-ws-non-semantic-cyan-on-strong: var(--ws-non-semantic-text-cyan-on-strong);
+  --text-decoration-color-ws-non-semantic-cyan-on-strong: var( --ws-non-semantic-text-cyan-on-strong );
+  --fill-ws-non-semantic-cyan-on-strong: var(--ws-non-semantic-text-cyan-on-strong);
+  --stroke-ws-non-semantic-cyan-on-strong: var(--ws-non-semantic-text-cyan-on-strong);
+  --text-color-ws-non-semantic-cyan-on-subtle: var(--ws-non-semantic-text-cyan-on-subtle);
+  --decoration-ws-non-semantic-cyan-on-subtle: var(--ws-non-semantic-text-cyan-on-subtle);
+  --text-decoration-color-ws-non-semantic-cyan-on-subtle: var( --ws-non-semantic-text-cyan-on-subtle );
+  --fill-ws-non-semantic-cyan-on-subtle: var(--ws-non-semantic-text-cyan-on-subtle);
+  --stroke-ws-non-semantic-cyan-on-subtle: var(--ws-non-semantic-text-cyan-on-subtle);
+  --text-color-ws-non-semantic-green-on-strong: var(--ws-non-semantic-text-green-on-strong);
+  --decoration-ws-non-semantic-green-on-strong: var(--ws-non-semantic-text-green-on-strong);
+  --text-decoration-color-ws-non-semantic-green-on-strong: var( --ws-non-semantic-text-green-on-strong );
+  --fill-ws-non-semantic-green-on-strong: var(--ws-non-semantic-text-green-on-strong);
+  --stroke-ws-non-semantic-green-on-strong: var(--ws-non-semantic-text-green-on-strong);
+  --text-color-ws-non-semantic-green-on-subtle: var(--ws-non-semantic-text-green-on-subtle);
+  --decoration-ws-non-semantic-green-on-subtle: var(--ws-non-semantic-text-green-on-subtle);
+  --text-decoration-color-ws-non-semantic-green-on-subtle: var( --ws-non-semantic-text-green-on-subtle );
+  --fill-ws-non-semantic-green-on-subtle: var(--ws-non-semantic-text-green-on-subtle);
+  --stroke-ws-non-semantic-green-on-subtle: var(--ws-non-semantic-text-green-on-subtle);
+  --text-color-ws-non-semantic-indigo-on-strong: var(--ws-non-semantic-text-indigo-on-strong);
+  --decoration-ws-non-semantic-indigo-on-strong: var(--ws-non-semantic-text-indigo-on-strong);
+  --text-decoration-color-ws-non-semantic-indigo-on-strong: var( --ws-non-semantic-text-indigo-on-strong );
+  --fill-ws-non-semantic-indigo-on-strong: var(--ws-non-semantic-text-indigo-on-strong);
+  --stroke-ws-non-semantic-indigo-on-strong: var(--ws-non-semantic-text-indigo-on-strong);
+  --text-color-ws-non-semantic-indigo-on-subtle: var(--ws-non-semantic-text-indigo-on-subtle);
+  --decoration-ws-non-semantic-indigo-on-subtle: var(--ws-non-semantic-text-indigo-on-subtle);
+  --text-decoration-color-ws-non-semantic-indigo-on-subtle: var( --ws-non-semantic-text-indigo-on-subtle );
+  --fill-ws-non-semantic-indigo-on-subtle: var(--ws-non-semantic-text-indigo-on-subtle);
+  --stroke-ws-non-semantic-indigo-on-subtle: var(--ws-non-semantic-text-indigo-on-subtle);
+  --text-color-ws-non-semantic-lime-on-strong: var(--ws-non-semantic-text-lime-on-strong);
+  --decoration-ws-non-semantic-lime-on-strong: var(--ws-non-semantic-text-lime-on-strong);
+  --text-decoration-color-ws-non-semantic-lime-on-strong: var( --ws-non-semantic-text-lime-on-strong );
+  --fill-ws-non-semantic-lime-on-strong: var(--ws-non-semantic-text-lime-on-strong);
+  --stroke-ws-non-semantic-lime-on-strong: var(--ws-non-semantic-text-lime-on-strong);
+  --text-color-ws-non-semantic-lime-on-subtle: var(--ws-non-semantic-text-lime-on-subtle);
+  --decoration-ws-non-semantic-lime-on-subtle: var(--ws-non-semantic-text-lime-on-subtle);
+  --text-decoration-color-ws-non-semantic-lime-on-subtle: var( --ws-non-semantic-text-lime-on-subtle );
+  --fill-ws-non-semantic-lime-on-subtle: var(--ws-non-semantic-text-lime-on-subtle);
+  --stroke-ws-non-semantic-lime-on-subtle: var(--ws-non-semantic-text-lime-on-subtle);
+  --text-color-ws-non-semantic-orange-on-strong: var(--ws-non-semantic-text-orange-on-strong);
+  --decoration-ws-non-semantic-orange-on-strong: var(--ws-non-semantic-text-orange-on-strong);
+  --text-decoration-color-ws-non-semantic-orange-on-strong: var( --ws-non-semantic-text-orange-on-strong );
+  --fill-ws-non-semantic-orange-on-strong: var(--ws-non-semantic-text-orange-on-strong);
+  --stroke-ws-non-semantic-orange-on-strong: var(--ws-non-semantic-text-orange-on-strong);
+  --text-color-ws-non-semantic-orange-on-subtle: var(--ws-non-semantic-text-orange-on-subtle);
+  --decoration-ws-non-semantic-orange-on-subtle: var(--ws-non-semantic-text-orange-on-subtle);
+  --text-decoration-color-ws-non-semantic-orange-on-subtle: var( --ws-non-semantic-text-orange-on-subtle );
+  --fill-ws-non-semantic-orange-on-subtle: var(--ws-non-semantic-text-orange-on-subtle);
+  --stroke-ws-non-semantic-orange-on-subtle: var(--ws-non-semantic-text-orange-on-subtle);
+  --text-color-ws-non-semantic-pink-on-strong: var(--ws-non-semantic-text-pink-on-strong);
+  --decoration-ws-non-semantic-pink-on-strong: var(--ws-non-semantic-text-pink-on-strong);
+  --text-decoration-color-ws-non-semantic-pink-on-strong: var( --ws-non-semantic-text-pink-on-strong );
+  --fill-ws-non-semantic-pink-on-strong: var(--ws-non-semantic-text-pink-on-strong);
+  --stroke-ws-non-semantic-pink-on-strong: var(--ws-non-semantic-text-pink-on-strong);
+  --text-color-ws-non-semantic-pink-on-subtle: var(--ws-non-semantic-text-pink-on-subtle);
+  --decoration-ws-non-semantic-pink-on-subtle: var(--ws-non-semantic-text-pink-on-subtle);
+  --text-decoration-color-ws-non-semantic-pink-on-subtle: var( --ws-non-semantic-text-pink-on-subtle );
+  --fill-ws-non-semantic-pink-on-subtle: var(--ws-non-semantic-text-pink-on-subtle);
+  --stroke-ws-non-semantic-pink-on-subtle: var(--ws-non-semantic-text-pink-on-subtle);
+  --text-color-ws-non-semantic-purple-on-strong: var(--ws-non-semantic-text-purple-on-strong);
+  --decoration-ws-non-semantic-purple-on-strong: var(--ws-non-semantic-text-purple-on-strong);
+  --text-decoration-color-ws-non-semantic-purple-on-strong: var( --ws-non-semantic-text-purple-on-strong );
+  --fill-ws-non-semantic-purple-on-strong: var(--ws-non-semantic-text-purple-on-strong);
+  --stroke-ws-non-semantic-purple-on-strong: var(--ws-non-semantic-text-purple-on-strong);
+  --text-color-ws-non-semantic-purple-on-subtle: var(--ws-non-semantic-text-purple-on-subtle);
+  --decoration-ws-non-semantic-purple-on-subtle: var(--ws-non-semantic-text-purple-on-subtle);
+  --text-decoration-color-ws-non-semantic-purple-on-subtle: var( --ws-non-semantic-text-purple-on-subtle );
+  --fill-ws-non-semantic-purple-on-subtle: var(--ws-non-semantic-text-purple-on-subtle);
+  --stroke-ws-non-semantic-purple-on-subtle: var(--ws-non-semantic-text-purple-on-subtle);
+  --text-color-ws-non-semantic-red-on-strong: var(--ws-non-semantic-text-red-on-strong);
+  --decoration-ws-non-semantic-red-on-strong: var(--ws-non-semantic-text-red-on-strong);
+  --text-decoration-color-ws-non-semantic-red-on-strong: var(--ws-non-semantic-text-red-on-strong);
+  --fill-ws-non-semantic-red-on-strong: var(--ws-non-semantic-text-red-on-strong);
+  --stroke-ws-non-semantic-red-on-strong: var(--ws-non-semantic-text-red-on-strong);
+  --text-color-ws-non-semantic-red-on-subtle: var(--ws-non-semantic-text-red-on-subtle);
+  --decoration-ws-non-semantic-red-on-subtle: var(--ws-non-semantic-text-red-on-subtle);
+  --text-decoration-color-ws-non-semantic-red-on-subtle: var(--ws-non-semantic-text-red-on-subtle);
+  --fill-ws-non-semantic-red-on-subtle: var(--ws-non-semantic-text-red-on-subtle);
+  --stroke-ws-non-semantic-red-on-subtle: var(--ws-non-semantic-text-red-on-subtle);
+  --text-color-ws-non-semantic-teal-on-strong: var(--ws-non-semantic-text-teal-on-strong);
+  --decoration-ws-non-semantic-teal-on-strong: var(--ws-non-semantic-text-teal-on-strong);
+  --text-decoration-color-ws-non-semantic-teal-on-strong: var( --ws-non-semantic-text-teal-on-strong );
+  --fill-ws-non-semantic-teal-on-strong: var(--ws-non-semantic-text-teal-on-strong);
+  --stroke-ws-non-semantic-teal-on-strong: var(--ws-non-semantic-text-teal-on-strong);
+  --text-color-ws-non-semantic-teal-on-subtle: var(--ws-non-semantic-text-teal-on-subtle);
+  --decoration-ws-non-semantic-teal-on-subtle: var(--ws-non-semantic-text-teal-on-subtle);
+  --text-decoration-color-ws-non-semantic-teal-on-subtle: var( --ws-non-semantic-text-teal-on-subtle );
+  --fill-ws-non-semantic-teal-on-subtle: var(--ws-non-semantic-text-teal-on-subtle);
+  --stroke-ws-non-semantic-teal-on-subtle: var(--ws-non-semantic-text-teal-on-subtle);
+  --text-color-ws-non-semantic-violet-on-strong: var(--ws-non-semantic-text-violet-on-strong);
+  --decoration-ws-non-semantic-violet-on-strong: var(--ws-non-semantic-text-violet-on-strong);
+  --text-decoration-color-ws-non-semantic-violet-on-strong: var( --ws-non-semantic-text-violet-on-strong );
+  --fill-ws-non-semantic-violet-on-strong: var(--ws-non-semantic-text-violet-on-strong);
+  --stroke-ws-non-semantic-violet-on-strong: var(--ws-non-semantic-text-violet-on-strong);
+  --text-color-ws-non-semantic-violet-on-subtle: var(--ws-non-semantic-text-violet-on-subtle);
+  --decoration-ws-non-semantic-violet-on-subtle: var(--ws-non-semantic-text-violet-on-subtle);
+  --text-decoration-color-ws-non-semantic-violet-on-subtle: var( --ws-non-semantic-text-violet-on-subtle );
+  --fill-ws-non-semantic-violet-on-subtle: var(--ws-non-semantic-text-violet-on-subtle);
+  --stroke-ws-non-semantic-violet-on-subtle: var(--ws-non-semantic-text-violet-on-subtle);
+  --text-color-ws-non-semantic-yellow-on-strong: var(--ws-non-semantic-text-yellow-on-strong);
+  --decoration-ws-non-semantic-yellow-on-strong: var(--ws-non-semantic-text-yellow-on-strong);
+  --text-decoration-color-ws-non-semantic-yellow-on-strong: var( --ws-non-semantic-text-yellow-on-strong );
+  --fill-ws-non-semantic-yellow-on-strong: var(--ws-non-semantic-text-yellow-on-strong);
+  --stroke-ws-non-semantic-yellow-on-strong: var(--ws-non-semantic-text-yellow-on-strong);
+  --text-color-ws-non-semantic-yellow-on-subtle: var(--ws-non-semantic-text-yellow-on-subtle);
+  --decoration-ws-non-semantic-yellow-on-subtle: var(--ws-non-semantic-text-yellow-on-subtle);
+  --text-decoration-color-ws-non-semantic-yellow-on-subtle: var( --ws-non-semantic-text-yellow-on-subtle );
+  --fill-ws-non-semantic-yellow-on-subtle: var(--ws-non-semantic-text-yellow-on-subtle);
+  --stroke-ws-non-semantic-yellow-on-subtle: var(--ws-non-semantic-text-yellow-on-subtle);
+  --background-color-ws-semantic-info: var(--ws-semantic-fill-info);
+  --outline-color-ws-semantic-info: var(--ws-semantic-fill-info);
+  --background-color-ws-semantic-negative: var(--ws-semantic-fill-negative);
+  --outline-color-ws-semantic-negative: var(--ws-semantic-fill-negative);
+  --background-color-ws-semantic-neutral: var(--ws-semantic-fill-neutral);
+  --outline-color-ws-semantic-neutral: var(--ws-semantic-fill-neutral);
+  --background-color-ws-semantic-notice: var(--ws-semantic-fill-notice);
+  --outline-color-ws-semantic-notice: var(--ws-semantic-fill-notice);
+  --background-color-ws-semantic-positive: var(--ws-semantic-fill-positive);
+  --outline-color-ws-semantic-positive: var(--ws-semantic-fill-positive);
+  --background-color-ws-semantic-inverse-info: var(--ws-semantic-fill-inverse-info);
+  --outline-color-ws-semantic-inverse-info: var(--ws-semantic-fill-inverse-info);
+  --background-color-ws-semantic-inverse-negative: var(--ws-semantic-fill-inverse-negative);
+  --outline-color-ws-semantic-inverse-negative: var(--ws-semantic-fill-inverse-negative);
+  --background-color-ws-semantic-inverse-neutral: var(--ws-semantic-fill-inverse-neutral);
+  --outline-color-ws-semantic-inverse-neutral: var(--ws-semantic-fill-inverse-neutral);
+  --background-color-ws-semantic-inverse-notice: var(--ws-semantic-fill-inverse-notice);
+  --outline-color-ws-semantic-inverse-notice: var(--ws-semantic-fill-inverse-notice);
+  --background-color-ws-semantic-inverse-positive: var(--ws-semantic-fill-inverse-positive);
+  --outline-color-ws-semantic-inverse-positive: var(--ws-semantic-fill-inverse-positive);
+  --border-color-ws-semantic-info: var(--ws-semantic-stroke-info);
+  --border-color-ws-semantic-negative: var(--ws-semantic-stroke-negative);
+  --border-color-ws-semantic-neutral: var(--ws-semantic-stroke-neutral);
+  --border-color-ws-semantic-notice: var(--ws-semantic-stroke-notice);
+  --border-color-ws-semantic-positive: var(--ws-semantic-stroke-positive);
+  --text-color-ws-semantic-info: var(--ws-semantic-text-info);
+  --decoration-ws-semantic-info: var(--ws-semantic-text-info);
+  --text-decoration-color-ws-semantic-info: var(--ws-semantic-text-info);
+  --fill-ws-semantic-info: var(--ws-semantic-text-info);
+  --stroke-ws-semantic-info: var(--ws-semantic-text-info);
+  --text-color-ws-semantic-negative: var(--ws-semantic-text-negative);
+  --decoration-ws-semantic-negative: var(--ws-semantic-text-negative);
+  --text-decoration-color-ws-semantic-negative: var(--ws-semantic-text-negative);
+  --fill-ws-semantic-negative: var(--ws-semantic-text-negative);
+  --stroke-ws-semantic-negative: var(--ws-semantic-text-negative);
+  --text-color-ws-semantic-neutral: var(--ws-semantic-text-neutral);
+  --decoration-ws-semantic-neutral: var(--ws-semantic-text-neutral);
+  --text-decoration-color-ws-semantic-neutral: var(--ws-semantic-text-neutral);
+  --fill-ws-semantic-neutral: var(--ws-semantic-text-neutral);
+  --stroke-ws-semantic-neutral: var(--ws-semantic-text-neutral);
+  --text-color-ws-semantic-notice: var(--ws-semantic-text-notice);
+  --decoration-ws-semantic-notice: var(--ws-semantic-text-notice);
+  --text-decoration-color-ws-semantic-notice: var(--ws-semantic-text-notice);
+  --fill-ws-semantic-notice: var(--ws-semantic-text-notice);
+  --stroke-ws-semantic-notice: var(--ws-semantic-text-notice);
+  --text-color-ws-semantic-positive: var(--ws-semantic-text-positive);
+  --decoration-ws-semantic-positive: var(--ws-semantic-text-positive);
+  --text-decoration-color-ws-semantic-positive: var(--ws-semantic-text-positive);
+  --fill-ws-semantic-positive: var(--ws-semantic-text-positive);
+  --stroke-ws-semantic-positive: var(--ws-semantic-text-positive);
+  --text-color-ws-semantic-on-inverse-info: var(--ws-semantic-text-on-inverse-info);
+  --decoration-ws-semantic-on-inverse-info: var(--ws-semantic-text-on-inverse-info);
+  --text-decoration-color-ws-semantic-on-inverse-info: var(--ws-semantic-text-on-inverse-info);
+  --fill-ws-semantic-on-inverse-info: var(--ws-semantic-text-on-inverse-info);
+  --stroke-ws-semantic-on-inverse-info: var(--ws-semantic-text-on-inverse-info);
+  --text-color-ws-semantic-on-inverse-negative: var(--ws-semantic-text-on-inverse-negative);
+  --decoration-ws-semantic-on-inverse-negative: var(--ws-semantic-text-on-inverse-negative);
+  --text-decoration-color-ws-semantic-on-inverse-negative: var( --ws-semantic-text-on-inverse-negative );
+  --fill-ws-semantic-on-inverse-negative: var(--ws-semantic-text-on-inverse-negative);
+  --stroke-ws-semantic-on-inverse-negative: var(--ws-semantic-text-on-inverse-negative);
+  --text-color-ws-semantic-on-inverse-neutral: var(--ws-semantic-text-on-inverse-neutral);
+  --decoration-ws-semantic-on-inverse-neutral: var(--ws-semantic-text-on-inverse-neutral);
+  --text-decoration-color-ws-semantic-on-inverse-neutral: var( --ws-semantic-text-on-inverse-neutral );
+  --fill-ws-semantic-on-inverse-neutral: var(--ws-semantic-text-on-inverse-neutral);
+  --stroke-ws-semantic-on-inverse-neutral: var(--ws-semantic-text-on-inverse-neutral);
+  --text-color-ws-semantic-on-inverse-notice: var(--ws-semantic-text-on-inverse-notice);
+  --decoration-ws-semantic-on-inverse-notice: var(--ws-semantic-text-on-inverse-notice);
+  --text-decoration-color-ws-semantic-on-inverse-notice: var(--ws-semantic-text-on-inverse-notice);
+  --fill-ws-semantic-on-inverse-notice: var(--ws-semantic-text-on-inverse-notice);
+  --stroke-ws-semantic-on-inverse-notice: var(--ws-semantic-text-on-inverse-notice);
+  --text-color-ws-semantic-on-inverse-positive: var(--ws-semantic-text-on-inverse-positive);
+  --decoration-ws-semantic-on-inverse-positive: var(--ws-semantic-text-on-inverse-positive);
+  --text-decoration-color-ws-semantic-on-inverse-positive: var( --ws-semantic-text-on-inverse-positive );
+  --fill-ws-semantic-on-inverse-positive: var(--ws-semantic-text-on-inverse-positive);
+  --stroke-ws-semantic-on-inverse-positive: var(--ws-semantic-text-on-inverse-positive);
+  --text-color-ws-semantic-on-subtle-info: var(--ws-semantic-text-on-subtle-info);
+  --decoration-ws-semantic-on-subtle-info: var(--ws-semantic-text-on-subtle-info);
+  --text-decoration-color-ws-semantic-on-subtle-info: var(--ws-semantic-text-on-subtle-info);
+  --fill-ws-semantic-on-subtle-info: var(--ws-semantic-text-on-subtle-info);
+  --stroke-ws-semantic-on-subtle-info: var(--ws-semantic-text-on-subtle-info);
+  --text-color-ws-semantic-on-subtle-negative: var(--ws-semantic-text-on-subtle-negative);
+  --decoration-ws-semantic-on-subtle-negative: var(--ws-semantic-text-on-subtle-negative);
+  --text-decoration-color-ws-semantic-on-subtle-negative: var( --ws-semantic-text-on-subtle-negative );
+  --fill-ws-semantic-on-subtle-negative: var(--ws-semantic-text-on-subtle-negative);
+  --stroke-ws-semantic-on-subtle-negative: var(--ws-semantic-text-on-subtle-negative);
+  --text-color-ws-semantic-on-subtle-neutral: var(--ws-semantic-text-on-subtle-neutral);
+  --decoration-ws-semantic-on-subtle-neutral: var(--ws-semantic-text-on-subtle-neutral);
+  --text-decoration-color-ws-semantic-on-subtle-neutral: var(--ws-semantic-text-on-subtle-neutral);
+  --fill-ws-semantic-on-subtle-neutral: var(--ws-semantic-text-on-subtle-neutral);
+  --stroke-ws-semantic-on-subtle-neutral: var(--ws-semantic-text-on-subtle-neutral);
+  --text-color-ws-semantic-on-subtle-notice: var(--ws-semantic-text-on-subtle-notice);
+  --decoration-ws-semantic-on-subtle-notice: var(--ws-semantic-text-on-subtle-notice);
+  --text-decoration-color-ws-semantic-on-subtle-notice: var(--ws-semantic-text-on-subtle-notice);
+  --fill-ws-semantic-on-subtle-notice: var(--ws-semantic-text-on-subtle-notice);
+  --stroke-ws-semantic-on-subtle-notice: var(--ws-semantic-text-on-subtle-notice);
+  --text-color-ws-semantic-on-subtle-positive: var(--ws-semantic-text-on-subtle-positive);
+  --decoration-ws-semantic-on-subtle-positive: var(--ws-semantic-text-on-subtle-positive);
+  --text-decoration-color-ws-semantic-on-subtle-positive: var( --ws-semantic-text-on-subtle-positive );
+  --fill-ws-semantic-on-subtle-positive: var(--ws-semantic-text-on-subtle-positive);
+  --stroke-ws-semantic-on-subtle-positive: var(--ws-semantic-text-on-subtle-positive);
+  --background-color-ws-static-background: var(--ws-static-fill-background);
+  --outline-color-ws-static-background: var(--ws-static-fill-background);
+  --background-color-ws-static-container: var(--ws-static-fill-container);
+  --outline-color-ws-static-container: var(--ws-static-fill-container);
+  --background-color-ws-static-foreground: var(--ws-static-fill-foreground);
+  --outline-color-ws-static-foreground: var(--ws-static-fill-foreground);
+  --background-color-ws-static-overlay: var(--ws-static-fill-overlay);
+  --outline-color-ws-static-overlay: var(--ws-static-fill-overlay);
+  --background-color-ws-static-panel: var(--ws-static-fill-panel);
+  --outline-color-ws-static-panel: var(--ws-static-fill-panel);
+  --background-color-ws-static-alpha-base: var(--ws-static-fill-alpha-base);
+  --outline-color-ws-static-alpha-base: var(--ws-static-fill-alpha-base);
+  --background-color-ws-static-alpha-strong: var(--ws-static-fill-alpha-strong);
+  --outline-color-ws-static-alpha-strong: var(--ws-static-fill-alpha-strong);
+  --background-color-ws-static-alpha-subtle: var(--ws-static-fill-alpha-subtle);
+  --outline-color-ws-static-alpha-subtle: var(--ws-static-fill-alpha-subtle);
+  --background-color-ws-static-highlight-base: var(--ws-static-fill-highlight-base);
+  --outline-color-ws-static-highlight-base: var(--ws-static-fill-highlight-base);
+  --background-color-ws-static-highlight-inverse: var(--ws-static-fill-highlight-inverse);
+  --outline-color-ws-static-highlight-inverse: var(--ws-static-fill-highlight-inverse);
+  --background-color-ws-static-highlight-strong: var(--ws-static-fill-highlight-strong);
+  --outline-color-ws-static-highlight-strong: var(--ws-static-fill-highlight-strong);
+  --background-color-ws-static-highlight-subtle: var(--ws-static-fill-highlight-subtle);
+  --outline-color-ws-static-highlight-subtle: var(--ws-static-fill-highlight-subtle);
+  --background-color-ws-static-inverse-background: var(--ws-static-fill-inverse-background);
+  --outline-color-ws-static-inverse-background: var(--ws-static-fill-inverse-background);
+  --background-color-ws-static-inverse-container: var(--ws-static-fill-inverse-container);
+  --outline-color-ws-static-inverse-container: var(--ws-static-fill-inverse-container);
+  --background-color-ws-static-inverse-foreground: var(--ws-static-fill-inverse-foreground);
+  --outline-color-ws-static-inverse-foreground: var(--ws-static-fill-inverse-foreground);
+  --background-color-ws-static-inverse-overlay: var(--ws-static-fill-inverse-overlay);
+  --outline-color-ws-static-inverse-overlay: var(--ws-static-fill-inverse-overlay);
+  --background-color-ws-static-inverse-alpha-base: var(--ws-static-fill-inverse-alpha-base);
+  --outline-color-ws-static-inverse-alpha-base: var(--ws-static-fill-inverse-alpha-base);
+  --background-color-ws-static-inverse-alpha-strong: var(--ws-static-fill-inverse-alpha-strong);
+  --outline-color-ws-static-inverse-alpha-strong: var(--ws-static-fill-inverse-alpha-strong);
+  --background-color-ws-static-inverse-alpha-subtle: var(--ws-static-fill-inverse-alpha-subtle);
+  --outline-color-ws-static-inverse-alpha-subtle: var(--ws-static-fill-inverse-alpha-subtle);
+  --background-color-ws-static-scrim-base: var(--ws-static-scrim-base);
+  --border-color-ws-static-base: var(--ws-static-stroke-base);
+  --outline-color-ws-static-base: var(--ws-static-stroke-base);
+  --border-color-ws-static-strong: var(--ws-static-stroke-strong);
+  --outline-color-ws-static-strong: var(--ws-static-stroke-strong);
+  --border-color-ws-static-subtle: var(--ws-static-stroke-subtle);
+  --outline-color-ws-static-subtle: var(--ws-static-stroke-subtle);
+  --border-color-ws-static-inverse-base: var(--ws-static-stroke-inverse-base);
+  --outline-color-ws-static-inverse-base: var(--ws-static-stroke-inverse-base);
+  --border-color-ws-static-inverse-strong: var(--ws-static-stroke-inverse-strong);
+  --outline-color-ws-static-inverse-strong: var(--ws-static-stroke-inverse-strong);
+  --border-color-ws-static-inverse-subtle: var(--ws-static-stroke-inverse-subtle);
+  --outline-color-ws-static-inverse-subtle: var(--ws-static-stroke-inverse-subtle);
+  --text-color-ws-static-base: var(--ws-static-text-base);
+  --decoration-ws-static-base: var(--ws-static-text-base);
+  --text-decoration-color-ws-static-base: var(--ws-static-text-base);
+  --fill-ws-static-base: var(--ws-static-text-base);
+  --stroke-ws-static-base: var(--ws-static-text-base);
+  --text-color-ws-static-strong: var(--ws-static-text-strong);
+  --decoration-ws-static-strong: var(--ws-static-text-strong);
+  --text-decoration-color-ws-static-strong: var(--ws-static-text-strong);
+  --fill-ws-static-strong: var(--ws-static-text-strong);
+  --stroke-ws-static-strong: var(--ws-static-text-strong);
+  --text-color-ws-static-subtle: var(--ws-static-text-subtle);
+  --decoration-ws-static-subtle: var(--ws-static-text-subtle);
+  --text-decoration-color-ws-static-subtle: var(--ws-static-text-subtle);
+  --fill-ws-static-subtle: var(--ws-static-text-subtle);
+  --stroke-ws-static-subtle: var(--ws-static-text-subtle);
+  --text-color-ws-static-inverse-base: var(--ws-static-text-inverse-base);
+  --decoration-ws-static-inverse-base: var(--ws-static-text-inverse-base);
+  --text-decoration-color-ws-static-inverse-base: var(--ws-static-text-inverse-base);
+  --fill-ws-static-inverse-base: var(--ws-static-text-inverse-base);
+  --stroke-ws-static-inverse-base: var(--ws-static-text-inverse-base);
+  --text-color-ws-static-inverse-strong: var(--ws-static-text-inverse-strong);
+  --decoration-ws-static-inverse-strong: var(--ws-static-text-inverse-strong);
+  --text-decoration-color-ws-static-inverse-strong: var(--ws-static-text-inverse-strong);
+  --fill-ws-static-inverse-strong: var(--ws-static-text-inverse-strong);
+  --stroke-ws-static-inverse-strong: var(--ws-static-text-inverse-strong);
+  --text-color-ws-static-inverse-subtle: var(--ws-static-text-inverse-subtle);
+  --decoration-ws-static-inverse-subtle: var(--ws-static-text-inverse-subtle);
+  --text-decoration-color-ws-static-inverse-subtle: var(--ws-static-text-inverse-subtle);
+  --fill-ws-static-inverse-subtle: var(--ws-static-text-inverse-subtle);
+  --stroke-ws-static-inverse-subtle: var(--ws-static-text-inverse-subtle);
+  --border-width-ws-width-none: var(--ws-border-width-none);
+  --border-width-ws-width-xs: var(--ws-border-width-xsmall);
+  --border-width-ws-width-sm: var(--ws-border-width-small);
+  --border-width-ws-width-md: var(--ws-border-width-medium);
+  --border-width-ws-width-lg: var(--ws-border-width-large);
+  --spacing-ws-control-xs: var(--ws-components-control-xsmall);
+  --spacing-ws-control-sm: var(--ws-components-control-small);
+  --spacing-ws-control-md: var(--ws-components-control-medium);
+  --spacing-ws-control-lg: var(--ws-components-control-large);
+  --spacing-ws-control-xl: var(--ws-components-control-xlarge);
+  --spacing-ws-control-xxl: var(--ws-components-control-xxlarge);
+  --spacing-ws-forms-xs: var(--ws-components-forms-xsmall);
+  --spacing-ws-forms-sm: var(--ws-components-forms-small);
+  --spacing-ws-forms-md: var(--ws-components-forms-medium);
+  --spacing-ws-forms-lg: var(--ws-components-forms-large);
+  --radius-ws-container-none: var(--ws-corner-radius-container-none);
+  --radius-ws-container-sm: var(--ws-corner-radius-container-small);
+  --radius-ws-container-md: var(--ws-corner-radius-container-medium);
+  --radius-ws-container-lg: var(--ws-corner-radius-container-large);
+  --radius-ws-container-xl: var(--ws-corner-radius-container-xlarge);
+  --radius-ws-control-none: var(--ws-corner-radius-control-none);
+  --radius-ws-control-sm: var(--ws-corner-radius-control-small);
+  --radius-ws-control-md: var(--ws-corner-radius-control-medium);
+  --radius-ws-control-lg: var(--ws-corner-radius-control-large);
+  --radius-ws-control-xl: var(--ws-corner-radius-control-xlarge);
+  --radius-ws-control-full: var(--ws-corner-radius-control-full);
+  --spacing-ws-0: var(--ws-size-0);
+  --spacing-ws-1: var(--ws-size-1);
+  --spacing-ws-2: var(--ws-size-2);
+  --spacing-ws-3: var(--ws-size-3);
+  --spacing-ws-4: var(--ws-size-4);
+  --spacing-ws-5: var(--ws-size-5);
+  --spacing-ws-6: var(--ws-size-6);
+  --spacing-ws-7: var(--ws-size-7);
+  --spacing-ws-8: var(--ws-size-8);
+  --spacing-ws-9: var(--ws-size-9);
+  --spacing-ws-10: var(--ws-size-10);
+  --spacing-ws-11: var(--ws-size-11);
+  --spacing-ws-12: var(--ws-size-12);
+  --spacing-ws-13: var(--ws-size-13);
+  --spacing-ws-14: var(--ws-size-14);
+  --spacing-ws-15: var(--ws-size-15);
+  --spacing-ws-16: var(--ws-size-16);
+  --spacing-ws-17: var(--ws-size-17);
+  --spacing-ws-18: var(--ws-size-18);
+  --spacing-ws-19: var(--ws-size-19);
+  --spacing-ws-20: var(--ws-size-20);
+  --spacing-ws-21: var(--ws-size-21);
+  --spacing-ws-22: var(--ws-size-22);
+  --spacing-ws-23: var(--ws-size-23);
+  --spacing-ws-24: var(--ws-size-24);
+  --spacing-ws-25: var(--ws-size-25);
+  --spacing-ws-26: var(--ws-size-26);
+  --spacing-ws-27: var(--ws-size-27);
+  --spacing-ws-28: var(--ws-size-28);
+  --leading-ws-250: var(--ws-font-lineheight-250);
+  --leading-ws-300: var(--ws-font-lineheight-300);
+  --leading-ws-350: var(--ws-font-lineheight-350);
+  --leading-ws-400: var(--ws-font-lineheight-400);
+  --leading-ws-450: var(--ws-font-lineheight-450);
+  --leading-ws-500: var(--ws-font-lineheight-500);
+  --leading-ws-600: var(--ws-font-lineheight-600);
+  --leading-ws-700: var(--ws-font-lineheight-700);
+  --leading-ws-800: var(--ws-font-lineheight-800);
+  --leading-ws-1000: var(--ws-font-lineheight-1000);
+  --leading-ws-1200: var(--ws-font-lineheight-1200);
+  --leading-ws-1400: var(--ws-font-lineheight-1400);
+  --leading-ws-1600: var(--ws-font-lineheight-1600);
+  --leading-ws-1800: var(--ws-font-lineheight-1800);
+  --text-ws-250: var(--ws-font-size-250);
+  --text-ws-300: var(--ws-font-size-300);
+  --text-ws-350: var(--ws-font-size-350);
+  --text-ws-400: var(--ws-font-size-400);
+  --text-ws-450: var(--ws-font-size-450);
+  --text-ws-500: var(--ws-font-size-500);
+  --text-ws-600: var(--ws-font-size-600);
+  --text-ws-700: var(--ws-font-size-700);
+  --text-ws-800: var(--ws-font-size-800);
+  --text-ws-1000: var(--ws-font-size-1000);
+  --text-ws-1200: var(--ws-font-size-1200);
+  --text-ws-1400: var(--ws-font-size-1400);
+  --text-ws-1600: var(--ws-font-size-1600);
+  --text-ws-1800: var(--ws-font-size-1800);
+  --tracking-ws-tight-300: var(--ws-font-spacing-tight-300);
+  --tracking-ws-tight-200: var(--ws-font-spacing-tight-200);
+  --tracking-ws-tight-100: var(--ws-font-spacing-tight-100);
+  --tracking-ws-tight-50: var(--ws-font-spacing-tight-50);
+  --tracking-ws-tight-25: var(--ws-font-spacing-tight-25);
+  --tracking-ws-normal: var(--ws-font-spacing-normal);
+  --tracking-ws-wide-25: var(--ws-font-spacing-wide-25);
+  --tracking-ws-wide-50: var(--ws-font-spacing-wide-50);
+  --tracking-ws-wide-100: var(--ws-font-spacing-wide-100);
+  --tracking-ws-wide-200: var(--ws-font-spacing-wide-200);
+  --tracking-ws-wide-300: var(--ws-font-spacing-wide-300);
+  --font-weight-ws-thin: var(--ws-font-weight-thin);
+  --font-weight-ws-extralight: var(--ws-font-weight-extralight);
+  --font-weight-ws-light: var(--ws-font-weight-light);
+  --font-weight-ws-normal: var(--ws-font-weight-normal);
+  --font-weight-ws-medium: var(--ws-font-weight-medium);
+  --font-weight-ws-semibold: var(--ws-font-weight-semibold);
+  --font-weight-ws-bold: var(--ws-font-weight-bold);
+  --font-weight-ws-extrabold: var(--ws-font-weight-extrabold);
+  --font-weight-ws-black: var(--ws-font-weight-black);
+  --shadow-ws-low: var(--ws-elevation-low);
+  --shadow-ws-medium: var(--ws-elevation-medium);
+  --shadow-ws-high: var(--ws-elevation-high);
+  --shadow-ws-controls-control: var(--ws-elevation-controls-control);
+  --shadow-ws-forms-base: var(--ws-elevation-forms-base);
+  --shadow-ws-table-freeze: var(--ws-elevation-table-freeze);
+  --shadow-ws-forms-active: 0px 0px 0px 2px color-mix(in srgb, var(--ws-dynamic-stroke-primary-strong-default) 20%, transparent);
+  --shadow-ws-forms-active-danger: 0px 0px 0px 2px color-mix(in srgb, var(--ws-dynamic-stroke-danger-strong-default) 20%, transparent);
+  --shadow-ws-focus-base: 0px 0px 0px 2px var(--ws-static-fill-background, #ffffff), 0px 0px 0px 4px var(--ws-static-shadow-focus, #0f0f0f);
+  --font-ws-sans: var(--font-sans);
+  --font-ws-heading: var(--font-sans);
+  --font-ws-body: var(--font-sans);
+  --font-ws-mono: var(--font-mono);
+}
+
+:root {
+  --ws-border-0: 0rem;
+  --ws-border-12-5: 0.0313rem;
+  --ws-border-25: 0.0625rem;
+  --ws-border-50: 0.125rem;
+  --ws-border-75: 0.1875rem;
+  --ws-border-100: 0.25rem;
+  --ws-border-150: 0.375rem;
+  --ws-border-200: 0.5rem;
+  --ws-breakpoints-xsmall: 0rem;
+  --ws-breakpoints-small: 30.625rem;
+  --ws-breakpoints-medium: 48rem;
+  --ws-breakpoints-large: 65rem;
+  --ws-breakpoints-xlarge: 90rem;
+  --ws-radius-0: 0rem;
+  --ws-radius-50: 0.125rem;
+  --ws-radius-100: 0.25rem;
+  --ws-radius-150: 0.375rem;
+  --ws-radius-200: 0.5rem;
+  --ws-radius-250: 0.625rem;
+  --ws-radius-300: 0.75rem;
+  --ws-radius-400: 0.75rem;
+  --ws-radius-500: 0.75rem;
+  --ws-radius-600: 0.75rem;
+  --ws-radius-full: 624.9375rem;
+  --ws-radius-rounded-none: 0rem;
+  --ws-radius-rounded-sm: 0.125rem;
+  --ws-radius-rounded: 0.25rem;
+  --ws-radius-rounded-md: 0.375rem;
+  --ws-radius-rounded-lg: 0.5rem;
+  --ws-radius-rounded-xl: 0.75rem;
+  --ws-radius-rounded-2xl: 0.75rem;
+  --ws-radius-rounded-3xl: 0.75rem;
+  --ws-radius-rounded-full: 624.9375rem;
+  --ws-space-0: 0rem;
+  --ws-space-25: 0.0625rem;
+  --ws-space-50: 0.125rem;
+  --ws-space-100: 0.25rem;
+  --ws-space-150: 0.375rem;
+  --ws-space-200: 0.5rem;
+  --ws-space-250: 0.625rem;
+  --ws-space-300: 0.75rem;
+  --ws-space-350: 0.875rem;
+  --ws-space-400: 1rem;
+  --ws-space-450: 1.125rem;
+  --ws-space-500: 1.25rem;
+  --ws-space-600: 1.5rem;
+  --ws-space-700: 1.75rem;
+  --ws-space-800: 2rem;
+  --ws-space-900: 2.25rem;
+  --ws-space-1000: 2.5rem;
+  --ws-space-1100: 2.75rem;
+  --ws-space-1200: 3rem;
+  --ws-space-1400: 3.5rem;
+  --ws-space-1600: 4rem;
+  --ws-space-1800: 4.5rem;
+  --ws-space-2000: 5rem;
+  --ws-space-2200: 5.5rem;
+  --ws-space-2400: 6rem;
+  --ws-space-2800: 7rem;
+  --ws-space-3200: 8rem;
+  --ws-space-3600: 9rem;
+  --ws-space-4000: 10rem;
+  --ws-text-2xs-desktop: 0.625rem;
+  --ws-text-xs-desktop: 0.75rem;
+  --ws-text-sm-desktop: 0.875rem;
+  --ws-text-base-desktop: 1rem;
+  --ws-text-lg-desktop: 1.125rem;
+  --ws-text-xl-desktop: 1.25rem;
+  --ws-text-2xl-desktop: 1.5rem;
+  --ws-text-3xl-desktop: 1.75rem;
+  --ws-text-4xl-desktop: 2rem;
+  --ws-text-5xl-desktop: 2.5rem;
+  --ws-text-6xl-desktop: 3rem;
+  --ws-text-7xl-desktop: 3.5rem;
+  --ws-text-8xl-desktop: 4rem;
+  --ws-text-9xl-desktop: 4.5rem;
+  --ws-border-width-none: var(--ws-border-0);
+  --ws-border-width-xsmall: var(--ws-border-12-5);
+  --ws-border-width-small: var(--ws-border-25);
+  --ws-border-width-medium: var(--ws-border-50);
+  --ws-border-width-large: var(--ws-border-75);
+  --ws-components-control-xsmall: 0.75rem;
+  --ws-components-control-small: 1rem;
+  --ws-components-control-medium: 1.25rem;
+  --ws-components-control-large: 1.5rem;
+  --ws-components-control-xlarge: 1.75rem;
+  --ws-components-control-xxlarge: 2rem;
+  --ws-components-forms-xsmall: 1.5rem;
+  --ws-components-forms-small: 2rem;
+  --ws-components-forms-medium: 2.5rem;
+  --ws-components-forms-large: 3rem;
+  --ws-corner-radius-container-none: var(--ws-radius-0);
+  --ws-corner-radius-container-small: var(--ws-radius-200);
+  --ws-corner-radius-container-medium: var(--ws-radius-300);
+  --ws-corner-radius-container-large: var(--ws-radius-400);
+  --ws-corner-radius-container-xlarge: var(--ws-radius-500);
+  --ws-corner-radius-control-none: var(--ws-radius-0);
+  --ws-corner-radius-control-small: var(--ws-radius-100);
+  --ws-corner-radius-control-medium: var(--ws-radius-150);
+  --ws-corner-radius-control-large: var(--ws-radius-200);
+  --ws-corner-radius-control-xlarge: var(--ws-radius-250);
+  --ws-corner-radius-control-full: var(--ws-radius-full);
+  --ws-gap-0: var(--ws-space-0);
+  --ws-gap-1: var(--ws-space-25);
+  --ws-gap-2: var(--ws-space-50);
+  --ws-gap-3: var(--ws-space-100);
+  --ws-gap-4: var(--ws-space-150);
+  --ws-gap-5: var(--ws-space-200);
+  --ws-gap-6: var(--ws-space-250);
+  --ws-gap-7: var(--ws-space-300);
+  --ws-gap-8: var(--ws-space-350);
+  --ws-gap-9: var(--ws-space-400);
+  --ws-gap-10: var(--ws-space-450);
+  --ws-gap-11: var(--ws-space-500);
+  --ws-gap-12: var(--ws-space-600);
+  --ws-gap-13: var(--ws-space-700);
+  --ws-gap-14: var(--ws-space-800);
+  --ws-gap-15: var(--ws-space-900);
+  --ws-gap-16: var(--ws-space-1000);
+  --ws-gap-17: var(--ws-space-1100);
+  --ws-gap-18: var(--ws-space-1200);
+  --ws-gap-19: var(--ws-space-1400);
+  --ws-gap-20: var(--ws-space-1600);
+  --ws-gap-21: var(--ws-space-1800);
+  --ws-gap-22: var(--ws-space-2000);
+  --ws-gap-23: var(--ws-space-2200);
+  --ws-gap-24: var(--ws-space-2400);
+  --ws-gap-25: var(--ws-space-2800);
+  --ws-gap-26: var(--ws-space-3200);
+  --ws-size-0: var(--ws-space-0);
+  --ws-size-1: var(--ws-space-25);
+  --ws-size-2: var(--ws-space-50);
+  --ws-size-3: var(--ws-space-100);
+  --ws-size-4: var(--ws-space-150);
+  --ws-size-5: var(--ws-space-200);
+  --ws-size-6: var(--ws-space-250);
+  --ws-size-7: var(--ws-space-300);
+  --ws-size-8: var(--ws-space-350);
+  --ws-size-9: var(--ws-space-400);
+  --ws-size-10: var(--ws-space-450);
+  --ws-size-11: var(--ws-space-500);
+  --ws-size-12: var(--ws-space-600);
+  --ws-size-13: var(--ws-space-700);
+  --ws-size-14: var(--ws-space-800);
+  --ws-size-15: var(--ws-space-900);
+  --ws-size-16: var(--ws-space-1000);
+  --ws-size-17: var(--ws-space-1100);
+  --ws-size-18: var(--ws-space-1200);
+  --ws-size-19: var(--ws-space-1400);
+  --ws-size-20: var(--ws-space-1600);
+  --ws-size-21: var(--ws-space-1800);
+  --ws-size-22: var(--ws-space-2000);
+  --ws-size-23: var(--ws-space-2200);
+  --ws-size-24: var(--ws-space-2400);
+  --ws-size-25: var(--ws-space-2800);
+  --ws-size-26: var(--ws-space-3200);
+  --ws-size-27: var(--ws-space-3600);
+  --ws-size-28: var(--ws-space-4000);
+  --ws-font-lineheight-250: 0.625rem;
+  --ws-font-lineheight-300: 0.75rem;
+  --ws-font-lineheight-350: 0.875rem;
+  --ws-font-lineheight-400: 1rem;
+  --ws-font-lineheight-450: 1.125rem;
+  --ws-font-lineheight-500: 1.25rem;
+  --ws-font-lineheight-600: 1.5rem;
+  --ws-font-lineheight-700: 1.75rem;
+  --ws-font-lineheight-800: 2rem;
+  --ws-font-lineheight-1000: 2.5rem;
+  --ws-font-lineheight-1200: 3rem;
+  --ws-font-lineheight-1400: 3.5rem;
+  --ws-font-lineheight-1600: 4rem;
+  --ws-font-lineheight-1800: 4.5rem;
+  --ws-font-size-250: 0.625rem;
+  --ws-font-size-300: 0.75rem;
+  --ws-font-size-350: 0.875rem;
+  --ws-font-size-400: 1rem;
+  --ws-font-size-450: 1.125rem;
+  --ws-font-size-500: 1.25rem;
+  --ws-font-size-600: 1.5rem;
+  --ws-font-size-700: 1.75rem;
+  --ws-font-size-800: 2rem;
+  --ws-font-size-1000: 2.5rem;
+  --ws-font-size-1200: 3rem;
+  --ws-font-size-1400: 3.5rem;
+  --ws-font-size-1600: 4rem;
+  --ws-font-size-1800: 4.5rem;
+  --ws-font-spacing-tight-300: -0.075rem;
+  --ws-font-spacing-tight-200: -0.05rem;
+  --ws-font-spacing-tight-100: -0.025rem;
+  --ws-font-spacing-tight-50: -0.0125rem;
+  --ws-font-spacing-tight-25: -0.0063rem;
+  --ws-font-spacing-normal: 0rem;
+  --ws-font-spacing-wide-25: 0.0063rem;
+  --ws-font-spacing-wide-50: 0.0125rem;
+  --ws-font-spacing-wide-100: 0.025rem;
+  --ws-font-spacing-wide-200: 0.05rem;
+  --ws-font-spacing-wide-300: 0.075rem;
+  --ws-font-weight-thin: 100;
+  --ws-font-weight-extralight: 200;
+  --ws-font-weight-light: 340;
+  --ws-font-weight-normal: 480;
+  --ws-font-weight-medium: 520;
+  --ws-font-weight-semibold: 545;
+  --ws-font-weight-bold: 700;
+  --ws-font-weight-extrabold: 800;
+  --ws-font-weight-black: 900;
+  --ws-z-index-deep: -100;
+  --ws-z-index-base: 1;
+  --ws-z-index-masked: 100;
+  --ws-z-index-mask: 200;
+  --ws-z-index-sticky: 300;
+  --ws-z-index-drawer: 700;
+  --ws-z-index-modal: 800;
+  --ws-z-index-popout: 900;
+  --ws-z-index-notification: 1000;
+}
+
+/* Colour roles: light by default (a stock shadcn project), dark under data-theme="dark" (Dahomey) or .dark (shadcn). */
+:root,
+[data-theme="light"] {
+  --ws-dynamic-fill-danger-default: var(--destructive);
+  --ws-dynamic-fill-danger-disabled: color-mix(in oklab, var(--foreground) 27%, var(--surface-1));
+  --ws-dynamic-fill-danger-hover: color-mix(in oklab, var(--destructive) 85%, var(--foreground));
+  --ws-dynamic-fill-danger-pressed: color-mix(in oklab, var(--destructive) 70%, var(--foreground));
+  --ws-dynamic-fill-danger-alpha-default: transparent;
+  --ws-dynamic-fill-danger-alpha-hover: color-mix(in oklab, var(--destructive) 4%, transparent);
+  --ws-dynamic-fill-danger-alpha-pressed: color-mix(in oklab, var(--destructive) 8%, transparent);
+  --ws-dynamic-fill-danger-alpha-strong-default: color-mix(in oklab, var(--destructive) 4%, transparent);
+  --ws-dynamic-fill-danger-alpha-strong-hover: color-mix(in oklab, var(--destructive) 8%, transparent);
+  --ws-dynamic-fill-danger-alpha-strong-pressed: color-mix(in oklab, var(--destructive) 12%, transparent);
+  --ws-dynamic-fill-inverse-default: var(--surface-1);
+  --ws-dynamic-fill-inverse-disabled: color-mix(in oklab, var(--foreground) 73%, var(--surface-1));
+  --ws-dynamic-fill-inverse-hover: color-mix(in oklab, var(--foreground) 18%, var(--surface-1));
+  --ws-dynamic-fill-inverse-pressed: color-mix(in oklab, var(--foreground) 27%, var(--surface-1));
+  --ws-dynamic-fill-inverse-alpha-default: transparent;
+  --ws-dynamic-fill-inverse-alpha-hover: color-mix(in oklab, var(--surface-1) 4%, transparent);
+  --ws-dynamic-fill-inverse-alpha-pressed: color-mix(in oklab, var(--surface-1) 8%, transparent);
+  --ws-dynamic-fill-inverse-alpha-strong-default: color-mix(in oklab, var(--surface-1) 4%, transparent);
+  --ws-dynamic-fill-inverse-alpha-strong-hover: color-mix(in oklab, var(--surface-1) 8%, transparent);
+  --ws-dynamic-fill-inverse-alpha-strong-pressed: color-mix(in oklab, var(--surface-1) 12%, transparent);
+  --ws-dynamic-fill-primary-default: var(--primary);
+  --ws-dynamic-fill-primary-disabled: color-mix(in oklab, var(--foreground) 27%, var(--surface-1));
+  --ws-dynamic-fill-primary-hover: color-mix(in oklab, var(--primary) 70%, var(--foreground));
+  --ws-dynamic-fill-primary-pressed: color-mix(in oklab, var(--primary) 55%, var(--foreground));
+  --ws-dynamic-fill-primary-alpha-default: transparent;
+  --ws-dynamic-fill-primary-alpha-hover: color-mix(in oklab, var(--primary) 4%, transparent);
+  --ws-dynamic-fill-primary-alpha-pressed: color-mix(in oklab, var(--primary) 8%, transparent);
+  --ws-dynamic-fill-primary-alpha-strong-default: color-mix(in oklab, var(--primary) 8%, transparent);
+  --ws-dynamic-fill-primary-alpha-strong-hover: color-mix(in oklab, var(--primary) 12%, transparent);
+  --ws-dynamic-fill-primary-alpha-strong-pressed: color-mix(in oklab, var(--primary) 16%, transparent);
+  --ws-dynamic-fill-secondary-default: color-mix(in oklab, var(--foreground) 8%, transparent);
+  --ws-dynamic-fill-secondary-disabled: color-mix(in oklab, var(--foreground) 4%, transparent);
+  --ws-dynamic-fill-secondary-hover: color-mix(in oklab, var(--foreground) 12%, transparent);
+  --ws-dynamic-fill-secondary-pressed: color-mix(in oklab, var(--foreground) 16%, transparent);
+  --ws-dynamic-fill-secondary-alpha-default: transparent;
+  --ws-dynamic-fill-secondary-alpha-disabled: color-mix(in oklab, var(--foreground) 8%, transparent);
+  --ws-dynamic-fill-secondary-alpha-hover: color-mix(in oklab, var(--foreground) 4%, transparent);
+  --ws-dynamic-fill-secondary-alpha-pressed: color-mix(in oklab, var(--foreground) 8%, transparent);
+  --ws-dynamic-fill-secondary-alpha-strong-default: color-mix(in oklab, var(--foreground) 8%, transparent);
+  --ws-dynamic-fill-secondary-alpha-strong-hover: color-mix(in oklab, var(--foreground) 12%, transparent);
+  --ws-dynamic-fill-secondary-alpha-strong-pressed: color-mix(in oklab, var(--foreground) 16%, transparent);
+  --ws-dynamic-fill-success-default: var(--brand-3);
+  --ws-dynamic-fill-success-disabled: color-mix(in oklab, var(--foreground) 27%, var(--surface-1));
+  --ws-dynamic-fill-success-hover: color-mix(in oklab, var(--brand-3) 85%, var(--foreground));
+  --ws-dynamic-fill-success-pressed: color-mix(in oklab, var(--brand-3) 70%, var(--foreground));
+  --ws-dynamic-fill-success-alpha-default: transparent;
+  --ws-dynamic-fill-success-alpha-hover: color-mix(in oklab, var(--brand-3) 4%, transparent);
+  --ws-dynamic-fill-success-alpha-pressed: color-mix(in oklab, var(--brand-3) 8%, transparent);
+  --ws-dynamic-fill-success-alpha-strong-default: color-mix(in oklab, var(--brand-3) 4%, transparent);
+  --ws-dynamic-fill-success-alpha-strong-hover: color-mix(in oklab, var(--brand-3) 8%, transparent);
+  --ws-dynamic-fill-success-alpha-strong-pressed: color-mix(in oklab, var(--brand-3) 12%, transparent);
+  --ws-dynamic-fill-tertiary-default: color-mix(in oklab, var(--foreground) 36%, var(--surface-1));
+  --ws-dynamic-fill-tertiary-disabled: color-mix(in oklab, var(--foreground) 27%, var(--surface-1));
+  --ws-dynamic-fill-tertiary-hover: color-mix(in oklab, var(--foreground) 45%, var(--surface-1));
+  --ws-dynamic-fill-tertiary-pressed: color-mix(in oklab, var(--foreground) 55%, var(--surface-1));
+  --ws-dynamic-fill-tertiary-alpha-default: transparent;
+  --ws-dynamic-fill-tertiary-alpha-hover: color-mix(in oklab, var(--foreground) 4%, transparent);
+  --ws-dynamic-fill-tertiary-alpha-pressed: color-mix(in oklab, var(--foreground) 8%, transparent);
+  --ws-dynamic-fill-tertiary-alpha-strong-default: color-mix(in oklab, var(--foreground) 4%, transparent);
+  --ws-dynamic-fill-tertiary-alpha-strong-hover: color-mix(in oklab, var(--foreground) 8%, transparent);
+  --ws-dynamic-fill-tertiary-alpha-strong-pressed: color-mix(in oklab, var(--foreground) 12%, transparent);
+  --ws-dynamic-stroke-danger-default: color-mix(in oklab, var(--destructive) 40%, var(--surface-1));
+  --ws-dynamic-stroke-danger-disabled: color-mix(in oklab, var(--foreground) 27%, var(--surface-1));
+  --ws-dynamic-stroke-danger-hover: color-mix(in oklab, var(--destructive) 60%, var(--surface-1));
+  --ws-dynamic-stroke-danger-pressed: color-mix(in oklab, var(--destructive) 80%, var(--surface-1));
+  --ws-dynamic-stroke-danger-strong-default: var(--destructive);
+  --ws-dynamic-stroke-danger-strong-disabled: color-mix(in oklab, var(--foreground) 27%, var(--surface-1));
+  --ws-dynamic-stroke-danger-strong-hover: color-mix(in oklab, var(--destructive) 70%, var(--foreground));
+  --ws-dynamic-stroke-danger-strong-pressed: color-mix(in oklab, var(--destructive) 40%, var(--foreground));
+  --ws-dynamic-stroke-inverse-default: color-mix(in oklab, var(--surface-1) 24%, transparent);
+  --ws-dynamic-stroke-inverse-disabled: color-mix(in oklab, var(--surface-1) 8%, transparent);
+  --ws-dynamic-stroke-inverse-hover: color-mix(in oklab, var(--surface-1) 40%, transparent);
+  --ws-dynamic-stroke-inverse-pressed: color-mix(in oklab, var(--surface-1) 56%, transparent);
+  --ws-dynamic-stroke-inverse-strong-default: color-mix(in oklab, var(--foreground) 45%, var(--surface-1));
+  --ws-dynamic-stroke-inverse-strong-disabled: color-mix(in oklab, var(--surface-1) 8%, transparent);
+  --ws-dynamic-stroke-inverse-strong-hover: color-mix(in oklab, var(--foreground) 36%, var(--surface-1));
+  --ws-dynamic-stroke-inverse-strong-pressed: color-mix(in oklab, var(--foreground) 27%, var(--surface-1));
+  --ws-dynamic-stroke-primary-default: color-mix(in oklab, var(--primary) 60%, var(--surface-1));
+  --ws-dynamic-stroke-primary-disabled: color-mix(in oklab, var(--foreground) 8%, transparent);
+  --ws-dynamic-stroke-primary-hover: color-mix(in oklab, var(--primary) 80%, var(--surface-1));
+  --ws-dynamic-stroke-primary-pressed: var(--primary);
+  --ws-dynamic-stroke-primary-strong-default: var(--primary);
+  --ws-dynamic-stroke-primary-strong-disabled: color-mix(in oklab, var(--foreground) 8%, transparent);
+  --ws-dynamic-stroke-primary-strong-hover: color-mix(in oklab, var(--primary) 70%, var(--foreground));
+  --ws-dynamic-stroke-primary-strong-pressed: color-mix(in oklab, var(--primary) 55%, var(--foreground));
+  --ws-dynamic-stroke-secondary-default: color-mix(in oklab, var(--foreground) 16%, transparent);
+  --ws-dynamic-stroke-secondary-disabled: color-mix(in oklab, var(--foreground) 8%, transparent);
+  --ws-dynamic-stroke-secondary-hover: color-mix(in oklab, var(--foreground) 24%, transparent);
+  --ws-dynamic-stroke-secondary-pressed: color-mix(in oklab, var(--foreground) 32%, transparent);
+  --ws-dynamic-stroke-secondary-strong-default: var(--foreground);
+  --ws-dynamic-stroke-secondary-strong-disabled: color-mix(in oklab, var(--foreground) 8%, transparent);
+  --ws-dynamic-stroke-secondary-strong-hover: color-mix(in oklab, var(--foreground) 82%, var(--surface-1));
+  --ws-dynamic-stroke-secondary-strong-pressed: color-mix(in oklab, var(--foreground) 73%, var(--surface-1));
+  --ws-dynamic-stroke-success-default: color-mix(in oklab, var(--brand-3) 40%, var(--surface-1));
+  --ws-dynamic-stroke-success-disabled: color-mix(in oklab, var(--foreground) 27%, var(--surface-1));
+  --ws-dynamic-stroke-success-hover: color-mix(in oklab, var(--brand-3) 60%, var(--surface-1));
+  --ws-dynamic-stroke-success-pressed: color-mix(in oklab, var(--brand-3) 80%, var(--surface-1));
+  --ws-dynamic-stroke-success-strong-default: var(--brand-3);
+  --ws-dynamic-stroke-success-strong-disabled: color-mix(in oklab, var(--foreground) 27%, var(--surface-1));
+  --ws-dynamic-stroke-success-strong-hover: color-mix(in oklab, var(--brand-3) 70%, var(--foreground));
+  --ws-dynamic-stroke-success-strong-pressed: color-mix(in oklab, var(--brand-3) 40%, var(--foreground));
+  --ws-dynamic-text-danger-default: color-mix(in oklab, var(--destructive) 85%, var(--foreground));
+  --ws-dynamic-text-danger-disabled: color-mix(in oklab, var(--foreground) 64%, var(--surface-1));
+  --ws-dynamic-text-danger-hover: color-mix(in oklab, var(--destructive) 70%, var(--foreground));
+  --ws-dynamic-text-danger-pressed: color-mix(in oklab, var(--destructive) 55%, var(--foreground));
+  --ws-dynamic-text-inverse-default: var(--surface-1);
+  --ws-dynamic-text-inverse-disabled: color-mix(in oklab, var(--foreground) 45%, var(--surface-1));
+  --ws-dynamic-text-inverse-hover: color-mix(in oklab, var(--foreground) 18%, var(--surface-1));
+  --ws-dynamic-text-inverse-pressed: color-mix(in oklab, var(--foreground) 27%, var(--surface-1));
+  --ws-dynamic-text-on-danger-default: var(--surface-1);
+  --ws-dynamic-text-on-danger-disabled: color-mix(in oklab, var(--foreground) 64%, var(--surface-1));
+  --ws-dynamic-text-on-danger-hover: var(--surface-1);
+  --ws-dynamic-text-on-danger-pressed: var(--surface-1);
+  --ws-dynamic-text-on-inverse-default: var(--foreground);
+  --ws-dynamic-text-on-inverse-disabled: color-mix(in oklab, var(--foreground) 36%, var(--surface-1));
+  --ws-dynamic-text-on-inverse-hover: var(--foreground);
+  --ws-dynamic-text-on-inverse-pressed: var(--foreground);
+  --ws-dynamic-text-on-primary-default: var(--primary-foreground);
+  --ws-dynamic-text-on-primary-disabled: color-mix(in oklab, var(--foreground) 64%, var(--surface-1));
+  --ws-dynamic-text-on-primary-hover: var(--primary-foreground);
+  --ws-dynamic-text-on-primary-pressed: var(--primary-foreground);
+  --ws-dynamic-text-on-secondary-default: color-mix(in oklab, var(--foreground) 82%, var(--surface-1));
+  --ws-dynamic-text-on-secondary-disabled: color-mix(in oklab, var(--foreground) 55%, var(--surface-1));
+  --ws-dynamic-text-on-secondary-hover: color-mix(in oklab, var(--foreground) 91%, var(--surface-1));
+  --ws-dynamic-text-on-secondary-pressed: var(--foreground);
+  --ws-dynamic-text-on-success-default: var(--surface-1);
+  --ws-dynamic-text-on-success-disabled: color-mix(in oklab, var(--foreground) 64%, var(--surface-1));
+  --ws-dynamic-text-on-success-hover: var(--surface-1);
+  --ws-dynamic-text-on-success-pressed: var(--surface-1);
+  --ws-dynamic-text-primary-default: var(--primary);
+  --ws-dynamic-text-primary-disabled: color-mix(in oklab, var(--foreground) 64%, var(--surface-1));
+  --ws-dynamic-text-primary-hover: color-mix(in oklab, var(--primary) 85%, var(--foreground));
+  --ws-dynamic-text-primary-pressed: color-mix(in oklab, var(--primary) 70%, var(--foreground));
+  --ws-dynamic-text-secondary-default: var(--foreground);
+  --ws-dynamic-text-secondary-disabled: color-mix(in oklab, var(--foreground) 64%, var(--surface-1));
+  --ws-dynamic-text-secondary-hover: var(--foreground);
+  --ws-dynamic-text-secondary-pressed: var(--foreground);
+  --ws-dynamic-text-success-default: color-mix(in oklab, var(--brand-3) 85%, var(--foreground));
+  --ws-dynamic-text-success-disabled: color-mix(in oklab, var(--foreground) 64%, var(--surface-1));
+  --ws-dynamic-text-success-hover: color-mix(in oklab, var(--brand-3) 70%, var(--foreground));
+  --ws-dynamic-text-success-pressed: color-mix(in oklab, var(--brand-3) 55%, var(--foreground));
+  --ws-non-semantic-fill-blue-strong: var(--primary);
+  --ws-non-semantic-fill-blue-subtle: color-mix(in oklab, var(--primary) 40%, var(--surface-1));
+  --ws-non-semantic-fill-brand-strong: var(--primary);
+  --ws-non-semantic-fill-brand-subtle: color-mix(in oklab, var(--primary) 40%, var(--surface-1));
+  --ws-non-semantic-fill-cyan-strong: var(--brand-3);
+  --ws-non-semantic-fill-cyan-subtle: color-mix(in oklab, var(--brand-3) 40%, var(--surface-1));
+  --ws-non-semantic-fill-green-strong: var(--brand-3);
+  --ws-non-semantic-fill-green-subtle: color-mix(in oklab, var(--brand-3) 40%, var(--surface-1));
+  --ws-non-semantic-fill-indigo-strong: var(--brand-2);
+  --ws-non-semantic-fill-indigo-subtle: color-mix(in oklab, var(--brand-2) 40%, var(--surface-1));
+  --ws-non-semantic-fill-lime-strong: var(--brand-3);
+  --ws-non-semantic-fill-lime-subtle: color-mix(in oklab, var(--brand-3) 40%, var(--surface-1));
+  --ws-non-semantic-fill-orange-strong: var(--primary);
+  --ws-non-semantic-fill-orange-subtle: color-mix(in oklab, var(--primary) 40%, var(--surface-1));
+  --ws-non-semantic-fill-pink-strong: var(--brand-2);
+  --ws-non-semantic-fill-pink-subtle: color-mix(in oklab, var(--brand-2) 40%, var(--surface-1));
+  --ws-non-semantic-fill-purple-strong: var(--brand-2);
+  --ws-non-semantic-fill-purple-subtle: color-mix(in oklab, var(--brand-2) 40%, var(--surface-1));
+  --ws-non-semantic-fill-red-strong: var(--destructive);
+  --ws-non-semantic-fill-red-subtle: color-mix(in oklab, var(--destructive) 40%, var(--surface-1));
+  --ws-non-semantic-fill-teal-strong: var(--brand-3);
+  --ws-non-semantic-fill-teal-subtle: color-mix(in oklab, var(--brand-3) 40%, var(--surface-1));
+  --ws-non-semantic-fill-violet-strong: var(--brand-2);
+  --ws-non-semantic-fill-violet-subtle: color-mix(in oklab, var(--brand-2) 40%, var(--surface-1));
+  --ws-non-semantic-fill-yellow-strong: var(--primary);
+  --ws-non-semantic-fill-yellow-subtle: color-mix(in oklab, var(--primary) 40%, var(--surface-1));
+  --ws-non-semantic-stroke-blue-default: color-mix(in oklab, var(--primary) 40%, var(--surface-1));
+  --ws-non-semantic-stroke-brand-default: color-mix(in oklab, var(--primary) 40%, var(--surface-1));
+  --ws-non-semantic-stroke-cyan-default: color-mix(in oklab, var(--brand-3) 40%, var(--surface-1));
+  --ws-non-semantic-stroke-green-default: color-mix(in oklab, var(--brand-3) 40%, var(--surface-1));
+  --ws-non-semantic-stroke-indigo-default: color-mix(in oklab, var(--brand-2) 40%, var(--surface-1));
+  --ws-non-semantic-stroke-lime-default: color-mix(in oklab, var(--brand-3) 40%, var(--surface-1));
+  --ws-non-semantic-stroke-orange-default: color-mix(in oklab, var(--primary) 40%, var(--surface-1));
+  --ws-non-semantic-stroke-pink-default: color-mix(in oklab, var(--brand-2) 40%, var(--surface-1));
+  --ws-non-semantic-stroke-purple-default: color-mix(in oklab, var(--brand-2) 40%, var(--surface-1));
+  --ws-non-semantic-stroke-red-default: color-mix(in oklab, var(--destructive) 40%, var(--surface-1));
+  --ws-non-semantic-stroke-teal-default: color-mix(in oklab, var(--brand-3) 40%, var(--surface-1));
+  --ws-non-semantic-stroke-violet-default: color-mix(in oklab, var(--brand-2) 40%, var(--surface-1));
+  --ws-non-semantic-stroke-yellow-default: color-mix(in oklab, var(--primary) 40%, var(--surface-1));
+  --ws-non-semantic-text-blue-on-strong: var(--surface-1);
+  --ws-non-semantic-text-blue-on-subtle: color-mix(in oklab, var(--primary) 25%, var(--foreground));
+  --ws-non-semantic-text-brand-on-strong: var(--primary-foreground);
+  --ws-non-semantic-text-brand-on-subtle: color-mix(in oklab, var(--primary) 25%, var(--foreground));
+  --ws-non-semantic-text-cyan-on-strong: var(--surface-1);
+  --ws-non-semantic-text-cyan-on-subtle: color-mix(in oklab, var(--brand-3) 25%, var(--foreground));
+  --ws-non-semantic-text-green-on-strong: var(--surface-1);
+  --ws-non-semantic-text-green-on-subtle: color-mix(in oklab, var(--brand-3) 25%, var(--foreground));
+  --ws-non-semantic-text-indigo-on-strong: var(--surface-1);
+  --ws-non-semantic-text-indigo-on-subtle: color-mix(in oklab, var(--brand-2) 25%, var(--foreground));
+  --ws-non-semantic-text-lime-on-strong: var(--surface-1);
+  --ws-non-semantic-text-lime-on-subtle: color-mix(in oklab, var(--brand-3) 25%, var(--foreground));
+  --ws-non-semantic-text-orange-on-strong: var(--surface-1);
+  --ws-non-semantic-text-orange-on-subtle: color-mix(in oklab, var(--primary) 25%, var(--foreground));
+  --ws-non-semantic-text-pink-on-strong: var(--surface-1);
+  --ws-non-semantic-text-pink-on-subtle: color-mix(in oklab, var(--brand-2) 25%, var(--foreground));
+  --ws-non-semantic-text-purple-on-strong: var(--surface-1);
+  --ws-non-semantic-text-purple-on-subtle: color-mix(in oklab, var(--brand-2) 25%, var(--foreground));
+  --ws-non-semantic-text-red-on-strong: var(--surface-1);
+  --ws-non-semantic-text-red-on-subtle: color-mix(in oklab, var(--destructive) 25%, var(--foreground));
+  --ws-non-semantic-text-teal-on-strong: var(--surface-1);
+  --ws-non-semantic-text-teal-on-subtle: color-mix(in oklab, var(--brand-3) 25%, var(--foreground));
+  --ws-non-semantic-text-violet-on-strong: var(--surface-1);
+  --ws-non-semantic-text-violet-on-subtle: color-mix(in oklab, var(--brand-2) 25%, var(--foreground));
+  --ws-non-semantic-text-yellow-on-strong: color-mix(in oklab, var(--primary) 25%, var(--foreground));
+  --ws-non-semantic-text-yellow-on-subtle: color-mix(in oklab, var(--primary) 25%, var(--foreground));
+  --ws-semantic-fill-info: color-mix(in oklab, var(--brand-2) 16%, transparent);
+  --ws-semantic-fill-negative: color-mix(in oklab, var(--destructive) 16%, transparent);
+  --ws-semantic-fill-neutral: color-mix(in oklab, var(--foreground) 8%, transparent);
+  --ws-semantic-fill-notice: color-mix(in oklab, color-mix(in oklab, var(--primary) 85%, var(--foreground)) 16%, transparent);
+  --ws-semantic-fill-positive: color-mix(in oklab, var(--brand-3) 16%, transparent);
+  --ws-semantic-fill-inverse-info: var(--brand-2);
+  --ws-semantic-fill-inverse-negative: color-mix(in oklab, var(--destructive) 85%, var(--foreground));
+  --ws-semantic-fill-inverse-neutral: var(--foreground);
+  --ws-semantic-fill-inverse-notice: var(--primary);
+  --ws-semantic-fill-inverse-positive: color-mix(in oklab, var(--brand-3) 85%, var(--foreground));
+  --ws-semantic-stroke-info: var(--brand-2);
+  --ws-semantic-stroke-negative: var(--destructive);
+  --ws-semantic-stroke-neutral: color-mix(in oklab, var(--foreground) 55%, var(--surface-1));
+  --ws-semantic-stroke-notice: var(--primary);
+  --ws-semantic-stroke-positive: var(--brand-3);
+  --ws-semantic-text-info: color-mix(in oklab, var(--brand-2) 70%, var(--foreground));
+  --ws-semantic-text-negative: color-mix(in oklab, var(--destructive) 70%, var(--foreground));
+  --ws-semantic-text-neutral: color-mix(in oklab, var(--foreground) 91%, var(--surface-1));
+  --ws-semantic-text-notice: color-mix(in oklab, var(--primary) 70%, var(--foreground));
+  --ws-semantic-text-positive: color-mix(in oklab, var(--brand-3) 70%, var(--foreground));
+  --ws-semantic-text-on-inverse-info: var(--surface-1);
+  --ws-semantic-text-on-inverse-negative: var(--surface-1);
+  --ws-semantic-text-on-inverse-neutral: var(--surface-1);
+  --ws-semantic-text-on-inverse-notice: var(--foreground);
+  --ws-semantic-text-on-inverse-positive: var(--surface-1);
+  --ws-semantic-text-on-subtle-info: color-mix(in oklab, var(--brand-2) 40%, var(--foreground));
+  --ws-semantic-text-on-subtle-negative: color-mix(in oklab, var(--destructive) 25%, var(--foreground));
+  --ws-semantic-text-on-subtle-neutral: var(--foreground);
+  --ws-semantic-text-on-subtle-notice: color-mix(in oklab, var(--primary) 25%, var(--foreground));
+  --ws-semantic-text-on-subtle-positive: color-mix(in oklab, var(--brand-3) 25%, var(--foreground));
+  --ws-static-fill-background: var(--background);
+  --ws-static-fill-container: var(--surface-1);
+  --ws-static-fill-foreground: var(--surface-1);
+  --ws-static-fill-overlay: var(--surface-1);
+  --ws-static-fill-panel: var(--surface-1);
+  --ws-static-fill-alpha-base: color-mix(in oklab, var(--foreground) 8%, transparent);
+  --ws-static-fill-alpha-strong: color-mix(in oklab, var(--foreground) 12%, transparent);
+  --ws-static-fill-alpha-subtle: color-mix(in oklab, var(--foreground) 4%, transparent);
+  --ws-static-fill-highlight-base: var(--surface-1);
+  --ws-static-fill-highlight-inverse: color-mix(in oklab, var(--surface-1) 12%, transparent);
+  --ws-static-fill-highlight-strong: var(--surface-1);
+  --ws-static-fill-highlight-subtle: var(--surface-1);
+  --ws-static-fill-inverse-background: var(--foreground);
+  --ws-static-fill-inverse-container: color-mix(in oklab, var(--foreground) 82%, var(--surface-1));
+  --ws-static-fill-inverse-foreground: color-mix(in oklab, var(--foreground) 91%, var(--surface-1));
+  --ws-static-fill-inverse-overlay: color-mix(in oklab, var(--foreground) 73%, var(--surface-1));
+  --ws-static-fill-inverse-alpha-base: color-mix(in oklab, var(--surface-1) 8%, transparent);
+  --ws-static-fill-inverse-alpha-strong: color-mix(in oklab, var(--surface-1) 12%, transparent);
+  --ws-static-fill-inverse-alpha-subtle: color-mix(in oklab, var(--surface-1) 4%, transparent);
+  --ws-static-scrim-base: color-mix(in oklab, var(--foreground) 48%, transparent);
+  --ws-static-shadow-focus: var(--foreground);
+  --ws-static-shadow-outline: color-mix(in oklab, var(--foreground) 8%, transparent);
+  --ws-static-stroke-base: color-mix(in oklab, var(--foreground) 12%, transparent);
+  --ws-static-stroke-strong: color-mix(in oklab, var(--foreground) 16%, transparent);
+  --ws-static-stroke-subtle: color-mix(in oklab, var(--foreground) 8%, transparent);
+  --ws-static-stroke-inverse-base: color-mix(in oklab, var(--surface-1) 12%, transparent);
+  --ws-static-stroke-inverse-strong: color-mix(in oklab, var(--surface-1) 24%, transparent);
+  --ws-static-stroke-inverse-subtle: color-mix(in oklab, var(--surface-1) 8%, transparent);
+  --ws-static-text-base: color-mix(in oklab, var(--foreground) 82%, var(--surface-1));
+  --ws-static-text-strong: var(--foreground);
+  --ws-static-text-subtle: var(--muted-foreground);
+  --ws-static-text-inverse-base: color-mix(in oklab, var(--foreground) 27%, var(--surface-1));
+  --ws-static-text-inverse-strong: var(--surface-1);
+  --ws-static-text-inverse-subtle: color-mix(in oklab, var(--foreground) 45%, var(--surface-1));
+}
+
+[data-theme="dark"],
+.dark {
+  --ws-dynamic-fill-danger-default: var(--destructive);
+  --ws-dynamic-fill-danger-disabled: color-mix(in oklab, var(--foreground) 4%, transparent);
+  --ws-dynamic-fill-danger-hover: color-mix(in oklab, var(--destructive) 80%, var(--foreground));
+  --ws-dynamic-fill-danger-pressed: color-mix(in oklab, var(--destructive) 85%, var(--background));
+  --ws-dynamic-fill-danger-alpha-default: transparent;
+  --ws-dynamic-fill-danger-alpha-hover: color-mix(in oklab, color-mix(in oklab, var(--destructive) 40%, var(--foreground)) 8%, transparent);
+  --ws-dynamic-fill-danger-alpha-pressed: color-mix(in oklab, color-mix(in oklab, var(--destructive) 40%, var(--foreground)) 16%, transparent);
+  --ws-dynamic-fill-danger-alpha-strong-default: color-mix(in oklab, color-mix(in oklab, var(--destructive) 40%, var(--foreground)) 4%, transparent);
+  --ws-dynamic-fill-danger-alpha-strong-hover: color-mix(in oklab, color-mix(in oklab, var(--destructive) 40%, var(--foreground)) 8%, transparent);
+  --ws-dynamic-fill-danger-alpha-strong-pressed: color-mix(in oklab, color-mix(in oklab, var(--destructive) 40%, var(--foreground)) 12%, transparent);
+  --ws-dynamic-fill-inverse-default: var(--background);
+  --ws-dynamic-fill-inverse-disabled: color-mix(in oklab, var(--background) 18%, var(--foreground));
+  --ws-dynamic-fill-inverse-hover: color-mix(in oklab, var(--background) 91%, var(--foreground));
+  --ws-dynamic-fill-inverse-pressed: color-mix(in oklab, var(--background) 82%, var(--foreground));
+  --ws-dynamic-fill-inverse-alpha-default: transparent;
+  --ws-dynamic-fill-inverse-alpha-hover: color-mix(in oklab, var(--background) 4%, transparent);
+  --ws-dynamic-fill-inverse-alpha-pressed: color-mix(in oklab, var(--background) 8%, transparent);
+  --ws-dynamic-fill-inverse-alpha-strong-default: color-mix(in oklab, var(--background) 4%, transparent);
+  --ws-dynamic-fill-inverse-alpha-strong-hover: color-mix(in oklab, var(--background) 8%, transparent);
+  --ws-dynamic-fill-inverse-alpha-strong-pressed: color-mix(in oklab, var(--background) 12%, transparent);
+  --ws-dynamic-fill-primary-default: var(--primary);
+  --ws-dynamic-fill-primary-disabled: color-mix(in oklab, var(--foreground) 4%, transparent);
+  --ws-dynamic-fill-primary-hover: color-mix(in oklab, var(--primary) 80%, var(--foreground));
+  --ws-dynamic-fill-primary-pressed: color-mix(in oklab, var(--primary) 85%, var(--background));
+  --ws-dynamic-fill-primary-alpha-default: transparent;
+  --ws-dynamic-fill-primary-alpha-hover: color-mix(in oklab, color-mix(in oklab, var(--primary) 80%, var(--foreground)) 8%, transparent);
+  --ws-dynamic-fill-primary-alpha-pressed: color-mix(in oklab, color-mix(in oklab, var(--primary) 80%, var(--foreground)) 16%, transparent);
+  --ws-dynamic-fill-primary-alpha-strong-default: color-mix(in oklab, color-mix(in oklab, var(--primary) 80%, var(--foreground)) 16%, transparent);
+  --ws-dynamic-fill-primary-alpha-strong-hover: color-mix(in oklab, color-mix(in oklab, var(--primary) 80%, var(--foreground)) 24%, transparent);
+  --ws-dynamic-fill-primary-alpha-strong-pressed: color-mix(in oklab, color-mix(in oklab, var(--primary) 80%, var(--foreground)) 32%, transparent);
+  --ws-dynamic-fill-secondary-default: color-mix(in oklab, var(--foreground) 4%, transparent);
+  --ws-dynamic-fill-secondary-disabled: color-mix(in oklab, var(--foreground) 4%, transparent);
+  --ws-dynamic-fill-secondary-hover: color-mix(in oklab, var(--foreground) 8%, transparent);
+  --ws-dynamic-fill-secondary-pressed: color-mix(in oklab, var(--foreground) 12%, transparent);
+  --ws-dynamic-fill-secondary-alpha-default: transparent;
+  --ws-dynamic-fill-secondary-alpha-disabled: color-mix(in oklab, var(--foreground) 4%, transparent);
+  --ws-dynamic-fill-secondary-alpha-hover: color-mix(in oklab, var(--foreground) 8%, transparent);
+  --ws-dynamic-fill-secondary-alpha-pressed: color-mix(in oklab, var(--foreground) 12%, transparent);
+  --ws-dynamic-fill-secondary-alpha-strong-default: color-mix(in oklab, var(--foreground) 8%, transparent);
+  --ws-dynamic-fill-secondary-alpha-strong-hover: color-mix(in oklab, var(--foreground) 12%, transparent);
+  --ws-dynamic-fill-secondary-alpha-strong-pressed: color-mix(in oklab, var(--foreground) 16%, transparent);
+  --ws-dynamic-fill-success-default: var(--brand-3);
+  --ws-dynamic-fill-success-disabled: color-mix(in oklab, var(--foreground) 4%, transparent);
+  --ws-dynamic-fill-success-hover: color-mix(in oklab, var(--brand-3) 80%, var(--foreground));
+  --ws-dynamic-fill-success-pressed: color-mix(in oklab, var(--brand-3) 85%, var(--background));
+  --ws-dynamic-fill-success-alpha-default: transparent;
+  --ws-dynamic-fill-success-alpha-hover: color-mix(in oklab, color-mix(in oklab, var(--brand-3) 60%, var(--foreground)) 8%, transparent);
+  --ws-dynamic-fill-success-alpha-pressed: color-mix(in oklab, color-mix(in oklab, var(--brand-3) 60%, var(--foreground)) 16%, transparent);
+  --ws-dynamic-fill-success-alpha-strong-default: color-mix(in oklab, color-mix(in oklab, var(--brand-3) 60%, var(--foreground)) 4%, transparent);
+  --ws-dynamic-fill-success-alpha-strong-hover: color-mix(in oklab, color-mix(in oklab, var(--brand-3) 60%, var(--foreground)) 8%, transparent);
+  --ws-dynamic-fill-success-alpha-strong-pressed: color-mix(in oklab, color-mix(in oklab, var(--brand-3) 60%, var(--foreground)) 12%, transparent);
+  --ws-dynamic-fill-tertiary-default: var(--background);
+  --ws-dynamic-fill-tertiary-disabled: color-mix(in oklab, var(--background) 73%, var(--foreground));
+  --ws-dynamic-fill-tertiary-hover: color-mix(in oklab, var(--background) 91%, var(--foreground));
+  --ws-dynamic-fill-tertiary-pressed: color-mix(in oklab, var(--background) 82%, var(--foreground));
+  --ws-dynamic-fill-tertiary-alpha-default: transparent;
+  --ws-dynamic-fill-tertiary-alpha-hover: color-mix(in oklab, var(--foreground) 4%, transparent);
+  --ws-dynamic-fill-tertiary-alpha-pressed: color-mix(in oklab, var(--foreground) 8%, transparent);
+  --ws-dynamic-fill-tertiary-alpha-strong-default: color-mix(in oklab, var(--foreground) 4%, transparent);
+  --ws-dynamic-fill-tertiary-alpha-strong-hover: color-mix(in oklab, var(--foreground) 8%, transparent);
+  --ws-dynamic-fill-tertiary-alpha-strong-pressed: color-mix(in oklab, var(--foreground) 12%, transparent);
+  --ws-dynamic-stroke-danger-default: color-mix(in oklab, var(--destructive) 60%, var(--foreground));
+  --ws-dynamic-stroke-danger-disabled: color-mix(in oklab, var(--foreground) 8%, transparent);
+  --ws-dynamic-stroke-danger-hover: color-mix(in oklab, var(--destructive) 40%, var(--foreground));
+  --ws-dynamic-stroke-danger-pressed: color-mix(in oklab, var(--destructive) 25%, var(--foreground));
+  --ws-dynamic-stroke-danger-strong-default: color-mix(in oklab, var(--destructive) 40%, var(--foreground));
+  --ws-dynamic-stroke-danger-strong-disabled: color-mix(in oklab, var(--foreground) 8%, transparent);
+  --ws-dynamic-stroke-danger-strong-hover: color-mix(in oklab, var(--destructive) 25%, var(--foreground));
+  --ws-dynamic-stroke-danger-strong-pressed: color-mix(in oklab, var(--destructive) 12%, var(--foreground));
+  --ws-dynamic-stroke-inverse-default: color-mix(in oklab, var(--background) 27%, var(--foreground));
+  --ws-dynamic-stroke-inverse-disabled: color-mix(in oklab, var(--background) 18%, var(--foreground));
+  --ws-dynamic-stroke-inverse-hover: color-mix(in oklab, var(--background) 36%, var(--foreground));
+  --ws-dynamic-stroke-inverse-pressed: color-mix(in oklab, var(--background) 45%, var(--foreground));
+  --ws-dynamic-stroke-inverse-strong-default: color-mix(in oklab, var(--background) 36%, var(--foreground));
+  --ws-dynamic-stroke-inverse-strong-disabled: color-mix(in oklab, var(--background) 18%, var(--foreground));
+  --ws-dynamic-stroke-inverse-strong-hover: color-mix(in oklab, var(--background) 45%, var(--foreground));
+  --ws-dynamic-stroke-inverse-strong-pressed: color-mix(in oklab, var(--background) 55%, var(--foreground));
+  --ws-dynamic-stroke-primary-default: color-mix(in oklab, var(--primary) 60%, var(--foreground));
+  --ws-dynamic-stroke-primary-disabled: color-mix(in oklab, var(--foreground) 8%, transparent);
+  --ws-dynamic-stroke-primary-hover: color-mix(in oklab, var(--primary) 40%, var(--foreground));
+  --ws-dynamic-stroke-primary-pressed: color-mix(in oklab, var(--primary) 25%, var(--foreground));
+  --ws-dynamic-stroke-primary-strong-default: color-mix(in oklab, var(--primary) 40%, var(--foreground));
+  --ws-dynamic-stroke-primary-strong-disabled: color-mix(in oklab, var(--foreground) 8%, transparent);
+  --ws-dynamic-stroke-primary-strong-hover: color-mix(in oklab, var(--primary) 25%, var(--foreground));
+  --ws-dynamic-stroke-primary-strong-pressed: color-mix(in oklab, var(--primary) 12%, var(--foreground));
+  --ws-dynamic-stroke-secondary-default: color-mix(in oklab, var(--foreground) 8%, transparent);
+  --ws-dynamic-stroke-secondary-disabled: color-mix(in oklab, var(--foreground) 8%, transparent);
+  --ws-dynamic-stroke-secondary-hover: color-mix(in oklab, var(--foreground) 12%, transparent);
+  --ws-dynamic-stroke-secondary-pressed: color-mix(in oklab, var(--foreground) 16%, transparent);
+  --ws-dynamic-stroke-secondary-strong-default: var(--foreground);
+  --ws-dynamic-stroke-secondary-strong-disabled: color-mix(in oklab, var(--foreground) 8%, transparent);
+  --ws-dynamic-stroke-secondary-strong-hover: color-mix(in oklab, var(--background) 9%, var(--foreground));
+  --ws-dynamic-stroke-secondary-strong-pressed: color-mix(in oklab, var(--background) 18%, var(--foreground));
+  --ws-dynamic-stroke-success-default: color-mix(in oklab, var(--brand-3) 60%, var(--foreground));
+  --ws-dynamic-stroke-success-disabled: color-mix(in oklab, var(--foreground) 8%, transparent);
+  --ws-dynamic-stroke-success-hover: color-mix(in oklab, var(--brand-3) 40%, var(--foreground));
+  --ws-dynamic-stroke-success-pressed: color-mix(in oklab, var(--brand-3) 25%, var(--foreground));
+  --ws-dynamic-stroke-success-strong-default: color-mix(in oklab, var(--brand-3) 40%, var(--foreground));
+  --ws-dynamic-stroke-success-strong-disabled: color-mix(in oklab, var(--foreground) 8%, transparent);
+  --ws-dynamic-stroke-success-strong-hover: color-mix(in oklab, var(--brand-3) 25%, var(--foreground));
+  --ws-dynamic-stroke-success-strong-pressed: color-mix(in oklab, var(--brand-3) 12%, var(--foreground));
+  --ws-dynamic-text-danger-default: color-mix(in oklab, var(--destructive) 25%, var(--foreground));
+  --ws-dynamic-text-danger-disabled: color-mix(in oklab, var(--background) 45%, var(--foreground));
+  --ws-dynamic-text-danger-hover: color-mix(in oklab, var(--destructive) 12%, var(--foreground));
+  --ws-dynamic-text-danger-pressed: color-mix(in oklab, var(--destructive) 12%, var(--foreground));
+  --ws-dynamic-text-inverse-default: var(--background);
+  --ws-dynamic-text-inverse-disabled: color-mix(in oklab, var(--background) 55%, var(--foreground));
+  --ws-dynamic-text-inverse-hover: var(--background);
+  --ws-dynamic-text-inverse-pressed: var(--background);
+  --ws-dynamic-text-on-danger-default: var(--foreground);
+  --ws-dynamic-text-on-danger-disabled: color-mix(in oklab, var(--foreground) 56%, transparent);
+  --ws-dynamic-text-on-danger-hover: var(--foreground);
+  --ws-dynamic-text-on-danger-pressed: var(--foreground);
+  --ws-dynamic-text-on-inverse-default: var(--foreground);
+  --ws-dynamic-text-on-inverse-disabled: color-mix(in oklab, var(--background) 55%, var(--foreground));
+  --ws-dynamic-text-on-inverse-hover: var(--foreground);
+  --ws-dynamic-text-on-inverse-pressed: var(--foreground);
+  --ws-dynamic-text-on-primary-default: var(--primary-foreground);
+  --ws-dynamic-text-on-primary-disabled: color-mix(in oklab, var(--foreground) 56%, transparent);
+  --ws-dynamic-text-on-primary-hover: var(--primary-foreground);
+  --ws-dynamic-text-on-primary-pressed: var(--primary-foreground);
+  --ws-dynamic-text-on-secondary-default: color-mix(in oklab, var(--background) 9%, var(--foreground));
+  --ws-dynamic-text-on-secondary-disabled: color-mix(in oklab, var(--background) 45%, var(--foreground));
+  --ws-dynamic-text-on-secondary-hover: color-mix(in oklab, var(--background) 9%, var(--foreground));
+  --ws-dynamic-text-on-secondary-pressed: color-mix(in oklab, var(--background) 9%, var(--foreground));
+  --ws-dynamic-text-on-success-default: var(--foreground);
+  --ws-dynamic-text-on-success-disabled: color-mix(in oklab, var(--foreground) 56%, transparent);
+  --ws-dynamic-text-on-success-hover: var(--foreground);
+  --ws-dynamic-text-on-success-pressed: var(--foreground);
+  --ws-dynamic-text-primary-default: color-mix(in oklab, var(--primary) 25%, var(--foreground));
+  --ws-dynamic-text-primary-disabled: color-mix(in oklab, var(--background) 45%, var(--foreground));
+  --ws-dynamic-text-primary-hover: color-mix(in oklab, var(--primary) 12%, var(--foreground));
+  --ws-dynamic-text-primary-pressed: color-mix(in oklab, var(--primary) 12%, var(--foreground));
+  --ws-dynamic-text-secondary-default: color-mix(in oklab, var(--background) 9%, var(--foreground));
+  --ws-dynamic-text-secondary-disabled: color-mix(in oklab, var(--background) 45%, var(--foreground));
+  --ws-dynamic-text-secondary-hover: color-mix(in oklab, var(--background) 9%, var(--foreground));
+  --ws-dynamic-text-secondary-pressed: color-mix(in oklab, var(--background) 9%, var(--foreground));
+  --ws-dynamic-text-success-default: color-mix(in oklab, var(--brand-3) 25%, var(--foreground));
+  --ws-dynamic-text-success-disabled: color-mix(in oklab, var(--background) 45%, var(--foreground));
+  --ws-dynamic-text-success-hover: color-mix(in oklab, var(--brand-3) 12%, var(--foreground));
+  --ws-dynamic-text-success-pressed: color-mix(in oklab, var(--brand-3) 12%, var(--foreground));
+  --ws-non-semantic-fill-blue-strong: color-mix(in oklab, var(--primary) 80%, var(--foreground));
+  --ws-non-semantic-fill-blue-subtle: color-mix(in oklab, var(--primary) 40%, var(--background));
+  --ws-non-semantic-fill-brand-strong: color-mix(in oklab, var(--primary) 80%, var(--foreground));
+  --ws-non-semantic-fill-brand-subtle: color-mix(in oklab, var(--primary) 40%, var(--background));
+  --ws-non-semantic-fill-cyan-strong: color-mix(in oklab, var(--brand-3) 80%, var(--foreground));
+  --ws-non-semantic-fill-cyan-subtle: color-mix(in oklab, var(--brand-3) 40%, var(--background));
+  --ws-non-semantic-fill-green-strong: color-mix(in oklab, var(--brand-3) 80%, var(--foreground));
+  --ws-non-semantic-fill-green-subtle: color-mix(in oklab, var(--brand-3) 40%, var(--background));
+  --ws-non-semantic-fill-indigo-strong: color-mix(in oklab, var(--brand-2) 80%, var(--foreground));
+  --ws-non-semantic-fill-indigo-subtle: color-mix(in oklab, var(--brand-2) 40%, var(--background));
+  --ws-non-semantic-fill-lime-strong: color-mix(in oklab, var(--brand-3) 80%, var(--foreground));
+  --ws-non-semantic-fill-lime-subtle: color-mix(in oklab, var(--brand-3) 40%, var(--background));
+  --ws-non-semantic-fill-orange-strong: color-mix(in oklab, var(--primary) 80%, var(--foreground));
+  --ws-non-semantic-fill-orange-subtle: color-mix(in oklab, var(--primary) 40%, var(--background));
+  --ws-non-semantic-fill-pink-strong: color-mix(in oklab, var(--brand-2) 80%, var(--foreground));
+  --ws-non-semantic-fill-pink-subtle: color-mix(in oklab, var(--brand-2) 40%, var(--background));
+  --ws-non-semantic-fill-purple-strong: color-mix(in oklab, var(--brand-2) 80%, var(--foreground));
+  --ws-non-semantic-fill-purple-subtle: color-mix(in oklab, var(--brand-2) 40%, var(--background));
+  --ws-non-semantic-fill-red-strong: color-mix(in oklab, var(--destructive) 80%, var(--foreground));
+  --ws-non-semantic-fill-red-subtle: color-mix(in oklab, var(--destructive) 40%, var(--background));
+  --ws-non-semantic-fill-teal-strong: color-mix(in oklab, var(--brand-3) 80%, var(--foreground));
+  --ws-non-semantic-fill-teal-subtle: color-mix(in oklab, var(--brand-3) 40%, var(--background));
+  --ws-non-semantic-fill-violet-strong: color-mix(in oklab, var(--brand-2) 80%, var(--foreground));
+  --ws-non-semantic-fill-violet-subtle: color-mix(in oklab, var(--brand-2) 40%, var(--background));
+  --ws-non-semantic-fill-yellow-strong: color-mix(in oklab, var(--primary) 60%, var(--foreground));
+  --ws-non-semantic-fill-yellow-subtle: color-mix(in oklab, var(--primary) 40%, var(--background));
+  --ws-non-semantic-stroke-blue-default: color-mix(in oklab, var(--primary) 85%, var(--background));
+  --ws-non-semantic-stroke-brand-default: color-mix(in oklab, var(--primary) 85%, var(--background));
+  --ws-non-semantic-stroke-cyan-default: color-mix(in oklab, var(--brand-3) 85%, var(--background));
+  --ws-non-semantic-stroke-green-default: color-mix(in oklab, var(--brand-3) 85%, var(--background));
+  --ws-non-semantic-stroke-indigo-default: color-mix(in oklab, var(--brand-2) 85%, var(--background));
+  --ws-non-semantic-stroke-lime-default: color-mix(in oklab, var(--brand-3) 85%, var(--background));
+  --ws-non-semantic-stroke-orange-default: color-mix(in oklab, var(--primary) 85%, var(--background));
+  --ws-non-semantic-stroke-pink-default: color-mix(in oklab, var(--brand-2) 85%, var(--background));
+  --ws-non-semantic-stroke-purple-default: color-mix(in oklab, var(--brand-2) 85%, var(--background));
+  --ws-non-semantic-stroke-red-default: color-mix(in oklab, var(--destructive) 85%, var(--background));
+  --ws-non-semantic-stroke-teal-default: color-mix(in oklab, var(--brand-3) 85%, var(--background));
+  --ws-non-semantic-stroke-violet-default: color-mix(in oklab, var(--brand-2) 85%, var(--background));
+  --ws-non-semantic-stroke-yellow-default: color-mix(in oklab, var(--primary) 85%, var(--background));
+  --ws-non-semantic-text-blue-on-strong: var(--foreground);
+  --ws-non-semantic-text-blue-on-subtle: color-mix(in oklab, var(--primary) 25%, var(--foreground));
+  --ws-non-semantic-text-brand-on-strong: var(--primary-foreground);
+  --ws-non-semantic-text-brand-on-subtle: color-mix(in oklab, var(--primary) 25%, var(--foreground));
+  --ws-non-semantic-text-cyan-on-strong: var(--foreground);
+  --ws-non-semantic-text-cyan-on-subtle: color-mix(in oklab, var(--brand-3) 25%, var(--foreground));
+  --ws-non-semantic-text-green-on-strong: var(--foreground);
+  --ws-non-semantic-text-green-on-subtle: color-mix(in oklab, var(--brand-3) 25%, var(--foreground));
+  --ws-non-semantic-text-indigo-on-strong: var(--foreground);
+  --ws-non-semantic-text-indigo-on-subtle: color-mix(in oklab, var(--brand-2) 25%, var(--foreground));
+  --ws-non-semantic-text-lime-on-strong: var(--foreground);
+  --ws-non-semantic-text-lime-on-subtle: color-mix(in oklab, var(--brand-3) 25%, var(--foreground));
+  --ws-non-semantic-text-orange-on-strong: var(--foreground);
+  --ws-non-semantic-text-orange-on-subtle: color-mix(in oklab, var(--primary) 25%, var(--foreground));
+  --ws-non-semantic-text-pink-on-strong: var(--foreground);
+  --ws-non-semantic-text-pink-on-subtle: color-mix(in oklab, var(--brand-2) 25%, var(--foreground));
+  --ws-non-semantic-text-purple-on-strong: var(--foreground);
+  --ws-non-semantic-text-purple-on-subtle: color-mix(in oklab, var(--brand-2) 25%, var(--foreground));
+  --ws-non-semantic-text-red-on-strong: var(--foreground);
+  --ws-non-semantic-text-red-on-subtle: color-mix(in oklab, var(--destructive) 25%, var(--foreground));
+  --ws-non-semantic-text-teal-on-strong: var(--foreground);
+  --ws-non-semantic-text-teal-on-subtle: color-mix(in oklab, var(--brand-3) 25%, var(--foreground));
+  --ws-non-semantic-text-violet-on-strong: var(--foreground);
+  --ws-non-semantic-text-violet-on-subtle: color-mix(in oklab, var(--brand-2) 25%, var(--foreground));
+  --ws-non-semantic-text-yellow-on-strong: color-mix(in oklab, var(--primary) 25%, var(--background));
+  --ws-non-semantic-text-yellow-on-subtle: color-mix(in oklab, var(--primary) 25%, var(--foreground));
+  --ws-semantic-fill-info: color-mix(in oklab, var(--brand-2) 16%, transparent);
+  --ws-semantic-fill-negative: color-mix(in oklab, color-mix(in oklab, var(--destructive) 40%, var(--foreground)) 12%, transparent);
+  --ws-semantic-fill-neutral: color-mix(in oklab, var(--foreground) 8%, transparent);
+  --ws-semantic-fill-notice: color-mix(in oklab, var(--primary) 25%, var(--background));
+  --ws-semantic-fill-positive: color-mix(in oklab, color-mix(in oklab, var(--brand-3) 60%, var(--foreground)) 12%, transparent);
+  --ws-semantic-fill-inverse-info: color-mix(in oklab, var(--brand-2) 80%, var(--foreground));
+  --ws-semantic-fill-inverse-negative: color-mix(in oklab, var(--destructive) 80%, var(--foreground));
+  --ws-semantic-fill-inverse-neutral: var(--foreground);
+  --ws-semantic-fill-inverse-notice: color-mix(in oklab, var(--primary) 25%, var(--foreground));
+  --ws-semantic-fill-inverse-positive: color-mix(in oklab, var(--brand-3) 80%, var(--foreground));
+  --ws-semantic-stroke-info: color-mix(in oklab, var(--brand-2) 80%, var(--foreground));
+  --ws-semantic-stroke-negative: var(--destructive);
+  --ws-semantic-stroke-neutral: color-mix(in oklab, var(--background) 55%, var(--foreground));
+  --ws-semantic-stroke-notice: var(--primary);
+  --ws-semantic-stroke-positive: var(--brand-3);
+  --ws-semantic-text-info: color-mix(in oklab, var(--brand-2) 25%, var(--foreground));
+  --ws-semantic-text-negative: color-mix(in oklab, var(--destructive) 25%, var(--foreground));
+  --ws-semantic-text-neutral: color-mix(in oklab, var(--background) 9%, var(--foreground));
+  --ws-semantic-text-notice: color-mix(in oklab, var(--primary) 25%, var(--foreground));
+  --ws-semantic-text-positive: color-mix(in oklab, var(--brand-3) 25%, var(--foreground));
+  --ws-semantic-text-on-inverse-info: var(--foreground);
+  --ws-semantic-text-on-inverse-negative: var(--foreground);
+  --ws-semantic-text-on-inverse-neutral: var(--background);
+  --ws-semantic-text-on-inverse-notice: var(--background);
+  --ws-semantic-text-on-inverse-positive: var(--foreground);
+  --ws-semantic-text-on-subtle-info: color-mix(in oklab, var(--brand-2) 25%, var(--foreground));
+  --ws-semantic-text-on-subtle-negative: color-mix(in oklab, var(--destructive) 25%, var(--foreground));
+  --ws-semantic-text-on-subtle-neutral: color-mix(in oklab, var(--background) 9%, var(--foreground));
+  --ws-semantic-text-on-subtle-notice: color-mix(in oklab, var(--primary) 25%, var(--foreground));
+  --ws-semantic-text-on-subtle-positive: color-mix(in oklab, var(--brand-3) 25%, var(--foreground));
+  --ws-static-fill-background: var(--background);
+  --ws-static-fill-container: var(--surface-2);
+  --ws-static-fill-foreground: var(--surface-1);
+  --ws-static-fill-overlay: var(--surface-3);
+  --ws-static-fill-panel: var(--surface-1);
+  --ws-static-fill-alpha-base: color-mix(in oklab, var(--foreground) 8%, transparent);
+  --ws-static-fill-alpha-strong: color-mix(in oklab, var(--foreground) 12%, transparent);
+  --ws-static-fill-alpha-subtle: color-mix(in oklab, var(--foreground) 4%, transparent);
+  --ws-static-fill-highlight-base: color-mix(in oklab, var(--foreground) 4%, transparent);
+  --ws-static-fill-highlight-inverse: color-mix(in oklab, var(--foreground) 4%, transparent);
+  --ws-static-fill-highlight-strong: color-mix(in oklab, var(--foreground) 12%, transparent);
+  --ws-static-fill-highlight-subtle: color-mix(in oklab, var(--foreground) 4%, transparent);
+  --ws-static-fill-inverse-background: var(--foreground);
+  --ws-static-fill-inverse-container: var(--foreground);
+  --ws-static-fill-inverse-foreground: color-mix(in oklab, var(--background) 18%, var(--foreground));
+  --ws-static-fill-inverse-overlay: var(--foreground);
+  --ws-static-fill-inverse-alpha-base: color-mix(in oklab, var(--background) 8%, transparent);
+  --ws-static-fill-inverse-alpha-strong: color-mix(in oklab, var(--background) 12%, transparent);
+  --ws-static-fill-inverse-alpha-subtle: color-mix(in oklab, var(--background) 4%, transparent);
+  --ws-static-scrim-base: color-mix(in oklab, var(--background) 56%, transparent);
+  --ws-static-shadow-focus: var(--foreground);
+  --ws-static-shadow-outline: color-mix(in oklab, var(--foreground) 8%, transparent);
+  --ws-static-stroke-base: color-mix(in oklab, var(--foreground) 8%, transparent);
+  --ws-static-stroke-strong: color-mix(in oklab, var(--foreground) 12%, transparent);
+  --ws-static-stroke-subtle: color-mix(in oklab, var(--foreground) 8%, transparent);
+  --ws-static-stroke-inverse-base: color-mix(in oklab, var(--background) 12%, transparent);
+  --ws-static-stroke-inverse-strong: color-mix(in oklab, var(--background) 16%, transparent);
+  --ws-static-stroke-inverse-subtle: color-mix(in oklab, var(--background) 8%, transparent);
+  --ws-static-text-base: color-mix(in oklab, var(--foreground) 82%, var(--background));
+  --ws-static-text-strong: var(--foreground);
+  --ws-static-text-subtle: var(--muted-foreground);
+  --ws-static-text-inverse-base: color-mix(in oklab, var(--background) 82%, var(--foreground));
+  --ws-static-text-inverse-strong: var(--background);
+  --ws-static-text-inverse-subtle: color-mix(in oklab, var(--background) 64%, var(--foreground));
+}
+
+:root {
+  /* Durations */
+  --ws-motion-duration-stagger: 40ms; /* per-item stagger offset */
+  --ws-motion-duration-micro: 80ms; /* press feedback, hover tint, shake segment */
+  --ws-motion-duration-quick: 150ms; /* menus, close (tooltip, modal), text swap, checkbox fill */
+  --ws-motion-duration-fast: 250ms; /* open (modal), icon swap, tabs pill, indicator pop */
+  --ws-motion-duration-medium: 350ms; /* switch thumb, panel close, toast close */
+  --ws-motion-duration-slow: 400ms; /* sidebar collapse, panel open, skeleton reveal */
+  --ws-motion-duration-very-slow: 500ms; /* emphasis moments: success check, badge appear */
+
+  /* Easings */
+  --ws-motion-ease-smooth-out: cubic-bezier(0.22, 1, 0.36, 1); /* open, close, slide, resize */
+  --ws-motion-ease-in-out: ease-in-out; /* cross-fades: icon swap, text swap */
+  --ws-motion-ease-out: ease-out; /* tooltip, hover tint */
+  --ws-motion-ease-linear: linear; /* shimmer, spinners, shake envelope */
+  --ws-motion-ease-bounce: cubic-bezier(0.34, 1.36, 0.64, 1); /* pop-ins: badge, indicator */
+  --ws-motion-ease-bounce-strong: cubic-bezier(0.34, 1.85, 0.64, 1);
+
+  /* Distances */
+  --ws-motion-distance-micro: 4px; /* text swap */
+  --ws-motion-distance-small: 6px; /* error shake */
+  --ws-motion-distance-base: 8px; /* slide-in, badge reveal */
+  --ws-motion-distance-medium: 12px; /* text reveal */
+  --ws-motion-distance-large: 30px; /* check badge appear */
+
+  /* Scales */
+  --ws-motion-scale-large: 0.96; /* modal */
+  --ws-motion-scale-medium: 0.97; /* toast */
+  --ws-motion-scale-small: 0.98; /* button press, tooltip */
+  --ws-motion-scale-tiny: 0.99; /* unused */
+
+  /* Blur */
+  --ws-motion-blur-small: 2px; /* swaps, panel reveal */
+  --ws-motion-blur-medium: 3px; /* page slide, text reveal */
+  --ws-motion-blur-large: 8px; /* success check */
+}
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --ws-motion-duration-stagger: 0ms;
+    --ws-motion-duration-micro: 1ms;
+    --ws-motion-duration-quick: 1ms;
+    --ws-motion-duration-fast: 1ms;
+    --ws-motion-duration-medium: 1ms;
+    --ws-motion-duration-slow: 1ms;
+    --ws-motion-duration-very-slow: 1ms;
+
+    --ws-motion-scale-large: 1;
+    --ws-motion-scale-medium: 1;
+    --ws-motion-scale-small: 1;
+    --ws-motion-scale-tiny: 1;
+  }
+}
+@keyframes ws-accordion-down {
+  from {
+    height: 0;
+    padding-block: 0;
+    opacity: 0;
+    filter: blur(var(--ws-motion-blur-small));
+  }
+  to {
+    height: var(--radix-accordion-content-height);
+    opacity: 1;
+    filter: blur(0);
+  }
+}
+@keyframes ws-accordion-up {
+  from {
+    height: var(--radix-accordion-content-height);
+    opacity: 1;
+    filter: blur(0);
+  }
+  to {
+    height: 0;
+    padding-block: 0;
+    opacity: 0;
+    filter: blur(var(--ws-motion-blur-small));
+  }
+}
+@keyframes ws-field-shake {
+  0% {
+    transform: translateX(0);
+    animation-timing-function: var(--ws-motion-ease-smooth-out);
+  }
+  28.57% {
+    transform: translateX(var(--ws-motion-distance-small));
+    animation-timing-function: var(--ws-motion-ease-smooth-out);
+  }
+  57.14% {
+    transform: translateX(calc(var(--ws-motion-distance-small) * -1));
+    animation-timing-function: var(--ws-motion-ease-smooth-out);
+  }
+  78.57% {
+    transform: translateX(var(--ws-motion-distance-micro));
+    animation-timing-function: var(--ws-motion-ease-smooth-out);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+@keyframes ws-toast-in {
+  from {
+    opacity: 0;
+    transform: translateY(calc(var(--ws-motion-distance-medium) * var(--ws-toast-direction, 1)))
+      scale(var(--ws-motion-scale-medium));
+    filter: blur(var(--ws-motion-blur-small));
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    filter: blur(0);
+  }
+}
+@keyframes ws-toast-out {
+  to {
+    opacity: 0;
+    transform: translateY(calc(var(--ws-motion-distance-base) * var(--ws-toast-direction, 1)))
+      scale(var(--ws-motion-scale-medium));
+    filter: blur(var(--ws-motion-blur-small));
+  }
+}
+@utility ws-slide-in-from-top-* {
+  --tw-enter-translate-y: calc(--value(--spacing-ws-*) * -1);
+}
+@utility ws-slide-in-from-left-* {
+  --tw-enter-translate-x: calc(--value(--spacing-ws-*) * -1);
+}
+@utility ws-slide-out-to-top-* {
+  --tw-exit-translate-y: calc(--value(--spacing-ws-*) * -1);
+}
+@utility ws-slide-out-to-left-* {
+  --tw-exit-translate-x: calc(--value(--spacing-ws-*) * -1);
+}
+@layer components {
+  :where(.ws-scrollbar, .ws-scrollbars, .ws-scrollbars *) {
+    scrollbar-width: thin;
+    scrollbar-color: var(--background-color-ws-dynamic-secondary-alpha-strong-default)
+      var(--background-color-ws-static-alpha-subtle);
+  }
+}
+:root {
+  /* Dahomey separates raised surfaces by tint and a hairline, never by a drop shadow. */
+  --ws-elevation-low: 0 0 0 0 transparent;
+  --ws-elevation-medium: 0px 0px 0px 1px var(--ws-static-shadow-outline);
+  --ws-elevation-high: 0px 0px 0px 1px var(--ws-static-shadow-outline);
+  --ws-elevation-controls-control: 0 0 0 0 transparent;
+  --ws-elevation-forms-base: 0 0 0 0 transparent;
+  --ws-elevation-table-freeze: 0 0 0 0 transparent;
+  --ws-elevation-drop-medium: drop-shadow(0 0 1px var(--ws-static-shadow-outline));
+  --ws-elevation-drop-controls-tooltip: none;
+}
+@layer utilities {
+  .drop-shadow-ws-medium {
+    filter: var(--ws-elevation-drop-medium);
+  }
+
+  .drop-shadow-ws-controls-tooltip {
+    filter: var(--ws-elevation-drop-controls-tooltip);
+  }
+}
+@utility typography-title-lg {
+  @apply text-ws-1000 tracking-ws-tight-200 leading-ws-1200 font-ws-medium;
+}
+@utility typography-title-md {
+  @apply text-ws-800 tracking-ws-tight-200 leading-ws-1000 font-ws-medium;
+}
+@utility typography-title-sm {
+  @apply text-ws-600 tracking-ws-tight-100 leading-ws-800 font-ws-medium;
+}
+@utility typography-subtitle-md {
+  @apply text-ws-500 tracking-ws-tight-100 leading-ws-700 font-ws-medium;
+}
+@utility typography-subtitle-sm {
+  @apply text-ws-450 tracking-ws-tight-50 leading-ws-600 font-ws-medium;
+}
+@utility typography-subtitle-xs {
+  @apply text-ws-400 tracking-ws-tight-25 leading-ws-600 font-ws-medium;
+}
+@utility typography-label-lg {
+  @apply text-ws-450 tracking-ws-tight-50 leading-ws-600 font-ws-normal;
+}
+@utility typography-label-md {
+  @apply text-ws-400 tracking-ws-tight-25 leading-ws-500 font-ws-normal;
+}
+@utility typography-label-sm {
+  @apply text-ws-350 tracking-ws-tight-25 leading-ws-500 font-ws-normal;
+}
+@utility typography-label-strong-lg {
+  @apply text-ws-450 tracking-ws-tight-50 leading-ws-600 font-ws-medium;
+}
+@utility typography-label-strong-md {
+  @apply text-ws-400 tracking-ws-tight-25 leading-ws-500 font-ws-medium;
+}
+@utility typography-label-strong-sm {
+  @apply text-ws-350 tracking-ws-tight-25 leading-ws-500 font-ws-medium;
+}
+@utility typography-body-lg {
+  @apply text-ws-400 tracking-ws-tight-25 leading-ws-600 font-ws-normal;
+}
+@utility typography-body-md {
+  @apply text-ws-350 tracking-ws-tight-25 leading-ws-500 font-ws-normal;
+}
+@utility typography-body-sm {
+  @apply text-ws-300 leading-ws-400 font-ws-normal tracking-ws-normal;
+}
+@utility typography-body-strong-lg {
+  @apply text-ws-400 tracking-ws-tight-25 leading-ws-600 font-ws-semibold;
+}
+@utility typography-body-strong-md {
+  @apply text-ws-350 tracking-ws-tight-25 leading-ws-500 font-ws-semibold;
+}
+@utility typography-body-strong-sm {
+  @apply text-ws-300 leading-ws-400 font-ws-semibold tracking-ws-normal;
+}
+@utility typography-number-lg {
+  @apply text-ws-450 tracking-ws-tight-50 leading-ws-600 font-ws-normal;
+}
+@utility typography-number-md {
+  @apply text-ws-400 tracking-ws-tight-25 leading-ws-500 font-ws-normal;
+}
+@utility typography-number-sm {
+  @apply text-ws-350 tracking-ws-tight-25 leading-ws-500 font-ws-normal;
+}
+@utility typography-number-xs {
+  @apply text-ws-300 leading-ws-400 font-ws-normal tracking-ws-normal;
+}
+@utility typography-number-strong-lg {
+  @apply text-ws-450 tracking-ws-tight-50 leading-ws-600 font-ws-medium;
+}
+@utility typography-number-strong-md {
+  @apply text-ws-400 tracking-ws-tight-25 leading-ws-500 font-ws-medium;
+}
+@utility typography-number-strong-sm {
+  @apply text-ws-350 tracking-ws-tight-25 leading-ws-500 font-ws-medium;
+}
+@utility typography-number-strong-xs {
+  @apply text-ws-300 leading-ws-400 font-ws-medium tracking-ws-normal;
+}
+@utility typography-caption-md {
+  @apply text-ws-300 leading-ws-400 font-ws-normal tracking-ws-normal;
+}
+@utility typography-caption-sm {
+  @apply text-ws-250 tracking-ws-wide-25 leading-ws-400 font-ws-normal;
+}
+@utility typography-caption-strong-md {
+  @apply text-ws-300 leading-ws-400 font-ws-medium tracking-ws-normal;
+}
+@utility typography-caption-strong-sm {
+  @apply text-ws-250 tracking-ws-wide-25 leading-ws-400 font-ws-medium;
+}
+@utility wds-focus-visible {
+  @apply outline-2 outline-offset-2 select-none;
+}
+@utility wds-disabled {
+  @apply pointer-events-none cursor-default;
+}
+@utility z-ws-deep {
+  z-index: var(--ws-z-index-deep);
+}
+@utility z-ws-base {
+  z-index: var(--ws-z-index-base);
+}
+@utility z-ws-masked {
+  z-index: var(--ws-z-index-masked);
+}
+@utility z-ws-mask {
+  z-index: var(--ws-z-index-mask);
+}
+@utility z-ws-sticky {
+  z-index: var(--ws-z-index-sticky);
+}
+@utility z-ws-drawer {
+  z-index: var(--ws-z-index-drawer);
+}
+@utility z-ws-modal {
+  z-index: var(--ws-z-index-modal);
+}
+@utility z-ws-popout {
+  z-index: var(--ws-z-index-popout);
+}
+@utility z-ws-notification {
+  z-index: var(--ws-z-index-notification);
+}
+
+/* Wideset sizes its icons with the text (lucide's .remixicon rule); the lucide icons that replace them do the same. */
+@layer base {
+  .ws-icon {
+    width: 1em;
+    height: 1em;
+  }
+}

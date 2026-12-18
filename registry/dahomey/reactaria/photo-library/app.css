@@ -1,0 +1,135 @@
+/*
+ * Photothèque, from React Aria (https://react-aria.adobe.com).
+ * Copyright 2019 Adobe. Apache-2.0 licence.
+ * Adapted for Dahomey Design: Dahomey tokens and paths. See THIRD_PARTY.md.
+ */
+.rap-app {
+  position: relative;
+  display: flex;
+  height: min(100dvh - 88px, 800px);
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  font: 1rem var(--font-sans);
+  color: var(--foreground);
+  background: var(--background);
+  border-radius: 12px;
+  overflow: clip;
+  --scale: 1;
+
+  @media not ((hover: hover) and (pointer: fine)) {
+    --scale: 1.25;
+  }
+}
+
+.rap-layout {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.rap-toolbar {
+  height: 40px;
+  padding: 4px 16px;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  gap: 16px;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface-1);
+  zoom: var(--scale);
+
+  @media (width >= 500px) {
+    #rap-toggle-sidebar {
+      display: none;
+    }
+  }
+
+  @media (width < 500px) {
+    .rap-toolbar-Slider {
+      display: none;
+    }
+  }
+}
+
+.rap-toolbar-Button {
+  background: var(--surface-2);
+  color: var(--foreground);
+  border: none;
+  height: 32px;
+  padding: 0 16px;
+  border-radius: 8px;
+  transition: background 200ms;
+  font-family: var(--font-sans);
+  font-size: 14px;
+  -webkit-tap-highlight-color: transparent;
+
+  &:has(svg:only-child) {
+    padding: 0;
+    aspect-ratio: 1/1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  &[data-hovered] {
+    background: var(--surface-3);
+  }
+
+  &[data-pressed] {
+    background: var(--input);
+  }
+}
+
+.rap-toolbar-Slider {
+  .react-aria-SliderTrack {
+    width: 100px;
+    height: 16px;
+    &::before {
+      content: '';
+      display: block;
+      height: 2px;
+      position: absolute;
+      top: 50%;
+      translate: 0 -1px;
+      width: 100%;
+      background: var(--input);
+      border-radius: 99px;
+    }
+  }
+
+  .react-aria-SliderThumb {
+    top: 50%;
+    width: 14px;
+    height: 14px;
+    border-radius: 9999px;
+    border: 2px solid var(--muted-foreground);
+    background: var(--background);
+    &[data-dragging] {
+      border-color: var(--foreground);
+    }
+
+    &[data-focus-visible] {
+      outline: 2px solid var(--foreground);
+      outline-offset: 2px;
+    }
+  }
+}
+
+.rap-toolbar-SearchField {
+  margin-inline-start: auto;
+
+  .react-aria-Input {
+    padding: 4px 4px 4px 12px;
+    border-radius: 32px;
+    border: 2px solid var(--surface-2);
+    background: var(--background);
+    font-family: var(--font-sans);
+    font-size: 14px;
+    outline: none;
+
+    &:focus {
+      border-color: var(--foreground);
+    }
+  }
+}

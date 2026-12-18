@@ -1,0 +1,2976 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dahomey",
+  "homepage": "https://design.dahomey.dev",
+  "items": [
+    {
+      "name": "uibrik-amount-pad",
+      "type": "registry:ui",
+      "title": "Saisie de montant à chiffres qui tombent",
+      "description": "Champ de montant : chaque chiffre tombe en place, les séparateurs glissent quand le nombre grandit et un chiffre de trop rebondit.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/amount-pad/amount-pad.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/amount-pad/amount-pad.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Saisie de montant à chiffres qui tombent",
+        "description": "Champ de montant : chaque chiffre tombe en place, les séparateurs glissent quand le nombre grandit et un chiffre de trop rebondit.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "saisie",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik"
+      }
+    },
+    {
+      "name": "uibrik-anagram-shuffle",
+      "type": "registry:ui",
+      "title": "Mot qui se réarrange en anagramme",
+      "description": "Les lettres d'un mot se déplacent pour former l'anagramme suivante.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/anagram-shuffle/anagram-shuffle.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/anagram-shuffle/anagram-shuffle.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Mot qui se réarrange en anagramme",
+        "description": "Les lettres d'un mot se déplacent pour former l'anagramme suivante.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "texte-transitions",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik"
+      }
+    },
+    {
+      "name": "uibrik-archive-button",
+      "type": "registry:ui",
+      "title": "Bouton d'archivage avec annulation",
+      "description": "L'enveloppe tombe dans sa boîte, puis un anneau se vide autour de l'icône pendant le délai d'annulation.",
+      "dependencies": [
+        "motion",
+        "react-use-measure@^2.1.7"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/archive-button/archive-button.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/archive-button/archive-button.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Bouton d'archivage avec annulation",
+        "description": "L'enveloppe tombe dans sa boîte, puis un anneau se vide autour de l'icône pendant le délai d'annulation.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "etats",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik"
+      }
+    },
+    {
+      "name": "uibrik-avatar-upload",
+      "type": "registry:ui",
+      "title": "Envoi de photo de profil",
+      "description": "La photo choisie s'affiche floue et se précise à mesure qu'un anneau d'envoi se remplit autour de l'avatar.",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/avatar-upload/avatar-upload.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/avatar-upload/avatar-upload.tsx"
+        },
+        {
+          "path": "registry/dahomey/uibrik/kit/rosette.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/uibrik/kit/rosette.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Envoi de photo de profil",
+        "description": "La photo choisie s'affiche floue et se précise à mesure qu'un anneau d'envoi se remplit autour de l'avatar.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "identite",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik",
+        "review": [
+          "canvas colours"
+        ]
+      }
+    },
+    {
+      "name": "uibrik-balloon-button",
+      "type": "registry:ui",
+      "title": "Bouton gonflé en relief",
+      "description": "Bouton en demi-ballon dessiné en WebGL, avec ses plis le long de la couture et un enfoncement élastique à l'appui.",
+      "dependencies": [
+        "three@^0.186.1"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/balloon-button/balloon-button.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/balloon-button/balloon-button.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Bouton gonflé en relief",
+        "description": "Bouton en demi-ballon dessiné en WebGL, avec ses plis le long de la couture et un enfoncement élastique à l'appui.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "boutons",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik",
+        "review": [
+          "canvas colours"
+        ]
+      }
+    },
+    {
+      "name": "uibrik-bar-list",
+      "type": "registry:block",
+      "title": "Classement en barres qui se réordonne",
+      "description": "Pages, sources ou pays classés en barres : les lignes glissent à leur nouveau rang quand on change de liste.",
+      "dependencies": [
+        "@number-flow/react@^0.6.2",
+        "lucide-react",
+        "motion",
+        "react-use-measure@^2.1.7"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/bar-list/bar-list.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/bar-list/bar-list.tsx"
+        },
+        {
+          "path": "registry/dahomey/uibrik/_charts/chart-kit.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/_charts/chart-kit.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Classement en barres qui se réordonne",
+        "description": "Pages, sources ou pays classés en barres : les lignes glissent à leur nouveau rang quand on change de liste.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "graphiques",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik"
+      }
+    },
+    {
+      "name": "uibrik-chain-copy",
+      "type": "registry:ui",
+      "title": "Bouton copier le lien à chaîne",
+      "description": "L'icône de chaîne se brise au clic, puis se ressoude pendant que le libellé passe à « Copié ».",
+      "dependencies": [
+        "motion",
+        "react-use-measure@^2.1.7"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/chain-copy/chain-copy.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/chain-copy/chain-copy.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Bouton copier le lien à chaîne",
+        "description": "L'icône de chaîne se brise au clic, puis se ressoude pendant que le libellé passe à « Copié ».",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "boutons",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik"
+      }
+    },
+    {
+      "name": "uibrik-collapsing-breadcrumb",
+      "type": "registry:ui",
+      "title": "Fil d'Ariane qui se replie",
+      "description": "Les étapes du milieu se replient en points de suspension quand la place manque et se déplient au survol.",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/collapsing-breadcrumb/collapsing-breadcrumb.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/collapsing-breadcrumb/collapsing-breadcrumb.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Fil d'Ariane qui se replie",
+        "description": "Les étapes du milieu se replient en points de suspension quand la place manque et se déplient au survol.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "navigation",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "uibrik-consequence-button",
+      "type": "registry:ui",
+      "title": "Bouton qui annonce son effet",
+      "description": "Au survol, le bouton s'élargit pour montrer ce que le clic va faire (branche, cible) avant qu'on s'engage.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/consequence-button/consequence-button.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/consequence-button/consequence-button.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Bouton qui annonce son effet",
+        "description": "Au survol, le bouton s'élargit pour montrer ce que le clic va faire (branche, cible) avant qu'on s'engage.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "boutons",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik"
+      }
+    },
+    {
+      "name": "uibrik-disabled-reason",
+      "type": "registry:ui",
+      "title": "Bouton désactivé qui explique pourquoi",
+      "description": "Pressé, le bouton désactivé tremble, dit ce qui bloque et place le focus sur le champ à corriger.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/disabled-reason/disabled-reason.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/disabled-reason/disabled-reason.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Bouton désactivé qui explique pourquoi",
+        "description": "Pressé, le bouton désactivé tremble, dit ce qui bloque et place le focus sur le champ à corriger.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "etats",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik"
+      }
+    },
+    {
+      "name": "uibrik-draggable-letters",
+      "type": "registry:ui",
+      "title": "Lettres à étirer",
+      "description": "Les lettres se tirent à la souris et reviennent en place sur un ressort.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/draggable-letters/draggable-letters.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/draggable-letters/draggable-letters.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Lettres à étirer",
+        "description": "Les lettres se tirent à la souris et reviennent en place sur un ressort.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "texte-interactif",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik"
+      }
+    },
+    {
+      "name": "uibrik-effort-dial",
+      "type": "registry:ui",
+      "title": "Cadran d'effort client",
+      "description": "Jauge de score d'effort : l'arc se remplit en suivant le bouton, les graduations s'allument à son passage.",
+      "dependencies": [
+        "lucide-react",
+        "motion",
+        "react-use-measure@^2.1.7"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/effort-dial/effort-dial.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/effort-dial/effort-dial.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Cadran d'effort client",
+        "description": "Jauge de score d'effort : l'arc se remplit en suivant le bouton, les graduations s'allument à son passage.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "avis",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "uibrik-elastic-slider",
+      "type": "registry:ui",
+      "title": "Curseur élastique",
+      "description": "Curseur qui s'étire comme du caoutchouc au-delà de ses bornes, puis revient.",
+      "dependencies": [
+        "@number-flow/react@^0.6.2",
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/elastic-slider/elastic-slider.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/elastic-slider/elastic-slider.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Curseur élastique",
+        "description": "Curseur qui s'étire comme du caoutchouc au-delà de ses bornes, puis revient.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "saisie",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik"
+      }
+    },
+    {
+      "name": "uibrik-energy-flow",
+      "type": "registry:block",
+      "title": "Carte de flux d'énergie domestique",
+      "description": "Solaire, batterie, réseau et maison reliés par des points qui circulent à la vitesse de la puissance en kW.",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/energy-flow/energy-flow.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/energy-flow/energy-flow.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Carte de flux d'énergie domestique",
+        "description": "Solaire, batterie, réseau et maison reliés par des points qui circulent à la vitesse de la puissance en kW.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "blocs-app",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik"
+      }
+    },
+    {
+      "name": "uibrik-event-feed",
+      "type": "registry:block",
+      "title": "Fil d'évènements en direct",
+      "description": "Les nouveaux évènements arrivent en haut, poussent les autres et vieillissent en temps réel.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/event-feed/event-feed.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/event-feed/event-feed.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Fil d'évènements en direct",
+        "description": "Les nouveaux évènements arrivent en haut, poussent les autres et vieillissent en temps réel.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "blocs-app",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "uibrik-expand-button",
+      "type": "registry:ui",
+      "title": "Bouton icône qui révèle son libellé",
+      "description": "Le bouton d'icône s'ouvre sur un ressort pour afficher son libellé au survol ou au clavier.",
+      "dependencies": [
+        "motion",
+        "react-use-measure@^2.1.7"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/expand-button/expand-button.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/expand-button/expand-button.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Bouton icône qui révèle son libellé",
+        "description": "Le bouton d'icône s'ouvre sur un ressort pour afficher son libellé au survol ou au clavier.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "boutons",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik"
+      }
+    },
+    {
+      "name": "uibrik-fade-left-to-right",
+      "type": "registry:ui",
+      "title": "Texte révélé de gauche à droite",
+      "description": "Un masque au bord doux dévoile le texte de gauche à droite.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/fade-left-to-right/fade-left-to-right.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/fade-left-to-right/fade-left-to-right.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Texte révélé de gauche à droite",
+        "description": "Un masque au bord doux dévoile le texte de gauche à droite.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "texte-entrees",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "uibrik-file-card",
+      "type": "registry:block",
+      "title": "Carte de document à coin corné",
+      "description": "Le coin de la page se soulève au survol pour montrer la suivante, les anciennes versions empilées derrière.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/file-card/file-card.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/file-card/file-card.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Carte de document à coin corné",
+        "description": "Le coin de la page se soulève au survol pour montrer la suivante, les anciennes versions empilées derrière.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "blocs-app",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "uibrik-filter-grid",
+      "type": "registry:ui",
+      "title": "Grille de tuiles filtrée par onglets",
+      "description": "Les tuiles glissent à leur nouvelle place, celles qui partent s'estompent, les nouvelles apparaissent une à une.",
+      "dependencies": [
+        "lucide-react",
+        "motion",
+        "react-use-measure@^2.1.7"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/filter-grid/filter-grid.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/filter-grid/filter-grid.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Grille de tuiles filtrée par onglets",
+        "description": "Les tuiles glissent à leur nouvelle place, celles qui partent s'estompent, les nouvelles apparaissent une à une.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "mise-en-page",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik"
+      }
+    },
+    {
+      "name": "uibrik-fold-tabs",
+      "type": "registry:ui",
+      "title": "Onglets qui deviennent accordéon",
+      "description": "Quand le conteneur rétrécit, les onglets se replient en accordéon en emportant la pastille active.",
+      "dependencies": [
+        "lucide-react",
+        "motion",
+        "react-use-measure@^2.1.7"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/fold-tabs/fold-tabs.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/fold-tabs/fold-tabs.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Onglets qui deviennent accordéon",
+        "description": "Quand le conteneur rétrécit, les onglets se replient en accordéon en emportant la pastille active.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "mise-en-page",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik"
+      }
+    },
+    {
+      "name": "uibrik-fold-toolbar",
+      "type": "registry:ui",
+      "title": "Barre d'outils qui se déplie",
+      "description": "Un bouton d'icône se déplie en plateau d'outils et se replie sur l'outil choisi.",
+      "dependencies": [
+        "lucide-react",
+        "motion",
+        "react-use-measure@^2.1.7"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/fold-toolbar/fold-toolbar.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/fold-toolbar/fold-toolbar.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Barre d'outils qui se déplie",
+        "description": "Un bouton d'icône se déplie en plateau d'outils et se replie sur l'outil choisi.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "navigation",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik"
+      }
+    },
+    {
+      "name": "uibrik-folder-faq",
+      "type": "registry:block",
+      "title": "Questions fréquentes en dossiers suspendus",
+      "description": "Chaque question dépasse sur son onglet ; l'ouvrir la sort de la pile pendant que les dossiers de devant descendent.",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/folder-faq/folder-faq.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/folder-faq/folder-faq.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Questions fréquentes en dossiers suspendus",
+        "description": "Chaque question dépasse sur son onglet ; l'ouvrir la sort de la pile pendant que les dossiers de devant descendent.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "blocs-site",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik",
+        "review": [
+          "gradient",
+          "glow"
+        ]
+      }
+    },
+    {
+      "name": "uibrik-folder-peek",
+      "type": "registry:ui",
+      "title": "Dossier qui laisse voir ses fichiers",
+      "description": "Les aperçus montent et s'éventaillent au survol, sortent en liste à l'ouverture, et le dossier accepte les fichiers déposés.",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/folder-peek/folder-peek.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/folder-peek/folder-peek.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Dossier qui laisse voir ses fichiers",
+        "description": "Les aperçus montent et s'éventaillent au survol, sortent en liste à l'ouverture, et le dossier accepte les fichiers déposés.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "medias",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik"
+      }
+    },
+    {
+      "name": "uibrik-gauge-dial",
+      "type": "registry:ui",
+      "title": "Jauge à cadran réglable",
+      "description": "Cadran de 240 degrés avec bouton à ressort, graduations allumées et pastille de zone ; au glisser ou aux flèches.",
+      "dependencies": [
+        "@number-flow/react@^0.6.2",
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/gauge-dial/gauge-dial.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/gauge-dial/gauge-dial.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Jauge à cadran réglable",
+        "description": "Cadran de 240 degrés avec bouton à ressort, graduations allumées et pastille de zone ; au glisser ou aux flèches.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "graphiques",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "uibrik-gliding-tooltip",
+      "type": "registry:ui",
+      "title": "Infobulle qui glisse entre les boutons",
+      "description": "Une seule infobulle pour une rangée de boutons d'icônes : elle glisse d'un bouton à l'autre en ajustant sa largeur.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/gliding-tooltip/gliding-tooltip.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/gliding-tooltip/gliding-tooltip.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Infobulle qui glisse entre les boutons",
+        "description": "Une seule infobulle pour une rangée de boutons d'icônes : elle glisse d'un bouton à l'autre en ajustant sa largeur.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "navigation",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik"
+      }
+    },
+    {
+      "name": "uibrik-hamburger-sheet",
+      "type": "registry:ui",
+      "title": "Menu burger qui devient panneau",
+      "description": "Le bouton grandit en panneau depuis son coin pendant que les trois traits se croisent en croix de fermeture.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/hamburger-sheet/hamburger-sheet.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/hamburger-sheet/hamburger-sheet.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Menu burger qui devient panneau",
+        "description": "Le bouton grandit en panneau depuis son coin pendant que les trois traits se croisent en croix de fermeture.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "navigation",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "uibrik-inline-confirm",
+      "type": "registry:ui",
+      "title": "Confirmation dans le bouton",
+      "description": "Le bouton de suppression se divise en Annuler et Confirmer sans rien déplacer autour.",
+      "dependencies": [
+        "lucide-react",
+        "motion",
+        "react-use-measure@^2.1.7"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/inline-confirm/inline-confirm.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/inline-confirm/inline-confirm.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Confirmation dans le bouton",
+        "description": "Le bouton de suppression se divise en Annuler et Confirmer sans rien déplacer autour.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "boutons",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik"
+      }
+    },
+    {
+      "name": "uibrik-interest-picker",
+      "type": "registry:block",
+      "title": "Choix de centres d'intérêt",
+      "description": "Les pastilles choisies montent dans un plateau, le compteur roule et le bouton s'active une fois assez de choix faits.",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/interest-picker/interest-picker.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/interest-picker/interest-picker.tsx"
+        },
+        {
+          "path": "registry/dahomey/uibrik/_onboarding/onboarding-kit.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/_onboarding/onboarding-kit.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Choix de centres d'intérêt",
+        "description": "Les pastilles choisies montent dans un plateau, le compteur roule et le bouton s'active une fois assez de choix faits.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "blocs-app",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik"
+      }
+    },
+    {
+      "name": "uibrik-jiggle-grid",
+      "type": "registry:ui",
+      "title": "Grille d'icônes à réarranger",
+      "description": "Comme sur un téléphone : un appui long fait trembler les tuiles, on en glisse une et les autres s'écartent.",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/jiggle-grid/jiggle-grid.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/jiggle-grid/jiggle-grid.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Grille d'icônes à réarranger",
+        "description": "Comme sur un téléphone : un appui long fait trembler les tuiles, on en glisse une et les autres s'écartent.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "mise-en-page",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik"
+      }
+    },
+    {
+      "name": "uibrik-kpi-tile",
+      "type": "registry:ui",
+      "title": "Indicateur avec mini-courbe à parcourir",
+      "description": "Chiffre clé avec sa variation et une courbe qu'on parcourt du doigt pour lire chaque jour.",
+      "dependencies": [
+        "@number-flow/react@^0.6.2",
+        "lucide-react",
+        "motion",
+        "react-use-measure@^2.1.7"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/kpi-tile/kpi-tile.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/kpi-tile/kpi-tile.tsx"
+        },
+        {
+          "path": "registry/dahomey/uibrik/_charts/chart-kit.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/_charts/chart-kit.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Indicateur avec mini-courbe à parcourir",
+        "description": "Chiffre clé avec sa variation et une courbe qu'on parcourt du doigt pour lire chaque jour.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "graphiques",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "uibrik-large-title-header",
+      "type": "registry:ui",
+      "title": "Grand titre qui rejoint la barre",
+      "description": "Le grand titre monte avec le contenu et vient se loger dans la barre du haut au défilement.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/large-title-header/large-title-header.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/large-title-header/large-title-header.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Grand titre qui rejoint la barre",
+        "description": "Le grand titre monte avec le contenu et vient se loger dans la barre du haut au défilement.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "navigation",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik"
+      }
+    },
+    {
+      "name": "uibrik-lean-scramble",
+      "type": "registry:ui",
+      "title": "Mots qui penchent et se brouillent",
+      "description": "Sous le pointeur, les mots se penchent et leurs lettres se brouillent.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/lean-scramble/lean-scramble.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/lean-scramble/lean-scramble.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Mots qui penchent et se brouillent",
+        "description": "Sous le pointeur, les mots se penchent et leurs lettres se brouillent.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "texte-interactif",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik"
+      }
+    },
+    {
+      "name": "uibrik-line-rise",
+      "type": "registry:ui",
+      "title": "Texte qui monte ligne par ligne",
+      "description": "Chaque ligne du paragraphe monte en place à son tour.",
+      "dependencies": [
+        "@chenglou/pretext@^0.0.9",
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/line-rise/line-rise.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/line-rise/line-rise.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Texte qui monte ligne par ligne",
+        "description": "Chaque ligne du paragraphe monte en place à son tour.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "texte-entrees",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik"
+      }
+    },
+    {
+      "name": "uibrik-live-kbd",
+      "type": "registry:ui",
+      "title": "Raccourci clavier qui s'enfonce",
+      "description": "Les touches s'enfoncent quand on presse les vraies, puis déclenchent l'action : on apprend le raccourci en l'utilisant.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/live-kbd/live-kbd.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/live-kbd/live-kbd.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Raccourci clavier qui s'enfonce",
+        "description": "Les touches s'enfoncent quand on presse les vraies, puis déclenchent l'action : on apprend le raccourci en l'utilisant.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "etats",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik"
+      }
+    },
+    {
+      "name": "uibrik-nps-strip",
+      "type": "registry:ui",
+      "title": "Note de recommandation de 0 à 10",
+      "description": "La note glisse sur une seule piste dans la couleur de son groupe et la question qui suit change avec elle.",
+      "dependencies": [
+        "lucide-react",
+        "motion",
+        "react-use-measure@^2.1.7"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/nps-strip/nps-strip.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/nps-strip/nps-strip.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Note de recommandation de 0 à 10",
+        "description": "La note glisse sur une seule piste dans la couleur de son groupe et la question qui suit change avec elle.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "avis",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik"
+      }
+    },
+    {
+      "name": "uibrik-on-this-page",
+      "type": "registry:ui",
+      "title": "Sommaire « Sur cette page » qui suit la lecture",
+      "description": "Un point suit le défilement sur un rail, les sous-parties s'ouvrent quand on les atteint, un clic y mène.",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/on-this-page/on-this-page.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/on-this-page/on-this-page.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Sommaire « Sur cette page » qui suit la lecture",
+        "description": "Un point suit le défilement sur un rail, les sous-parties s'ouvrent quand on les atteint, un clic y mène.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "navigation",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "uibrik-org-chart",
+      "type": "registry:block",
+      "title": "Organigramme à parcourir",
+      "description": "Organigramme à déplacer et zoomer : les équipes sortent de leur responsable, recherche, minicarte et fiches.",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/org-chart/org-chart.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/org-chart/org-chart.tsx"
+        },
+        {
+          "path": "registry/dahomey/uibrik/_app/app-kit.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/_app/app-kit.tsx"
+        },
+        {
+          "path": "registry/dahomey/uibrik/kit/rosette.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/uibrik/kit/rosette.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Organigramme à parcourir",
+        "description": "Organigramme à déplacer et zoomer : les équipes sortent de leur responsable, recherche, minicarte et fiches.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "blocs-app",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik",
+        "review": [
+          "gradient",
+          "glow"
+        ]
+      }
+    },
+    {
+      "name": "uibrik-package-tracker",
+      "type": "registry:block",
+      "title": "Suivi de colis sur une ville isométrique",
+      "description": "Le trajet d'un colis tracé dans une ville isométrique, avec livreur, étapes et réponses rapides.",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/package-tracker/package-tracker.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/package-tracker/package-tracker.tsx"
+        },
+        {
+          "path": "registry/dahomey/uibrik/kit/rosette.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/uibrik/kit/rosette.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Suivi de colis sur une ville isométrique",
+        "description": "Le trajet d'un colis tracé dans une ville isométrique, avec livreur, étapes et réponses rapides.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "blocs-app",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik",
+        "review": [
+          "gradient",
+          "canvas colours"
+        ]
+      }
+    },
+    {
+      "name": "uibrik-page-indicator",
+      "type": "registry:ui",
+      "title": "Indicateur de page à tirets",
+      "description": "Tirets de pagination à cliquer, faire glisser, parcourir aux flèches ou saisir.",
+      "dependencies": [
+        "@number-flow/react@^0.6.2",
+        "motion",
+        "react-use-measure@^2.1.7"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/page-indicator/page-indicator.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/page-indicator/page-indicator.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Indicateur de page à tirets",
+        "description": "Tirets de pagination à cliquer, faire glisser, parcourir aux flèches ou saisir.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "navigation",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik"
+      }
+    },
+    {
+      "name": "uibrik-plucked-curve",
+      "type": "registry:ui",
+      "title": "Texte sur une corde pincée",
+      "description": "Le texte suit une courbe qui vibre comme une corde pincée.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/plucked-curve/plucked-curve.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/plucked-curve/plucked-curve.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Texte sur une corde pincée",
+        "description": "Le texte suit une courbe qui vibre comme une corde pincée.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "texte-entrees",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik"
+      }
+    },
+    {
+      "name": "uibrik-podcast-chapters",
+      "type": "registry:ui",
+      "title": "Lecteur d'épisode à chapitres",
+      "description": "Forme d'onde découpée en chapitres, transcription qui s'écrit, marque-pages et vitesses de lecture.",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/podcast-chapters/podcast-chapters.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/podcast-chapters/podcast-chapters.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Lecteur d'épisode à chapitres",
+        "description": "Forme d'onde découpée en chapitres, transcription qui s'écrit, marque-pages et vitesses de lecture.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "medias",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "uibrik-print-button",
+      "type": "registry:ui",
+      "title": "Bouton d'impression qui sort les pages",
+      "description": "Une feuille sort de l'imprimante pour chaque page pendant que le compte monte, puis une coche apparaît.",
+      "dependencies": [
+        "@number-flow/react@^0.6.2",
+        "motion",
+        "react-use-measure@^2.1.7"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/print-button/print-button.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/print-button/print-button.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Bouton d'impression qui sort les pages",
+        "description": "Une feuille sort de l'imprimante pour chaque page pendant que le compte monte, puis une coche apparaît.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "etats",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "uibrik-priority-navbar",
+      "type": "registry:block",
+      "title": "Barre de navigation qui range le surplus",
+      "description": "La barre garde les liens qui tiennent et range les autres, un à un, dans un menu « Plus » qui les compte.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/priority-navbar/priority-navbar.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/priority-navbar/priority-navbar.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Barre de navigation qui range le surplus",
+        "description": "La barre garde les liens qui tiennent et range les autres, un à un, dans un menu « Plus » qui les compte.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "blocs-site",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik"
+      }
+    },
+    {
+      "name": "uibrik-progress-dots",
+      "type": "registry:ui",
+      "title": "Points de progression en pastille",
+      "description": "Le point actif s'étire en pastille qui se remplit ; au survol la rangée s'ouvre en étapes nommées.",
+      "dependencies": [
+        "lucide-react",
+        "motion",
+        "react-use-measure@^2.1.7"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/progress-dots/progress-dots.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/progress-dots/progress-dots.tsx"
+        },
+        {
+          "path": "registry/dahomey/uibrik/kit/rosette.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/uibrik/kit/rosette.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Points de progression en pastille",
+        "description": "Le point actif s'étire en pastille qui se remplit ; au survol la rangée s'ouvre en étapes nommées.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "navigation",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik"
+      }
+    },
+    {
+      "name": "uibrik-progress-submit",
+      "type": "registry:ui",
+      "title": "Bouton d'envoi qui se remplit avec le formulaire",
+      "description": "Le bouton se remplit à mesure que les champs sont faits, s'allume à la fin, puis affiche chargement et validation.",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/progress-submit/progress-submit.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/progress-submit/progress-submit.tsx"
+        },
+        {
+          "path": "registry/dahomey/uibrik/kit/rosette.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/uibrik/kit/rosette.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Bouton d'envoi qui se remplit avec le formulaire",
+        "description": "Le bouton se remplit à mesure que les champs sont faits, s'allume à la fin, puis affiche chargement et validation.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "boutons",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik"
+      }
+    },
+    {
+      "name": "uibrik-redact-reveal",
+      "type": "registry:ui",
+      "title": "Ligne caviardée puis révélée",
+      "description": "Des barres noires caviardent une ligne, puis se lèvent pour révéler la suivante.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/redact-reveal/redact-reveal.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/redact-reveal/redact-reveal.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Ligne caviardée puis révélée",
+        "description": "Des barres noires caviardent une ligne, puis se lèvent pour révéler la suivante.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "texte-transitions",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik"
+      }
+    },
+    {
+      "name": "uibrik-reject-drop-input",
+      "type": "registry:ui",
+      "title": "Champ qui rejette les caractères interdits",
+      "description": "Un caractère refusé apparaît, rougit, bascule et tombe hors du champ.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/reject-drop-input/reject-drop-input.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/reject-drop-input/reject-drop-input.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Champ qui rejette les caractères interdits",
+        "description": "Un caractère refusé apparaît, rougit, bascule et tombe hors du champ.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "saisie",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik"
+      }
+    },
+    {
+      "name": "uibrik-ripple-to-still",
+      "type": "registry:ui",
+      "title": "Texte qui ondule puis se calme",
+      "description": "Le texte ondule comme de l'eau, puis s'immobilise.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/ripple-to-still/ripple-to-still.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/ripple-to-still/ripple-to-still.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Texte qui ondule puis se calme",
+        "description": "Le texte ondule comme de l'eau, puis s'immobilise.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "texte-entrees",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik"
+      }
+    },
+    {
+      "name": "uibrik-rust-text",
+      "type": "registry:ui",
+      "title": "Texte qui rouille",
+      "description": "Lettres en acier brossé qui rouillent et s'écaillent, polies à nouveau au passage du pointeur.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/rust-text/rust-text.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/rust-text/rust-text.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Texte qui rouille",
+        "description": "Lettres en acier brossé qui rouillent et s'écaillent, polies à nouveau au passage du pointeur.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "texte-interactif",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik",
+        "review": [
+          "canvas colours"
+        ]
+      }
+    },
+    {
+      "name": "uibrik-scramble-to-word",
+      "type": "registry:ui",
+      "title": "Tableau à palettes qui affiche un mot",
+      "description": "Les cases d'un tableau à palettes défilent jusqu'au mot suivant.",
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/scramble-to-word/scramble-to-word.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/scramble-to-word/scramble-to-word.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Tableau à palettes qui affiche un mot",
+        "description": "Les cases d'un tableau à palettes défilent jusqu'au mot suivant.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "texte-transitions",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik"
+      }
+    },
+    {
+      "name": "uibrik-section-pill",
+      "type": "registry:ui",
+      "title": "Pastille de section flottante",
+      "description": "Une pastille nomme la section lue, avec un anneau d'avancement, et s'ouvre sur la liste complète.",
+      "dependencies": [
+        "lucide-react",
+        "motion",
+        "react-use-measure@^2.1.7"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/section-pill/section-pill.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/section-pill/section-pill.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Pastille de section flottante",
+        "description": "Une pastille nomme la section lue, avec un anneau d'avancement, et s'ouvre sur la liste complète.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "navigation",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik"
+      }
+    },
+    {
+      "name": "uibrik-send",
+      "type": "registry:ui",
+      "title": "Envoi de fichier en avion de papier",
+      "description": "L'envoi se remplit, puis un avion de papier s'envole de la carte.",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/send/send.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/send/send.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Envoi de fichier en avion de papier",
+        "description": "L'envoi se remplit, puis un avion de papier s'envole de la carte.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "etats",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik"
+      }
+    },
+    {
+      "name": "uibrik-setup-checklist",
+      "type": "registry:block",
+      "title": "Liste de premiers pas avec anneau",
+      "description": "Terminer une tâche trace sa coche, replie la ligne et envoie un point dans l'anneau segmenté.",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/setup-checklist/setup-checklist.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/setup-checklist/setup-checklist.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Liste de premiers pas avec anneau",
+        "description": "Terminer une tâche trace sa coche, replie la ligne et envoie un point dans l'anneau segmenté.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "blocs-app",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik"
+      }
+    },
+    {
+      "name": "uibrik-share-menu",
+      "type": "registry:ui",
+      "title": "Menu de partage qui se déplie",
+      "description": "Le bouton Partager s'ouvre en pastille d'options et se redimensionne pour les contenir.",
+      "dependencies": [
+        "lucide-react",
+        "motion",
+        "react-use-measure@^2.1.7"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/share-menu/share-menu.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/share-menu/share-menu.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Menu de partage qui se déplie",
+        "description": "Le bouton Partager s'ouvre en pastille d'options et se redimensionne pour les contenir.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "boutons",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik"
+      }
+    },
+    {
+      "name": "uibrik-sleep-stages",
+      "type": "registry:block",
+      "title": "Semaine de sommeil en hypnogrammes",
+      "description": "Un hypnogramme par nuit : éveil, sommeil paradoxal, léger et profond, avec score et durée.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/sleep-stages/sleep-stages.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/sleep-stages/sleep-stages.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Semaine de sommeil en hypnogrammes",
+        "description": "Un hypnogramme par nuit : éveil, sommeil paradoxal, léger et profond, avec score et durée.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "graphiques",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik"
+      }
+    },
+    {
+      "name": "uibrik-smart-paste",
+      "type": "registry:ui",
+      "title": "Champ de lien qui devient pastille",
+      "description": "Un lien collé se replie en pastille avec titre et domaine ; Retour arrière le redéplie en texte.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/smart-paste/smart-paste.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/smart-paste/smart-paste.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Champ de lien qui devient pastille",
+        "description": "Un lien collé se replie en pastille avec titre et domaine ; Retour arrière le redéplie en texte.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "saisie",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik"
+      }
+    },
+    {
+      "name": "uibrik-spill-textarea",
+      "type": "registry:ui",
+      "title": "Zone de texte qui déborde",
+      "description": "Un anneau se remplit à l'écriture ; au-delà de la limite chaque lettre rougit, bascule et tombe.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/spill-textarea/spill-textarea.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/spill-textarea/spill-textarea.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Zone de texte qui déborde",
+        "description": "Un anneau se remplit à l'écriture ; au-delà de la limite chaque lettre rougit, bascule et tombe.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "saisie",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik"
+      }
+    },
+    {
+      "name": "uibrik-split-accordion",
+      "type": "registry:block",
+      "title": "Accordéon qui se scinde",
+      "description": "Ouvrir une section la détache de ses voisines avec une marge qui s'ouvre et des coins arrondis.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/split-accordion/split-accordion.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/split-accordion/split-accordion.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Accordéon qui se scinde",
+        "description": "Ouvrir une section la détache de ses voisines avec une marge qui s'ouvre et des coins arrondis.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "blocs-site",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik"
+      }
+    },
+    {
+      "name": "uibrik-split-bar",
+      "type": "registry:block",
+      "title": "Barre de répartition reliée à une liste",
+      "description": "Les parts d'un tout sur une barre, reliées à une liste ; les segments glissent quand les données changent.",
+      "dependencies": [
+        "@number-flow/react@^0.6.2",
+        "lucide-react",
+        "motion",
+        "react-use-measure@^2.1.7"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/split-bar/split-bar.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/split-bar/split-bar.tsx"
+        },
+        {
+          "path": "registry/dahomey/uibrik/_charts/chart-kit.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/_charts/chart-kit.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Barre de répartition reliée à une liste",
+        "description": "Les parts d'un tout sur une barre, reliées à une liste ; les segments glissent quand les données changent.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "graphiques",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik"
+      }
+    },
+    {
+      "name": "uibrik-split-panes",
+      "type": "registry:ui",
+      "title": "Panneaux redimensionnables",
+      "description": "Panneaux qui suivent le pointeur, se replient en rail d'icônes sous leur minimum et quand la place manque.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/split-panes/split-panes.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/split-panes/split-panes.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Panneaux redimensionnables",
+        "description": "Panneaux qui suivent le pointeur, se replient en rail d'icônes sous leur minimum et quand la place manque.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "mise-en-page",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik"
+      }
+    },
+    {
+      "name": "uibrik-stack-trace",
+      "type": "registry:ui",
+      "title": "Carte d'erreur avec pile d'appels",
+      "description": "L'erreur, sa fréquence et une barre par heure ; un clic ouvre la pile d'appels et le code source.",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/stack-trace/stack-trace.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/stack-trace/stack-trace.tsx"
+        },
+        {
+          "path": "registry/dahomey/uibrik/kit/rosette.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/uibrik/kit/rosette.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Carte d'erreur avec pile d'appels",
+        "description": "L'erreur, sa fréquence et une barre par heure ; un clic ouvre la pile d'appels et le code source.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "donnees",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik"
+      }
+    },
+    {
+      "name": "uibrik-stepper-button",
+      "type": "registry:ui",
+      "title": "Bouton panier qui devient compteur",
+      "description": "Le bouton « Ajouter au panier » se transforme en sélecteur de quantité dans la même pastille.",
+      "dependencies": [
+        "@number-flow/react@^0.6.2",
+        "lucide-react",
+        "motion",
+        "react-use-measure@^2.1.7"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/stepper-button/stepper-button.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/stepper-button/stepper-button.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Bouton panier qui devient compteur",
+        "description": "Le bouton « Ajouter au panier » se transforme en sélecteur de quantité dans la même pastille.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "boutons",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik"
+      }
+    },
+    {
+      "name": "uibrik-strike-todos",
+      "type": "registry:ui",
+      "title": "Liste de tâches barrées",
+      "description": "Cocher une tâche la barre d'un trait ; la décocher efface le trait.",
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/strike-todos/strike-todos.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/strike-todos/strike-todos.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Liste de tâches barrées",
+        "description": "Cocher une tâche la barre d'un trait ; la décocher efface le trait.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "donnees",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik"
+      }
+    },
+    {
+      "name": "uibrik-swap-fields",
+      "type": "registry:ui",
+      "title": "Champs départ et arrivée à intervertir",
+      "description": "Les deux champs échangent leur place en arcs opposés en emportant leur valeur.",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/swap-fields/swap-fields.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/swap-fields/swap-fields.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Champs départ et arrivée à intervertir",
+        "description": "Les deux champs échangent leur place en arcs opposés en emportant leur valeur.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "saisie",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik",
+        "review": [
+          "glow"
+        ]
+      }
+    },
+    {
+      "name": "uibrik-sync-button",
+      "type": "registry:ui",
+      "title": "Bouton de synchronisation",
+      "description": "Les flèches tournent, ralentissent jusqu'à l'arrêt, tracent une coche et tiennent « Synchronisé il y a 3 min » à jour.",
+      "dependencies": [
+        "motion",
+        "react-use-measure@^2.1.7"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/sync-button/sync-button.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/sync-button/sync-button.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Bouton de synchronisation",
+        "description": "Les flèches tournent, ralentissent jusqu'à l'arrêt, tracent une coche et tiennent « Synchronisé il y a 3 min » à jour.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "etats",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik"
+      }
+    },
+    {
+      "name": "uibrik-tactile-toggle",
+      "type": "registry:ui",
+      "title": "Interrupteur tactile",
+      "description": "Le bouton de l'interrupteur s'écrase sous le doigt, se fait glisser et revient sur un ressort.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/tactile-toggle/tactile-toggle.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/tactile-toggle/tactile-toggle.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Interrupteur tactile",
+        "description": "Le bouton de l'interrupteur s'écrase sous le doigt, se fait glisser et revient sur un ressort.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "boutons",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik"
+      }
+    },
+    {
+      "name": "uibrik-tactile-toggles",
+      "type": "registry:ui",
+      "title": "Liste de réglages à interrupteurs tactiles",
+      "description": "Interrupteurs qui s'écrasent sous le doigt ; la ligne se teinte légèrement quand on l'active.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/tactile-toggles/tactile-toggles.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/tactile-toggles/tactile-toggles.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Liste de réglages à interrupteurs tactiles",
+        "description": "Interrupteurs qui s'écrasent sous le doigt ; la ligne se teinte légèrement quand on l'active.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "saisie",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik"
+      }
+    },
+    {
+      "name": "uibrik-tear-off-tabs",
+      "type": "registry:ui",
+      "title": "Onglets à détacher en fenêtre",
+      "description": "On réordonne les onglets ou on en tire un vers le bas jusqu'à ce qu'il devienne une fenêtre flottante.",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/tear-off-tabs/tear-off-tabs.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/tear-off-tabs/tear-off-tabs.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Onglets à détacher en fenêtre",
+        "description": "On réordonne les onglets ou on en tire un vers le bas jusqu'à ce qu'il devienne une fenêtre flottante.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "navigation",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik"
+      }
+    },
+    {
+      "name": "uibrik-testimonial-notifications",
+      "type": "registry:block",
+      "title": "Témoignages en notifications",
+      "description": "Les témoignages arrivent comme des notifications d'écran verrouillé et s'empilent ; un clic en ouvre un.",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/testimonial-notifications/testimonial-notifications.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/testimonial-notifications/testimonial-notifications.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Témoignages en notifications",
+        "description": "Les témoignages arrivent comme des notifications d'écran verrouillé et s'empilent ; un clic en ouvre un.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "blocs-site",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "uibrik-tick-nav",
+      "type": "registry:ui",
+      "title": "Navigation sur une règle graduée",
+      "description": "Les graduations grossissent comme un dock sous le pointeur et sortent leur libellé.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/tick-nav/tick-nav.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/tick-nav/tick-nav.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Navigation sur une règle graduée",
+        "description": "Les graduations grossissent comme un dock sous le pointeur et sortent leur libellé.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "navigation",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik"
+      }
+    },
+    {
+      "name": "uibrik-tracking-in",
+      "type": "registry:ui",
+      "title": "Texte qui resserre ses lettres",
+      "description": "Les lignes s'ouvrent lettres espacées, puis les espaces se referment un à un.",
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/tracking-in/tracking-in.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/tracking-in/tracking-in.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Texte qui resserre ses lettres",
+        "description": "Les lignes s'ouvrent lettres espacées, puis les espaces se referment un à un.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "texte-entrees",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik"
+      }
+    },
+    {
+      "name": "uibrik-typing-dots",
+      "type": "registry:ui",
+      "title": "Indicateur de saisie qui devient message",
+      "description": "La bulle grandit des trois points jusqu'au message, qui arrive à leur place.",
+      "dependencies": [
+        "motion",
+        "react-use-measure@^2.1.7"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/typing-dots/typing-dots.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/typing-dots/typing-dots.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Indicateur de saisie qui devient message",
+        "description": "La bulle grandit des trois points jusqu'au message, qui arrive à leur place.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "etats",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik"
+      }
+    },
+    {
+      "name": "uibrik-verified-badge",
+      "type": "registry:ui",
+      "title": "Badge vérifié qui s'appose",
+      "description": "Un sceau festonné s'appose en tournant et trace sa coche.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/verified-badge/verified-badge.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/verified-badge/verified-badge.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Badge vérifié qui s'appose",
+        "description": "Un sceau festonné s'appose en tournant et trace sa coche.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "identite",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik"
+      }
+    },
+    {
+      "name": "uibrik-waitlist-input",
+      "type": "registry:ui",
+      "title": "Champ de liste d'attente",
+      "description": "Le bouton intégré se réduit en chargement puis laisse place à une confirmation au même endroit.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uibrik/waitlist-input/waitlist-input.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/uibrik/waitlist-input/waitlist-input.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Champ de liste d'attente",
+        "description": "Le bouton intégré se réduit en chargement puis laisse place à une confirmation au même endroit.",
+        "category": "composants",
+        "source": "uibrik",
+        "family": "saisie",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 uibrik"
+      }
+    }
+  ]
+}

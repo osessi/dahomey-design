@@ -1,0 +1,78 @@
+"use client";
+
+/**
+ * Chevrons Right Icon, from Chamaac (https://chamaac.com).
+ * Copyright (c) 2026 Amarnath. MIT licence.
+ * Adapted for Dahomey Design: Dahomey tokens and paths. See THIRD_PARTY.md.
+ */
+
+import { useState } from "react";
+import {
+  m,
+  LazyMotion,
+  domAnimation,
+  SVGMotionProps,
+  Easing,
+} from "motion/react";
+
+interface IconProps extends SVGMotionProps<SVGSVGElement> {
+  size?: number;
+  duration?: number;
+  strokeWidth?: number;
+  isHovered?: boolean;
+  repeatDelay?: number;
+  ease?: Easing;
+}
+
+const ChevronsRightIcon = (props: IconProps) => {
+  const {
+    size = 28,
+    duration = 1.5,
+    strokeWidth = 2,
+    isHovered = false,
+    repeatDelay = 1,
+    ease = "easeInOut",
+    className,
+    ...restProps
+  } = props;
+
+  const [isHoveredInternal, setIsHoveredInternal] = useState(false);
+  const shouldAnimate = isHovered ? isHoveredInternal : true;
+
+  const animation = {
+    animate: shouldAnimate ? { x: [0, 4, 0] } : { x: 0, y: 0 },
+    transition: {
+      duration: duration,
+      ease: ease,
+      repeat: isHovered ? 0 : Infinity,
+      repeatDelay: repeatDelay,
+    },
+  };
+
+  return (
+    <LazyMotion features={domAnimation}>
+      <m.svg
+        {...restProps}
+        xmlns="http://www.w3.org/2000/svg"
+        width={size}
+        height={size}
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth={strokeWidth}
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        className={className}
+        overflow="visible"
+        onMouseEnter={() => isHovered && setIsHoveredInternal(true)}
+        onMouseLeave={() => isHovered && setIsHoveredInternal(false)}
+      >
+        <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+        <m.path d="M7 7l5 5l-5 5" {...animation} />
+        <m.path d="M13 7l5 5l-5 5" {...animation} />
+      </m.svg>
+    </LazyMotion>
+  );
+};
+
+export default ChevronsRightIcon;

@@ -1,0 +1,801 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dahomey",
+  "homepage": "https://design.dahomey.dev",
+  "items": [
+    {
+      "name": "motion-tokens",
+      "type": "registry:ui",
+      "title": "Motion tokens",
+      "description": "Dahomey's motion vocabulary, shared by every animation: durations (instant to reveal), cubic-bezier curves (arrive, return, sweep, exit) with their CSS equivalents, springs (pop, settle, follow, magnet), travel distances and a staggered-cascade helper. Pure data, usable on the server and the client.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/motion/motion-tokens.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/motion/motion-tokens.ts"
+        }
+      ],
+      "meta": {
+        "title": "Motion tokens",
+        "description": "Dahomey's motion vocabulary, shared by every animation: durations (instant to reveal), cubic-bezier curves (arrive, return, sweep, exit) with their CSS equivalents, springs (pop, settle, follow, magnet), travel distances and a staggered-cascade helper. Pure data, usable on the server and the client.",
+        "category": "animations",
+        "family": null,
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "motion",
+          "tokens",
+          "easing",
+          "duration",
+          "spring",
+          "design tokens"
+        ]
+      }
+    },
+    {
+      "name": "use-in-view",
+      "type": "registry:ui",
+      "title": "useInView",
+      "description": "useInView(ref, { threshold, rootMargin }) returns { seen, visible }: seen once for one-time entrances, visible now to pause loops off screen. Without IntersectionObserver both are true. usePrefersReducedMotion() follows the system setting live, false on the server.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/motion/use-in-view.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/motion/use-in-view.ts"
+        }
+      ],
+      "meta": {
+        "title": "useInView",
+        "description": "useInView(ref, { threshold, rootMargin }) returns { seen, visible }: seen once for one-time entrances, visible now to pause loops off screen. Without IntersectionObserver both are true. usePrefersReducedMotion() follows the system setting live, false on the server.",
+        "category": "animations",
+        "family": null,
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "hook",
+          "intersection observer",
+          "in view",
+          "reduced motion",
+          "viewport"
+        ]
+      }
+    },
+    {
+      "name": "reveal",
+      "type": "registry:ui",
+      "title": "Reveal",
+      "description": "Content that arrives as it enters the viewport: it fades in and travels a short distance (up, down, left, right or none), optionally lifting a light blur. Plays once by default, or every time with `repeat`. Still under prefers-reduced-motion.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/motion-tokens.json",
+        "https://design.dahomey.dev/r/use-in-view.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/motion/reveal.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/motion/reveal.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Reveal",
+        "description": "Content that arrives as it enters the viewport: it fades in and travels a short distance (up, down, left, right or none), optionally lifting a light blur. Plays once by default, or every time with `repeat`. Still under prefers-reduced-motion.",
+        "category": "animations",
+        "family": "apparitions",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "reveal",
+          "scroll",
+          "fade",
+          "entrance",
+          "in view",
+          "appear"
+        ]
+      }
+    },
+    {
+      "name": "stagger",
+      "type": "registry:ui",
+      "title": "Stagger",
+      "description": "A group whose items arrive one after the other when it enters the viewport: lists, card grids, menus. Wrap each child in StaggerItem; render as div, ul or ol. Everything is there at once under prefers-reduced-motion.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/motion-tokens.json",
+        "https://design.dahomey.dev/r/use-in-view.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/motion/stagger.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/motion/stagger.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Stagger",
+        "description": "A group whose items arrive one after the other when it enters the viewport: lists, card grids, menus. Wrap each child in StaggerItem; render as div, ul or ol. Everything is there at once under prefers-reduced-motion.",
+        "category": "animations",
+        "family": "apparitions",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "stagger",
+          "cascade",
+          "list",
+          "grid",
+          "entrance",
+          "sequence"
+        ]
+      }
+    },
+    {
+      "name": "blur-fade",
+      "type": "registry:ui",
+      "title": "Blur fade",
+      "description": "Content that comes into focus: it starts blurred, transparent and slightly off, then sharpens into place when it enters the viewport. Per-item delay for cascades, four directions. Adapted from Magic UI's BlurFade (MIT). Still under prefers-reduced-motion.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/motion-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/motion/blur-fade.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/motion/blur-fade.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Blur fade",
+        "description": "Content that comes into focus: it starts blurred, transparent and slightly off, then sharpens into place when it enters the viewport. Per-item delay for cascades, four directions. Adapted from Magic UI's BlurFade (MIT). Still under prefers-reduced-motion.",
+        "category": "animations",
+        "family": "apparitions",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "blur",
+          "fade",
+          "focus",
+          "entrance",
+          "magic ui"
+        ]
+      }
+    },
+    {
+      "name": "reveal-title",
+      "type": "registry:ui",
+      "title": "Reveal title",
+      "description": "A heading whose lines rise out of a mask one after the other as it enters the viewport. Takes one string (cut after each sentence) or one string per line; renders a real h1–h3 or p. Read whole by screen readers; still under prefers-reduced-motion.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/motion-tokens.json",
+        "https://design.dahomey.dev/r/use-in-view.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/motion/reveal-title.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/motion/reveal-title.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Reveal title",
+        "description": "A heading whose lines rise out of a mask one after the other as it enters the viewport. Takes one string (cut after each sentence) or one string per line; renders a real h1–h3 or p. Read whole by screen readers; still under prefers-reduced-motion.",
+        "category": "animations",
+        "family": "apparitions",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "title",
+          "heading",
+          "mask",
+          "lines",
+          "reveal",
+          "typography"
+        ]
+      }
+    },
+    {
+      "name": "animated-list",
+      "type": "registry:ui",
+      "title": "Animated list",
+      "description": "A list whose items arrive one by one, newest on top, the others making room with a spring: notifications, activity, live events. Caps the visible items, pauses off screen, keeps list semantics. Adapted from Magic UI's AnimatedList (MIT). All items at once under prefers-reduced-motion.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/motion-tokens.json",
+        "https://design.dahomey.dev/r/use-in-view.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/motion/animated-list.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/motion/animated-list.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Animated list",
+        "description": "A list whose items arrive one by one, newest on top, the others making room with a spring: notifications, activity, live events. Caps the visible items, pauses off screen, keeps list semantics. Adapted from Magic UI's AnimatedList (MIT). All items at once under prefers-reduced-motion.",
+        "category": "animations",
+        "family": "apparitions",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "list",
+          "notifications",
+          "feed",
+          "activity",
+          "spring",
+          "magic ui"
+        ]
+      }
+    },
+    {
+      "name": "text-effect",
+      "type": "registry:ui",
+      "title": "Text effect",
+      "description": "Text that writes itself in, piece by piece: by character, word or line, with fade, blur, rise, slide or scale presets, and an exit cascade when `trigger` turns false. Adapted from motion-primitives' TextEffect (MIT). Screen readers get the whole text; still under prefers-reduced-motion.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/motion-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/motion/text-effect.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/motion/text-effect.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Text effect",
+        "description": "Text that writes itself in, piece by piece: by character, word or line, with fade, blur, rise, slide or scale presets, and an exit cascade when `trigger` turns false. Adapted from motion-primitives' TextEffect (MIT). Screen readers get the whole text; still under prefers-reduced-motion.",
+        "category": "animations",
+        "family": "texte",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "text",
+          "typography",
+          "split",
+          "words",
+          "letters",
+          "entrance",
+          "motion-primitives"
+        ]
+      }
+    },
+    {
+      "name": "decode-text",
+      "type": "registry:ui",
+      "title": "Decode text",
+      "description": "Text that decodes itself, terminal style: noise settles into the real characters from left to right as it enters the viewport, optionally again on hover. Monospaced so the line never moves; spaces and punctuation stay put. Screen readers get the text; shown as is under prefers-reduced-motion.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/use-in-view.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/motion/decode-text.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/motion/decode-text.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Decode text",
+        "description": "Text that decodes itself, terminal style: noise settles into the real characters from left to right as it enters the viewport, optionally again on hover. Monospaced so the line never moves; spaces and punctuation stay put. Screen readers get the text; shown as is under prefers-reduced-motion.",
+        "category": "animations",
+        "family": "texte",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "text",
+          "scramble",
+          "decode",
+          "terminal",
+          "mono",
+          "glitch"
+        ]
+      }
+    },
+    {
+      "name": "typed-eyebrow",
+      "type": "registry:ui",
+      "title": "Typed eyebrow",
+      "description": "A section eyebrow that types itself: a small diamond, the text typed in with a block caret, then a dotted rule whose light marches. Several phrases loop (type, hold, erase, gap), paused off screen; the timing is a pure function of time. Screen readers get the first phrase; still under prefers-reduced-motion.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/use-in-view.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/motion/typed-eyebrow.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/motion/typed-eyebrow.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Typed eyebrow",
+        "description": "A section eyebrow that types itself: a small diamond, the text typed in with a block caret, then a dotted rule whose light marches. Several phrases loop (type, hold, erase, gap), paused off screen; the timing is a pure function of time. Screen readers get the first phrase; still under prefers-reduced-motion.",
+        "category": "animations",
+        "family": "texte",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "eyebrow",
+          "typewriter",
+          "caret",
+          "label",
+          "section",
+          "loop"
+        ]
+      }
+    },
+    {
+      "name": "odometer",
+      "type": "registry:ui",
+      "title": "Odometer",
+      "description": "A number on rollers: each digit is a column that rolls to its value when the number enters the viewport, and again whenever it changes. Locale grouping (fr-FR by default), decimals, prefix and suffix; columns keyed from the right so a growing number never reshuffles. Screen readers get the formatted value; still under prefers-reduced-motion.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/use-in-view.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/motion/odometer.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/motion/odometer.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/motion/format-number.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/motion/format-number.ts"
+        }
+      ],
+      "meta": {
+        "title": "Odometer",
+        "description": "A number on rollers: each digit is a column that rolls to its value when the number enters the viewport, and again whenever it changes. Locale grouping (fr-FR by default), decimals, prefix and suffix; columns keyed from the right so a growing number never reshuffles. Screen readers get the formatted value; still under prefers-reduced-motion.",
+        "category": "animations",
+        "family": "nombres",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "number",
+          "counter",
+          "odometer",
+          "digits",
+          "statistics",
+          "kpi"
+        ]
+      }
+    },
+    {
+      "name": "animated-number",
+      "type": "registry:ui",
+      "title": "Animated number",
+      "description": "A number that travels to its value instead of jumping: it counts up when it enters the viewport, then glides from the old value to the new one whenever it changes, keeping the same decimals throughout, in tabular figures. Locale formatting, prefix and suffix. Screen readers get the final value; shown at once under prefers-reduced-motion.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/motion-tokens.json",
+        "https://design.dahomey.dev/r/use-in-view.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/motion/animated-number.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/motion/animated-number.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/motion/format-number.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/motion/format-number.ts"
+        }
+      ],
+      "meta": {
+        "title": "Animated number",
+        "description": "A number that travels to its value instead of jumping: it counts up when it enters the viewport, then glides from the old value to the new one whenever it changes, keeping the same decimals throughout, in tabular figures. Locale formatting, prefix and suffix. Screen readers get the final value; shown at once under prefers-reduced-motion.",
+        "category": "animations",
+        "family": "nombres",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "number",
+          "counter",
+          "count up",
+          "tween",
+          "price",
+          "statistics"
+        ]
+      }
+    },
+    {
+      "name": "scroll-progress",
+      "type": "registry:ui",
+      "title": "Scroll progress",
+      "description": "How far the reader is through a page or a scrolling panel: a hairline that fills across the top, or a graduated ruler on the side whose ticks light up with the percentage riding along. Page or container; exposed as a progressbar. Follows the scroll without easing under prefers-reduced-motion.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/motion-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/motion/scroll-progress.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/motion/scroll-progress.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Scroll progress",
+        "description": "How far the reader is through a page or a scrolling panel: a hairline that fills across the top, or a graduated ruler on the side whose ticks light up with the percentage riding along. Page or container; exposed as a progressbar. Follows the scroll without easing under prefers-reduced-motion.",
+        "category": "animations",
+        "family": "defilement",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "scroll",
+          "progress",
+          "reading",
+          "ruler",
+          "bar",
+          "article"
+        ]
+      }
+    },
+    {
+      "name": "marquee",
+      "type": "registry:ui",
+      "title": "Marquee",
+      "description": "An endless strip for logos, testimonials or tags: constant speed in pixels per second, eases to a stop under the pointer or focus and picks up again, rests off screen. Horizontal or vertical, either way, optional faded ends; fills any width with as many copies as needed. Loop copies are hidden from assistive tech; still and hand-scrollable under prefers-reduced-motion.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/use-in-view.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/motion/marquee.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/motion/marquee.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Marquee",
+        "description": "An endless strip for logos, testimonials or tags: constant speed in pixels per second, eases to a stop under the pointer or focus and picks up again, rests off screen. Horizontal or vertical, either way, optional faded ends; fills any width with as many copies as needed. Loop copies are hidden from assistive tech; still and hand-scrollable under prefers-reduced-motion.",
+        "category": "animations",
+        "family": "defilement",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "marquee",
+          "ticker",
+          "logos",
+          "carousel",
+          "loop",
+          "infinite"
+        ]
+      }
+    },
+    {
+      "name": "magnetic",
+      "type": "registry:ui",
+      "title": "Magnetic",
+      "description": "Pulls its child toward the pointer as it comes near, then springs back when it leaves: buttons, icons, avatars. A field around the element starts the pull without changing the layout; content wrapped in MagneticInner travels further, for depth. Mouse only: touch, keyboard and prefers-reduced-motion keep the element still.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/motion-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/motion/magnetic.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/motion/magnetic.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Magnetic",
+        "description": "Pulls its child toward the pointer as it comes near, then springs back when it leaves: buttons, icons, avatars. A field around the element starts the pull without changing the layout; content wrapped in MagneticInner travels further, for depth. Mouse only: touch, keyboard and prefers-reduced-motion keep the element still.",
+        "category": "animations",
+        "family": "survol",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "magnetic",
+          "hover",
+          "pointer",
+          "button",
+          "spring",
+          "cursor"
+        ]
+      }
+    },
+    {
+      "name": "custom-cursor",
+      "type": "registry:ui",
+      "title": "Custom cursor",
+      "description": "A two-part cursor: a dot on the pointer and a ring that follows with a spring. The ring opens over links and buttons, becomes a pill with a word over `data-cursor=\"…\"` elements, steps aside for the caret over text fields and shrinks on press. Page-wide or scoped to one element; rendered in a portal. Mouse only: touch, pen, keyboard and prefers-reduced-motion keep the system cursor.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/motion-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/motion/custom-cursor.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/motion/custom-cursor.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Custom cursor",
+        "description": "A two-part cursor: a dot on the pointer and a ring that follows with a spring. The ring opens over links and buttons, becomes a pill with a word over `data-cursor=\"…\"` elements, steps aside for the caret over text fields and shrinks on press. Page-wide or scoped to one element; rendered in a portal. Mouse only: touch, pen, keyboard and prefers-reduced-motion keep the system cursor.",
+        "category": "animations",
+        "family": "survol",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "cursor",
+          "pointer",
+          "hover",
+          "ring",
+          "follow",
+          "portfolio"
+        ]
+      }
+    },
+    {
+      "name": "route-transition",
+      "type": "registry:ui",
+      "title": "Route transition",
+      "description": "Animates the change from one page to the next. Navigations started by TransitionLink or useRouteTransition go through the View Transitions API (the old page leaves while the new one arrives, no layout jump); browsers without it get the same entrance drawn with Motion. Three variants: fade, rise, slide. Put it in a layout around children with routeKey={usePathname()}. The page simply changes under prefers-reduced-motion.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/motion-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/motion/route-transition.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/motion/route-transition.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Route transition",
+        "description": "Animates the change from one page to the next. Navigations started by TransitionLink or useRouteTransition go through the View Transitions API (the old page leaves while the new one arrives, no layout jump); browsers without it get the same entrance drawn with Motion. Three variants: fade, rise, slide. Put it in a layout around children with routeKey={usePathname()}. The page simply changes under prefers-reduced-motion.",
+        "category": "animations",
+        "family": "transitions",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "route",
+          "page",
+          "transition",
+          "view transitions",
+          "navigation",
+          "next.js"
+        ]
+      }
+    },
+    {
+      "name": "active-marker",
+      "type": "registry:ui",
+      "title": "Active marker",
+      "description": "A marker that glides between items (navigation, tabs, filters, menus): one shared element (Motion layoutId) moves from the current item to the next with a spring instead of disappearing and reappearing; with `follow` it previews the item under the pointer or keyboard focus, then returns. Jumps under prefers-reduced-motion.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/motion-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/motion/active-marker.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/motion/active-marker.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Active marker",
+        "description": "A marker that glides between items (navigation, tabs, filters, menus): one shared element (Motion layoutId) moves from the current item to the next with a spring instead of disappearing and reappearing; with `follow` it previews the item under the pointer or keyboard focus, then returns. Jumps under prefers-reduced-motion.",
+        "category": "animations",
+        "family": "transitions",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "shared layout",
+          "layoutId",
+          "tabs",
+          "navigation",
+          "indicator",
+          "highlight"
+        ]
+      }
+    },
+    {
+      "name": "skeleton",
+      "type": "registry:ui",
+      "title": "Skeleton",
+      "description": "Placeholder blocks that breathe while content loads; given their index, the pulse runs across a group as a wave. Plain tint, no shimmer gradient. SkeletonText draws paragraph lines; SkeletonSwap fades the skeleton out and the content in, marking the region aria-busy meanwhile. Still under prefers-reduced-motion.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/motion-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/motion/skeleton.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/motion/skeleton.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Skeleton",
+        "description": "Placeholder blocks that breathe while content loads; given their index, the pulse runs across a group as a wave. Plain tint, no shimmer gradient. SkeletonText draws paragraph lines; SkeletonSwap fades the skeleton out and the content in, marking the region aria-busy meanwhile. Still under prefers-reduced-motion.",
+        "category": "animations",
+        "family": "chargement",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "skeleton",
+          "loading",
+          "placeholder",
+          "shimmer",
+          "pulse",
+          "suspense"
+        ]
+      }
+    },
+    {
+      "name": "progress-steps",
+      "type": "registry:ui",
+      "title": "Progress steps",
+      "description": "Narrates a wait: the steps of the work appear one after the other, the step at work shows a small spinner, a finished step earns the rosette. The last step holds until `done`, so the sequence never finishes before the work. Each change is announced politely; no animation under prefers-reduced-motion.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/motion-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/motion/progress-steps.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/motion/progress-steps.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Progress steps",
+        "description": "Narrates a wait: the steps of the work appear one after the other, the step at work shows a small spinner, a finished step earns the rosette. The last step holds until `done`, so the sequence never finishes before the work. Each change is announced politely; no animation under prefers-reduced-motion.",
+        "category": "animations",
+        "family": "chargement",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "progress",
+          "steps",
+          "loading",
+          "wait",
+          "narration",
+          "checklist"
+        ]
+      }
+    },
+    {
+      "name": "streaming-text",
+      "type": "registry:ui",
+      "title": "Streaming text",
+      "description": "Text arriving word by word, as from a model: each word fades in wearing the theme colour, then settles into the text colour; a dot rides the head of the stream. Words are scheduled against the start time so the pace never drifts, and a growing `text` continues the stream instead of restarting it. Screen readers get the text once complete; shown at once under prefers-reduced-motion.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/motion-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/motion/streaming-text.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/motion/streaming-text.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Streaming text",
+        "description": "Text arriving word by word, as from a model: each word fades in wearing the theme colour, then settles into the text colour; a dot rides the head of the stream. Words are scheduled against the start time so the pace never drifts, and a growing `text` continues the stream instead of restarting it. Screen readers get the text once complete; shown at once under prefers-reduced-motion.",
+        "category": "animations",
+        "family": "ia",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "ai",
+          "streaming",
+          "chat",
+          "llm",
+          "words",
+          "typing"
+        ]
+      }
+    },
+    {
+      "name": "thinking-indicator",
+      "type": "registry:ui",
+      "title": "Thinking indicator",
+      "description": "Says that an assistant is at work: a soft blob that breathes and turns (a morph between generated shapes), and words that take turns, a light running through their letters. A status announcing the first word; still under prefers-reduced-motion.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/motion-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/motion/thinking-indicator.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/motion/thinking-indicator.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Thinking indicator",
+        "description": "Says that an assistant is at work: a soft blob that breathes and turns (a morph between generated shapes), and words that take turns, a light running through their letters. A status announcing the first word; still under prefers-reduced-motion.",
+        "category": "animations",
+        "family": "ia",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "ai",
+          "thinking",
+          "loading",
+          "assistant",
+          "status",
+          "agent"
+        ]
+      }
+    }
+  ]
+}

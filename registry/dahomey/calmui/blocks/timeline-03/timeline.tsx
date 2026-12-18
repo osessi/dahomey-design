@@ -1,0 +1,91 @@
+/**
+ * Timeline 03, from Calm UI (https://calmui.dev).
+ * Copyright 2025 Calm UI. MIT licence.
+ * Adapted for Dahomey Design: Dahomey tokens and paths. See THIRD_PARTY.md.
+ */
+
+import { Building, Building2, Calendar, Store } from "lucide-react";
+import { Badge } from "@/components/dahomey/badge";
+
+const experiences = [
+  {
+    title: "Senior Full Stack Developer",
+    company: "TechCorp Solutions",
+    period: "2023 - Present",
+    description:
+      "Led the development of enterprise-scale web applications, mentored junior developers, and implemented best practices for code quality and performance optimization.",
+    technologies: ["Architecture", "APIs", "Typing", "Cloud", "Databases"],
+    icon: Building,
+  },
+  {
+    title: "Full Stack Developer",
+    company: "Digital Innovations Inc",
+    period: "2021 - 2023",
+    description:
+      "Developed and maintained multiple client projects, implemented responsive designs, and integrated third-party APIs for enhanced functionality.",
+    technologies: ["Interfaces", "Servers", "SQL", "Containers", "Caching"],
+    icon: Building2,
+  },
+  {
+    title: "Frontend Developer",
+    company: "WebTech Studios",
+    period: "2018 - 2021",
+    description:
+      "Created responsive and interactive user interfaces, collaborated with designers, and optimized application performance.",
+    technologies: ["Interfaces", "Scripting", "Styles", "Bundling", "Testing"],
+    icon: Store,
+  },
+];
+
+export default function Timeline() {
+  return (
+    <div className="mx-auto max-w-(--breakpoint-sm) px-6 py-12 md:py-20">
+      <div className="relative ml-4">
+        {/* Timeline line */}
+        <div className="absolute inset-y-0 left-0 border-l-2" />
+
+        {experiences.map(
+          (
+            { company, description, period, technologies, title, icon: Icon },
+            index
+          ) => (
+            <div className="relative pb-12 pl-10 last:pb-0" key={index}>
+              {/* Timeline Icon */}
+              <div className="absolute left-px flex h-9 w-9 -translate-x-1/2 items-center justify-center rounded-full bg-accent ring-8 ring-background">
+                <Icon className="h-5 w-5" />
+              </div>
+
+              {/* Content */}
+              <div className="space-y-3 pt-2 sm:pt-1">
+                <p className="font-medium text-base">{company}</p>
+                <div>
+                  <h3 className="font-medium text-xl tracking-[-0.01em]">
+                    {title}
+                  </h3>
+                  <div className="mt-2 flex items-center gap-2 text-sm">
+                    <Calendar className="h-4 w-4" />
+                    <span>{period}</span>
+                  </div>
+                </div>
+                <p className="text-pretty text-muted-foreground text-sm sm:text-base">
+                  {description}
+                </p>
+                <div className="flex flex-wrap gap-2">
+                  {technologies.map((tech) => (
+                    <Badge
+                      className="rounded-full"
+                      key={tech}
+                      variant="secondary"
+                    >
+                      {tech}
+                    </Badge>
+                  ))}
+                </div>
+              </div>
+            </div>
+          )
+        )}
+      </div>
+    </div>
+  );
+}

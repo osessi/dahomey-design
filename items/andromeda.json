@@ -1,0 +1,4020 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dahomey",
+  "homepage": "https://design.dahomey.dev",
+  "items": [
+    {
+      "name": "andromeda-alert",
+      "type": "registry:ui",
+      "title": "Alerte en ligne de console",
+      "description": "Alertes en quatre tons (info, succès, avertissement, panne) avec icône, titre et description, au cadre de plan technique.",
+      "dependencies": [
+        "class-variance-authority",
+        "clsx",
+        "lucide-react",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/andromeda/components/Alert.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/Alert.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/utils.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/utils.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/demos/alert.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/demos/alert.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/tokens.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/tokens.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Alerte en ligne de console",
+        "description": "Alertes en quatre tons (info, succès, avertissement, panne) avec icône, titre et description, au cadre de plan technique.",
+        "category": "composants",
+        "source": "andromeda",
+        "family": "fenetres",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AI Canvas",
+        "review": [
+          "glass"
+        ]
+      }
+    },
+    {
+      "name": "andromeda-avatar",
+      "type": "registry:ui",
+      "title": "Avatar à statut",
+      "description": "Avatar à initiales ou photo en trois tailles, avec pastille d'état (en ligne, attention, panne, hors ligne).",
+      "dependencies": [
+        "class-variance-authority",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/andromeda/components/Avatar.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/Avatar.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/utils.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/utils.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/demos/avatar.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/demos/avatar.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/tokens.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/tokens.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Avatar à statut",
+        "description": "Avatar à initiales ou photo en trois tailles, avec pastille d'état (en ligne, attention, panne, hors ligne).",
+        "category": "composants",
+        "source": "andromeda",
+        "family": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AI Canvas"
+      }
+    },
+    {
+      "name": "andromeda-badge",
+      "type": "registry:ui",
+      "title": "Badge de statut",
+      "description": "Badges compacts en capitales à chasse fixe : par défaut, en direct, attention, panne, discret, contour.",
+      "dependencies": [
+        "class-variance-authority",
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/andromeda/components/Badge.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/Badge.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/motion.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/utils.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/utils.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/demos/badge.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/demos/badge.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/tokens.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/tokens.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Badge de statut",
+        "description": "Badges compacts en capitales à chasse fixe : par défaut, en direct, attention, panne, discret, contour.",
+        "category": "composants",
+        "source": "andromeda",
+        "family": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AI Canvas"
+      }
+    },
+    {
+      "name": "andromeda-button",
+      "type": "registry:ui",
+      "title": "Bouton de console",
+      "description": "Boutons en cinq variantes et trois tailles, avec icône, au style de console à chasse fixe.",
+      "dependencies": [
+        "@radix-ui/react-slot",
+        "class-variance-authority",
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/andromeda/components/Button.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/Button.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/motion.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/responsive.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/responsive.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/utils.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/utils.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/demos/button.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/demos/button.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/tokens.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/tokens.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Bouton de console",
+        "description": "Boutons en cinq variantes et trois tailles, avec icône, au style de console à chasse fixe.",
+        "category": "composants",
+        "source": "andromeda",
+        "family": "actions",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AI Canvas",
+        "review": [
+          "glow",
+          "glass"
+        ]
+      }
+    },
+    {
+      "name": "andromeda-card",
+      "type": "registry:ui",
+      "title": "Carte à repères d'angle",
+      "description": "Cartes au trait fin avec en-tête, contenu et pied, ornées de repères d'angle.",
+      "dependencies": [
+        "@radix-ui/react-slot",
+        "class-variance-authority",
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/andromeda/components/Badge.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/Badge.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/Button.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/Button.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/Card.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/Card.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/CornerMarkers.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/CornerMarkers.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/motion.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/responsive.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/responsive.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/utils.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/utils.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/demos/card.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/demos/card.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/tokens.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/tokens.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Carte à repères d'angle",
+        "description": "Cartes au trait fin avec en-tête, contenu et pied, ornées de repères d'angle.",
+        "category": "composants",
+        "source": "andromeda",
+        "family": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AI Canvas",
+        "review": [
+          "glow",
+          "glass"
+        ]
+      }
+    },
+    {
+      "name": "andromeda-checkbox",
+      "type": "registry:ui",
+      "title": "Case à cocher",
+      "description": "Cases à cocher carrées au trait fin, avec libellé, état indéterminé et désactivé.",
+      "dependencies": [
+        "class-variance-authority",
+        "clsx",
+        "lucide-react",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/andromeda/components/Checkbox.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/Checkbox.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/responsive.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/responsive.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/utils.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/utils.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/demos/checkbox.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/demos/checkbox.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/tokens.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/tokens.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Case à cocher",
+        "description": "Cases à cocher carrées au trait fin, avec libellé, état indéterminé et désactivé.",
+        "category": "composants",
+        "source": "andromeda",
+        "family": "saisie",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AI Canvas",
+        "review": [
+          "glow"
+        ]
+      }
+    },
+    {
+      "name": "andromeda-corner-markers",
+      "type": "registry:ui",
+      "title": "Repères d'angle",
+      "description": "Les repères d'angle de plan technique qu'on pose sur n'importe quel cadre.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/andromeda/components/CornerMarkers.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/CornerMarkers.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/utils.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/utils.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/demos/corner-markers.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/demos/corner-markers.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/tokens.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/tokens.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Repères d'angle",
+        "description": "Les repères d'angle de plan technique qu'on pose sur n'importe quel cadre.",
+        "category": "composants",
+        "source": "andromeda",
+        "family": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AI Canvas"
+      }
+    },
+    {
+      "name": "andromeda-date-range-picker",
+      "type": "registry:ui",
+      "title": "Sélecteur de période",
+      "description": "Un calendrier double pour choisir une période, avec raccourcis et validation.",
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/andromeda/components/DateRangePicker.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/DateRangePicker.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/responsive.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/responsive.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/utils.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/utils.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/demos/date-range-picker.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/demos/date-range-picker.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/tokens.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/tokens.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Sélecteur de période",
+        "description": "Un calendrier double pour choisir une période, avec raccourcis et validation.",
+        "category": "composants",
+        "source": "andromeda",
+        "family": "saisie",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AI Canvas"
+      }
+    },
+    {
+      "name": "andromeda-drawer",
+      "type": "registry:ui",
+      "title": "Tiroir latéral",
+      "description": "Un tiroir qui glisse du bord avec en-tête, corps et pied d'actions.",
+      "dependencies": [
+        "@radix-ui/react-slot",
+        "class-variance-authority",
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/andromeda/components/Button.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/Button.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/Checkbox.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/Checkbox.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/CornerMarkers.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/CornerMarkers.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/Drawer.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/Drawer.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/Input.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/Input.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/Slider.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/Slider.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/Textarea.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/Textarea.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/Toggle.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/Toggle.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/motion.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/responsive.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/responsive.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/utils.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/utils.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/demos/drawer.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/demos/drawer.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/tokens.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/tokens.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Tiroir latéral",
+        "description": "Un tiroir qui glisse du bord avec en-tête, corps et pied d'actions.",
+        "category": "composants",
+        "source": "andromeda",
+        "family": "fenetres",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AI Canvas",
+        "review": [
+          "glow",
+          "glass",
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "andromeda-empty-state",
+      "type": "registry:ui",
+      "title": "État vide",
+      "description": "Un état vide encadré avec icône, titre, description et action.",
+      "dependencies": [
+        "@radix-ui/react-slot",
+        "class-variance-authority",
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/andromeda/components/Button.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/Button.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/Card.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/Card.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/CornerMarkers.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/CornerMarkers.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/EmptyState.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/EmptyState.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/motion.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/responsive.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/responsive.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/utils.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/utils.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/demos/empty-state.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/demos/empty-state.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/tokens.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/tokens.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "État vide",
+        "description": "Un état vide encadré avec icône, titre, description et action.",
+        "category": "composants",
+        "source": "andromeda",
+        "family": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AI Canvas",
+        "review": [
+          "glow",
+          "glass"
+        ]
+      }
+    },
+    {
+      "name": "andromeda-heat-grid",
+      "type": "registry:ui",
+      "title": "Grille de chaleur",
+      "description": "Une grille d'activité par cases dont l'intensité suit la valeur.",
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/andromeda/components/HeatGrid.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/HeatGrid.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/motion.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/utils.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/utils.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/demos/heat-grid.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/demos/heat-grid.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/tokens.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/tokens.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Grille de chaleur",
+        "description": "Une grille d'activité par cases dont l'intensité suit la valeur.",
+        "category": "composants",
+        "source": "andromeda",
+        "family": "donnees",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AI Canvas"
+      }
+    },
+    {
+      "name": "andromeda-icon-button",
+      "type": "registry:ui",
+      "title": "Bouton icône",
+      "description": "Boutons carrés à icône en quatre variantes et trois tailles.",
+      "dependencies": [
+        "class-variance-authority",
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/andromeda/components/IconButton.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/IconButton.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/motion.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/responsive.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/responsive.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/utils.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/utils.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/demos/icon-button.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/demos/icon-button.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/tokens.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/tokens.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Bouton icône",
+        "description": "Boutons carrés à icône en quatre variantes et trois tailles.",
+        "category": "composants",
+        "source": "andromeda",
+        "family": "actions",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AI Canvas",
+        "review": [
+          "glow",
+          "glass"
+        ]
+      }
+    },
+    {
+      "name": "andromeda-input",
+      "type": "registry:ui",
+      "title": "Champ de saisie",
+      "description": "Champs de texte au trait fin avec libellé, aide, erreur et icône.",
+      "dependencies": [
+        "class-variance-authority",
+        "clsx",
+        "lucide-react",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/andromeda/components/Input.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/Input.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/utils.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/utils.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/demos/input.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/demos/input.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/tokens.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/tokens.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Champ de saisie",
+        "description": "Champs de texte au trait fin avec libellé, aide, erreur et icône.",
+        "category": "composants",
+        "source": "andromeda",
+        "family": "saisie",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AI Canvas",
+        "review": [
+          "glow"
+        ]
+      }
+    },
+    {
+      "name": "andromeda-nav-item",
+      "type": "registry:ui",
+      "title": "Entrée de navigation",
+      "description": "Entrées de barre latérale avec icône, compteur et indicateur actif animé.",
+      "dependencies": [
+        "class-variance-authority",
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/andromeda/components/CornerMarkers.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/CornerMarkers.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/NavItem.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/NavItem.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/responsive.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/responsive.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/utils.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/utils.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/demos/nav-item.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/demos/nav-item.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/tokens.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/tokens.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Entrée de navigation",
+        "description": "Entrées de barre latérale avec icône, compteur et indicateur actif animé.",
+        "category": "composants",
+        "source": "andromeda",
+        "family": "navigation",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AI Canvas"
+      }
+    },
+    {
+      "name": "andromeda-panel-header",
+      "type": "registry:ui",
+      "title": "En-tête de panneau",
+      "description": "Un en-tête de panneau avec code, titre et actions.",
+      "dependencies": [
+        "class-variance-authority",
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/andromeda/components/CornerMarkers.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/CornerMarkers.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/IconButton.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/IconButton.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/PanelHeader.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/PanelHeader.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/PanelMenu.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/PanelMenu.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/motion.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/responsive.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/responsive.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/utils.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/utils.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/demos/panel-header.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/demos/panel-header.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/tokens.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/tokens.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "En-tête de panneau",
+        "description": "Un en-tête de panneau avec code, titre et actions.",
+        "category": "composants",
+        "source": "andromeda",
+        "family": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AI Canvas",
+        "review": [
+          "glow",
+          "glass"
+        ]
+      }
+    },
+    {
+      "name": "andromeda-panel-menu",
+      "type": "registry:ui",
+      "title": "Menu de panneau",
+      "description": "Un menu déroulant d'actions attaché à un panneau.",
+      "dependencies": [
+        "class-variance-authority",
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/andromeda/components/IconButton.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/IconButton.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/PanelMenu.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/PanelMenu.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/motion.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/responsive.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/responsive.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/utils.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/utils.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/demos/panel-menu.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/demos/panel-menu.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/tokens.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/tokens.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Menu de panneau",
+        "description": "Un menu déroulant d'actions attaché à un panneau.",
+        "category": "composants",
+        "source": "andromeda",
+        "family": "navigation",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AI Canvas",
+        "review": [
+          "glow",
+          "glass"
+        ]
+      }
+    },
+    {
+      "name": "andromeda-planet",
+      "type": "registry:ui",
+      "title": "Planète de particules",
+      "description": "Une planète en particules three.js qui tourne lentement, aux couleurs du thème.",
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge",
+        "three"
+      ],
+      "devDependencies": [
+        "@types/three"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/andromeda/components/Planet.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/Planet.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/motion.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/responsive.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/responsive.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/theme.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/theme.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/utils.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/utils.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/demos/planet.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/demos/planet.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/tokens.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/tokens.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Planète de particules",
+        "description": "Une planète en particules three.js qui tourne lentement, aux couleurs du thème.",
+        "category": "composants",
+        "source": "andromeda",
+        "family": "medias",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AI Canvas",
+        "review": [
+          "gradient",
+          "canvas colours"
+        ]
+      }
+    },
+    {
+      "name": "andromeda-progress-bar",
+      "type": "registry:ui",
+      "title": "Barre de progression segmentée",
+      "description": "Des barres de progression segmentées avec libellé et valeur.",
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/andromeda/components/ProgressBar.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/ProgressBar.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/utils.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/utils.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/demos/progress-bar.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/demos/progress-bar.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/tokens.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/tokens.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Barre de progression segmentée",
+        "description": "Des barres de progression segmentées avec libellé et valeur.",
+        "category": "composants",
+        "source": "andromeda",
+        "family": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AI Canvas"
+      }
+    },
+    {
+      "name": "andromeda-radar-chart",
+      "type": "registry:ui",
+      "title": "Graphique radar",
+      "description": "Un graphique radar à plusieurs séries au trait fin.",
+      "dependencies": [
+        "clsx",
+        "motion",
+        "recharts",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/andromeda/components/CornerMarkers.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/CornerMarkers.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/RadarChart.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/RadarChart.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/motion.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/theme.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/theme.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/utils.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/utils.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/demos/radar-chart.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/demos/radar-chart.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/tokens.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/tokens.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Graphique radar",
+        "description": "Un graphique radar à plusieurs séries au trait fin.",
+        "category": "composants",
+        "source": "andromeda",
+        "family": "donnees",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AI Canvas",
+        "review": [
+          "glass"
+        ]
+      }
+    },
+    {
+      "name": "andromeda-radio",
+      "type": "registry:ui",
+      "title": "Boutons radio",
+      "description": "Un groupe de boutons radio au trait fin, horizontal ou vertical.",
+      "dependencies": [
+        "class-variance-authority",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/andromeda/components/Radio.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/Radio.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/responsive.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/responsive.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/utils.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/utils.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/demos/radio.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/demos/radio.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/tokens.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/tokens.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Boutons radio",
+        "description": "Un groupe de boutons radio au trait fin, horizontal ou vertical.",
+        "category": "composants",
+        "source": "andromeda",
+        "family": "saisie",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AI Canvas",
+        "review": [
+          "glow"
+        ]
+      }
+    },
+    {
+      "name": "andromeda-search-field",
+      "type": "registry:ui",
+      "title": "Champ de recherche",
+      "description": "Un champ de recherche avec icône, raccourci clavier et effacement.",
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/andromeda/components/SearchField.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/SearchField.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/utils.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/utils.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/demos/search-field.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/demos/search-field.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/tokens.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/tokens.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Champ de recherche",
+        "description": "Un champ de recherche avec icône, raccourci clavier et effacement.",
+        "category": "composants",
+        "source": "andromeda",
+        "family": "saisie",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AI Canvas"
+      }
+    },
+    {
+      "name": "andromeda-segmented-control",
+      "type": "registry:ui",
+      "title": "Contrôle segmenté",
+      "description": "Un contrôle segmenté dont l'indicateur glisse d'une option à l'autre.",
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/andromeda/components/SegmentedControl.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/SegmentedControl.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/responsive.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/responsive.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/utils.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/utils.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/demos/segmented-control.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/demos/segmented-control.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/tokens.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/tokens.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Contrôle segmenté",
+        "description": "Un contrôle segmenté dont l'indicateur glisse d'une option à l'autre.",
+        "category": "composants",
+        "source": "andromeda",
+        "family": "saisie",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AI Canvas"
+      }
+    },
+    {
+      "name": "andromeda-slider",
+      "type": "registry:ui",
+      "title": "Curseur de valeur",
+      "description": "Un curseur de valeur à graduations, avec valeur affichée.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/andromeda/components/Slider.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/Slider.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/responsive.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/responsive.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/utils.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/utils.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/demos/slider.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/demos/slider.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/tokens.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/tokens.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Curseur de valeur",
+        "description": "Un curseur de valeur à graduations, avec valeur affichée.",
+        "category": "composants",
+        "source": "andromeda",
+        "family": "saisie",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AI Canvas",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "andromeda-spinner",
+      "type": "registry:ui",
+      "title": "Indicateur de chargement",
+      "description": "Des indicateurs de chargement en plusieurs tailles et tons.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/andromeda/components/Spinner.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/Spinner.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/utils.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/utils.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/demos/spinner.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/demos/spinner.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/tokens.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/tokens.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Indicateur de chargement",
+        "description": "Des indicateurs de chargement en plusieurs tailles et tons.",
+        "category": "composants",
+        "source": "andromeda",
+        "family": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AI Canvas"
+      }
+    },
+    {
+      "name": "andromeda-stat-tile",
+      "type": "registry:ui",
+      "title": "Tuile de mesure",
+      "description": "Une tuile de mesure avec code, valeur qui compte, unité et variation.",
+      "dependencies": [
+        "class-variance-authority",
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/andromeda/components/Card.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/Card.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/CornerMarkers.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/CornerMarkers.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/StatTile.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/StatTile.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/motion.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/utils.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/utils.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/demos/stat-tile.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/demos/stat-tile.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/tokens.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/tokens.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Tuile de mesure",
+        "description": "Une tuile de mesure avec code, valeur qui compte, unité et variation.",
+        "category": "composants",
+        "source": "andromeda",
+        "family": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AI Canvas",
+        "review": [
+          "glass"
+        ]
+      }
+    },
+    {
+      "name": "andromeda-table",
+      "type": "registry:ui",
+      "title": "Tableau de console",
+      "description": "Un tableau dense à chasse fixe avec en-têtes et lignes de statut.",
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/andromeda/components/Table.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/Table.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/responsive.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/responsive.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/utils.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/utils.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/demos/table.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/demos/table.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/tokens.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/tokens.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Tableau de console",
+        "description": "Un tableau dense à chasse fixe avec en-têtes et lignes de statut.",
+        "category": "composants",
+        "source": "andromeda",
+        "family": "donnees",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AI Canvas",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "andromeda-tag",
+      "type": "registry:ui",
+      "title": "Étiquette",
+      "description": "Des étiquettes en plusieurs tons, avec point de statut ou fermeture.",
+      "dependencies": [
+        "class-variance-authority",
+        "clsx",
+        "lucide-react",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/andromeda/components/Tag.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/Tag.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/utils.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/utils.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/demos/tag.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/demos/tag.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/tokens.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/tokens.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Étiquette",
+        "description": "Des étiquettes en plusieurs tons, avec point de statut ou fermeture.",
+        "category": "composants",
+        "source": "andromeda",
+        "family": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AI Canvas"
+      }
+    },
+    {
+      "name": "andromeda-textarea",
+      "type": "registry:ui",
+      "title": "Zone de texte",
+      "description": "Une zone de texte au trait fin avec compteur de caractères.",
+      "dependencies": [
+        "class-variance-authority",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/andromeda/components/Textarea.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/Textarea.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/utils.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/utils.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/demos/textarea.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/demos/textarea.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/tokens.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/tokens.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Zone de texte",
+        "description": "Une zone de texte au trait fin avec compteur de caractères.",
+        "category": "composants",
+        "source": "andromeda",
+        "family": "saisie",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AI Canvas",
+        "review": [
+          "glow"
+        ]
+      }
+    },
+    {
+      "name": "andromeda-toggle",
+      "type": "registry:ui",
+      "title": "Interrupteur",
+      "description": "Un interrupteur carré au trait fin avec libellé.",
+      "dependencies": [
+        "class-variance-authority",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/andromeda/components/Toggle.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/Toggle.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/responsive.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/responsive.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/utils.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/utils.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/demos/toggle.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/demos/toggle.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/tokens.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/tokens.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Interrupteur",
+        "description": "Un interrupteur carré au trait fin avec libellé.",
+        "category": "composants",
+        "source": "andromeda",
+        "family": "saisie",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AI Canvas",
+        "review": [
+          "glow"
+        ]
+      }
+    },
+    {
+      "name": "andromeda-tooltip",
+      "type": "registry:ui",
+      "title": "Infobulle",
+      "description": "Des infobulles au trait fin dans les quatre directions.",
+      "dependencies": [
+        "class-variance-authority",
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/andromeda/components/IconButton.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/IconButton.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/Tooltip.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/Tooltip.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/motion.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/responsive.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/responsive.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/utils.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/utils.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/demos/tooltip.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/demos/tooltip.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/tokens.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/tokens.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Infobulle",
+        "description": "Des infobulles au trait fin dans les quatre directions.",
+        "category": "composants",
+        "source": "andromeda",
+        "family": "fenetres",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AI Canvas",
+        "review": [
+          "glow",
+          "glass"
+        ]
+      }
+    },
+    {
+      "name": "andromeda-trend-chart",
+      "type": "registry:ui",
+      "title": "Courbe de tendance",
+      "description": "Une courbe de tendance avec axe, grille et survol.",
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "recharts",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/andromeda/components/CornerMarkers.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/CornerMarkers.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/SegmentedControl.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/SegmentedControl.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/TrendChart.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/TrendChart.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/motion.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/responsive.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/responsive.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/theme.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/theme.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/utils.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/utils.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/demos/trend-chart.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/demos/trend-chart.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/tokens.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/tokens.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Courbe de tendance",
+        "description": "Une courbe de tendance avec axe, grille et survol.",
+        "category": "composants",
+        "source": "andromeda",
+        "family": "donnees",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AI Canvas",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "andromeda-user-card",
+      "type": "registry:ui",
+      "title": "Carte utilisateur avec menu",
+      "description": "Une carte d'utilisateur de barre latérale qui ouvre un menu vers le haut ou le bas.",
+      "dependencies": [
+        "class-variance-authority",
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/andromeda/components/Avatar.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/Avatar.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/UserCard.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/UserCard.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/UserMenu.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/UserMenu.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/responsive.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/responsive.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/utils.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/utils.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/demos/user-card.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/demos/user-card.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/tokens.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/tokens.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Carte utilisateur avec menu",
+        "description": "Une carte d'utilisateur de barre latérale qui ouvre un menu vers le haut ou le bas.",
+        "category": "composants",
+        "source": "andromeda",
+        "family": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AI Canvas"
+      }
+    },
+    {
+      "name": "andromeda-user-menu",
+      "type": "registry:ui",
+      "title": "Menu utilisateur",
+      "description": "Un avatar qui ouvre un menu de compte, vers le haut ou vers le bas.",
+      "dependencies": [
+        "class-variance-authority",
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/andromeda/components/Avatar.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/Avatar.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/UserMenu.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/UserMenu.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/responsive.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/responsive.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/utils.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/utils.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/demos/user-menu.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/demos/user-menu.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/tokens.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/tokens.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Menu utilisateur",
+        "description": "Un avatar qui ouvre un menu de compte, vers le haut ou vers le bas.",
+        "category": "composants",
+        "source": "andromeda",
+        "family": "navigation",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AI Canvas"
+      }
+    },
+    {
+      "name": "andromeda-metric-chart",
+      "type": "registry:ui",
+      "title": "Graphique de mesure",
+      "description": "Un graphique en aire avec valeur, variation et période.",
+      "dependencies": [
+        "class-variance-authority",
+        "clsx",
+        "motion",
+        "recharts",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/andromeda/components/Badge.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/Badge.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/CornerMarkers.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/CornerMarkers.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/MetricChart.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/MetricChart.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/motion.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/theme.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/theme.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/utils.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/utils.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/demos/metric-chart.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/demos/metric-chart.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/tokens.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/tokens.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Graphique de mesure",
+        "description": "Un graphique en aire avec valeur, variation et période.",
+        "category": "composants",
+        "source": "andromeda",
+        "family": "donnees",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AI Canvas",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "andromeda-gauge",
+      "type": "registry:ui",
+      "title": "Jauge circulaire",
+      "description": "Une jauge en arc avec valeur centrale et seuils d'attention et de panne.",
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/andromeda/components/Gauge.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/Gauge.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/motion.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/utils.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/utils.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/demos/gauge.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/demos/gauge.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/tokens.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/tokens.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Jauge circulaire",
+        "description": "Une jauge en arc avec valeur centrale et seuils d'attention et de panne.",
+        "category": "composants",
+        "source": "andromeda",
+        "family": "donnees",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AI Canvas"
+      }
+    },
+    {
+      "name": "andromeda-waveform",
+      "type": "registry:ui",
+      "title": "Forme d'onde",
+      "description": "Une forme d'onde audio animée en barres.",
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/andromeda/components/Waveform.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/Waveform.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/motion.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/utils.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/utils.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/demos/waveform.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/demos/waveform.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/tokens.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/tokens.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Forme d'onde",
+        "description": "Une forme d'onde audio animée en barres.",
+        "category": "composants",
+        "source": "andromeda",
+        "family": "medias",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AI Canvas"
+      }
+    },
+    {
+      "name": "andromeda-media-card",
+      "type": "registry:ui",
+      "title": "Carte média",
+      "description": "Une carte de média avec visuel, titre, durée et lecture.",
+      "dependencies": [
+        "class-variance-authority",
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/andromeda/components/Card.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/Card.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/CornerMarkers.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/CornerMarkers.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/IconButton.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/IconButton.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/MediaCard.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/MediaCard.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/Tag.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/Tag.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/motion.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/responsive.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/responsive.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/utils.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/utils.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/demos/media-card.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/demos/media-card.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/tokens.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/tokens.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Carte média",
+        "description": "Une carte de média avec visuel, titre, durée et lecture.",
+        "category": "composants",
+        "source": "andromeda",
+        "family": "medias",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AI Canvas",
+        "review": [
+          "glass",
+          "glow",
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "andromeda-data-table",
+      "type": "registry:ui",
+      "title": "Tableau de données",
+      "description": "Un tableau de données triable avec sélection de ligne et colonnes typées.",
+      "dependencies": [
+        "class-variance-authority",
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/andromeda/components/DataTable.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/DataTable.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/IconButton.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/IconButton.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/Tooltip.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/Tooltip.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/motion.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/responsive.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/responsive.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/utils.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/utils.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/demos/data-table.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/demos/data-table.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/tokens.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/tokens.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Tableau de données",
+        "description": "Un tableau de données triable avec sélection de ligne et colonnes typées.",
+        "category": "composants",
+        "source": "andromeda",
+        "family": "donnees",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AI Canvas",
+        "review": [
+          "gradient",
+          "glow",
+          "glass"
+        ]
+      }
+    },
+    {
+      "name": "andromeda-music-player",
+      "type": "registry:ui",
+      "title": "Lecteur audio de console",
+      "description": "Un lecteur audio complet : visuel, titre, progression et commandes.",
+      "dependencies": [
+        "class-variance-authority",
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/andromeda/components/CornerMarkers.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/CornerMarkers.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/IconButton.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/IconButton.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/MusicPlayer.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/MusicPlayer.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/Slider.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/Slider.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/motion.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/responsive.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/responsive.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/utils.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/utils.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/demos/music-player.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/demos/music-player.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/tokens.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/tokens.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Lecteur audio de console",
+        "description": "Un lecteur audio complet : visuel, titre, progression et commandes.",
+        "category": "composants",
+        "source": "andromeda",
+        "family": "medias",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AI Canvas",
+        "review": [
+          "glow",
+          "glass",
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "andromeda-mission-control",
+      "type": "registry:block",
+      "title": "Modèle : centre de contrôle de mission",
+      "description": "Un tableau de bord de contrôle de mission : télémétrie, état des systèmes, véhicules, prochaine destination et journal des communications.",
+      "dependencies": [
+        "@radix-ui/react-slot",
+        "class-variance-authority",
+        "clsx",
+        "lucide-react",
+        "motion",
+        "recharts",
+        "tailwind-merge",
+        "three"
+      ],
+      "devDependencies": [
+        "@types/three"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/andromeda/AndromedaIcon.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/AndromedaIcon.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/Avatar.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/Avatar.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/Badge.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/Badge.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/Button.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/Button.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/Card.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/Card.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/CornerMarkers.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/CornerMarkers.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/Drawer.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/Drawer.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/IconButton.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/IconButton.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/NavItem.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/NavItem.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/Planet.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/Planet.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/ProgressBar.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/ProgressBar.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/RadarChart.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/RadarChart.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/StatTile.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/StatTile.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/UserCard.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/UserCard.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/UserMenu.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/UserMenu.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/motion.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/responsive.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/responsive.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/theme.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/theme.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/utils.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/utils.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/examples/_shared/TemplateMobileChrome.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/examples/_shared/TemplateMobileChrome.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/examples/mission-control/CommsLog.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/examples/mission-control/CommsLog.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/examples/mission-control/Header.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/examples/mission-control/Header.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/examples/mission-control/NextDestination.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/examples/mission-control/NextDestination.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/examples/mission-control/Sidebar.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/examples/mission-control/Sidebar.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/examples/mission-control/SystemStatus.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/examples/mission-control/SystemStatus.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/examples/mission-control/TelemetryRow.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/examples/mission-control/TelemetryRow.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/examples/mission-control/VehiclesTable.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/examples/mission-control/VehiclesTable.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/examples/mission-control/data.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/examples/mission-control/data.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/examples/mission-control/index.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/examples/mission-control/index.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/examples/mission-control/sections/OverviewSection.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/examples/mission-control/sections/OverviewSection.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/tokens.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/tokens.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Modèle : centre de contrôle de mission",
+        "description": "Un tableau de bord de contrôle de mission : télémétrie, état des systèmes, véhicules, prochaine destination et journal des communications.",
+        "category": "composants",
+        "source": "andromeda",
+        "family": "modeles",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AI Canvas",
+        "review": [
+          "glow",
+          "glass",
+          "gradient",
+          "canvas colours"
+        ]
+      }
+    },
+    {
+      "name": "andromeda-resource-planning",
+      "type": "registry:block",
+      "title": "Modèle : planification des ressources",
+      "description": "Un écran de planification : capacité des équipes, graphique d'affectation, demandes en attente et tableau des demandes.",
+      "dependencies": [
+        "@radix-ui/react-slot",
+        "class-variance-authority",
+        "clsx",
+        "lucide-react",
+        "motion",
+        "recharts",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/andromeda/AndromedaIcon.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/AndromedaIcon.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/Avatar.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/Avatar.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/Button.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/Button.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/Checkbox.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/Checkbox.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/CornerMarkers.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/CornerMarkers.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/DateRangePicker.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/DateRangePicker.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/Drawer.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/Drawer.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/IconButton.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/IconButton.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/NavItem.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/NavItem.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/PanelHeader.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/PanelHeader.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/PanelMenu.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/PanelMenu.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/SegmentedControl.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/SegmentedControl.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/Toggle.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/Toggle.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/TrendChart.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/TrendChart.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/UserCard.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/UserCard.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/UserMenu.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/UserMenu.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/motion.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/responsive.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/responsive.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/theme.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/theme.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/utils.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/utils.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/examples/_shared/TemplateMobileChrome.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/examples/_shared/TemplateMobileChrome.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/examples/resource-planning/AllocationChart.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/examples/resource-planning/AllocationChart.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/examples/resource-planning/CapacityPanel.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/examples/resource-planning/CapacityPanel.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/examples/resource-planning/RequestsPanel.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/examples/resource-planning/RequestsPanel.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/examples/resource-planning/RequestsTable.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/examples/resource-planning/RequestsTable.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/examples/resource-planning/data.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/examples/resource-planning/data.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/examples/resource-planning/index.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/examples/resource-planning/index.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/tokens.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/tokens.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Modèle : planification des ressources",
+        "description": "Un écran de planification : capacité des équipes, graphique d'affectation, demandes en attente et tableau des demandes.",
+        "category": "composants",
+        "source": "andromeda",
+        "family": "modeles",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AI Canvas",
+        "review": [
+          "glow",
+          "glass",
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "andromeda-service-order",
+      "type": "registry:block",
+      "title": "Modèle : bon d'intervention",
+      "description": "Un écran de bon d'intervention client : métadonnées du contrat, articles et suivi des délais de service.",
+      "dependencies": [
+        "@radix-ui/react-slot",
+        "class-variance-authority",
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/andromeda/AndromedaIcon.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/AndromedaIcon.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/Avatar.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/Avatar.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/Badge.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/Badge.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/Button.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/Button.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/Card.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/Card.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/Checkbox.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/Checkbox.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/CornerMarkers.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/CornerMarkers.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/Drawer.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/Drawer.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/HeatGrid.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/HeatGrid.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/IconButton.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/IconButton.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/NavItem.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/NavItem.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/PanelMenu.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/PanelMenu.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/ProgressBar.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/ProgressBar.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/Tag.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/Tag.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/Tooltip.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/Tooltip.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/UserCard.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/UserCard.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/UserMenu.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/UserMenu.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/motion.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/responsive.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/responsive.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/utils.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/utils.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/examples/_shared/TemplateMobileChrome.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/examples/_shared/TemplateMobileChrome.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/examples/service-order/ItemsPanel.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/examples/service-order/ItemsPanel.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/examples/service-order/OrderMetadataPanel.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/examples/service-order/OrderMetadataPanel.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/examples/service-order/SlaPanel.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/examples/service-order/SlaPanel.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/examples/service-order/data.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/examples/service-order/data.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/examples/service-order/index.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/examples/service-order/index.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/tokens.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/tokens.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Modèle : bon d'intervention",
+        "description": "Un écran de bon d'intervention client : métadonnées du contrat, articles et suivi des délais de service.",
+        "category": "composants",
+        "source": "andromeda",
+        "family": "modeles",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AI Canvas",
+        "review": [
+          "glow",
+          "glass",
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "andromeda-signal-room",
+      "type": "registry:block",
+      "title": "Modèle : salle de diffusion",
+      "description": "Un écran de diffusion audio : émission en cours, niveaux, transport, mixes et transmissions récentes.",
+      "dependencies": [
+        "@radix-ui/react-slot",
+        "class-variance-authority",
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/andromeda/AndromedaIcon.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/AndromedaIcon.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/Avatar.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/Avatar.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/Badge.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/Badge.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/Button.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/Button.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/Card.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/Card.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/CornerMarkers.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/CornerMarkers.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/DataTable.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/DataTable.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/Drawer.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/Drawer.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/IconButton.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/IconButton.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/MediaCard.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/MediaCard.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/MusicPlayer.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/MusicPlayer.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/NavItem.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/NavItem.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/PanelHeader.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/PanelHeader.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/ProgressBar.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/ProgressBar.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/SearchField.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/SearchField.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/Slider.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/Slider.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/StatTile.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/StatTile.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/Tag.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/Tag.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/Tooltip.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/Tooltip.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/UserCard.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/UserCard.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/UserMenu.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/UserMenu.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/Waveform.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/components/Waveform.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/motion.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/responsive.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/responsive.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/components/lib/utils.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/components/lib/utils.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/examples/_shared/TemplateMobileChrome.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/examples/_shared/TemplateMobileChrome.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/examples/signal-room/Header.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/examples/signal-room/Header.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/examples/signal-room/LevelsPanel.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/examples/signal-room/LevelsPanel.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/examples/signal-room/MixesRow.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/examples/signal-room/MixesRow.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/examples/signal-room/NowTransmitting.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/examples/signal-room/NowTransmitting.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/examples/signal-room/RecentTransmissions.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/examples/signal-room/RecentTransmissions.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/examples/signal-room/Sidebar.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/examples/signal-room/Sidebar.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/examples/signal-room/TransmitStats.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/examples/signal-room/TransmitStats.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/examples/signal-room/Transport.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/examples/signal-room/Transport.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/examples/signal-room/data.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/examples/signal-room/data.ts"
+        },
+        {
+          "path": "registry/dahomey/andromeda/examples/signal-room/index.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/andromeda/examples/signal-room/index.tsx"
+        },
+        {
+          "path": "registry/dahomey/andromeda/tokens.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/andromeda/tokens.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Modèle : salle de diffusion",
+        "description": "Un écran de diffusion audio : émission en cours, niveaux, transport, mixes et transmissions récentes.",
+        "category": "composants",
+        "source": "andromeda",
+        "family": "modeles",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AI Canvas",
+        "review": [
+          "glow",
+          "glass",
+          "gradient"
+        ]
+      }
+    }
+  ]
+}

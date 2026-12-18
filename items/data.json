@@ -1,0 +1,759 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dahomey",
+  "homepage": "https://design.dahomey.dev",
+  "items": [
+    {
+      "name": "data-table",
+      "type": "registry:ui",
+      "title": "Data table",
+      "description": "Dense, keyboard-first data grid: multi-column sort with blanks last, columns to hide, resize and reorder (drag or menu), sticky header and first column, 10,000 rows virtualised with TanStack Virtual, row selection with a floating bulk-action bar, inline cell editing (text, number, choice), pagination or infinite scroll, skeleton loading and empty states. ARIA grid with arrow, H J K L, Page, Home/End navigation.",
+      "dependencies": [
+        "@base-ui/react",
+        "@tanstack/react-table@^8.21.3",
+        "@tanstack/react-virtual",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/checkbox.json",
+        "https://design.dahomey.dev/r/skeleton.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/data/data-table.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/data/data-table.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/data/table-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/data/table-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/data/filters.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/data/filters.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/data/data-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/data/data-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/data/hotkeys.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/data/hotkeys.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Data table",
+        "description": "Dense, keyboard-first data grid: multi-column sort with blanks last, columns to hide, resize and reorder (drag or menu), sticky header and first column, 10,000 rows virtualised with TanStack Virtual, row selection with a floating bulk-action bar, inline cell editing (text, number, choice), pagination or infinite scroll, skeleton loading and empty states. ARIA grid with arrow, H J K L, Page, Home/End navigation.",
+        "category": "donnees",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "table",
+          "data table",
+          "grid",
+          "datagrid",
+          "sort",
+          "virtual",
+          "tanstack",
+          "selection",
+          "bulk actions",
+          "inline edit",
+          "pagination",
+          "infinite scroll",
+          "crm",
+          "keyboard"
+        ]
+      }
+    },
+    {
+      "name": "view-switcher",
+      "type": "registry:ui",
+      "title": "View switcher",
+      "description": "Table, board, list: views of one collection as Base UI tabs with a sliding thumb, a count per view, 1–9 hotkeys and the view's actions on the same row.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/data/view-switcher.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/data/view-switcher.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/data/hotkeys.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/data/hotkeys.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "View switcher",
+        "description": "Table, board, list: views of one collection as Base UI tabs with a sliding thumb, a count per view, 1–9 hotkeys and the view's actions on the same row.",
+        "category": "donnees",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "tabs",
+          "views",
+          "segmented",
+          "kanban",
+          "board",
+          "list",
+          "table"
+        ]
+      }
+    },
+    {
+      "name": "property-list",
+      "type": "registry:ui",
+      "title": "Property list",
+      "description": "Properties of one record, label left and value right, aligned by one CSS variable; an absent value says what is missing; values edit in place (Enter saves, Escape cancels).",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/data/property-list.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/data/property-list.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Property list",
+        "description": "Properties of one record, label left and value right, aligned by one CSS variable; an absent value says what is missing; values edit in place (Enter saves, Escape cancels).",
+        "category": "donnees",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "properties",
+          "record",
+          "details",
+          "definition list",
+          "inline edit",
+          "crm"
+        ]
+      }
+    },
+    {
+      "name": "record-tabs",
+      "type": "registry:ui",
+      "title": "Record tabs",
+      "description": "A record's surfaces as links with a one-pixel rule and a theme-coloured underline that slides to the current tab; counts, router link render prop, horizontal scroll on narrow screens.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/data/record-tabs.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/data/record-tabs.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Record tabs",
+        "description": "A record's surfaces as links with a one-pixel rule and a theme-coloured underline that slides to the current tab; counts, router link render prop, horizontal scroll on narrow screens.",
+        "category": "donnees",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "tabs",
+          "links",
+          "record",
+          "navigation",
+          "underline"
+        ]
+      }
+    },
+    {
+      "name": "filter-bar",
+      "type": "registry:ui",
+      "title": "Filter bar",
+      "description": "Linear-style filter chips: F opens a two-step cmdk picker (field, then value; typing a value finds it across choice fields), each chip changes operator or value or is removed. Operators per field type; accent-insensitive matching; pure applyFilters model shared with the filter builder.",
+      "dependencies": [
+        "@base-ui/react",
+        "cmdk"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/data/filter-bar.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/data/filter-bar.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/data/filters.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/data/filters.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/data/data-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/data/data-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/data/hotkeys.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/data/hotkeys.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Filter bar",
+        "description": "Linear-style filter chips: F opens a two-step cmdk picker (field, then value; typing a value finds it across choice fields), each chip changes operator or value or is removed. Operators per field type; accent-insensitive matching; pure applyFilters model shared with the filter builder.",
+        "category": "donnees",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "filter",
+          "filters",
+          "chips",
+          "linear",
+          "cmdk",
+          "search",
+          "query"
+        ]
+      }
+    },
+    {
+      "name": "filter-builder",
+      "type": "registry:ui",
+      "title": "Filter builder",
+      "description": "Field / operator / value conditions joined by AND or OR, with sub-groups, read as a sentence (Where … and … or …). Operators follow the field type (text, number, date, choice, multi, checkbox); incomplete conditions never blank the result.",
+      "dependencies": [
+        "@base-ui/react",
+        "cmdk"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/data/filter-builder.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/data/filter-builder.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/data/filter-bar.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/data/filter-bar.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/data/filters.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/data/filters.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/data/data-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/data/data-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/data/hotkeys.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/data/hotkeys.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Filter builder",
+        "description": "Field / operator / value conditions joined by AND or OR, with sub-groups, read as a sentence (Where … and … or …). Operators follow the field type (text, number, date, choice, multi, checkbox); incomplete conditions never blank the result.",
+        "category": "donnees",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "filter",
+          "query builder",
+          "and",
+          "or",
+          "groups",
+          "conditions",
+          "notion",
+          "attio"
+        ]
+      }
+    },
+    {
+      "name": "csv-import",
+      "type": "registry:ui",
+      "title": "CSV import",
+      "description": "Four-step CSV import: drop or browse a file (delimiter detected, quotes and line breaks handled), map its columns to your fields with name and alias proposals, review every row with its errors by spreadsheet line, then import with real progress.",
+      "dependencies": [
+        "@base-ui/react",
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/data/csv-import.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/data/csv-import.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/data/csv.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/data/csv.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/data/data-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/data/data-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/data/hotkeys.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/data/hotkeys.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "CSV import",
+        "description": "Four-step CSV import: drop or browse a file (delimiter detected, quotes and line breaks handled), map its columns to your fields with name and alias proposals, review every row with its errors by spreadsheet line, then import with real progress.",
+        "category": "donnees",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "csv",
+          "import",
+          "upload",
+          "dropzone",
+          "column mapping",
+          "validation",
+          "spreadsheet"
+        ]
+      }
+    },
+    {
+      "name": "command-palette",
+      "type": "registry:ui",
+      "title": "Command palette",
+      "description": "⌘K command palette on cmdk: groups, recent commands, shortcuts shown and bound (sequences such as g c), nested pages with back, pages computed from the query for record search, scoped to an element if needed.",
+      "dependencies": [
+        "@base-ui/react",
+        "cmdk"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/data/command-palette.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/data/command-palette.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/data/data-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/data/data-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/data/hotkeys.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/data/hotkeys.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Command palette",
+        "description": "⌘K command palette on cmdk: groups, recent commands, shortcuts shown and bound (sequences such as g c), nested pages with back, pages computed from the query for record search, scoped to an element if needed.",
+        "category": "donnees",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "command palette",
+          "cmdk",
+          "command k",
+          "search",
+          "shortcuts",
+          "launcher",
+          "spotlight"
+        ]
+      }
+    },
+    {
+      "name": "kbd-shortcuts",
+      "type": "registry:ui",
+      "title": "Keyboard shortcuts sheet",
+      "description": "Help sheet listing every shortcut of an app, grouped and searchable, written the platform's way (⌘ on Mac, Ctrl elsewhere); « ? » opens it. Side sheet on wide screens, bottom sheet on phones.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/data/kbd-shortcuts.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/data/kbd-shortcuts.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/data/filters.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/data/filters.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/data/data-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/data/data-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/data/hotkeys.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/data/hotkeys.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Keyboard shortcuts sheet",
+        "description": "Help sheet listing every shortcut of an app, grouped and searchable, written the platform's way (⌘ on Mac, Ctrl elsewhere); « ? » opens it. Side sheet on wide screens, bottom sheet on phones.",
+        "category": "donnees",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "shortcuts",
+          "keyboard",
+          "help",
+          "cheatsheet",
+          "hotkeys",
+          "kbd"
+        ]
+      }
+    },
+    {
+      "name": "autocomplete",
+      "type": "registry:ui",
+      "title": "Autocomplete",
+      "description": "Text field that proposes values as you type, grouped, with the match highlighted; static items filtered accent-insensitively or loaded on demand with debounce and stale answers dropped. Built on Base UI Autocomplete.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/data/autocomplete.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/data/autocomplete.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/data/filters.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/data/filters.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/data/data-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/data/data-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/data/hotkeys.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/data/hotkeys.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Autocomplete",
+        "description": "Text field that proposes values as you type, grouped, with the match highlighted; static items filtered accent-insensitively or loaded on demand with debounce and stale answers dropped. Built on Base UI Autocomplete.",
+        "category": "donnees",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "autocomplete",
+          "typeahead",
+          "combobox",
+          "search",
+          "suggest"
+        ]
+      }
+    },
+    {
+      "name": "token-input",
+      "type": "registry:ui",
+      "title": "Token input",
+      "description": "Field that turns typing into tokens (e-mails, tags, people): comma, Enter or a pasted list; keyboard suggestions; invalid values stay, marked with their message; arrows and Backspace move between and remove tokens.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/data/token-input.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/data/token-input.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/data/filters.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/data/filters.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/data/data-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/data/data-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/data/hotkeys.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/data/hotkeys.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Token input",
+        "description": "Field that turns typing into tokens (e-mails, tags, people): comma, Enter or a pasted list; keyboard suggestions; invalid values stay, marked with their message; arrows and Backspace move between and remove tokens.",
+        "category": "donnees",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "tokens",
+          "tags",
+          "chips",
+          "emails",
+          "multi input",
+          "recipients"
+        ]
+      }
+    }
+  ]
+}

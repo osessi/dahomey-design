@@ -1,0 +1,622 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dahomey",
+  "homepage": "https://design.dahomey.dev",
+  "items": [
+    {
+      "name": "ai-composer",
+      "type": "registry:ui",
+      "title": "AI composer",
+      "description": "The message box of an assistant: a text area that grows with the words, files attached by the clip, a drop or a paste (image previews, size limits), dictation with a live microphone waveform, a slash-command menu (arrows, Enter or Tab, Esc; the picked command waits as a chip), a model menu, Send that becomes Stop while an answer is written (Esc, Cmd+.) and a silver edge while busy.",
+      "dependencies": [
+        "motion",
+        "@base-ui/react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/ai/ai-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ai/ai-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/ai/ai-icons.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ai/ai-icons.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/ai/ai-hooks.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ai/ai-hooks.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/ai/audio.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ai/audio.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/ai/waveform.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ai/waveform.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/ai/voice-input.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ai/voice-input.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/ai/ai-composer.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ai/ai-composer.tsx"
+        },
+        {
+          "path": "registry/dahomey/lib/silver.css",
+          "type": "registry:lib"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "AI composer",
+        "description": "The message box of an assistant: a text area that grows with the words, files attached by the clip, a drop or a paste (image previews, size limits), dictation with a live microphone waveform, a slash-command menu (arrows, Enter or Tab, Esc; the picked command waits as a chip), a model menu, Send that becomes Stop while an answer is written (Esc, Cmd+.) and a silver edge while busy.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "ai",
+          "composer",
+          "chat",
+          "prompt",
+          "slash",
+          "attachments",
+          "voice",
+          "model"
+        ]
+      }
+    },
+    {
+      "name": "voice-input",
+      "type": "registry:ui",
+      "title": "Voice input",
+      "description": "Press or hold to talk: the microphone level drawn live from a Web Audio analyser, the time against the limit, cancel and stop, then your transcriber. MediaRecorder for the audio, every track and context released on stop, cancel and unmount; honest failures (refused, no device, too short); state changes announced once.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/ai/ai-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ai/ai-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/ai/ai-icons.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ai/ai-icons.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/ai/audio.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ai/audio.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/ai/waveform.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ai/waveform.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/ai/voice-input.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ai/voice-input.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Voice input",
+        "description": "Press or hold to talk: the microphone level drawn live from a Web Audio analyser, the time against the limit, cancel and stop, then your transcriber. MediaRecorder for the audio, every track and context released on stop, cancel and unmount; honest failures (refused, no device, too short); state changes announced once.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "voice",
+          "microphone",
+          "dictation",
+          "speech",
+          "waveform",
+          "web audio"
+        ]
+      }
+    },
+    {
+      "name": "audio-recorder",
+      "type": "registry:ui",
+      "title": "Audio recorder",
+      "description": "A voice memo recorder with no dependency: Web Audio capture, live levels, pause and resume, a mono 16-bit WAV encoded in the browser, playback on its own waveform (click or arrows to seek), download and redo. Nothing leaves the page.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/ai/ai-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ai/ai-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/ai/ai-icons.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ai/ai-icons.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/ai/audio.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ai/audio.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/ai/wav-encoder.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ai/wav-encoder.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/ai/waveform.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ai/waveform.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/ai/audio-recorder.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ai/audio-recorder.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Audio recorder",
+        "description": "A voice memo recorder with no dependency: Web Audio capture, live levels, pause and resume, a mono 16-bit WAV encoded in the browser, playback on its own waveform (click or arrows to seek), download and redo. Nothing leaves the page.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "audio",
+          "recorder",
+          "wav",
+          "voice memo",
+          "waveform",
+          "web audio"
+        ]
+      }
+    },
+    {
+      "name": "chat-thread",
+      "type": "registry:ui",
+      "title": "Chat thread",
+      "description": "A conversation with an assistant: tinted bubbles for the person, open text for the answers (Markdown with highlighted code to copy, cited sources with preview cards), tool calls to open, the thinking indicator, words streamed as they arrive, feedback, copy and regenerate, times and day separators, follow-the-bottom scrolling with a way back, and the finished answer read once to screen readers.",
+      "dependencies": [
+        "motion",
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/streaming-text.json",
+        "https://design.dahomey.dev/r/thinking-indicator.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/ai/ai-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ai/ai-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/ai/ai-icons.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ai/ai-icons.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/ai/ai-hooks.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ai/ai-hooks.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/ai/markdown.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ai/markdown.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/ai/markdown-view.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ai/markdown-view.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/ai/chat-thread.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ai/chat-thread.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Chat thread",
+        "description": "A conversation with an assistant: tinted bubbles for the person, open text for the answers (Markdown with highlighted code to copy, cited sources with preview cards), tool calls to open, the thinking indicator, words streamed as they arrive, feedback, copy and regenerate, times and day separators, follow-the-bottom scrolling with a way back, and the finished answer read once to screen readers.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "chat",
+          "thread",
+          "messages",
+          "markdown",
+          "streaming",
+          "citations",
+          "tool calls",
+          "assistant"
+        ]
+      }
+    },
+    {
+      "name": "chat-inbox",
+      "type": "registry:ui",
+      "title": "Chat inbox",
+      "description": "A messaging app in three panes that follow their own width: conversations (search, filters, unread counts, arrows or J/K), the open thread, and its details as a column when wide or a panel over the thread otherwise; narrow, list and thread take turns with a way back.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/chat-thread.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/ai/ai-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ai/ai-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/ai/ai-icons.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ai/ai-icons.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/ai/ai-hooks.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ai/ai-hooks.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/ai/chat-inbox.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ai/chat-inbox.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Chat inbox",
+        "description": "A messaging app in three panes that follow their own width: conversations (search, filters, unread counts, arrows or J/K), the open thread, and its details as a column when wide or a panel over the thread otherwise; narrow, list and thread take turns with a way back.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "inbox",
+          "messages",
+          "conversations",
+          "three panes",
+          "responsive",
+          "support"
+        ]
+      }
+    },
+    {
+      "name": "agent-card",
+      "type": "registry:ui",
+      "title": "Agent card",
+      "description": "An AI agent presented: its living 3D face (a Dahomey bot or Ifa's orb) in a tinted well that wakes when you come near, name, role and availability, skills, model and languages, Discuss and Call actions, and the Active rosette when chosen.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/bot-3d.json",
+        "https://design.dahomey.dev/r/orb.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/ai/ai-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ai/ai-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/ai/ai-icons.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ai/ai-icons.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/ai/agent-avatar.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ai/agent-avatar.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/ai/agent-card.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ai/agent-card.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Agent card",
+        "description": "An AI agent presented: its living 3D face (a Dahomey bot or Ifa's orb) in a tinted well that wakes when you come near, name, role and availability, skills, model and languages, Discuss and Call actions, and the Active rosette when chosen.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "agent",
+          "ai",
+          "card",
+          "bot",
+          "3d",
+          "avatar"
+        ]
+      }
+    },
+    {
+      "name": "agent-picker",
+      "type": "registry:ui",
+      "title": "Agent picker",
+      "description": "Choose who answers: a trigger with the agent's live face, a popover with a search, agents listed with their availability (arrows, Enter), and the highlighted one presented bigger on the side with its skills.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/bot-3d.json",
+        "https://design.dahomey.dev/r/orb.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/ai/ai-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ai/ai-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/ai/ai-icons.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ai/ai-icons.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/ai/agent-avatar.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ai/agent-avatar.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/ai/agent-picker.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ai/agent-picker.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Agent picker",
+        "description": "Choose who answers: a trigger with the agent's live face, a popover with a search, agents listed with their availability (arrows, Enter), and the highlighted one presented bigger on the side with its skills.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "agent",
+          "picker",
+          "combobox",
+          "ai",
+          "bot",
+          "model"
+        ]
+      }
+    },
+    {
+      "name": "orb-voice",
+      "type": "registry:ui",
+      "title": "Orb voice",
+      "description": "Ifa's orb as a voice assistant's face: listening, its living contour follows the real microphone level; speaking, it follows the voice being played (an audio element, a stream, or the browser's own speech synthesis through useSpeech, pulsing on every word).",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/orb.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/ai/ai-hooks.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ai/ai-hooks.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/ai/audio.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ai/audio.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/ai/orb-voice.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ai/orb-voice.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Orb voice",
+        "description": "Ifa's orb as a voice assistant's face: listening, its living contour follows the real microphone level; speaking, it follows the voice being played (an audio element, a stream, or the browser's own speech synthesis through useSpeech, pulsing on every word).",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "orb",
+          "voice",
+          "assistant",
+          "tts",
+          "speech",
+          "microphone",
+          "ifa"
+        ]
+      }
+    }
+  ]
+}

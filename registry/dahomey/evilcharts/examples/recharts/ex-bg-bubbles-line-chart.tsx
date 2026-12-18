@@ -1,0 +1,64 @@
+"use client";
+
+/**
+ * ex-bg-bubbles-line-chart, from EvilCharts (https://evilcharts.com).
+ * Copyright (c) 2026 Gurbinder. MIT licence.
+ * Adapted for Dahomey Design: Dahomey tokens and paths. See THIRD_PARTY.md.
+ */
+
+import { EvilLineChart } from "../../charts/recharts-line-chart";
+import { ChartBackground } from "../../ui/recharts-background";
+import { type ChartConfig } from "../../ui/recharts-chart";
+
+const data = [
+  { month: "January", desktop: 342, mobile: 184 },
+  { month: "February", desktop: 876, mobile: 491 },
+  { month: "March", desktop: 512, mobile: 290 },
+  { month: "April", desktop: 629, mobile: 391 },
+  { month: "May", desktop: 458, mobile: 309 },
+  { month: "June", desktop: 781, mobile: 449 },
+  { month: "July", desktop: 394, mobile: 234 },
+  { month: "August", desktop: 925, mobile: 557 },
+  { month: "September", desktop: 647, mobile: 367 },
+  { month: "October", desktop: 532, mobile: 357 },
+  { month: "November", desktop: 803, mobile: 515 },
+  { month: "December", desktop: 271, mobile: 149 },
+];
+
+const chartConfig = {
+  desktop: {
+    label: "Desktop",
+    colors: {
+      light: ["var(--brand-3)"],
+      dark: ["var(--brand-3)"],
+    },
+  },
+  mobile: {
+    label: "Mobile",
+    colors: {
+      light: ["var(--brand-2)"],
+      dark: ["var(--brand-2)"],
+    },
+  },
+} satisfies ChartConfig;
+
+export function EvilExampleLineChart() {
+  return (
+    <EvilLineChart data={data} config={chartConfig} className="h-full w-full p-4">
+      <ChartBackground
+        variant="bubbles" // [!code highlight]
+      />
+      <EvilLineChart.XAxis dataKey="month" tickFormatter={(value) => value.substring(0, 3)} />
+      <EvilLineChart.Legend isClickable />
+      <EvilLineChart.Tooltip />
+      <EvilLineChart.Line dataKey="desktop" strokeVariant="solid" isClickable>
+        <EvilLineChart.Dot variant="border" />
+        <EvilLineChart.ActiveDot variant="colored-border" />
+      </EvilLineChart.Line>
+      <EvilLineChart.Line dataKey="mobile" strokeVariant="solid" isClickable>
+        <EvilLineChart.Dot variant="border" />
+        <EvilLineChart.ActiveDot variant="colored-border" />
+      </EvilLineChart.Line>
+    </EvilLineChart>
+  );
+}

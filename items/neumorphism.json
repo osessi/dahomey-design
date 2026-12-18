@@ -1,0 +1,4019 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dahomey",
+  "homepage": "https://design.dahomey.dev",
+  "items": [
+    {
+      "name": "neumorphism-utils",
+      "type": "registry:ui",
+      "title": "Class name utility",
+      "description": "A Tailwind-aware class name utility that resolves conflicting utilities.",
+      "dependencies": [
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/lib/utils.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/lib/utils.ts"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Class name utility",
+        "description": "A Tailwind-aware class name utility that resolves conflicting utilities.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-button",
+      "type": "registry:ui",
+      "title": "Bouton en relief doux",
+      "description": "Bouton qui sort de la surface par une ombre douce et s'enfonce au clic ; variantes et tailles.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/button.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neumorphism/button.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Bouton en relief doux",
+        "description": "Bouton qui sort de la surface par une ombre douce et s'enfonce au clic ; variantes et tailles.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "actions",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-card",
+      "type": "registry:ui",
+      "title": "Carte en relief, à plat ou creusée",
+      "description": "Surface composable : en relief, à plat ou creusée dans le fond.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/card.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neumorphism/card.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Carte en relief, à plat ou creusée",
+        "description": "Surface composable : en relief, à plat ou creusée dans le fond.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-input",
+      "type": "registry:ui",
+      "title": "Champ de texte creusé",
+      "description": "Champ de saisie creusé dans la surface, avec états de focus et d'erreur.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/input.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neumorphism/input.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Champ de texte creusé",
+        "description": "Champ de saisie creusé dans la surface, avec états de focus et d'erreur.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "formulaires",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-badge",
+      "type": "registry:ui",
+      "title": "Badge en relief doux",
+      "description": "Petite étiquette de statut posée sur la surface, en relief léger.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/badge.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neumorphism/badge.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Badge en relief doux",
+        "description": "Petite étiquette de statut posée sur la surface, en relief léger.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "actions",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-skeleton",
+      "type": "registry:ui",
+      "title": "Squelette de chargement creusé",
+      "description": "Blocs de remplacement légèrement creusés pendant le chargement.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/skeleton.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neumorphism/skeleton.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Squelette de chargement creusé",
+        "description": "Blocs de remplacement légèrement creusés pendant le chargement.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-tooltip",
+      "type": "registry:ui",
+      "title": "Infobulle",
+      "description": "Indication au survol, avec délai et fermeture par Échap.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/tooltip.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neumorphism/tooltip.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Infobulle",
+        "description": "Indication au survol, avec délai et fermeture par Échap.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "fenetres",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-accordion",
+      "type": "registry:ui",
+      "title": "Accordéon creusé",
+      "description": "Sections qui se déplient, la section ouverte creusée dans la surface.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/accordion.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neumorphism/accordion.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Accordéon creusé",
+        "description": "Sections qui se déplient, la section ouverte creusée dans la surface.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "navigation",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-alert",
+      "type": "registry:ui",
+      "title": "Message d'alerte",
+      "description": "Message en relief : information, succès ou erreur.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/alert.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neumorphism/alert.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Message d'alerte",
+        "description": "Message en relief : information, succès ou erreur.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-avatar",
+      "type": "registry:ui",
+      "title": "Avatar en relief",
+      "description": "Photo ou initiales avec pastille de statut et groupe d'avatars.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/avatar.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neumorphism/avatar.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Avatar en relief",
+        "description": "Photo ou initiales avec pastille de statut et groupe d'avatars.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-breadcrumb",
+      "type": "registry:ui",
+      "title": "Fil d'Ariane",
+      "description": "Le chemin de la page, qui passe à la ligne sans séparer un lien de son séparateur.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/breadcrumb.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neumorphism/breadcrumb.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Fil d'Ariane",
+        "description": "Le chemin de la page, qui passe à la ligne sans séparer un lien de son séparateur.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "navigation",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-checkbox",
+      "type": "registry:ui",
+      "title": "Case à cocher en relief doux",
+      "description": "Case qui s'enfonce une fois cochée, avec état intermédiaire.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/checkbox.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neumorphism/checkbox.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Case à cocher en relief doux",
+        "description": "Case qui s'enfonce une fois cochée, avec état intermédiaire.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "formulaires",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-dialog",
+      "type": "registry:ui",
+      "title": "Fenêtre modale en relief",
+      "description": "Panneau modal en relief doux, focus piégé et fermeture.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/dialog.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neumorphism/dialog.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Fenêtre modale en relief",
+        "description": "Panneau modal en relief doux, focus piégé et fermeture.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "fenetres",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-dropdown-menu",
+      "type": "registry:ui",
+      "title": "Menu déroulant",
+      "description": "Actions, cases, choix radio et sous-menus dans un panneau flottant.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/dropdown-menu.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neumorphism/dropdown-menu.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Menu déroulant",
+        "description": "Actions, cases, choix radio et sous-menus dans un panneau flottant.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "navigation",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-input-group",
+      "type": "registry:ui",
+      "title": "Groupe de saisie creusé",
+      "description": "Un seul champ creusé avec icônes, textes et actions en ligne.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/input-group.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neumorphism/input-group.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Groupe de saisie creusé",
+        "description": "Un seul champ creusé avec icônes, textes et actions en ligne.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "formulaires",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-label",
+      "type": "registry:ui",
+      "title": "Label",
+      "description": "An accessible form label with disabled-state styling.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/label.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neumorphism/label.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Label",
+        "description": "An accessible form label with disabled-state styling.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-pagination",
+      "type": "registry:ui",
+      "title": "Pagination en relief doux",
+      "description": "Pages précédente, suivante et numérotées, libellés réduits quand la place manque.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/pagination.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neumorphism/pagination.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Pagination en relief doux",
+        "description": "Pages précédente, suivante et numérotées, libellés réduits quand la place manque.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "navigation",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-progress",
+      "type": "registry:ui",
+      "title": "Barre de progression creusée",
+      "description": "Piste creusée remplie de la couleur du thème.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/progress.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neumorphism/progress.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Barre de progression creusée",
+        "description": "Piste creusée remplie de la couleur du thème.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-radio-group",
+      "type": "registry:ui",
+      "title": "Boutons radio en relief doux",
+      "description": "Un choix parmi plusieurs, pastilles creusées, en ligne ou en colonne.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/radio-group.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neumorphism/radio-group.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Boutons radio en relief doux",
+        "description": "Un choix parmi plusieurs, pastilles creusées, en ligne ou en colonne.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "formulaires",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-scroll-area",
+      "type": "registry:ui",
+      "title": "Scroll Area",
+      "description": "A compact scrollable surface with themed native scrollbars.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/scroll-area.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neumorphism/scroll-area.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Scroll Area",
+        "description": "A compact scrollable surface with themed native scrollbars.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-select",
+      "type": "registry:ui",
+      "title": "Liste déroulante creusée",
+      "description": "Choix d'une valeur dans un champ natif creusé.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/select.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neumorphism/select.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Liste déroulante creusée",
+        "description": "Choix d'une valeur dans un champ natif creusé.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "formulaires",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-separator",
+      "type": "registry:ui",
+      "title": "Separator",
+      "description": "A horizontal or vertical divider for grouping related content.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/separator.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neumorphism/separator.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Separator",
+        "description": "A horizontal or vertical divider for grouping related content.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-slider",
+      "type": "registry:ui",
+      "title": "Curseur à poignée en relief",
+      "description": "Choix d'une valeur sur une piste creusée, poignée qui sort de la surface.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/slider.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neumorphism/slider.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Curseur à poignée en relief",
+        "description": "Choix d'une valeur sur une piste creusée, poignée qui sort de la surface.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "formulaires",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-switch",
+      "type": "registry:ui",
+      "title": "Interrupteur à profondeur douce",
+      "description": "Réglage marche ou arrêt : le curseur en relief glisse dans une piste creusée.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/switch.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neumorphism/switch.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Interrupteur à profondeur douce",
+        "description": "Réglage marche ou arrêt : le curseur en relief glisse dans une piste creusée.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "formulaires",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-table",
+      "type": "registry:ui",
+      "title": "Tableau à défilement",
+      "description": "Tableau sémantique qui défile horizontalement avec repères de bord.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/table.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neumorphism/table.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Tableau à défilement",
+        "description": "Tableau sémantique qui défile horizontalement avec repères de bord.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "neumorphism-tabs",
+      "type": "registry:ui",
+      "title": "Onglets en relief doux",
+      "description": "Onglet actif en relief dans une liste creusée, navigation au clavier.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/tabs.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neumorphism/tabs.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Onglets en relief doux",
+        "description": "Onglet actif en relief dans une liste creusée, navigation au clavier.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "navigation",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-textarea",
+      "type": "registry:ui",
+      "title": "Zone de texte creusée",
+      "description": "Champ multiligne creusé, redimensionnable, avec validation.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/textarea.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neumorphism/textarea.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Zone de texte creusée",
+        "description": "Champ multiligne creusé, redimensionnable, avec validation.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "formulaires",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-alert-dialog",
+      "type": "registry:ui",
+      "title": "Fenêtre de confirmation",
+      "description": "Confirmation explicite avant une action irréversible.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-utils.json",
+        "https://design.dahomey.dev/r/neumorphism-button.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/alert-dialog.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neumorphism/alert-dialog.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Fenêtre de confirmation",
+        "description": "Confirmation explicite avant une action irréversible.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "fenetres",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-popover",
+      "type": "registry:ui",
+      "title": "Bulle de réglages",
+      "description": "Panneau ancré pour quelques réglages contextuels.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/popover.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neumorphism/popover.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Bulle de réglages",
+        "description": "Panneau ancré pour quelques réglages contextuels.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "fenetres",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-hover-card",
+      "type": "registry:ui",
+      "title": "Carte d'aperçu au survol",
+      "description": "Aperçu de la destination d'un lien au survol.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/hover-card.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neumorphism/hover-card.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Carte d'aperçu au survol",
+        "description": "Aperçu de la destination d'un lien au survol.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "fenetres",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-sheet",
+      "type": "registry:ui",
+      "title": "Panneau latéral",
+      "description": "Panneau de tâche qui défile, attaché à un bord de l'écran.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-utils.json",
+        "https://design.dahomey.dev/r/neumorphism-button.json",
+        "https://design.dahomey.dev/r/neumorphism-dialog.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/sheet.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neumorphism/sheet.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Panneau latéral",
+        "description": "Panneau de tâche qui défile, attaché à un bord de l'écran.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "fenetres",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-collapsible",
+      "type": "registry:ui",
+      "title": "Section repliable",
+      "description": "Montre ou cache un groupe de réglages facultatifs.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/collapsible.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neumorphism/collapsible.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Section repliable",
+        "description": "Montre ou cache un groupe de réglages facultatifs.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "navigation",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-toggle",
+      "type": "registry:ui",
+      "title": "Bouton bascule enfoncé",
+      "description": "Un bouton qui reste enfoncé dans la surface tant qu'il est actif.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/toggle.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neumorphism/toggle.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Bouton bascule enfoncé",
+        "description": "Un bouton qui reste enfoncé dans la surface tant qu'il est actif.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "actions",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-toggle-group",
+      "type": "registry:ui",
+      "title": "Groupe de bascules",
+      "description": "Choix unique ou multiple dans une rangée de boutons qui s'enfoncent.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-utils.json",
+        "https://design.dahomey.dev/r/neumorphism-toggle.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/toggle-group.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neumorphism/toggle-group.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Groupe de bascules",
+        "description": "Choix unique ou multiple dans une rangée de boutons qui s'enfoncent.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "actions",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-toolbar",
+      "type": "registry:ui",
+      "title": "Barre d'outils",
+      "description": "Actions d'un document dans une barre creusée, parcourue aux flèches du clavier.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/toolbar.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neumorphism/toolbar.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Barre d'outils",
+        "description": "Actions d'un document dans une barre creusée, parcourue aux flèches du clavier.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "actions",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-field",
+      "type": "registry:ui",
+      "title": "Champ avec libellé et erreur",
+      "description": "Relie un contrôle à son libellé, son aide et ses messages de validation.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/field.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neumorphism/field.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Champ avec libellé et erreur",
+        "description": "Relie un contrôle à son libellé, son aide et ses messages de validation.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "formulaires",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-fieldset",
+      "type": "registry:ui",
+      "title": "Groupe de champs",
+      "description": "Rassemble des contrôles liés sous une légende commune.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/fieldset.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neumorphism/fieldset.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Groupe de champs",
+        "description": "Rassemble des contrôles liés sous une légende commune.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "formulaires",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-form",
+      "type": "registry:ui",
+      "title": "Formulaire avec validation",
+      "description": "Formulaire natif qui coordonne la validation des champs et l'envoi.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/form.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neumorphism/form.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Formulaire avec validation",
+        "description": "Formulaire natif qui coordonne la validation des champs et l'envoi.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "formulaires",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-number-field",
+      "type": "registry:ui",
+      "title": "Champ numérique à boutons",
+      "description": "Saisie d'un nombre avec bornes, pas et boutons plus et moins.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/number-field.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neumorphism/number-field.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Champ numérique à boutons",
+        "description": "Saisie d'un nombre avec bornes, pas et boutons plus et moins.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "formulaires",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-meter",
+      "type": "registry:ui",
+      "title": "Jauge de mesure",
+      "description": "Une mesure dans un intervalle connu, piste creusée.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/meter.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neumorphism/meter.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Jauge de mesure",
+        "description": "Une mesure dans un intervalle connu, piste creusée.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-combobox",
+      "type": "registry:ui",
+      "title": "Liste à recherche",
+      "description": "Choix filtré au clavier dans une liste flottante, avec état vide.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/combobox.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neumorphism/combobox.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Liste à recherche",
+        "description": "Choix filtré au clavier dans une liste flottante, avec état vide.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "formulaires",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-toast",
+      "type": "registry:ui",
+      "title": "Notifications avec annulation",
+      "description": "Messages qui se ferment seuls ou à la main, avec une action d'annulation.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/toast.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neumorphism/toast.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Notifications avec annulation",
+        "description": "Messages qui se ferment seuls ou à la main, avec une action d'annulation.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "fenetres",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-navigation-menu",
+      "type": "registry:ui",
+      "title": "Menu de navigation de site",
+      "description": "Liens de premier niveau qui ouvrent des panneaux flottants.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/navigation-menu.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neumorphism/navigation-menu.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Menu de navigation de site",
+        "description": "Liens de premier niveau qui ouvrent des panneaux flottants.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "navigation",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-menubar",
+      "type": "registry:ui",
+      "title": "Barre de menus d'application",
+      "description": "Menus de commandes d'application, focus qui circule au clavier.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-utils.json",
+        "https://design.dahomey.dev/r/neumorphism-dropdown-menu.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/menubar.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neumorphism/menubar.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Barre de menus d'application",
+        "description": "Menus de commandes d'application, focus qui circule au clavier.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "navigation",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-template-settings",
+      "type": "registry:ui",
+      "title": "Page de réglages du profil",
+      "description": "Édition du profil, validation, enregistrement avec reprise et annulation.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-button.json",
+        "https://design.dahomey.dev/r/neumorphism-field.json",
+        "https://design.dahomey.dev/r/neumorphism-form.json",
+        "https://design.dahomey.dev/r/neumorphism-input.json",
+        "https://design.dahomey.dev/r/neumorphism-textarea.json",
+        "https://design.dahomey.dev/r/neumorphism-switch.json",
+        "https://design.dahomey.dev/r/neumorphism-alert.json",
+        "https://design.dahomey.dev/r/neumorphism-toast.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/blocks/settings-panel.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/neumorphism/blocks/settings-panel.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Page de réglages du profil",
+        "description": "Édition du profil, validation, enregistrement avec reprise et annulation.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "pages",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-chart",
+      "type": "registry:ui",
+      "title": "Chart",
+      "description": "Responsive chart surfaces with exact-data disclosure and styled tooltips. Compose Recharts directly.",
+      "dependencies": [
+        "recharts"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/chart.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neumorphism/chart.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Chart",
+        "description": "Responsive chart surfaces with exact-data disclosure and styled tooltips. Compose Recharts directly.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-analytics-model",
+      "type": "registry:ui",
+      "title": "Analytics model",
+      "description": "Validated date-only reporting, integer cents, weighted rates and exact-data export.",
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/lib/analytics-model.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/lib/analytics-model.ts"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/lib/analytics-copy.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/lib/analytics-copy.ts"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Analytics model",
+        "description": "Validated date-only reporting, integer cents, weighted rates and exact-data export.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-chart-revenue",
+      "type": "registry:ui",
+      "title": "Revenue against target",
+      "description": "Revenue against target with explicit scales, localized summaries and an exact data table.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-chart.json",
+        "https://design.dahomey.dev/r/neumorphism-analytics-model.json",
+        "https://design.dahomey.dev/r/neumorphism-checkbox.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/blocks/revenue-chart.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/neumorphism/blocks/revenue-chart.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Revenue against target",
+        "description": "Revenue against target with explicit scales, localized summaries and an exact data table.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-chart-channel",
+      "type": "registry:ui",
+      "title": "Acquisition mix",
+      "description": "Acquisition mix with explicit scales, localized summaries and an exact data table.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-chart.json",
+        "https://design.dahomey.dev/r/neumorphism-analytics-model.json",
+        "https://design.dahomey.dev/r/neumorphism-select.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/blocks/channel-chart.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/neumorphism/blocks/channel-chart.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Acquisition mix",
+        "description": "Acquisition mix with explicit scales, localized summaries and an exact data table.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-chart-conversion",
+      "type": "registry:ui",
+      "title": "Visit conversion",
+      "description": "Visit conversion with explicit scales, localized summaries and an exact data table.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-chart.json",
+        "https://design.dahomey.dev/r/neumorphism-analytics-model.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/blocks/conversion-chart.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/neumorphism/blocks/conversion-chart.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Visit conversion",
+        "description": "Visit conversion with explicit scales, localized summaries and an exact data table.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-template-analytics",
+      "type": "registry:ui",
+      "title": "Tableau de bord d'analyse",
+      "description": "Périodes, canaux, trois graphiques, indicateurs et export CSV.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-analytics-model.json",
+        "https://design.dahomey.dev/r/neumorphism-chart-revenue.json",
+        "https://design.dahomey.dev/r/neumorphism-chart-channel.json",
+        "https://design.dahomey.dev/r/neumorphism-chart-conversion.json",
+        "https://design.dahomey.dev/r/neumorphism-button.json",
+        "https://design.dahomey.dev/r/neumorphism-select.json",
+        "https://design.dahomey.dev/r/neumorphism-checkbox.json",
+        "https://design.dahomey.dev/r/neumorphism-alert.json",
+        "https://design.dahomey.dev/r/neumorphism-card.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/blocks/analytics-dashboard.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/neumorphism/blocks/analytics-dashboard.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/blocks/analytics-demo.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/neumorphism/blocks/analytics-demo.ts"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Tableau de bord d'analyse",
+        "description": "Périodes, canaux, trois graphiques, indicateurs et export CSV.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "pages",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-command",
+      "type": "registry:ui",
+      "title": "Palette de commandes",
+      "description": "Recherche d'actions au clavier, groupes et état vide.",
+      "dependencies": [
+        "cmdk"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-utils.json",
+        "https://design.dahomey.dev/r/neumorphism-dialog.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/command.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neumorphism/command.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Palette de commandes",
+        "description": "Recherche d'actions au clavier, groupes et état vide.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "navigation",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-context-menu",
+      "type": "registry:ui",
+      "title": "Menu contextuel",
+      "description": "Menu au clic droit avec cases, choix radio, sous-menus et action destructive.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/context-menu.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neumorphism/context-menu.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Menu contextuel",
+        "description": "Menu au clic droit avec cases, choix radio, sous-menus et action destructive.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "navigation",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-drawer",
+      "type": "registry:ui",
+      "title": "Tiroir glissant",
+      "description": "Panneau du bas ou du côté que l'on ferme d'un geste.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/drawer.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neumorphism/drawer.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Tiroir glissant",
+        "description": "Panneau du bas ou du côté que l'on ferme d'un geste.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "fenetres",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-input-otp",
+      "type": "registry:ui",
+      "title": "Code à usage unique en alvéoles",
+      "description": "Saisie d'un code de vérification, un chiffre par alvéole creusée, collage accepté.",
+      "dependencies": [
+        "input-otp"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/input-otp.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neumorphism/input-otp.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Code à usage unique en alvéoles",
+        "description": "Saisie d'un code de vérification, un chiffre par alvéole creusée, collage accepté.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "formulaires",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-carousel",
+      "type": "registry:ui",
+      "title": "Carrousel",
+      "description": "Diapositives parcourues au toucher, au clavier ou aux flèches.",
+      "dependencies": [
+        "embla-carousel-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-utils.json",
+        "https://design.dahomey.dev/r/neumorphism-button.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/carousel.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neumorphism/carousel.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Carrousel",
+        "description": "Diapositives parcourues au toucher, au clavier ou aux flèches.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-resizable",
+      "type": "registry:ui",
+      "title": "Panneaux redimensionnables",
+      "description": "Panneaux séparés par des poignées que l'on fait glisser.",
+      "dependencies": [
+        "react-resizable-panels"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/resizable.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neumorphism/resizable.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Panneaux redimensionnables",
+        "description": "Panneaux séparés par des poignées que l'on fait glisser.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-image-card",
+      "type": "registry:ui",
+      "title": "Carte image avec légende",
+      "description": "Une image et sa légende sur une surface en relief.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/image-card.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neumorphism/image-card.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Carte image avec légende",
+        "description": "Une image et sa légende sur une surface en relief.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-marquee",
+      "type": "registry:ui",
+      "title": "Bandeau défilant",
+      "description": "Contenu qui défile, avec un bouton pause ; tout s'affiche sous mouvement réduit.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/marquee.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neumorphism/marquee.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Bandeau défilant",
+        "description": "Contenu qui défile, avec un bouton pause ; tout s'affiche sous mouvement réduit.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-template-link-hub",
+      "type": "registry:ui",
+      "title": "Page de liens de profil",
+      "description": "Profil et destinations groupées, filtre et adresse à copier.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-button.json",
+        "https://design.dahomey.dev/r/neumorphism-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/blocks/link-hub.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/neumorphism/blocks/link-hub.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Page de liens de profil",
+        "description": "Profil et destinations groupées, filtre et adresse à copier.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "pages",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-template-portfolio",
+      "type": "registry:ui",
+      "title": "Page portfolio",
+      "description": "Études de cas de projets, résultats et liens de contact.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/blocks/portfolio.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/neumorphism/blocks/portfolio.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Page portfolio",
+        "description": "Études de cas de projets, résultats et liens de contact.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "pages",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-template-blog",
+      "type": "registry:ui",
+      "title": "Page de blog avec filtres",
+      "description": "Archive d'articles : recherche, thèmes, tri et état vide.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-button.json",
+        "https://design.dahomey.dev/r/neumorphism-input.json",
+        "https://design.dahomey.dev/r/neumorphism-select.json",
+        "https://design.dahomey.dev/r/neumorphism-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/blocks/blog.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/neumorphism/blocks/blog.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Page de blog avec filtres",
+        "description": "Archive d'articles : recherche, thèmes, tri et état vide.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "pages",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-template-cms",
+      "type": "registry:ui",
+      "title": "Espace d'édition de contenu",
+      "description": "Éditeur local : recherche, filtres, modifications non enregistrées, aperçu.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-alert.json",
+        "https://design.dahomey.dev/r/neumorphism-badge.json",
+        "https://design.dahomey.dev/r/neumorphism-button.json",
+        "https://design.dahomey.dev/r/neumorphism-input.json",
+        "https://design.dahomey.dev/r/neumorphism-switch.json",
+        "https://design.dahomey.dev/r/neumorphism-textarea.json",
+        "https://design.dahomey.dev/r/neumorphism-utils.json",
+        "https://design.dahomey.dev/r/neumorphism-card.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/blocks/cms.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/neumorphism/blocks/cms.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Espace d'édition de contenu",
+        "description": "Éditeur local : recherche, filtres, modifications non enregistrées, aperçu.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "pages",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-chart-build-duration",
+      "type": "registry:ui",
+      "title": "Durée des compilations",
+      "description": "Compilations à froid et en cache côte à côte, avec un budget de référence.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-chart.json",
+        "https://design.dahomey.dev/r/neumorphism-select.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/blocks/build-duration-chart.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/neumorphism/blocks/build-duration-chart.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Durée des compilations",
+        "description": "Compilations à froid et en cache côte à côte, avec un budget de référence.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "graphiques",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-chart-service-latency",
+      "type": "registry:ui",
+      "title": "Latence d'un service, p50 et p95",
+      "description": "Deux courbes de latence face à un budget p95 explicite.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-chart.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/blocks/service-latency-chart.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/neumorphism/blocks/service-latency-chart.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Latence d'un service, p50 et p95",
+        "description": "Deux courbes de latence face à un budget p95 explicite.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "graphiques",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-chart-release-activity",
+      "type": "registry:ui",
+      "title": "Installations et mises à jour",
+      "description": "Nouvelles installations et mises à jour par version, en nombre ou en part.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-chart.json",
+        "https://design.dahomey.dev/r/neumorphism-select.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/blocks/release-activity-chart.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/neumorphism/blocks/release-activity-chart.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Installations et mises à jour",
+        "description": "Nouvelles installations et mises à jour par version, en nombre ou en part.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "graphiques",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-chart-delivery-capacity",
+      "type": "registry:ui",
+      "title": "Capacité prévue et livrée",
+      "description": "Travail prévu et livré, avec l'écart signé.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-chart.json",
+        "https://design.dahomey.dev/r/neumorphism-select.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/blocks/delivery-capacity-chart.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/neumorphism/blocks/delivery-capacity-chart.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Capacité prévue et livrée",
+        "description": "Travail prévu et livré, avec l'écart signé.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "graphiques",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-chart-install-diagnostics",
+      "type": "registry:ui",
+      "title": "Étapes d'une installation",
+      "description": "Durée de chaque étape d'installation, unité au choix.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-chart.json",
+        "https://design.dahomey.dev/r/neumorphism-select.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/blocks/install-diagnostics-chart.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/neumorphism/blocks/install-diagnostics-chart.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Étapes d'une installation",
+        "description": "Durée de chaque étape d'installation, unité au choix.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "graphiques",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    },
+    {
+      "name": "neumorphism-template-blog-post",
+      "type": "registry:ui",
+      "title": "Page d'article",
+      "description": "Un article avec sections, métadonnées, listes et lien retour.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neumorphism-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neumorphism/blocks/blog-post.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/neumorphism/blocks/blog-post.tsx"
+        },
+        {
+          "path": "registry/dahomey/neumorphism/styles/neumorphism.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neumorphism/styles/neumorphism.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Neumorphism UI parts read their --neu-* variables from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neumorphism/styles/neumorphism.css\";",
+      "meta": {
+        "title": "Page d'article",
+        "description": "Un article avec sections, métadonnées, listes et lien retour.",
+        "category": "composants",
+        "source": "neumorphism",
+        "family": "pages",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 andongmin94"
+      }
+    }
+  ]
+}

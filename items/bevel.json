@@ -1,0 +1,679 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dahomey",
+  "homepage": "https://design.dahomey.dev",
+  "items": [
+    {
+      "name": "bevel-feedback",
+      "type": "registry:lib",
+      "title": "Sound and haptics",
+      "description": "Opt-in sound and haptics for Bevel controls: <BevelFeedback sound haptics> and useBevelFeedback(). Synthesised with Web Audio; silent outside the provider.",
+      "files": [
+        {
+          "path": "registry/dahomey/bevel/lib/feedback.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/bevel/lib/feedback.ts"
+        },
+        {
+          "path": "registry/dahomey/bevel/styles/bevel.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/bevel/styles/bevel.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Bevel parts read their tokens and utilities from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/bevel/styles/bevel.css\";",
+      "meta": {
+        "title": "Sound and haptics",
+        "description": "Opt-in sound and haptics for Bevel controls: <BevelFeedback sound haptics> and useBevelFeedback(). Synthesised with Web Audio; silent outside the provider.",
+        "category": "composants",
+        "source": "bevel",
+        "family": "papiers",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 the Bevel authors"
+      }
+    },
+    {
+      "name": "bevel-amount",
+      "type": "registry:ui",
+      "title": "Amount",
+      "description": "A formatted figure with steady digits, in any currency and locale. Every amount in Bevel is one of these.",
+      "files": [
+        {
+          "path": "registry/dahomey/bevel/lib/format-amount.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/bevel/lib/format-amount.ts"
+        },
+        {
+          "path": "registry/dahomey/bevel/amount.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bevel/amount.tsx"
+        },
+        {
+          "path": "registry/dahomey/bevel/styles/bevel.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/bevel/styles/bevel.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Bevel parts read their tokens and utilities from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/bevel/styles/bevel.css\";",
+      "meta": {
+        "title": "Amount",
+        "description": "A formatted figure with steady digits, in any currency and locale. Every amount in Bevel is one of these.",
+        "category": "composants",
+        "source": "bevel",
+        "family": "papiers",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 the Bevel authors"
+      }
+    },
+    {
+      "name": "bevel-stamp",
+      "type": "registry:ui",
+      "title": "Stamp and seal",
+      "description": "A rubber-stamp impression in ink for statuses, and an embossed seal for the moment something becomes official.",
+      "files": [
+        {
+          "path": "registry/dahomey/bevel/stamp.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bevel/stamp.tsx"
+        },
+        {
+          "path": "registry/dahomey/bevel/styles/bevel.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/bevel/styles/bevel.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Bevel parts read their tokens and utilities from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/bevel/styles/bevel.css\";",
+      "meta": {
+        "title": "Stamp and seal",
+        "description": "A rubber-stamp impression in ink for statuses, and an embossed seal for the moment something becomes official.",
+        "category": "composants",
+        "source": "bevel",
+        "family": "papiers",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 the Bevel authors"
+      }
+    },
+    {
+      "name": "bevel-ticket-sheet",
+      "type": "registry:ui",
+      "title": "Carnet de tickets à détacher",
+      "description": "Des crédits en tickets perforés : on en détache un à l'unité ou une bande entière.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/bevel/ticket-sheet.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bevel/ticket-sheet.tsx"
+        },
+        {
+          "path": "registry/dahomey/bevel/styles/bevel.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/bevel/styles/bevel.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Bevel parts read their tokens and utilities from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/bevel/styles/bevel.css\";",
+      "meta": {
+        "title": "Carnet de tickets à détacher",
+        "description": "Des crédits en tickets perforés : on en détache un à l'unité ou une bande entière.",
+        "category": "composants",
+        "source": "bevel",
+        "family": "papiers",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 the Bevel authors"
+      }
+    },
+    {
+      "name": "bevel-ledger",
+      "type": "registry:ui",
+      "title": "Grand livre à lignes",
+      "description": "Les écritures d'un compte sur un registre ligné, montants alignés et tampon sur les lignes réglées.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/bevel-amount.json",
+        "https://design.dahomey.dev/r/bevel-stamp.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/bevel/ledger.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bevel/ledger.tsx"
+        },
+        {
+          "path": "registry/dahomey/bevel/styles/bevel.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/bevel/styles/bevel.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Bevel parts read their tokens and utilities from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/bevel/styles/bevel.css\";",
+      "meta": {
+        "title": "Grand livre à lignes",
+        "description": "Les écritures d'un compte sur un registre ligné, montants alignés et tampon sur les lignes réglées.",
+        "category": "composants",
+        "source": "bevel",
+        "family": "papiers",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 the Bevel authors"
+      }
+    },
+    {
+      "name": "bevel-name-tag",
+      "type": "registry:ui",
+      "title": "Name tag",
+      "description": "Who someone is: an agent, a person, a guest. The “HELLO my name is” sticker, a visitor badge for outside collaborators, and a plain tag for lists.",
+      "files": [
+        {
+          "path": "registry/dahomey/bevel/name-tag.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bevel/name-tag.tsx"
+        },
+        {
+          "path": "registry/dahomey/bevel/styles/bevel.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/bevel/styles/bevel.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Bevel parts read their tokens and utilities from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/bevel/styles/bevel.css\";",
+      "meta": {
+        "title": "Name tag",
+        "description": "Who someone is: an agent, a person, a guest. The “HELLO my name is” sticker, a visitor badge for outside collaborators, and a plain tag for lists.",
+        "category": "composants",
+        "source": "bevel",
+        "family": "papiers",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 the Bevel authors"
+      }
+    },
+    {
+      "name": "bevel-citation",
+      "type": "registry:ui",
+      "title": "Citation en pastille autocollante",
+      "description": "La source d'une réponse collée en pastille dans le texte, qui ouvre l'extrait cité.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/bevel-stamp.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/bevel/citation.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bevel/citation.tsx"
+        },
+        {
+          "path": "registry/dahomey/bevel/styles/bevel.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/bevel/styles/bevel.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Bevel parts read their tokens and utilities from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/bevel/styles/bevel.css\";",
+      "meta": {
+        "title": "Citation en pastille autocollante",
+        "description": "La source d'une réponse collée en pastille dans le texte, qui ouvre l'extrait cité.",
+        "category": "composants",
+        "source": "bevel",
+        "family": "agents",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 the Bevel authors"
+      }
+    },
+    {
+      "name": "bevel-task-plan",
+      "type": "registry:ui",
+      "title": "Plan de tâches sur bloc-notes",
+      "description": "Les étapes d'un agent écrites sur un bloc ligné, cochées ou barrées au fil du travail.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/bevel/task-plan.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bevel/task-plan.tsx"
+        },
+        {
+          "path": "registry/dahomey/bevel/styles/bevel.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/bevel/styles/bevel.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Bevel parts read their tokens and utilities from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/bevel/styles/bevel.css\";",
+      "meta": {
+        "title": "Plan de tâches sur bloc-notes",
+        "description": "Les étapes d'un agent écrites sur un bloc ligné, cochées ou barrées au fil du travail.",
+        "category": "composants",
+        "source": "bevel",
+        "family": "agents",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 the Bevel authors"
+      }
+    },
+    {
+      "name": "bevel-activity-log",
+      "type": "registry:ui",
+      "title": "Journal d'activité d'un agent",
+      "description": "Ce qu'un agent a fait, consigné ligne par ligne sur papier, avec l'heure et l'auteur.",
+      "files": [
+        {
+          "path": "registry/dahomey/bevel/activity-log.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bevel/activity-log.tsx"
+        },
+        {
+          "path": "registry/dahomey/bevel/styles/bevel.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/bevel/styles/bevel.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Bevel parts read their tokens and utilities from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/bevel/styles/bevel.css\";",
+      "meta": {
+        "title": "Journal d'activité d'un agent",
+        "description": "Ce qu'un agent a fait, consigné ligne par ligne sur papier, avec l'heure et l'auteur.",
+        "category": "composants",
+        "source": "bevel",
+        "family": "agents",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 the Bevel authors"
+      }
+    },
+    {
+      "name": "bevel-contact-sheet",
+      "type": "registry:ui",
+      "title": "Planche contact",
+      "description": "Une planche de vues numérotées où l'on coche les images retenues.",
+      "files": [
+        {
+          "path": "registry/dahomey/bevel/contact-sheet.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bevel/contact-sheet.tsx"
+        },
+        {
+          "path": "registry/dahomey/bevel/styles/bevel.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/bevel/styles/bevel.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Bevel parts read their tokens and utilities from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/bevel/styles/bevel.css\";",
+      "meta": {
+        "title": "Planche contact",
+        "description": "Une planche de vues numérotées où l'on coche les images retenues.",
+        "category": "composants",
+        "source": "bevel",
+        "family": "papiers",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 the Bevel authors"
+      }
+    },
+    {
+      "name": "bevel-time-card",
+      "type": "registry:ui",
+      "title": "Carte de pointage",
+      "description": "Les heures d'une semaine poinçonnées sur une carte, avec le total qui se met à jour.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/bevel-feedback.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/bevel/time-card.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bevel/time-card.tsx"
+        },
+        {
+          "path": "registry/dahomey/bevel/styles/bevel.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/bevel/styles/bevel.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Bevel parts read their tokens and utilities from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/bevel/styles/bevel.css\";",
+      "meta": {
+        "title": "Carte de pointage",
+        "description": "Les heures d'une semaine poinçonnées sur une carte, avec le total qui se met à jour.",
+        "category": "composants",
+        "source": "bevel",
+        "family": "papiers",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 the Bevel authors"
+      }
+    },
+    {
+      "name": "bevel-due-date-slip",
+      "type": "registry:ui",
+      "title": "Fiche de prêt avec date de retour",
+      "description": "Une fiche de bibliothèque tamponnée de ses dates, pour une clé d'API ou un accès qui expire.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/bevel-stamp.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/bevel/due-date-slip.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bevel/due-date-slip.tsx"
+        },
+        {
+          "path": "registry/dahomey/bevel/styles/bevel.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/bevel/styles/bevel.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Bevel parts read their tokens and utilities from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/bevel/styles/bevel.css\";",
+      "meta": {
+        "title": "Fiche de prêt avec date de retour",
+        "description": "Une fiche de bibliothèque tamponnée de ses dates, pour une clé d'API ou un accès qui expire.",
+        "category": "composants",
+        "source": "bevel",
+        "family": "papiers",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 the Bevel authors",
+        "review": [
+          "gradient"
+        ]
+      }
+    }
+  ]
+}

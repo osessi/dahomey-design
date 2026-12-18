@@ -1,0 +1,583 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dahomey",
+  "homepage": "https://design.dahomey.dev",
+  "items": [
+    {
+      "name": "fancy-pixel-trail",
+      "type": "registry:ui",
+      "title": "Traînée de pixels",
+      "description": "Une grille invisible dont les cases s'allument sous le curseur puis s'éteignent, en fond d'un titre.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/fancy/background/pixel-trail.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/fancy/background/pixel-trail.tsx"
+        },
+        {
+          "path": "registry/dahomey/fancy/examples/background/pixel-trail-demo.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/fancy/examples/background/pixel-trail-demo.tsx"
+        },
+        {
+          "path": "registry/dahomey/fancy/hooks/use-dimensions.ts",
+          "type": "registry:hook",
+          "target": "@components/dahomey/fancy/hooks/use-dimensions.ts"
+        },
+        {
+          "path": "registry/dahomey/fancy/hooks/use-screen-size.ts",
+          "type": "registry:hook",
+          "target": "@components/dahomey/fancy/hooks/use-screen-size.ts"
+        }
+      ],
+      "meta": {
+        "title": "Traînée de pixels",
+        "description": "Une grille invisible dont les cases s'allument sous le curseur puis s'éteignent, en fond d'un titre.",
+        "category": "animations",
+        "source": "fancy",
+        "family": "curseur",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2024 Daniel Petho"
+      }
+    },
+    {
+      "name": "fancy-css-box",
+      "type": "registry:ui",
+      "title": "Boîte 3D en CSS à faire tourner",
+      "description": "Un cube en CSS pur, une phrase sur chaque face, qu'on fait tourner à la main et qui revient avec un ressort.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/fancy/blocks/css-box.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/fancy/blocks/css-box.tsx"
+        },
+        {
+          "path": "registry/dahomey/fancy/examples/blocks/css-box-demo.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/fancy/examples/blocks/css-box-demo.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Boîte 3D en CSS à faire tourner",
+        "description": "Un cube en CSS pur, une phrase sur chaque face, qu'on fait tourner à la main et qui revient avec un ressort.",
+        "category": "animations",
+        "source": "fancy",
+        "family": "blocs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2024 Daniel Petho"
+      }
+    },
+    {
+      "name": "fancy-drag-elements",
+      "type": "registry:ui",
+      "title": "Photos à déplacer à la main",
+      "description": "Des tirages photo éparpillés qu'on attrape et déplace librement dans leur cadre ; le dernier saisi passe devant.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/fancy/blocks/drag-elements.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/fancy/blocks/drag-elements.tsx"
+        },
+        {
+          "path": "registry/dahomey/fancy/examples/blocks/drag-elements-demo.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/fancy/examples/blocks/drag-elements-demo.tsx"
+        },
+        {
+          "path": "registry/dahomey/fancy/hooks/use-screen-size.ts",
+          "type": "registry:hook",
+          "target": "@components/dahomey/fancy/hooks/use-screen-size.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Photos à déplacer à la main",
+        "description": "Des tirages photo éparpillés qu'on attrape et déplace librement dans leur cadre ; le dernier saisi passe devant.",
+        "category": "animations",
+        "source": "fancy",
+        "family": "blocs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2024 Daniel Petho"
+      }
+    },
+    {
+      "name": "fancy-media-between-text",
+      "type": "registry:ui",
+      "title": "Image qui s'ouvre entre deux mots",
+      "description": "Au survol, une image s'ouvre au milieu d'une phrase, entre ses deux parenthèses.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/fancy/blocks/media-between-text.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/fancy/blocks/media-between-text.tsx"
+        },
+        {
+          "path": "registry/dahomey/fancy/examples/blocks/media-between-text-demo.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/fancy/examples/blocks/media-between-text-demo.tsx"
+        },
+        {
+          "path": "registry/dahomey/fancy/hooks/use-screen-size.ts",
+          "type": "registry:hook",
+          "target": "@components/dahomey/fancy/hooks/use-screen-size.ts"
+        }
+      ],
+      "meta": {
+        "title": "Image qui s'ouvre entre deux mots",
+        "description": "Au survol, une image s'ouvre au milieu d'une phrase, entre ses deux parenthèses.",
+        "category": "animations",
+        "source": "fancy",
+        "family": "blocs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2024 Daniel Petho"
+      }
+    },
+    {
+      "name": "fancy-screensaver",
+      "type": "registry:ui",
+      "title": "Images qui rebondissent comme un économiseur d'écran",
+      "description": "Des images glissent en diagonale et rebondissent sur les bords de leur cadre, derrière un message de page introuvable.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/fancy/blocks/screensaver.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/fancy/blocks/screensaver.tsx"
+        },
+        {
+          "path": "registry/dahomey/fancy/examples/blocks/screensaver-demo.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/fancy/examples/blocks/screensaver-demo.tsx"
+        },
+        {
+          "path": "registry/dahomey/fancy/hooks/use-dimensions.ts",
+          "type": "registry:hook",
+          "target": "@components/dahomey/fancy/hooks/use-dimensions.ts"
+        }
+      ],
+      "meta": {
+        "title": "Images qui rebondissent comme un économiseur d'écran",
+        "description": "Des images glissent en diagonale et rebondissent sur les bords de leur cadre, derrière un message de page introuvable.",
+        "category": "animations",
+        "source": "fancy",
+        "family": "blocs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2024 Daniel Petho"
+      }
+    },
+    {
+      "name": "fancy-pixelate-svg-filter",
+      "type": "registry:ui",
+      "title": "Filtre de pixellisation",
+      "description": "Un filtre SVG qui pixellise une vidéo ; la taille des pixels suit la position horizontale du curseur.",
+      "files": [
+        {
+          "path": "registry/dahomey/fancy/filter/pixelate-svg-filter.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/fancy/filter/pixelate-svg-filter.tsx"
+        },
+        {
+          "path": "registry/dahomey/fancy/examples/filter/pixelate-svg-filter-demo.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/fancy/examples/filter/pixelate-svg-filter-demo.tsx"
+        },
+        {
+          "path": "registry/dahomey/fancy/hooks/use-mouse-position.ts",
+          "type": "registry:hook",
+          "target": "@components/dahomey/fancy/hooks/use-mouse-position.ts"
+        }
+      ],
+      "meta": {
+        "title": "Filtre de pixellisation",
+        "description": "Un filtre SVG qui pixellise une vidéo ; la taille des pixels suit la position horizontale du curseur.",
+        "category": "animations",
+        "source": "fancy",
+        "family": "curseur",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2024 Daniel Petho"
+      }
+    },
+    {
+      "name": "fancy-elastic-line",
+      "type": "registry:ui",
+      "title": "Ligne élastique",
+      "description": "Une ligne de séparation que le curseur tend comme un élastique ; relâchée, elle vibre puis se remet en place.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/fancy/physics/elastic-line.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/fancy/physics/elastic-line.tsx"
+        },
+        {
+          "path": "registry/dahomey/fancy/examples/physics/elastic-line-demo.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/fancy/examples/physics/elastic-line-demo.tsx"
+        },
+        {
+          "path": "registry/dahomey/fancy/hooks/use-dimensions.ts",
+          "type": "registry:hook",
+          "target": "@components/dahomey/fancy/hooks/use-dimensions.ts"
+        },
+        {
+          "path": "registry/dahomey/fancy/hooks/use-elastic-line-events.ts",
+          "type": "registry:hook",
+          "target": "@components/dahomey/fancy/hooks/use-elastic-line-events.ts"
+        },
+        {
+          "path": "registry/dahomey/fancy/hooks/use-mouse-position.ts",
+          "type": "registry:hook",
+          "target": "@components/dahomey/fancy/hooks/use-mouse-position.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Ligne élastique",
+        "description": "Une ligne de séparation que le curseur tend comme un élastique ; relâchée, elle vibre puis se remet en place.",
+        "category": "animations",
+        "source": "fancy",
+        "family": "curseur",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2024 Daniel Petho"
+      }
+    },
+    {
+      "name": "fancy-breathing-text",
+      "type": "registry:ui",
+      "title": "Texte qui respire",
+      "description": "Les lettres prennent et perdent du gras l'une après l'autre, comme une respiration lente (police variable).",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/fancy/text/breathing-text.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/fancy/text/breathing-text.tsx"
+        },
+        {
+          "path": "registry/dahomey/fancy/examples/text/breathing-text-demo.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/fancy/examples/text/breathing-text-demo.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Texte qui respire",
+        "description": "Les lettres prennent et perdent du gras l'une après l'autre, comme une respiration lente (police variable).",
+        "category": "animations",
+        "source": "fancy",
+        "family": "texte",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2024 Daniel Petho"
+      }
+    },
+    {
+      "name": "fancy-letter-3d-swap",
+      "type": "registry:ui",
+      "title": "Lettres qui pivotent en 3D au survol",
+      "description": "Au survol, chaque lettre tourne comme la face d'un cube et laisse place à la suivante, en cascade.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/fancy/text/letter-3d-swap.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/fancy/text/letter-3d-swap.tsx"
+        },
+        {
+          "path": "registry/dahomey/fancy/examples/text/letter-3d-swap-demo.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/fancy/examples/text/letter-3d-swap-demo.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Lettres qui pivotent en 3D au survol",
+        "description": "Au survol, chaque lettre tourne comme la face d'un cube et laisse place à la suivante, en cascade.",
+        "category": "animations",
+        "source": "fancy",
+        "family": "survol",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2024 Daniel Petho"
+      }
+    },
+    {
+      "name": "fancy-scroll-and-swap-text",
+      "type": "registry:ui",
+      "title": "Texte qui roule au défilement",
+      "description": "Chaque ligne glisse vers le haut et laisse monter sa copie à mesure qu'elle traverse la zone qui défile.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/fancy/text/scroll-and-swap-text.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/fancy/text/scroll-and-swap-text.tsx"
+        },
+        {
+          "path": "registry/dahomey/fancy/examples/text/scroll-and-swap-text-demo.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/fancy/examples/text/scroll-and-swap-text-demo.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Texte qui roule au défilement",
+        "description": "Chaque ligne glisse vers le haut et laisse monter sa copie à mesure qu'elle traverse la zone qui défile.",
+        "category": "animations",
+        "source": "fancy",
+        "family": "texte",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2024 Daniel Petho"
+      }
+    },
+    {
+      "name": "fancy-text-along-path",
+      "type": "registry:ui",
+      "title": "Texte qui défile le long d'un tracé",
+      "description": "Un texte qui court sans fin le long d'un tracé SVG (ici un rectangle arrondi autour d'un formulaire d'inscription).",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/button.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/fancy/text/text-along-path.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/fancy/text/text-along-path.tsx"
+        },
+        {
+          "path": "registry/dahomey/fancy/examples/text/text-along-path-demo.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/fancy/examples/text/text-along-path-demo.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Texte qui défile le long d'un tracé",
+        "description": "Un texte qui court sans fin le long d'un tracé SVG (ici un rectangle arrondi autour d'un formulaire d'inscription).",
+        "category": "animations",
+        "source": "fancy",
+        "family": "texte",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2024 Daniel Petho"
+      }
+    },
+    {
+      "name": "fancy-underline-to-background",
+      "type": "registry:ui",
+      "title": "Soulignement qui devient fond",
+      "description": "Au survol, le soulignement d'un lien grandit jusqu'à remplir le fond du mot, et le texte change de couleur.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/fancy/text/underline-to-background.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/fancy/text/underline-to-background.tsx"
+        },
+        {
+          "path": "registry/dahomey/fancy/examples/text/underline-to-background-demo.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/fancy/examples/text/underline-to-background-demo.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Soulignement qui devient fond",
+        "description": "Au survol, le soulignement d'un lien grandit jusqu'à remplir le fond du mot, et le texte change de couleur.",
+        "category": "animations",
+        "source": "fancy",
+        "family": "survol",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2024 Daniel Petho"
+      }
+    },
+    {
+      "name": "fancy-vertical-cut-reveal",
+      "type": "registry:ui",
+      "title": "Texte révélé par découpe verticale",
+      "description": "Chaque lettre, mot ou ligne surgit de sous une ligne de coupe, en cascade depuis le début, la fin, le centre ou au hasard.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/fancy/text/vertical-cut-reveal.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/fancy/text/vertical-cut-reveal.tsx"
+        },
+        {
+          "path": "registry/dahomey/fancy/examples/text/vertical-cut-reveal-demo.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/fancy/examples/text/vertical-cut-reveal-demo.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Texte révélé par découpe verticale",
+        "description": "Chaque lettre, mot ou ligne surgit de sous une ligne de coupe, en cascade depuis le début, la fin, le centre ou au hasard.",
+        "category": "animations",
+        "source": "fancy",
+        "family": "texte",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2024 Daniel Petho"
+      }
+    }
+  ]
+}

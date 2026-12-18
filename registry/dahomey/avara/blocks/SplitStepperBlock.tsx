@@ -1,0 +1,394 @@
+"use client";
+
+/**
+ * Split Stepper, from Avara UI (https://avaraui.com).
+ * Copyright (c) 2026 AlgorizeTech. MIT licence.
+ * Adapted for Dahomey Design: Dahomey tokens and paths. See THIRD_PARTY.md.
+ */
+
+import {
+  ArrowRightIcon as ArrowRight,
+  CheckIcon as Check,
+} from "../ui/animated-icons";
+import { accentStyle } from "../lib/accent";
+import {
+  nearestScrollable,
+  scrollWithin,
+  useBlurReveal,
+  usePrefersReducedMotion,
+} from "../lib/animate";
+import { cn } from "@/lib/utils";
+import React, {
+  useCallback,
+  useEffect,
+  useImperativeHandle,
+  useRef,
+  useState,
+} from "react";
+
+// ==========================================
+// CARD DECK MOTION (CSS transitions)
+// ==========================================
+/** GSAP's power3.out, sampled into a CSS `linear()` curve. */
+const EASE_POWER3_OUT =
+  "linear(0, .0963, .1855, .2679, .3439, .4138, .478, .5367, .5904, .6392, .6836, .7237, .7599, .7924, .8215, .8474, .8704, .8907, .9085, .924, .9375, .9491, .959, .9674, .9744, .9802, .985, .9888, .9919, .9943, .9961, .9974, .9984, .9991, .9995, .9998, .9999, 1, 1, 1, 1)";
+
+/** Soft settle: the house curve for hover, colour and size changes. */
+const SOFT = "ease-[cubic-bezier(0.22,1,0.36,1)]";
+
+/** The one fixed value in the palette: the soft gray card surface. */
+const WELL = "bg-[#F7F7F6] dark:bg-background/50";
+
+/**
+ * Where a card sits in the deck: stacked behind the active card, at the
+ * front, or waiting below (blurred, so it pulls into focus as it arrives).
+ * Returned as a style that transitions there from wherever the card is now.
+ */
+function deckCardStyle(
+  idx: number,
+  active: number,
+  count: number,
+  cardOffset: number,
+  cardDepthScale: number,
+  upcomingY: number,
+  instant: boolean,
+): React.CSSProperties {
+  let y = 0;
+  let scale = 1;
+  let opacity = 1;
+  let blur = 0;
+  let zIndex = count + 10;
+  let duration = 0.6;
+
+  if (idx < active) {
+    // Stacked behind in the deck
+    const depth = active - idx;
+    y = -depth * cardOffset;
+    scale = 1 - depth * cardDepthScale;
+    opacity = Math.max(0.2, 1 - depth * 0.25);
+    zIndex = idx;
+  } else if (idx > active) {
+    // Upcoming, hidden below
+    y = upcomingY;
+    scale = 0.95;
+    opacity = 0;
+    blur = 6;
+    zIndex = idx;
+    duration = 0.5;
+  }
+
+  const properties = ["transform", "opacity", "filter", "z-index"];
+  return {
+    transform: `translateY(${y}px) scale(${scale})`,
+    opacity,
+    filter: blur ? `blur(${blur}px)` : "none",
+    zIndex,
+    transitionProperty: properties.join(", "),
+    transitionDuration: properties
+      .map(() => (instant ? "0s" : `${duration}s`))
+      .join(", "),
+    transitionTimingFunction: properties.map(() => EASE_POWER3_OUT).join(", "),
+  };
+}
+
+export interface SplitStep {
+  id: string;
+  stepNumber: string;
+  title: string;
+  description: string;
+  tags?: string[];
+  cardContent: React.ReactNode;
+  /** Classes for the deck card (background and text). Borders are not needed: the card is lit by shadow. */
+  color?: string;
+}
+
+export interface SplitStepperProps extends React.HTMLAttributes<HTMLDivElement> {
+  steps: SplitStep[];
+  stickySide?: "left" | "right";
+  cardDepthScale?: number;
+  cardOffset?: number;
+  /** Accent for the active step (a hex or CSS colour). Defaults to the theme's primary. */
+  color?: string;
+  onStepChange?: (index: number) => void;
+}
+
+export const SplitStepper = React.forwardRef<HTMLDivElement, SplitStepperProps>(
+  (
+    {
+      steps,
+      stickySide = "right",
+      cardDepthScale = 0.05,
+      cardOffset = 16,
+      color,
+      className,
+      style,
+      onStepChange,
+      ...props
+    },
+    ref,
+  ) => {
+    const [activeStep, setActiveStep] = useState(0);
+    const rootRef = useRef<HTMLDivElement>(null);
+    useImperativeHandle(ref, () => rootRef.current as HTMLDivElement);
+    useBlurReveal(rootRef);
+    const reduceMotion = usePrefersReducedMotion();
+
+    const rowRefs = useRef<(HTMLDivElement | null)[]>([]);
+    const activeRef = useRef(0);
+    // True while a click is scrolling to its step, so the scroll tracker
+    // does not fight the animation on the way.
+    const clickScrolling = useRef(false);
+    const clickTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+    const onStepChangeRef = useRef(onStepChange);
+    onStepChangeRef.current = onStepChange;
+
+    const setStep = useCallback((index: number) => {
+      if (index === activeRef.current) return;
+      activeRef.current = index;
+      setActiveStep(index);
+      onStepChangeRef.current?.(index);
+    }, []);
+
+    // Scrolling picks the step: the last card whose top has passed a focal
+    // line 40% down the scroller, or the first/last card at either end. It
+    // follows the nearest scrolling ancestor, or the page when there is none.
+    useEffect(() => {
+      const root = rootRef.current;
+      if (!root) return;
+      const scroller = nearestScrollable(root);
+      let raf = 0;
+
+      const update = () => {
+        if (clickScrolling.current) return;
+        const rows = rowRefs.current;
+        const top = scroller ? scroller.getBoundingClientRect().top : 0;
+        const height = scroller ? scroller.clientHeight : window.innerHeight;
+        const atEnd = scroller
+          ? scroller.scrollTop + scroller.clientHeight >=
+            scroller.scrollHeight - 2
+          : window.scrollY + window.innerHeight >=
+            document.documentElement.scrollHeight - 2;
+        const atStart = scroller
+          ? scroller.scrollTop <= 0
+          : window.scrollY <= 0;
+
+        let next = 0;
+        if (atEnd && !atStart) {
+          next = rows.length - 1;
+        } else if (!atStart) {
+          const focal = top + height * 0.4;
+          rows.forEach((row, i) => {
+            if (row && row.getBoundingClientRect().top <= focal) next = i;
+          });
+        }
+        setStep(next);
+      };
+
+      const schedule = () => {
+        cancelAnimationFrame(raf);
+        raf = requestAnimationFrame(update);
+      };
+      const target: HTMLElement | Window = scroller ?? window;
+      target.addEventListener("scroll", schedule, { passive: true });
+      const observer = new ResizeObserver(schedule);
+      observer.observe(root);
+
+      return () => {
+        target.removeEventListener("scroll", schedule);
+        observer.disconnect();
+        cancelAnimationFrame(raf);
+      };
+    }, [setStep, steps.length]);
+
+    useEffect(
+      () => () => {
+        if (clickTimer.current) clearTimeout(clickTimer.current);
+      },
+      [],
+    );
+
+    // A click moves the scroller (and only the scroller) to that step.
+    const handleStepSelect = (index: number) => {
+      const root = rootRef.current;
+      const row = rowRefs.current[index];
+      if (clickTimer.current) clearTimeout(clickTimer.current);
+      clickScrolling.current = true;
+      setStep(index);
+      if (root && row) scrollWithin(nearestScrollable(root), row, 16);
+      clickTimer.current = setTimeout(() => {
+        clickScrolling.current = false;
+      }, 800);
+    };
+
+    return (
+      <div
+        ref={rootRef}
+        data-reveal-root=""
+        style={{ ...accentStyle(color), ...style }}
+        className={cn(
+          "relative grid w-full grid-cols-1 items-start gap-6 md:grid-cols-12 md:gap-10",
+          className,
+        )}
+        {...props}
+      >
+        {/* STEP LIST: one inset-panel card per step. */}
+        <div
+          data-reveal=""
+          className={cn(
+            "relative z-10 flex flex-col gap-4",
+            stickySide === "left"
+              ? "md:order-2 md:col-span-6 lg:col-span-7"
+              : "md:order-1 md:col-span-6 lg:col-span-7",
+          )}
+        >
+          {steps.map((step, index) => {
+            const isActive = activeStep === index;
+            const isCompleted = activeStep > index;
+
+            return (
+              <div
+                key={step.id}
+                ref={(el) => {
+                  rowRefs.current[index] = el;
+                }}
+                className={cn(
+                  "rounded-[1.75rem] bg-card p-2",
+                  "",
+                )}
+              >
+                <span
+                  aria-hidden
+                  className={cn(
+                    "pointer-events-none absolute inset-0 rounded-[inherit] via-45% transition-opacity duration-500 motion-reduce:transition-none bg-primary/10",
+                    isActive ? "opacity-100" : "opacity-0",
+                  )}
+                />
+                <button
+                  type="button"
+                  aria-current={isActive ? "step" : undefined}
+                  onClick={() => handleStepSelect(index)}
+                  className="group flex w-full cursor-pointer items-center gap-4 rounded-xl px-3 py-3 text-left outline-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring sm:px-4"
+                >
+                  <span
+                    className={cn(
+                      "flex size-9 shrink-0 items-center justify-center rounded-full font-mono text-[13px] font-semibold transition-colors duration-500 motion-reduce:transition-none",
+                      SOFT,
+                      isActive
+                        ? "bg-primary/15 text-[color-mix(in_srgb,var(--primary)_70%,var(--foreground))]"
+                        : isCompleted
+                          ? "bg-foreground/10 text-foreground"
+                          : "bg-background text-muted-foreground",
+                    )}
+                  >
+                    {isCompleted ? (
+                      <Check className="size-4" animateOnMount />
+                    ) : (
+                      step.stepNumber
+                    )}
+                  </span>
+
+                  <span
+                    className={cn(
+                      "min-w-0 flex-1 text-base font-medium tracking-[-0.01em] transition-colors duration-500 motion-reduce:transition-none sm:text-lg",
+                      SOFT,
+                      isActive
+                        ? "text-foreground"
+                        : "text-muted-foreground group-hover:text-foreground",
+                    )}
+                  >
+                    {step.title}
+                  </span>
+
+                  <span
+                    aria-hidden
+                    className={cn(
+                      "flex size-9 shrink-0 items-center justify-center rounded-full transition-colors duration-500 motion-reduce:transition-none",
+                      SOFT,
+                      isActive
+                        ? "bg-primary text-primary-foreground"
+                        : "bg-background text-muted-foreground",
+                    )}
+                  >
+                    <ArrowRight className="size-4" />
+                  </span>
+                </button>
+
+                <div className="px-1.5 pb-1.5">
+                  <div className={cn("rounded-[1.25rem] px-4 py-3.5", WELL)}>
+                    <p className="text-sm leading-relaxed text-foreground/80 sm:text-[15px]">
+                      {step.description}
+                    </p>
+
+                    {step.tags && step.tags.length > 0 && (
+                      <div className="mt-4 flex flex-wrap gap-2">
+                        {step.tags.map((tag) => (
+                          <span
+                            key={tag}
+                            className="rounded-full bg-primary/10 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-[color-mix(in_srgb,var(--primary)_70%,var(--foreground))]"
+                          >
+                            {tag}
+                          </span>
+                        ))}
+                      </div>
+                    )}
+                  </div>
+                </div>
+              </div>
+            );
+          })}
+        </div>
+
+        {/* VISUAL DECK: hidden on mobile, sticky beside a tall list. */}
+        <div
+          data-reveal=""
+          aria-hidden
+          className={cn(
+            "sticky top-8 z-20 hidden h-[420px] w-full md:block lg:h-[460px]",
+            stickySide === "left"
+              ? "md:order-1 md:col-span-6 lg:col-span-5"
+              : "md:order-2 md:col-span-6 lg:col-span-5",
+          )}
+        >
+          <div className="relative mx-auto h-full w-full max-w-lg">
+            {steps.map((step, index) => (
+              <div
+                key={step.id}
+                className={cn(
+                  "absolute inset-0 flex h-full w-full origin-top flex-col justify-between overflow-hidden rounded-[2rem] p-7 text-white",
+                  "",
+                  step.color || "bg-zinc-900",
+                )}
+                style={deckCardStyle(
+                  index,
+                  activeStep,
+                  steps.length,
+                  cardOffset,
+                  cardDepthScale,
+                  120,
+                  reduceMotion,
+                )}
+              >
+                <div className="pointer-events-none absolute inset-x-0 top-0 h-px" />
+
+                <div className="relative z-10 mb-4 flex items-center justify-between">
+                  <span className="rounded-full bg-white/10 px-3 py-1 font-mono text-[11px] font-semibold uppercase tracking-widest text-white/80">
+                    Step // {step.stepNumber}
+                  </span>
+                  <span className="relative flex size-2.5">
+                    <span className="absolute inset-0 animate-ping rounded-full bg-primary opacity-60 motion-reduce:animate-none" />
+                    <span className="relative size-2.5 rounded-full bg-primary" />
+                  </span>
+                </div>
+
+                <div className="relative z-10 my-2 flex flex-1 flex-col justify-center overflow-hidden">
+                  {step.cardContent}
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+    );
+  },
+);
+SplitStepper.displayName = "SplitStepper";

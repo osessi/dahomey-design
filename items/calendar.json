@@ -1,0 +1,926 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dahomey",
+  "homepage": "https://design.dahomey.dev",
+  "items": [
+    {
+      "name": "event-calendar",
+      "type": "registry:ui",
+      "title": "Event calendar",
+      "description": "The whole calendar app: month, week, day and schedule views, a side panel with a mini month and calendars to hide, a dialog to create and edit events (repeat, colour, guests), drag to create, move and resize, and Google-Calendar-like keyboard shortcuts (T, J/K, M W D A, C). Controlled or uncontrolled view, date and events. Timezone-aware, fr/en (Monday first in French).",
+      "dependencies": [
+        "@base-ui/react",
+        "date-fns",
+        "@date-fns/tz"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-i18n.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-i18n.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-header.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-header.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/time-grid.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/time-grid.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/time-view.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/time-view.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-month.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-month.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/agenda.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/agenda.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/mini-calendar.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/mini-calendar.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/date-picker.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/date-picker.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/event-dialog.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/event-dialog.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/event-calendar.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/event-calendar.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Event calendar",
+        "description": "The whole calendar app: month, week, day and schedule views, a side panel with a mini month and calendars to hide, a dialog to create and edit events (repeat, colour, guests), drag to create, move and resize, and Google-Calendar-like keyboard shortcuts (T, J/K, M W D A, C). Controlled or uncontrolled view, date and events. Timezone-aware, fr/en (Monday first in French).",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "calendar",
+          "agenda",
+          "schedule",
+          "date",
+          "booking",
+          "timezone",
+          "fr",
+          "en"
+        ]
+      }
+    },
+    {
+      "name": "calendar-month",
+      "type": "registry:ui",
+      "title": "Calendar month",
+      "description": "Month view as an ARIA grid: multi-day bars, timed lines, « n more » popover, drag events to another day, drag across days to create an all-day event; dots and a day list on narrow screens. Controlled or uncontrolled date and events, timezone-aware, fr/en.",
+      "dependencies": [
+        "@base-ui/react",
+        "date-fns",
+        "@date-fns/tz"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-i18n.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-i18n.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-header.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-header.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/time-grid.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/time-grid.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-month.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-month.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Calendar month",
+        "description": "Month view as an ARIA grid: multi-day bars, timed lines, « n more » popover, drag events to another day, drag across days to create an all-day event; dots and a day list on narrow screens. Controlled or uncontrolled date and events, timezone-aware, fr/en.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "calendar",
+          "agenda",
+          "schedule",
+          "date",
+          "booking",
+          "timezone",
+          "fr",
+          "en"
+        ]
+      }
+    },
+    {
+      "name": "calendar-week",
+      "type": "registry:ui",
+      "title": "Calendar week",
+      "description": "Week view on an hour grid: drag to create, drag to move across days, resize from the bottom edge, overlapping events share the width, all-day band, now line, timezone label. Keyboard: ARIA slot grid, arrows move a focused event, Shift+arrows resize. fr/en.",
+      "dependencies": [
+        "date-fns",
+        "@date-fns/tz"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-i18n.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-i18n.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-header.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-header.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/time-grid.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/time-grid.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/time-view.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/time-view.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-week.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-week.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Calendar week",
+        "description": "Week view on an hour grid: drag to create, drag to move across days, resize from the bottom edge, overlapping events share the width, all-day band, now line, timezone label. Keyboard: ARIA slot grid, arrows move a focused event, Shift+arrows resize. fr/en.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "calendar",
+          "agenda",
+          "schedule",
+          "date",
+          "booking",
+          "timezone",
+          "fr",
+          "en"
+        ]
+      }
+    },
+    {
+      "name": "calendar-day",
+      "type": "registry:ui",
+      "title": "Calendar day",
+      "description": "Day view (or n consecutive days) on the hour grid, with the same drag, resize and keyboard model as the week view.",
+      "dependencies": [
+        "date-fns",
+        "@date-fns/tz"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-i18n.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-i18n.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-header.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-header.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/time-grid.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/time-grid.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/time-view.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/time-view.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-day.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-day.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Calendar day",
+        "description": "Day view (or n consecutive days) on the hour grid, with the same drag, resize and keyboard model as the week view.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "calendar",
+          "agenda",
+          "schedule",
+          "date",
+          "booking",
+          "timezone",
+          "fr",
+          "en"
+        ]
+      }
+    },
+    {
+      "name": "time-grid",
+      "type": "registry:ui",
+      "title": "Time grid",
+      "description": "The hour-grid engine behind week and day views: day columns of your choice, drag to create, move and resize with 15-minute snapping, overlap layout in columns, all-day band, now line, DST-safe wall-clock positions, ARIA grid keyboard model and live announcements.",
+      "dependencies": [
+        "date-fns",
+        "@date-fns/tz"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-i18n.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-i18n.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/time-grid.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/time-grid.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Time grid",
+        "description": "The hour-grid engine behind week and day views: day columns of your choice, drag to create, move and resize with 15-minute snapping, overlap layout in columns, all-day band, now line, DST-safe wall-clock positions, ARIA grid keyboard model and live announcements.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "calendar",
+          "agenda",
+          "schedule",
+          "date",
+          "booking",
+          "timezone",
+          "fr",
+          "en"
+        ]
+      }
+    },
+    {
+      "name": "agenda",
+      "type": "registry:ui",
+      "title": "Agenda",
+      "description": "Schedule list: events of a period grouped by day with time, colour, place, guests and repeat; empty days skipped, today marked, explicit empty state.",
+      "dependencies": [
+        "date-fns",
+        "@date-fns/tz"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-i18n.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-i18n.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-header.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-header.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/agenda.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/agenda.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Agenda",
+        "description": "Schedule list: events of a period grouped by day with time, colour, place, guests and repeat; empty days skipped, today marked, explicit empty state.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "calendar",
+          "agenda",
+          "schedule",
+          "date",
+          "booking",
+          "timezone",
+          "fr",
+          "en"
+        ]
+      }
+    },
+    {
+      "name": "mini-calendar",
+      "type": "registry:ui",
+      "title": "Mini calendar",
+      "description": "Month grid to pick a day or a range over one or two months, following the WAI date picker pattern (arrows, Home/End, Page Up/Down, Shift for years). Disabled days, min/max, dots for busy days.",
+      "dependencies": [
+        "date-fns",
+        "@date-fns/tz"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-i18n.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-i18n.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/mini-calendar.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/mini-calendar.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Mini calendar",
+        "description": "Month grid to pick a day or a range over one or two months, following the WAI date picker pattern (arrows, Home/End, Page Up/Down, Shift for years). Disabled days, min/max, dots for busy days.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "calendar",
+          "agenda",
+          "schedule",
+          "date",
+          "booking",
+          "timezone",
+          "fr",
+          "en"
+        ]
+      }
+    },
+    {
+      "name": "date-picker",
+      "type": "registry:ui",
+      "title": "Date picker",
+      "description": "Date field with a popover month and presets (today, tomorrow, next Monday, in a week, in a month), clear button and a yyyy-MM-dd hidden input for forms.",
+      "dependencies": [
+        "@base-ui/react",
+        "date-fns",
+        "@date-fns/tz"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-i18n.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-i18n.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/mini-calendar.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/mini-calendar.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/date-picker.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/date-picker.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Date picker",
+        "description": "Date field with a popover month and presets (today, tomorrow, next Monday, in a week, in a month), clear button and a yyyy-MM-dd hidden input for forms.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "calendar",
+          "agenda",
+          "schedule",
+          "date",
+          "booking",
+          "timezone",
+          "fr",
+          "en"
+        ]
+      }
+    },
+    {
+      "name": "date-range-picker",
+      "type": "registry:ui",
+      "title": "Date range picker",
+      "description": "Date range field with two months and presets (last 7 and 30 days, this week, this month, last month, this quarter, this year); presets apply at once, manual ranges apply with a button and show their length.",
+      "dependencies": [
+        "@base-ui/react",
+        "date-fns",
+        "@date-fns/tz"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-i18n.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-i18n.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/mini-calendar.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/mini-calendar.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/date-range-picker.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/date-range-picker.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Date range picker",
+        "description": "Date range field with two months and presets (last 7 and 30 days, this week, this month, last month, this quarter, this year); presets apply at once, manual ranges apply with a button and show their length.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "calendar",
+          "agenda",
+          "schedule",
+          "date",
+          "booking",
+          "timezone",
+          "fr",
+          "en"
+        ]
+      }
+    },
+    {
+      "name": "booking",
+      "type": "registry:ui",
+      "title": "Booking",
+      "description": "Public scheduling page: length, a day with open times, a time in the visitor's timezone (switchable), details form, confirmation with the Dahomey rosette and an .ics file. Open hours read in the host's zone; busy times and notice removed.",
+      "dependencies": [
+        "@base-ui/react",
+        "date-fns",
+        "@date-fns/tz"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-i18n.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-i18n.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/mini-calendar.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/mini-calendar.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/booking.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/booking.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Booking",
+        "description": "Public scheduling page: length, a day with open times, a time in the visitor's timezone (switchable), details form, confirmation with the Dahomey rosette and an .ics file. Open hours read in the host's zone; busy times and notice removed.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "calendar",
+          "agenda",
+          "schedule",
+          "date",
+          "booking",
+          "timezone",
+          "fr",
+          "en"
+        ]
+      }
+    },
+    {
+      "name": "event-dialog",
+      "type": "registry:ui",
+      "title": "Event dialog",
+      "description": "Create or edit an event: title, day, start and end with durations (or all day), repeat (daily, weekly, weekdays, monthly, yearly), colour, guests as chips, place and notes; deleting a repeat asks this one or the whole series.",
+      "dependencies": [
+        "@base-ui/react",
+        "date-fns",
+        "@date-fns/tz"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-i18n.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-i18n.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/mini-calendar.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/mini-calendar.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/date-picker.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/date-picker.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/event-dialog.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/event-dialog.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Event dialog",
+        "description": "Create or edit an event: title, day, start and end with durations (or all day), repeat (daily, weekly, weekdays, monthly, yearly), colour, guests as chips, place and notes; deleting a repeat asks this one or the whole series.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "calendar",
+          "agenda",
+          "schedule",
+          "date",
+          "booking",
+          "timezone",
+          "fr",
+          "en"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+/*
+ * Scroll Expand, from Cojeev UI (https://cojeev.com/ui).
+ * Copyright (c) 2026 Sanjay Kumar. MIT licence.
+ * Adapted for Dahomey Design: Dahomey tokens and paths. See THIRD_PARTY.md.
+ */
+@layer cojeev-states {
+.v-scroll-expand { width:100%; min-width:0; padding-block:var(--s-8); overflow:clip; }
+.v-scroll-expand__surface { width:100%; min-width:0; transform-origin:center; border-radius:var(--r-card-sm); background:var(--v-blue); color:var(--v-on-accent); overflow:hidden; }
+@media(prefers-reduced-motion:reduce) { .v-scroll-expand__surface { transform:none; } }
+
+}

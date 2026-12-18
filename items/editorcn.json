@@ -1,0 +1,2514 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dahomey",
+  "homepage": "https://design.dahomey.dev",
+  "items": [
+    {
+      "name": "ed-block-editor",
+      "type": "registry:ui",
+      "title": "Éditeur par blocs (base)",
+      "description": "La base des éditeurs par blocs : menu « / », menu flottant, poignées.",
+      "dependencies": [
+        "@floating-ui/dom",
+        "@tiptap/core",
+        "@tiptap/extension-color",
+        "@tiptap/extension-drag-handle-react",
+        "@tiptap/extension-drag-handle",
+        "@tiptap/extension-highlight",
+        "@tiptap/extension-image",
+        "@tiptap/extension-link",
+        "@tiptap/extension-placeholder",
+        "@tiptap/extension-table-cell",
+        "@tiptap/extension-table-header",
+        "@tiptap/extension-table-row",
+        "@tiptap/extension-table",
+        "@tiptap/extension-task-item",
+        "@tiptap/extension-task-list",
+        "@tiptap/extension-text-align",
+        "@tiptap/extension-text-style",
+        "@tiptap/extension-underline",
+        "@tiptap/pm",
+        "@tiptap/react",
+        "@tiptap/starter-kit",
+        "@tiptap/suggestion",
+        "class-variance-authority",
+        "clsx",
+        "tailwind-merge",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/editorcn/block-editor/index.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/block-editor/index.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/block-editor/block-editor.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/block-editor/block-editor.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/block-editor/bottom-bar.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/block-editor/bottom-bar.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/block-editor/style.css",
+          "type": "registry:style",
+          "target": "@components/dahomey/editorcn/block-editor/style.css"
+        },
+        {
+          "path": "registry/dahomey/editorcn/block-editor/bubble-menu/index.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/block-editor/bubble-menu/index.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/block-editor/bubble-menu/align-selector.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/block-editor/bubble-menu/align-selector.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/block-editor/bubble-menu/color-selector.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/block-editor/bubble-menu/color-selector.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/block-editor/bubble-menu/link-selector.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/block-editor/bubble-menu/link-selector.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/block-editor/bubble-menu/node-selector.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/block-editor/bubble-menu/node-selector.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/block-editor/bubble-menu/text-buttons.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/block-editor/bubble-menu/text-buttons.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/block-editor/bubble-menu/utils.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/block-editor/bubble-menu/utils.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/block-editor/core/commands.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/block-editor/core/commands.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/block-editor/core/context.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/block-editor/core/context.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/block-editor/core/labels.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/block-editor/core/labels.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/block-editor/core/types.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/block-editor/core/types.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/block-editor/extensions/index.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/block-editor/extensions/index.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/block-editor/extensions/slash-command/index.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/block-editor/extensions/slash-command/index.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/block-editor/extensions/slash-command/slash-command.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/block-editor/extensions/slash-command/slash-command.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/block-editor/extensions/slash-command/suggestion-list.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/block-editor/extensions/slash-command/suggestion-list.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/block-editor/extensions/slash-command/suggestion.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/block-editor/extensions/slash-command/suggestion.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/block-editor/icons/icon-types.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/block-editor/icons/icon-types.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/block-editor/icons/icons.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/block-editor/icons/icons.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/block-editor/icons/language-icons.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/block-editor/icons/language-icons.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/block-editor/ui/index.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/block-editor/ui/index.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/block-editor/ui/button-group.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/block-editor/ui/button-group.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/block-editor/ui/button.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/block-editor/ui/button.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/block-editor/ui/color-swatch.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/block-editor/ui/color-swatch.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/block-editor/ui/dropdown-icon.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/block-editor/ui/dropdown-icon.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/block-editor/ui/dropdown-item.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/block-editor/ui/dropdown-item.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/block-editor/ui/dropdown-separator.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/block-editor/ui/dropdown-separator.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/block-editor/ui/dropdown.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/block-editor/ui/dropdown.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/block-editor/ui/overlay.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/block-editor/ui/overlay.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/block-editor/ui/separator.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/block-editor/ui/separator.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/block-editor/ui/slash-menu-item.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/block-editor/ui/slash-menu-item.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/block-editor/ui/slash-menu-list.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/block-editor/ui/slash-menu-list.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/block-editor/ui/slash-menu-search-input.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/block-editor/ui/slash-menu-search-input.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/block-editor/ui/slash-menu-search.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/block-editor/ui/slash-menu-search.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/block-editor/ui/slash-menu.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/block-editor/ui/slash-menu.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/block-editor/ui/utils.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/block-editor/ui/utils.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/block-editor/icons/icon-placeholder.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/block-editor/icons/icon-placeholder.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "css": {
+        "@keyframes block-editor-bubble-pop-in": {
+          "0%": {
+            "opacity": "0",
+            "transform": "scale(0.98) translateY(6px)"
+          },
+          "100%": {
+            "opacity": "1",
+            "transform": "scale(1) translateY(0)"
+          }
+        },
+        "@keyframes block-editor-fade-in": {
+          "from": {
+            "opacity": "0"
+          },
+          "to": {
+            "opacity": "1"
+          }
+        },
+        "@keyframes block-editor-slide-in": {
+          "from": {
+            "opacity": "0",
+            "transform": "scale(0.96) translateY(-4px)"
+          },
+          "to": {
+            "opacity": "1",
+            "transform": "scale(1) translateY(0)"
+          }
+        }
+      },
+      "meta": {
+        "title": "Éditeur par blocs (base)",
+        "description": "La base des éditeurs par blocs : menu « / », menu flottant, poignées.",
+        "category": "composants",
+        "source": "editorcn",
+        "family": "editeurs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Abdullah Mukadam",
+        "review": [
+          "gradient",
+          "glow"
+        ]
+      }
+    },
+    {
+      "name": "ed-callout",
+      "type": "registry:ui",
+      "title": "Callout",
+      "description": "Info, tip, warning, danger, and note boxes that hold rich content. Switch the type or remove the callout from its icon menu, insert one from a toolbar button, or type > [!NOTE] to create one. Round-trips as GitHub alert syntax in markdown.",
+      "dependencies": [
+        "@tiptap/core",
+        "@tiptap/pm",
+        "@tiptap/react",
+        "clsx",
+        "lucide-react",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/editorcn/extensions/callout/index.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/callout/index.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/callout/menu.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/callout/menu.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/callout/slash-command-item.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/callout/slash-command-item.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/callout/style.css",
+          "type": "registry:style",
+          "target": "@components/dahomey/editorcn/extensions/callout/style.css"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/callout/toolbar.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/callout/toolbar.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/callout/utils.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/callout/utils.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/callout/view.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/callout/view.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/core/index.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/core/index.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/core/commands.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/core/commands.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/core/context.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/core/context.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/core/detection.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/core/detection.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/core/editor-state.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/core/editor-state.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/core/labels.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/core/labels.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/core/types.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/core/types.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/button.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/button.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/dropdown-content.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/dropdown-content.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/dropdown-item.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/dropdown-item.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/dropdown-menu.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/dropdown-menu.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/dropdown-pill.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/dropdown-pill.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/dropdown-separator.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/dropdown-separator.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/popover.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/popover.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/tooltip.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/tooltip.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/use-floating.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/use-floating.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/utils.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/utils.ts"
+        }
+      ],
+      "css": {
+        "@keyframes ext-pop-in": {
+          "from": {
+            "opacity": "0",
+            "translate": "var(--ext-slide-x, 0) var(--ext-slide-y, -0.5rem)",
+            "scale": "0.95"
+          },
+          "to": {
+            "opacity": "1",
+            "translate": "0 0",
+            "scale": "1"
+          }
+        },
+        "@keyframes ext-pop-out": {
+          "from": {
+            "opacity": "1",
+            "scale": "1"
+          },
+          "to": {
+            "opacity": "0",
+            "scale": "0.95"
+          }
+        }
+      },
+      "meta": {
+        "title": "Callout",
+        "description": "Info, tip, warning, danger, and note boxes that hold rich content. Switch the type or remove the callout from its icon menu, insert one from a toolbar button, or type > [!NOTE] to create one. Round-trips as GitHub alert syntax in markdown.",
+        "category": "composants",
+        "source": "editorcn",
+        "family": "editeurs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Abdullah Mukadam"
+      }
+    },
+    {
+      "name": "ed-code-block",
+      "type": "registry:ui",
+      "title": "Code Block",
+      "description": "A Notion-style code block with Shiki syntax highlighting, a searchable language menu, copy, wrap toggle, captions, Prettier formatting, and a live Mermaid diagram preview. Code stays editable in the editor, so undo and collaboration keep working.",
+      "dependencies": [
+        "@tiptap/core",
+        "@tiptap/extension-code-block",
+        "@tiptap/pm",
+        "@tiptap/react",
+        "clsx",
+        "lucide-react",
+        "prettier",
+        "shiki",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/editorcn/extensions/code-block/index.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/code-block/index.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/code-block/highlight.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/code-block/highlight.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/code-block/languages.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/code-block/languages.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/code-block/style.css",
+          "type": "registry:style",
+          "target": "@components/dahomey/editorcn/extensions/code-block/style.css"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/code-block/view.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/code-block/view.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/core/index.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/core/index.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/core/commands.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/core/commands.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/core/context.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/core/context.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/core/detection.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/core/detection.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/core/editor-state.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/core/editor-state.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/core/labels.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/core/labels.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/core/types.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/core/types.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/button.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/button.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/dropdown-content.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/dropdown-content.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/dropdown-item.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/dropdown-item.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/dropdown-menu.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/dropdown-menu.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/dropdown-pill.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/dropdown-pill.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/input.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/input.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/popover.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/popover.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/tooltip.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/tooltip.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/use-floating.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/use-floating.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/utils.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/utils.ts"
+        }
+      ],
+      "css": {
+        "@keyframes ext-pop-in": {
+          "from": {
+            "opacity": "0",
+            "translate": "var(--ext-slide-x, 0) var(--ext-slide-y, -0.5rem)",
+            "scale": "0.95"
+          },
+          "to": {
+            "opacity": "1",
+            "translate": "0 0",
+            "scale": "1"
+          }
+        },
+        "@keyframes ext-pop-out": {
+          "from": {
+            "opacity": "1",
+            "scale": "1"
+          },
+          "to": {
+            "opacity": "0",
+            "scale": "0.95"
+          }
+        }
+      },
+      "meta": {
+        "title": "Code Block",
+        "description": "A Notion-style code block with Shiki syntax highlighting, a searchable language menu, copy, wrap toggle, captions, Prettier formatting, and a live Mermaid diagram preview. Code stays editable in the editor, so undo and collaboration keep working.",
+        "category": "composants",
+        "source": "editorcn",
+        "family": "editeurs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Abdullah Mukadam",
+        "review": [
+          "glow"
+        ]
+      }
+    },
+    {
+      "name": "ed-comment-box",
+      "type": "registry:block",
+      "title": "Zone de commentaires",
+      "description": "Fil de commentaires : avatars, dates relatives, réactions emoji, réponses, mentions et éditeur pour publier.",
+      "dependencies": [
+        "@tiptap/core",
+        "@tiptap/extension-mention",
+        "@tiptap/extension-placeholder",
+        "@tiptap/pm",
+        "@tiptap/react",
+        "@tiptap/starter-kit",
+        "@tiptap/static-renderer",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ed-editor.json",
+        "https://design.dahomey.dev/r/ed-mention.json",
+        "https://design.dahomey.dev/r/ed-static-renderer.json",
+        "https://design.dahomey.dev/r/avatar.json",
+        "https://design.dahomey.dev/r/button.json",
+        "https://design.dahomey.dev/r/ed-dropdown-menu.json",
+        "https://design.dahomey.dev/r/kbd.json",
+        "https://design.dahomey.dev/r/ed-popover.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/editorcn/templates/comment-box/index.tsx",
+          "type": "registry:block",
+          "target": "@components/dahomey/editorcn/templates/comment-box/index.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/templates/comment-box/composer.tsx",
+          "type": "registry:block",
+          "target": "@components/dahomey/editorcn/templates/comment-box/composer.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/templates/comment-box/thread.tsx",
+          "type": "registry:block",
+          "target": "@components/dahomey/editorcn/templates/comment-box/thread.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/templates/comment-box/types.ts",
+          "type": "registry:block",
+          "target": "@components/dahomey/editorcn/templates/comment-box/types.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/templates/comment-box/utils.ts",
+          "type": "registry:block",
+          "target": "@components/dahomey/editorcn/templates/comment-box/utils.ts"
+        }
+      ],
+      "meta": {
+        "title": "Zone de commentaires",
+        "description": "Fil de commentaires : avatars, dates relatives, réactions emoji, réponses, mentions et éditeur pour publier.",
+        "category": "composants",
+        "source": "editorcn",
+        "family": "champs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Abdullah Mukadam"
+      }
+    },
+    {
+      "name": "ed-editor",
+      "type": "registry:ui",
+      "title": "Éditeur riche (base)",
+      "description": "La base des éditeurs à barre d'outils : contenu, barre, menu flottant, pied de page.",
+      "dependencies": [
+        "@base-ui/react",
+        "@tiptap/core",
+        "@tiptap/extension-character-count",
+        "@tiptap/extension-color",
+        "@tiptap/extension-highlight",
+        "@tiptap/extension-link",
+        "@tiptap/extension-placeholder",
+        "@tiptap/extension-subscript",
+        "@tiptap/extension-superscript",
+        "@tiptap/extension-text-align",
+        "@tiptap/extension-text-style",
+        "@tiptap/extension-underline",
+        "@tiptap/pm",
+        "@tiptap/react",
+        "@tiptap/starter-kit",
+        "class-variance-authority",
+        "clsx",
+        "tailwind-merge",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/editorcn/editor/index.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/editor/index.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/editor/content.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/editor/content.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/editor/footer.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/editor/footer.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/editor/rich-text-editor.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/editor/rich-text-editor.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/editor/style.css",
+          "type": "registry:style",
+          "target": "@components/dahomey/editorcn/editor/style.css"
+        },
+        {
+          "path": "registry/dahomey/editorcn/editor/bubble-menu/index.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/editor/bubble-menu/index.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/editor/bubble-menu/color-selector.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/editor/bubble-menu/color-selector.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/editor/bubble-menu/text-buttons.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/editor/bubble-menu/text-buttons.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/editor/bubble-menu/utils.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/editor/bubble-menu/utils.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/editor/controls/control.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/editor/controls/control.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/editor/controls/controls.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/editor/controls/controls.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/editor/controls/link-control.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/editor/controls/link-control.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/editor/controls/twitter-control.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/editor/controls/twitter-control.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/editor/controls/youtube-control.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/editor/controls/youtube-control.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/editor/core/context.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/editor/core/context.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/editor/core/labels.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/editor/core/labels.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/editor/core/types.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/editor/core/types.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/editor/extensions/index.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/editor/extensions/index.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/editor/extensions/link.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/editor/extensions/link.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/editor/extensions/resizable-node-view.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/editor/extensions/resizable-node-view.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/editor/icons/icon-types.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/editor/icons/icon-types.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/editor/icons/icons.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/editor/icons/icons.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/editor/icons/language-icons.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/editor/icons/language-icons.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/editor/primitives/button.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/editor/primitives/button.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/editor/primitives/dialog.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/editor/primitives/dialog.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/editor/primitives/input.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/editor/primitives/input.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/editor/primitives/popover.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/editor/primitives/popover.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/editor/primitives/toggle.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/editor/primitives/toggle.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/editor/primitives/tooltip.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/editor/primitives/tooltip.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/editor/toolbar/controls-group.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/editor/toolbar/controls-group.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/editor/toolbar/toolbar.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/editor/toolbar/toolbar.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/editor/ui/index.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/editor/ui/index.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/editor/ui/button-group.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/editor/ui/button-group.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/editor/ui/button.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/editor/ui/button.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/editor/ui/color-swatch.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/editor/ui/color-swatch.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/editor/ui/dropdown-icon.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/editor/ui/dropdown-icon.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/editor/ui/dropdown-item.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/editor/ui/dropdown-item.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/editor/ui/dropdown-separator.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/editor/ui/dropdown-separator.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/editor/ui/dropdown.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/editor/ui/dropdown.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/editor/ui/icon.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/editor/ui/icon.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/editor/ui/overlay.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/editor/ui/overlay.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/editor/ui/separator.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/editor/ui/separator.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/editor/ui/utils.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/editorcn/editor/ui/utils.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/editor/icons/icon-placeholder.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/editor/icons/icon-placeholder.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "css": {
+        "@keyframes rte-bubble-pop-in": {
+          "0%": {
+            "opacity": "0",
+            "transform": "scale(0.98) translateY(4px)"
+          },
+          "100%": {
+            "opacity": "1",
+            "transform": "scale(1) translateY(0)"
+          }
+        },
+        "@keyframes rte-toolbar-fade": {
+          "from": {
+            "--rte-toolbar-fade-start": "0px",
+            "--rte-toolbar-fade-end": "1.5rem"
+          },
+          "10%, 90%": {
+            "--rte-toolbar-fade-start": "1.5rem",
+            "--rte-toolbar-fade-end": "1.5rem"
+          },
+          "to": {
+            "--rte-toolbar-fade-start": "1.5rem",
+            "--rte-toolbar-fade-end": "0px"
+          }
+        },
+        "@property --rte-toolbar-fade-end": {
+          "syntax": "\"<length>\"",
+          "inherits": "false",
+          "initial-value": "0px"
+        },
+        "@property --rte-toolbar-fade-start": {
+          "syntax": "\"<length>\"",
+          "inherits": "false",
+          "initial-value": "0px"
+        }
+      },
+      "meta": {
+        "title": "Éditeur riche (base)",
+        "description": "La base des éditeurs à barre d'outils : contenu, barre, menu flottant, pied de page.",
+        "category": "composants",
+        "source": "editorcn",
+        "family": "editeurs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Abdullah Mukadam",
+        "review": [
+          "glow",
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "ed-email-composer",
+      "type": "registry:block",
+      "title": "Rédaction d'e-mail",
+      "description": "Fenêtre de rédaction d'e-mail : destinataire, objet, corps en texte riche et envoi.",
+      "dependencies": [
+        "@tiptap/core",
+        "@tiptap/extension-link",
+        "@tiptap/extension-placeholder",
+        "@tiptap/pm",
+        "@tiptap/react",
+        "@tiptap/starter-kit",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ed-editor.json",
+        "https://design.dahomey.dev/r/button.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/editorcn/templates/email-composer/index.tsx",
+          "type": "registry:block",
+          "target": "@components/dahomey/editorcn/templates/email-composer/index.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/templates/email-composer/toolbar.tsx",
+          "type": "registry:block",
+          "target": "@components/dahomey/editorcn/templates/email-composer/toolbar.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/templates/email-composer/types.ts",
+          "type": "registry:block",
+          "target": "@components/dahomey/editorcn/templates/email-composer/types.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/templates/email-composer/utils.ts",
+          "type": "registry:block",
+          "target": "@components/dahomey/editorcn/templates/email-composer/utils.ts"
+        }
+      ],
+      "meta": {
+        "title": "Rédaction d'e-mail",
+        "description": "Fenêtre de rédaction d'e-mail : destinataire, objet, corps en texte riche et envoi.",
+        "category": "composants",
+        "source": "editorcn",
+        "family": "champs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Abdullah Mukadam"
+      }
+    },
+    {
+      "name": "ed-emoji",
+      "type": "registry:ui",
+      "title": "Emoji",
+      "description": "Insert Unicode emoji by :shortcode:, from an inline suggestion list that searches names and keywords, or from a toolbar picker with categories, search, recents, and skin tones.",
+      "dependencies": [
+        "@tiptap/core",
+        "@tiptap/pm",
+        "@tiptap/react",
+        "@tiptap/suggestion",
+        "clsx",
+        "lucide-react",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/editorcn/extensions/core/index.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/core/index.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/core/commands.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/core/commands.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/core/context.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/core/context.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/core/detection.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/core/detection.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/core/editor-state.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/core/editor-state.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/core/labels.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/core/labels.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/core/types.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/core/types.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/emoji/index.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/emoji/index.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/emoji/data.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/emoji/data.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/emoji/emoji-list.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/emoji/emoji-list.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/emoji/picker-menu.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/emoji/picker-menu.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/emoji/picker.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/emoji/picker.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/emoji/slash-command-item.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/emoji/slash-command-item.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/emoji/toolbar.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/emoji/toolbar.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/emoji/utils.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/emoji/utils.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/button.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/button.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/dropdown-content.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/dropdown-content.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/dropdown-item.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/dropdown-item.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/dropdown-pill.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/dropdown-pill.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/popover-content.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/popover-content.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/popover.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/popover.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/tooltip.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/tooltip.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/use-floating.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/use-floating.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/utils.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/utils.ts"
+        }
+      ],
+      "css": {
+        "@keyframes ext-pop-in": {
+          "from": {
+            "opacity": "0",
+            "translate": "var(--ext-slide-x, 0) var(--ext-slide-y, -0.5rem)",
+            "scale": "0.95"
+          },
+          "to": {
+            "opacity": "1",
+            "translate": "0 0",
+            "scale": "1"
+          }
+        },
+        "@keyframes ext-pop-out": {
+          "from": {
+            "opacity": "1",
+            "scale": "1"
+          },
+          "to": {
+            "opacity": "0",
+            "scale": "0.95"
+          }
+        }
+      },
+      "meta": {
+        "title": "Emoji",
+        "description": "Insert Unicode emoji by :shortcode:, from an inline suggestion list that searches names and keywords, or from a toolbar picker with categories, search, recents, and skin tones.",
+        "category": "composants",
+        "source": "editorcn",
+        "family": "editeurs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Abdullah Mukadam",
+        "review": [
+          "glow"
+        ]
+      }
+    },
+    {
+      "name": "ed-full-block-editor",
+      "type": "registry:block",
+      "title": "Éditeur par blocs",
+      "description": "Éditeur par blocs façon page de notes : menu « / », poignées de déplacement, menu flottant, tâches, tableaux, encadrés, blocs repliables.",
+      "dependencies": [
+        "@tiptap/core",
+        "@tiptap/extension-color",
+        "@tiptap/extension-highlight",
+        "@tiptap/extension-link",
+        "@tiptap/extension-placeholder",
+        "@tiptap/extension-task-item",
+        "@tiptap/extension-task-list",
+        "@tiptap/extension-text-align",
+        "@tiptap/extension-text-style",
+        "@tiptap/extension-underline",
+        "@tiptap/pm",
+        "@tiptap/react",
+        "@tiptap/starter-kit"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ed-block-editor.json",
+        "https://design.dahomey.dev/r/ed-callout.json",
+        "https://design.dahomey.dev/r/ed-code-block.json",
+        "https://design.dahomey.dev/r/ed-image-placeholder.json",
+        "https://design.dahomey.dev/r/ed-markdown.json",
+        "https://design.dahomey.dev/r/ed-mention.json",
+        "https://design.dahomey.dev/r/ed-paste-cleanup.json",
+        "https://design.dahomey.dev/r/ed-table.json",
+        "https://design.dahomey.dev/r/ed-toggle.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/editorcn/templates/full-block-editor/index.tsx",
+          "type": "registry:block",
+          "target": "@components/dahomey/editorcn/templates/full-block-editor/index.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/templates/full-block-editor/slash-items.tsx",
+          "type": "registry:block",
+          "target": "@components/dahomey/editorcn/templates/full-block-editor/slash-items.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Éditeur par blocs",
+        "description": "Éditeur par blocs façon page de notes : menu « / », poignées de déplacement, menu flottant, tâches, tableaux, encadrés, blocs repliables.",
+        "category": "composants",
+        "source": "editorcn",
+        "family": "editeurs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Abdullah Mukadam"
+      }
+    },
+    {
+      "name": "ed-full-editor",
+      "type": "registry:block",
+      "title": "Éditeur de texte complet",
+      "description": "Éditeur à barre d'outils complète : mise en forme, titres, listes, alignement, liens, encadrés, blocs de code, tableaux, images, intégrations, mentions, export Markdown.",
+      "dependencies": [
+        "@tiptap/core",
+        "@tiptap/extension-character-count",
+        "@tiptap/extension-color",
+        "@tiptap/extension-highlight",
+        "@tiptap/extension-placeholder",
+        "@tiptap/extension-subscript",
+        "@tiptap/extension-superscript",
+        "@tiptap/extension-text-align",
+        "@tiptap/extension-text-style",
+        "@tiptap/extension-underline",
+        "@tiptap/pm",
+        "@tiptap/react",
+        "@tiptap/starter-kit"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ed-callout.json",
+        "https://design.dahomey.dev/r/ed-code-block.json",
+        "https://design.dahomey.dev/r/ed-editor.json",
+        "https://design.dahomey.dev/r/ed-image-placeholder.json",
+        "https://design.dahomey.dev/r/ed-markdown.json",
+        "https://design.dahomey.dev/r/ed-mention.json",
+        "https://design.dahomey.dev/r/ed-paste-cleanup.json",
+        "https://design.dahomey.dev/r/ed-table.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/editorcn/templates/full-editor/index.tsx",
+          "type": "registry:block",
+          "target": "@components/dahomey/editorcn/templates/full-editor/index.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/templates/full-editor/toolbar.tsx",
+          "type": "registry:block",
+          "target": "@components/dahomey/editorcn/templates/full-editor/toolbar.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Éditeur de texte complet",
+        "description": "Éditeur à barre d'outils complète : mise en forme, titres, listes, alignement, liens, encadrés, blocs de code, tableaux, images, intégrations, mentions, export Markdown.",
+        "category": "composants",
+        "source": "editorcn",
+        "family": "editeurs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Abdullah Mukadam"
+      }
+    },
+    {
+      "name": "ed-image-placeholder",
+      "type": "registry:ui",
+      "title": "Image Placeholder",
+      "description": "A Notion-style image placeholder node that lets you upload or embed an image by URL, with a resizable image node view and its own toolbar button.",
+      "dependencies": [
+        "@tiptap/core",
+        "@tiptap/extension-image",
+        "@tiptap/react",
+        "clsx",
+        "lucide-react",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/editorcn/extensions/core/index.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/core/index.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/core/commands.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/core/commands.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/core/context.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/core/context.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/core/detection.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/core/detection.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/core/editor-state.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/core/editor-state.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/core/labels.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/core/labels.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/core/types.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/core/types.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/image-placeholder/index.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/image-placeholder/index.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/image-placeholder/image-placeholder-node.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/image-placeholder/image-placeholder-node.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/image-placeholder/image.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/image-placeholder/image.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/image-placeholder/slash-command-item.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/image-placeholder/slash-command-item.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/image-placeholder/style.css",
+          "type": "registry:style",
+          "target": "@components/dahomey/editorcn/extensions/image-placeholder/style.css"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/image-placeholder/toolbar.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/image-placeholder/toolbar.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/button.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/button.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/dropdown-content.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/dropdown-content.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/dropdown-item.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/dropdown-item.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/dropdown-menu.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/dropdown-menu.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/dropdown-pill.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/dropdown-pill.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/dropdown-separator.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/dropdown-separator.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/input.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/input.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/popover-content.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/popover-content.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/popover.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/popover.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/separator.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/separator.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/tabs.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/tabs.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/tooltip.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/tooltip.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/use-floating.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/use-floating.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/utils.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/utils.ts"
+        }
+      ],
+      "css": {
+        "@keyframes ext-pop-in": {
+          "from": {
+            "opacity": "0",
+            "translate": "var(--ext-slide-x, 0) var(--ext-slide-y, -0.5rem)",
+            "scale": "0.95"
+          },
+          "to": {
+            "opacity": "1",
+            "translate": "0 0",
+            "scale": "1"
+          }
+        },
+        "@keyframes ext-pop-out": {
+          "from": {
+            "opacity": "1",
+            "scale": "1"
+          },
+          "to": {
+            "opacity": "0",
+            "scale": "0.95"
+          }
+        }
+      },
+      "meta": {
+        "title": "Image Placeholder",
+        "description": "A Notion-style image placeholder node that lets you upload or embed an image by URL, with a resizable image node view and its own toolbar button.",
+        "category": "composants",
+        "source": "editorcn",
+        "family": "editeurs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Abdullah Mukadam",
+        "review": [
+          "glow"
+        ]
+      }
+    },
+    {
+      "name": "ed-markdown",
+      "type": "registry:ui",
+      "title": "Markdown",
+      "description": "Load, store, and paste markdown. Wraps the official Tiptap markdown extension so editor.getMarkdown() and contentType: \"markdown\" work, adds an opt-in pasteMarkdown option, and ships a toolbar button to import, export, or copy markdown.",
+      "dependencies": [
+        "@tiptap/core",
+        "@tiptap/markdown",
+        "@tiptap/pm",
+        "@tiptap/react",
+        "clsx",
+        "lucide-react",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/editorcn/extensions/core/index.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/core/index.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/core/commands.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/core/commands.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/core/context.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/core/context.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/core/detection.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/core/detection.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/core/editor-state.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/core/editor-state.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/core/labels.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/core/labels.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/core/types.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/core/types.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/markdown/index.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/markdown/index.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/markdown/files.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/markdown/files.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/markdown/slash-command-items.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/markdown/slash-command-items.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/markdown/toolbar.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/markdown/toolbar.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/button.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/button.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/dropdown-item.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/dropdown-item.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/dropdown-pill.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/dropdown-pill.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/popover-content.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/popover-content.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/popover.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/popover.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/tooltip.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/tooltip.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/use-floating.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/use-floating.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/utils.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/utils.ts"
+        }
+      ],
+      "css": {
+        "@keyframes ext-pop-in": {
+          "from": {
+            "opacity": "0",
+            "translate": "var(--ext-slide-x, 0) var(--ext-slide-y, -0.5rem)",
+            "scale": "0.95"
+          },
+          "to": {
+            "opacity": "1",
+            "translate": "0 0",
+            "scale": "1"
+          }
+        },
+        "@keyframes ext-pop-out": {
+          "from": {
+            "opacity": "1",
+            "scale": "1"
+          },
+          "to": {
+            "opacity": "0",
+            "scale": "0.95"
+          }
+        }
+      },
+      "meta": {
+        "title": "Markdown",
+        "description": "Load, store, and paste markdown. Wraps the official Tiptap markdown extension so editor.getMarkdown() and contentType: \"markdown\" work, adds an opt-in pasteMarkdown option, and ships a toolbar button to import, export, or copy markdown.",
+        "category": "composants",
+        "source": "editorcn",
+        "family": "editeurs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Abdullah Mukadam"
+      }
+    },
+    {
+      "name": "ed-mention",
+      "type": "registry:ui",
+      "title": "Mention",
+      "description": "An @ picker that inserts inline mention nodes with a stable id and label. Items load from a sync or async source with debounce, loading and empty states, and keyboard navigation. Backspace removes the whole mention.",
+      "dependencies": [
+        "@tiptap/core",
+        "@tiptap/extension-mention",
+        "@tiptap/pm",
+        "@tiptap/react",
+        "@tiptap/suggestion",
+        "clsx",
+        "lucide-react",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/editorcn/extensions/core/index.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/core/index.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/core/commands.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/core/commands.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/core/context.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/core/context.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/core/detection.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/core/detection.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/core/editor-state.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/core/editor-state.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/core/labels.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/core/labels.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/core/types.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/core/types.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/mention/index.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/mention/index.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/mention/mention-list.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/mention/mention-list.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/mention/style.css",
+          "type": "registry:style",
+          "target": "@components/dahomey/editorcn/extensions/mention/style.css"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/dropdown-content.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/dropdown-content.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/dropdown-item.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/dropdown-item.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/dropdown-pill.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/dropdown-pill.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/utils.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/utils.ts"
+        }
+      ],
+      "css": {
+        "@keyframes ext-pop-in": {
+          "from": {
+            "opacity": "0",
+            "translate": "var(--ext-slide-x, 0) var(--ext-slide-y, -0.5rem)",
+            "scale": "0.95"
+          },
+          "to": {
+            "opacity": "1",
+            "translate": "0 0",
+            "scale": "1"
+          }
+        },
+        "@keyframes ext-pop-out": {
+          "from": {
+            "opacity": "1",
+            "scale": "1"
+          },
+          "to": {
+            "opacity": "0",
+            "scale": "0.95"
+          }
+        }
+      },
+      "meta": {
+        "title": "Mention",
+        "description": "An @ picker that inserts inline mention nodes with a stable id and label. Items load from a sync or async source with debounce, loading and empty states, and keyboard navigation. Backspace removes the whole mention.",
+        "category": "composants",
+        "source": "editorcn",
+        "family": "editeurs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Abdullah Mukadam"
+      }
+    },
+    {
+      "name": "ed-note-page",
+      "type": "registry:block",
+      "title": "Page de notes",
+      "description": "Page de notes avec titre éditable et éditeur par blocs : listes, tâches, citations, blocs repliables.",
+      "dependencies": [
+        "@tiptap/core",
+        "@tiptap/extension-placeholder",
+        "@tiptap/extension-task-item",
+        "@tiptap/extension-task-list",
+        "@tiptap/pm",
+        "@tiptap/react",
+        "@tiptap/starter-kit",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ed-block-editor.json",
+        "https://design.dahomey.dev/r/ed-toggle.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/editorcn/templates/note-page/index.tsx",
+          "type": "registry:block",
+          "target": "@components/dahomey/editorcn/templates/note-page/index.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/templates/note-page/title.tsx",
+          "type": "registry:block",
+          "target": "@components/dahomey/editorcn/templates/note-page/title.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/templates/note-page/types.ts",
+          "type": "registry:block",
+          "target": "@components/dahomey/editorcn/templates/note-page/types.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/templates/note-page/utils.ts",
+          "type": "registry:block",
+          "target": "@components/dahomey/editorcn/templates/note-page/utils.ts"
+        }
+      ],
+      "meta": {
+        "title": "Page de notes",
+        "description": "Page de notes avec titre éditable et éditeur par blocs : listes, tâches, citations, blocs repliables.",
+        "category": "composants",
+        "source": "editorcn",
+        "family": "editeurs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Abdullah Mukadam"
+      }
+    },
+    {
+      "name": "ed-paste-cleanup",
+      "type": "registry:ui",
+      "title": "Paste Cleanup",
+      "description": "Cleans HTML pasted from Google Docs, Notion, Word, and web pages. Strips classes, ids, fonts, and colors, keeps bold, italic, underline, and links, turns Word list paragraphs into real nested lists, and drops empty paragraphs.",
+      "dependencies": [
+        "@tiptap/core",
+        "@tiptap/pm",
+        "@tiptap/react",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/editorcn/extensions/core/index.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/core/index.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/core/commands.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/core/commands.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/core/context.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/core/context.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/core/detection.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/core/detection.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/core/editor-state.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/core/editor-state.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/core/labels.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/core/labels.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/core/types.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/core/types.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/paste-cleanup/index.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/paste-cleanup/index.ts"
+        }
+      ],
+      "meta": {
+        "title": "Paste Cleanup",
+        "description": "Cleans HTML pasted from Google Docs, Notion, Word, and web pages. Strips classes, ids, fonts, and colors, keeps bold, italic, underline, and links, turns Word list paragraphs into real nested lists, and drops empty paragraphs.",
+        "category": "composants",
+        "source": "editorcn",
+        "family": "editeurs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Abdullah Mukadam"
+      }
+    },
+    {
+      "name": "ed-rich-text-field",
+      "type": "registry:block",
+      "title": "Champ de texte riche",
+      "description": "Champ de formulaire en texte riche : libellé, aide, erreur, petite barre d'outils et compteur de caractères.",
+      "dependencies": [
+        "@tiptap/core",
+        "@tiptap/extension-character-count",
+        "@tiptap/extension-link",
+        "@tiptap/extension-placeholder",
+        "@tiptap/pm",
+        "@tiptap/react",
+        "@tiptap/starter-kit"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ed-editor.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/editorcn/templates/rich-text-field/index.tsx",
+          "type": "registry:block",
+          "target": "@components/dahomey/editorcn/templates/rich-text-field/index.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/templates/rich-text-field/toolbar.tsx",
+          "type": "registry:block",
+          "target": "@components/dahomey/editorcn/templates/rich-text-field/toolbar.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/templates/rich-text-field/types.ts",
+          "type": "registry:block",
+          "target": "@components/dahomey/editorcn/templates/rich-text-field/types.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/templates/rich-text-field/utils.ts",
+          "type": "registry:block",
+          "target": "@components/dahomey/editorcn/templates/rich-text-field/utils.ts"
+        }
+      ],
+      "meta": {
+        "title": "Champ de texte riche",
+        "description": "Champ de formulaire en texte riche : libellé, aide, erreur, petite barre d'outils et compteur de caractères.",
+        "category": "composants",
+        "source": "editorcn",
+        "family": "champs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Abdullah Mukadam"
+      }
+    },
+    {
+      "name": "ed-simple-document-editor",
+      "type": "registry:block",
+      "title": "Éditeur de document",
+      "description": "Éditeur de document avec en-tête, collaborateurs, partage, barre d'outils, polices, raccourcis et export Markdown.",
+      "dependencies": [
+        "@tiptap/core",
+        "@tiptap/extension-color",
+        "@tiptap/extension-font-family",
+        "@tiptap/extension-highlight",
+        "@tiptap/extension-link",
+        "@tiptap/extension-placeholder",
+        "@tiptap/extension-subscript",
+        "@tiptap/extension-superscript",
+        "@tiptap/extension-task-item",
+        "@tiptap/extension-task-list",
+        "@tiptap/extension-text-align",
+        "@tiptap/extension-text-style",
+        "@tiptap/markdown",
+        "@tiptap/pm",
+        "@tiptap/react",
+        "@tiptap/starter-kit",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ed-code-block.json",
+        "https://design.dahomey.dev/r/ed-editor.json",
+        "https://design.dahomey.dev/r/ed-image-placeholder.json",
+        "https://design.dahomey.dev/r/ed-markdown.json",
+        "https://design.dahomey.dev/r/ed-paste-cleanup.json",
+        "https://design.dahomey.dev/r/ed-table.json",
+        "https://design.dahomey.dev/r/avatar.json",
+        "https://design.dahomey.dev/r/button.json",
+        "https://design.dahomey.dev/r/ed-dropdown-menu.json",
+        "https://design.dahomey.dev/r/kbd.json",
+        "https://design.dahomey.dev/r/ed-popover.json",
+        "https://design.dahomey.dev/r/tooltip.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/editorcn/templates/simple-document-editor/index.tsx",
+          "type": "registry:block",
+          "target": "@components/dahomey/editorcn/templates/simple-document-editor/index.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/templates/simple-document-editor/constants.ts",
+          "type": "registry:block",
+          "target": "@components/dahomey/editorcn/templates/simple-document-editor/constants.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/templates/simple-document-editor/header.tsx",
+          "type": "registry:block",
+          "target": "@components/dahomey/editorcn/templates/simple-document-editor/header.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/templates/simple-document-editor/shortcuts.tsx",
+          "type": "registry:block",
+          "target": "@components/dahomey/editorcn/templates/simple-document-editor/shortcuts.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/templates/simple-document-editor/toolbar.tsx",
+          "type": "registry:block",
+          "target": "@components/dahomey/editorcn/templates/simple-document-editor/toolbar.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/templates/simple-document-editor/types.ts",
+          "type": "registry:block",
+          "target": "@components/dahomey/editorcn/templates/simple-document-editor/types.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/templates/simple-document-editor/utils.ts",
+          "type": "registry:block",
+          "target": "@components/dahomey/editorcn/templates/simple-document-editor/utils.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Éditeur de document",
+        "description": "Éditeur de document avec en-tête, collaborateurs, partage, barre d'outils, polices, raccourcis et export Markdown.",
+        "category": "composants",
+        "source": "editorcn",
+        "family": "editeurs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Abdullah Mukadam",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "ed-static-renderer",
+      "type": "registry:ui",
+      "title": "Static Renderer",
+      "description": "Read-only rendering and styling for HTML produced by editor and block-editor.",
+      "dependencies": [
+        "@tiptap/core",
+        "@tiptap/pm",
+        "@tiptap/static-renderer",
+        "clsx",
+        "tailwind-merge",
+        "xss"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/editorcn/static-renderer/index.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/static-renderer/index.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/static-renderer/highlight.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/static-renderer/highlight.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/static-renderer/sanitize.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/editorcn/static-renderer/sanitize.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/static-renderer/static-renderer.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/static-renderer/static-renderer.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/static-renderer/style.css",
+          "type": "registry:style",
+          "target": "@components/dahomey/editorcn/static-renderer/style.css"
+        },
+        {
+          "path": "registry/dahomey/editorcn/static-renderer/lib/utils.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/editorcn/static-renderer/lib/utils.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Static Renderer",
+        "description": "Read-only rendering and styling for HTML produced by editor and block-editor.",
+        "category": "composants",
+        "source": "editorcn",
+        "family": "editeurs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Abdullah Mukadam"
+      }
+    },
+    {
+      "name": "ed-table",
+      "type": "registry:ui",
+      "title": "Table",
+      "description": "A table node with a toolbar that inserts tables from a grid-size picker, lets you add or delete rows and columns, merge and split cells, toggle the header row, and manage rows and columns from hover context handles. Columns are resizable.",
+      "dependencies": [
+        "@tiptap/core",
+        "@tiptap/extension-table-cell",
+        "@tiptap/extension-table-header",
+        "@tiptap/extension-table-row",
+        "@tiptap/extension-table",
+        "@tiptap/react",
+        "clsx",
+        "lucide-react",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/editorcn/extensions/core/index.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/core/index.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/core/commands.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/core/commands.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/core/context.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/core/context.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/core/detection.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/core/detection.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/core/editor-state.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/core/editor-state.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/core/labels.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/core/labels.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/core/types.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/core/types.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/table/index.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/table/index.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/table/actions.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/table/actions.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/table/slash-command-item.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/table/slash-command-item.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/table/style.css",
+          "type": "registry:style",
+          "target": "@components/dahomey/editorcn/extensions/table/style.css"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/table/table-hover-overlay.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/table/table-hover-overlay.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/table/toolbar.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/table/toolbar.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/button.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/button.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/dropdown-content.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/dropdown-content.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/dropdown-item.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/dropdown-item.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/dropdown-menu.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/dropdown-menu.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/dropdown-pill.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/dropdown-pill.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/dropdown-separator.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/dropdown-separator.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/popover-content.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/popover-content.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/popover.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/popover.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/separator.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/separator.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/tooltip.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/tooltip.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/use-floating.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/use-floating.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/ui/utils.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/ui/utils.ts"
+        }
+      ],
+      "css": {
+        "@keyframes ext-pop-in": {
+          "from": {
+            "opacity": "0",
+            "translate": "var(--ext-slide-x, 0) var(--ext-slide-y, -0.5rem)",
+            "scale": "0.95"
+          },
+          "to": {
+            "opacity": "1",
+            "translate": "0 0",
+            "scale": "1"
+          }
+        },
+        "@keyframes ext-pop-out": {
+          "from": {
+            "opacity": "1",
+            "scale": "1"
+          },
+          "to": {
+            "opacity": "0",
+            "scale": "0.95"
+          }
+        },
+        "@keyframes ext-table-pop-in": {
+          "from": {
+            "opacity": "0",
+            "scale": "0.9"
+          },
+          "to": {
+            "opacity": "1",
+            "scale": "1"
+          }
+        }
+      },
+      "meta": {
+        "title": "Table",
+        "description": "A table node with a toolbar that inserts tables from a grid-size picker, lets you add or delete rows and columns, merge and split cells, toggle the header row, and manage rows and columns from hover context handles. Columns are resizable.",
+        "category": "composants",
+        "source": "editorcn",
+        "family": "editeurs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Abdullah Mukadam"
+      }
+    },
+    {
+      "name": "ed-toggle",
+      "type": "registry:ui",
+      "title": "Toggle",
+      "description": "A Notion-style collapsible section that holds any block content, including other toggles. Click the triangle to collapse or expand, insert one from the slash menu or by typing +++ on an empty line, and press Enter in the title to jump into the content. The open state is saved with the document and native details HTML keeps it working in the static renderer without JavaScript.",
+      "dependencies": [
+        "@tiptap/core",
+        "@tiptap/extension-details",
+        "@tiptap/extension-gapcursor",
+        "@tiptap/pm",
+        "@tiptap/react",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/editorcn/extensions/core/index.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/core/index.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/core/commands.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/core/commands.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/core/context.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/core/context.tsx"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/core/detection.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/core/detection.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/core/editor-state.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/core/editor-state.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/core/labels.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/core/labels.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/core/types.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/core/types.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/toggle/index.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/toggle/index.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/toggle/slash-command-item.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/editorcn/extensions/toggle/slash-command-item.ts"
+        },
+        {
+          "path": "registry/dahomey/editorcn/extensions/toggle/style.css",
+          "type": "registry:style",
+          "target": "@components/dahomey/editorcn/extensions/toggle/style.css"
+        }
+      ],
+      "meta": {
+        "title": "Toggle",
+        "description": "A Notion-style collapsible section that holds any block content, including other toggles. Click the triangle to collapse or expand, insert one from the slash menu or by typing +++ on an empty line, and press Enter in the title to jump into the content. The open state is saved with the document and native details HTML keeps it working in the static renderer without JavaScript.",
+        "category": "composants",
+        "source": "editorcn",
+        "family": "editeurs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Abdullah Mukadam"
+      }
+    },
+    {
+      "name": "ed-popover",
+      "type": "registry:ui",
+      "title": "popover",
+      "description": "",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/editorcn/popover.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/editorcn/popover.tsx"
+        }
+      ],
+      "meta": {
+        "title": "popover",
+        "description": "",
+        "category": "composants",
+        "source": "editorcn",
+        "family": "editeurs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Abdullah Mukadam"
+      }
+    },
+    {
+      "name": "ed-dropdown-menu",
+      "type": "registry:ui",
+      "title": "dropdown-menu",
+      "description": "",
+      "dependencies": [
+        "@base-ui/react",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/editorcn/dropdown-menu.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/editorcn/dropdown-menu.tsx"
+        }
+      ],
+      "meta": {
+        "title": "dropdown-menu",
+        "description": "",
+        "category": "composants",
+        "source": "editorcn",
+        "family": "editeurs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Abdullah Mukadam"
+      }
+    }
+  ]
+}

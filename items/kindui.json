@@ -1,0 +1,567 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dahomey",
+  "homepage": "https://design.dahomey.dev",
+  "items": [
+    {
+      "name": "kind-area-chart",
+      "type": "registry:ui",
+      "title": "Area Chart",
+      "description": "Monthly visitors as one filled area, with a tooltip and legend.",
+      "dependencies": [
+        "@kind-ui/charts@0.5.1",
+        "recharts",
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/kindui/area-chart.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/kindui/area-chart.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "css": {
+        "@source \"../node_modules/@kind-ui/charts/dist\"": {}
+      },
+      "docs": "Kind UI charts style themselves with Tailwind classes from @kind-ui/charts. Your stylesheet now has @source \"../node_modules/@kind-ui/charts/dist\"; adjust the path if your CSS file is not in app/.",
+      "meta": {
+        "title": "Area Chart",
+        "description": "Monthly visitors as one filled area, with a tooltip and legend.",
+        "category": "graphiques",
+        "source": "kindui",
+        "family": "courbes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Bhavesh Chowdhury"
+      }
+    },
+    {
+      "name": "kind-bar-chart",
+      "type": "registry:ui",
+      "title": "Bar Chart",
+      "description": "Weekly orders across five locations, dimming the other bars on hover.",
+      "dependencies": [
+        "@kind-ui/charts@0.5.1",
+        "recharts",
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/kindui/bar-chart.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/kindui/bar-chart.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "css": {
+        "@source \"../node_modules/@kind-ui/charts/dist\"": {}
+      },
+      "docs": "Kind UI charts style themselves with Tailwind classes from @kind-ui/charts. Your stylesheet now has @source \"../node_modules/@kind-ui/charts/dist\"; adjust the path if your CSS file is not in app/.",
+      "meta": {
+        "title": "Bar Chart",
+        "description": "Weekly orders across five locations, dimming the other bars on hover.",
+        "category": "graphiques",
+        "source": "kindui",
+        "family": "barres",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Bhavesh Chowdhury"
+      }
+    },
+    {
+      "name": "kind-box-plot-chart",
+      "type": "registry:ui",
+      "title": "Box Plot",
+      "description": "Response times for three pages, with quartiles, whiskers and outliers.",
+      "dependencies": [
+        "@kind-ui/charts@0.5.1",
+        "recharts",
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/kindui/box-plot-chart.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/kindui/box-plot-chart.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "css": {
+        "@source \"../node_modules/@kind-ui/charts/dist\"": {}
+      },
+      "docs": "Kind UI charts style themselves with Tailwind classes from @kind-ui/charts. Your stylesheet now has @source \"../node_modules/@kind-ui/charts/dist\"; adjust the path if your CSS file is not in app/.",
+      "meta": {
+        "title": "Box Plot",
+        "description": "Response times for three pages, with quartiles, whiskers and outliers.",
+        "category": "graphiques",
+        "source": "kindui",
+        "family": "distributions",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Bhavesh Chowdhury"
+      }
+    },
+    {
+      "name": "kind-combo-chart",
+      "type": "registry:ui",
+      "title": "Combo Chart",
+      "description": "Shipped units as bars, with capacity as an area and a dashed target line.",
+      "dependencies": [
+        "@kind-ui/charts@0.5.1",
+        "recharts",
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/kindui/combo-chart.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/kindui/combo-chart.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "css": {
+        "@source \"../node_modules/@kind-ui/charts/dist\"": {}
+      },
+      "docs": "Kind UI charts style themselves with Tailwind classes from @kind-ui/charts. Your stylesheet now has @source \"../node_modules/@kind-ui/charts/dist\"; adjust the path if your CSS file is not in app/.",
+      "meta": {
+        "title": "Combo Chart",
+        "description": "Shipped units as bars, with capacity as an area and a dashed target line.",
+        "category": "graphiques",
+        "source": "kindui",
+        "family": "courbes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Bhavesh Chowdhury"
+      }
+    },
+    {
+      "name": "kind-histogram-chart",
+      "type": "registry:ui",
+      "title": "Histogram",
+      "description": "Response times counted into five 40 ms intervals.",
+      "dependencies": [
+        "@kind-ui/charts@0.5.1",
+        "recharts",
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/kindui/histogram-chart.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/kindui/histogram-chart.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "css": {
+        "@source \"../node_modules/@kind-ui/charts/dist\"": {}
+      },
+      "docs": "Kind UI charts style themselves with Tailwind classes from @kind-ui/charts. Your stylesheet now has @source \"../node_modules/@kind-ui/charts/dist\"; adjust the path if your CSS file is not in app/.",
+      "meta": {
+        "title": "Histogram",
+        "description": "Response times counted into five 40 ms intervals.",
+        "category": "graphiques",
+        "source": "kindui",
+        "family": "distributions",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Bhavesh Chowdhury"
+      }
+    },
+    {
+      "name": "kind-line-chart",
+      "type": "registry:ui",
+      "title": "Line Chart",
+      "description": "Monthly visitors as one smooth line, with a tooltip and legend.",
+      "dependencies": [
+        "@kind-ui/charts@0.5.1",
+        "recharts",
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/kindui/line-chart.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/kindui/line-chart.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "css": {
+        "@source \"../node_modules/@kind-ui/charts/dist\"": {}
+      },
+      "docs": "Kind UI charts style themselves with Tailwind classes from @kind-ui/charts. Your stylesheet now has @source \"../node_modules/@kind-ui/charts/dist\"; adjust the path if your CSS file is not in app/.",
+      "meta": {
+        "title": "Line Chart",
+        "description": "Monthly visitors as one smooth line, with a tooltip and legend.",
+        "category": "graphiques",
+        "source": "kindui",
+        "family": "courbes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Bhavesh Chowdhury"
+      }
+    },
+    {
+      "name": "kind-radar-chart",
+      "type": "registry:ui",
+      "title": "Radar Chart",
+      "description": "Two products scored on six traits out of 100, with a tooltip and a legend.",
+      "dependencies": [
+        "@kind-ui/charts@0.5.1",
+        "recharts",
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/kindui/radar-chart.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/kindui/radar-chart.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "css": {
+        "@source \"../node_modules/@kind-ui/charts/dist\"": {}
+      },
+      "docs": "Kind UI charts style themselves with Tailwind classes from @kind-ui/charts. Your stylesheet now has @source \"../node_modules/@kind-ui/charts/dist\"; adjust the path if your CSS file is not in app/.",
+      "meta": {
+        "title": "Radar Chart",
+        "description": "Two products scored on six traits out of 100, with a tooltip and a legend.",
+        "category": "graphiques",
+        "source": "kindui",
+        "family": "parts",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Bhavesh Chowdhury"
+      }
+    },
+    {
+      "name": "kind-sankey-chart",
+      "type": "registry:ui",
+      "title": "Sankey Chart",
+      "description": "Energy flowing from two sources through two zones to two uses.",
+      "dependencies": [
+        "@kind-ui/charts@0.5.1",
+        "recharts",
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/kindui/sankey-chart.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/kindui/sankey-chart.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "css": {
+        "@source \"../node_modules/@kind-ui/charts/dist\"": {}
+      },
+      "docs": "Kind UI charts style themselves with Tailwind classes from @kind-ui/charts. Your stylesheet now has @source \"../node_modules/@kind-ui/charts/dist\"; adjust the path if your CSS file is not in app/.",
+      "meta": {
+        "title": "Sankey Chart",
+        "description": "Energy flowing from two sources through two zones to two uses.",
+        "category": "graphiques",
+        "source": "kindui",
+        "family": "flux",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Bhavesh Chowdhury"
+      }
+    },
+    {
+      "name": "kind-scatter-chart",
+      "type": "registry:ui",
+      "title": "Scatter Chart",
+      "description": "Task latency against acceptance rate for two groups of points.",
+      "dependencies": [
+        "@kind-ui/charts@0.5.1",
+        "recharts",
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/kindui/scatter-chart.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/kindui/scatter-chart.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "css": {
+        "@source \"../node_modules/@kind-ui/charts/dist\"": {}
+      },
+      "docs": "Kind UI charts style themselves with Tailwind classes from @kind-ui/charts. Your stylesheet now has @source \"../node_modules/@kind-ui/charts/dist\"; adjust the path if your CSS file is not in app/.",
+      "meta": {
+        "title": "Scatter Chart",
+        "description": "Task latency against acceptance rate for two groups of points.",
+        "category": "graphiques",
+        "source": "kindui",
+        "family": "distributions",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Bhavesh Chowdhury"
+      }
+    },
+    {
+      "name": "kind-waterfall-chart",
+      "type": "registry:ui",
+      "title": "Waterfall Chart",
+      "description": "Cash moving from a $120k opening balance to a $95k close.",
+      "dependencies": [
+        "@kind-ui/charts@0.5.1",
+        "recharts",
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/kindui/waterfall-chart.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/kindui/waterfall-chart.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "css": {
+        "@source \"../node_modules/@kind-ui/charts/dist\"": {}
+      },
+      "docs": "Kind UI charts style themselves with Tailwind classes from @kind-ui/charts. Your stylesheet now has @source \"../node_modules/@kind-ui/charts/dist\"; adjust the path if your CSS file is not in app/.",
+      "meta": {
+        "title": "Waterfall Chart",
+        "description": "Cash moving from a $120k opening balance to a $95k close.",
+        "category": "graphiques",
+        "source": "kindui",
+        "family": "barres",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Bhavesh Chowdhury"
+      }
+    }
+  ]
+}

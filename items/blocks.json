@@ -1,0 +1,277 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dahomey",
+  "homepage": "https://design.dahomey.dev",
+  "items": [
+    {
+      "name": "diamond",
+      "type": "registry:ui",
+      "title": "Diamond",
+      "description": "The Dahomey diamond: a 7 px square turned 45°, filled with --primary or outlined (background with a hairline). The mark of the signature pieces. Props: outline, size.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/ui/diamond.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ui/diamond.tsx"
+        }
+      ]
+    },
+    {
+      "name": "chamfer-frame",
+      "type": "registry:ui",
+      "title": "Chamfer frame",
+      "description": "A frame with its top-left and bottom-right corners cut, a hairline rim that follows the cuts, and registration marks (a cross and a diamond) on the two other corners, hidden under 640 px of frame width. Tones: surface (theme tint) and graphite (a dark panel in both modes). Props: tone, marks, cut, innerClassName.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/ui/chamfer-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ui/chamfer-frame.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/ui/diamond.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ui/diamond.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)"
+        },
+        "light": {
+          "surface-1": "#ffffff"
+        },
+        "dark": {
+          "surface-1": "#151610"
+        }
+      }
+    },
+    {
+      "name": "chamfer-cta",
+      "type": "registry:ui",
+      "title": "Chamfer cta",
+      "description": "ChamferCta: a link (or a button without href) with its bottom-right corner cut, uppercase label, a fill that wipes in from the left on hover and focus, an arrow that slides in. Tones ink and accent (--primary), sizes sm and md. ChamferLink: a quiet text link that shifts right with a diamond and an underline.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/ui/chamfer-cta.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ui/chamfer-cta.tsx"
+        }
+      ]
+    },
+    {
+      "name": "page-rails",
+      "type": "registry:ui",
+      "title": "Page rails",
+      "description": "Four vertical hairlines on each side of the content column, fixed behind the page, that fade out while the page footer (any selector) is on screen. Shown from 1024 px. Props: half, gutter, hideWhen, position.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/ui/page-rails.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ui/page-rails.tsx"
+        }
+      ]
+    },
+    {
+      "name": "focus-frame-button",
+      "type": "registry:ui",
+      "title": "Focus frame button",
+      "description": "A button in a frame of eight hairline rails: on hover and focus the rails retract, four corner brackets close in, the label rolls up and an arrow slides in. Pure CSS, still under prefers-reduced-motion; a link with href. Adapted from Tween UI (MIT).",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/ui/focus-frame-button.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ui/focus-frame-button.tsx"
+        }
+      ]
+    },
+    {
+      "name": "slant-morph-button",
+      "type": "registry:ui",
+      "title": "Slant morph button",
+      "description": "A label and an arrow tile joined by a slanted seam: on hover or keyboard focus the slant swings to the other side (seam and tile morph together, animated by motion), the colours swap and the arrow slides through. The morph runs only with a fine pointer and never under prefers-reduced-motion. Behaviour after Tween UI (MIT), without GSAP.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/ui/slant-morph-button.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ui/slant-morph-button.tsx"
+        }
+      ]
+    },
+    {
+      "name": "icon-trail-button",
+      "type": "registry:ui",
+      "title": "Icon trail button",
+      "description": "A pill button whose knob sweeps across with a trail of chevrons on hover or keyboard focus, then parks on the right while the label slides the other way. Touch screens only press. Adapted from Tween UI (MIT).",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/ui/icon-trail-button.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ui/icon-trail-button.tsx"
+        }
+      ]
+    },
+    {
+      "name": "loader-line-fold",
+      "type": "registry:ui",
+      "title": "Loader line fold",
+      "description": "An intro loader on motion: a wordmark rises letter by letter over a dark panel while a hairline fills to 100 % with a counter, the local time and a credit; then the line folds to the middle and the panel opens from the centre onto the page, which settles from a slight zoom. Section or fullscreen, once per visit with `once`, aria-busy, skipped under prefers-reduced-motion. Choreography after Tween UI (MIT), without GSAP.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/ui/loader-line-fold.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ui/loader-line-fold.tsx"
+        }
+      ]
+    },
+    {
+      "name": "ticket-footer",
+      "type": "registry:block",
+      "title": "Ticket footer",
+      "description": "A site footer built like a ticket on a ruled grid: numbered section index, typed eyebrow, headline revealed line by line, chamfered call to action, a wire globe to spin, link groups, a ticket stub to punch, a status toggle, an odometer, a blurb that decodes and a giant halftone wordmark, then the legal line. Container queries, themed by the Dahomey tokens, still under prefers-reduced-motion. Adapted from « ticket-stub-footer » by @kedhareswer on 21st.dev (MIT).",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/blocks/ticket-footer.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/blocks/ticket-footer.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/ui/dga.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ui/dga.ts"
+        }
+      ]
+    },
+    {
+      "name": "nav-dropdown",
+      "type": "registry:block",
+      "title": "Nav dropdown",
+      "description": "A navigation dropdown: a trigger that opens a panel of described links. Hover with a fine pointer, click everywhere; closes on a click outside, Escape (focus back on the trigger) and after a pick. Current link marked with a diamond and aria-current.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/blocks/nav-dropdown.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/blocks/nav-dropdown.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/ui/diamond.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ui/diamond.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18"
+        }
+      }
+    },
+    {
+      "name": "mobile-menu",
+      "type": "registry:block",
+      "title": "Mobile menu",
+      "description": "A small-screen menu: a burger that folds into a cross opens a panel of link groups that slide in one after the other, with an optional full-width action. Closes on a pick, a click outside and Escape; fades only under prefers-reduced-motion.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/blocks/mobile-menu.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/blocks/mobile-menu.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/ui/diamond.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ui/diamond.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f"
+        }
+      }
+    },
+    {
+      "name": "floating-header",
+      "type": "registry:block",
+      "title": "Floating header",
+      "description": "A floating site header: brand, a dropdown and links centred, a chamfered call to action. Tightens onto a tint once the page scrolls; under 768 px of its own width the links fold into the burger menu. Sticky by default.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/blocks/floating-header.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/blocks/floating-header.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/blocks/nav-dropdown.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/blocks/nav-dropdown.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/blocks/mobile-menu.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/blocks/mobile-menu.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/ui/chamfer-cta.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ui/chamfer-cta.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/ui/diamond.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ui/diamond.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f"
+        }
+      }
+    }
+  ]
+}
