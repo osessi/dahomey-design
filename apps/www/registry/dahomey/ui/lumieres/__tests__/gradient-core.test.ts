@@ -68,7 +68,7 @@ describe("normalizeGradient", () => {
     expect(g.stops[0].color).toBe("#000");
     const many = normalizeGradient({ kind: "mesh", points: Array.from({ length: 12 }, () => ({ color: "#123456", x: 200, y: -3 })) });
     expect(many.points).toHaveLength(8);
-    expect(many.points[0]).toEqual({ color: "#123456", x: 100, y: 0 });
+    expect(many.points[0]).toEqual({ color: "#123456", x: 150, y: -3 });
   });
 
   it("falls back to a linear gradient for an unknown kind", () => {
@@ -78,12 +78,12 @@ describe("normalizeGradient", () => {
 
 describe("CSS, Tailwind and JSX output", () => {
   it("writes each kind", () => {
-    expect(gradientCss(linear(["#ff0000", "#ff8800"]), { smooth: false })).toBe("linear-gradient(90deg, #ff0000 0%, #ff8800 100%)");
-    expect(gradientCss(normalizeGradient({ kind: "radial", shape: "circle", center: { x: 30, y: 70 }, stops: evenStops(["#fff", "#000"]) }), { smooth: false })).toBe(
-      "radial-gradient(circle at 30% 70%, #fff 0%, #000 100%)",
+    expect(gradientCss(linear(["#c4521a", "#b04a18"]), { oklab: false })).toBe("linear-gradient(90deg, #c4521a 0%, #b04a18 100%)");
+    expect(gradientCss(normalizeGradient({ kind: "radial", shape: "circle", center: { x: 30, y: 70 }, stops: evenStops(["#fff", "#000"]) }))).toBe(
+      "radial-gradient(in oklab circle at 30% 70%, #fff 0%, #000 100%)",
     );
-    expect(gradientCss(normalizeGradient({ kind: "conic", angle: 45, stops: evenStops(["#fff", "#000", "#fff"]) }), { smooth: false })).toBe(
-      "conic-gradient(from 45deg at 50% 50%, #fff 0%, #000 50%, #fff 100%)",
+    expect(gradientCss(normalizeGradient({ kind: "conic", angle: 45, stops: evenStops(["#fff", "#000", "#fff"]) }))).toBe(
+      "conic-gradient(in oklab from 45deg at 50% 50%, #fff 0%, #000 50%, #fff 100%)",
     );
     const mesh = gradientCss(
       normalizeGradient({
@@ -94,7 +94,7 @@ describe("CSS, Tailwind and JSX output", () => {
         ],
       }),
     );
-    expect(mesh).toContain("radial-gradient(at 80% 90%, #eeeeee 0px, transparent 62%)");
+    expect(mesh).toContain("radial-gradient(in oklab 70% 80.5% at 80% 90%, #eeeeee 0%, color-mix(in oklab, #eeeeee 62%, transparent) 28%");
     expect(mesh.endsWith(", #111111")).toBe(true);
   });
 
@@ -108,8 +108,8 @@ describe("CSS, Tailwind and JSX output", () => {
   });
 
   it("writes Tailwind arbitrary values without spaces", () => {
-    const tw = gradientTailwind(linear(["#ff0000", "#ff8800"]), { smooth: false });
-    expect(tw).toBe("bg-[linear-gradient(90deg,#ff0000_0%,#ff8800_100%)]");
+    expect(gradientTailwind(linear(["#c4521a", "#b04a18"]), { oklab: false })).toBe("bg-[linear-gradient(90deg,#c4521a_0%,#b04a18_100%)]");
+    expect(gradientTailwind(linear(["#c4521a", "#b04a18"]))).toBe("bg-[linear-gradient(in_oklab_90deg,#c4521a_0%,#b04a18_100%)]");
     const mesh = gradientTailwind(gradientFromColors(["#111111", "#222222", "#333333"], "mesh"));
     expect(mesh.split(" ")).toHaveLength(2);
     expect(mesh).not.toMatch(/\[[^\]]* [^\]]*\]/);
@@ -117,7 +117,10 @@ describe("CSS, Tailwind and JSX output", () => {
 
   it("writes a declaration with a plain fallback colour, and JSX", () => {
     const decl = gradientDeclaration(linear(["#000000", "#ffffff"]));
-    expect(decl.split("\n")[0]).toMatch(/^background-color: #[0-9a-f]{6};$/);
+    const lines = decl.split("\n");
+    expect(lines[0]).toMatch(/^background-color: #[0-9a-f]{6};$/);
+    expect(lines[1]).toMatch(/^background: linear-gradient\(90deg/);
+    expect(lines[2]).toMatch(/^background: linear-gradient\(in oklab 90deg/);
     expect(gradientJsx(linear(["#000000", "#ffffff"]))).toContain('style={{ background: "linear-gradient(');
   });
 });

@@ -11,7 +11,7 @@ export type GradientKind = "linear" | "radial" | "conic" | "mesh";
 /** One colour stop: a CSS colour and its place along the gradient, 0 to 100. */
 export type GradientStop = { color: string; at: number };
 
-/** One colour point of a mesh, placed in percent of the frame. */
+/** One colour point of a mesh, placed in percent of the frame (-50 to 150: it may sit outside). */
 export type MeshPoint = { color: string; x: number; y: number };
 
 export type Gradient = {
@@ -48,7 +48,8 @@ export function normalizeGradient(input: Partial<Gradient> & { kind?: GradientKi
   const points = (input.points ?? [])
     .filter((p) => p && typeof p.color === "string" && p.color.trim())
     .slice(0, MAX_COLORS)
-    .map((p) => ({ color: p.color.trim(), x: round(clamp(Number.isFinite(p.x) ? p.x : 50, 0, 100)), y: round(clamp(Number.isFinite(p.y) ? p.y : 50, 0, 100)) }));
+    // A point may sit outside the frame: its colour then enters from the edge, like light.
+    .map((p) => ({ color: p.color.trim(), x: round(clamp(Number.isFinite(p.x) ? p.x : 50, -50, 150)), y: round(clamp(Number.isFinite(p.y) ? p.y : 50, -50, 150)) }));
   const angle = (((Number.isFinite(input.angle) ? (input.angle as number) : 180) % 360) + 360) % 360;
   const cx = Number(input.center?.x ?? 50);
   const cy = Number(input.center?.y ?? 50);
@@ -236,38 +237,53 @@ export function smoothStops(stops: GradientStop[], depth = 2): GradientStop[] {
 
 const stopList = (stops: GradientStop[]) => stops.map((s) => `${s.color} ${round(s.at)}%`).join(", ");
 
-/** A mesh as stacked radial layers: the light, CSS-only version of a mesh (no ground colour). */
-export function meshLayers(points: MeshPoint[], spread = 62): string {
+/** A colour at some strength over nothing (works for var() too). */
+const fade = (color: string, pct: number) => (pct >= 100 ? color : pct <= 0 ? "transparent" : `color-mix(in oklab, ${color} ${pct}%, transparent)`);
+
+/**
+ * A mesh as stacked radial layers: each point is a soft, wide pool of colour whose strength eases
+ * out (100 %, 62 %, 26 %, 0), so no pool has an edge. The first point is the ground colour.
+ */
+export function meshLayers(points: MeshPoint[], spread = 70): string {
   if (!points.length) return "transparent";
-  const layers = points.slice(1).map((p) => `radial-gradient(at ${round(p.x)}% ${round(p.y)}%, ${p.color} 0px, transparent ${spread}%)`);
-  // The first point is also the ground colour; it blooms from its own place, wider.
-  layers.push(`radial-gradient(at ${round(points[0].x)}% ${round(points[0].y)}%, ${points[0].color} 0px, transparent ${spread + 18}%)`);
-  return layers.join(", ");
+  const pool = (p: MeshPoint, size: number) =>
+    `radial-gradient(in oklab ${size}% ${round(size * 1.15)}% at ${round(p.x)}% ${round(p.y)}%, ${p.color} 0%, ${fade(p.color, 62)} 28%, ${fade(p.color, 26)} 58%, transparent 100%)`;
+  return [...points.slice(1).map((p) => pool(p, spread)), pool(points[0], spread + 20)].join(", ");
 }
 
-export type CssOptions = { smooth?: boolean };
+export type CssOptions = {
+  /** Interpolate in OKLab (`in oklab`, modern browsers). false: sRGB with OKLab midpoints added. */
+  oklab?: boolean;
+};
 
-/** The `background` value of a gradient. Mesh: radial layers over its first colour. */
-export function gradientCss(input: Gradient, { smooth = true }: CssOptions = {}): string {
+/** The `background` value of a gradient. Mesh: soft radial pools over its first colour. */
+export function gradientCss(input: Gradient, { oklab = true }: CssOptions = {}): string {
   const g = normalizeGradient(input);
-  const stops = smooth ? smoothStops(g.stops) : g.stops;
+  const stops = oklab ? g.stops : smoothStops(g.stops);
+  const space = oklab ? "in oklab " : "";
   switch (g.kind) {
     case "linear":
-      return `linear-gradient(${round(g.angle)}deg, ${stopList(stops)})`;
+      return `linear-gradient(${space}${round(g.angle)}deg, ${stopList(stops)})`;
     case "radial":
-      return `radial-gradient(${g.shape} at ${g.center.x}% ${g.center.y}%, ${stopList(stops)})`;
+      return `radial-gradient(${space}${g.shape} at ${g.center.x}% ${g.center.y}%, ${stopList(stops)})`;
     case "conic":
-      return `conic-gradient(from ${round(g.angle)}deg at ${g.center.x}% ${g.center.y}%, ${stopList(stops)})`;
+      return `conic-gradient(${space}from ${round(g.angle)}deg at ${g.center.x}% ${g.center.y}%, ${stopList(stops)})`;
     case "mesh":
       return `${meshLayers(g.points)}, ${g.points[0]?.color ?? "transparent"}`;
   }
 }
 
-/** A CSS declaration block: a plain colour first for old browsers, then the gradient. */
-export function gradientDeclaration(g: Gradient, options?: CssOptions): string {
+/**
+ * A CSS declaration block: a plain colour, then an sRGB version (OKLab midpoints added) for older
+ * browsers, then the OKLab version that wins where it is understood.
+ */
+export function gradientDeclaration(g: Gradient): string {
   const colors = gradientColors(g).filter(isHex);
   const fallback = colors.length ? averageColor(colors) : gradientColors(g)[0];
-  return `background-color: ${fallback};\nbackground: ${gradientCss(g, options)};`;
+  const lines = [`background-color: ${fallback};`];
+  if (g.kind !== "mesh") lines.push(`background: ${gradientCss(g, { oklab: false })};`);
+  lines.push(`background: ${gradientCss(g)};`);
+  return lines.join("\n");
 }
 
 /** Tailwind CSS v4 classes that paint the gradient (arbitrary values, spaces as underscores). */
@@ -375,13 +391,15 @@ export function harmonious(rule: HarmonyRule, count: number, seed: number, { dar
   const rand = seededRandom(seed);
   const n = clamp(Math.round(count), MIN_COLORS, MAX_COLORS);
   const base = rand() * 360;
-  const chroma = 0.09 + rand() * 0.08;
-  const lights = dark ? [0.32, 0.5, 0.24, 0.42, 0.58, 0.28, 0.46, 0.36] : [0.78, 0.66, 0.86, 0.72, 0.6, 0.82, 0.7, 0.9];
+  // Calm by default: moderate chroma, close lightness, never neon.
+  const chroma = 0.05 + rand() * 0.06;
+  const lights = dark ? [0.22, 0.34, 0.18, 0.28, 0.4, 0.2, 0.31, 0.25] : [0.93, 0.84, 0.96, 0.88, 0.8, 0.94, 0.86, 0.97];
   const jitter = () => (rand() - 0.5) * 10;
   return Array.from({ length: n }, (_, i) => {
     const hue = base + HARMONY_HUES[rule][i] + jitter();
-    const L = rule === "monochrome" ? (dark ? 0.2 : 0.5) + (i / Math.max(1, n - 1)) * (dark ? 0.4 : 0.42) : lights[i] + (rand() - 0.5) * 0.04;
-    const C = rule === "monochrome" ? chroma * (0.6 + 0.6 * Math.sin((i / n) * Math.PI)) : chroma * (0.8 + rand() * 0.4);
+    const L = rule === "monochrome" ? (dark ? 0.16 : 0.78) + (i / Math.max(1, n - 1)) * (dark ? 0.24 : 0.2) : lights[i] + (rand() - 0.5) * 0.02;
+    // The first colour leads; the others are quieter, so one mass carries the colour.
+    const C = (rule === "monochrome" ? chroma * (0.5 + 0.5 * Math.sin((i / n) * Math.PI)) : chroma * (i === 0 ? 1.15 : 0.55 + rand() * 0.3)) * (dark ? 1 : 0.8);
     return oklch(L, C, hue);
   });
 }
@@ -472,9 +490,9 @@ export function extractPalette(rgba: ArrayLike<number>, k = 5, seed = 7): string
 /* ----------------------------------------------------------- mesh sampling */
 
 /** The exponent of the mesh's inverse-distance blend, shared with the WebGL shader. */
-export const MESH_FALLOFF = 1.6;
+export const MESH_FALLOFF = 1.4;
 /** Softens the blend right at a point, shared with the WebGL shader. */
-export const MESH_SOFTNESS = 0.012;
+export const MESH_SOFTNESS = 0.08;
 
 /**
  * The colour of a mesh at (x, y) in percent, without the noise warp: inverse-distance weights in

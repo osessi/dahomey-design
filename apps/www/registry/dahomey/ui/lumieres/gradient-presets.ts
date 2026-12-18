@@ -1,7 +1,7 @@
 /*
  * The Dahomey gradient library: every preset is computed here from OKLCH coordinates (lightness,
- * chroma, hue), so the colours stay even and in gamut. A free series (linear, radial, conic, mesh)
- * and a series built from the ten Dahomey themes. Use them as tokens: presetCss("laterite-chaude"),
+ * chroma, hue), so the colours stay even and in gamut. Tight palettes (neighbouring hues, one quiet
+ * accent), calm grounds with one or two soft masses, light and dark versions of every mood. Use them as tokens: presetCss("laterite-nuit"),
  * presetStyle(), presetTailwind(), or the gradient object itself.
  */
 import {
@@ -9,7 +9,7 @@ import {
   gradientColors,
   gradientTailwind,
   hexToOklch,
-  meshLayout,
+  MAX_COLORS,
   normalizeGradient,
   oklch,
   prefersDarkText,
@@ -17,12 +17,27 @@ import {
   type GradientKind,
 } from "@/components/dahomey/lumieres/gradient-core";
 
+/** The moods the library is sorted by; « dahomey » is the series built from the ten themes. */
+export type GradientMood = "aube" | "terre" | "indigo" | "lagune" | "papier" | "subtil" | "dahomey";
 export type GradientSeries = "libre" | "dahomey";
+
+export const MOODS: { id: GradientMood; label: { fr: string; en: string } }[] = [
+  { id: "aube", label: { fr: "Aube", en: "Dawn" } },
+  { id: "terre", label: { fr: "Latérite et terre cuite", en: "Laterite and terracotta" } },
+  { id: "indigo", label: { fr: "Indigo et nuit", en: "Indigo and night" } },
+  { id: "lagune", label: { fr: "Lagune", en: "Lagoon" } },
+  { id: "papier", label: { fr: "Papier et ivoire", en: "Paper and ivory" } },
+  { id: "subtil", label: { fr: "Subtils, pour l'interface", en: "Subtle, for interfaces" } },
+  { id: "dahomey", label: { fr: "Thèmes Dahomey", en: "Dahomey themes" } },
+];
 
 export type GradientPreset = {
   slug: string;
   name: { fr: string; en: string };
+  mood: GradientMood;
   series: GradientSeries;
+  /** Made for a light page or a dark one. */
+  tone: "light" | "dark";
   gradient: Gradient;
   /** Whether text on it reads better dark or light. */
   ink: "dark" | "light";
@@ -30,111 +45,145 @@ export type GradientPreset = {
 
 /** One colour as [lightness 0..1, chroma, hue in degrees]. */
 type Lch = [number, number, number];
+type Name = { fr: string; en: string };
 
 const hex = ([l, c, h]: Lch) => oklch(l, c, h);
-const name = (fr: string, en: string) => ({ fr, en });
+const name = (fr: string, en: string): Name => ({ fr, en });
 
-function preset(slug: string, n: { fr: string; en: string }, series: GradientSeries, g: Partial<Gradient> & { kind: GradientKind }): GradientPreset {
+function preset(slug: string, n: Name, mood: GradientMood, g: Partial<Gradient> & { kind: GradientKind }): GradientPreset {
   const gradient = normalizeGradient(g);
-  return { slug, name: n, series, gradient, ink: prefersDarkText(gradientColors(gradient)) ? "dark" : "light" };
+  const ink = prefersDarkText(gradientColors(gradient)) ? "dark" : "light";
+  return { slug, name: n, mood, series: mood === "dahomey" ? "dahomey" : "libre", tone: ink === "dark" ? "light" : "dark", gradient, ink };
 }
 
-/** Even stops, or stops at the given places. */
+/** Stops at the given places (even when missing). */
 const stops = (colors: Lch[], at?: number[]) => colors.map((c, i) => ({ color: hex(c), at: at?.[i] ?? (i / (colors.length - 1)) * 100 }));
 
-const linear = (slug: string, n: { fr: string; en: string }, angle: number, colors: Lch[], at?: number[]) =>
-  preset(slug, n, "libre", { kind: "linear", angle, stops: stops(colors, at) });
+const linear = (mood: GradientMood, slug: string, n: Name, angle: number, colors: Lch[], at?: number[]) => preset(slug, n, mood, { kind: "linear", angle, stops: stops(colors, at) });
 
-const radial = (slug: string, n: { fr: string; en: string }, center: [number, number], colors: Lch[], at?: number[], shape: "circle" | "ellipse" = "ellipse") =>
-  preset(slug, n, "libre", { kind: "radial", center: { x: center[0], y: center[1] }, shape, stops: stops(colors, at) });
+const radial = (mood: GradientMood, slug: string, n: Name, center: [number, number], colors: Lch[], at?: number[], shape: "circle" | "ellipse" = "ellipse") =>
+  preset(slug, n, mood, { kind: "radial", center: { x: center[0], y: center[1] }, shape, stops: stops(colors, at) });
 
-const conic = (slug: string, n: { fr: string; en: string }, from: number, colors: Lch[], center: [number, number] = [50, 50], at?: number[]) =>
-  preset(slug, n, "libre", { kind: "conic", angle: from, center: { x: center[0], y: center[1] }, stops: stops(colors, at) });
+const conic = (mood: GradientMood, slug: string, n: Name, from: number, center: [number, number], colors: Lch[], at?: number[]) =>
+  preset(slug, n, mood, { kind: "conic", angle: from, center: { x: center[0], y: center[1] }, stops: stops(colors, at) });
 
-/** A mesh from colours, at hand-placed points or a seeded spread. */
-const mesh = (slug: string, n: { fr: string; en: string }, colors: Lch[], spots?: [number, number][], seed = 3, series: GradientSeries = "libre") => {
-  const layout = spots?.map(([x, y]) => ({ x, y })) ?? meshLayout(colors.length, seed);
-  return preset(slug, n, series, { kind: "mesh", points: colors.map((c, i) => ({ color: hex(c), ...layout[i] })) });
+/**
+ * A calm ground with one or two soft masses of colour: the ground sits at the four corners (the
+ * corner under a mass is left out), the masses where they are placed.
+ */
+const masses = (mood: GradientMood, slug: string, n: Name, ground: Lch, spots: [Lch, number, number][]) => {
+  const corners: [number, number][] = [
+    [0, 0],
+    [100, 0],
+    [0, 100],
+    [100, 100],
+  ];
+  const free = corners.filter(([x, y]) => !spots.some(([, sx, sy]) => Math.hypot(sx - x, sy - y) < 32));
+  const points = [...free.map(([x, y]) => ({ color: hex(ground), x, y })), ...spots.map(([c, x, y]) => ({ color: hex(c), x, y }))];
+  return preset(slug, n, mood, { kind: "mesh", points: points.slice(0, MAX_COLORS) });
 };
 
-/* ------------------------------------------------------------------ linear */
+/* ------------------------------------------------------------------ aube */
 
-const LINEAR: GradientPreset[] = [
-  linear("aube-de-cotonou", name("Aube de Cotonou", "Cotonou dawn"), 160, [[0.9, 0.06, 70], [0.81, 0.1, 30], [0.71, 0.1, 340]]),
-  linear("laterite-chaude", name("Latérite chaude", "Warm laterite"), 135, [[0.74, 0.13, 60], [0.6, 0.16, 40], [0.43, 0.12, 30]]),
-  linear("lagune-calme", name("Lagune calme", "Still lagoon"), 180, [[0.9, 0.04, 200], [0.68, 0.09, 215], [0.44, 0.08, 245]]),
-  linear("harmattan", name("Harmattan", "Harmattan haze"), 120, [[0.93, 0.035, 85], [0.83, 0.065, 65], [0.72, 0.06, 40]]),
-  linear("indigo-profond", name("Indigo profond", "Deep indigo"), 155, [[0.47, 0.17, 282], [0.31, 0.12, 272], [0.2, 0.05, 262]]),
-  linear("palmeraie", name("Palmeraie", "Palm grove"), 140, [[0.83, 0.12, 125], [0.62, 0.12, 150], [0.42, 0.08, 168]]),
-  linear("sable-et-sel", name("Sable et sel", "Sand and salt"), 100, [[0.96, 0.015, 90], [0.87, 0.04, 70]]),
-  linear("braise", name("Braise", "Embers"), 200, [[0.28, 0.05, 30], [0.56, 0.18, 36], [0.78, 0.15, 62]]),
-  linear("brume-de-mer", name("Brume de mer", "Sea mist"), 90, [[0.94, 0.025, 215], [0.87, 0.05, 185], [0.91, 0.04, 150]]),
-  linear("crepuscule", name("Crépuscule", "Dusk"), 180, [[0.5, 0.12, 292], [0.64, 0.14, 350], [0.82, 0.11, 55]]),
-  linear("ardoise-polie", name("Ardoise polie", "Polished slate"), 145, [[0.42, 0.02, 250], [0.31, 0.02, 252], [0.22, 0.015, 258]]),
-  linear("pollen", name("Pollen", "Pollen"), 120, [[0.97, 0.06, 105], [0.89, 0.12, 88]]),
-  linear("nuit-sur-ouidah", name("Nuit sur Ouidah", "Night over Ouidah"), 170, [[0.2, 0.04, 262], [0.31, 0.08, 252], [0.46, 0.1, 222]]),
-  linear("the-a-la-menthe", name("Thé à la menthe", "Mint tea"), 135, [[0.94, 0.05, 150], [0.8, 0.1, 165]]),
-  linear("recif", name("Récif", "Reef"), 110, [[0.82, 0.11, 35], [0.72, 0.13, 12], [0.64, 0.12, 350]]),
-  linear("argile-rose", name("Argile rose", "Pink clay"), 150, [[0.9, 0.035, 35], [0.79, 0.065, 22]]),
-  linear("orage-sec", name("Orage sec", "Dry storm"), 160, [[0.36, 0.03, 262], [0.48, 0.04, 220], [0.62, 0.07, 75]]),
-  linear("fleuve-oueme", name("Fleuve Ouémé", "Ouémé river"), 125, [[0.72, 0.08, 195], [0.56, 0.1, 165], [0.4, 0.07, 145]]),
-  linear("lavande-du-soir", name("Lavande du soir", "Evening lavender"), 165, [[0.88, 0.05, 305], [0.72, 0.1, 292]]),
-  linear("acier-tiede", name("Acier tiède", "Warm steel"), 90, [[0.7, 0.012, 250], [0.82, 0.03, 65]]),
-  linear("cuivre", name("Cuivre", "Copper"), 135, [[0.76, 0.1, 62], [0.56, 0.13, 45], [0.38, 0.08, 38]]),
-  linear("eau-de-pluie", name("Eau de pluie", "Rainwater"), 180, [[0.97, 0.008, 230], [0.86, 0.045, 232]]),
+const AUBE: GradientPreset[] = [
+  masses("aube", "aube-ivoire", name("Aube ivoire", "Ivory dawn"), [0.975, 0.012, 85], [
+    [[0.9, 0.05, 58], 22, -14],
+    [[0.93, 0.032, 28], 108, 6],
+  ]),
+  linear("aube", "aube-rosee", name("Rosée du matin", "Morning dew"), 180, [[0.975, 0.012, 80], [0.94, 0.03, 50], [0.91, 0.045, 32]], [0, 62, 100]),
+  radial("aube", "aube-haute", name("Lever", "Sunrise"), [50, 0], [[0.9, 0.065, 55], [0.95, 0.03, 68], [0.977, 0.01, 85]], [0, 42, 100]),
+  masses("aube", "aube-sombre", name("Avant l'aube", "Before dawn"), [0.19, 0.02, 300], [
+    [[0.5, 0.1, 46], 50, 118],
+    [[0.26, 0.035, 345], 110, -8],
+  ]),
+  linear("aube", "aube-horizon", name("Horizon", "Horizon"), 180, [[0.16, 0.015, 285], [0.21, 0.03, 325], [0.4, 0.075, 45]], [0, 58, 100]),
+  radial("aube", "aube-braise", name("Première lueur", "First light"), [50, 112], [[0.55, 0.11, 52], [0.3, 0.055, 38], [0.17, 0.02, 30]], [0, 40, 100]),
 ];
 
-/* ------------------------------------------------------------------ radial */
+/* ------------------------------------------------------------------ latérite et terre cuite */
 
-const RADIAL: GradientPreset[] = [
-  radial("soleil-bas", name("Soleil bas", "Low sun"), [50, 100], [[0.92, 0.11, 85], [0.7, 0.17, 45], [0.33, 0.08, 22]], [0, 38, 100]),
-  radial("halo-indigo", name("Halo indigo", "Indigo halo"), [50, 40], [[0.62, 0.17, 288], [0.32, 0.12, 276], [0.15, 0.035, 270]], [0, 45, 100]),
-  radial("pleine-lune", name("Pleine lune", "Full moon"), [50, 45], [[0.97, 0.01, 90], [0.82, 0.02, 250], [0.28, 0.04, 262]], [0, 22, 100], "circle"),
-  radial("coeur-de-braise", name("Cœur de braise", "Ember core"), [50, 55], [[0.82, 0.15, 68], [0.56, 0.19, 32], [0.19, 0.04, 25]], [0, 40, 100]),
-  radial("puits-de-lumiere", name("Puits de lumière", "Light well"), [50, 0], [[0.96, 0.035, 92], [0.76, 0.035, 240], [0.55, 0.04, 250]], [0, 60, 100]),
-  radial("oasis", name("Oasis", "Oasis"), [30, 70], [[0.78, 0.12, 172], [0.87, 0.07, 98], [0.94, 0.025, 85]], [0, 45, 100]),
-  radial("nebuleuse", name("Nébuleuse", "Nebula"), [70, 30], [[0.66, 0.19, 342], [0.4, 0.15, 296], [0.17, 0.045, 272]], [0, 42, 100]),
-  radial("goutte-de-rosee", name("Goutte de rosée", "Dewdrop"), [40, 35], [[0.99, 0.01, 180], [0.86, 0.065, 192]], [0, 100], "circle"),
-  radial("abricot", name("Abricot", "Apricot"), [20, 20], [[0.94, 0.07, 75], [0.83, 0.11, 52]]),
-  radial("eclipse", name("Éclipse", "Eclipse"), [50, 50], [[0.13, 0.01, 262], [0.13, 0.01, 262], [0.76, 0.14, 62], [0.21, 0.04, 30]], [0, 30, 34, 72], "circle"),
-  radial("foret-sacree", name("Forêt sacrée", "Sacred forest"), [50, 115], [[0.62, 0.12, 142], [0.31, 0.065, 162], [0.17, 0.025, 172]], [0, 50, 100]),
-  radial("petale", name("Pétale", "Petal"), [60, 40], [[0.94, 0.04, 352], [0.83, 0.085, 332]]),
+const TERRE: GradientPreset[] = [
+  masses("terre", "terre-cuite-claire", name("Terre cuite claire", "Pale terracotta"), [0.955, 0.018, 75], [
+    [[0.82, 0.06, 48], -8, 112],
+    [[0.9, 0.038, 64], 104, 84],
+  ]),
+  linear("terre", "sable-chaud", name("Sable chaud", "Warm sand"), 160, [[0.965, 0.015, 82], [0.91, 0.035, 66], [0.85, 0.055, 52]]),
+  radial("terre", "argile", name("Argile", "Clay"), [82, 18], [[0.84, 0.065, 45], [0.91, 0.035, 60], [0.95, 0.018, 72]], [0, 38, 100]),
+  masses("terre", "laterite-nuit", name("Latérite au crépuscule", "Laterite dusk"), [0.18, 0.022, 40], [
+    [[0.47, 0.12, 42], -4, 112],
+    [[0.3, 0.05, 58], 100, -10],
+  ]),
+  linear("terre", "braise-lente", name("Braise lente", "Slow embers"), 200, [[0.17, 0.018, 35], [0.28, 0.055, 38], [0.48, 0.11, 46]], [0, 58, 100]),
+  radial("terre", "four-a-pain", name("Four à pain", "Bread oven"), [28, 100], [[0.55, 0.13, 46], [0.32, 0.07, 38], [0.18, 0.022, 35]], [0, 36, 82]),
 ];
 
-/* ------------------------------------------------------------------ conic */
+/* ------------------------------------------------------------------ indigo et nuit */
 
-const wheel = (l: number, c: number, from: number, n: number): Lch[] => [...Array.from({ length: n }, (_, i): Lch => [l, c, from + (360 / n) * i]), [l, c, from]];
-
-const CONIC: GradientPreset[] = [
-  conic("rosace", name("Rosace", "Rosette"), 0, wheel(0.82, 0.1, 30, 6)),
-  conic("prisme", name("Prisme", "Prism"), 90, wheel(0.72, 0.17, 0, 6)),
-  conic("tournesol", name("Tournesol", "Sunflower"), 0, [[0.9, 0.14, 92], [0.72, 0.16, 58], [0.9, 0.14, 92]]),
-  conic("spirale-indigo", name("Spirale indigo", "Indigo spiral"), 210, [[0.24, 0.09, 276], [0.62, 0.17, 292], [0.24, 0.09, 276]]),
-  conic("eventail", name("Éventail", "Fan"), 270, [[0.86, 0.09, 45], [0.75, 0.12, 15], [0.68, 0.12, 335], [0.86, 0.09, 45]], [50, 100]),
-  conic("perle", name("Perle", "Pearl"), 45, [[0.96, 0.015, 90], [0.91, 0.03, 200], [0.93, 0.03, 320], [0.96, 0.015, 90]]),
-  conic("cadran-solaire", name("Cadran solaire", "Sundial"), 270, [[0.3, 0.03, 60], [0.86, 0.11, 78], [0.3, 0.03, 60]]),
-  conic("metal-brosse", name("Métal brossé", "Brushed metal"), 0, [[0.86, 0.005, 250], [0.62, 0.008, 250], [0.9, 0.005, 250], [0.58, 0.008, 250], [0.86, 0.005, 250]]),
-  conic("toupie", name("Toupie", "Spinning top"), 120, [[0.66, 0.14, 32], [0.72, 0.1, 200], [0.66, 0.14, 32]]),
-  conic("boussole", name("Boussole", "Compass"), 0, [[0.34, 0.025, 255], [0.52, 0.04, 240], [0.34, 0.025, 255], [0.52, 0.04, 240], [0.34, 0.025, 255]]),
+const INDIGO: GradientPreset[] = [
+  masses("indigo", "indigo-encre", name("Encre indigo", "Indigo ink"), [0.17, 0.028, 270], [
+    [[0.38, 0.11, 276], 104, -12],
+    [[0.26, 0.04, 215], -10, 108],
+  ]),
+  linear("indigo", "nuit-profonde", name("Nuit profonde", "Deep night"), 180, [[0.14, 0.018, 265], [0.2, 0.045, 272], [0.29, 0.085, 278]], [0, 58, 100]),
+  radial("indigo", "halo-nocturne", name("Halo nocturne", "Night halo"), [50, 0], [[0.4, 0.12, 280], [0.24, 0.065, 275], [0.15, 0.02, 268]], [0, 40, 100]),
+  masses("indigo", "brume-indigo", name("Brume indigo", "Indigo mist"), [0.965, 0.008, 270], [
+    [[0.86, 0.04, 280], 104, -10],
+    [[0.92, 0.025, 235], -10, 110],
+  ]),
+  linear("indigo", "lavis-indigo", name("Lavis indigo", "Indigo wash"), 135, [[0.975, 0.006, 260], [0.93, 0.022, 270], [0.88, 0.04, 278]]),
+  radial("indigo", "clair-de-lune", name("Clair de lune", "Moonlight"), [50, 28], [[0.99, 0.004, 260], [0.93, 0.022, 265], [0.87, 0.038, 272]], [0, 50, 100], "circle"),
 ];
 
-/* ------------------------------------------------------------------ mesh */
+/* ------------------------------------------------------------------ lagune */
 
-const MESH: GradientPreset[] = [
-  mesh("marche-dantokpa", name("Marché de Dantokpa", "Dantokpa market"), [[0.72, 0.16, 50], [0.62, 0.19, 15], [0.88, 0.13, 95], [0.62, 0.11, 185], [0.55, 0.16, 330]], [[15, 20], [85, 15], [50, 55], [10, 90], [90, 85]]),
-  mesh("wax", name("Wax", "Wax print"), [[0.66, 0.18, 32], [0.8, 0.14, 92], [0.48, 0.14, 255], [0.66, 0.13, 165]], [[20, 25], [80, 20], [75, 85], [15, 80]]),
-  mesh("lagune-a-l-aube", name("Lagune à l'aube", "Lagoon at dawn"), [[0.87, 0.05, 225], [0.9, 0.07, 65], [0.77, 0.08, 200], [0.91, 0.045, 330]], [[10, 10], [85, 25], [30, 85], [90, 90]]),
-  mesh("brume-pourpre", name("Brume pourpre", "Purple haze"), [[0.42, 0.15, 300], [0.62, 0.16, 340], [0.3, 0.1, 270], [0.75, 0.1, 20]], [[20, 30], [75, 20], [80, 80], [25, 85]]),
-  mesh("agrumes", name("Agrumes", "Citrus"), [[0.92, 0.13, 100], [0.78, 0.16, 65], [0.86, 0.14, 130], [0.72, 0.17, 45]], [[15, 15], [85, 30], [20, 85], [80, 85]]),
-  mesh("eau-profonde", name("Eau profonde", "Deep water"), [[0.22, 0.06, 250], [0.42, 0.1, 225], [0.3, 0.08, 200], [0.55, 0.09, 190], [0.18, 0.04, 265]], [[10, 15], [70, 30], [35, 70], [90, 85], [15, 95]]),
-  mesh("jardin-de-the", name("Jardin de thé", "Tea garden"), [[0.9, 0.08, 135], [0.74, 0.11, 155], [0.95, 0.05, 100], [0.66, 0.09, 175]], [[20, 20], [80, 30], [40, 75], [90, 90]]),
-  mesh("terre-cuite", name("Terre cuite", "Terracotta"), [[0.66, 0.13, 42], [0.8, 0.08, 60], [0.5, 0.11, 32], [0.88, 0.05, 75]], [[25, 25], [80, 20], [70, 85], [15, 80]]),
-  mesh("minuit-bleu", name("Minuit bleu", "Midnight blue"), [[0.18, 0.04, 265], [0.36, 0.13, 275], [0.26, 0.08, 230], [0.5, 0.12, 300]], [[50, 10], [15, 60], [85, 55], [50, 95]]),
-  mesh("fleur-de-bissap", name("Fleur de bissap", "Hibiscus bloom"), [[0.45, 0.17, 5], [0.62, 0.2, 350], [0.32, 0.12, 345], [0.8, 0.1, 20]], [[20, 20], [80, 35], [30, 85], [85, 85]]),
-  mesh("nacre", name("Nacre", "Mother of pearl"), [[0.95, 0.035, 200], [0.94, 0.04, 320], [0.96, 0.045, 90], [0.92, 0.04, 260], [0.95, 0.035, 150]], [[10, 10], [90, 15], [50, 50], [15, 90], [85, 90]]),
-  mesh("fumee", name("Fumée", "Smoke"), [[0.5, 0.008, 250], [0.68, 0.01, 60], [0.38, 0.012, 260], [0.8, 0.006, 90]], [[20, 20], [80, 30], [30, 85], [85, 85]]),
-  mesh("mangue", name("Mangue", "Mango"), [[0.84, 0.15, 75], [0.72, 0.17, 50], [0.9, 0.12, 100], [0.62, 0.13, 140]], [[20, 30], [75, 15], [80, 75], [20, 90]]),
-  mesh("orchidee", name("Orchidée", "Orchid"), [[0.78, 0.1, 320], [0.66, 0.14, 300], [0.88, 0.06, 340], [0.58, 0.12, 280]], [[15, 20], [85, 25], [30, 80], [80, 85]]),
+const LAGUNE: GradientPreset[] = [
+  masses("lagune", "lagune-matin", name("Lagune au matin", "Lagoon morning"), [0.965, 0.012, 195], [
+    [[0.85, 0.048, 192], 106, 108],
+    [[0.92, 0.03, 165], -10, -8],
+  ]),
+  linear("lagune", "eau-calme", name("Eau calme", "Still water"), 180, [[0.975, 0.008, 200], [0.91, 0.03, 196], [0.85, 0.047, 200]]),
+  radial("lagune", "reflet", name("Reflet", "Reflection"), [18, 18], [[0.87, 0.05, 182], [0.93, 0.025, 192], [0.965, 0.01, 200]], [0, 40, 100]),
+  masses("lagune", "lagune-nuit", name("Lagune, nuit", "Lagoon night"), [0.18, 0.022, 218], [
+    [[0.41, 0.075, 196], 100, 116],
+    [[0.28, 0.04, 168], -8, -10],
+  ]),
+  linear("lagune", "eau-profonde", name("Eau profonde", "Deep water"), 0, [[0.14, 0.018, 228], [0.2, 0.035, 212], [0.3, 0.06, 200]], [0, 52, 100]),
+  radial("lagune", "pirogue", name("Pirogue", "Dugout"), [50, 106], [[0.48, 0.085, 192], [0.28, 0.048, 205], [0.16, 0.02, 220]], [0, 40, 100]),
+];
+
+/* ------------------------------------------------------------------ papier et ivoire */
+
+const PAPIER: GradientPreset[] = [
+  masses("papier", "ivoire", name("Ivoire", "Ivory"), [0.975, 0.009, 85], [
+    [[0.94, 0.024, 72], 108, -6],
+    [[0.955, 0.02, 98], -8, 108],
+  ]),
+  linear("papier", "papier-chiffon", name("Papier chiffon", "Rag paper"), 180, [[0.985, 0.005, 90], [0.955, 0.012, 80]]),
+  radial("papier", "coton", name("Coton", "Cotton"), [50, 0], [[0.995, 0.003, 90], [0.975, 0.008, 86], [0.958, 0.012, 82]], [0, 55, 100]),
+  linear("papier", "lin", name("Lin", "Linen"), 135, [[0.955, 0.014, 82], [0.93, 0.02, 72]]),
+  masses("papier", "craie", name("Craie", "Chalk"), [0.97, 0.005, 250], [
+    [[0.94, 0.012, 240], 104, -6],
+    [[0.962, 0.013, 88], -6, 106],
+  ]),
+  conic("papier", "velin", name("Vélin", "Vellum"), 210, [50, 118], [[0.975, 0.009, 85], [0.945, 0.02, 68], [0.975, 0.009, 85]]),
+];
+
+/* ------------------------------------------------------------------ subtils */
+
+const SUBTIL: GradientPreset[] = [
+  linear("subtil", "gris-tiede", name("Gris tiède", "Warm grey"), 180, [[0.985, 0.003, 90], [0.96, 0.005, 85]]),
+  radial("subtil", "ardoise-claire", name("Ardoise claire", "Pale slate"), [50, 0], [[0.95, 0.012, 250], [0.975, 0.006, 250], [0.985, 0.003, 250]], [0, 45, 100]),
+  masses("subtil", "brume-neutre", name("Brume neutre", "Neutral haze"), [0.975, 0.004, 250], [
+    [[0.952, 0.009, 262], 104, -6],
+    [[0.962, 0.009, 80], -6, 106],
+  ]),
+  linear("subtil", "graphite", name("Graphite", "Graphite"), 180, [[0.22, 0.006, 260], [0.17, 0.004, 260]]),
+  radial("subtil", "encre-douce", name("Encre douce", "Soft ink"), [50, 0], [[0.27, 0.012, 262], [0.2, 0.007, 260], [0.17, 0.004, 260]], [0, 45, 100]),
+  masses("subtil", "fumee-sombre", name("Fumée sombre", "Dark smoke"), [0.185, 0.005, 260], [
+    [[0.245, 0.014, 272], 104, -8],
+    [[0.215, 0.011, 60], -8, 108],
+  ]),
+  conic("subtil", "cadran", name("Cadran", "Dial"), 0, [50, 50], [[0.2, 0.006, 260], [0.235, 0.01, 262], [0.2, 0.006, 260], [0.235, 0.01, 262], [0.2, 0.006, 260]]),
 ];
 
 /* ------------------------------------------------------------------ Dahomey themes */
@@ -155,40 +204,31 @@ export const THEME_PALETTES = {
 
 export type ThemePaletteId = keyof typeof THEME_PALETTES;
 
-/** A colour moved in OKLCH: lighter or darker, more or less chroma, the hue kept. */
-function shade(hexColor: string, dl: number, cScale = 1): Lch {
-  const [l, c, h] = hexToOklch(hexColor) ?? [0.5, 0, 0];
-  return [Math.min(0.97, Math.max(0.12, l + dl)), c * cScale, h];
-}
+const lch = (hexColor: string): Lch => hexToOklch(hexColor) ?? [0.5, 0, 0];
 
-const THEMES: GradientPreset[] = (Object.keys(THEME_PALETTES) as ThemePaletteId[]).flatMap((id, i) => {
+/**
+ * Each theme twice: a dark ground tinted by the primary with one mass of the primary and a quiet
+ * accent of the second colour, and the light counterpart.
+ */
+const THEMES: GradientPreset[] = (Object.keys(THEME_PALETTES) as ThemePaletteId[]).flatMap((id) => {
   const { label, colors } = THEME_PALETTES[id];
-  const [p, b2, b3] = colors;
+  const [, pc, ph] = lch(colors[0]);
+  const [, ac, ah] = lch(colors[1]);
+  const c = Math.min(pc, 0.15);
   return [
-    // A deep mesh: the primary in the lead, both brand colours, a dark ground.
-    mesh(
-      `theme-${id}`,
-      name(`${label.fr}, maillage`, `${label.en} mesh`),
-      [shade(p, -0.02, 1.05), shade(b2, 0, 0.95), shade(p, -0.3, 0.7), shade(b3, 0.05, 0.9), shade(b2, -0.25, 0.6)],
-      [[18, 22], [82, 18], [50, 92], [86, 78], [12, 82]],
-      i + 1,
-      "dahomey",
-    ),
-    // A soft linear wash, light enough to carry dark text.
-    preset(`theme-${id}-voile`, name(`${label.fr}, voile`, `${label.en} veil`), "dahomey", {
-      kind: "linear",
-      angle: 135,
-      stops: [
-        { color: hex(shade(p, 0.4, 0.35)), at: 0 },
-        { color: hex(shade(b2, 0.38, 0.35)), at: 55 },
-        { color: hex(shade(b3, 0.4, 0.35)), at: 100 },
-      ],
-    }),
+    masses("dahomey", `theme-${id}`, name(`Thème ${label.fr}, sombre`, `${label.en} theme, dark`), [0.17, Math.min(c * 0.2, 0.03), ph], [
+      [[0.48, c * 0.85, ph], 6, -14],
+      [[0.28, Math.min(ac, 0.12) * 0.35, ah], 108, 110],
+    ]),
+    masses("dahomey", `theme-${id}-jour`, name(`Thème ${label.fr}, clair`, `${label.en} theme, light`), [0.975, Math.min(c * 0.06, 0.01), ph], [
+      [[0.87, c * 0.36, ph], 6, -14],
+      [[0.93, Math.min(ac, 0.12) * 0.2, ah], 108, 110],
+    ]),
   ];
 });
 
-/** Every preset: 22 linear, 12 radial, 10 conic, 14 mesh, and 20 from the Dahomey themes. */
-export const GRADIENT_PRESETS: GradientPreset[] = [...THEMES, ...LINEAR, ...RADIAL, ...CONIC, ...MESH];
+/** Every preset, by mood: six moods of six or seven, and the ten Dahomey themes by night and by day. */
+export const GRADIENT_PRESETS: GradientPreset[] = [...AUBE, ...TERRE, ...INDIGO, ...LAGUNE, ...PAPIER, ...SUBTIL, ...THEMES];
 
 const BY_SLUG = new Map(GRADIENT_PRESETS.map((p) => [p.slug, p]));
 

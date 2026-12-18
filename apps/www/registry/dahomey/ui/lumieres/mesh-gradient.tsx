@@ -42,10 +42,10 @@ export type MeshGradientProps = {
 export function MeshGradient({
   colors = THEME_MESH_COLORS,
   points,
-  speed = 0.35,
-  noiseScale = 1.1,
-  distortion = 0.5,
-  grain = 0.22,
+  speed = 0.12,
+  noiseScale = 0.8,
+  distortion = 0.4,
+  grain = 0.12,
   seed = 1,
   animate = true,
   maxDpr = 2,
@@ -53,7 +53,7 @@ export function MeshGradient({
   style,
 }: MeshGradientProps) {
   const host = React.useRef<HTMLDivElement>(null);
-  const canvasRef = React.useRef<HTMLCanvasElement>(null);
+  const layer = React.useRef<HTMLDivElement>(null);
   const renderer = React.useRef<MeshRenderer | null>(null);
   const [ready, setReady] = React.useState(false);
   const [failed, setFailed] = React.useState(false);
@@ -79,16 +79,27 @@ export function MeshGradient({
     [key, spotsKey, speed, noiseScale, distortion, grain, seed, theme],
   );
 
-  // Create the renderer once; release the context on unmount.
+  // A canvas of its own for each mount (a released context cannot be used again), freed on unmount.
   React.useEffect(() => {
-    const canvas = canvasRef.current;
-    if (!canvas) return;
+    const parent = layer.current;
+    if (!parent) return;
+    const canvas = document.createElement("canvas");
+    canvas.className = "absolute inset-0 size-full";
     const r = createMeshRenderer(canvas, settings());
     if (!r) {
+      // eslint-disable-next-line react-hooks/set-state-in-effect -- WebGL is only known here
       setFailed(true);
       return;
     }
+    parent.appendChild(canvas);
     renderer.current = r;
+    const rect = parent.getBoundingClientRect();
+    const dpr = Math.min(maxDpr, window.devicePixelRatio || 1);
+    if (rect.width && rect.height) {
+      r.resize(rect.width * dpr, rect.height * dpr);
+      r.draw(time.current);
+      setReady(true);
+    }
     const onLost = (e: Event) => {
       e.preventDefault();
       setFailed(true);
@@ -97,6 +108,7 @@ export function MeshGradient({
     return () => {
       canvas.removeEventListener("webglcontextlost", onLost);
       r.destroy();
+      canvas.remove();
       renderer.current = null;
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -146,12 +158,7 @@ export function MeshGradient({
 
   return (
     <div ref={host} aria-hidden className={cn("relative overflow-hidden", className)} style={{ background: fallback, ...style }} data-mesh-state={failed ? "fallback" : ready ? "webgl" : "loading"}>
-      {!failed && (
-        <canvas
-          ref={canvasRef}
-          className={cn("absolute inset-0 size-full transition-opacity duration-700 motion-reduce:transition-none", ready ? "opacity-100" : "opacity-0")}
-        />
-      )}
+      {!failed && <div ref={layer} className={cn("absolute inset-0 transition-opacity duration-700 motion-reduce:transition-none", ready ? "opacity-100" : "opacity-0")} />}
       {failed && grain > 0 && <GrainLayer amount={grain} />}
     </div>
   );
