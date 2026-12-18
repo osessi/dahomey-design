@@ -11,7 +11,10 @@ import {
   MESH_SOFTNESS,
   meshColorAt,
   meshLayout,
+  oklabToHex,
   oklabToRgb,
+  oklch,
+  rgbToHex,
   seededRandom,
   type Oklab,
 } from "@/components/dahomey/lumieres/gradient-core";
@@ -235,13 +238,30 @@ export function createMeshRenderer(canvas: HTMLCanvasElement, initial: MeshSetti
   };
 }
 
-/** A CSS colour (hex, var(), oklch(), a name) → #rrggbb, read through a 1×1 canvas. */
+/**
+ * A computed colour in a form a 2D canvas may not read (oklab(), oklch(), color(srgb …), what
+ * color-mix() computes to) → #rrggbb; null for anything else.
+ */
+export function parseComputedColor(value: string): string | null {
+  const num = (v: string, pctScale = 1) => (v.endsWith("%") ? (parseFloat(v) / 100) * pctScale : parseFloat(v));
+  const m = value.trim().match(/^(oklab|oklch|color)\(\s*(srgb\s+)?([^)\/]+?)(\s*\/\s*[^)]+)?\)$/i);
+  if (!m) return null;
+  const parts = m[3].trim().split(/\s+/);
+  if (parts.length < 3 || parts.some((x) => x === "none")) return null;
+  const fn = m[1].toLowerCase();
+  if (fn === "oklab") return oklabToHex([num(parts[0]), num(parts[1], 0.4), num(parts[2], 0.4)]);
+  if (fn === "oklch") return oklch(num(parts[0]), num(parts[1], 0.4), parseFloat(parts[2]));
+  if (fn === "color" && m[2]) return rgbToHex([num(parts[0]), num(parts[1]), num(parts[2])]);
+  return null;
+}
+
+/** A CSS colour (hex, var(), color-mix(), oklch(), a name) → #rrggbb. */
 export function resolveColor(value: string, scope?: Element | null): string {
   const v = value.trim();
   if (hexToRgb(v) && /^#([0-9a-f]{3}|[0-9a-f]{6})$/i.test(v)) return v.toLowerCase();
   if (typeof document === "undefined") return "#808080";
   let css = v;
-  if (v.startsWith("var(")) {
+  if (v.includes("var(")) {
     const probe = document.createElement("span");
     probe.style.color = v;
     probe.style.display = "none";
@@ -249,6 +269,8 @@ export function resolveColor(value: string, scope?: Element | null): string {
     css = getComputedStyle(probe).color;
     probe.remove();
   }
+  const parsed = parseComputedColor(css);
+  if (parsed) return parsed;
   const canvas = document.createElement("canvas");
   canvas.width = canvas.height = 1;
   const ctx = canvas.getContext("2d", { willReadFrequently: true });

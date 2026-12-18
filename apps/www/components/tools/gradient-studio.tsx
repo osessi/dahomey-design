@@ -35,7 +35,7 @@ import {
   type HarmonyRule,
 } from "@/registry/dahomey/ui/lumieres/gradient-core";
 import { GradientGallery } from "@/registry/dahomey/ui/lumieres/gradient-gallery";
-import { GRADIENT_PRESETS, THEME_PALETTES, getPreset, type GradientPreset, type ThemePaletteId } from "@/registry/dahomey/ui/lumieres/gradient-presets";
+import { GRADIENT_PRESETS, THEME_PALETTES, getPreset, presetCss, type GradientPreset, type ThemePaletteId } from "@/registry/dahomey/ui/lumieres/gradient-presets";
 import { MeshGradient } from "@/registry/dahomey/ui/lumieres/mesh-gradient";
 
 type Locale = "fr" | "en";
@@ -318,7 +318,9 @@ export function GradientStudio() {
     setSel(next.findIndex((s) => s.color === stop.color && s.at === pct(at)));
   };
 
-  const movePoint = (i: number, x: number, y: number) => edit((prev) => ({ ...prev, points: prev.points.map((p, j) => (j === i ? { ...p, x: pct(x), y: pct(y) } : p)) }));
+  // Mesh points may sit outside the frame (their colour then enters from the edge).
+  const out = (v: number) => Math.round(clamp(v, -30, 130) * 10) / 10;
+  const movePoint = (i: number, x: number, y: number) => edit((prev) => ({ ...prev, points: prev.points.map((p, j) => (j === i ? { ...p, x: out(x), y: out(y) } : p)) }));
 
   const applyColors = (list: string[], label?: string) => {
     if (!list.length) return;
@@ -637,12 +639,9 @@ export function GradientStudio() {
                         }}
                         aria-label={p.label[locale]}
                         title={p.label[locale]}
-                        className="grid h-9 w-full grid-cols-3 overflow-hidden rounded-md outline-none focus-visible:ring-2 focus-visible:ring-ring"
-                      >
-                        {p.colors.map((c) => (
-                          <span key={c} style={{ background: c }} />
-                        ))}
-                      </button>
+                        className="block h-9 w-full overflow-hidden rounded-md shadow-[inset_0_0_0_1px_rgb(0_0_0/0.08)] outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                        style={{ background: presetCss(dark ? `theme-${id}` : `theme-${id}-jour`) }}
+                      />
                     </li>
                   );
                 })}
@@ -881,8 +880,8 @@ function ColorRow({
         {position !== undefined && <Range label={t.position} value={position} min={0} max={100} unit=" %" onChange={onPosition} />}
         {point && (
           <div className="grid grid-cols-2 gap-3">
-            <Range label="x" value={point.x} min={0} max={100} unit=" %" onChange={(x) => onPoint(x, point.y)} />
-            <Range label="y" value={point.y} min={0} max={100} unit=" %" onChange={(y) => onPoint(point.x, y)} />
+            <Range label="x" value={point.x} min={-30} max={130} unit=" %" onChange={(x) => onPoint(x, point.y)} />
+            <Range label="y" value={point.y} min={-30} max={130} unit=" %" onChange={(y) => onPoint(point.x, y)} />
           </div>
         )}
       </div>
@@ -1020,30 +1019,33 @@ function useStageDrag(stage: React.RefObject<HTMLDivElement | null>, onMove: (x:
   };
 }
 
-function arrowMove(e: KeyboardEvent, x: number, y: number, onMove: (x: number, y: number) => void) {
+function arrowMove(e: KeyboardEvent, x: number, y: number, onMove: (x: number, y: number) => void, lo = 0, hi = 100) {
   const step = e.shiftKey ? 5 : 1;
   const d: Record<string, [number, number]> = { ArrowLeft: [-step, 0], ArrowRight: [step, 0], ArrowUp: [0, -step], ArrowDown: [0, step] };
   const m = d[e.key];
   if (!m) return;
   e.preventDefault();
-  onMove(clamp(x + m[0], 0, 100), clamp(y + m[1], 0, 100));
+  onMove(clamp(x + m[0], lo, hi), clamp(y + m[1], lo, hi));
 }
 
-function Handle({ x, y, color, active, label, stage, onMove, onFocus }: { x: number; y: number; color?: string; active?: boolean; label: string; stage: React.RefObject<HTMLDivElement | null>; onMove: (x: number, y: number) => void; onFocus?: () => void }) {
+function Handle({ x, y, color, active, label, stage, onMove, onFocus, outside = false }: { x: number; y: number; color?: string; active?: boolean; label: string; stage: React.RefObject<HTMLDivElement | null>; onMove: (x: number, y: number) => void; onFocus?: () => void; outside?: boolean }) {
   const drag = useStageDrag(stage, onMove);
+  // A point outside the frame is shown on its edge, with a dashed ring.
+  const off = x < 0 || x > 100 || y < 0 || y > 100;
   return (
     <button
       type="button"
       aria-label={`${label}, x ${Math.round(x)} %, y ${Math.round(y)} %`}
       onFocus={onFocus}
-      onKeyDown={(e) => arrowMove(e, x, y, onMove)}
+      onKeyDown={(e) => arrowMove(e, x, y, onMove, outside ? -30 : 0, outside ? 130 : 100)}
       {...drag}
       className={cn(
         "absolute size-6 -translate-x-1/2 -translate-y-1/2 cursor-grab touch-none rounded-full outline-none transition-[box-shadow] active:cursor-grabbing motion-reduce:transition-none",
         "shadow-[0_0_0_2px_rgb(255_255_255/0.95),0_2px_8px_rgb(0_0_0/0.35)] focus-visible:shadow-[0_0_0_2px_rgb(255_255_255),0_0_0_5px_var(--ring)]",
         active && "size-7 shadow-[0_0_0_3px_rgb(255_255_255),0_2px_10px_rgb(0_0_0/0.4)]",
+        off && "outline-2 outline-offset-2 outline-white/80 outline-dashed",
       )}
-      style={{ left: `${x}%`, top: `${y}%`, background: color ?? "transparent" }}
+      style={{ left: `${clamp(x, 3, 97)}%`, top: `${clamp(y, 4, 96)}%`, background: color ?? "transparent" }}
     >
       {!color && <span aria-hidden className="absolute inset-[7px] rounded-full bg-white" />}
     </button>
@@ -1054,7 +1056,7 @@ function MeshHandles({ points, selected, onSelect, onMove, label, stage }: { poi
   return (
     <>
       {points.map((p, i) => (
-        <Handle key={i} x={p.x} y={p.y} color={p.color} active={i === selected} label={label(i)} stage={stage} onFocus={() => onSelect(i)} onMove={(x, y) => onMove(i, x, y)} />
+        <Handle key={i} x={p.x} y={p.y} color={p.color} active={i === selected} label={label(i)} stage={stage} outside onFocus={() => onSelect(i)} onMove={(x, y) => onMove(i, x, y)} />
       ))}
     </>
   );

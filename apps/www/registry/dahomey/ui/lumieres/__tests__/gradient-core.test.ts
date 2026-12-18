@@ -213,3 +213,13 @@ describe("extractPalette", () => {
     expect(extractPalette([0, 0, 0, 0])).toEqual([]);
   });
 });
+
+describe("computed colours", () => {
+  it("reads what color-mix() computes to", async () => {
+    const { parseComputedColor } = await import("@/components/dahomey/lumieres/mesh-gradient-gl");
+    expect(parseComputedColor("oklab(0.627955 0.224863 0.125846)")).toBe("#ff0000");
+    expect(parseComputedColor("oklch(62.8% 0.2577 29.23)")).toBe("#ff0000");
+    expect(parseComputedColor("color(srgb 1 0 0 / 0.5)")).toBe("#ff0000");
+    expect(parseComputedColor("rgb(255, 0, 0)")).toBeNull();
+  });
+});
