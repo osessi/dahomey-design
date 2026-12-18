@@ -575,6 +575,7 @@ function SupportDemo() {
       </div>
       <SupportLauncher
         position="absolute"
+        defaultOpen
         messages={messages}
         onSend={send}
         unread={1}
@@ -659,7 +660,7 @@ function RegistryDemo() {
           { id: "d3", name: "Extrait Kbis", category: "Juridique", owner: "Awa Mensah", filedAt: "2026-06-15", expiresAt: "2026-12-15", version: "7" },
           { id: "d4", name: "Règlement intérieur des stagiaires", category: "Pédagogie", owner: "Awa Mensah", filedAt: "2025-09-01", expiresAt: null, version: "3", history: [{ version: "2", filedAt: "2023-09-01" }] },
           { id: "d5", name: "Attestation de vigilance URSSAF", category: "Social", owner: "Inès Dossou", filedAt: null },
-          { id: "d6", name: "Bilan pédagogique et financier", category: "Déclaration", owner: "Koffi Agbodjan", filedAt: "2026-05-20", expiresAt: "2027-05-31", version: "2026" },
+          { id: "d6", name: "Bilan pédagogique et financier", category: "Déclaration", owner: "Koffi Agbodjan", filedAt: "2026-05-20", expiresAt: "2027-05-31", version: "1" },
           { id: "d7", name: "Habilitation sécurité incendie", category: "Sécurité", owner: "Marc Houngbo", filedAt: "2025-01-10", expiresAt: "2027-01-10", version: "1" },
         ]}
       />

@@ -112,7 +112,7 @@ export function VoicePicker({
       <p id={`${ids}-l`} className="mb-2 font-mono text-[11px] tracking-[0.06em] text-muted-foreground uppercase">
         {label ?? t.label}
       </p>
-      <div role="radiogroup" aria-labelledby={`${ids}-l`} className="grid gap-2 @[34rem]:grid-cols-2">
+      <div role="radiogroup" aria-labelledby={`${ids}-l`} className="grid gap-2 @[46rem]:grid-cols-2">
         {voices.map((v, i) => {
           const on = chosen === v.id;
           const isPlaying = playing === v.id;
@@ -177,7 +177,7 @@ export function VoicePicker({
                   {v.traits?.length ? ` · ${v.traits.join(", ")}` : ""}
                 </p>
               </div>
-              <span aria-hidden="true" className="pointer-events-none flex h-7 items-center gap-[2px]">
+              <span aria-hidden="true" className="pointer-events-none hidden h-7 items-center gap-[2px] @[24rem]:flex">
                 {Array.from({ length: BARS }, (_, b) => {
                   const base = 0.25 + 0.75 * Math.abs(Math.sin((b + 1) * 1.7 + v.id.length));
                   const lit = isPlaying && b / BARS <= progress;

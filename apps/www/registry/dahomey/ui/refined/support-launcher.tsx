@@ -58,6 +58,7 @@ export function SupportLauncher({
   greeting,
   unread = 0,
   position = "fixed",
+  defaultOpen = false,
   locale = "fr",
   className,
 }: {
@@ -72,12 +73,14 @@ export function SupportLauncher({
   unread?: number;
   /** Fixed to the window, or absolute inside a positioned container. */
   position?: "fixed" | "absolute";
+  /** Open on the first render (a demo, a help page). */
+  defaultOpen?: boolean;
   locale?: Locale;
   className?: string;
 }) {
   const t = TEXT[locale];
   const reduced = useReducedMotionPref();
-  const [open, setOpen] = React.useState(false);
+  const [open, setOpen] = React.useState(defaultOpen);
   const [tab, setTab] = React.useState<"chat" | "help">("chat");
   const [draft, setDraft] = React.useState("");
   const [sending, setSending] = React.useState(false);
@@ -88,16 +91,21 @@ export function SupportLauncher({
   const field = React.useRef<HTMLTextAreaElement>(null);
   const list = React.useRef<HTMLOListElement>(null);
   const ids = React.useId();
+  const opened = React.useRef(false);
   const badge = open ? 0 : Math.max(0, unread - seen);
 
   React.useEffect(() => {
     if (!open) return;
     setSeen(unread);
+    // Focus moves into the panel only when someone opened it, never on page load.
+    if (!opened.current) return;
     const id = requestAnimationFrame(() => (tab === "chat" ? field.current : panel.current?.querySelector<HTMLInputElement>("input"))?.focus());
     return () => cancelAnimationFrame(id);
   }, [open, tab, unread]);
   React.useEffect(() => {
-    list.current?.lastElementChild?.scrollIntoView?.({ block: "end" });
+    // Scroll the conversation itself, never the page.
+    const el = list.current;
+    if (el) el.scrollTop = el.scrollHeight;
   }, [messages.length, open, tab]);
 
   const close = () => {
@@ -177,7 +185,10 @@ export function SupportLauncher({
                   aria-selected={tab === k}
                   aria-controls={`${ids}-tp-${k}`}
                   tabIndex={tab === k ? 0 : -1}
-                  onClick={() => setTab(k)}
+                  onClick={() => {
+                    opened.current = true;
+                    setTab(k);
+                  }}
                   onKeyDown={(e) => {
                     if (e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;
                     const next = k === "chat" ? "help" : "chat";
@@ -282,7 +293,11 @@ export function SupportLauncher({
         aria-expanded={open}
         aria-controls={`${ids}-panel`}
         aria-label={`${open ? t.close : t.open}${badge ? `, ${t.unread(badge)}` : ""}`}
-        onClick={() => (open ? close() : setOpen(true))}
+        onClick={() => {
+          opened.current = true;
+          if (open) close();
+          else setOpen(true);
+        }}
         className={cn("relative grid size-13 place-items-center rounded-full bg-foreground text-background shadow-[0_12px_30px_-14px_rgb(0_0_0/0.55)] transition-transform hover:scale-[1.04] active:scale-95 motion-reduce:transition-none", FOCUS)}
       >
         <svg viewBox="0 0 24 24" aria-hidden="true" className={cn("absolute size-6 transition-[opacity,rotate] duration-200 motion-reduce:transition-none", open ? "rotate-90 opacity-0" : "opacity-100")} fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round" strokeLinecap="round">

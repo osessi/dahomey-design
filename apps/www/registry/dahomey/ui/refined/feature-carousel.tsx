@@ -145,7 +145,7 @@ export function FeatureCarousel({
           ) : null}
         </div>
 
-        <div id={`${ids}-panel`} role="tabpanel" aria-labelledby={`${ids}-tab-${index}`} className="relative min-h-[260px] overflow-hidden rounded-xl bg-[var(--surface-1,var(--card))] @[44rem]:min-h-[380px]">
+        <div id={`${ids}-panel`} role="tabpanel" aria-labelledby={`${ids}-tab-${index}`} className="relative grid min-h-[260px] overflow-hidden rounded-xl bg-[var(--surface-1,var(--card))] @[44rem]:min-h-[380px]">
           <AnimatePresence initial={false} mode="popLayout">
             <motion.div
               key={current.id}
@@ -153,7 +153,7 @@ export function FeatureCarousel({
               animate={{ opacity: 1, y: 0, scale: 1 }}
               exit={reduced ? { opacity: 0 } : { opacity: 0, y: -10, scale: 0.99 }}
               transition={{ duration: reduced ? 0.15 : 0.5, ease: [0.2, 0.8, 0.2, 1] }}
-              className="absolute inset-0 grid place-items-stretch"
+              className="grid size-full min-h-[inherit] place-items-stretch"
             >
               {current.media}
             </motion.div>

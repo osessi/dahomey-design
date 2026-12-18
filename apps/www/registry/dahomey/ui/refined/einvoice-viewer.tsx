@@ -99,6 +99,7 @@ export function EInvoiceViewer({ invoice, locale = "fr", className }: { invoice:
   const tabsRef = React.useRef<(HTMLButtonElement | null)[]>([]);
   const cur = invoice.currency ?? "EUR";
   const m = (n: number) => moneyExact(n, cur, locale);
+  const pct = (r: number) => `${new Intl.NumberFormat(locale === "fr" ? "fr-FR" : "en-GB", { maximumFractionDigits: 2 }).format(r)}${locale === "fr" ? "\u00a0%" : "%"}`;
   const totals = invoiceTotals(invoice.lines);
   const checks = einvoiceChecks(invoice, locale);
   const passed = checks.filter((c) => c.ok).length;
@@ -210,7 +211,7 @@ export function EInvoiceViewer({ invoice, locale = "fr", className }: { invoice:
                   </td>
                   <td className="py-2.5 pr-3 text-right tabular-nums">{l.quantity}</td>
                   <td className="py-2.5 pr-3 text-right tabular-nums">{m(l.unit)}</td>
-                  <td className="py-2.5 pr-3 text-right font-mono text-[12px] tabular-nums">{l.vat} %</td>
+                  <td className="py-2.5 pr-3 text-right font-mono text-[12px] tabular-nums">{pct(l.vat)}</td>
                   <td className="py-2.5 text-right tabular-nums">{m(lineNet(l))}</td>
                 </tr>
               ))}
@@ -231,7 +232,7 @@ export function EInvoiceViewer({ invoice, locale = "fr", className }: { invoice:
               <tbody>
                 {vatBreakdown(invoice.lines).map((r) => (
                   <tr key={r.rate}>
-                    <td className="py-1 pr-3 font-mono tabular-nums">{r.rate} %</td>
+                    <td className="py-1 pr-3 font-mono tabular-nums">{pct(r.rate)}</td>
                     <td className="py-1 pr-3 text-right text-muted-foreground tabular-nums">
                       {t.base} {m(r.base)}
                     </td>

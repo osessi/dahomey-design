@@ -10,7 +10,7 @@ import { fileURLToPath } from "node:url";
 import assert from "node:assert/strict";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
-const items = process.argv.slice(2).length ? process.argv.slice(2) : ["fa-loader", "avatar-du", "orb-listening", "button", "silver", "select", "card", "badge", "tabs", "kbd", "dialog", "toast", "iso-baobab", "icon-lucide-house", "bot-avatar", "bot-3d", "logo-github", "flag-bj", "3d-gift", "odometer", "route-transition", "event-calendar", "booking", "qr-card", "signing-flow", "chart-area", "kpi-tile", "ai-composer", "chat-thread", "map-bj", "choropleth", "logo-about-me", "logo-30-seconds-of-code", "app-shell", "setup-checklist", "animated-icon-bell", "animated-icon-phone", "amount", "issue-list", "banner", "step-list", "quiz", "soa-table", "presentation-mode", "slide-layouts"];
+const items = process.argv.slice(2).length ? process.argv.slice(2) : ["fa-loader", "avatar-du", "orb-listening", "button", "silver", "select", "card", "badge", "tabs", "kbd", "dialog", "toast", "iso-baobab", "icon-lucide-house", "bot-avatar", "bot-3d", "logo-github", "flag-bj", "3d-gift", "odometer", "route-transition", "event-calendar", "booking", "qr-card", "signing-flow", "chart-area", "kpi-tile", "ai-composer", "chat-thread", "map-bj", "choropleth", "logo-about-me", "logo-30-seconds-of-code", "app-shell", "setup-checklist", "animated-icon-bell", "animated-icon-phone", "amount", "issue-list", "banner", "step-list", "quiz", "soa-table", "presentation-mode", "slide-layouts", "einvoice-viewer", "document-registry"];
 const port = process.env.SMOKE_PORT ?? "3217";
 const base = `http://localhost:${port}`;
 
@@ -313,6 +313,8 @@ try {
     "soa-table": ['import { SoaTable } from "@/components/dahomey/compliance/soa-table";', '<SoaTable defaultEntries={[{ id: "a", ref: "5.15", title: "Contrôle d\'accès", applicable: true, reasons: ["risk"], maturity: "managed" }]} />'],
     "banner": ['import { Banner } from "@/components/dahomey/refined/banner";', '<Banner tag="Nouveau">Bannière installée</Banner>'],
     "step-list": ['import { StepList } from "@/components/dahomey/refined/step-list";', '<StepList items={[{ title: "Première étape" }, { title: "Deuxième étape" }]} />'],
+    "einvoice-viewer": ['import { EInvoiceViewer } from "@/components/dahomey/refined/einvoice-viewer";', '<EInvoiceViewer invoice={{ number: "F-SMOKE-1", issuedAt: "2026-12-02", dueAt: "2027-01-01", seller: { name: "Vendeur", address: "Lyon" }, buyer: { name: "Acheteur", address: "Marseille" }, lines: [{ label: "Ligne installée", quantity: 1, unit: 1000, vat: 20 }] }} />'],
+    "document-registry": ['import { DocumentRegistry } from "@/components/dahomey/refined/document-registry";', '<DocumentRegistry now={new Date("2026-12-18")} documents={[{ id: "a", name: "Registre installé", category: "Test", filedAt: "2026-01-01", expiresAt: "2027-01-01" }]} />'],
     "issue-list": ['import { IssueList } from "@/components/dahomey/work/issue-list";', '<IssueList statuses={[{ id: "todo", label: "À faire", kind: "todo" }]} defaultIssues={[{ id: "1", title: "Premier ticket", status: "todo", priority: "high" }]} />'],
     "setup-checklist": ['import { SetupChecklist } from "@/components/dahomey/app/setup-checklist";', '<SetupChecklist title="Bien démarrer" items={[{ id: "a", label: "Profil", status: "done" }, { id: "b", label: "Équipe", status: "current" }]} />'],
     "animated-icon-bell": ['import { BellIcon } from "@/components/dahomey/animated-icon/bell";', '<BellIcon size={24} className="text-primary" />'],
@@ -416,6 +418,11 @@ try {
     assert.match(html, /Bannière installée/, "the installed banner is not rendered");
   }
   if (items.includes("step-list")) assert.match(html, /Deuxième étape/, "the installed step list is not rendered");
+  if (items.includes("einvoice-viewer")) {
+    for (const f of ["refined-screens-core.ts", "refined-ui.tsx", "einvoice-viewer.tsx"]) assert.ok(existsSync(join(dir, "components/dahomey/refined", f)), `refined file ${f} missing`);
+    assert.match(html, /Ligne installée/, "the installed e-invoice viewer is not rendered");
+  }
+  if (items.includes("document-registry")) assert.match(html, /Registre installé/, "the installed document registry is not rendered");
   if (items.includes("setup-checklist")) assert.match(html, /role="progressbar"[^>]*aria-valuenow="1"/, "the installed checklist does not draw its progress");
   if (items.includes("chat-thread")) {
     for (const f of ["markdown.ts", "markdown-view.tsx", "ai-hooks.ts"]) assert.ok(existsSync(join(dir, "components/dahomey/ai", f)), `ai file ${f} missing`);

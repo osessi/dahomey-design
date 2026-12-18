@@ -39,6 +39,7 @@ const CATALOGUES = [
   { path: "/conformite-formation/quiz", entry: /^Conformité et formation/, panel: "Conformité et formation", pick: null, picked: null },
   { path: "/vitrine", entry: /^Vitrine et navigation/, panel: "Vitrine et navigation", pick: null, picked: null },
   { path: "/vitrine/mega-menu", entry: /^Vitrine et navigation/, panel: "Vitrine et navigation", pick: null, picked: null },
+  { path: "/vitrine/einvoice-viewer", entry: /^Vitrine et navigation/, panel: "Vitrine et navigation", pick: null, picked: null, crumb: "Lecteur de facture électronique" },
   { path: "/sons?categorie=jingles", entry: /^Jingles/, crumb: "Sons", panel: "Catégories", pick: "sound-cat-voice", picked: "Voix" },
   { path: "/mascottes", entry: /^Mascottes/, panel: "Mascottes", pick: null, picked: null },
   { path: "/sections", entry: /^Sections marketing/, panel: "Sections marketing", pick: null, picked: null },

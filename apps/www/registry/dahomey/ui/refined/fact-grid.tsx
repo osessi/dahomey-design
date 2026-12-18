@@ -74,7 +74,7 @@ export function FactGrid({
           const full = typeof f.value === "number" ? `${f.prefix ?? ""}${fmt(f.value, f.decimals)}${f.unit ? ` ${f.unit}` : ""}` : f.value;
           const shown = typeof f.value === "number" ? fmt(countAt(f.value, progress, f.decimals ?? 0), f.decimals) : f.value;
           return (
-            <li key={f.label} className="group/fact relative grid content-between gap-6 p-5 shadow-[1px_0_0_var(--dh-fact-line),0_1px_0_var(--dh-fact-line)] @[34rem]:p-6">
+            <li key={f.label} className="group/fact relative flex flex-col gap-6 p-5 shadow-[1px_0_0_var(--dh-fact-line),0_1px_0_var(--dh-fact-line)] @[34rem]:p-6">
               <div className="flex items-center justify-between gap-3">
                 <span className="font-mono text-[11px] text-[var(--faint,var(--muted-foreground))] tabular-nums">{String(i + 1).padStart(2, "0")}</span>
                 {f.live ? (
@@ -103,7 +103,7 @@ export function FactGrid({
                 <p className="text-[14.5px] font-semibold tracking-[-0.01em]">{f.label}</p>
                 {f.detail ? <p className="text-[13.5px] leading-relaxed text-muted-foreground">{f.detail}</p> : null}
               </div>
-              {f.source ? <p className="border-t border-[color-mix(in_srgb,var(--foreground)_8%,transparent)] pt-3 font-mono text-[10.5px] leading-relaxed text-[var(--faint,var(--muted-foreground))]">{f.source}</p> : null}
+              {f.source ? <p className="mt-auto border-t border-[color-mix(in_srgb,var(--foreground)_8%,transparent)] pt-3 font-mono text-[10.5px] leading-relaxed text-[var(--faint,var(--muted-foreground))]">{f.source}</p> : null}
             </li>
           );
         })}
