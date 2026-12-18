@@ -132,7 +132,7 @@ export function StepTimeline({ steps, title, locale = "fr", className }: { steps
                     {s.blocker ? <p className="text-[12.5px] leading-relaxed text-destructive">{s.blocker}</p> : null}
                     {s.description ? <p className="text-[13px] leading-relaxed text-muted-foreground">{s.description}</p> : null}
                     {s.tasks?.length ? (
-                      <ul className="grid gap-1.5">
+                      <ul className="grid grid-cols-[minmax(0,1fr)] gap-1.5">
                         {s.tasks.map((task) => (
                           <li
                             key={task.label}

@@ -152,7 +152,7 @@ function FolderTree({ root, current, onOpen, label }: { root: FileNode; current:
   };
 
   return (
-    <ul role="tree" aria-label={label} className="grid gap-px">
+    <ul role="tree" aria-label={label} className="grid grid-cols-[minmax(0,1fr)] gap-px">
       {visible.map(({ node, depth }, i) => {
         const kids = (node.children ?? []).filter((c) => c.kind === "folder");
         const open = expanded.has(node.id);

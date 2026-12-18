@@ -192,7 +192,7 @@ export function PublicSchedule({
       {inMonth.length === 0 ? (
         <p className="rounded-xl py-10 text-center text-[13.5px] text-muted-foreground shadow-[inset_0_0_0_1px_color-mix(in_srgb,var(--foreground)_9%,transparent)]">{t.none}</p>
       ) : (
-        <ol className="grid divide-y divide-[color-mix(in_srgb,var(--foreground)_9%,transparent)] rounded-xl shadow-[inset_0_0_0_1px_color-mix(in_srgb,var(--foreground)_10%,transparent)]">
+        <ol className="grid grid-cols-[minmax(0,1fr)] divide-y divide-[color-mix(in_srgb,var(--foreground)_9%,transparent)] rounded-xl shadow-[inset_0_0_0_1px_color-mix(in_srgb,var(--foreground)_10%,transparent)]">
           {[...byDay.entries()].map(([key, list]) => {
             const date = new Date(`${key}T12:00:00`);
             return (
@@ -206,7 +206,7 @@ export function PublicSchedule({
                   <span className="font-mono text-[10px] tracking-[0.1em] text-muted-foreground uppercase">{date.toLocaleDateString(tag, { weekday: "short" })}</span>
                   <span className="text-[26px] leading-tight font-semibold tracking-[-0.03em] tabular-nums">{date.getDate()}</span>
                 </div>
-                <ul className="grid min-w-0 gap-3">
+                <ul className="grid grid-cols-[minmax(0,1fr)] min-w-0 gap-3">
                   {list.map((s) => {
                     const tone = seatTone(s.seatsLeft, s.seats);
                     const used = 1 - s.seatsLeft / Math.max(1, s.seats);

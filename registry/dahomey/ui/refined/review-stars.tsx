@@ -214,7 +214,7 @@ export function ReviewList({ reviews, locale = "fr", className }: { reviews: Rev
             </button>
           ) : null}
         </div>
-        <ul className="grid content-start divide-y divide-[color-mix(in_srgb,var(--foreground)_9%,transparent)]">
+        <ul className="grid grid-cols-[minmax(0,1fr)] content-start divide-y divide-[color-mix(in_srgb,var(--foreground)_9%,transparent)]">
           {shown.length === 0 ? <li className="py-6 text-[13px] text-muted-foreground">{t.empty}</li> : null}
           {shown.map((r) => {
             const mine = voted.has(r.id);

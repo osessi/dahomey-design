@@ -157,7 +157,7 @@ export function ActivityFeed({
             {groups.map((g) => (
               <div key={g.key}>
                 <p className="mb-2 text-[12px] font-medium text-muted-foreground first-letter:uppercase">{g.label}</p>
-                <ol className="relative grid gap-3.5 before:absolute before:top-2 before:bottom-2 before:left-[13.5px] before:w-px before:bg-[color-mix(in_srgb,var(--foreground)_12%,transparent)]">
+                <ol className="relative grid grid-cols-[minmax(0,1fr)] gap-3.5 before:absolute before:top-2 before:bottom-2 before:left-[13.5px] before:w-px before:bg-[color-mix(in_srgb,var(--foreground)_12%,transparent)]">
                   {g.items.map((e) => {
                     const final = e.kind === "paid" || e.kind === "signed";
                     return (
@@ -198,7 +198,7 @@ export function ActivityFeed({
             <span>{files.length}</span>
           </h3>
           {files.length ? (
-            <ul className="mt-3 grid gap-1.5">
+            <ul className="mt-3 grid grid-cols-[minmax(0,1fr)] gap-1.5">
               {files.map((f) => {
                 const ext = f.name.split(".").pop()?.toUpperCase().slice(0, 4) ?? "";
                 return (

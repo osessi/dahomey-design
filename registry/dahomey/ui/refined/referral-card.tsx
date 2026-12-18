@@ -181,7 +181,7 @@ export function ReferralCard({
       {referrals.length ? (
         <div>
           <p className="font-mono text-[10.5px] tracking-[0.1em] text-muted-foreground uppercase">{t.list}</p>
-          <ul className="mt-2 grid">
+          <ul className="mt-2 grid grid-cols-[minmax(0,1fr)]">
             {referrals.map((r) => (
               <li key={r.name} className="flex items-center gap-3 py-1.5 text-[13px]">
                 <Initials name={r.name} size={26} />

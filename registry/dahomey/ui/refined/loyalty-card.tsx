@@ -186,7 +186,7 @@ export function LoyaltyCard({
       {rewards.length ? (
         <div className="mx-5 mt-4 border-t border-[color-mix(in_srgb,var(--foreground)_9%,transparent)] pt-3 pb-5">
           <p className="font-mono text-[10.5px] tracking-[0.1em] text-muted-foreground uppercase">{t.rewards}</p>
-          <ul className="mt-2 grid gap-2">
+          <ul className="mt-2 grid grid-cols-[minmax(0,1fr)] gap-2">
             {rewards.map((r) => (
               <li key={r.label} className={cn("flex items-start gap-2.5 text-[13px]", !r.unlocked && "text-muted-foreground")}>
                 {r.unlocked ? (
