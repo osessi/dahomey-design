@@ -61,6 +61,14 @@ describe("search and export", () => {
     expect(toCsv([["a;b", "c"]], ";")).toBe('"a;b";c');
   });
 
+  it("neutralises formulas in CSV cells (CSV injection)", () => {
+    expect(toCsv([['=HYPERLINK("http://x","clic")']])).toBe(`"'=HYPERLINK(""http://x"",""clic"")"`);
+    expect(toCsv([["-2+3", "+33 6 12", "@SUM(A1)", "\tcmd", "\r=1+1"]])).toBe(`"'-2+3","'+33 6 12","'@SUM(A1)","'\tcmd","'\r=1+1"`);
+    // Text that only looks like a negative number is text: neutralised too. Typed numbers stay numbers.
+    expect(toCsv([["-12", -12, 3.5, Number.NaN]])).toBe(`"'-12",-12,3.5,`);
+    expect(toCsv([["Élodie", "a=b"]])).toBe("Élodie,a=b");
+  });
+
   it("counts facets in first-seen order", () => {
     expect(facetCounts(people, "group")).toEqual([
       { value: "Littoral", count: 2 },
