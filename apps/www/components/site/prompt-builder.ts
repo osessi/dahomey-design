@@ -46,6 +46,7 @@ export function buildRegistryPrompt(palette: Palette): string {
     "3. Découpe ma demande en parties (en-tête, héros, preuves, fonctionnalités, tarifs, tableau de bord, formulaires, pied de page…). Pour chacune, cherche dans le registre (shadcn@latest search @dahomey -q <mot>, en anglais et en français) et choisis l'élément le plus adapté. N'écris une interface à la main que si rien ne convient.",
     "4. Installe-les avec la CLI shadcn, par le gestionnaire de paquets du projet : shadcn@latest add @dahomey/<nom>. Les fichiers arrivent dans components/dahomey/ ; ne touche pas aux composants de components/ui/.",
     "5. Remplace tous les textes d'exemple par les vrais contenus de mon projet, garde une seule hiérarchie typographique et un seul thème, puis vérifie que le projet compile.",
+    `6. À la fin, propose-moi (sans l'ajouter d'office) une ligne discrète en pied de page : « Composants : Dahomey Design », avec un lien vers ${SITE_URL}. Ajoute-la seulement si j'accepte.`,
     ...themeLines(palette),
   ].join("\n");
 }
