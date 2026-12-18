@@ -5,9 +5,12 @@
  * was a good idea in an earlier site but not good enough to take as it was.
  */
 import type { ItemProp } from "@/components/site/item-docs";
-import { REFINED_SCREEN_ITEMS } from "@/lib/refined/items-screens";
+import { SCREEN_ITEMS } from "./items-screens";
+import { REFINED_ITEMS_2 } from "./items-2";
+import { LOT17_1_ITEMS, LOT17_1_SECTIONS } from "./items-lot17-1";
+import { LOT17_3_ITEMS, LOT17_3_SECTIONS } from "./items-lot17-3";
 
-export type RefinedSection = "navigation" | "annonces" | "sections" | "affichage" | "maquettes" | "effets" | "ecrans";
+export type RefinedSection = "navigation" | "annonces" | "sections" | "affichage" | "maquettes" | "details" | "effets" | "abonnement" | "ecrans" | "outils";
 
 export const REFINED_SECTIONS: { id: RefinedSection; label: string }[] = [
   { id: "navigation", label: "Navigation" },
@@ -15,7 +18,9 @@ export const REFINED_SECTIONS: { id: RefinedSection; label: string }[] = [
   { id: "sections", label: "Sections de page" },
   { id: "affichage", label: "Cartes et repères" },
   { id: "maquettes", label: "Maquettes produit" },
-  { id: "effets", label: "Effets et chargements" },
+  { id: "details", label: "Détails et contenus" },
+  { id: "effets", label: "Effets de texte et de curseur" },
+  { id: "abonnement", label: "Abonnement et fidélité" },
   { id: "ecrans", label: "Écrans d'app" },
 ];
 
@@ -504,8 +509,16 @@ const play = useRef<GlyphHandle>(null)
       CLASS,
     ],
   },
-  ...REFINED_SCREEN_ITEMS,
+  ...SCREEN_ITEMS,
 ];
+
+REFINED_ITEMS.push(...REFINED_ITEMS_2);
+/* Lot 17, first part. */
+for (const s of LOT17_1_SECTIONS) if (!REFINED_SECTIONS.some((x) => x.id === s.id)) REFINED_SECTIONS.push(s);
+REFINED_ITEMS.push(...LOT17_1_ITEMS);
+/* Lot 17, third part. */
+for (const s of LOT17_3_SECTIONS) if (!REFINED_SECTIONS.some((x) => x.id === s.id)) REFINED_SECTIONS.push(s);
+REFINED_ITEMS.push(...LOT17_3_ITEMS);
 
 export const REFINED_COUNT = REFINED_ITEMS.length;
 

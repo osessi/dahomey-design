@@ -24,7 +24,6 @@ import { ReviewBoard } from "../review-board";
 import { SupportLauncher } from "../support-launcher";
 import { TextOutlineReveal } from "../text-outline-reveal";
 import { UnitPriceCard } from "../unit-price-card";
-import { VoicePicker } from "../voice-picker";
 
 /* A few DOM matchers, written here (the project does not load jest-dom). */
 interface DomMatchers<R = unknown> {
@@ -436,31 +435,6 @@ describe("app screens", () => {
       { id: "a", decision: "keep" },
       { id: "b", decision: "discard" },
     ]);
-    expect(await violations(container)).toEqual([]);
-  });
-
-  it("voice picker: radiogroup by arrows, one sample at a time", async () => {
-    const user = userEvent.setup();
-    const play = vi.fn().mockResolvedValue(undefined);
-    window.HTMLMediaElement.prototype.play = play;
-    const { container } = render(
-      <VoicePicker
-        voices={[
-          { id: "a", name: "Claire", language: "Français", sample: "/a.mp3" },
-          { id: "b", name: "Hugo", language: "Français", sample: "/b.mp3" },
-        ]}
-      />,
-    );
-    const claire = screen.getByRole("radio", { name: /Claire/ });
-    dom(claire).toHaveAttribute("aria-checked", "true");
-    claire.focus();
-    await user.keyboard("{ArrowDown}");
-    dom(screen.getByRole("radio", { name: /Hugo/ })).toHaveAttribute("aria-checked", "true");
-    await user.click(screen.getByRole("button", { name: "Écouter Claire" }));
-    dom(screen.getByRole("button", { name: "Arrêter Claire" })).toHaveAttribute("aria-pressed", "true");
-    await user.click(screen.getByRole("button", { name: "Écouter Hugo" }));
-    dom(screen.getByRole("button", { name: "Écouter Claire" })).toHaveAttribute("aria-pressed", "false");
-    expect(play).toHaveBeenCalledTimes(2);
     expect(await violations(container)).toEqual([]);
   });
 

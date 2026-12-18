@@ -1,8 +1,8 @@
 "use client";
 
 /*
- * Demos of the showcase family's app screens, page sections and effects (the second set). Kept
- * apart from refined-demos.tsx so each set reads on its own; RefinedDemo routes here.
+ * Demos of the lot 17 third part (page sections, effects, app screens). Kept apart from
+ * refined-demos.tsx so each part reads on its own; RefinedDemo routes here.
  */
 import * as React from "react";
 import { BellRing, CalendarClock, CreditCard, FileSignature, Mail, MessageSquareText, Receipt, Users } from "lucide-react";
@@ -29,7 +29,6 @@ import { ReviewBoard } from "@/registry/dahomey/ui/refined/review-board";
 import { SupportLauncher, type SupportMessage } from "@/registry/dahomey/ui/refined/support-launcher";
 import { TextOutlineReveal } from "@/registry/dahomey/ui/refined/text-outline-reveal";
 import { UnitPriceCard } from "@/registry/dahomey/ui/refined/unit-price-card";
-import { VoicePicker } from "@/registry/dahomey/ui/refined/voice-picker";
 import { Initials } from "@/registry/dahomey/ui/refined/refined-ui";
 
 const Stage = ({ children, className }: { children: React.ReactNode; className?: string }) => <div className={cn("rounded-xl bg-background p-4 sm:p-6", className)}>{children}</div>;
@@ -39,7 +38,7 @@ const NOW = new Date("2026-12-18T10:30:00");
 const PHOTO = "/demo-media/photos";
 
 /** Room each demo takes before it mounts. */
-export const SCREEN_HEIGHTS: Record<string, number> = {
+export const LOT17_3_HEIGHT: Record<string, number> = {
   "unit-price-card": 640,
   "legal-page": 620,
   "feature-carousel": 520,
@@ -57,13 +56,12 @@ export const SCREEN_HEIGHTS: Record<string, number> = {
   "file-preview": 420,
   "support-launcher": 660,
   "review-board": 520,
-  "voice-picker": 320,
   "image-annotations": 620,
   "document-registry": 620,
 };
 
-/** The demo of one item of the second set, or null when the slug is not one of them. */
-export function ScreenDemo({ slug }: { slug: string }) {
+/** The demo of one item of this part, or null when the slug is not one of them. */
+export function Lot17Part3Demo({ slug }: { slug: string }) {
   switch (slug) {
     case "unit-price-card":
       return <UnitPriceDemo />;
@@ -99,8 +97,6 @@ export function ScreenDemo({ slug }: { slug: string }) {
       return <SupportDemo />;
     case "review-board":
       return <ReviewDemo />;
-    case "voice-picker":
-      return <VoiceDemo />;
     case "image-annotations":
       return <AnnotationsDemo />;
     case "document-registry":
@@ -601,22 +597,6 @@ function ReviewDemo() {
           { id: "r3", meta: "Physique · 2de", title: "Mesurer la vitesse d'une pirogue", body: "À partir d'une vidéo du lac, relever distance et durée, puis calculer la vitesse moyenne.", tags: ["25 min", "Moyen"] },
           { id: "r4", meta: "Anglais · 5e", title: "Décrire son quartier en cinq phrases", body: "Vocabulaire des lieux et prépositions ; un modèle audio à écouter avant.", tags: ["10 min", "Facile"] },
           { id: "r5", meta: "Histoire · 1re", title: "Lire une carte du royaume au XIXe siècle", body: "Repérer les villes, les routes de commerce et les frontières sur un document d'époque.", tags: ["30 min", "Difficile"] },
-        ]}
-      />
-    </Stage>
-  );
-}
-
-function VoiceDemo() {
-  return (
-    <Stage>
-      <VoicePicker
-        defaultValue="v1"
-        voices={[
-          { id: "v1", name: "Claire", language: "Français · France", traits: ["posée", "chaleureuse"], sample: "/demo-media/voice/fr-femme-accueil.mp3" },
-          { id: "v2", name: "Hugo", language: "Français · France", traits: ["claire", "directe"], sample: "/demo-media/voice/fr-homme-accueil.mp3" },
-          { id: "v3", name: "Grace", language: "Anglais · Royaume-Uni", traits: ["souriante"], sample: "/demo-media/voice/en-female-greeting.mp3" },
-          { id: "v4", name: "Daniel", language: "Anglais · États-Unis", traits: ["grave", "calme"], sample: "/demo-media/voice/en-male-greeting.mp3" },
         ]}
       />
     </Stage>

@@ -25,6 +25,7 @@ import {
   Workflow,
 } from "lucide-react";
 import { cn } from "@/lib/utils";
+import { HEIGHT_2, RefinedDemo2 } from "@/components/refined/refined-demos-2";
 import { BackToTop } from "@/registry/dahomey/ui/refined/back-to-top";
 import { Banner, TrialBanner } from "@/registry/dahomey/ui/refined/banner";
 import { CtaStages } from "@/registry/dahomey/ui/refined/cta-stages";
@@ -44,7 +45,18 @@ import { TrustSeals } from "@/registry/dahomey/ui/refined/trust-seals";
 import { KanbanIcon } from "@/registry/dahomey/ui/animated-icon/kanban";
 import { CalendarCheckIcon } from "@/registry/dahomey/ui/animated-icon/calendar-check";
 import { ChatTextIcon } from "@/registry/dahomey/ui/animated-icon/chat-text";
-import { SCREEN_HEIGHTS, ScreenDemo } from "@/components/refined/refined-demos-screens";
+import { SCREEN_HEIGHT, ScreenDemo } from "@/components/refined/screen-demos";
+import { SCREEN_ITEMS } from "@/lib/refined/items-screens";
+
+const SCREEN_SLUGS = new Set(SCREEN_ITEMS.map((i) => i.slug));
+import { LOT17_1_HEIGHT, Lot17Part1Demo } from "@/components/refined/refined-demos-lot17-1";
+import { LOT17_1_ITEMS } from "@/lib/refined/items-lot17-1";
+
+const LOT17_1_SLUGS = new Set(LOT17_1_ITEMS.map((i) => i.slug));
+import { LOT17_3_HEIGHT, Lot17Part3Demo } from "@/components/refined/refined-demos-lot17-3";
+import { LOT17_3_ITEMS } from "@/lib/refined/items-lot17-3";
+
+const LOT17_3_SLUGS = new Set(LOT17_3_ITEMS.map((i) => i.slug));
 
 const noop = () => () => {};
 const useMounted = () => React.useSyncExternalStore(noop, () => true, () => false);
@@ -72,7 +84,7 @@ const HEIGHT: Record<string, number> = {
 /** A live demo of one item of the showcase family. */
 export function RefinedDemo({ slug }: { slug: string }) {
   const mounted = useMounted();
-  if (!mounted) return <div aria-hidden="true" className="rounded-xl bg-surface-1" style={{ height: HEIGHT[slug] ?? SCREEN_HEIGHTS[slug] ?? 320 }} />;
+  if (!mounted) return <div aria-hidden="true" className="rounded-xl bg-surface-1" style={{ height: HEIGHT[slug] ?? SCREEN_HEIGHT[slug] ?? HEIGHT_2[slug] ?? LOT17_1_HEIGHT[slug] ?? LOT17_3_HEIGHT[slug] ?? 320 }} />;
   return <Demo slug={slug} />;
 }
 
@@ -111,7 +123,10 @@ function Demo({ slug }: { slug: string }) {
     case "mockup-workflow":
       return <WorkflowDemo />;
     default:
-      return <ScreenDemo slug={slug} />;
+      if (SCREEN_SLUGS.has(slug)) return <ScreenDemo slug={slug} />;
+      if (LOT17_1_SLUGS.has(slug)) return <Lot17Part1Demo slug={slug} />;
+      if (LOT17_3_SLUGS.has(slug)) return <Lot17Part3Demo slug={slug} />;
+      return <RefinedDemo2 slug={slug} />;
   }
 }
 

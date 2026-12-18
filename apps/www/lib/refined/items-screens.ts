@@ -1,568 +1,626 @@
 /*
- * The second set of the showcase family: page sections, effects and app screens rebuilt from
- * patterns of earlier sites and apps. Same shape as items.ts, which appends this list to
- * REFINED_ITEMS (items.test.ts checks the whole family against registry-refined.json).
+ * The details and app screens of the showcase family (sections « Détails et contenus » and
+ * « Écrans d'app »): same shape as REFINED_ITEMS, which spreads this list at its end. Kept in
+ * its own file so the family can grow from several branches without touching the same lines.
  */
 import type { ItemProp } from "@/components/site/item-docs";
-import type { RefinedItem } from "@/lib/refined/items";
+import type { RefinedItem } from "./items";
 
 const CLASS: ItemProp = { prop: "className", type: "string", text: "Classes ajoutées au conteneur." };
-const LOCALE: ItemProp = { prop: "locale", type: "\"fr\" | \"en\"", default: "\"fr\"", text: "La langue des textes intégrés." };
+const LOCALE: ItemProp = { prop: "locale", type: '"fr" | "en"', default: '"fr"', text: "La langue des textes intégrés." };
 const PAUSE_NOTE = "L'animation s'arrête hors de l'écran et dans un onglet caché.";
 
-export const REFINED_SCREEN_ITEMS: RefinedItem[] = [
-  /* ---------------------------------------------------------- sections */
-  {
-    slug: "unit-price-card",
-    section: "sections",
-    sub: "blocs-tarifs",
-    title: "Carte de prix à l'unité",
-    lead: "Pour un produit vendu à l'unité (une place, un agent, un site) : le prix d'une unité, une bascule mois ou année qui dit ce que l'année fait gagner, un compteur qui écrit le total, ce que fait une unité, et l'action.",
-    origin: "Refait d'après la carte de prix d'une ancienne landing : on y a ajouté le nombre d'unités et son total, l'économie annuelle chiffrée, la rosette pour chaque inclusion et le clavier complet.",
-    usage: `import { UnitPriceCard } from "@/components/dahomey/refined/unit-price-card"
+/** The live demos of the two sections on the catalogue page, and their hints. */
+export const SCREEN_SHOWCASE: Record<string, { slugs: string[]; hint: string }> = {
+  details: {
+    slugs: ["entry-card", "download-progress", "empty-state"],
+    hint: "Cherche « filet » ou « chasse » sans accent, mets un téléchargement en pause, survole une figure : tout se règle au clavier aussi.",
+  },
+  ecrans: {
+    slugs: ["trace-player", "workflow-builder", "mrr-chart"],
+    hint: "Des écrans d'application complets, données en props : fais glisser la tête de lecture, parcours les mois aux flèches.",
+  },
+};
 
-<UnitPriceCard
-  unit={{ one: "agent", many: "agents" }}
-  prices={{ monthly: 4900, annual: 49000 }}   // en centimes
-  includes={["Répond jour et nuit", "Prend les rendez-vous"]}
-  action={{ label: "Essayer 14 jours", href: "/essai" }}
-/>`,
+export const SCREEN_ITEMS: RefinedItem[] = [
+  /* --------------------------------------------------------------- details */
+  {
+    slug: "new-badge",
+    section: "details",
+    sub: "r-badges",
+    title: "Badge « Nouveau » qui expire",
+    lead: "Une pastille « Nouveau » qui se retire seule à la date donnée : une fonction cesse de se dire nouvelle sans nouvelle mise en ligne. Un court trait fait le tour de son filet, sans lueur.",
+    origin: "Refait d'après le badge « Nouveau » d'une ancienne barre latérale : la bordure lumineuse devient un trait qui court sur un filet, la date limite reste.",
+    usage: `import { NewBadge } from "@/components/dahomey/refined/new-badge"
+
+<a href="/agenda">Agenda <NewBadge until="2027-01-31" /></a>
+<NewBadge until={feature.newUntil} tone="neutral" size="xs">Bêta</NewBadge>`,
     a11y: [
-      "La période est un radiogroup : flèches pour changer, une seule tabulation.",
-      "Le nombre est un vrai champ numérique nommé, entouré de deux boutons nommés (« Retirer un », « Ajouter un ») qui se désactivent aux bornes.",
-      "Le total et la phrase sur la facturation sont annoncés quand ils changent (aria-live).",
-      "Sous prefers-reduced-motion, le prix change sans glisser.",
+      "Un simple texte lu avec son lien ou sa ligne ; label donne un nom plus précis si le mot seul ne suffit pas.",
+      "Le trait est dessiné en SVG caché aux lecteurs d'écran.",
+      "Sous prefers-reduced-motion, le trait reste immobile dans un coin.",
+      "La date est lue après le montage : une page construite à l'avance ne garde pas un badge périmé.",
     ],
     api: [
-      { prop: "unit", type: "{ one, many }", text: "Le nom de l'unité au singulier et au pluriel." },
-      { prop: "prices", type: "{ monthly, annual }", text: "Le prix d'une unité en unités mineures, pour un mois et pour un an." },
-      { prop: "includes", type: "string[]", text: "Ce que fait ou comprend une unité." },
-      { prop: "quantity / defaultQuantity / min / max", type: "number", default: "1 / 1 / 50", text: "Le nombre d'unités, contrôlé ou non, et ses bornes." },
-      { prop: "defaultCadence", type: "\"monthly\" | \"annual\"", default: "\"monthly\"", text: "La période au départ ; onCadenceChange suit le choix." },
-      { prop: "action / badge / currency", type: "{ label, href?, onClick? } / string / string", text: "L'appel à l'action, le mot au-dessus du prix, la devise." },
+      { prop: "until", type: "Date | string | number", text: "Le moment où le badge disparaît." },
+      { prop: "now", type: "Date | string | number", text: "L'heure courante, pour tester ou figer une démo." },
+      { prop: "children", type: "ReactNode", default: '"Nouveau"', text: "Le mot affiché." },
+      { prop: "tone / size", type: '"primary" | "neutral" / "xs" | "sm"', default: '"primary" / "sm"', text: "La teinte et la taille." },
+      { prop: "label", type: "string", text: "Un nom accessible plus précis." },
+      CLASS,
+    ],
+  },
+  {
+    slug: "outline-text",
+    section: "details",
+    sub: "an-texte",
+    title: "Texte en contour qui s'encre",
+    lead: "Un grand titre tracé en contour qui se remplit d'encre de gauche à droite : une fois à son entrée dans l'écran, au rythme du défilement, ou sous le pointeur et le focus de son lien.",
+    origin: "Refait d'après le texte en contour et le texte qui apparaît à l'entrée d'une ancienne landing : réunis en un seul composant à trois modes.",
+    usage: `import { OutlineText } from "@/components/dahomey/refined/outline-text"
+
+<OutlineText as="h2" className="text-7xl">Le geste juste</OutlineText>
+<OutlineText fill="scroll" className="text-8xl">Abomey</OutlineText>
+<a href="/projets"><OutlineText fill="hover">Projets</OutlineText></a>`,
+    a11y: [
+      "Le texte lu est le vrai texte, sélectionnable ; la copie remplie posée dessus est cachée aux lecteurs d'écran.",
+      "En mode hover, le focus clavier du lien qui l'entoure remplit aussi le texte.",
+      "Sous prefers-reduced-motion, le texte s'affiche rempli, immobile.",
+    ],
+    api: [
+      { prop: "children", type: "string", text: "Une ligne courte." },
+      { prop: "as", type: '"h1" | "h2" | "h3" | "p" | "span"', default: '"p"', text: "La balise rendue." },
+      { prop: "fill", type: '"view" | "scroll" | "hover" | "none"', default: '"view"', text: "Comment l'encre arrive." },
+      { prop: "stroke / ink", type: "number / string", default: '1.5 / "var(--foreground)"', text: "L'épaisseur du contour et la couleur." },
+      { prop: "delay", type: "number", default: "0", text: "Le délai avant le remplissage, en ms, pour décaler plusieurs lignes." },
+      CLASS,
+    ],
+  },
+  {
+    slug: "download-progress",
+    section: "details",
+    sub: "r-progression",
+    title: "Téléchargements",
+    lead: "Une liste de téléchargements : tuile de fichier, nom, jauge de 32 cellules qui se remplit, octets, débit et temps restant en mono, et les actions de l'état (pause, reprise, annulation, nouvel essai, ouvrir). Terminé, il gagne la rosette.",
+    origin: "Refait d'après le motif DownloadProgress d'une ancienne bibliothèque interne : états complets, formats français, jauge en lignes de contrôle.",
+    usage: `import { DownloadProgress } from "@/components/dahomey/refined/download-progress"
+
+<DownloadProgress
+  items={[{ id: "1", name: "rapport-annuel.pdf", size: 48_200_000, received: 12_400_000, rate: 2_100_000, state: "running" }]}
+  onPause={pause}
+  onResume={resume}
+  onCancel={cancel}
+  onRetry={retry}
+  onOpen={open}
+/>`,
+    a11y: [
+      "Chaque jauge est une progressbar nommée par le fichier, avec sa valeur en pourcentage.",
+      "Chaque bouton dit son action et son fichier (« Mettre en pause : rapport-annuel.pdf »).",
+      "Un téléchargement fini ou en échec est annoncé une fois, poliment.",
+    ],
+    api: [
+      {
+        prop: "items",
+        type: "{ id, name, size, received, rate?, state, kind?, error? }[]",
+        text: "Les téléchargements ; state vaut queued, running, paused, done ou failed. Octets et octets par seconde.",
+      },
+      { prop: "onPause / onResume / onCancel / onRetry / onOpen", type: "(id) => void", text: "Les actions ; un bouton n'apparaît que si son rappel est donné." },
+      { prop: "label", type: "string", default: '"Téléchargements"', text: "Le nom de la liste." },
       LOCALE,
       CLASS,
     ],
   },
   {
-    slug: "legal-page",
-    section: "sections",
-    sub: "ecrans-aide",
-    title: "Page légale",
-    lead: "Le gabarit des pages légales (conditions, confidentialité, mentions) : une mesure lisible, la date de mise à jour, des sections numérotées et un sommaire qui suit la lecture, à côté du texte ou replié au-dessus.",
-    origin: "Refait d'après le gabarit légal d'une ancienne landing : sommaire qui suit la lecture, lien par section, impression propre et numérotation en mono.",
-    usage: `import { LegalPage } from "@/components/dahomey/refined/legal-page"
+    slug: "empty-state",
+    section: "details",
+    sub: "r-vides",
+    title: "État vide illustré",
+    lead: "Un état vide dessiné avec une figure isométrique Dahomey : la figure, un titre qui dit ce qui manque, une ligne qui dit quoi faire, deux actions au plus et un raccourci. Empilé pour une page, côte à côte pour une liste.",
+    origin: "Refait avec nos figures isométriques à partir de l'idée des états vides illustrés d'un outil de gestion de projet (aucun de ses dessins repris).",
+    usage: `import { EmptyState } from "@/components/dahomey/refined/empty-state"
+import folder from "@/components/dahomey/isometric/figures/folder"
 
-<LegalPage
-  title="Conditions générales"
-  updatedAt="2026-11-04"
-  sections={[{ id: "objet", title: "Objet du service", content: <p>…</p> }]}
+<EmptyState
+  figure={folder}
+  title="Aucun document pour l'instant"
+  description="Dépose tes premiers fichiers ou crée un dossier."
+  primary={{ label: "Nouveau dossier", onClick: create }}
+  shortcut="N"
 />`,
     a11y: [
-      "Le sommaire est une navigation nommée ; l'entrée de la section lue porte aria-current=\"location\".",
-      "Un clic dans le sommaire défile jusqu'à la section et y met le focus (titre focalisable) ; immédiat sous prefers-reduced-motion.",
-      "Chaque titre a un bouton nommé qui copie le lien de sa section ; la copie est annoncée.",
-      "À l'impression, le sommaire et les boutons disparaissent.",
+      "Une section dont le titre porte le sens ; la figure est décorative et cachée.",
+      "Les actions sont de vrais liens ou boutons ; le raccourci est un kbd lu avec l'action.",
+      "La figure répond au pointeur, et reste immobile sous prefers-reduced-motion.",
     ],
     api: [
-      { prop: "title / updatedAt", type: "string / string", text: "Le titre et la date (ISO) de la dernière modification." },
-      { prop: "sections", type: "{ id, title, content }[]", text: "Les sections, dans l'ordre ; id sert d'ancre." },
-      { prop: "intro / readingMinutes", type: "ReactNode / number", text: "Le chapeau et le temps de lecture." },
-      { prop: "printable", type: "boolean", default: "true", text: "Montre le bouton Imprimer." },
-      { prop: "updateHash", type: "boolean", default: "true", text: "Écrit la section dans l'adresse quand on utilise le sommaire." },
+      { prop: "figure", type: "Figure", text: "Une figure isométrique de la collection (tout élément iso-*)." },
+      { prop: "title / description", type: "string / ReactNode", text: "Ce qui manque, et quoi faire." },
+      { prop: "primary / secondary", type: "{ label, href?, onClick? }", text: "Les deux actions." },
+      { prop: "shortcut", type: "string", text: "La touche qui lance l'action principale ailleurs dans ton app." },
+      { prop: "layout / size", type: '"stacked" | "inline" / "sm" | "md"', default: '"stacked" / "md"', text: "Empilé ou côte à côte ; compact pour une carte." },
+      { prop: "as", type: '"h2" | "h3" | "h4"', default: '"h3"', text: "Le niveau du titre." },
+      CLASS,
+    ],
+  },
+  {
+    slug: "chip-diagram",
+    section: "details",
+    sub: "il-diagrammes",
+    title: "Schéma en circuit",
+    lead: "Une architecture dessinée comme un circuit : une puce au centre avec ses broches, les sources d'un côté, les destinations de l'autre, reliées par des pistes à coudes arrondis que parcourent des impulsions. En travers sur un conteneur large, de haut en bas sur un étroit.",
+    origin:
+      "Dessiné de zéro d'après l'idée d'un schéma « puce et faisceaux » d'une ancienne landing, dont la source tierce n'avait pas de licence vérifiable : rien n'en est repris.",
+    usage: `import { ChipDiagram } from "@/components/dahomey/refined/chip-diagram"
+
+<ChipDiagram
+  chip="Moteur"
+  caption="v2 · 12 ms"
+  inputs={["Formulaires", "Agenda", "Paiements"]}
+  outputs={["Factures", "Relances", "Tableau de bord"]}
+  label="Le moteur reçoit les formulaires, l'agenda et les paiements, et produit factures, relances et tableau de bord."
+/>`,
+    a11y: [
+      "Le dessin est une image nommée par label ; une légende cachée liste les liaisons dans l'ordre.",
+      PAUSE_NOTE,
+      "Sous prefers-reduced-motion, les pistes restent sans impulsions.",
+    ],
+    api: [
+      { prop: "chip / caption", type: "string", text: "Le nom sur la puce et sa ligne en mono." },
+      { prop: "inputs / outputs", type: "string[]", text: "Les modules de chaque côté, trois à cinq libellés courts." },
+      { prop: "label", type: "string", text: "Le nom accessible du schéma." },
+      { prop: "period", type: "number", default: "2600", text: "La durée d'un cycle d'impulsions, en ms." },
+      CLASS,
+    ],
+  },
+  {
+    slug: "entry-card",
+    section: "details",
+    sub: "a-cartes",
+    title: "Fiche de mot et recherche",
+    lead: "Une fiche de dictionnaire ou de glossaire (le mot en grand, la prononciation, la classe, les sens numérotés avec exemples, l'origine, les mots liés) et son champ de recherche qui attend la fin de la frappe, ignore les accents et surligne la correspondance.",
+    origin: "Refait d'après la fiche de mot animée et la recherche d'un ancien lexique : combobox complet, classement par début de mot, fiche qui monte à chaque changement.",
+    usage: `import { EntryCard, EntrySearch } from "@/components/dahomey/refined/entry-card"
+
+const [id, setId] = React.useState(entries[0].id)
+<EntrySearch entries={entries} onSelect={setId} />
+<EntryCard entry={entries.find((e) => e.id === id)!} entries={entries} onSelect={setId} focusOnChange />`,
+    a11y: [
+      "La recherche est un combobox : flèches pour parcourir, Entrée pour choisir, Échap ferme puis efface.",
+      "Le nombre de résultats (ou leur absence) est annoncé quand la recherche part, pas à chaque touche.",
+      "La fiche est un article nommé par le mot ; avec focusOnChange, le focus va sur le mot choisi depuis « Voir aussi ».",
+      "Sous prefers-reduced-motion, la fiche change sans monter.",
+    ],
+    api: [
+      { prop: "EntryCard.entry", type: "{ id, term, pronunciation?, kind?, senses, related?, origin? }", text: "La fiche ; senses a text, example et note." },
+      { prop: "EntryCard.entries / onSelect / focusOnChange", type: "Entry[] / (id) => void / boolean", text: "Pour nommer et ouvrir les mots liés." },
+      { prop: "EntrySearch.entries / onSelect", type: "Entry[] / (id) => void", text: "Où chercher, et le choix." },
+      { prop: "EntrySearch.debounce / limit", type: "number", default: "200 / 8", text: "L'attente après la frappe, en ms, et le nombre de résultats." },
       LOCALE,
       CLASS,
     ],
   },
   {
-    slug: "feature-carousel",
-    section: "sections",
-    sub: "blocs-fonctionnalites",
-    title: "Visite des fonctionnalités",
-    lead: "Une liste de fonctionnalités à côté d'une grande vue. La fonctionnalité choisie ouvre sa description et un filet se remplit sous elle pendant qu'elle joue ; à la fin, la suivante vient.",
-    origin: "Recréé de zéro d'après l'idée d'un carrousel de fonctionnalités d'une ancienne landing (code d'origine non repris) : filet de progression, pause réelle, onglets au clavier.",
-    usage: `import { FeatureCarousel } from "@/components/dahomey/refined/feature-carousel"
+    slug: "stories",
+    section: "details",
+    sub: "m-carrousels",
+    title: "Stories",
+    lead: "Un lecteur de stories pour le web : photos plein cadre en 9:16, une barre par image qui se remplit, l'auteur et l'heure en haut. Toucher à droite avance, à gauche recule, appuyer longtemps met en pause, glisser vers le bas ferme. Et la rangée d'anneaux pour les ouvrir.",
+    origin: "Refait pour le web d'après le lecteur de stories d'une ancienne app mobile : mêmes gestes, plus le clavier et le repos en onglet caché.",
+    usage: `import { StoryTray, StoryViewer } from "@/components/dahomey/refined/stories"
 
-<FeatureCarousel
-  features={[
-    { id: "ventes", title: "Suivre chaque affaire", description: "…", media: <MockupPipeline … /> },
-    { id: "facture", title: "Facturer sans ressaisie", description: "…", media: <img src="…" alt="…" /> },
+<StoryTray stories={stories} seen={seen} onOpen={setOpen} />
+{open !== null ? <StoryViewer stories={stories} initialStory={open} onClose={() => setOpen(null)} /> : null}`,
+    a11y: [
+      "Le lecteur est un groupe focalisable nommé par l'auteur et la position (« Awa, 2 sur 4 ») ; chaque photo a son texte alternatif.",
+      "Flèches gauche et droite, Espace pour la pause, Échap pour fermer ; des boutons visibles font la même chose.",
+      "Sous prefers-reduced-motion, rien ne défile seul : les flèches avancent.",
+      "La lecture s'arrête dans un onglet caché.",
+    ],
+    api: [
+      { prop: "stories", type: "{ id, author, time?, avatar?, slides: { src, alt, caption?, duration? }[] }[]", text: "Les stories ; duration en ms (5000 par défaut)." },
+      { prop: "StoryViewer.initialStory / onClose / onSeen", type: "number / () => void / (id, slide) => void", text: "Où commencer, fermer, noter ce qui est vu." },
+      { prop: "StoryTray.seen / onOpen", type: "Record<id, number> / (index) => void", text: "Le nombre d'images vues par story, et l'ouverture." },
+      LOCALE,
+      CLASS,
+    ],
+  },
+  /* ---------------------------------------------------------------- écrans */
+  {
+    slug: "trace-player",
+    section: "ecrans",
+    sub: "ia-raisonnement",
+    title: "Lecteur de trace d'agent",
+    lead: "Rejoue l'exécution d'un agent : chaque étape sur sa ligne (modèle, outil, recherche, contrôle, réponse) avec sa barre sur un axe de temps commun, et une tête de lecture qui balaie le tout. L'étape en cours montre ce qui est entré et ce qui est sorti.",
+    origin: "Refait d'après le lecteur de traces des anciennes sections « orchestration » d'un site : un seul composant, données en props, à vitesse réelle ou accélérée.",
+    usage: `import { TracePlayer } from "@/components/dahomey/refined/trace-player"
+
+<TracePlayer
+  title="Répondre à une demande de devis"
+  steps={[
+    { id: "1", kind: "model", title: "Comprendre la demande", start: 0, duration: 820, tokens: 1240 },
+    { id: "2", kind: "tool", title: "Lire le catalogue", detail: "catalogue.search", start: 820, duration: 460, depth: 1 },
   ]}
 />`,
     a11y: [
-      "Motif onglets : tablist, tab et tabpanel reliés ; flèches, Début et Fin changent de fonctionnalité.",
-      "La lecture s'arrête sous le pointeur, au focus clavier, hors de l'écran et dans un onglet caché ; un bouton la met en pause pour de bon.",
-      "Sous prefers-reduced-motion, rien ne défile seul et la vue change en fondu.",
+      "La position est un curseur natif (flèches, Page, Début, Fin) qui dit le temps en mots ; Espace lit et met en pause.",
+      "Chaque étape est un bouton qui l'ouvre et y place la tête de lecture ; son état (en attente, en cours, terminé, échec) est lu.",
+      "Le panneau de l'étape est annoncé quand la lecture est arrêtée, pas pendant qu'elle défile.",
+      `${PAUSE_NOTE} Sous prefers-reduced-motion, l'exécution s'affiche finie et rien ne se lit seul.`,
     ],
     api: [
-      { prop: "features", type: "{ id, title, description, media, meta? }[]", text: "Les fonctionnalités ; media est ce que montre la grande vue." },
-      { prop: "duration", type: "number", default: "6000", text: "Le temps par fonctionnalité, en ms." },
-      { prop: "autoPlay", type: "boolean", default: "true", text: "Passe seul à la suivante." },
-      { prop: "label / pauseLabel / playLabel", type: "string", text: "Le nom de la liste et les textes du bouton de pause." },
-      CLASS,
-    ],
-  },
-  {
-    slug: "hero-kenburns",
-    section: "sections",
-    sub: "blocs-heros",
-    title: "Héros en diaporama lent",
-    lead: "Un héros sur un diaporama de photos : chacune avance et zoome lentement pendant qu'elle reste, jamais deux fois dans le même sens, puis se fond dans la suivante. Le texte est posé sur une plaque pleine, lisible sur n'importe quelle photo, avec le compteur, la légende, les commandes et les chiffres clés.",
-    origin: "Refait d'après le héros diaporama d'un ancien site : le voile en dégradé et les pastilles en verre ont laissé la place à une plaque pleine et à une ligne de contrôle.",
-    usage: `import { HeroKenBurns } from "@/components/dahomey/refined/hero-kenburns"
-
-<HeroKenBurns
-  title="Le lac, la côte et les ateliers"
-  slides={[{ src: "/photos/lac.webp", alt: "Maisons sur pilotis", caption: "Ganvié" }]}
-  stats={[{ value: "14", label: "circuits" }]}
-  actions={<a href="/circuits">Voir les circuits</a>}
-/>`,
-    a11y: [
-      "Un carrousel nommé (aria-roledescription) ; chaque photo est une diapositive nommée « 2 sur 4 », les autres sont masquées aux lecteurs d'écran.",
-      "Boutons nommés pour la photo précédente, la suivante et la pause ; le compteur est annoncé quand on change à la main.",
-      PAUSE_NOTE,
-      "Sous prefers-reduced-motion, les photos ne bougent plus et ne changent qu'à la main, en fondu.",
-    ],
-    api: [
-      { prop: "slides", type: "{ src, alt, caption?, credit? }[]", text: "Les photos, avec leur texte de remplacement, leur légende et leur crédit." },
-      { prop: "title / eyebrow / description", type: "ReactNode / string / ReactNode", text: "Les textes de la plaque." },
-      { prop: "actions / stats", type: "ReactNode / { value, label }[]", text: "Tes liens ou boutons, et jusqu'à trois chiffres clés." },
-      { prop: "interval", type: "number", default: "7000", text: "Le temps par photo, en ms." },
+      {
+        prop: "steps",
+        type: "{ id, kind, title, start, duration, detail?, input?, output?, depth?, tokens?, failed? }[]",
+        text: "Les étapes ; start et duration en ms depuis le début.",
+      },
+      { prop: "speed", type: "number", default: "1", text: "La vitesse de lecture." },
+      { prop: "autoPlay", type: "boolean", default: "true", text: "Lire dès l'arrivée à l'écran." },
+      { prop: "title", type: "string", text: "Le nom de l'exécution." },
       LOCALE,
       CLASS,
     ],
   },
   {
-    slug: "fact-grid",
-    section: "sections",
-    sub: "blocs-chiffres",
-    title: "Grille de faits",
-    lead: "Des faits et des capacités toujours actives : chaque case a son index, un chiffre qui monte une fois à l'arrivée, ce qu'il veut dire et d'où il vient. Ce qui tourne sans interruption porte une petite marque qui bat.",
-    origin: "Refait d'après la section « toujours actif » d'un ancien site : la source de chaque chiffre est écrite, les cases sont séparées par des filets et non par des boîtes.",
-    usage: `import { FactGrid } from "@/components/dahomey/refined/fact-grid"
-
-<FactGrid
-  facts={[
-    { value: 99.95, decimals: 2, unit: "%", label: "Disponibilité", source: "Sonde externe", live: true },
-    { value: "24 h / 24", label: "Surveillance des accès" },
-  ]}
-/>`,
-    a11y: [
-      "Une liste ; chaque chiffre est écrit en entier pour les lecteurs d'écran dès le départ, le compteur animé est masqué.",
-      "La marque « En continu » est décorative, son texte est lu.",
-      "Sous prefers-reduced-motion, les chiffres s'affichent directement et la marque ne bat plus.",
-    ],
-    api: [
-      { prop: "facts", type: "{ value, label, decimals?, prefix?, unit?, detail?, source?, live? }[]", text: "Les faits ; un nombre monte, un texte s'affiche tel quel." },
-      { prop: "columns", type: "2 | 3 | 4", default: "3", text: "Les colonnes en grand ; la grille passe à 2 puis 1." },
-      { prop: "liveLabel", type: "string", default: "\"En continu\"", text: "Le mot des cases toujours actives." },
-      LOCALE,
-      CLASS,
-    ],
-  },
-  /* ------------------------------------------------------------- effets */
-  {
-    slug: "id-badge",
-    section: "effets",
-    sub: "an-objets",
-    title: "Badge à la sangle",
-    lead: "Un badge nominatif pendu à sa sangle : il se prend et se lance, se balance et s'amortit. IdBadgeDrop le fait tomber sous un avatar de la barre du haut, au survol ou au focus, et le renvoie en haut quand on part.",
-    origin: "Refait d'après deux badges d'une ancienne app (celui qui tombait de la barre du haut et celui de l'accueil) : un seul badge, dessiné en 2D, sans néon ni canvas, avec des barres de code tirées de son numéro.",
-    usage: `import { IdBadge, IdBadgeDrop } from "@/components/dahomey/refined/id-badge"
-
-const awa = { name: "Awa Mensah", role: "Responsable pédagogique", id: "AN-0427" }
-
-<IdBadge person={awa} drop />
-<IdBadgeDrop person={awa}><Avatar … /></IdBadgeDrop>`,
-    a11y: [
-      "Le badge est un groupe nommé et focalisable ; flèches gauche et droite le font balancer, son contenu est du texte lu.",
-      "Le déclencheur est un bouton (aria-expanded, aria-controls) : survol à la souris, focus clavier ou clic ; Échap et un clic dehors le referment, focus rendu au déclencheur.",
-      "Sous prefers-reduced-motion, le badge apparaît en fondu et ne se balance pas.",
-    ],
-    api: [
-      { prop: "person", type: "{ name, role, id, org?, photo?, validUntil?, facts? }", text: "Ce que porte le badge." },
-      { prop: "drop", type: "boolean", default: "false", text: "IdBadge : tombe d'en haut la première fois qu'il entre dans l'écran." },
-      { prop: "strap / label", type: "boolean / string", text: "IdBadge : dessine la sangle ; le nom accessible du badge." },
-      { prop: "align / grace", type: "\"start\" | \"center\" | \"end\" / number", default: "\"start\" / 280", text: "IdBadgeDrop : l'alignement sous le déclencheur, le délai avant de remonter." },
-      { prop: "children / badgeChildren", type: "ReactNode", text: "IdBadgeDrop : ce que montre le déclencheur, ce qu'on ajoute dans le badge." },
-      CLASS,
-    ],
-  },
-  {
-    slug: "text-outline-reveal",
-    section: "effets",
-    sub: "an-survol",
-    title: "Mot en contour révélé",
-    lead: "Un grand mot dessiné en contour. Le contour se trace une fois, puis un disque plein suit le pointeur et remplit les lettres dessous, la couleur du thème sur son bord.",
-    origin: "Recréé de zéro d'après l'effet de texte au survol d'une ancienne landing (code d'origine non repris) : un disque net au lieu d'un halo, et le focus clavier qui remplit tout le mot.",
-    usage: `import { TextOutlineReveal } from "@/components/dahomey/refined/text-outline-reveal"
-
-<TextOutlineReveal text="Dahomey" href="/" />`,
-    a11y: [
-      "Le dessin est une image nommée par le mot lui-même.",
-      "Avec href, c'est un lien : le focus clavier remplit tout le mot et montre l'anneau de focus.",
-      "Sous prefers-reduced-motion, le contour est là d'emblée et le disque suit sans glisser.",
-    ],
-    api: [
-      { prop: "text", type: "string", text: "Le mot ; court de préférence." },
-      { prop: "href", type: "string", text: "En fait un lien." },
-      { prop: "radius", type: "number", default: "90", text: "Le rayon du disque, en unités du dessin." },
-      CLASS,
-    ],
-  },
-  {
-    slug: "connector-beams",
-    section: "effets",
-    sub: "blocs-integrations",
-    title: "Liens entre blocs",
-    lead: "Des lignes qui relient les blocs d'un schéma : marque chaque bloc de data-node, liste les liens, et les lignes se mesurent sur la page et se redessinent quand tout bouge. Une courte impulsion parcourt chaque filet ; pointer ou focaliser un bloc allume ses liens.",
-    origin: "Refait d'après les faisceaux animés d'un ancien site : un filet plein et une impulsion courte au lieu du dégradé, des étiquettes sur les lignes, et les liens d'un bloc qui s'allument au focus.",
-    usage: `import { ConnectorBeams } from "@/components/dahomey/refined/connector-beams"
-
-<ConnectorBeams links={[{ from: "agenda", to: "hub" }, { from: "hub", to: "crm", label: "webhook" }]}>
-  <div data-node="agenda">Agenda</div>
-  <div data-node="hub">Relances</div>
-  <div data-node="crm">Clients</div>
-</ConnectorBeams>`,
-    a11y: [
-      "Les lignes sont décoratives (aria-hidden) : dis ce que le schéma signifie dans les blocs, ou nomme-le avec label.",
-      "Rends les blocs focalisables si on doit les parcourir : leur focus allume leurs lignes comme le survol.",
-      PAUSE_NOTE,
-      "Sous prefers-reduced-motion, il n'y a plus d'impulsion, seulement les filets.",
-    ],
-    api: [
-      { prop: "links", type: "{ from, to, reverse?, label? }[]", text: "Les liens entre data-node ; reverse fait courir l'impulsion à l'envers." },
-      { prop: "duration", type: "number", default: "2.6", text: "Le temps d'un trajet d'impulsion, en secondes." },
-      { prop: "curvature", type: "number", default: "0.55", text: "0 pour des lignes droites, 1 pour des courbes profondes." },
-      { prop: "label", type: "string", text: "Le nom du schéma ; il devient un groupe." },
-      CLASS,
-    ],
-  },
-  {
-    slug: "bounce-loader",
-    section: "effets",
-    sub: "ch-interface",
-    title: "Chargement à rebonds",
-    lead: "Des balles lâchées sur un trait qui rebondissent comme de vraies balles : chaque rebond garde une part de la vitesse, raccourcit et s'accélère, la balle s'écrase au contact. Plusieurs balles tombent l'une après l'autre, comme une vague.",
-    origin: "Refait d'après le chargeur à vague d'une ancienne app : le mouvement est calculé une fois (sans physique à chaque image), teinté par le thème, avec un sol à repères.",
-    usage: `import { BounceLoader } from "@/components/dahomey/refined/bounce-loader"
-
-<BounceLoader label="Chargement des cours" />
-<BounceLoader balls={1} height={80} size={14} restitution={0.6} />`,
-    a11y: [
-      "Un role=\"status\" avec son libellé, lu une fois ; les balles sont décoratives.",
-      "showLabel écrit aussi le libellé sous le trait.",
-      "Sous prefers-reduced-motion, les balles restent posées sur le trait.",
-    ],
-    api: [
-      { prop: "balls", type: "number", default: "5", text: "Le nombre de balles, de 1 à 9." },
-      { prop: "height / size", type: "number", default: "56 / 10", text: "La hauteur de chute et le diamètre, en px." },
-      { prop: "restitution", type: "number", default: "0.58", text: "La part de vitesse gardée à chaque rebond, de 0,1 à 0,9." },
-      { prop: "duration", type: "number", default: "1800", text: "Une boucle, en ms." },
-      { prop: "label / showLabel", type: "string / boolean", default: "\"Chargement\" / false", text: "Le libellé et son affichage." },
-      CLASS,
-    ],
-  },
-  /* -------------------------------------------------------------- écrans */
-  {
-    slug: "event-timeline",
+    slug: "mrr-chart",
     section: "ecrans",
-    sub: "a-chronologies",
-    title: "Journal d'évènements",
-    lead: "Une frise d'évènements groupés par jour (aujourd'hui, hier, puis la date) : un rail avec une marque par évènement à la couleur de son type, l'heure en mono, qui l'a fait, et des détails qui s'ouvrent sur place. Des puces filtrent par type ; les nouveaux arrivent en haut.",
-    origin: "Refait d'après la page de chronologie d'une ancienne app : groupement par jour, filtres avec comptes, détails dépliables et arrivée animée des nouveaux.",
-    usage: `import { EventTimeline } from "@/components/dahomey/refined/event-timeline"
+    sub: "g-composes",
+    title: "Courbe de MRR",
+    lead: "Le revenu mensuel récurrent d'une offre par abonnement et ce qui l'a fait bouger : la courbe mois par mois, et sous elle les mouvements en barres, nouveaux et hausses vers le haut, baisses et départs vers le bas. L'en-tête suit le mois choisi.",
+    origin: "Refait d'après la courbe de MRR d'une ancienne console d'administration : sans bibliothèque de graphiques, mouvements décomposés, clavier.",
+    usage: `import { MrrChart } from "@/components/dahomey/refined/mrr-chart"
 
-<EventTimeline
-  types={{ paiement: { label: "Paiements", color: "var(--primary)" } }}
-  events={[{ id: "1", at: "2026-12-18T09:42", type: "paiement", title: "Virement reçu", meta: "+1 450 €" }]}
+<MrrChart
+  start={1_240_000}
+  months={[{ month: "Janv.", added: 180_000, expansion: 42_000, contraction: 12_000, churned: 38_000 }]}
 />`,
     a11y: [
-      "Les filtres sont des boutons à bascule (aria-pressed) avec le compte de chaque type ; le nombre d'évènements affichés est annoncé.",
-      "Une ligne avec détails est un bouton disclosure (aria-expanded, aria-controls) ; l'heure est un vrai élément time.",
-      "Sous prefers-reduced-motion, les nouveaux évènements apparaissent en fondu, sans glisser.",
+      "Le graphique est un groupe focalisable : flèches gauche et droite, Début et Fin choisissent un mois.",
+      "Les chiffres du mois choisi sont du vrai texte, annoncés poliment quand ils changent.",
+      "Les couleurs ont toujours leur libellé : nouveaux, hausses, baisses, départs.",
     ],
     api: [
-      { prop: "events", type: "{ id, at, type, title, actor?, detail?, meta? }[]", text: "Les évènements, dans n'importe quel ordre." },
-      { prop: "types", type: "Record<string, { label, color? }>", text: "Les types, leur nom et leur couleur de thème." },
-      { prop: "now", type: "Date | number", default: "Date.now()", text: "Le moment d'où l'on compte « aujourd'hui »." },
-      { prop: "label", type: "string", default: "\"Journal\"", text: "Le nom de la région." },
+      { prop: "start", type: "number", text: "Le MRR avant le premier mois, en unités mineures." },
+      { prop: "months", type: "{ month, added, expansion, contraction, churned }[]", text: "Les mouvements de chaque mois, en unités mineures." },
+      { prop: "currency", type: "string", default: '"EUR"', text: "La devise." },
       LOCALE,
       CLASS,
     ],
   },
   {
-    slug: "directory-search",
-    section: "ecrans",
-    sub: "d-tableaux",
-    title: "Annuaire avec recherche",
-    lead: "Un annuaire : un champ qui cherche chaque mot dans les noms, métiers, lieux et étiquettes (sans tenir compte des accents) et surligne ce qu'il trouve, des puces par groupe avec leurs comptes, un filtre par étiquette, et l'export en CSV de ce qui est affiché.",
-    origin: "Refait d'après l'annuaire d'une ancienne app : recherche sans accents, surlignage, facettes comptées et export qui suit exactement les filtres.",
-    usage: `import { DirectorySearch } from "@/components/dahomey/refined/directory-search"
-
-<DirectorySearch
-  groupLabel="Département"
-  entries={[{ id: "1", name: "Élodie Hounkpè", role: "Formatrice", city: "Cotonou", group: "Littoral", tags: ["Paie"] }]}
-/>`,
-    a11y: [
-      "Le champ de recherche et le filtre d'étiquette sont nommés ; le bouton d'effacement aussi, et il rend le focus au champ.",
-      "Les groupes sont des boutons à bascule (aria-pressed) ; le nombre de fiches trouvées est annoncé à chaque frappe.",
-      "L'export est annoncé (« 8 fiches exportées ») ; les liens d'e-mail sont nommés avec la personne.",
-    ],
-    api: [
-      { prop: "entries", type: "{ id, name, role, org?, city?, group?, tags?, email?, phone?, href? }[]", text: "Les fiches." },
-      { prop: "groupLabel", type: "string", default: "\"Région\"", text: "Le nom de la facette group." },
-      { prop: "fileName", type: "string", default: "\"annuaire.csv\"", text: "Le nom du fichier exporté (CSV UTF-8 avec BOM)." },
-      { prop: "onExport", type: "(csv, rows) => void | false", text: "Reçoit le CSV ; renvoie false pour ne pas télécharger." },
-      LOCALE,
-      CLASS,
-    ],
-  },
-  {
-    slug: "einvoice-viewer",
-    section: "ecrans",
-    sub: "co-factures",
-    title: "Lecteur de facture électronique",
-    lead: "La lecture d'une facture électronique (Factur-X, EN 16931) : la facture telle qu'on la lit, ses données structurées en extrait XML, et les contrôles qu'on fait avant de la saisir (totaux, dates, SIREN, clés de TVA, IBAN), chacun avec la rosette quand il passe.",
-    origin: "Refait d'après la vue Factur-X d'une ancienne app : ventilation de la TVA taux par taux en centimes entiers, contrôles calculés (Luhn, clé de TVA, IBAN) et extrait XML lisible.",
-    usage: `import { EInvoiceViewer } from "@/components/dahomey/refined/einvoice-viewer"
-
-<EInvoiceViewer
-  invoice={{
-    number: "F-2026-0142", issuedAt: "2026-12-02", dueAt: "2027-01-01",
-    seller: { name: "Atelier Nima SAS", address: "…", siren: "732829320", vatId: "FR44732829320" },
-    buyer: { name: "Pharmacie du Port", address: "…" },
-    lines: [{ label: "Formation", quantity: 2, unit: 65000, vat: 20 }],
-  }}
-/>`,
-    a11y: [
-      "Trois onglets (tablist, tab, tabpanel) : flèches, Début et Fin ; le compte des contrôles passés est dans l'onglet.",
-      "Les lignes et la TVA sont de vraies tables à en-têtes ; l'extrait XML est focalisable pour défiler au clavier.",
-      "Chaque contrôle dit « Conforme » ou « À corriger » en texte, pas seulement par la marque.",
-    ],
-    api: [
-      { prop: "invoice", type: "EInvoice", text: "number, issuedAt, dueAt, seller, buyer, lines ({ label, quantity, unit, vat, code? }), iban?, declared?, note?, currency?." },
-      { prop: "invoice.declared", type: "{ net, vat, gross }", text: "Les totaux lus dans le fichier, comparés à ceux des lignes." },
-      { prop: "invoice.seller / buyer", type: "{ name, address, siren?, vatId? }", text: "Les parties ; SIREN et TVA sont contrôlés." },
-      LOCALE,
-      CLASS,
-    ],
-  },
-  {
-    slug: "invoice-history",
-    section: "ecrans",
-    sub: "co-factures",
-    title: "Historique de facturation",
-    lead: "Les factures d'un compte par année, les plus récentes d'abord : leur marque d'état (la rosette quand elle est payée), leur montant et leur téléchargement ; au-dessus, ce qui a été payé sur la période et ce qui reste dû.",
-    origin: "Recréé de zéro d'après l'historique de facturation d'une ancienne app (code d'origine non repris) : vraie table en grand, cartes à deux lignes en petit, tri par date.",
-    usage: `import { InvoiceHistory } from "@/components/dahomey/refined/invoice-history"
-
-<InvoiceHistory
-  invoices={[{ id: "1", number: "F-2026-012", date: "2026-12-01", amount: 14700, status: "paid", href: "/factures/12.pdf" }]}
-/>`,
-    a11y: [
-      "Une vraie table ; l'en-tête de date est un bouton de tri et porte aria-sort.",
-      "Chaque téléchargement est nommé avec le numéro de la facture ; l'état est écrit, pas seulement marqué.",
-      "Les années sont des boutons à bascule (aria-pressed).",
-    ],
-    api: [
-      { prop: "invoices", type: "{ id, number, date, amount, status, description?, href? }[]", text: "Les factures ; amount en unités mineures, status paid, open, failed ou refunded." },
-      { prop: "onDownload", type: "(invoice) => void", text: "Pour les factures sans href." },
-      { prop: "currency / title", type: "string", default: "\"EUR\"", text: "La devise et le titre." },
-      LOCALE,
-      CLASS,
-    ],
-  },
-  {
-    slug: "payment-failure",
+    slug: "trial-extension",
     section: "ecrans",
     sub: "co-abonnements",
-    title: "Paiement refusé",
-    lead: "Ce que voit un client quand le paiement de son abonnement ne passe pas : quel paiement, le motif de la banque en clair, la carte enregistrée, les tentatives faites et la prochaine sur un rail qui finit à la date de suspension, et deux actions : changer de carte ou réessayer.",
-    origin: "Recréé de zéro d'après la carte d'échec de paiement d'une ancienne app (code d'origine non repris) : surface neutre, une seule marque dans la couleur d'alerte, tentatives et suspension datées.",
-    usage: `import { PaymentFailure } from "@/components/dahomey/refined/payment-failure"
+    title: "Prolongation d'essai",
+    lead: "La carte d'administration qui prolonge l'essai d'un compte : la date de fin et la jauge des jours restants, un choix de 7, 14 ou 30 jours, un motif gardé dans l'historique, et la nouvelle date avant de confirmer.",
+    origin: "Refait d'après la prolongation d'essai d'une ancienne console d'administration : plafond de jours, historique, annulation.",
+    usage: `import { TrialExtension } from "@/components/dahomey/refined/trial-extension"
 
-<PaymentFailure
-  amount={14700} plan="l'offre Équipe" failedAt="2026-12-01" reason="carte expirée"
-  attempts={[{ at: "2026-12-01", result: "failed" }, { at: "2026-12-21", result: "pending" }]}
-  suspendAt="2026-12-28"
-  onRetry={async () => (await api.retry()).ok}
-  onUpdateCard={openCardForm}
+<TrialExtension
+  account="Atelier Nima"
+  plan="Essai · Offre Équipe"
+  endsAt={account.trialEnd}
+  maxExtraDays={30}
+  history={[{ days: 7, reason: "Démo reportée", at: "2 déc.", by: "Inès" }]}
+  onExtend={({ days, reason }) => extendTrial(account.id, days, reason)}
 />`,
     a11y: [
-      "Une section titrée ; les tentatives sont une liste ordonnée avec leur date et leur résultat en texte.",
-      "« Réessayer » porte aria-busy pendant la tentative ; le refus ou l'acceptation est annoncé (role=\"status\").",
-      "Sous prefers-reduced-motion, l'indicateur d'attente ne tourne pas.",
+      "Le choix de durée est un radiogroup : flèches pour changer, les durées au-delà du plafond sont sautées et marquées aria-disabled.",
+      "Le motif est un champ étiqueté ; la nouvelle date se lit avant le bouton.",
+      "La confirmation est un statut annoncé, avec un bouton pour revenir.",
     ],
     api: [
-      { prop: "amount / currency / plan", type: "number / string / string", text: "Le montant en unités mineures, la devise, ce qu'il paie." },
-      { prop: "failedAt / reason / card", type: "string / string / { brand, last4, expires }", text: "La date de l'échec, le motif en clair, la carte enregistrée." },
-      { prop: "attempts / suspendAt / now", type: "{ at, result }[] / string / Date | number", text: "Les tentatives (failed, pending, paid) et la date de suspension." },
-      { prop: "onRetry / onUpdateCard", type: "() => Promise<boolean> / () => void", text: "Les deux actions ; onRetry renvoie true si le paiement passe." },
+      { prop: "account / plan", type: "string", text: "Le compte et son offre." },
+      { prop: "endsAt / totalDays / now", type: "Date | string | number / number / Date", text: "La fin de l'essai, sa durée (pour la jauge), l'heure courante." },
+      { prop: "options", type: "number[]", default: "[7, 14, 30]", text: "Les durées proposées." },
+      { prop: "history / maxExtraDays", type: "{ days, reason, at, by? }[] / number", text: "Les prolongations passées et le plafond total." },
+      { prop: "onExtend", type: "({ days, reason, endsAt }) => void", text: "La prolongation confirmée." },
       LOCALE,
       CLASS,
     ],
   },
   {
-    slug: "file-preview",
+    slug: "progress-report",
     section: "ecrans",
-    sub: "doc-documents",
-    title: "Aperçu de fichier",
-    lead: "L'aperçu d'un fichier dans une fenêtre : nom, type, taille et date dans la barre ; images qui s'agrandissent et se parcourent ; PDF dans le lecteur du navigateur ; texte, audio et vidéo sur place ; le reste en carte avec son téléchargement. FileGallery ajoute la grille de vignettes.",
-    origin: "Refait d'après la fenêtre d'aperçu de fichiers d'une ancienne app (et ses doublons) : une seule fenêtre pour tous les types, sur l'élément dialog natif.",
-    usage: `import { FileGallery, FilePreview } from "@/components/dahomey/refined/file-preview"
+    sub: "col-education",
+    title: "Bulletin de progression",
+    lead: "Le bulletin d'un élève, à lire à l'écran et à imprimer : la moyenne générale et son écart, une ligne par matière (note, moyenne de classe en repère, petite courbe des périodes, appréciation), les points forts et à travailler, l'assiduité et le mot du professeur principal.",
+    origin: "Refait d'après le bulletin de progression d'une ancienne app de soutien scolaire : sans bibliothèque de graphiques, en vrai tableau, imprimable.",
+    usage: `import { ProgressReport } from "@/components/dahomey/refined/progress-report"
 
-<FileGallery files={[{ id: "1", name: "plan.pdf", src: "/docs/plan.pdf", size: 48200 }]} />
-
-// ou ta propre liste :
-<FilePreview files={files} index={i} open={open} onIndexChange={setI} onClose={() => setOpen(false)} />`,
-    a11y: [
-      "Un dialog modal natif, nommé par le nom du fichier : la page derrière est inerte, Échap ferme et le focus revient à la vignette.",
-      "Flèches gauche et droite passent au fichier précédent ou suivant ; + et − agrandissent une image, la zone d'image défile au clavier.",
-      "Tous les boutons sont nommés (fermer, télécharger, agrandir, réduire, précédent, suivant) ; le PDF est un cadre nommé.",
-    ],
-    api: [
-      { prop: "files", type: "{ id, name, src, type?, size?, updatedAt?, text?, alt? }[]", text: "Les fichiers ; text pour un fichier texte, alt pour une image." },
-      { prop: "index / onIndexChange", type: "number / (i) => void", text: "FilePreview : le fichier montré." },
-      { prop: "open / onClose", type: "boolean / () => void", text: "FilePreview : l'ouverture de la fenêtre." },
-      { prop: "label", type: "string", text: "FileGallery : le nom de la grille." },
-      LOCALE,
-    ],
-  },
-  {
-    slug: "support-launcher",
-    section: "ecrans",
-    sub: "ecrans-aide",
-    title: "Lanceur d'aide",
-    lead: "Un bouton rond dans un coin, avec son compte de messages non lus, qui ouvre un panneau à deux onglets : la conversation avec l'équipe (qui est là, le délai de réponse, la saisie) et les articles d'aide avec leur recherche.",
-    origin: "Refait d'après le lanceur de chat d'une ancienne app, qui masquait la bulle d'un service tiers : ici le panneau est à toi, branché sur n'importe quel service par onSend et messages.",
-    usage: `import { SupportLauncher } from "@/components/dahomey/refined/support-launcher"
-
-<SupportLauncher
-  messages={messages}
-  onSend={(text) => chat.send(text)}
-  unread={2}
-  team={["Awa Mensah", "Koffi Agbodjan"]}
-  articles={[{ id: "1", title: "Changer de carte", href: "/aide/carte" }]}
+<ProgressReport
+  pupil="Awa Mensah"
+  group="4e B"
+  period="2e trimestre 2026-2027"
+  subjects={[{ name: "Mathématiques", scores: [12.5, 14], average: 11.8, comment: "Des progrès nets en géométrie." }]}
+  attendance={{ absences: 0, late: 1 }}
 />`,
     a11y: [
-      "Le bouton dit son état et le nombre de non-lus (aria-expanded, aria-controls) ; le panneau est un dialog non modal nommé.",
-      "Échap ferme et rend le focus au bouton ; à l'ouverture, le focus va dans la saisie ou dans la recherche.",
-      "Entrée envoie, Maj+Entrée va à la ligne ; les nouveaux messages sont annoncés (aria-live).",
-      "Onglets au clavier (flèches gauche et droite).",
+      "Les matières sont un vrai tableau : en-têtes de colonnes, nom de matière en en-tête de ligne.",
+      "L'évolution est dite en mots (en hausse, en baisse, stable) ; les barres et courbes sont décoratives.",
+      "Les jauges de compétences ont toujours leur pourcentage écrit.",
     ],
     api: [
-      { prop: "messages / onSend", type: "{ id, from, text, at, author? }[] / (text) => void | Promise", text: "La conversation et l'envoi ; from vaut me ou team." },
-      { prop: "articles", type: "{ id, title, summary?, href }[]", text: "Les articles d'aide." },
-      { prop: "team / replyTime / greeting", type: "string[] / string / ReactNode", text: "L'équipe affichée, le délai de réponse, le titre du panneau." },
-      { prop: "unread", type: "number", default: "0", text: "Les messages non lus, sur le bouton." },
-      { prop: "position", type: "\"fixed\" | \"absolute\"", default: "\"fixed\"", text: "Fixé à la fenêtre, ou dans un conteneur positionné." },
+      { prop: "pupil / group / period", type: "string", text: "L'élève, sa classe et la période." },
+      { prop: "subjects", type: "{ name, scores, average?, skills?, comment? }[]", text: "Les matières ; scores du plus ancien au plus récent, skills de 0 à 1." },
+      { prop: "scale", type: "number", default: "20", text: "Le barème." },
+      { prop: "attendance", type: "{ absences, late? }", text: "L'assiduité." },
+      { prop: "note / signedBy", type: "string", text: "Le mot du professeur principal et sa signature." },
       LOCALE,
       CLASS,
     ],
   },
   {
-    slug: "review-board",
+    slug: "rooming-board",
     section: "ecrans",
-    sub: "ia-validation",
-    title: "Tri de propositions",
-    lead: "Une pile de propositions à trier une par une : la carte du dessus, deux actions (retenir, écarter) qui l'envoient à droite ou à gauche, l'annulation, et les deux piles qui se remplissent à côté. Pour valider ce qu'un assistant a préparé dans la semaine.",
-    origin: "Refait d'après le tableau de propositions hebdomadaires d'une ancienne app : une carte à la fois, raccourcis clavier, annulation et choix annoncés.",
-    usage: `import { ReviewBoard } from "@/components/dahomey/refined/review-board"
+    sub: "col-projets",
+    title: "Répartition des chambres",
+    lead: "La répartition des chambres d'un voyage ou d'un séminaire : les personnes à loger d'un côté, les chambres avec un emplacement par lit de l'autre. Choisis une personne puis « Placer ici », ou glisse son nom sur une chambre ; une chambre pleine refuse.",
+    origin:
+      "Refait d'après la gestion des chambres d'une ancienne app de missions à l'étranger : choisir puis placer au clavier, glisser au pointeur, compteur de personnes logées.",
+    usage: `import { RoomingBoard } from "@/components/dahomey/refined/rooming-board"
 
-<ReviewBoard
-  items={[{ id: "1", meta: "Maths · 4e", title: "Fractions", body: "Trois questions guidées…" }]}
-  onDone={(decisions) => save(decisions)}
+<RoomingBoard
+  guests={[{ id: "g1", name: "Awa Mensah", group: "Délégation de Lomé" }]}
+  rooms={[{ id: "r101", name: "Chambre 101", beds: 2, where: "Rez-de-chaussée" }]}
+  value={rooming}
+  onValueChange={setRooming}
 />`,
     a11y: [
-      "La pile est un groupe focalisable et décrit : R, K ou flèche droite retient, E, D ou flèche gauche écarte, Z annule.",
-      "Chaque choix et chaque annulation sont annoncés (role=\"status\") ; les deux piles sont des régions nommées avec leur compte.",
-      "Sous prefers-reduced-motion, la carte part en fondu au lieu de glisser.",
+      "Choisir une personne est un bouton à bascule (aria-pressed) ; chaque chambre offre alors « Placer ici », ou dit qu'elle est complète.",
+      "Le glisser-déposer n'est qu'un raccourci : tout se fait au clavier.",
+      "Chaque placement et chaque retrait est annoncé (« Awa Mensah placée dans Chambre 201 »).",
     ],
     api: [
-      { prop: "items", type: "{ id, title, body, meta?, tags? }[]", text: "Les propositions, dans l'ordre." },
-      { prop: "onChange", type: "(decisions) => void", text: "Toutes les décisions, après chaque changement." },
-      { prop: "onDone", type: "(decisions) => void", text: "Quand la dernière carte est triée." },
+      { prop: "guests", type: "{ id, name, group?, note? }[]", text: "Les personnes à loger." },
+      { prop: "rooms", type: "{ id, name, beds, where? }[]", text: "Les chambres et leur nombre de lits." },
+      { prop: "value / defaultValue / onValueChange", type: "Record<roomId, guestId[]>", text: "La répartition, contrôlée ou non." },
       LOCALE,
       CLASS,
     ],
   },
   {
-    slug: "voice-picker",
+    slug: "transfer-board",
+    section: "ecrans",
+    sub: "col-projets",
+    title: "Navettes d'arrivée",
+    lead: "Les navettes d'un aéroport ou d'une gare calculées à partir des arrivées : chacune attend au plus le temps choisi et prend au plus ses places. Une ligne de la journée montre arrivées et navettes, la liste donne l'heure, les passagers et les vols.",
+    origin: "Refait d'après les transferts d'une ancienne app de missions : le regroupement devient une fonction pure et testée, réglable en direct.",
+    usage: `import { TransferBoard } from "@/components/dahomey/refined/transfer-board"
+
+<TransferBoard
+  place="Aéroport de Cotonou"
+  arrivals={[{ id: "a1", name: "Fatou Diallo", at: 7 * 60 + 10, flight: "HF 512" }]}
+  defaultWait={40}
+  defaultSeats={8}
+/>`,
+    a11y: [
+      "L'attente et les places sont deux radiogroups : flèches pour changer, le plan se recalcule.",
+      "La ligne de la journée est décorative ; la liste ordonnée des navettes porte toute l'information.",
+      "Les heures sont en mono à chiffres tabulaires, lues telles quelles.",
+    ],
+    api: [
+      { prop: "arrivals", type: "{ id, name, at, flight? }[]", text: "Les arrivées ; at en minutes après minuit." },
+      { prop: "place", type: "string", text: "Le lieu de prise en charge." },
+      { prop: "waits / defaultWait", type: "number[] / number", default: "[20, 40, 60] / 40", text: "Les attentes proposées, en minutes." },
+      { prop: "seatOptions / defaultSeats", type: "number[] / number", default: "[4, 8, 14] / 8", text: "Les tailles de navette." },
+      { prop: "from / to", type: "number", default: "360 / 1440", text: "L'étendue de la ligne de la journée, en minutes." },
+      LOCALE,
+      CLASS,
+    ],
+  },
+  {
+    slug: "message-templates",
+    section: "ecrans",
+    sub: "col-messagerie",
+    title: "Modèles de messages",
+    lead: "Les modèles d'e-mails et de SMS d'un back-office : la liste d'un côté, l'éditeur de l'autre. Les variables {{comme_ceci}} s'insèrent au curseur, sont vérifiées et remplies d'exemples dans un aperçu en direct ; un SMS compte ses caractères et ses parties.",
+    origin: "Refait d'après la gestion des messages types d'un ancien back-office : insertion au curseur, variable inconnue signalée, aperçu fidèle.",
+    usage: `import { MessageTemplates } from "@/components/dahomey/refined/message-templates"
+
+<MessageTemplates
+  templates={templates}
+  onChange={setTemplates}
+  variables={[{ key: "prenom", label: "Prénom", sample: "Awa" }]}
+/>`,
+    a11y: [
+      "La liste est une navigation de boutons ; le modèle ouvert porte aria-current.",
+      "Le canal est un radiogroup ; les champs ont leur étiquette.",
+      "Une variable inconnue est signalée par une alerte écrite, pas seulement par la couleur.",
+    ],
+    api: [
+      {
+        prop: "templates / onChange",
+        type: "{ id, name, channel, subject?, body, updated? }[] / (templates) => void",
+        text: "Les modèles, contrôlés ; channel vaut email ou sms.",
+      },
+      { prop: "variables", type: "{ key, label, sample }[]", text: "Les variables connues et leur valeur d'exemple." },
+      { prop: "defaultSelected", type: "string", text: "Le modèle ouvert au départ." },
+      LOCALE,
+      CLASS,
+    ],
+  },
+  {
+    slug: "email-composer",
+    section: "ecrans",
+    sub: "col-messagerie",
+    title: "Composeur d'e-mail",
+    lead: "Un composeur d'e-mail pour une app qui écrit à ses clients : destinataires en pastilles vérifiées, Cc à la demande, modèle qui remplit l'objet et le message avec les valeurs du contact, pièces jointes, envoi immédiat ou programmé. Et l'historique des envois, jusqu'au lien ouvert.",
+    origin: "Refait d'après la page de composition d'e-mail d'une ancienne app (un seul fichier de près de 1 500 lignes) : découpé en deux composants, données et envoi en props.",
+    usage: `import { EmailComposer, EmailHistory } from "@/components/dahomey/refined/email-composer"
+
+<EmailComposer
+  defaultTo={[contact.email]}
+  templates={templates}
+  values={{ prenom: contact.firstName }}
+  onSend={(mail) => api.send(mail)}
+/>
+<EmailHistory items={sent} />`,
+    a11y: [
+      "Les destinataires se tapent puis Entrée ou virgule ; une adresse invalide est dite en clair et le champ porte aria-invalid.",
+      "Chaque pastille a son bouton « Retirer » ; Retour arrière dans le champ vide retire la dernière.",
+      "L'envoi est un vrai formulaire ; la confirmation est un statut annoncé.",
+    ],
+    api: [
+      { prop: "templates / values", type: "{ id, name, subject, body }[] / Record<string, string>", text: "Les modèles et les valeurs de leurs variables." },
+      { prop: "defaultTo / attachments", type: "string[] / { name, size }[]", text: "Les destinataires et les pièces jointes de départ." },
+      { prop: "onSend", type: "({ to, cc, subject, body, attachments, sendAt }) => void | Promise", text: "L'envoi ; sendAt vaut null pour un envoi immédiat." },
+      { prop: "onAttach", type: "() => Attachment[] | Promise", text: "Le bouton « Joindre » : rends les fichiers choisis." },
+      { prop: "EmailHistory.items", type: "{ id, to, subject, at, status }[]", text: "Les envois ; status vaut scheduled, sent, opened, clicked ou bounced." },
+      LOCALE,
+      CLASS,
+    ],
+  },
+  {
+    slug: "media-library",
+    section: "ecrans",
+    sub: "col-fichiers",
+    title: "Médiathèque",
+    lead: "Une médiathèque pour un éditeur ou un back-office : filtres par type, recherche, zone de dépôt, envois en cours, grille de vignettes à sélectionner, et un panneau de détails qui demande le texte alternatif des images. « Insérer » rend les fichiers choisis.",
+    origin: "Refaite à partir du seul comportement de la médiathèque d'un outil de publication sous licence AGPL (aucune ligne lue ni reprise).",
+    usage: `import { MediaLibrary } from "@/components/dahomey/refined/media-library"
+
+<MediaLibrary
+  items={files}
+  uploads={uploads}
+  onUpload={(files) => startUpload(files)}
+  onAltChange={(id, alt) => saveAlt(id, alt)}
+  onInsert={(ids) => insert(ids)}
+/>`,
+    a11y: [
+      "La grille est une listbox à sélection multiple : flèches dans les deux sens, Début, Fin, Espace sélectionne, Entrée ouvre les détails.",
+      "Le dépôt a toujours son bouton « parcours » ; chaque envoi est une progressbar nommée.",
+      "Une image sans texte alternatif est marquée et le champ le demande en mots.",
+    ],
+    api: [
+      { prop: "items", type: "{ id, name, kind, src?, alt?, size, width?, height?, added? }[]", text: "Les fichiers ; kind vaut image, video ou document." },
+      {
+        prop: "uploads / onUpload",
+        type: "{ id, name, progress, error? }[] / (files: File[]) => void",
+        text: "Les envois en cours (progress de 0 à 1) et la réception des fichiers.",
+      },
+      { prop: "onInsert / onAltChange", type: "(ids) => void / (id, alt) => void", text: "Le choix final et le texte alternatif." },
+      { prop: "multiple", type: "boolean", default: "true", text: "Plusieurs fichiers à la fois." },
+      LOCALE,
+      CLASS,
+    ],
+  },
+  {
+    slug: "call-log",
     section: "ecrans",
     sub: "ia-voix",
-    title: "Choix de voix",
-    lead: "Le choix de la voix d'un agent vocal : chaque voix est une carte avec son nom, sa langue et son caractère, un bouton pour l'écouter et le choix lui-même. Un seul extrait joue à la fois ; un anneau se remplit pendant l'écoute.",
-    origin: "Refait d'après les réglages d'un ancien agent vocal : écoute exclusive (en lancer une arrête l'autre), arrêt quand on quitte la page, anneau de lecture.",
-    usage: `import { VoicePicker } from "@/components/dahomey/refined/voice-picker"
+    title: "Journal d'appels",
+    lead: "Les appels d'un agent téléphonique ou d'une ligne d'assistance : la liste (sens, contact, heure, durée, issue ; tous ou manqués) et l'appel choisi avec son résumé et une transcription qui se lit : la réplique en cours est marquée, un clic y saute, une recherche surligne.",
+    origin: "Pensé d'après le constat fait sur une ancienne app d'agent vocal, qui n'avait qu'une liste et un lecteur en dialogue : ici, la transcription est le lecteur.",
+    usage: `import { CallLog } from "@/components/dahomey/refined/call-log"
 
-<VoicePicker
-  voices={[{ id: "claire", name: "Claire", language: "Français · France", traits: ["posée"], sample: "/voix/claire.mp3" }]}
-  onValueChange={(id) => save({ voice: id })}
+<CallLog
+  agentName="Assistante"
+  calls={[{ id: "c1", contact: "Inès Dossou", direction: "in", when: "09:42", duration: 96, outcome: "RDV pris", transcript }]}
 />`,
     a11y: [
-      "Motif radiogroup : flèches pour changer de voix, une seule tabulation ; chaque radio est nommé avec la langue et le caractère.",
-      "Le bouton d'écoute est un bouton à bascule nommé (« Écouter Claire », aria-pressed) ; la lecture et l'arrêt sont annoncés.",
-      "Sous prefers-reduced-motion, les barres restent immobiles ; l'anneau suit toujours la lecture.",
+      "La position est un curseur natif qui dit le temps en mots ; chaque horodatage est un bouton qui y saute.",
+      "La réplique en cours porte aria-current ; elle reste visible dans la transcription sans faire défiler la page.",
+      "Un appel manqué le dit en mots, pas seulement en rouge.",
+      "Sous prefers-reduced-motion, la transcription ne défile pas seule.",
     ],
     api: [
-      { prop: "voices", type: "{ id, name, language, traits?, sample? }[]", text: "Les voix et leur extrait." },
-      { prop: "value / defaultValue / onValueChange", type: "string / string / (id) => void", text: "La voix choisie, contrôlée ou non." },
-      { prop: "label", type: "string", default: "\"Voix de l'agent\"", text: "Le nom du groupe." },
+      {
+        prop: "calls",
+        type: "{ id, contact, number?, direction, when, duration, outcome?, summary?, transcript?, audioSrc? }[]",
+        text: "Les appels ; direction vaut in, out ou missed, duration en secondes, transcript en répliques { at, speaker, text }.",
+      },
+      { prop: "agentName", type: "string", default: '"Agent"', text: "Le nom affiché pour l'agent." },
+      { prop: "defaultSelected", type: "string", text: "L'appel ouvert au départ." },
       LOCALE,
       CLASS,
     ],
   },
   {
-    slug: "image-annotations",
+    slug: "workflow-builder",
     section: "ecrans",
-    sub: "m-images",
-    title: "Image annotée",
-    lead: "Une photo lue par une analyse : des cadres par catégorie sur l'image, une légende dont les puces montrent ou cachent chaque catégorie avec son compte, et la liste des zones à côté. Pointer un cadre allume sa ligne et inversement ; en choisir un ouvre son détail.",
-    origin: "Refait d'après la page d'analyse photo d'une ancienne app : catégories aux couleurs du thème, liste et image liées, confiance en clair.",
-    usage: `import { ImageAnnotations } from "@/components/dahomey/refined/image-annotations"
+    sub: "ia-agents",
+    title: "Éditeur d'automatisation",
+    lead: "Un éditeur d'automatisations sans bibliothèque de graphes : une colonne d'étapes reliées par un rail, le déclencheur en tête. Un « + » entre deux étapes ouvre le choix des modules sur place ; une étape ouvre ses réglages à côté ; chacune dit si elle est prête.",
+    origin: "Refait d'après le canevas d'automatisations d'une ancienne app : modules par catégorie, panneau de réglages, et tout au clavier.",
+    usage: `import { WorkflowBuilder } from "@/components/dahomey/refined/workflow-builder"
 
-<ImageAnnotations
-  src="/photos/maison.webp" alt="Maison sur pilotis"
-  categories={{ toiture: { label: "Toiture", color: "var(--brand-2)" } }}
-  annotations={[{ id: "1", label: "Toit de chaume", category: "toiture", box: { x: 1, y: 1, w: 76, h: 16 }, confidence: 0.97 }]}
+<WorkflowBuilder
+  modules={[{ id: "email", category: "Messages", title: "Envoyer un e-mail", fields: [{ key: "template", label: "Modèle", type: "select", options: ["Bienvenue"] }] }]}
+  nodes={nodes}
+  onChange={setNodes}
 />`,
     a11y: [
-      "Chaque cadre est un bouton nommé (zone et catégorie) posé sur l'image ; la liste propose les mêmes zones, dans l'ordre.",
-      "Les catégories sont des boutons à bascule (aria-pressed) avec leur compte ; le nombre de zones affichées est annoncé.",
-      "Le détail de la zone choisie est annoncé (aria-live) ; l'image garde son texte de remplacement.",
+      "Chaque étape est un bouton qui dit sa place, son module et son état (« 1 réglage à compléter »).",
+      "Alt + flèches déplacent une étape, Suppr la retire ; le déclencheur reste en tête. Chaque changement est annoncé.",
+      "Le choix des modules s'ouvre sur place, le focus dans sa recherche ; Échap le ferme et rend le focus au « + ».",
     ],
     api: [
-      { prop: "src / alt", type: "string", text: "L'image et son texte de remplacement." },
-      { prop: "annotations", type: "{ id, label, category, box: { x, y, w, h }, confidence?, note? }[]", text: "Les zones, en pourcentage de l'image." },
-      { prop: "categories", type: "Record<string, { label, color }>", text: "Les catégories et leur couleur de thème." },
+      { prop: "modules", type: "{ id, category, title, description?, trigger?, fields? }[]", text: "Le catalogue ; fields décrit les réglages (text, number, select)." },
+      { prop: "nodes / onChange", type: "{ id, module, config }[] / (nodes) => void", text: "Les étapes, contrôlées." },
       LOCALE,
       CLASS,
     ],
   },
   {
-    slug: "document-registry",
+    slug: "contract-detail",
     section: "ecrans",
-    sub: "doc-documents",
-    title: "Registre de documents",
-    lead: "Le registre des documents qu'une structure doit tenir (attestations, assurances, certificats) : l'état de chacun est calculé d'après ses dates, une barre montre la santé du registre et des puces la filtrent, les plus urgents d'abord. Chaque ligne ouvre ses versions précédentes.",
-    origin: "Refait d'après le registre de documents d'une ancienne app : états calculés (à jour, expire bientôt, expiré, manquant, sans échéance), barre de santé et historique des versions.",
-    usage: `import { DocumentRegistry } from "@/components/dahomey/refined/document-registry"
+    sub: "co-abonnements",
+    title: "Contrat d'entretien",
+    lead: "La fiche d'un contrat d'entretien : ce qui est entretenu et pour qui, son statut, la durée en ligne avec aujourd'hui et la date de préavis, le prix, ce qui est couvert, et les visites en bande de mois (faites, prévues, en retard) avec la prochaine mise en avant.",
+    origin: "Refait d'après la page de détail des contrats d'entretien d'une ancienne app d'artisans : une seule fiche lisible au lieu de 600 lignes.",
+    usage: `import { ContractDetail } from "@/components/dahomey/refined/contract-detail"
 
-<DocumentRegistry
-  warnDays={30}
-  onUpload={(doc) => openUpload(doc)}
-  documents={[{ id: "1", name: "Attestation d'assurance", category: "Assurance", filedAt: "2025-12-10", expiresAt: "2026-12-31" }]}
+<ContractDetail
+  contract={{ number: "CT-2026-014", client: "Hôtel du Lac", subject: "Climatisation, 6 unités", start: "2026-02-01", end: "2027-01-31", price: 18000, period: "month", services, visits }}
+  onRenew={renew}
+  onSchedule={schedule}
 />`,
     a11y: [
-      "Les états sont écrits en texte à côté de leur marque ; la barre de santé est décorative, les puces disent la même chose avec leurs comptes.",
-      "Les puces sont des boutons à bascule (aria-pressed) ; les versions s'ouvrent par un bouton disclosure nommé avec le document.",
-      "Le bouton de dépôt est nommé avec le document (« Déposer une nouvelle version de … »).",
+      "Un article nommé par son objet ; la durée est une image nommée avec ses dates et sa part écoulée.",
+      "La bande de mois est décorative ; la liste des visites dit tout en mots, la prochaine comprise.",
+      "Ce qui n'est pas couvert est dit aux lecteurs d'écran, pas seulement grisé.",
     ],
     api: [
-      { prop: "documents", type: "{ id, name, category, owner?, filedAt?, expiresAt?, version?, history?, href? }[]", text: "Les documents ; sans filedAt, il est manquant ; sans expiresAt, sans échéance." },
-      { prop: "warnDays", type: "number", default: "30", text: "Les jours avant échéance où un document « expire bientôt »." },
-      { prop: "now / onUpload / title", type: "Date | number / (doc) => void / string", text: "Le moment de référence, le dépôt d'une version, le titre." },
+      {
+        prop: "contract",
+        type: "{ number, client, site?, subject, start, end, noticeDays?, autoRenew?, price, period, currency?, services, visits, terminated? }",
+        text: "Le contrat ; price en unités mineures, visits { date, label, status, by? }.",
+      },
+      { prop: "now", type: "Date | string | number", text: "Le jour courant." },
+      { prop: "onRenew / onTerminate / onSchedule", type: "() => void", text: "Les actions ; un bouton n'apparaît que si son rappel est donné." },
+      LOCALE,
+      CLASS,
+    ],
+  },
+  {
+    slug: "ai-document-builder",
+    section: "ecrans",
+    sub: "ia-artefacts",
+    title: "Devis rédigé par l'assistant",
+    lead: "Un document préparé par un assistant, montré pendant qu'il se construit : la demande dans la conversation, les étapes qui s'allument, et à côté le devis ou la facture qui se remplit ligne à ligne avec ses totaux. Prêt, il se crée d'un bouton ou se corrige d'une phrase.",
+    origin: "Refait d'après la création de devis et factures par assistant d'une ancienne app d'artisans : le parcours devient un composant, sans dépendre d'un fournisseur.",
+    usage: `import { AiDocumentBuilder } from "@/components/dahomey/refined/ai-document-builder"
+
+<AiDocumentBuilder
+  prompt="Un devis pour 40 chaises et 6 tables, livrées à Porto-Novo."
+  steps={["Lire la demande", "Trouver les articles", "Calculer les totaux"]}
+  document={{ kind: "Devis", number: "D-2026-118", client: "Lycée Béhanzin", taxRate: 0.18, lines }}
+  tick={progress}
+  onCreate={(doc) => save(doc)}
+  onRefine={(text) => ask(text)}
+/>`,
+    a11y: [
+      "Chaque étape dit son état aux lecteurs d'écran (en attente, en cours, fait).",
+      "Le message « prêt » et ses actions arrivent dans une région annoncée poliment.",
+      "Le document est un vrai tableau, ses totaux une liste de définitions.",
+      `${PAUSE_NOTE} Sous prefers-reduced-motion, le brouillon fini s'affiche directement.`,
+    ],
+    api: [
+      { prop: "prompt / steps", type: "string / string[]", text: "La demande et les étapes de l'assistant." },
+      { prop: "document", type: "{ kind, number, client, lines, taxRate?, note? }", text: "Le document ; lines { label, quantity, unit } en unités mineures." },
+      { prop: "tick", type: "number", text: "Ta propre progression (de 0 à étapes + lignes − 1) ; sans elle, il se joue seul." },
+      { prop: "interval / currency", type: "number / string", default: '750 / "EUR"', text: "Le temps par pas et la devise." },
+      { prop: "onCreate / onRefine", type: "(doc) => void / (text) => void", text: "La création et la demande de modification." },
       LOCALE,
       CLASS,
     ],
