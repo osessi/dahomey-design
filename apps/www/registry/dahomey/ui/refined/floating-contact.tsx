@@ -171,7 +171,7 @@ export function FloatingContact({
           {status ? <p className="font-mono text-[10.5px] tracking-[0.08em] text-muted-foreground uppercase">{status}</p> : null}
           <p className="mt-0.5 text-[12.5px] text-muted-foreground">{note ?? t.reply}</p>
         </div>
-        <ul className="grid border-t border-[color-mix(in_srgb,var(--foreground)_9%,transparent)] p-1.5">
+        <ul className="grid grid-cols-[minmax(0,1fr)] border-t border-[color-mix(in_srgb,var(--foreground)_9%,transparent)] p-1.5">
           {channels.map((c) => {
             const external = c.external ?? /^https?:/.test(c.href);
             return (

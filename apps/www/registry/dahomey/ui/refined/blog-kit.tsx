@@ -146,7 +146,7 @@ export function BlogIndex({ articles, title, intro, locale = "fr", className }: 
           <div className="grid gap-8 @2xl:grid-cols-[minmax(0,1.35fr)_minmax(0,1fr)]">
             <ArticleCard article={lead} locale={locale} />
             {side.length ? (
-              <ul className="grid content-start gap-6 @2xl:border-l @2xl:border-[color-mix(in_srgb,var(--foreground)_9%,transparent)] @2xl:pl-8">
+              <ul className="grid grid-cols-[minmax(0,1fr)] content-start gap-6 @2xl:border-l @2xl:border-[color-mix(in_srgb,var(--foreground)_9%,transparent)] @2xl:pl-8">
                 {side.map((a) => (
                   <li key={a.slug}>
                     <ArticleCard article={{ ...a, image: undefined }} locale={locale} />
@@ -305,7 +305,7 @@ export function ArticleReader({
         <nav aria-label={t.contents} className="hidden @3xl:block">
           <div className="sticky top-6">
             <p className="mb-2 font-mono text-[10.5px] tracking-[0.1em] text-muted-foreground uppercase">{t.contents}</p>
-            <ol className="grid gap-px">
+            <ol className="grid grid-cols-[minmax(0,1fr)] gap-px">
               {sections.map((s, i) => (
                 <li key={s.id}>
                   <a
