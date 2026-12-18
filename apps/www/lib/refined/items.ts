@@ -5,8 +5,9 @@
  * was a good idea in an earlier site but not good enough to take as it was.
  */
 import type { ItemProp } from "@/components/site/item-docs";
+import { LOT17_1_ITEMS, LOT17_1_SECTIONS } from "./items-lot17-1";
 
-export type RefinedSection = "navigation" | "annonces" | "sections" | "affichage" | "maquettes";
+export type RefinedSection = "navigation" | "annonces" | "sections" | "affichage" | "maquettes" | "outils";
 
 export const REFINED_SECTIONS: { id: RefinedSection; label: string }[] = [
   { id: "navigation", label: "Navigation" },
@@ -502,6 +503,10 @@ const play = useRef<GlyphHandle>(null)
     ],
   },
 ];
+
+/* Lot 17, first part. */
+for (const s of LOT17_1_SECTIONS) if (!REFINED_SECTIONS.some((x) => x.id === s.id)) REFINED_SECTIONS.push(s);
+REFINED_ITEMS.push(...LOT17_1_ITEMS);
 
 export const REFINED_COUNT = REFINED_ITEMS.length;
 

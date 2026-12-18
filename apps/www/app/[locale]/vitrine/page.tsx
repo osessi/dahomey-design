@@ -17,6 +17,7 @@ const SHOWCASE: Record<string, { slugs: string[]; hint: string }> = {
   sections: { slugs: ["hero-3d", "pain-points", "cta-stages"], hint: "Change l'état du robot, survole une corvée, regarde le parcours s'allumer : tout s'arrête hors de l'écran." },
   affichage: { slugs: ["live-card", "step-list"], hint: "La carte se met en pause sous le pointeur et par son bouton ; les étapes se retournent au survol et au clavier." },
   maquettes: { slugs: ["mockup-pipeline", "mockup-invoice"], hint: "Des écrans qui jouent seuls, à l'échelle de leur conteneur, données en props." },
+  outils: { slugs: ["gantt", "usage-caps"], hint: "Glisse une barre ou étire-la par un bout ; change un plafond : la projection et le statut suivent." },
 };
 
 export default function VitrinePage() {
@@ -33,7 +34,7 @@ export default function VitrinePage() {
 
       {REFINED_SECTIONS.map((s) => {
         const items = REFINED_ITEMS.filter((i) => i.section === s.id);
-        const show = SHOWCASE[s.id];
+        const show = SHOWCASE[s.id] ?? { slugs: [], hint: "" };
         return (
           <section key={s.id} id={s.id} aria-labelledby={`${s.id}-title`} className="mt-12 scroll-mt-24 first-of-type:mt-8">
             <h2 id={`${s.id}-title`} className="flex items-baseline gap-2 text-lg font-semibold tracking-[-0.02em]">
