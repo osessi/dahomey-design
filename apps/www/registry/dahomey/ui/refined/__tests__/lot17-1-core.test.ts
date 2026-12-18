@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { balance, periodKey, periodsOf, toCsv, toFec, type LedgerEntry } from "../accounting-export";
+import { balance, csvText, periodKey, periodsOf, toCsv, toFec, type LedgerEntry } from "../accounting-export";
 import { filterCards } from "../card-grid";
 import { nextChoice } from "../choice-cards";
 import { eligibilityVerdict } from "../eligibility-check";
@@ -167,6 +167,17 @@ describe("tools", () => {
     expect(fec[0].split("\t")).toHaveLength(18);
     expect(fec[1].split("\t")).toHaveLength(18);
     expect(fec[1]).toContain("VT\tVentes\tVT-1\t20261103");
+  });
+
+  it("export: formula-like text is neutralised, negative amounts stay numbers", () => {
+    expect(csvText('=HYPERLINK("http://x","clic")')).toBe(`"'=HYPERLINK(""http://x"",""clic"")"`);
+    expect(csvText("+33 1")).toBe("'+33 1");
+    expect(csvText("@SUM(A1)")).toBe("'@SUM(A1)");
+    expect(csvText("a\rb")).toBe('"a\rb"');
+    expect(csvText("Facture")).toBe("Facture");
+    const line = toCsv([{ date: "2026-11-03", journal: "VT", number: "1", account: "411000", label: "=1+1", debit: 0, credit: -12345 }]).split("\r\n")[1];
+    expect(line.endsWith(";0,00;-123,45")).toBe(true);
+    expect(line).toContain(";'=1+1;");
   });
 
   it("caps: projection and statuses", () => {
