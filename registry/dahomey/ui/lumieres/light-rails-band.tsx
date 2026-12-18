@@ -27,6 +27,8 @@ export function LightRailsBand({ title, text, action, light, locale = "fr", clas
     <section aria-labelledby={id} className={cn("relative isolate overflow-hidden bg-[#060a0e] text-[#f2f6f9]", className)}>
       <LightRails {...(light?.preset ? light : { preset: "saison-des-pluies", x: 0.35, spread: 0.6, ...light })} className="absolute inset-0" />
       <div aria-hidden="true" className="absolute inset-0" style={{ background: "linear-gradient(90deg, rgb(6 10 14 / 0.94) 0%, rgb(6 10 14 / 0.8) 45%, rgb(6 10 14 / 0.25) 80%, rgb(6 10 14 / 0.1))" }} />
+      {/* Below md the copy spans the width: the veil covers it all. */}
+      <div aria-hidden="true" className="absolute inset-0 md:hidden" style={{ background: "rgb(6 10 14 / 0.62)" }} />
       <div className="relative flex min-h-[220px] flex-col items-start justify-center gap-5 px-6 py-10 sm:px-10 md:flex-row md:items-center md:justify-between">
         <div className="grid max-w-[52ch] gap-2">
           <h2 id={id} className="text-[26px] leading-tight font-semibold tracking-[-0.03em] text-balance sm:text-[30px]">
