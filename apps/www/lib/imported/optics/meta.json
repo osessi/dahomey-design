@@ -1,0 +1,96 @@
+{
+ "id": "optics",
+ "name": "Optics",
+ "homepage": "https://optics.agusmayol.com.ar",
+ "licence": {
+  "spdx": "MIT",
+  "copyright": "Copyright (c) 2025 Agustín Mayol",
+  "url": "https://github.com/agusmayol/optics/blob/1742d26f0944d4a31708bc4ed74aff72f19cf43a/LICENSE"
+ },
+ "page": {
+  "route": "optics",
+  "title": "Optics",
+  "section": "composants",
+  "icon": "optics",
+  "lead": "les composants propres à Optics : une visite guidée pas à pas avec voile et navigation, un texte qui se déplie sous un fondu, une grille de mise en page à repères. Le reste de la bibliothèque reprend des primitives que Dahomey a déjà."
+ },
+ "preview": {
+  "size": "md",
+  "interactive": true,
+  "categoryWidth": {
+   "etapes": 640,
+   "contenu": 480
+  }
+ },
+ "count": 2,
+ "categories": [
+  {
+   "id": "etapes",
+   "label": "Visites guidées",
+   "count": 1
+  },
+  {
+   "id": "contenu",
+   "label": "Contenu repliable",
+   "count": 1
+  }
+ ],
+ "items": [
+  {
+   "slug": "guided-tour",
+   "name": "optics-guided-tour",
+   "title": "Visite guidée pas à pas",
+   "description": "Une visite qui met en avant chaque zone de l'interface tour à tour, avec voile, bulle d'explication, précédent, suivant et terminer.",
+   "category": "etapes",
+   "file": "guided-tour.jsx",
+   "files": [
+    "guided-tour.jsx"
+   ],
+   "exportName": "GuidedTour",
+   "dependencies": [
+    "@base-ui/react",
+    "lucide-react",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "button",
+    "popover",
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-etapes"
+  },
+  {
+   "slug": "show-more",
+   "name": "optics-show-more",
+   "title": "Texte qui se déplie sous un fondu",
+   "description": "Le texte s'arrête sous un fondu ; un bouton « Show more » déplie la suite et la replie.",
+   "category": "contenu",
+   "file": "show-more.jsx",
+   "files": [
+    "show-more.jsx"
+   ],
+   "exportName": "ShowMore",
+   "dependencies": [
+    "lucide-react",
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "separator",
+    "button",
+    "accordion",
+    "utils"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-accordeons"
+  }
+ ]
+}

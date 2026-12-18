@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Évaluation</title>
+<link rel="stylesheet" href="course.css">
+<script src="course.js"></script>
+</head>
+<body>
+<main>
+  <p class="eyebrow">Chapitre 3 · Évaluation</p>
+  <h1>Évaluation</h1>
+  <p class="lead">Quatre questions. Il faut trois bonnes réponses pour valider le module.</p>
+  <form id="quiz">
+    <fieldset class="q" style="border:0;padding:0;margin:0 0 18px"><legend><p>Un courriel te presse de confirmer ton mot de passe sous 2 heures. Tu…</p></legend>
+      <label><input type="radio" name="q1" value="a"> réponds vite pour ne pas perdre l'accès</label>
+      <label><input type="radio" name="q1" value="b"> le signales à l'équipe informatique sans cliquer</label></fieldset>
+    <fieldset class="q" style="border:0;padding:0;margin:0 0 18px"><legend><p>Quelle adresse appartient à atelier-nokoue.example ?</p></legend>
+      <label><input type="radio" name="q2" value="a"> intranet.atelier-nokoue.example</label>
+      <label><input type="radio" name="q2" value="b"> atelier-nokoue.example.connexion.example</label></fieldset>
+    <fieldset class="q" style="border:0;padding:0;margin:0 0 18px"><legend><p>Une pièce jointe « facture.pdf.exe » arrive d'un fournisseur connu. Tu…</p></legend>
+      <label><input type="radio" name="q3" value="a"> ne l'ouvres pas et vérifies auprès du fournisseur</label>
+      <label><input type="radio" name="q3" value="b"> l'ouvres, puisque le fournisseur est connu</label></fieldset>
+    <fieldset class="q" style="border:0;padding:0;margin:0 0 18px"><legend><p>Tu as cliqué sur un lien douteux et saisi ton mot de passe. Première chose à faire ?</p></legend>
+      <label><input type="radio" name="q4" value="a"> attendre de voir s'il se passe quelque chose</label>
+      <label><input type="radio" name="q4" value="b"> changer le mot de passe et prévenir l'équipe informatique</label></fieldset>
+    <div class="foot" style="margin-top:4px">
+      <span class="tip" id="tip">Réponds aux quatre questions.</span>
+      <button class="btn" type="submit" id="send" disabled>Valider mes réponses</button>
+    </div>
+  </form>
+  <section id="result" class="card" hidden aria-live="polite">
+    <p class="eyebrow">Résultat</p>
+    <p class="score" id="score" style="margin:10px 0 6px"></p>
+    <p id="verdict" style="margin:0 0 14px"></p>
+    <button class="btn quiet" type="button" id="again">Recommencer l'évaluation</button>
+  </section>
+</main>
+<script>
+  var KEY = { q1: "b", q2: "a", q3: "a", q4: "b" };
+  course.start();
+  var form = document.getElementById("quiz");
+  form.addEventListener("change", function () {
+    var n = Object.keys(KEY).filter(function (k) { return form[k].value; }).length;
+    document.getElementById("send").disabled = n < 4;
+    document.getElementById("tip").textContent = n < 4 ? (4 - n) + " question" + (4 - n > 1 ? "s" : "") + " sans réponse." : "Prêt.";
+  });
+  function show(raw) {
+    var passed = raw >= 3;
+    form.hidden = true;
+    document.getElementById("result").hidden = false;
+    document.getElementById("score").textContent = raw + " / 4";
+    document.getElementById("verdict").textContent = passed ? "Module validé. Tu connais les bons réflexes." : "Pas encore : relis les deux premiers chapitres, puis recommence.";
+  }
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var raw = 0;
+    Object.keys(KEY).forEach(function (k, i) {
+      var v = form[k].value, ok = v === KEY[k];
+      if (ok) raw++;
+      course.set("cmi.interactions." + i + ".id", k);
+      course.set("cmi.interactions." + i + ".type", "choice");
+      course.set("cmi.interactions." + i + ".learner_response", v);
+      course.set("cmi.interactions." + i + ".result", ok ? "correct" : "incorrect");
+    });
+    course.set("cmi.score.raw", raw);
+    course.set("cmi.score.min", 0);
+    course.set("cmi.score.max", 4);
+    course.set("cmi.score.scaled", (raw / 4).toFixed(2));
+    course.set("cmi.success_status", raw >= 3 ? "passed" : "failed");
+    course.set("cmi.completion_status", "completed");
+    course.set("cmi.progress_measure", "1");
+    course.keep({ raw: raw });
+    course.save();
+    show(raw);
+  });
+  document.getElementById("again").addEventListener("click", function () {
+    form.reset(); form.hidden = false; document.getElementById("result").hidden = true; document.getElementById("send").disabled = true;
+  });
+  var saved = course.state();
+  if (typeof saved.raw === "number") show(saved.raw);
+</script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+---
+title: Thèmes et palettes
+description: Dix thèmes en clair et en sombre, ou ta propre palette en trois couleurs.
+icon: palette
+---
+
+Un thème Dahomey, c'est trois couleurs : la **primaire** (`--primary`), et deux couleurs de marque (`--brand-2`, `--brand-3`).
+Les fonds, les trois surfaces (`--surface-1` à `--surface-3`) et les textes restent neutres ; seuls ces trois tons changent d'un thème à l'autre.
+
+## Les dix thèmes
+
+Chaque aperçu est fait des vrais composants de la bibliothèque, chacun dans les couleurs de son thème. Clique sur un thème pour l'appliquer à tout le site : ton choix est gardé pour ta prochaine visite. Clique sur une couleur pour copier sa valeur ; « Exporter » donne les variables CSS et la commande d'installation.
+
+<ThemeGallery />
+
+## Contraste
+
+Le texte posé sur la couleur primaire (`--primary-foreground`) est choisi, blanc ou presque noir, pour garder un contraste d'au moins 4,5:1, dans les deux modes et pour chaque thème. Le ratio affiché sous chaque aperçu est calculé à partir des couleurs, arrondi vers le bas.
+
+## Installer un thème
+
+Chaque thème s'installe comme un thème shadcn, avec ses valeurs en clair et en sombre :
+
+```bash
+pnpm dlx shadcn@latest add "{{SITE_URL}}/r/theme?preset=kente"
+```
+
+## Ta propre palette
+
+Choisis tes trois couleurs : l'aperçu et tout le site les appliquent. Copie ensuite le CSS, la commande, ou le prompt à donner à ton IA.
+
+<PaletteStudio />
+
+Le registre sert un thème shadcn généré à partir de tes couleurs, au format `#rrggbb` (le `#` s'écrit `%23` dans une adresse) :
+
+```bash
+pnpm dlx shadcn@latest add "{{SITE_URL}}/r/theme?primary=%23c4521a&brand2=%236f60e6&brand3=%233d9a8b"
+```
+
+`brand2` et `brand3` sont facultatifs : sans eux, ils prennent la couleur primaire. La couleur du texte sur la primaire est calculée pour toi.
+
+Le thème écrit aussi les trois surfaces neutres de Dahomey, en clair et en sombre, et les déclare à Tailwind : `bg-surface-1`, `bg-surface-2`, `bg-surface-3`, `bg-brand-2` et `bg-brand-3` existent dans ton projet dès qu'il est installé.
+
+## Échelles de couleurs
+
+Pour les couleurs qui ne sont pas celles de la marque (états, catégories, graphiques, étiquettes), seize échelles de douze étapes, chacune en clair et en sombre. Chaque étape a un rôle : 1 et 2 pour les fonds, 3 à 5 pour les remplissages, 6 à 8 pour les bordures, 9 et 10 pour les aplats, 11 et 12 pour le texte. Clique sur une échelle pour voir ses étapes et ses contrastes ; clique sur une étape pour copier sa valeur.
+
+<ColorScales />
+
+Chaque échelle s'installe seule et ajoute ses douze variables (`--blue-1` à `--blue-12`) et leurs classes (`bg-blue-3`, `text-blue-11`) sans toucher à tes autres variables ni à ton thème :
+
+```bash
+pnpm dlx shadcn@latest add @dahomey/echelle-blue
+```

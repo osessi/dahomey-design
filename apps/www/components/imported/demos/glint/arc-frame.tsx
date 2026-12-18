@@ -1,0 +1,27 @@
+"use client";
+
+/**
+ * Arc Frame demo, from Glint UI (https://glintui.vercel.app).
+ * Copyright (c) 2026 gabbygab18 (Glint UI). MIT licence.
+ * Adapted for Dahomey Design: Dahomey tokens and paths. See THIRD_PARTY.md.
+ */
+
+import { ArcFrame } from "@/registry/dahomey/glint/arc-frame";
+
+export default function Demo(p: Record<string, unknown>) {
+  const radius = (p.radius as number | undefined) ?? 24;
+  return (
+    <ArcFrame {...p}>
+      <div className="w-72 bg-card/80 p-7 backdrop-blur" style={{ borderRadius: radius }}>
+        <p className="font-mono text-[11px] uppercase tracking-[0.25em] text-muted-foreground">Voltage · 12kV</p>
+        <h3 className="mt-3 text-2xl font-semibold tracking-tight text-foreground">Arc Frame</h3>
+        <p className="mt-2 text-sm text-muted-foreground">
+          Arcs crawl the perimeter on a seamless loop, drawn on a single canvas.
+        </p>
+        <button className="mt-6 w-full rounded-xl bg-primary py-2.5 text-sm font-medium text-primary-foreground">
+          Power on
+        </button>
+      </div>
+    </ArcFrame>
+  );
+}

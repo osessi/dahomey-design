@@ -1,0 +1,1465 @@
+{
+ "id": "andromeda",
+ "name": "Andromeda Legacy",
+ "homepage": "https://aicanvas.me/design-systems/andromeda",
+ "licence": {
+  "spdx": "MIT",
+  "copyright": "Copyright (c) 2026 AI Canvas",
+  "url": "https://github.com/aicanvas-me/aicanvas/blob/5304e37f4e7a8ce4dacd59c4a8f04873fde676d8/LICENSE"
+ },
+ "page": {
+  "route": "andromeda",
+  "title": "Andromeda Legacy",
+  "section": "composants",
+  "icon": "andromeda",
+  "lead": "le système de design libre d'AI Canvas, à l'allure de plan technique : texte à chasse fixe, cadres au trait fin et repères d'angle. Ses composants et ses quatre modèles d'écran suivent les couleurs du thème Dahomey."
+ },
+ "preview": {
+  "size": "md",
+  "interactive": true,
+  "categorySize": {
+   "modeles": "lg"
+  },
+  "categoryFrame": {
+   "modeles": [
+    1440,
+    900
+   ]
+  }
+ },
+ "count": 43,
+ "categories": [
+  {
+   "id": "actions",
+   "label": "Boutons et actions",
+   "count": 2
+  },
+  {
+   "id": "saisie",
+   "label": "Champs et sélecteurs",
+   "count": 9
+  },
+  {
+   "id": "affichage",
+   "label": "Cartes, badges et statuts",
+   "count": 11
+  },
+  {
+   "id": "navigation",
+   "label": "Navigation et menus",
+   "count": 3
+  },
+  {
+   "id": "fenetres",
+   "label": "Fenêtres et alertes",
+   "count": 3
+  },
+  {
+   "id": "donnees",
+   "label": "Données et graphiques",
+   "count": 7
+  },
+  {
+   "id": "medias",
+   "label": "Médias et visuels",
+   "count": 4
+  },
+  {
+   "id": "modeles",
+   "label": "Modèles d'écran",
+   "count": 4
+  }
+ ],
+ "items": [
+  {
+   "slug": "alert",
+   "name": "andromeda-alert",
+   "title": "Alerte en ligne de console",
+   "description": "Alertes en quatre tons (info, succès, avertissement, panne) avec icône, titre et description, au cadre de plan technique.",
+   "category": "fenetres",
+   "file": "components/Alert.tsx",
+   "files": [
+    "components/Alert.tsx",
+    "components/lib/utils.ts",
+    "demos/alert.tsx",
+    "tokens.ts"
+   ],
+   "exportName": "Alert",
+   "dependencies": [
+    "class-variance-authority",
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-alertes"
+  },
+  {
+   "slug": "avatar",
+   "name": "andromeda-avatar",
+   "title": "Avatar à statut",
+   "description": "Avatar à initiales ou photo en trois tailles, avec pastille d'état (en ligne, attention, panne, hors ligne).",
+   "category": "affichage",
+   "file": "components/Avatar.tsx",
+   "files": [
+    "components/Avatar.tsx",
+    "components/lib/utils.ts",
+    "demos/avatar.tsx",
+    "tokens.ts"
+   ],
+   "exportName": "Avatar",
+   "dependencies": [
+    "class-variance-authority",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "av-composants"
+  },
+  {
+   "slug": "badge",
+   "name": "andromeda-badge",
+   "title": "Badge de statut",
+   "description": "Badges compacts en capitales à chasse fixe : par défaut, en direct, attention, panne, discret, contour.",
+   "category": "affichage",
+   "file": "components/Badge.tsx",
+   "files": [
+    "components/Badge.tsx",
+    "components/lib/motion.ts",
+    "components/lib/utils.ts",
+    "demos/badge.tsx",
+    "tokens.ts"
+   ],
+   "exportName": "Badge",
+   "dependencies": [
+    "class-variance-authority",
+    "clsx",
+    "motion",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "r-badges"
+  },
+  {
+   "slug": "button",
+   "name": "andromeda-button",
+   "title": "Bouton de console",
+   "description": "Boutons en cinq variantes et trois tailles, avec icône, au style de console à chasse fixe.",
+   "category": "actions",
+   "file": "components/Button.tsx",
+   "files": [
+    "components/Button.tsx",
+    "components/lib/motion.ts",
+    "components/lib/responsive.ts",
+    "components/lib/utils.ts",
+    "demos/button.tsx",
+    "tokens.ts"
+   ],
+   "exportName": "Button",
+   "dependencies": [
+    "@radix-ui/react-slot",
+    "class-variance-authority",
+    "clsx",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "glow",
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-boutons"
+  },
+  {
+   "slug": "card",
+   "name": "andromeda-card",
+   "title": "Carte à repères d'angle",
+   "description": "Cartes au trait fin avec en-tête, contenu et pied, ornées de repères d'angle.",
+   "category": "affichage",
+   "file": "components/Badge.tsx",
+   "files": [
+    "components/Badge.tsx",
+    "components/Button.tsx",
+    "components/Card.tsx",
+    "components/CornerMarkers.tsx",
+    "components/lib/motion.ts",
+    "components/lib/responsive.ts",
+    "components/lib/utils.ts",
+    "demos/card.tsx",
+    "tokens.ts"
+   ],
+   "exportName": "Badge",
+   "dependencies": [
+    "@radix-ui/react-slot",
+    "class-variance-authority",
+    "clsx",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "glow",
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-cartes"
+  },
+  {
+   "slug": "checkbox",
+   "name": "andromeda-checkbox",
+   "title": "Case à cocher",
+   "description": "Cases à cocher carrées au trait fin, avec libellé, état indéterminé et désactivé.",
+   "category": "saisie",
+   "file": "components/Checkbox.tsx",
+   "files": [
+    "components/Checkbox.tsx",
+    "components/lib/responsive.ts",
+    "components/lib/utils.ts",
+    "demos/checkbox.tsx",
+    "tokens.ts"
+   ],
+   "exportName": "Checkbox",
+   "dependencies": [
+    "class-variance-authority",
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-cases"
+  },
+  {
+   "slug": "corner-markers",
+   "name": "andromeda-corner-markers",
+   "title": "Repères d'angle",
+   "description": "Les repères d'angle de plan technique qu'on pose sur n'importe quel cadre.",
+   "category": "affichage",
+   "file": "components/CornerMarkers.tsx",
+   "files": [
+    "components/CornerMarkers.tsx",
+    "components/lib/utils.ts",
+    "demos/corner-markers.tsx",
+    "tokens.ts"
+   ],
+   "exportName": "CornerMarkers",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-cadres"
+  },
+  {
+   "slug": "date-range-picker",
+   "name": "andromeda-date-range-picker",
+   "title": "Sélecteur de période",
+   "description": "Un calendrier double pour choisir une période, avec raccourcis et validation.",
+   "category": "saisie",
+   "file": "components/DateRangePicker.tsx",
+   "files": [
+    "components/DateRangePicker.tsx",
+    "components/lib/responsive.ts",
+    "components/lib/utils.ts",
+    "demos/date-range-picker.tsx",
+    "tokens.ts"
+   ],
+   "exportName": "DateRangePicker",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "c-selecteurs"
+  },
+  {
+   "slug": "drawer",
+   "name": "andromeda-drawer",
+   "title": "Tiroir latéral",
+   "description": "Un tiroir qui glisse du bord avec en-tête, corps et pied d'actions.",
+   "category": "fenetres",
+   "file": "components/Button.tsx",
+   "files": [
+    "components/Button.tsx",
+    "components/Checkbox.tsx",
+    "components/CornerMarkers.tsx",
+    "components/Drawer.tsx",
+    "components/Input.tsx",
+    "components/Slider.tsx",
+    "components/Textarea.tsx",
+    "components/Toggle.tsx",
+    "components/lib/motion.ts",
+    "components/lib/responsive.ts",
+    "components/lib/utils.ts",
+    "demos/drawer.tsx",
+    "tokens.ts"
+   ],
+   "exportName": "Button",
+   "dependencies": [
+    "@radix-ui/react-slot",
+    "class-variance-authority",
+    "clsx",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "glow",
+    "glass",
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-fenetres"
+  },
+  {
+   "slug": "empty-state",
+   "name": "andromeda-empty-state",
+   "title": "État vide",
+   "description": "Un état vide encadré avec icône, titre, description et action.",
+   "category": "affichage",
+   "file": "components/Button.tsx",
+   "files": [
+    "components/Button.tsx",
+    "components/Card.tsx",
+    "components/CornerMarkers.tsx",
+    "components/EmptyState.tsx",
+    "components/lib/motion.ts",
+    "components/lib/responsive.ts",
+    "components/lib/utils.ts",
+    "demos/empty-state.tsx",
+    "tokens.ts"
+   ],
+   "exportName": "Button",
+   "dependencies": [
+    "@radix-ui/react-slot",
+    "class-variance-authority",
+    "clsx",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "glow",
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-vides"
+  },
+  {
+   "slug": "heat-grid",
+   "name": "andromeda-heat-grid",
+   "title": "Grille de chaleur",
+   "description": "Une grille d'activité par cases dont l'intensité suit la valeur.",
+   "category": "donnees",
+   "file": "components/HeatGrid.tsx",
+   "files": [
+    "components/HeatGrid.tsx",
+    "components/lib/motion.ts",
+    "components/lib/utils.ts",
+    "demos/heat-grid.tsx",
+    "tokens.ts"
+   ],
+   "exportName": "HeatGrid",
+   "dependencies": [
+    "clsx",
+    "motion",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "g-chaleur"
+  },
+  {
+   "slug": "icon-button",
+   "name": "andromeda-icon-button",
+   "title": "Bouton icône",
+   "description": "Boutons carrés à icône en quatre variantes et trois tailles.",
+   "category": "actions",
+   "file": "components/IconButton.tsx",
+   "files": [
+    "components/IconButton.tsx",
+    "components/lib/motion.ts",
+    "components/lib/responsive.ts",
+    "components/lib/utils.ts",
+    "demos/icon-button.tsx",
+    "tokens.ts"
+   ],
+   "exportName": "IconButton",
+   "dependencies": [
+    "class-variance-authority",
+    "clsx",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "glow",
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-boutons"
+  },
+  {
+   "slug": "input",
+   "name": "andromeda-input",
+   "title": "Champ de saisie",
+   "description": "Champs de texte au trait fin avec libellé, aide, erreur et icône.",
+   "category": "saisie",
+   "file": "components/Input.tsx",
+   "files": [
+    "components/Input.tsx",
+    "components/lib/utils.ts",
+    "demos/input.tsx",
+    "tokens.ts"
+   ],
+   "exportName": "Input",
+   "dependencies": [
+    "class-variance-authority",
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-champs"
+  },
+  {
+   "slug": "nav-item",
+   "name": "andromeda-nav-item",
+   "title": "Entrée de navigation",
+   "description": "Entrées de barre latérale avec icône, compteur et indicateur actif animé.",
+   "category": "navigation",
+   "file": "components/CornerMarkers.tsx",
+   "files": [
+    "components/CornerMarkers.tsx",
+    "components/NavItem.tsx",
+    "components/lib/responsive.ts",
+    "components/lib/utils.ts",
+    "demos/nav-item.tsx",
+    "tokens.ts"
+   ],
+   "exportName": "CornerMarkers",
+   "dependencies": [
+    "class-variance-authority",
+    "clsx",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-laterales"
+  },
+  {
+   "slug": "panel-header",
+   "name": "andromeda-panel-header",
+   "title": "En-tête de panneau",
+   "description": "Un en-tête de panneau avec code, titre et actions.",
+   "category": "affichage",
+   "file": "components/CornerMarkers.tsx",
+   "files": [
+    "components/CornerMarkers.tsx",
+    "components/IconButton.tsx",
+    "components/PanelHeader.tsx",
+    "components/PanelMenu.tsx",
+    "components/lib/motion.ts",
+    "components/lib/responsive.ts",
+    "components/lib/utils.ts",
+    "demos/panel-header.tsx",
+    "tokens.ts"
+   ],
+   "exportName": "CornerMarkers",
+   "dependencies": [
+    "class-variance-authority",
+    "clsx",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "glow",
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-cartes"
+  },
+  {
+   "slug": "panel-menu",
+   "name": "andromeda-panel-menu",
+   "title": "Menu de panneau",
+   "description": "Un menu déroulant d'actions attaché à un panneau.",
+   "category": "navigation",
+   "file": "components/IconButton.tsx",
+   "files": [
+    "components/IconButton.tsx",
+    "components/PanelMenu.tsx",
+    "components/lib/motion.ts",
+    "components/lib/responsive.ts",
+    "components/lib/utils.ts",
+    "demos/panel-menu.tsx",
+    "tokens.ts"
+   ],
+   "exportName": "IconButton",
+   "dependencies": [
+    "class-variance-authority",
+    "clsx",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "glow",
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-menus"
+  },
+  {
+   "slug": "planet",
+   "name": "andromeda-planet",
+   "title": "Planète de particules",
+   "description": "Une planète en particules three.js qui tourne lentement, aux couleurs du thème.",
+   "category": "medias",
+   "file": "components/Planet.tsx",
+   "files": [
+    "components/Planet.tsx",
+    "components/lib/motion.ts",
+    "components/lib/responsive.ts",
+    "components/lib/theme.ts",
+    "components/lib/utils.ts",
+    "demos/planet.tsx",
+    "tokens.ts"
+   ],
+   "exportName": "Planet",
+   "dependencies": [
+    "clsx",
+    "motion",
+    "tailwind-merge",
+    "three"
+   ],
+   "needs": [],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-objets"
+  },
+  {
+   "slug": "progress-bar",
+   "name": "andromeda-progress-bar",
+   "title": "Barre de progression segmentée",
+   "description": "Des barres de progression segmentées avec libellé et valeur.",
+   "category": "affichage",
+   "file": "components/ProgressBar.tsx",
+   "files": [
+    "components/ProgressBar.tsx",
+    "components/lib/utils.ts",
+    "demos/progress-bar.tsx",
+    "tokens.ts"
+   ],
+   "exportName": "ProgressBar",
+   "dependencies": [
+    "clsx",
+    "motion",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "r-progression"
+  },
+  {
+   "slug": "radar-chart",
+   "name": "andromeda-radar-chart",
+   "title": "Graphique radar",
+   "description": "Un graphique radar à plusieurs séries au trait fin.",
+   "category": "donnees",
+   "file": "components/CornerMarkers.tsx",
+   "files": [
+    "components/CornerMarkers.tsx",
+    "components/RadarChart.tsx",
+    "components/lib/motion.ts",
+    "components/lib/theme.ts",
+    "components/lib/utils.ts",
+    "demos/radar-chart.tsx",
+    "tokens.ts"
+   ],
+   "exportName": "CornerMarkers",
+   "dependencies": [
+    "clsx",
+    "motion",
+    "recharts",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-radar"
+  },
+  {
+   "slug": "radio",
+   "name": "andromeda-radio",
+   "title": "Boutons radio",
+   "description": "Un groupe de boutons radio au trait fin, horizontal ou vertical.",
+   "category": "saisie",
+   "file": "components/Radio.tsx",
+   "files": [
+    "components/Radio.tsx",
+    "components/lib/responsive.ts",
+    "components/lib/utils.ts",
+    "demos/radio.tsx",
+    "tokens.ts"
+   ],
+   "exportName": "Radio",
+   "dependencies": [
+    "class-variance-authority",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-cases"
+  },
+  {
+   "slug": "search-field",
+   "name": "andromeda-search-field",
+   "title": "Champ de recherche",
+   "description": "Un champ de recherche avec icône, raccourci clavier et effacement.",
+   "category": "saisie",
+   "file": "components/SearchField.tsx",
+   "files": [
+    "components/SearchField.tsx",
+    "components/lib/utils.ts",
+    "demos/search-field.tsx",
+    "tokens.ts"
+   ],
+   "exportName": "SearchField",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-commandes"
+  },
+  {
+   "slug": "segmented-control",
+   "name": "andromeda-segmented-control",
+   "title": "Contrôle segmenté",
+   "description": "Un contrôle segmenté dont l'indicateur glisse d'une option à l'autre.",
+   "category": "saisie",
+   "file": "components/SegmentedControl.tsx",
+   "files": [
+    "components/SegmentedControl.tsx",
+    "components/lib/responsive.ts",
+    "components/lib/utils.ts",
+    "demos/segmented-control.tsx",
+    "tokens.ts"
+   ],
+   "exportName": "SegmentedControl",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-segmentes"
+  },
+  {
+   "slug": "slider",
+   "name": "andromeda-slider",
+   "title": "Curseur de valeur",
+   "description": "Un curseur de valeur à graduations, avec valeur affichée.",
+   "category": "saisie",
+   "file": "components/Slider.tsx",
+   "files": [
+    "components/Slider.tsx",
+    "components/lib/responsive.ts",
+    "components/lib/utils.ts",
+    "demos/slider.tsx",
+    "tokens.ts"
+   ],
+   "exportName": "Slider",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-curseurs"
+  },
+  {
+   "slug": "spinner",
+   "name": "andromeda-spinner",
+   "title": "Indicateur de chargement",
+   "description": "Des indicateurs de chargement en plusieurs tailles et tons.",
+   "category": "affichage",
+   "file": "components/Spinner.tsx",
+   "files": [
+    "components/Spinner.tsx",
+    "components/lib/utils.ts",
+    "demos/spinner.tsx",
+    "tokens.ts"
+   ],
+   "exportName": "Spinner",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ch-interface"
+  },
+  {
+   "slug": "stat-tile",
+   "name": "andromeda-stat-tile",
+   "title": "Tuile de mesure",
+   "description": "Une tuile de mesure avec code, valeur qui compte, unité et variation.",
+   "category": "affichage",
+   "file": "components/Card.tsx",
+   "files": [
+    "components/Card.tsx",
+    "components/CornerMarkers.tsx",
+    "components/StatTile.tsx",
+    "components/lib/motion.ts",
+    "components/lib/utils.ts",
+    "demos/stat-tile.tsx",
+    "tokens.ts"
+   ],
+   "exportName": "Card",
+   "dependencies": [
+    "class-variance-authority",
+    "clsx",
+    "motion",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-indicateurs"
+  },
+  {
+   "slug": "table",
+   "name": "andromeda-table",
+   "title": "Tableau de console",
+   "description": "Un tableau dense à chasse fixe avec en-têtes et lignes de statut.",
+   "category": "donnees",
+   "file": "components/Table.tsx",
+   "files": [
+    "components/Table.tsx",
+    "components/lib/responsive.ts",
+    "components/lib/utils.ts",
+    "demos/table.tsx",
+    "tokens.ts"
+   ],
+   "exportName": "Table",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "d-tableaux"
+  },
+  {
+   "slug": "tag",
+   "name": "andromeda-tag",
+   "title": "Étiquette",
+   "description": "Des étiquettes en plusieurs tons, avec point de statut ou fermeture.",
+   "category": "affichage",
+   "file": "components/Tag.tsx",
+   "files": [
+    "components/Tag.tsx",
+    "components/lib/utils.ts",
+    "demos/tag.tsx",
+    "tokens.ts"
+   ],
+   "exportName": "Tag",
+   "dependencies": [
+    "class-variance-authority",
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "r-badges"
+  },
+  {
+   "slug": "textarea",
+   "name": "andromeda-textarea",
+   "title": "Zone de texte",
+   "description": "Une zone de texte au trait fin avec compteur de caractères.",
+   "category": "saisie",
+   "file": "components/Textarea.tsx",
+   "files": [
+    "components/Textarea.tsx",
+    "components/lib/utils.ts",
+    "demos/textarea.tsx",
+    "tokens.ts"
+   ],
+   "exportName": "Textarea",
+   "dependencies": [
+    "class-variance-authority",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-zones"
+  },
+  {
+   "slug": "toggle",
+   "name": "andromeda-toggle",
+   "title": "Interrupteur",
+   "description": "Un interrupteur carré au trait fin avec libellé.",
+   "category": "saisie",
+   "file": "components/Toggle.tsx",
+   "files": [
+    "components/Toggle.tsx",
+    "components/lib/responsive.ts",
+    "components/lib/utils.ts",
+    "demos/toggle.tsx",
+    "tokens.ts"
+   ],
+   "exportName": "Toggle",
+   "dependencies": [
+    "class-variance-authority",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-interrupteurs"
+  },
+  {
+   "slug": "tooltip",
+   "name": "andromeda-tooltip",
+   "title": "Infobulle",
+   "description": "Des infobulles au trait fin dans les quatre directions.",
+   "category": "fenetres",
+   "file": "components/IconButton.tsx",
+   "files": [
+    "components/IconButton.tsx",
+    "components/Tooltip.tsx",
+    "components/lib/motion.ts",
+    "components/lib/responsive.ts",
+    "components/lib/utils.ts",
+    "demos/tooltip.tsx",
+    "tokens.ts"
+   ],
+   "exportName": "IconButton",
+   "dependencies": [
+    "class-variance-authority",
+    "clsx",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "glow",
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-infobulles"
+  },
+  {
+   "slug": "trend-chart",
+   "name": "andromeda-trend-chart",
+   "title": "Courbe de tendance",
+   "description": "Une courbe de tendance avec axe, grille et survol.",
+   "category": "donnees",
+   "file": "components/CornerMarkers.tsx",
+   "files": [
+    "components/CornerMarkers.tsx",
+    "components/SegmentedControl.tsx",
+    "components/TrendChart.tsx",
+    "components/lib/motion.ts",
+    "components/lib/responsive.ts",
+    "components/lib/theme.ts",
+    "components/lib/utils.ts",
+    "demos/trend-chart.tsx",
+    "tokens.ts"
+   ],
+   "exportName": "CornerMarkers",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "motion",
+    "recharts",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "user-card",
+   "name": "andromeda-user-card",
+   "title": "Carte utilisateur avec menu",
+   "description": "Une carte d'utilisateur de barre latérale qui ouvre un menu vers le haut ou le bas.",
+   "category": "affichage",
+   "file": "components/Avatar.tsx",
+   "files": [
+    "components/Avatar.tsx",
+    "components/UserCard.tsx",
+    "components/UserMenu.tsx",
+    "components/lib/responsive.ts",
+    "components/lib/utils.ts",
+    "demos/user-card.tsx",
+    "tokens.ts"
+   ],
+   "exportName": "Avatar",
+   "dependencies": [
+    "class-variance-authority",
+    "clsx",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "col-membres"
+  },
+  {
+   "slug": "user-menu",
+   "name": "andromeda-user-menu",
+   "title": "Menu utilisateur",
+   "description": "Un avatar qui ouvre un menu de compte, vers le haut ou vers le bas.",
+   "category": "navigation",
+   "file": "components/Avatar.tsx",
+   "files": [
+    "components/Avatar.tsx",
+    "components/UserMenu.tsx",
+    "components/lib/responsive.ts",
+    "components/lib/utils.ts",
+    "demos/user-menu.tsx",
+    "tokens.ts"
+   ],
+   "exportName": "Avatar",
+   "dependencies": [
+    "class-variance-authority",
+    "clsx",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-menus"
+  },
+  {
+   "slug": "metric-chart",
+   "name": "andromeda-metric-chart",
+   "title": "Graphique de mesure",
+   "description": "Un graphique en aire avec valeur, variation et période.",
+   "category": "donnees",
+   "file": "components/Badge.tsx",
+   "files": [
+    "components/Badge.tsx",
+    "components/CornerMarkers.tsx",
+    "components/MetricChart.tsx",
+    "components/lib/motion.ts",
+    "components/lib/theme.ts",
+    "components/lib/utils.ts",
+    "demos/metric-chart.tsx",
+    "tokens.ts"
+   ],
+   "exportName": "Badge",
+   "dependencies": [
+    "class-variance-authority",
+    "clsx",
+    "motion",
+    "recharts",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-aires"
+  },
+  {
+   "slug": "gauge",
+   "name": "andromeda-gauge",
+   "title": "Jauge circulaire",
+   "description": "Une jauge en arc avec valeur centrale et seuils d'attention et de panne.",
+   "category": "donnees",
+   "file": "components/Gauge.tsx",
+   "files": [
+    "components/Gauge.tsx",
+    "components/lib/motion.ts",
+    "components/lib/utils.ts",
+    "demos/gauge.tsx",
+    "tokens.ts"
+   ],
+   "exportName": "Gauge",
+   "dependencies": [
+    "clsx",
+    "motion",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "g-radial"
+  },
+  {
+   "slug": "waveform",
+   "name": "andromeda-waveform",
+   "title": "Forme d'onde",
+   "description": "Une forme d'onde audio animée en barres.",
+   "category": "medias",
+   "file": "components/Waveform.tsx",
+   "files": [
+    "components/Waveform.tsx",
+    "components/lib/motion.ts",
+    "components/lib/utils.ts",
+    "demos/waveform.tsx",
+    "tokens.ts"
+   ],
+   "exportName": "Waveform",
+   "dependencies": [
+    "clsx",
+    "motion",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "m-lecteurs"
+  },
+  {
+   "slug": "media-card",
+   "name": "andromeda-media-card",
+   "title": "Carte média",
+   "description": "Une carte de média avec visuel, titre, durée et lecture.",
+   "category": "medias",
+   "file": "components/Card.tsx",
+   "files": [
+    "components/Card.tsx",
+    "components/CornerMarkers.tsx",
+    "components/IconButton.tsx",
+    "components/MediaCard.tsx",
+    "components/Tag.tsx",
+    "components/lib/motion.ts",
+    "components/lib/responsive.ts",
+    "components/lib/utils.ts",
+    "demos/media-card.tsx",
+    "tokens.ts"
+   ],
+   "exportName": "Card",
+   "dependencies": [
+    "class-variance-authority",
+    "clsx",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "glass",
+    "glow",
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "m-lecteurs"
+  },
+  {
+   "slug": "data-table",
+   "name": "andromeda-data-table",
+   "title": "Tableau de données",
+   "description": "Un tableau de données triable avec sélection de ligne et colonnes typées.",
+   "category": "donnees",
+   "file": "components/DataTable.tsx",
+   "files": [
+    "components/DataTable.tsx",
+    "components/IconButton.tsx",
+    "components/Tooltip.tsx",
+    "components/lib/motion.ts",
+    "components/lib/responsive.ts",
+    "components/lib/utils.ts",
+    "demos/data-table.tsx",
+    "tokens.ts"
+   ],
+   "exportName": "DataTable",
+   "dependencies": [
+    "class-variance-authority",
+    "clsx",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "gradient",
+    "glow",
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "d-tableaux"
+  },
+  {
+   "slug": "music-player",
+   "name": "andromeda-music-player",
+   "title": "Lecteur audio de console",
+   "description": "Un lecteur audio complet : visuel, titre, progression et commandes.",
+   "category": "medias",
+   "file": "components/CornerMarkers.tsx",
+   "files": [
+    "components/CornerMarkers.tsx",
+    "components/IconButton.tsx",
+    "components/MusicPlayer.tsx",
+    "components/Slider.tsx",
+    "components/lib/motion.ts",
+    "components/lib/responsive.ts",
+    "components/lib/utils.ts",
+    "demos/music-player.tsx",
+    "tokens.ts"
+   ],
+   "exportName": "CornerMarkers",
+   "dependencies": [
+    "class-variance-authority",
+    "clsx",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "glow",
+    "glass",
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "m-lecteurs"
+  },
+  {
+   "slug": "mission-control",
+   "name": "andromeda-mission-control",
+   "title": "Modèle : centre de contrôle de mission",
+   "description": "Un tableau de bord de contrôle de mission : télémétrie, état des systèmes, véhicules, prochaine destination et journal des communications.",
+   "category": "modeles",
+   "file": "AndromedaIcon.tsx",
+   "files": [
+    "AndromedaIcon.tsx",
+    "components/Avatar.tsx",
+    "components/Badge.tsx",
+    "components/Button.tsx",
+    "components/Card.tsx",
+    "components/CornerMarkers.tsx",
+    "components/Drawer.tsx",
+    "components/IconButton.tsx",
+    "components/NavItem.tsx",
+    "components/Planet.tsx",
+    "components/ProgressBar.tsx",
+    "components/RadarChart.tsx",
+    "components/StatTile.tsx",
+    "components/UserCard.tsx",
+    "components/UserMenu.tsx",
+    "components/lib/motion.ts",
+    "components/lib/responsive.ts",
+    "components/lib/theme.ts",
+    "components/lib/utils.ts",
+    "examples/_shared/TemplateMobileChrome.tsx",
+    "examples/mission-control/CommsLog.tsx",
+    "examples/mission-control/Header.tsx",
+    "examples/mission-control/NextDestination.tsx",
+    "examples/mission-control/Sidebar.tsx",
+    "examples/mission-control/SystemStatus.tsx",
+    "examples/mission-control/TelemetryRow.tsx",
+    "examples/mission-control/VehiclesTable.tsx",
+    "examples/mission-control/data.ts",
+    "examples/mission-control/index.tsx",
+    "examples/mission-control/sections/OverviewSection.tsx",
+    "tokens.ts"
+   ],
+   "exportName": "AndromedaIcon",
+   "dependencies": [
+    "@radix-ui/react-slot",
+    "class-variance-authority",
+    "clsx",
+    "lucide-react",
+    "motion",
+    "recharts",
+    "tailwind-merge",
+    "three"
+   ],
+   "needs": [],
+   "review": [
+    "glow",
+    "glass",
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-tableaux-de-bord"
+  },
+  {
+   "slug": "resource-planning",
+   "name": "andromeda-resource-planning",
+   "title": "Modèle : planification des ressources",
+   "description": "Un écran de planification : capacité des équipes, graphique d'affectation, demandes en attente et tableau des demandes.",
+   "category": "modeles",
+   "file": "AndromedaIcon.tsx",
+   "files": [
+    "AndromedaIcon.tsx",
+    "components/Avatar.tsx",
+    "components/Button.tsx",
+    "components/Checkbox.tsx",
+    "components/CornerMarkers.tsx",
+    "components/DateRangePicker.tsx",
+    "components/Drawer.tsx",
+    "components/IconButton.tsx",
+    "components/NavItem.tsx",
+    "components/PanelHeader.tsx",
+    "components/PanelMenu.tsx",
+    "components/SegmentedControl.tsx",
+    "components/Toggle.tsx",
+    "components/TrendChart.tsx",
+    "components/UserCard.tsx",
+    "components/UserMenu.tsx",
+    "components/lib/motion.ts",
+    "components/lib/responsive.ts",
+    "components/lib/theme.ts",
+    "components/lib/utils.ts",
+    "examples/_shared/TemplateMobileChrome.tsx",
+    "examples/resource-planning/AllocationChart.tsx",
+    "examples/resource-planning/CapacityPanel.tsx",
+    "examples/resource-planning/RequestsPanel.tsx",
+    "examples/resource-planning/RequestsTable.tsx",
+    "examples/resource-planning/data.ts",
+    "examples/resource-planning/index.tsx",
+    "tokens.ts"
+   ],
+   "exportName": "AndromedaIcon",
+   "dependencies": [
+    "@radix-ui/react-slot",
+    "class-variance-authority",
+    "clsx",
+    "lucide-react",
+    "motion",
+    "recharts",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "glow",
+    "glass",
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-tableaux-de-bord"
+  },
+  {
+   "slug": "service-order",
+   "name": "andromeda-service-order",
+   "title": "Modèle : bon d'intervention",
+   "description": "Un écran de bon d'intervention client : métadonnées du contrat, articles et suivi des délais de service.",
+   "category": "modeles",
+   "file": "AndromedaIcon.tsx",
+   "files": [
+    "AndromedaIcon.tsx",
+    "components/Avatar.tsx",
+    "components/Badge.tsx",
+    "components/Button.tsx",
+    "components/Card.tsx",
+    "components/Checkbox.tsx",
+    "components/CornerMarkers.tsx",
+    "components/Drawer.tsx",
+    "components/HeatGrid.tsx",
+    "components/IconButton.tsx",
+    "components/NavItem.tsx",
+    "components/PanelMenu.tsx",
+    "components/ProgressBar.tsx",
+    "components/Tag.tsx",
+    "components/Tooltip.tsx",
+    "components/UserCard.tsx",
+    "components/UserMenu.tsx",
+    "components/lib/motion.ts",
+    "components/lib/responsive.ts",
+    "components/lib/utils.ts",
+    "examples/_shared/TemplateMobileChrome.tsx",
+    "examples/service-order/ItemsPanel.tsx",
+    "examples/service-order/OrderMetadataPanel.tsx",
+    "examples/service-order/SlaPanel.tsx",
+    "examples/service-order/data.ts",
+    "examples/service-order/index.tsx",
+    "tokens.ts"
+   ],
+   "exportName": "AndromedaIcon",
+   "dependencies": [
+    "@radix-ui/react-slot",
+    "class-variance-authority",
+    "clsx",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "glow",
+    "glass",
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-tableaux-de-bord"
+  },
+  {
+   "slug": "signal-room",
+   "name": "andromeda-signal-room",
+   "title": "Modèle : salle de diffusion",
+   "description": "Un écran de diffusion audio : émission en cours, niveaux, transport, mixes et transmissions récentes.",
+   "category": "modeles",
+   "file": "AndromedaIcon.tsx",
+   "files": [
+    "AndromedaIcon.tsx",
+    "components/Avatar.tsx",
+    "components/Badge.tsx",
+    "components/Button.tsx",
+    "components/Card.tsx",
+    "components/CornerMarkers.tsx",
+    "components/DataTable.tsx",
+    "components/Drawer.tsx",
+    "components/IconButton.tsx",
+    "components/MediaCard.tsx",
+    "components/MusicPlayer.tsx",
+    "components/NavItem.tsx",
+    "components/PanelHeader.tsx",
+    "components/ProgressBar.tsx",
+    "components/SearchField.tsx",
+    "components/Slider.tsx",
+    "components/StatTile.tsx",
+    "components/Tag.tsx",
+    "components/Tooltip.tsx",
+    "components/UserCard.tsx",
+    "components/UserMenu.tsx",
+    "components/Waveform.tsx",
+    "components/lib/motion.ts",
+    "components/lib/responsive.ts",
+    "components/lib/utils.ts",
+    "examples/_shared/TemplateMobileChrome.tsx",
+    "examples/signal-room/Header.tsx",
+    "examples/signal-room/LevelsPanel.tsx",
+    "examples/signal-room/MixesRow.tsx",
+    "examples/signal-room/NowTransmitting.tsx",
+    "examples/signal-room/RecentTransmissions.tsx",
+    "examples/signal-room/Sidebar.tsx",
+    "examples/signal-room/TransmitStats.tsx",
+    "examples/signal-room/Transport.tsx",
+    "examples/signal-room/data.ts",
+    "examples/signal-room/index.tsx",
+    "tokens.ts"
+   ],
+   "exportName": "AndromedaIcon",
+   "dependencies": [
+    "@radix-ui/react-slot",
+    "class-variance-authority",
+    "clsx",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "glow",
+    "glass",
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-tableaux-de-bord"
+  }
+ ]
+}

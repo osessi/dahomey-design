@@ -1,0 +1,762 @@
+{
+  "categories": {
+    "blocs": "Blocs de page",
+    "contenus": "Articles, avis et publications",
+    "messagerie": "Messagerie",
+    "tableaux": "Tableaux de bord et accueil",
+    "reglages": "Réglages et menus",
+    "graphiques": "Graphiques",
+    "primitives": "Primitives"
+  },
+  "include": {
+    "hero-section": "blocs",
+    "cta-banner": "blocs",
+    "faq-section": "blocs",
+    "feature-grid": "blocs",
+    "footer-block": "blocs",
+    "logo-cloud": "blocs",
+    "pricing-section": "blocs",
+    "sign-up-form": "blocs",
+    "stats-section": "blocs",
+    "testimonials-wall": "blocs",
+    "blog-cards-editorial": "contenus",
+    "blog-cards-compact-list": "contenus",
+    "blog-cards-featured-split": "contenus",
+    "blog-cards-author": "contenus",
+    "review-cards-summary": "contenus",
+    "review-cards-quote": "contenus",
+    "review-cards-write": "contenus",
+    "review-cards-compact": "contenus",
+    "review-cards-photos": "contenus",
+    "social-posts-text-post": "contenus",
+    "social-posts-poll": "contenus",
+    "social-posts-link-preview": "contenus",
+    "chat-bubbles-support-thread": "messagerie",
+    "chat-bubbles-group-reactions": "messagerie",
+    "chat-bubbles-attachments": "messagerie",
+    "chat-bubbles-delivery-states": "messagerie",
+    "stat-cards-kpi": "tableaux",
+    "stat-cards-sparkline": "tableaux",
+    "stat-cards-goal": "tableaux",
+    "stat-cards-comparison": "tableaux",
+    "welcome-cards-today": "tableaux",
+    "welcome-cards-onboarding": "tableaux",
+    "welcome-cards-whats-new": "tableaux",
+    "integration-cards-connect-grid": "tableaux",
+    "integration-cards-detail": "tableaux",
+    "integration-cards-sync-status": "tableaux",
+    "switch-cards-notifications": "reglages",
+    "switch-cards-plan-features": "reglages",
+    "switch-cards-privacy": "reglages",
+    "theme-switchers-segmented": "reglages",
+    "theme-switchers-appearance-card": "reglages",
+    "user-menus-avatar-dropdown": "reglages",
+    "user-menus-sidebar-footer": "reglages",
+    "user-menus-command-profile": "reglages",
+    "line-charts-multi-series": "graphiques",
+    "line-charts-gradient-metric": "graphiques",
+    "line-charts-period-comparison": "graphiques",
+    "line-charts-step-annotations": "graphiques",
+    "sparkline-stats": "graphiques"
+  },
+  "excluded": {
+    "blog-cards": "bundle of the four blog cards, each listed on its own",
+    "chat-bubbles": "bundle of the four chat examples, each listed on its own",
+    "integration-cards": "bundle of the three integration cards, each listed on its own",
+    "line-charts": "bundle of the four line charts, each listed on its own",
+    "review-cards": "bundle of the five review cards, each listed on its own",
+    "social-posts": "bundle of the four social posts, each listed on its own",
+    "stat-cards": "bundle of the four stat cards, each listed on its own",
+    "switch-cards": "bundle of the three switch cards, each listed on its own",
+    "theme-switchers": "bundle of the three theme switchers, each listed on its own",
+    "user-menus": "bundle of the three user menus, each listed on its own",
+    "welcome-cards": "bundle of the three welcome cards, each listed on its own",
+    "recipe-saas-landing-lite": "a page assembled from the nine free blocks, each listed on its own; no usage sub-section for whole landing pages",
+    "tilt-card": "forbidden effect: a glare that tracks the cursor across the card is the whole effect",
+    "masonry-gallery": "quality: the free block ships no pictures, its tiles are placeholder pictograms",
+    "social-posts-image-grid": "quality: its drawn photos are gradient scenes; flattened, they read as crude coloured squares",
+    "theme-switchers-accent-density": "its accent swatches are GetUrUI's own palette (a lime « Volt »…): on Dahomey's tokens they collapse into duplicates, and Dahomey has its own ten-theme selector"
+  },
+  "duplicates": {
+    "alert": "Dahomey's alerts (r-alertes: Watermelon, Hairline, beUI…)",
+    "badge": "Dahomey's Badge",
+    "context-menu": "context menus of n-menus (Glint, Hairline, beUI)",
+    "avatar": "Dahomey's Avatar and av-composants",
+    "bottom-sheet": "bottom sheets of r-fenetres (beUI, Hairline)",
+    "accordion": "Dahomey's Accordion",
+    "breadcrumbs": "breadcrumbs of n-fil (Hairline, beUI)",
+    "button": "Dahomey's Button",
+    "calendar": "calendars of c-selecteurs (Dahomey's agenda)",
+    "card-input": "knowns' card-input (Champ de carte bancaire)",
+    "checkbox": "Dahomey's Checkbox",
+    "combobox": "comboboxes of f-listes (Hairline, beUI)",
+    "command-palette": "Dahomey's command palette (n-commandes)",
+    "copy-button": "copy buttons of blocs-boutons (Hairline, HelpMarq)",
+    "date-picker": "date pickers of c-selecteurs",
+    "dialog": "Dahomey's Dialog",
+    "dock": "docks of n-docks (Cojeev, HelpMarq)",
+    "drawer": "drawers of r-fenetres (beUI)",
+    "dropdown": "dropdown menus of n-menus",
+    "field": "Dahomey's Input and Label",
+    "file-tree": "file trees of n-arbres (devl, Glint, Hairline)",
+    "input": "Dahomey's Input",
+    "marquee": "marquees of an-defilement (Cojeev, beUI)",
+    "morph-label": "stateful buttons of blocs-boutons (beUI button-stateful, Watermelon morphing-button)",
+    "number-input": "steppers of f-nombres (Avara quantity-stepper)",
+    "number-ticker": "rolling numbers of an-chiffres (Odometer)",
+    "morphing-modal": "beUI's morphing-modal (r-fenetres)",
+    "otp-input": "one-time code inputs of f-code",
+    "pagination": "paginations of n-pagination",
+    "password-input": "password fields of f-code",
+    "popover": "popovers of n-menus",
+    "radio-group": "Dahomey's RadioGroup",
+    "range-slider": "sliders of f-curseurs",
+    "select": "Dahomey's Select",
+    "spinner": "spinners of ch-interface",
+    "stepper": "steppers of n-etapes",
+    "switch": "Dahomey's Switch",
+    "tabs": "Dahomey's Tabs",
+    "tag-group": "tags of f-etiquettes",
+    "tag-input": "Dahomey's token input (f-etiquettes)",
+    "tag-select": "multi-selects of f-listes",
+    "text-animation": "text reveals of an-texte",
+    "textarea": "Dahomey's Textarea",
+    "theme-toggle": "Dahomey's own theme selector and the toggles of f-interrupteurs",
+    "toast": "Dahomey's Toast",
+    "tooltip": "Dahomey's Tooltip",
+    "citations": "citations of ia-citations (Hairline, HelpMarq)",
+    "code-block": "code blocks of a-code (Glint, Cojeev, SmoothUI, vip/ui)",
+    "message-bubble": "chat bubbles of ia-conversation and col-messagerie",
+    "prompt-input": "Dahomey's AI composer and ia-saisie",
+    "streaming-response": "Dahomey's streaming text (ia-raisonnement)",
+    "donut-chart": "Dahomey's donut chart (g-secteurs)",
+    "funnel-chart": "beUI's funnel-chart (horizontal funnel with stage drop-offs, g-distributions)",
+    "composition-chart": "beUI's composition-chart (100% stacked bars and areas, period detail, interactive legend; g-secteurs)"
+  },
+  "fr": {
+    "hero-section": [
+      "Héros avec commande d'installation",
+      "Héros marketing : pastille d'annonce qui pulse, titre révélé mot à mot avec un mot souligné, deux appels à l'action, commande d'installation à copier et capture produit faite de cartes d'interface animées."
+    ],
+    "cta-banner": [
+      "Bandeau d'appel à l'action",
+      "Grand panneau d'appel à l'action : titre, deux boutons et une mise en page centrée ou alignée à gauche."
+    ],
+    "faq-section": [
+      "Questions fréquentes avec carte de contact",
+      "Section de questions fréquentes : titre, accordéon à ressort et carte « encore des questions ? » dont la pile d'avatars apparaît en rebondissant."
+    ],
+    "feature-grid": [
+      "Grille de fonctionnalités animées",
+      "Grille de six fonctionnalités en bento, chaque case joue une petite animation vivante : commande tapée, bascule de thème, anneau de focus qui se déplace, compteur qui défile, barres à ressort, curseur qui clique."
+    ],
+    "footer-block": [
+      "Pied de page avec lettre d'information",
+      "Pied de page : présentation de la marque, quatre colonnes de liens, champ d'inscription qui passe à un état de succès et ligne de base avec liens légaux et pastille d'état."
+    ],
+    "logo-cloud": [
+      "Logos clients en bandeau ou en grille",
+      "Bande de logos clients en logotypes typographiques, en défilement continu ou en grille où chaque logo se soulève pour révéler une légende."
+    ],
+    "pricing-section": [
+      "Tarifs par siège avec remise au volume",
+      "Tableau de tarifs : bascule mensuel/annuel, curseur de sièges avec paliers de remise, prix qui défilent chiffre par chiffre à chaque changement, formule mise en avant."
+    ],
+    "sign-up-form": [
+      "Carte d'inscription avec force du mot de passe",
+      "Carte d'inscription : connexion unique, e-mail validé qui tremble en cas d'erreur, jauge animée de force du mot de passe, bouton à états et succès qui se dessine."
+    ],
+    "stats-section": [
+      "Chiffres clés avec mini-courbes",
+      "Quatre chiffres clés qui défilent chiffre par chiffre, chacun avec une mini-courbe qui se trace, remplit son aire et pose un point final à l'arrivée dans l'écran."
+    ],
+    "testimonials-wall": [
+      "Mur de témoignages défilant",
+      "Mur de citations avec avatars à initiales : deux rangées qui défilent en sens contraire, ou une maçonnerie dont les cartes apparaissent au défilement."
+    ],
+    "blog-cards-editorial": [
+      "Carte d'article éditoriale",
+      "Carte d'article avec couverture typographique dessinée dont les calques bougent sous le pointeur, catégorie, extrait et signature."
+    ],
+    "blog-cards-compact-list": [
+      "Liste d'articles avec anneaux de lecture",
+      "Liste d'articles avec anneaux de progression de lecture, surlignage qui glisse d'une ligne à l'autre et navigation aux flèches."
+    ],
+    "blog-cards-featured-split": [
+      "Carte de série d'articles",
+      "Carte partagée pour une série en plusieurs parties : on passe d'une partie à l'autre, l'illustration et le texte se fondent dans le sens du déplacement."
+    ],
+    "blog-cards-author": [
+      "Carte d'article signée",
+      "Carte centrée sur l'auteur avec citation en exergue, marque-page qui rebondit et compte, et action de copie du lien."
+    ],
+    "review-cards-summary": [
+      "Résumé des notes avec histogramme",
+      "Note moyenne qui défile au-dessus d'un histogramme d'étoiles dont les barres poussent et filtrent la liste."
+    ],
+    "review-cards-quote": [
+      "Avis vérifié mis en avant",
+      "Avis vérifié unique : étoiles qui rebondissent, texte qui s'ouvre au ressort avec « Lire la suite » et bouton « utile »."
+    ],
+    "review-cards-write": [
+      "Rédaction d'un avis",
+      "Note en étoiles avec aperçu au survol, étiquettes rapides, zone de texte comptée et remerciement en fondu."
+    ],
+    "review-cards-compact": [
+      "Liste d'avis compacte",
+      "Lignes d'avis denses avec étoiles et votes « utile » optimistes dont le compte défile."
+    ],
+    "review-cards-photos": [
+      "Avis avec photos",
+      "Avis avec une bande de photos dessinées ; une miniature s'agrandit en visionneuse dans la carte, aux flèches et à Échap."
+    ],
+    "social-posts-text-post": [
+      "Publication texte",
+      "Publication avec j'aime, partage et favori optimistes : les icônes rebondissent, le j'aime éclate et les compteurs défilent."
+    ],
+    "social-posts-poll": [
+      "Publication sondage",
+      "Sondage : voter fait pousser les barres de résultat et défiler les pourcentages, avec le choix marqué et l'annulation."
+    ],
+    "social-posts-link-preview": [
+      "Publication avec aperçu de lien",
+      "Publication au texte dépliable et aperçu de lien riche dont l'image dessinée glisse au survol, avec j'aime et copie du lien."
+    ],
+    "chat-bubbles-support-thread": [
+      "Conversation d'assistance",
+      "Conversation avec le support : bulles groupées, réponses rapides en puces et indicateur de saisie avant chaque réponse."
+    ],
+    "chat-bubbles-group-reactions": [
+      "Discussion de groupe avec réactions",
+      "Discussion de groupe : expéditeurs regroupés, réactions en pastilles dont le compte défile et sélecteur de réaction en ligne."
+    ],
+    "chat-bubbles-attachments": [
+      "Messages avec pièces jointes et note vocale",
+      "Message fichier avec téléchargement en anneau de progression et note vocale à forme d'onde avec lecture positionnable et vitesse."
+    ],
+    "chat-bubbles-delivery-states": [
+      "Messages avec états de remise",
+      "Conversation privée où chaque message passe par envoi, envoyé, remis et lu, avec nouvel essai en cas d'échec."
+    ],
+    "stat-cards-kpi": [
+      "Carte d'indicateur avec répartition",
+      "Chiffre principal qui défile avec son écart, et répartition qui s'ouvre au ressort en barre empilée."
+    ],
+    "stat-cards-sparkline": [
+      "Carte d'indicateur avec mini-courbe",
+      "Onglets de période qui redessinent la courbe ; le pointeur ou les flèches parcourent chaque point et le chiffre se fond."
+    ],
+    "stat-cards-goal": [
+      "Carte d'objectif en anneau",
+      "Anneau de progression et pourcentage qui avancent à chaque étape ; les jalons se cochent et l'objectif passe à l'état atteint."
+    ],
+    "stat-cards-comparison": [
+      "Carte de comparaison de périodes",
+      "Onglets d'indicateur qui changent deux barres de période à ressort pendant que l'écart se fond."
+    ],
+    "welcome-cards-today": [
+      "Carte d'accueil du jour",
+      "Salutation selon l'heure, chiffres du jour qui défilent en cascade et bande « à suivre » qu'on parcourt."
+    ],
+    "welcome-cards-onboarding": [
+      "Liste de démarrage",
+      "Une étape ouverte à la fois : terminer une étape la coche, remplit son segment et passe à la suivante, puis la carte célèbre."
+    ],
+    "welcome-cards-whats-new": [
+      "Carte des nouveautés",
+      "Carrousel de nouveautés à faire glisser, avec illustrations dessinées ; une fonction payante change le bouton en mise à niveau."
+    ],
+    "integration-cards-connect-grid": [
+      "Grille d'intégrations à connecter",
+      "Grille d'applications avec filtres Toutes et Connectées, connexion qui tourne puis passe à Connectée, filtrage animé."
+    ],
+    "integration-cards-detail": [
+      "Autorisation d'une intégration",
+      "Deux marques reliées, liste d'autorisations avec interrupteurs et portées obligatoires verrouillées, autorisation qui finit sur une coche dessinée."
+    ],
+    "integration-cards-sync-status": [
+      "État de synchronisation",
+      "Santé d'une synchronisation : barres d'historique, avertissement d'échec qui se replie au nouvel essai, compteur d'enregistrements en direct et synchronisation automatique."
+    ],
+    "switch-cards-notifications": [
+      "Réglages de notifications",
+      "Préférences e-mail et push par groupes ; le pouce s'étire à l'appui et une pastille « Enregistré » apparaît après chaque changement."
+    ],
+    "switch-cards-plan-features": [
+      "Fonctions d'un espace par formule",
+      "Bascules de fonctions d'un espace : les options filles s'ouvrent avec leur parent, une ligne verrouillée nomme sa formule, une barre d'enregistrement apparaît au premier changement."
+    ],
+    "switch-cards-privacy": [
+      "Réglages de confidentialité",
+      "Interrupteurs de confidentialité et de sécurité avec badge Protégé ou À risque ; couper un réglage sensible demande d'abord une confirmation."
+    ],
+    "theme-switchers-segmented": [
+      "Sélecteur de thème segmenté",
+      "Clair, sombre et système avec un curseur qui glisse et une icône qui tourne à l'arrivée ; en texte ou en icônes seules."
+    ],
+    "theme-switchers-appearance-card": [
+      "Carte d'apparence",
+      "Cartes de thème avec petites fenêtres dessinées dans les couleurs de chaque thème, sélection qui rebondit et curseur de taille de texte par paliers."
+    ],
+    "user-menus-avatar-dropdown": [
+      "Menu de compte sous l'avatar",
+      "Menu d'avatar de barre supérieure : changement d'espace dont la sélection glisse, ligne clair/sombre/système et raccourcis."
+    ],
+    "user-menus-sidebar-footer": [
+      "Menu de compte en pied de barre latérale",
+      "Bouton utilisateur du bas de la barre latérale ; le menu s'ouvre vers le haut avec une jauge de sièges, et Flèche haut l'ouvre sur la dernière ligne."
+    ],
+    "user-menus-command-profile": [
+      "Menu de profil avec recherche",
+      "Menu de profil avec champ de recherche : on tape pour filtrer des actions groupées, le surlignage glisse et chaque action montre son raccourci."
+    ],
+    "line-charts-multi-series": [
+      "Courbes à plusieurs séries",
+      "Jusqu'à quatre séries, la première en couleur et les autres neutres ou pointillées ; la légende masque une série et l'axe se réajuste au ressort, le réticule lit chaque courbe."
+    ],
+    "line-charts-gradient-metric": [
+      "Courbe d'un indicateur avec pic et creux",
+      "Un indicateur au-dessus d'une aire en aplat, pic et creux annotés, moyenne en repère et titre qui suit le réticule."
+    ],
+    "line-charts-period-comparison": [
+      "Comparaison de deux périodes",
+      "La période en cours en trait plein face à la précédente en pointillés, l'écart ombré, avec onglets semaine, mois et trimestre qui transforment les deux courbes ensemble."
+    ],
+    "line-charts-step-annotations": [
+      "Courbe en escalier annotée",
+      "Courbe en escalier pour des valeurs qui changent par paliers, limite de formule en pointillés et notes numérotées qui ouvrent une bulle au survol ou au focus."
+    ],
+    "sparkline-stats": [
+      "Cartes d'indicateurs à mini-courbes",
+      "Cartes d'indicateurs aux chiffres qui défilent, badge d'écart en hausse ou en baisse et mini-courbe qui se trace, avec réticule au survol ou aux flèches."
+    ]
+  },
+  "names": [
+    [
+      "Priya Nair",
+      "Pélagie Noudéhou"
+    ],
+    [
+      "Priya Raman",
+      "Pélagie Raïmi"
+    ],
+    [
+      "Priya",
+      "Pélagie"
+    ],
+    [
+      "Theo Lind",
+      "Théo Lokossou"
+    ],
+    [
+      "Theo Laurent",
+      "Théo Lalèyè"
+    ],
+    [
+      "Maya Kerrigan",
+      "Mariam Koudogbo"
+    ],
+    [
+      "Maya",
+      "Mariam"
+    ],
+    [
+      "Jonah Reyes",
+      "Josué Ahoyo"
+    ],
+    [
+      "Jonas Weber",
+      "Josué Wabi"
+    ],
+    [
+      "Jordan Okafor",
+      "Jordan Oké"
+    ],
+    [
+      "Lena Ortiz",
+      "Léna Orou"
+    ],
+    [
+      "Noor Halabi",
+      "Nafi Hounkpè"
+    ],
+    [
+      "Noor",
+      "Nafi"
+    ],
+    [
+      "Amara Osei",
+      "Aïcha Bello"
+    ],
+    [
+      "Ade Bello",
+      "Adé Bankolé"
+    ],
+    [
+      "Leo Martín",
+      "Léo Mensah"
+    ],
+    [
+      "Leo Martins",
+      "Léon Mahougnon"
+    ],
+    [
+      "Ines Duarte",
+      "Inès Dossou"
+    ],
+    [
+      "Iris Calder",
+      "Iris Capo"
+    ],
+    [
+      "Tomás Ferreira",
+      "Thomas Fagla"
+    ],
+    [
+      "Nadia Kim",
+      "Nadia Kiki"
+    ],
+    [
+      "Ravi Shah",
+      "Rachid Sanni"
+    ],
+    [
+      "Mira Okafor",
+      "Mira Okoundé"
+    ],
+    [
+      "Hana Sato",
+      "Hanna Sagbo"
+    ],
+    [
+      "Clara Novak",
+      "Clara Noudjo"
+    ],
+    [
+      "Sam Whitfield",
+      "Samuel Wologuèdè"
+    ],
+    [
+      "Sam",
+      "Samuel"
+    ],
+    [
+      "Northwind",
+      "Nokoué"
+    ],
+    [
+      "Halcyon",
+      "Ganvié"
+    ],
+    [
+      "Mosswood",
+      "Mono"
+    ],
+    [
+      "Tidewave",
+      "Lagunaire"
+    ],
+    [
+      "Ledgerly",
+      "Comptoir"
+    ],
+    [
+      "Lumen CRM",
+      "Lien CRM"
+    ],
+    [
+      "Helio Docs",
+      "Kora Docs"
+    ],
+    [
+      "Quartz",
+      "Ifè"
+    ],
+    [
+      "Relay",
+      "Relais"
+    ],
+    [
+      "Parcel",
+      "Colis"
+    ],
+    [
+      "Vellum",
+      "Vélin"
+    ],
+    [
+      "KESTREL",
+      "KÉTOU"
+    ],
+    [
+      "quillfire",
+      "plumefeu"
+    ],
+    [
+      "lumenstack",
+      "lienstack"
+    ],
+    [
+      "Orbital/9",
+      "Orbite/9"
+    ],
+    [
+      "GetUrUI",
+      "Lagune"
+    ],
+    [
+      "Fieldnote",
+      "Bohicon"
+    ]
+  ],
+  "demos": {
+    "sparkline-stats": [
+      "import { SparklineStats } from \"@/components/charts/sparkline-stats\";",
+      "",
+      "export default function Demo() {",
+      "  return (",
+      "    <SparklineStats",
+      "      stats={[",
+      "        { label: \"Revenue\", value: 48210, prefix: \"$\", delta: 12.4, data: [31, 33, 32, 36, 38, 41] },",
+      "        { label: \"Churn\", value: 2.4, suffix: \"%\", decimals: 1, delta: -0.6, invert: true, data: [3.1, 2.9, 2.8, 2.6, 2.4] },",
+      "      ]}",
+      "    />",
+      "  );",
+      "}"
+    ],
+    "user-menus-avatar-dropdown": [
+      "import { AvatarDropdown } from \"@/components/examples/user-menus/avatar-dropdown\";",
+      "",
+      "// The menu shown open, with the room it opens into.",
+      "export default function Demo() {",
+      "  return (",
+      "    <div className=\"flex h-[560px] w-[340px] items-start justify-end\">",
+      "      <AvatarDropdown defaultOpen />",
+      "    </div>",
+      "  );",
+      "}"
+    ],
+    "user-menus-command-profile": [
+      "import { CommandProfileMenu } from \"@/components/examples/user-menus/command-profile\";",
+      "",
+      "// The menu shown open, with the room it opens into.",
+      "export default function Demo() {",
+      "  return (",
+      "    <div className=\"h-[520px] w-[340px]\">",
+      "      <CommandProfileMenu defaultOpen />",
+      "    </div>",
+      "  );",
+      "}"
+    ],
+    "user-menus-sidebar-footer": [
+      "import { SidebarUserMenu } from \"@/components/examples/user-menus/sidebar-footer\";",
+      "",
+      "// The menu shown open, with the room it opens into.",
+      "export default function Demo() {",
+      "  return (",
+      "    <div className=\"flex h-[460px] w-[280px] items-end\">",
+      "      <SidebarUserMenu defaultOpen />",
+      "    </div>",
+      "  );",
+      "}"
+    ]
+  },
+  "categorySize": {
+    "blocs": "lg",
+    "graphiques": "lg"
+  },
+  "categoryWidth": {
+    "blocs": 1200,
+    "contenus": 540,
+    "messagerie": 440,
+    "tableaux": 460,
+    "reglages": 440,
+    "graphiques": 680
+  },
+  "categoryFrame": {},
+  "filePatches": {
+    "blocks/cta-banner.tsx": [
+      [
+        "  const background = useMotionTemplate`radial-gradient(520px circle at ${x}% ${y}%, color-mix(in srgb, var(--primary) 12%, transparent), transparent 70%)`;\n",
+        ""
+      ],
+      [
+        "        <div\n          aria-hidden\n          className=\"bg-surface-1 absolute inset-0 -z-20 [mask-image:radial-gradient(ellipse_at_center,#000_30%,transparent_80%)]\"\n        />\n",
+        ""
+      ],
+      [
+        "        {spotlight && (\n          <motion.div aria-hidden className=\"pointer-events-none absolute inset-0 -z-10\" style={{ background, opacity: glowSpring }} />\n        )}\n",
+        ""
+      ],
+      [
+        "on a dot grid, with a soft spotlight that trails the cursor.",
+        "on a flat surface."
+      ]
+    ],
+    "blocks/feature-grid.tsx": [
+      [
+        "        <div className=\"pointer-events-none absolute inset-0 bg-[radial-gradient(closest-side,transparent,var(--surface-1))]\" />\n",
+        ""
+      ]
+    ],
+    "blocks/sign-up-form.tsx": [
+      [
+        "function GithubMark({ className }: { className?: string }) {\n  return (\n    <svg viewBox=\"0 0 24 24\" aria-hidden className={className} fill=\"currentColor\">\n      <path d=\"M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12\" />\n    </svg>\n  );\n}\n\n",
+        ""
+      ],
+      [
+        "<GithubMark className=\"size-[18px]\" />",
+        "<KeyRound className=\"size-[18px]\" />"
+      ],
+      [
+        "import { Eye, EyeOff, Lock, Mail } from \"lucide-react\";",
+        "import { Eye, EyeOff, KeyRound, Lock, Mail } from \"lucide-react\";"
+      ]
+    ]
+  },
+  "exports": {
+    "integration-cards-connect-grid": "IntegrationGrid"
+  },
+  "rawNames": [
+    [
+      "https://geturui.com/",
+      "https://lagune.example/"
+    ],
+    [
+      "geturui.com",
+      "lagune.example"
+    ],
+    [
+      "@geturui/",
+      "@lagune/"
+    ],
+    [
+      "@mira.codes",
+      "@mira.okounde"
+    ],
+    [
+      "@jonasbuilds",
+      "@josue.wabi"
+    ],
+    [
+      "@claranovak",
+      "@clara.noudjo"
+    ],
+    [
+      "@priya",
+      "@pelagie"
+    ],
+    [
+      "Figma-ready tokens",
+      "Design-ready tokens"
+    ],
+    [
+      "from a CSV, Linear or Jira",
+      "from a CSV or another tracker"
+    ],
+    [
+      "\"Connect Slack\"",
+      "\"Connect team chat\""
+    ],
+    [
+      "Sign in through Okta, Entra ID or Google Workspace.",
+      "Sign in through your company's identity provider."
+    ],
+    [
+      "internal Storybook",
+      "internal component library"
+    ],
+    [
+      "Ledgerly Inc.",
+      "Comptoir SA"
+    ],
+    [
+      "Continue with GitHub",
+      "Continue with single sign-on"
+    ],
+    [
+      "\"Continue with GitHub\" button",
+      "\"Continue with single sign-on\" button"
+    ],
+    [
+      "Sign-up card: GitHub button",
+      "Sign-up card: single sign-on button"
+    ],
+    [
+      "@adebello",
+      "@ade.bankole"
+    ],
+    [
+      "@hana.dev",
+      "@hanna.sagbo"
+    ],
+    [
+      "@jonahbuilds",
+      "@josue.ahoyo"
+    ],
+    [
+      "@leom",
+      "@leon.m"
+    ],
+    [
+      "@mayamakes",
+      "@mariam.k"
+    ],
+    [
+      "@samw",
+      "@samuel.w"
+    ],
+    [
+      "@pelagieux",
+      "@pelagie.design"
+    ],
+    [
+      "@northwind.studio",
+      "@nokoue.studio"
+    ],
+    [
+      "@relaybase.io",
+      "@relais.example"
+    ],
+    [
+      "Kestrel",
+      "Kétou"
+    ],
+    [
+      "@relaybase.io",
+      "@relais.example"
+    ],
+    [
+      "@northwind.studio",
+      "@nokoue.example"
+    ],
+    [
+      "maya@",
+      "mariam@"
+    ],
+    [
+      "jordan@",
+      "jordan@"
+    ],
+    [
+      "appMonogram = \"L\"",
+      "appMonogram = \"C\""
+    ],
+    [
+      "workspaceMonogram = \"F\"",
+      "workspaceMonogram = \"B\""
+    ],
+    [
+      "label: \"iOS\"",
+      "label: \"Phone app\""
+    ],
+    [
+      "label: \"Android\"",
+      "label: \"Tablet app\""
+    ],
+    [
+      "a four-year-old Android",
+      "a four-year-old phone"
+    ]
+  ]
+}

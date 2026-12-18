@@ -1,0 +1,5908 @@
+{
+ "id": "devl",
+ "name": "devl",
+ "homepage": "https://devl.dev",
+ "licence": {
+  "spdx": "MIT",
+  "copyright": "Copyright (c) 2026 Sean Brydon",
+  "url": "https://github.com/sean-brydon/devl.dev/blob/4484fc08d1a461c08772b74612e1a2b5f725dcfd/LICENSE"
+ },
+ "page": {
+  "route": "devl",
+  "title": "devl",
+  "section": "composants",
+  "icon": "devl",
+  "lead": "composants d'application faits main, blocs, écrans complets, animations et illustrations. Chaque élément arrive avec sa scène d'exemple (données, textes, illustrations) et s'installe avec elle."
+ },
+ "preview": {
+  "size": "md",
+  "interactive": true,
+  "categorySize": {
+   "blocs-app": "lg",
+   "blocs-marketing": "lg",
+   "blocs-auth": "lg",
+   "blocs-etats": "lg",
+   "ecrans-app": "lg",
+   "ecrans-reglages": "lg",
+   "ecrans-auth": "lg"
+  },
+  "categoryWidth": {
+   "blocs-app": 1100,
+   "blocs-marketing": 1100,
+   "blocs-auth": 1100,
+   "blocs-etats": 1100
+  },
+  "categoryFrame": {
+   "ecrans-app": [
+    1280,
+    760
+   ],
+   "ecrans-reglages": [
+    1280,
+    760
+   ],
+   "ecrans-auth": [
+    1280,
+    760
+   ]
+  }
+ },
+ "count": 213,
+ "categories": [
+  {
+   "id": "agents",
+   "label": "Pilotage d'agents",
+   "count": 10
+  },
+  {
+   "id": "conversation",
+   "label": "Conversation",
+   "count": 9
+  },
+  {
+   "id": "collaboration",
+   "label": "Collaboration",
+   "count": 8
+  },
+  {
+   "id": "espace",
+   "label": "Espace de travail",
+   "count": 8
+  },
+  {
+   "id": "ecriture",
+   "label": "Écriture",
+   "count": 3
+  },
+  {
+   "id": "outils-dev",
+   "label": "Outils de développement",
+   "count": 9
+  },
+  {
+   "id": "filtres",
+   "label": "Filtres et règles",
+   "count": 8
+  },
+  {
+   "id": "formulaires",
+   "label": "Formulaires",
+   "count": 11
+  },
+  {
+   "id": "chiffres",
+   "label": "Chiffres et indicateurs",
+   "count": 8
+  },
+  {
+   "id": "statuts",
+   "label": "Statuts",
+   "count": 4
+  },
+  {
+   "id": "confiance",
+   "label": "Confiance et contrôle",
+   "count": 7
+  },
+  {
+   "id": "commerce",
+   "label": "Commerce",
+   "count": 4
+  },
+  {
+   "id": "accueil",
+   "label": "Premiers pas",
+   "count": 2
+  },
+  {
+   "id": "etats",
+   "label": "États vides et erreurs",
+   "count": 5
+  },
+  {
+   "id": "liquides",
+   "label": "Contrôles liquides",
+   "count": 8
+  },
+  {
+   "id": "motion-texte",
+   "label": "Animations de texte",
+   "count": 2
+  },
+  {
+   "id": "motion-surfaces",
+   "label": "Surfaces animées",
+   "count": 5
+  },
+  {
+   "id": "motion-liquide",
+   "label": "Animations liquides",
+   "count": 4
+  },
+  {
+   "id": "motion-fete",
+   "label": "Célébrations",
+   "count": 4
+  },
+  {
+   "id": "illus-etats",
+   "label": "Illustrations d'états vides",
+   "count": 5
+  },
+  {
+   "id": "illus-personnages",
+   "label": "Personnages",
+   "count": 4
+  },
+  {
+   "id": "illus-objets",
+   "label": "Objets illustrés",
+   "count": 5
+  },
+  {
+   "id": "illus-connexions",
+   "label": "Illustrations de connexions",
+   "count": 4
+  },
+  {
+   "id": "illus-fete",
+   "label": "Illustrations de célébration",
+   "count": 4
+  },
+  {
+   "id": "blocs-app",
+   "label": "Blocs d'application",
+   "count": 10
+  },
+  {
+   "id": "blocs-marketing",
+   "label": "Blocs marketing",
+   "count": 15
+  },
+  {
+   "id": "blocs-auth",
+   "label": "Blocs de connexion",
+   "count": 4
+  },
+  {
+   "id": "blocs-etats",
+   "label": "Blocs d'états vides",
+   "count": 3
+  },
+  {
+   "id": "ecrans-app",
+   "label": "Écrans d'application",
+   "count": 31
+  },
+  {
+   "id": "ecrans-reglages",
+   "label": "Écrans de réglages",
+   "count": 6
+  },
+  {
+   "id": "ecrans-auth",
+   "label": "Écrans de connexion",
+   "count": 3
+  }
+ ],
+ "items": [
+  {
+   "slug": "access-pass",
+   "name": "devl-access-pass",
+   "title": "Laissez-passer d'accès pour un agent",
+   "description": "Un agent demande plus d'accès : qui, quoi, pourquoi ; on accorde une fois, une heure ou toujours, et le talon se détache.",
+   "category": "confiance",
+   "file": "access-pass/access-pass.tsx",
+   "files": [
+    "access-pass/access-pass.tsx",
+    "access-pass/demo.tsx",
+    "ui/button.tsx",
+    "ui/segmented-control.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "AccessPass",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient",
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "col-membres"
+  },
+  {
+   "slug": "account-card",
+   "name": "devl-account-card",
+   "title": "Carte du compte",
+   "description": "La carte derrière l'avatar : compte connecté, progression du profil et prochaine étape, menu et thème.",
+   "category": "espace",
+   "file": "account-card/account-card.tsx",
+   "files": [
+    "account-card/account-card.tsx",
+    "account-card/demo.tsx",
+    "ui/kbd.tsx",
+    "ui/segmented-control.tsx"
+   ],
+   "exportName": "AccountCard",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-cartes"
+  },
+  {
+   "slug": "accounts-crm",
+   "name": "devl-accounts-crm",
+   "title": "Pipeline commercial du jour",
+   "description": "La vue du matin d'un commercial : déplacer les affaires entre étapes et voir la prévision se mettre à jour.",
+   "category": "ecrans-app",
+   "file": "accounts-crm/accounts-crm.tsx",
+   "files": [
+    "accounts-crm/accounts-crm.tsx",
+    "accounts-crm/demo.tsx",
+    "ui/_popup.ts",
+    "ui/avatar.tsx",
+    "ui/button.tsx",
+    "ui/kbd.tsx",
+    "ui/menu.tsx",
+    "ui/segmented-control.tsx",
+    "ui/spinner.tsx",
+    "ui/tooltip.tsx"
+   ],
+   "exportName": "PipelineToday",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "col-crm"
+  },
+  {
+   "slug": "admin-users",
+   "name": "devl-admin-users",
+   "title": "Administration des membres",
+   "description": "Sièges et double authentification, filtres, tableau triable à modifier en lot, invitations et fiche de chaque membre.",
+   "category": "ecrans-app",
+   "file": "admin-users/admin-users.tsx",
+   "files": [
+    "admin-users/admin-users.tsx",
+    "admin-users/demo.tsx",
+    "ui/_popup.ts",
+    "ui/avatar.tsx",
+    "ui/button.tsx",
+    "ui/checkbox.tsx",
+    "ui/input-group.tsx",
+    "ui/input.tsx",
+    "ui/menu.tsx",
+    "ui/spinner.tsx",
+    "ui/table.tsx",
+    "ui/textarea.tsx"
+   ],
+   "exportName": "AdminUsers",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "col-membres"
+  },
+  {
+   "slug": "alert-rules",
+   "name": "devl-alert-rules",
+   "title": "Règle d'alerte en phrase",
+   "description": "Une alerte écrite comme une phrase, avec une frise de 30 jours qui montre quand elle se serait déclenchée.",
+   "category": "filtres",
+   "file": "alert-rules/alert-rules.tsx",
+   "files": [
+    "alert-rules/alert-rules.tsx",
+    "alert-rules/demo.tsx",
+    "ui/_popup.ts",
+    "ui/button.tsx",
+    "ui/input.tsx",
+    "ui/select.tsx",
+    "ui/spinner.tsx",
+    "ui/switch.tsx"
+   ],
+   "exportName": "AlertRules",
+   "dependencies": [
+    "@base-ui/react",
+    "@qnot/core",
+    "@qnot/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-filtres"
+  },
+  {
+   "slug": "appearance-settings",
+   "name": "devl-appearance-settings",
+   "title": "Réglages d'apparence",
+   "description": "Cartes de thème avec aperçu, une petite application qui change de thème, de couleur d'accent et de densité.",
+   "category": "ecrans-reglages",
+   "file": "appearance-settings/appearance-settings.tsx",
+   "files": [
+    "appearance-settings/appearance-settings.tsx",
+    "appearance-settings/demo.tsx",
+    "ui/button.tsx",
+    "ui/radio-group.tsx",
+    "ui/segmented-control.tsx",
+    "ui/slider.tsx",
+    "ui/spinner.tsx",
+    "ui/switch.tsx"
+   ],
+   "exportName": "AppearanceSettings",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-reglages"
+  },
+  {
+   "slug": "article-cards",
+   "name": "devl-article-cards",
+   "title": "Grille d'articles à la une",
+   "description": "Un blog mené par un grand article à la une : couvertures dessinées, étiquettes, temps de lecture et auteur, cartes qui se soulèvent au survol.",
+   "category": "blocs-marketing",
+   "file": "article-cards/article-cards.tsx",
+   "files": [
+    "article-cards/article-cards.tsx",
+    "article-cards/demo.tsx"
+   ],
+   "exportName": "ArticleCards",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-blog"
+  },
+  {
+   "slug": "assistant-app",
+   "name": "devl-assistant-app",
+   "title": "Application d'assistant complète",
+   "description": "Un assistant complet : conversations et projets dans la barre latérale, fichiers joints et réponses qui s'écrivent mot à mot.",
+   "category": "blocs-app",
+   "file": "assistant-app/assistant-app.tsx",
+   "files": [
+    "assistant-app/assistant-app.tsx",
+    "assistant-app/demo.tsx",
+    "ui/avatar.tsx",
+    "ui/button.tsx",
+    "ui/composer.tsx",
+    "ui/input-group.tsx",
+    "ui/input.tsx",
+    "ui/scroll-area.tsx",
+    "ui/segmented-control.tsx",
+    "ui/spinner.tsx",
+    "ui/textarea.tsx"
+   ],
+   "exportName": "AssistantApp",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-pages"
+  },
+  {
+   "slug": "assistant-start",
+   "name": "devl-assistant-start",
+   "title": "Accueil d'un assistant d'IA",
+   "description": "Conversations et projets sur le côté, un mot d'accueil et une zone de saisie qui rassemble outils et applications.",
+   "category": "ecrans-app",
+   "file": "assistant-start/assistant-start.tsx",
+   "files": [
+    "assistant-start/assistant-start.tsx",
+    "assistant-start/demo.tsx",
+    "ui/_popup.ts",
+    "ui/avatar.tsx",
+    "ui/badge.tsx",
+    "ui/button.tsx",
+    "ui/input-group.tsx",
+    "ui/input.tsx",
+    "ui/kbd.tsx",
+    "ui/menu.tsx",
+    "ui/select.tsx",
+    "ui/spinner.tsx",
+    "ui/textarea.tsx",
+    "ui/tooltip.tsx"
+   ],
+   "exportName": "AssistantStart",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-pages"
+  },
+  {
+   "slug": "backseat",
+   "name": "devl-backseat",
+   "title": "Guider un agent en plein travail",
+   "description": "Une note rejoint le plan dès la fin de l'étape en cours, ou Interrompre l'arrête net.",
+   "category": "confiance",
+   "file": "backseat/backseat.tsx",
+   "files": [
+    "backseat/backseat.tsx",
+    "backseat/demo.tsx",
+    "ui/badge.tsx",
+    "ui/button.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "Backseat",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-validation"
+  },
+  {
+   "slug": "before-after-hero",
+   "name": "devl-before-after-hero",
+   "title": "Héros avant / après à glisser",
+   "description": "Un héros coupé en deux : la poignée transforme un tableur de dépenses en désordre en registre propre, ligne par ligne.",
+   "category": "blocs-marketing",
+   "file": "before-after-hero/before-after-hero.tsx",
+   "files": [
+    "before-after-hero/before-after-hero.tsx",
+    "before-after-hero/demo.tsx",
+    "ui/button.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "BeforeAfterHero",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-heros"
+  },
+  {
+   "slug": "bell-quiet",
+   "name": "devl-bell-quiet",
+   "title": "Cloche endormie",
+   "description": "Illustration d'état vide pour les notifications : une cloche qui somnole, sursaute au survol puis se rendort.",
+   "category": "illus-etats",
+   "file": "bell-quiet/bell-quiet.tsx",
+   "files": [
+    "bell-quiet/bell-quiet.tsx",
+    "bell-quiet/demo.tsx"
+   ],
+   "exportName": "BellQuiet",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "il-interface"
+  },
+  {
+   "slug": "billing-overview",
+   "name": "devl-billing-overview",
+   "title": "Page de facturation d'un coup d'œil",
+   "description": "Formule et sièges, prochaine facture et cycle, carte de paiement, jauges d'usage qui préviennent avant la limite et historique des factures.",
+   "category": "blocs-app",
+   "file": "billing-overview/billing-overview.tsx",
+   "files": [
+    "billing-overview/billing-overview.tsx",
+    "billing-overview/demo.tsx",
+    "ui/button.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "BillingOverview",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-tableaux-de-bord"
+  },
+  {
+   "slug": "branch-graph",
+   "name": "devl-branch-graph",
+   "title": "Graphe des branches git",
+   "description": "Un historique git dessiné : une voie colorée par branche, des fusions en courbes, étiquettes et tags sur leurs commits.",
+   "category": "outils-dev",
+   "file": "branch-graph/branch-graph.tsx",
+   "files": [
+    "branch-graph/branch-graph.tsx",
+    "branch-graph/demo.tsx"
+   ],
+   "exportName": "BranchGraph",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-dev"
+  },
+  {
+   "slug": "browser-tabs",
+   "name": "devl-browser-tabs",
+   "title": "Onglets de navigateur",
+   "description": "Glisser pour réordonner, fermer en laissant les voisins se resserrer, épingler par clic droit et défiler quand ça déborde.",
+   "category": "espace",
+   "file": "browser-tabs/browser-tabs.tsx",
+   "files": [
+    "browser-tabs/browser-tabs.tsx",
+    "browser-tabs/demo.tsx",
+    "ui/_popup.ts",
+    "ui/context-menu.tsx"
+   ],
+   "exportName": "BrowserTabs",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-onglets"
+  },
+  {
+   "slug": "card-deal",
+   "name": "devl-card-deal",
+   "title": "Cartes distribuées",
+   "description": "Une grille qui se distribue comme une main de cartes ; Mélanger les ramasse et les redistribue.",
+   "category": "motion-surfaces",
+   "file": "card-deal/card-deal.tsx",
+   "files": [
+    "card-deal/card-deal.tsx",
+    "card-deal/demo.tsx",
+    "ui/button.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "CardDeal",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-effets"
+  },
+  {
+   "slug": "card-pile",
+   "name": "devl-card-pile",
+   "title": "Pile de notifications",
+   "description": "Les notifications empilées comme des cartes : on balaie celle du dessus et la suivante s'avance.",
+   "category": "statuts",
+   "file": "card-pile/card-pile.tsx",
+   "files": [
+    "card-pile/card-pile.tsx",
+    "card-pile/demo.tsx",
+    "ui/button.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "CardPile",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "r-notifications"
+  },
+  {
+   "slug": "card-stack",
+   "name": "devl-card-stack",
+   "title": "Cartes dans un portefeuille",
+   "description": "Des cartes de paiement rangées dans un portefeuille cousu qui sortent en éventail au survol et se retournent au clic.",
+   "category": "illus-objets",
+   "file": "card-stack/card-stack.tsx",
+   "files": [
+    "card-stack/card-stack.tsx",
+    "card-stack/demo.tsx"
+   ],
+   "exportName": "CardStack",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "il-interface"
+  },
+  {
+   "slug": "carrier-bird",
+   "name": "devl-carrier-bird",
+   "title": "Oiseau messager",
+   "description": "Un petit oiseau sautille près d'une lettre ; à l'envoi, il l'attrape et s'envole sur un tracé en pointillés.",
+   "category": "illus-personnages",
+   "file": "carrier-bird/carrier-bird.tsx",
+   "files": [
+    "carrier-bird/carrier-bird.tsx",
+    "carrier-bird/demo.tsx",
+    "ui/button.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "CarrierBird",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "il-interface"
+  },
+  {
+   "slug": "cart-drawer",
+   "name": "devl-cart-drawer",
+   "title": "Panier en tiroir",
+   "description": "Quantités, totaux qui roulent, barre de livraison offerte qui se remplit et état vide soigné.",
+   "category": "commerce",
+   "file": "cart-drawer/cart-drawer.tsx",
+   "files": [
+    "cart-drawer/cart-drawer.tsx",
+    "cart-drawer/demo.tsx",
+    "ui/button.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "CartDrawer",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "co-produits"
+  },
+  {
+   "slug": "changelog",
+   "name": "devl-changelog",
+   "title": "Journal des versions filtrable",
+   "description": "Une frise des versions aux étiquettes collantes, filtres Nouveau / Amélioré / Corrigé et petites illustrations à la place des captures.",
+   "category": "blocs-marketing",
+   "file": "changelog/changelog.tsx",
+   "files": [
+    "changelog/changelog.tsx",
+    "changelog/demo.tsx",
+    "ui/button.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "Changelog",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-changelog"
+  },
+  {
+   "slug": "chat-branches",
+   "name": "devl-chat-branches",
+   "title": "Conversation à branches",
+   "description": "Bifurquer depuis n'importe quel message, avec une petite carte des branches pour passer de l'une à l'autre.",
+   "category": "conversation",
+   "file": "chat-branches/chat-branches.tsx",
+   "files": [
+    "chat-branches/chat-branches.tsx",
+    "chat-branches/demo.tsx"
+   ],
+   "exportName": "ChatBranches",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-conversation"
+  },
+  {
+   "slug": "checkout",
+   "name": "devl-checkout",
+   "title": "Paiement en une page",
+   "description": "Chaque étape terminée se replie en une ligne : validation en direct, livraison qui recalcule le total.",
+   "category": "ecrans-app",
+   "file": "checkout/checkout.tsx",
+   "files": [
+    "checkout/checkout.tsx",
+    "checkout/demo.tsx",
+    "ui/_popup.ts",
+    "ui/button.tsx",
+    "ui/checkbox.tsx",
+    "ui/input.tsx",
+    "ui/label.tsx",
+    "ui/radio-group.tsx",
+    "ui/select.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "Checkout",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "co-paiement"
+  },
+  {
+   "slug": "city-time",
+   "name": "devl-city-time",
+   "title": "Heure locale d'une ville",
+   "description": "Une horloge vivante, la course du soleil, vos heures de travail face aux leurs avec le meilleur créneau, et les changements d'heure de l'année.",
+   "category": "blocs-app",
+   "file": "city-time/city-time.tsx",
+   "files": [
+    "city-time/city-time.tsx",
+    "city-time/demo.tsx",
+    "ui/_popup.ts",
+    "ui/combobox.tsx",
+    "ui/segmented-control.tsx"
+   ],
+   "exportName": "CityTime",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "c-evenements"
+  },
+  {
+   "slug": "co-writing-doc",
+   "name": "devl-co-writing-doc",
+   "title": "Document coécrit avec des agents",
+   "description": "Les curseurs des agents circulent entre les mots et tapent leurs suggestions à accepter ou refuser.",
+   "category": "ecrans-app",
+   "file": "co-writing-doc/co-writing-doc.tsx",
+   "files": [
+    "co-writing-doc/co-writing-doc.tsx",
+    "co-writing-doc/demo.tsx",
+    "ui/avatar.tsx",
+    "ui/button.tsx",
+    "ui/kbd.tsx",
+    "ui/spinner.tsx",
+    "ui/tooltip.tsx"
+   ],
+   "exportName": "CoWritingDoc",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-agents"
+  },
+  {
+   "slug": "code-entry",
+   "name": "devl-code-entry",
+   "title": "Saisie du code à six chiffres",
+   "description": "Un anneau qui glisse de case en case, le collage du code entier, une secousse si c'est faux et une pastille « Vérifié ».",
+   "category": "formulaires",
+   "file": "code-entry/code-entry.tsx",
+   "files": [
+    "code-entry/code-entry.tsx",
+    "code-entry/demo.tsx",
+    "ui/button.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "CodeEntry",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-code"
+  },
+  {
+   "slug": "code-review",
+   "name": "devl-code-review",
+   "title": "Revue de pull request",
+   "description": "Arborescence, diff côte à côte ou unifié, fils de discussion en ligne et fichiers marqués comme vus.",
+   "category": "ecrans-app",
+   "file": "code-review/code-review.tsx",
+   "files": [
+    "code-review/code-review.tsx",
+    "code-review/demo.tsx",
+    "ui/avatar.tsx",
+    "ui/badge.tsx",
+    "ui/button.tsx",
+    "ui/kbd.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "CodeReview",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion",
+    "vitest"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-code"
+  },
+  {
+   "slug": "cohort-grid",
+   "name": "devl-cohort-grid",
+   "title": "Triangle de rétention par cohorte",
+   "description": "Survoler une cellule éclaire sa ligne et sa colonne face à la moyenne ; bascule entre pourcentages et effectifs.",
+   "category": "chiffres",
+   "file": "cohort-grid/cohort-grid.tsx",
+   "files": [
+    "cohort-grid/cohort-grid.tsx",
+    "cohort-grid/demo.tsx",
+    "ui/tabs.tsx"
+   ],
+   "exportName": "CohortGrid",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-chaleur"
+  },
+  {
+   "slug": "colour-field",
+   "name": "devl-colour-field",
+   "title": "Sélecteur de couleur OKLCH",
+   "description": "La vraie forme de l'espace sRGB pour chaque teinte, le contraste sur blanc et sur noir, et la copie en OKLCH ou hex.",
+   "category": "formulaires",
+   "file": "colour-field/colour-field.tsx",
+   "files": [
+    "colour-field/colour-field.tsx",
+    "colour-field/demo.tsx",
+    "ui/button.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "ColourField",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient",
+    "glow",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-couleurs"
+  },
+  {
+   "slug": "conductor",
+   "name": "devl-conductor",
+   "title": "Agent chef d'orchestre",
+   "description": "Un agent principal répond en flux, délègue à des aides dont la progression avance sur le côté et remplit un brief.",
+   "category": "ecrans-app",
+   "file": "conductor/conductor.tsx",
+   "files": [
+    "conductor/conductor.tsx",
+    "conductor/demo.tsx",
+    "ui/button.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "Conductor",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-agents"
+  },
+  {
+   "slug": "confetti-burst",
+   "name": "devl-confetti-burst",
+   "title": "Explosion de confettis",
+   "description": "Des confettis qui jaillissent du bouton pressé, flottent au sommet et retombent en tournoyant.",
+   "category": "motion-fete",
+   "file": "confetti-burst/confetti-burst.tsx",
+   "files": [
+    "confetti-burst/confetti-burst.tsx",
+    "confetti-burst/demo.tsx",
+    "ui/button.tsx",
+    "ui/segmented-control.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "ConfettiBurst",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-celebrations"
+  },
+  {
+   "slug": "connection-card",
+   "name": "devl-connection-card",
+   "title": "Carte d'un service connecté",
+   "description": "Clé, site et fuseau horaire d'un service sur une carte, avec une barre d'enregistrement qui n'apparaît qu'après une modification.",
+   "category": "espace",
+   "file": "connection-card/connection-card.tsx",
+   "files": [
+    "connection-card/connection-card.tsx",
+    "connection-card/demo.tsx",
+    "ui/_popup.ts",
+    "ui/button.tsx",
+    "ui/input-group.tsx",
+    "ui/input.tsx",
+    "ui/kbd.tsx",
+    "ui/select.tsx",
+    "ui/spinner.tsx",
+    "ui/switch.tsx",
+    "ui/textarea.tsx"
+   ],
+   "exportName": "ConnectionCard",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-cartes"
+  },
+  {
+   "slug": "connection-lost",
+   "name": "devl-connection-lost",
+   "title": "Bandeau hors connexion",
+   "description": "Il compte les modifications gardées sur l'appareil, décompte la prochaine tentative, puis annonce le retour en ligne.",
+   "category": "etats",
+   "file": "connection-lost/connection-lost.tsx",
+   "files": [
+    "connection-lost/connection-lost.tsx",
+    "connection-lost/demo.tsx",
+    "ui/button.tsx",
+    "ui/checkbox.tsx",
+    "ui/spinner.tsx",
+    "ui/switch.tsx"
+   ],
+   "exportName": "ConnectionLost",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-statuts"
+  },
+  {
+   "slug": "connector-search",
+   "name": "devl-connector-search",
+   "title": "Recherche de connecteurs",
+   "description": "Taper pour trouver un service, naviguer aux flèches et ouvrir sa synchronisation ou le connecter sur place.",
+   "category": "espace",
+   "file": "connector-search/connector-search.tsx",
+   "files": [
+    "connector-search/connector-search.tsx",
+    "connector-search/demo.tsx",
+    "ui/badge.tsx",
+    "ui/button.tsx",
+    "ui/kbd.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "ConnectorSearch",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-champs"
+  },
+  {
+   "slug": "connectors",
+   "name": "devl-connectors",
+   "title": "Catalogue d'intégrations",
+   "description": "Toutes les applications par catégorie, recherche collante, filtres et boutons Connecter qui confirment.",
+   "category": "ecrans-app",
+   "file": "connectors/connectors.tsx",
+   "files": [
+    "connectors/connectors.tsx",
+    "connectors/demo.tsx",
+    "ui/_popup.ts",
+    "ui/badge.tsx",
+    "ui/button.tsx",
+    "ui/input.tsx",
+    "ui/kbd.tsx",
+    "ui/menu.tsx",
+    "ui/select.tsx",
+    "ui/spinner.tsx",
+    "ui/switch.tsx"
+   ],
+   "exportName": "Connectors",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "co-produits"
+  },
+  {
+   "slug": "constellation",
+   "name": "devl-constellation",
+   "title": "Constellation d'agents et d'outils",
+   "description": "Chaque appel d'outil voyage comme une étincelle sur sa ligne, et un agent qui attend une réponse change de couleur.",
+   "category": "agents",
+   "file": "constellation/constellation.tsx",
+   "files": [
+    "constellation/constellation.tsx",
+    "constellation/demo.tsx",
+    "ui/button.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "Constellation",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-agents"
+  },
+  {
+   "slug": "conveyor",
+   "name": "devl-conveyor",
+   "title": "File de tâches sur tapis roulant",
+   "description": "Les tâches tombent sur le tapis, rejoignent un travailleur libre et finissent en Terminé ou Échoué ; la limite de débit fige le tapis.",
+   "category": "agents",
+   "file": "conveyor/conveyor.tsx",
+   "files": [
+    "conveyor/conveyor.tsx",
+    "conveyor/demo.tsx"
+   ],
+   "exportName": "Conveyor",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-agents"
+  },
+  {
+   "slug": "coupon-field",
+   "name": "devl-coupon-field",
+   "title": "Champ de code promo",
+   "description": "Le code valide se range en étiquette et le total baisse ; un code faux tremble et dit pourquoi.",
+   "category": "commerce",
+   "file": "coupon-field/coupon-field.tsx",
+   "files": [
+    "coupon-field/coupon-field.tsx",
+    "coupon-field/demo.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "CouponField",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "co-paiement"
+  },
+  {
+   "slug": "credit-gauge",
+   "name": "devl-credit-gauge",
+   "title": "Jauge de crédits mensuels",
+   "description": "Où sont passés les crédits : barre par catégorie, seuil d'alerte, limite stricte et dépense quotidienne face au budget.",
+   "category": "statuts",
+   "file": "credit-gauge/credit-gauge.tsx",
+   "files": [
+    "credit-gauge/credit-gauge.tsx",
+    "credit-gauge/demo.tsx",
+    "ui/badge.tsx",
+    "ui/button.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "CreditGauge",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "co-abonnements"
+  },
+  {
+   "slug": "cron-builder",
+   "name": "devl-cron-builder",
+   "title": "Éditeur d'expression cron",
+   "description": "Champ par champ ou avec des réglages simples, relu en phrase, avec les cinq prochaines exécutions dans votre fuseau.",
+   "category": "outils-dev",
+   "file": "cron-builder/cron-builder.tsx",
+   "files": [
+    "cron-builder/cron-builder.tsx",
+    "cron-builder/demo.tsx",
+    "ui/tabs.tsx"
+   ],
+   "exportName": "CronBuilder",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-dev"
+  },
+  {
+   "slug": "dashboard-header",
+   "name": "devl-dashboard-header",
+   "title": "En-tête de tableau de bord",
+   "description": "Trois cartes de tendance, une courbe période contre période à parcourir jour par jour et un anneau d'objectif qui se remplit.",
+   "category": "blocs-app",
+   "file": "dashboard-header/dashboard-header.tsx",
+   "files": [
+    "dashboard-header/dashboard-header.tsx",
+    "dashboard-header/demo.tsx"
+   ],
+   "exportName": "DashboardHeader",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-tableaux-de-bord"
+  },
+  {
+   "slug": "delivery-tracker",
+   "name": "devl-delivery-tracker",
+   "title": "Suivi de livraison sur carte",
+   "description": "Le livreur suit son trajet sur un plan dessiné pendant que l'arrivée décompte, avec messages rapides.",
+   "category": "ecrans-app",
+   "file": "delivery-tracker/delivery-tracker.tsx",
+   "files": [
+    "delivery-tracker/delivery-tracker.tsx",
+    "delivery-tracker/demo.tsx",
+    "ui/_popup.ts",
+    "ui/avatar.tsx",
+    "ui/button.tsx",
+    "ui/input.tsx",
+    "ui/menu.tsx",
+    "ui/spinner.tsx",
+    "ui/textarea.tsx"
+   ],
+   "exportName": "DeliveryTracker",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-cartes"
+  },
+  {
+   "slug": "departures",
+   "name": "devl-departures",
+   "title": "Tableau des départs d'agents",
+   "description": "Un tableau à palettes : chaque ligne bascule lettre à lettre quand le travail part, tourne, prend du retard ou arrive.",
+   "category": "agents",
+   "file": "departures/departures.tsx",
+   "files": [
+    "departures/departures.tsx",
+    "departures/demo.tsx",
+    "ui/button.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "Departures",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-agents"
+  },
+  {
+   "slug": "deploy-pipeline",
+   "name": "devl-deploy-pipeline",
+   "title": "Pipeline de déploiement",
+   "description": "Installer, construire, tester, déployer : des étapes qui s'allument, des chronos, l'aperçu des journaux et la relance d'une étape.",
+   "category": "outils-dev",
+   "file": "deploy-pipeline/deploy-pipeline.tsx",
+   "files": [
+    "deploy-pipeline/deploy-pipeline.tsx",
+    "deploy-pipeline/demo.tsx",
+    "ui/button.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "DeployPipeline",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-dev"
+  },
+  {
+   "slug": "desk-bot",
+   "name": "devl-desk-bot",
+   "title": "Petit robot de bureau",
+   "description": "Un robot qui suit le curseur des yeux, dresse l'antenne quand on approche et s'assoupit au calme.",
+   "category": "illus-personnages",
+   "file": "desk-bot/desk-bot.tsx",
+   "files": [
+    "desk-bot/desk-bot.tsx",
+    "desk-bot/demo.tsx"
+   ],
+   "exportName": "DeskBot",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "il-interface"
+  },
+  {
+   "slug": "developer-settings",
+   "name": "devl-developer-settings",
+   "title": "Clés API et webhooks",
+   "description": "Clés à portée limitée, secret montré une fois, rotation et révocation, et points de terminaison de webhooks.",
+   "category": "ecrans-reglages",
+   "file": "developer-settings/developer-settings.tsx",
+   "files": [
+    "developer-settings/developer-settings.tsx",
+    "developer-settings/demo.tsx",
+    "ui/_dialog.tsx",
+    "ui/_popup.ts",
+    "ui/alert-dialog.tsx",
+    "ui/button.tsx",
+    "ui/checkbox.tsx",
+    "ui/dialog.tsx",
+    "ui/input.tsx",
+    "ui/label.tsx",
+    "ui/menu.tsx",
+    "ui/select.tsx",
+    "ui/spinner.tsx",
+    "ui/switch.tsx"
+   ],
+   "exportName": "DeveloperSettings",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-reglages"
+  },
+  {
+   "slug": "docs-site",
+   "name": "devl-docs-site",
+   "title": "Site de documentation",
+   "description": "Navigation, barre latérale repliable, exemples dont le langage choisi suit la page et sommaire qui suit la lecture.",
+   "category": "ecrans-app",
+   "file": "docs-site/docs-site.tsx",
+   "files": [
+    "docs-site/docs-site.tsx",
+    "docs-site/demo.tsx",
+    "ui/button.tsx",
+    "ui/kbd.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "DocsSite",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-aide"
+  },
+  {
+   "slug": "dot-map",
+   "name": "devl-dot-map",
+   "title": "Carte du monde en points",
+   "description": "Une carte en points, une région éclairée, des sessions qui pulsent et un sélecteur qui déplace la lumière.",
+   "category": "illus-connexions",
+   "file": "dot-map/dot-map.tsx",
+   "files": [
+    "dot-map/dot-map.tsx",
+    "dot-map/demo.tsx",
+    "ui/segmented-control.tsx"
+   ],
+   "exportName": "DotMap",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "il-interface"
+  },
+  {
+   "slug": "draft-review",
+   "name": "devl-draft-review",
+   "title": "Relecture d'un e-mail rédigé",
+   "description": "L'e-mail écrit par l'assistant : changer le destinataire ou le ton, retoucher, puis envoyer avec quelques secondes pour annuler.",
+   "category": "ecriture",
+   "file": "draft-review/draft-review.tsx",
+   "files": [
+    "draft-review/draft-review.tsx",
+    "draft-review/demo.tsx",
+    "ui/button.tsx",
+    "ui/segmented-control.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "DraftReview",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "col-messagerie"
+  },
+  {
+   "slug": "drift-chart",
+   "name": "devl-drift-chart",
+   "title": "Plan d'agent face au réel",
+   "description": "Le plan en pointillés, le travail réel par-dessus ; une étape trop longue déborde et repousse l'arrivée.",
+   "category": "agents",
+   "file": "drift-chart/drift-chart.tsx",
+   "files": [
+    "drift-chart/drift-chart.tsx",
+    "drift-chart/demo.tsx"
+   ],
+   "exportName": "DriftChart",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "drip-badge",
+   "name": "devl-drip-badge",
+   "title": "Pastille de compteur liquide",
+   "description": "Une nouvelle notification fait goutter la pastille, une lecture en détache un morceau, et le nombre roule.",
+   "category": "liquides",
+   "file": "drip-badge/drip-badge.tsx",
+   "files": [
+    "drip-badge/drip-badge.tsx",
+    "drip-badge/demo.tsx",
+    "ui/button.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "DripBadge",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "r-badges"
+  },
+  {
+   "slug": "drip-loaders",
+   "name": "devl-drip-loaders",
+   "title": "Chargements liquides",
+   "description": "Trois indicateurs liquides : une comète de gouttes, une perle qui goutte et un point qui se divise.",
+   "category": "motion-liquide",
+   "file": "drip-loaders/drip-loaders.tsx",
+   "files": [
+    "drip-loaders/drip-loaders.tsx",
+    "drip-loaders/demo.tsx"
+   ],
+   "exportName": "DripLoader",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-effets"
+  },
+  {
+   "slug": "drip-tabs",
+   "name": "devl-drip-tabs",
+   "title": "Onglets verticaux à goutte",
+   "description": "Le surlignage descend le rail comme une perle d'eau, suivi d'une petite goutte qui le rattrape.",
+   "category": "liquides",
+   "file": "drip-tabs/drip-tabs.tsx",
+   "files": [
+    "drip-tabs/drip-tabs.tsx",
+    "drip-tabs/demo.tsx",
+    "ui/switch.tsx"
+   ],
+   "exportName": "DripTabs",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-onglets"
+  },
+  {
+   "slug": "drive",
+   "name": "devl-drive",
+   "title": "Accueil d'un drive",
+   "description": "Emplacements et accès rapides, modèles pour démarrer, et dossiers en grille ou en tableau.",
+   "category": "ecrans-app",
+   "file": "drive/drive.tsx",
+   "files": [
+    "drive/drive.tsx",
+    "drive/demo.tsx",
+    "ui/_popup.ts",
+    "ui/avatar.tsx",
+    "ui/button.tsx",
+    "ui/input-group.tsx",
+    "ui/input.tsx",
+    "ui/kbd.tsx",
+    "ui/menu.tsx",
+    "ui/spinner.tsx",
+    "ui/textarea.tsx"
+   ],
+   "exportName": "Drive",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "col-fichiers"
+  },
+  {
+   "slug": "droplet-button",
+   "name": "devl-droplet-button",
+   "title": "Bouton à gouttelettes",
+   "description": "Un bouton qui s'écrase à l'appui et projette une couronne de gouttes depuis le point pressé, puis les ravale.",
+   "category": "liquides",
+   "file": "droplet-button/droplet-button.tsx",
+   "files": [
+    "droplet-button/droplet-button.tsx",
+    "droplet-button/demo.tsx",
+    "ui/button.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "DropletButton",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-boutons"
+  },
+  {
+   "slug": "droplet-ring",
+   "name": "devl-droplet-ring",
+   "title": "Anneau d'applications en gouttes",
+   "description": "Votre marque au centre d'un disque liquide qui fait bourgeonner des tuiles d'applications en anneau.",
+   "category": "illus-connexions",
+   "file": "droplet-ring/droplet-ring.tsx",
+   "files": [
+    "droplet-ring/droplet-ring.tsx",
+    "droplet-ring/demo.tsx"
+   ],
+   "exportName": "DropletRing",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "il-interface"
+  },
+  {
+   "slug": "elastic-list",
+   "name": "devl-elastic-list",
+   "title": "Liste élastique",
+   "description": "Tirer au-delà des bords étire la liste avec résistance, puis elle revient ; tirer du haut rafraîchit.",
+   "category": "motion-surfaces",
+   "file": "elastic-list/elastic-list.tsx",
+   "files": [
+    "elastic-list/elastic-list.tsx",
+    "elastic-list/demo.tsx",
+    "ui/button.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "ElasticList",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-effets"
+  },
+  {
+   "slug": "empty-bag",
+   "name": "devl-empty-bag",
+   "title": "Sac de courses vide",
+   "description": "Illustration de panier vide : un sac qui soupire, se redresse quand une étiquette arrive et se gonfle à l'ajout.",
+   "category": "illus-etats",
+   "file": "empty-bag/empty-bag.tsx",
+   "files": [
+    "empty-bag/empty-bag.tsx",
+    "empty-bag/demo.tsx",
+    "ui/button.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "EmptyBag",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "il-interface"
+  },
+  {
+   "slug": "env-editor",
+   "name": "devl-env-editor",
+   "title": "Éditeur de variables d'environnement",
+   "description": "Une colonne par environnement, secrets masqués, édition au clic, import d'un .env collé et modifications en attente teintées.",
+   "category": "outils-dev",
+   "file": "env-editor/env-editor.tsx",
+   "files": [
+    "env-editor/env-editor.tsx",
+    "env-editor/demo.tsx",
+    "ui/_popup.ts",
+    "ui/button.tsx",
+    "ui/select.tsx",
+    "ui/spinner.tsx",
+    "ui/tooltip.tsx"
+   ],
+   "exportName": "EnvEditor",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-dev"
+  },
+  {
+   "slug": "envelope",
+   "name": "devl-envelope",
+   "title": "Enveloppe qui s'ouvre",
+   "description": "Une enveloppe kraft qui fait sauter son cachet, ouvre son rabat et laisse jaillir une lettre.",
+   "category": "illus-objets",
+   "file": "envelope/envelope.tsx",
+   "files": [
+    "envelope/envelope.tsx",
+    "envelope/demo.tsx"
+   ],
+   "exportName": "Envelope",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "il-interface"
+  },
+  {
+   "slug": "facets",
+   "name": "devl-facets",
+   "title": "Filtres à facettes",
+   "description": "Des groupes de cases repliables, repris en puces au-dessus, avec recherche, tout effacer et navigation au clavier.",
+   "category": "formulaires",
+   "file": "facets/facets.tsx",
+   "files": [
+    "facets/facets.tsx",
+    "facets/demo.tsx",
+    "ui/checkbox.tsx"
+   ],
+   "exportName": "Facets",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-filtres"
+  },
+  {
+   "slug": "faq",
+   "name": "devl-faq",
+   "title": "FAQ avec recherche et thèmes",
+   "description": "Des onglets par thème avec leurs comptes, la recherche surligne les réponses, qui s'ouvrent en douceur, et chaque question a son lien direct.",
+   "category": "blocs-marketing",
+   "file": "faq/faq.tsx",
+   "files": [
+    "faq/faq.tsx",
+    "faq/demo.tsx",
+    "ui/button.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "Faq",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-faq"
+  },
+  {
+   "slug": "feature-bento",
+   "name": "devl-feature-bento",
+   "title": "Bento de fonctionnalités animé",
+   "description": "Une grille de tuiles, chacune avec sa petite démo (recherche, raccourcis, historique, flux, graphique) qui s'éveille au survol.",
+   "category": "blocs-marketing",
+   "file": "feature-bento/feature-bento.tsx",
+   "files": [
+    "feature-bento/feature-bento.tsx",
+    "feature-bento/demo.tsx"
+   ],
+   "exportName": "FeatureBento",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-fonctionnalites"
+  },
+  {
+   "slug": "file-tree",
+   "name": "devl-file-tree",
+   "title": "Arborescence de projet",
+   "description": "Comme dans un éditeur : flèches pour ouvrir, changements git en couleur, F2 pour renommer et glisser pour ranger.",
+   "category": "espace",
+   "file": "file-tree/file-tree.tsx",
+   "files": [
+    "file-tree/file-tree.tsx",
+    "file-tree/demo.tsx",
+    "ui/kbd.tsx"
+   ],
+   "exportName": "FileTree",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-arbres"
+  },
+  {
+   "slug": "fill-in-prompts",
+   "name": "devl-fill-in-prompts",
+   "title": "Prompts à trous",
+   "description": "Des prompts enregistrés qu'on complète dans la phrase, chaque trou à sa couleur, avec des réponses rapides.",
+   "category": "conversation",
+   "file": "fill-in-prompts/fill-in-prompts.tsx",
+   "files": [
+    "fill-in-prompts/fill-in-prompts.tsx",
+    "fill-in-prompts/demo.tsx",
+    "ui/button.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "FillInPrompts",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-saisie"
+  },
+  {
+   "slug": "first-project",
+   "name": "devl-first-project",
+   "title": "Premier projet, page vide",
+   "description": "La page Projets encore vide : à quoi servent les projets, un bouton Créer avec son raccourci, un guide et trois modèles.",
+   "category": "blocs-etats",
+   "file": "first-project/first-project.tsx",
+   "files": [
+    "first-project/first-project.tsx",
+    "first-project/demo.tsx",
+    "ui/button.tsx",
+    "ui/kbd.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "FirstProject",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "r-vides"
+  },
+  {
+   "slug": "first-run",
+   "name": "devl-first-run",
+   "title": "Configuration d'un nouvel espace",
+   "description": "Quatre étapes : nom, outils à connecter, invitations et aperçu du premier agent.",
+   "category": "ecrans-app",
+   "file": "first-run/first-run.tsx",
+   "files": [
+    "first-run/first-run.tsx",
+    "first-run/demo.tsx",
+    "ui/_popup.ts",
+    "ui/avatar.tsx",
+    "ui/badge.tsx",
+    "ui/button.tsx",
+    "ui/input.tsx",
+    "ui/popover.tsx",
+    "ui/select.tsx",
+    "ui/spinner.tsx",
+    "ui/textarea.tsx"
+   ],
+   "exportName": "FirstRun",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-accueil"
+  },
+  {
+   "slug": "flag-board",
+   "name": "devl-flag-board",
+   "title": "Tableau des feature flags",
+   "description": "Activer un flag, régler son déploiement, cibler des segments et un interrupteur d'urgence à maintenir appuyé.",
+   "category": "outils-dev",
+   "file": "flag-board/flag-board.tsx",
+   "files": [
+    "flag-board/flag-board.tsx",
+    "flag-board/demo.tsx",
+    "ui/_popup.ts",
+    "ui/button.tsx",
+    "ui/menu.tsx",
+    "ui/slider.tsx",
+    "ui/spinner.tsx",
+    "ui/switch.tsx",
+    "ui/tabs.tsx"
+   ],
+   "exportName": "FlagBoard",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-dev"
+  },
+  {
+   "slug": "flag-playground",
+   "name": "devl-flag-playground",
+   "title": "Bac à sable de feature flags",
+   "description": "Collez un utilisateur en JSON et voyez chaque flag décider, règle par règle, jusqu'à la variante servie.",
+   "category": "filtres",
+   "file": "flag-playground/flag-playground.tsx",
+   "files": [
+    "flag-playground/flag-playground.tsx",
+    "flag-playground/demo.tsx",
+    "ui/input.tsx",
+    "ui/textarea.tsx"
+   ],
+   "exportName": "FlagPlayground",
+   "dependencies": [
+    "@base-ui/react",
+    "@qnot/core",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-filtres"
+  },
+  {
+   "slug": "flag-targeting",
+   "name": "devl-flag-targeting",
+   "title": "Ciblage d'un feature flag",
+   "description": "Des règles par environnement, un pourcentage pour le reste et la répartition simulée sur 2 000 utilisateurs.",
+   "category": "filtres",
+   "file": "flag-targeting/flag-targeting.tsx",
+   "files": [
+    "flag-targeting/flag-targeting.tsx",
+    "flag-targeting/demo.tsx",
+    "ui/_popup.ts",
+    "ui/button.tsx",
+    "ui/input.tsx",
+    "ui/menu.tsx",
+    "ui/select.tsx",
+    "ui/slider.tsx",
+    "ui/spinner.tsx",
+    "ui/switch.tsx",
+    "ui/tabs.tsx"
+   ],
+   "exportName": "FlagTargeting",
+   "dependencies": [
+    "@base-ui/react",
+    "@qnot/core",
+    "@qnot/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-filtres"
+  },
+  {
+   "slug": "flags-console",
+   "name": "devl-flags-console",
+   "title": "Console de feature flags",
+   "description": "Chercher et filtrer les flags, régler ciblage et déploiement par environnement, et suivre en direct quelle variante chaque requête reçoit.",
+   "category": "blocs-app",
+   "file": "flags-console/flags-console.tsx",
+   "files": [
+    "flags-console/flags-console.tsx",
+    "flags-console/demo.tsx",
+    "ui/_popup.ts",
+    "ui/button.tsx",
+    "ui/input.tsx",
+    "ui/menu.tsx",
+    "ui/select.tsx",
+    "ui/slider.tsx",
+    "ui/spinner.tsx",
+    "ui/switch.tsx",
+    "ui/tabs.tsx"
+   ],
+   "exportName": "FlagsConsole",
+   "dependencies": [
+    "@base-ui/react",
+    "@qnot/core",
+    "@qnot/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-fonctionnalites"
+  },
+  {
+   "slug": "flame-profile",
+   "name": "devl-flame-profile",
+   "title": "Flame graph d'une exécution d'agent",
+   "description": "Un cadre par appel, large comme sa durée ; basculer vers les jetons ou le coût, cliquer pour zoomer.",
+   "category": "agents",
+   "file": "flame-profile/flame-profile.tsx",
+   "files": [
+    "flame-profile/flame-profile.tsx",
+    "flame-profile/demo.tsx",
+    "ui/segmented-control.tsx"
+   ],
+   "exportName": "FlameProfile",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "g-flux"
+  },
+  {
+   "slug": "folder-view",
+   "name": "devl-folder-view",
+   "title": "Vue d'un dossier",
+   "description": "L'arborescence sur le côté, filtres par type, cartes de fichiers avec aperçus dessinés ou tableau dense.",
+   "category": "ecrans-app",
+   "file": "folder-view/folder-view.tsx",
+   "files": [
+    "folder-view/folder-view.tsx",
+    "folder-view/demo.tsx",
+    "ui/avatar.tsx",
+    "ui/button.tsx",
+    "ui/checkbox.tsx",
+    "ui/spinner.tsx",
+    "ui/tooltip.tsx"
+   ],
+   "exportName": "FolderView",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "col-fichiers"
+  },
+  {
+   "slug": "forgot-password",
+   "name": "devl-forgot-password",
+   "title": "Mot de passe oublié",
+   "description": "Demander un lien de réinitialisation, puis confirmation, renvoi avec décompte et retour à la connexion.",
+   "category": "ecrans-auth",
+   "file": "forgot-password/forgot-password.tsx",
+   "files": [
+    "forgot-password/forgot-password.tsx",
+    "forgot-password/demo.tsx",
+    "ui/button.tsx",
+    "ui/input.tsx",
+    "ui/label.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "ForgotPassword",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-connexion"
+  },
+  {
+   "slug": "funnel",
+   "name": "devl-funnel",
+   "title": "Entonnoir de conversion",
+   "description": "Chaque barre garde l'ombre hachurée de l'étape précédente pour lire la perte d'un coup d'œil.",
+   "category": "chiffres",
+   "file": "funnel/funnel.tsx",
+   "files": [
+    "funnel/funnel.tsx",
+    "funnel/demo.tsx",
+    "ui/tabs.tsx"
+   ],
+   "exportName": "Funnel",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-distributions"
+  },
+  {
+   "slug": "ghostwriters",
+   "name": "devl-ghostwriters",
+   "title": "Agents qui rédigent avec vous",
+   "description": "Les curseurs des agents arrivent avec leur nom et tapent leurs suggestions dans le texte ; on garde ou on jette.",
+   "category": "collaboration",
+   "file": "ghostwriters/ghostwriters.tsx",
+   "files": [
+    "ghostwriters/ghostwriters.tsx",
+    "ghostwriters/demo.tsx",
+    "ui/badge.tsx",
+    "ui/button.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "Ghostwriters",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-agents"
+  },
+  {
+   "slug": "gift-box",
+   "name": "devl-gift-box",
+   "title": "Coffret cadeau de parrainage",
+   "description": "Le nœud se défait, le couvercle saute et un bon de crédit sort de la boîte.",
+   "category": "illus-fete",
+   "file": "gift-box/gift-box.tsx",
+   "files": [
+    "gift-box/gift-box.tsx",
+    "gift-box/demo.tsx",
+    "ui/button.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "GiftBox",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "il-interface"
+  },
+  {
+   "slug": "go-no-go",
+   "name": "devl-go-no-go",
+   "title": "Validation d'une action risquée",
+   "description": "La commande ou le diff exact, une réponse en Y ou N, puis un reçu sur une ligne qu'on peut annuler.",
+   "category": "confiance",
+   "file": "go-no-go/go-no-go.tsx",
+   "files": [
+    "go-no-go/go-no-go.tsx",
+    "go-no-go/demo.tsx",
+    "ui/badge.tsx",
+    "ui/button.tsx",
+    "ui/kbd.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "GoNoGo",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-validation"
+  },
+  {
+   "slug": "growth-chart",
+   "name": "devl-growth-chart",
+   "title": "Mois record en barres",
+   "description": "Une balle grimpe un escalier de barres qui se lèvent sous elle et plante un drapeau au sommet.",
+   "category": "illus-fete",
+   "file": "growth-chart/growth-chart.tsx",
+   "files": [
+    "growth-chart/growth-chart.tsx",
+    "growth-chart/demo.tsx"
+   ],
+   "exportName": "GrowthChart",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "il-interface"
+  },
+  {
+   "slug": "habits",
+   "name": "devl-habits",
+   "title": "Suivi d'habitudes",
+   "description": "Des coches qui se dessinent, des habitudes comptées qui se remplissent, des séries et une grille de la semaine.",
+   "category": "ecrans-app",
+   "file": "habits/habits.tsx",
+   "files": [
+    "habits/habits.tsx",
+    "habits/demo.tsx",
+    "ui/button.tsx",
+    "ui/input.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "Habits",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "col-projets"
+  },
+  {
+   "slug": "hairline-shell",
+   "name": "devl-hairline-shell",
+   "title": "Cadre d'application en filets",
+   "description": "Un cadre tracé d'un bord à l'autre en filets fins, avec un repère qui glisse jusqu'à la page en cours.",
+   "category": "ecrans-app",
+   "file": "hairline-shell/hairline-shell.tsx",
+   "files": [
+    "hairline-shell/hairline-shell.tsx",
+    "hairline-shell/demo.tsx",
+    "ui/_popup.ts",
+    "ui/avatar.tsx",
+    "ui/button.tsx",
+    "ui/kbd.tsx",
+    "ui/menu.tsx",
+    "ui/spinner.tsx",
+    "ui/tooltip.tsx"
+   ],
+   "exportName": "HairlineShell",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-coques"
+  },
+  {
+   "slug": "handoff-card",
+   "name": "devl-handoff-card",
+   "title": "Carte de passation",
+   "description": "Résumé, questions ouvertes et liens pour passer un travail ; une fois accepté, la carte se retourne.",
+   "category": "collaboration",
+   "file": "handoff-card/handoff-card.tsx",
+   "files": [
+    "handoff-card/handoff-card.tsx",
+    "handoff-card/demo.tsx",
+    "ui/button.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "HandoffCard",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-cartes"
+  },
+  {
+   "slug": "help-centre",
+   "name": "devl-help-centre",
+   "title": "Centre d'aide",
+   "description": "Recherche qui suggère des articles, cartes par thème, articles lisibles avec sommaire et formulaire de retour.",
+   "category": "ecrans-app",
+   "file": "help-centre/help-centre.tsx",
+   "files": [
+    "help-centre/help-centre.tsx",
+    "help-centre/demo.tsx",
+    "ui/button.tsx",
+    "ui/input.tsx",
+    "ui/kbd.tsx",
+    "ui/spinner.tsx",
+    "ui/textarea.tsx"
+   ],
+   "exportName": "HelpCentre",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-aide"
+  },
+  {
+   "slug": "highlighter",
+   "name": "devl-highlighter",
+   "title": "Surligneur qui passe sur le texte",
+   "description": "Un feutre balaie les mots ligne après ligne, avec un bord irrégulier et l'encre qui s'accumule aux extrémités.",
+   "category": "motion-texte",
+   "file": "highlighter/highlighter.tsx",
+   "files": [
+    "highlighter/highlighter.tsx",
+    "highlighter/demo.tsx",
+    "ui/button.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "Highlight",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "inbox-zero",
+   "name": "devl-inbox-zero",
+   "title": "Bureau de la boîte vide",
+   "description": "Le dernier e-mail se plie en avion de papier et s'envole par la fenêtre ; le compteur tombe à zéro.",
+   "category": "illus-fete",
+   "file": "inbox-zero/inbox-zero.tsx",
+   "files": [
+    "inbox-zero/inbox-zero.tsx",
+    "inbox-zero/demo.tsx"
+   ],
+   "exportName": "InboxZero",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "il-interface"
+  },
+  {
+   "slug": "incident-banner",
+   "name": "devl-incident-banner",
+   "title": "Bandeau d'incident",
+   "description": "Il passe par enquête, identifié, surveillance et résolu, avec couleur, icône et progression qui suivent.",
+   "category": "statuts",
+   "file": "incident-banner/incident-banner.tsx",
+   "files": [
+    "incident-banner/incident-banner.tsx",
+    "incident-banner/demo.tsx",
+    "ui/button.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "IncidentBanner",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "r-alertes"
+  },
+  {
+   "slug": "ink-stamp",
+   "name": "devl-ink-stamp",
+   "title": "Tampon encreur",
+   "description": "Un tampon se lève, prend de l'élan et frappe la page, laissant une empreinte légèrement baveuse.",
+   "category": "motion-fete",
+   "file": "ink-stamp/ink-stamp.tsx",
+   "files": [
+    "ink-stamp/ink-stamp.tsx",
+    "ink-stamp/demo.tsx",
+    "ui/button.tsx",
+    "ui/segmented-control.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "InkStamp",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-celebrations"
+  },
+  {
+   "slug": "inset-shell",
+   "name": "devl-inset-shell",
+   "title": "Cadre d'application à page insérée",
+   "description": "Barre latérale avec espaces, navigation et projets, repliable en rail d'icônes, à côté d'une page arrondie.",
+   "category": "ecrans-app",
+   "file": "inset-shell/inset-shell.tsx",
+   "files": [
+    "inset-shell/inset-shell.tsx",
+    "inset-shell/demo.tsx",
+    "ui/_popup.ts",
+    "ui/avatar.tsx",
+    "ui/badge.tsx",
+    "ui/breadcrumb.tsx",
+    "ui/button.tsx",
+    "ui/kbd.tsx",
+    "ui/menu.tsx",
+    "ui/spinner.tsx",
+    "ui/tooltip.tsx"
+   ],
+   "exportName": "InsetShell",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-coques"
+  },
+  {
+   "slug": "intake-survey",
+   "name": "devl-intake-survey",
+   "title": "Questionnaire d'accueil pas à pas",
+   "description": "Une question à la fois, réponse au clavier A–D, choix multiples limités, une étape libre et un récapitulatif modifiable.",
+   "category": "blocs-app",
+   "file": "intake-survey/intake-survey.tsx",
+   "files": [
+    "intake-survey/intake-survey.tsx",
+    "intake-survey/demo.tsx",
+    "ui/button.tsx",
+    "ui/kbd.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "IntakeSurvey",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-formulaires"
+  },
+  {
+   "slug": "invite-teammates",
+   "name": "devl-invite-teammates",
+   "title": "Invitation de collègues",
+   "description": "Collez une liste d'e-mails : ils deviennent des puces avec leur rôle, et les fautes sont repérées avant l'envoi.",
+   "category": "formulaires",
+   "file": "invite-teammates/invite-teammates.tsx",
+   "files": [
+    "invite-teammates/invite-teammates.tsx",
+    "invite-teammates/demo.tsx",
+    "ui/_popup.ts",
+    "ui/button.tsx",
+    "ui/menu.tsx",
+    "ui/select.tsx",
+    "ui/spinner.tsx",
+    "ui/switch.tsx"
+   ],
+   "exportName": "InviteTeammates",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "col-membres"
+  },
+  {
+   "slug": "issue-tracker",
+   "name": "devl-issue-tracker",
+   "title": "Suivi de tickets au clavier",
+   "description": "J et K pour bouger, S, P, A et L pour statut, priorité, responsable et étiquettes, X pour sélectionner.",
+   "category": "ecrans-app",
+   "file": "issue-tracker/issue-tracker.tsx",
+   "files": [
+    "issue-tracker/issue-tracker.tsx",
+    "issue-tracker/demo.tsx",
+    "ui/avatar.tsx",
+    "ui/button.tsx",
+    "ui/kbd.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "IssueTracker",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "col-projets"
+  },
+  {
+   "slug": "json-explorer",
+   "name": "devl-json-explorer",
+   "title": "Explorateur JSON",
+   "description": "Types en couleur, comptes, aperçu des branches repliées, copie du chemin et recherche qui ouvre l'arbre.",
+   "category": "outils-dev",
+   "file": "json-explorer/json-explorer.tsx",
+   "files": [
+    "json-explorer/json-explorer.tsx",
+    "json-explorer/demo.tsx",
+    "ui/input-group.tsx",
+    "ui/input.tsx",
+    "ui/textarea.tsx",
+    "ui/tooltip.tsx"
+   ],
+   "exportName": "JsonExplorer",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-dev"
+  },
+  {
+   "slug": "kanban-board",
+   "name": "devl-kanban-board",
+   "title": "Tableau kanban d'équipe",
+   "description": "Glisser les cartes entre colonnes, en ajouter une au clavier, filtrer par étiquette et ouvrir chaque carte avec sa liste et ses notes.",
+   "category": "blocs-app",
+   "file": "kanban-board/kanban-board.tsx",
+   "files": [
+    "kanban-board/kanban-board.tsx",
+    "kanban-board/demo.tsx",
+    "ui/checkbox.tsx",
+    "ui/input-group.tsx",
+    "ui/input.tsx",
+    "ui/switch.tsx",
+    "ui/textarea.tsx"
+   ],
+   "exportName": "KanbanBoard",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "col-projets"
+  },
+  {
+   "slug": "keyboard-cat",
+   "name": "devl-keyboard-cat",
+   "title": "Chat sur le clavier",
+   "description": "Illustration de chargement : un chat pétrit les touches d'un portable qui s'allument pendant que la barre avance.",
+   "category": "illus-personnages",
+   "file": "keyboard-cat/keyboard-cat.tsx",
+   "files": [
+    "keyboard-cat/keyboard-cat.tsx",
+    "keyboard-cat/demo.tsx"
+   ],
+   "exportName": "KeyboardCat",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "il-interface"
+  },
+  {
+   "slug": "latency-histogram",
+   "name": "devl-latency-histogram",
+   "title": "Histogramme de latence",
+   "description": "p50, p95 et p99 marqués ; une sélection sur les barres dit combien de requêtes tombent dans la fenêtre.",
+   "category": "chiffres",
+   "file": "latency-histogram/latency-histogram.tsx",
+   "files": [
+    "latency-histogram/latency-histogram.tsx",
+    "latency-histogram/demo.tsx",
+    "ui/tabs.tsx"
+   ],
+   "exportName": "LatencyHistogram",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "g-distributions"
+  },
+  {
+   "slug": "launch-list",
+   "name": "devl-launch-list",
+   "title": "Liste de démarrage par groupes",
+   "description": "Des tâches rangées en groupes et un anneau qui se remplit à mesure qu'on les coche.",
+   "category": "accueil",
+   "file": "launch-list/launch-list.tsx",
+   "files": [
+    "launch-list/launch-list.tsx",
+    "launch-list/demo.tsx"
+   ],
+   "exportName": "LaunchList",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-accueil"
+  },
+  {
+   "slug": "launch-pad",
+   "name": "devl-launch-pad",
+   "title": "Fusée sur son pas de tir",
+   "description": "Une petite fusée fume sur son pas de tir ; un clic l'allume, elle décolle puis revient se poser.",
+   "category": "illus-objets",
+   "file": "launch-pad/launch-pad.tsx",
+   "files": [
+    "launch-pad/launch-pad.tsx",
+    "launch-pad/demo.tsx"
+   ],
+   "exportName": "LaunchPad",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "il-interface"
+  },
+  {
+   "slug": "leaderboard",
+   "name": "devl-leaderboard",
+   "title": "Classement qui se réordonne",
+   "description": "Les lignes glissent à leur nouvelle place quand les scores tombent, et votre ligne reste épinglée en bas.",
+   "category": "chiffres",
+   "file": "leaderboard/leaderboard.tsx",
+   "files": [
+    "leaderboard/leaderboard.tsx",
+    "leaderboard/demo.tsx",
+    "ui/button.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "Leaderboard",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-distributions"
+  },
+  {
+   "slug": "lift-to-open",
+   "name": "devl-lift-to-open",
+   "title": "Vignette qui s'ouvre en détail",
+   "description": "Une vignette se soulève de la grille et grandit jusqu'à sa vue détaillée comme un seul objet.",
+   "category": "motion-surfaces",
+   "file": "lift-to-open/lift-to-open.tsx",
+   "files": [
+    "lift-to-open/lift-to-open.tsx",
+    "lift-to-open/demo.tsx",
+    "ui/button.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "LiftToOpen",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-effets"
+  },
+  {
+   "slug": "like-burst",
+   "name": "devl-like-burst",
+   "title": "J'aime qui éclate",
+   "description": "Un cœur se serre et éclate avec un anneau et des étincelles, pendant que le compteur roule.",
+   "category": "motion-fete",
+   "file": "like-burst/like-burst.tsx",
+   "files": [
+    "like-burst/like-burst.tsx",
+    "like-burst/demo.tsx"
+   ],
+   "exportName": "LikeButton",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-celebrations"
+  },
+  {
+   "slug": "limit-reached",
+   "name": "devl-limit-reached",
+   "title": "Quota atteint",
+   "description": "Jauge pleine, compte à rebours jusqu'à la remise à zéro, ce qui marche encore et ce qui est en pause.",
+   "category": "etats",
+   "file": "limit-reached/limit-reached.tsx",
+   "files": [
+    "limit-reached/limit-reached.tsx",
+    "limit-reached/demo.tsx",
+    "ui/button.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "LimitReached",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "co-abonnements"
+  },
+  {
+   "slug": "liquid-checkbox",
+   "name": "devl-liquid-checkbox",
+   "title": "Case à cocher liquide",
+   "description": "Elle se remplit d'un petit versement avant que la coche se dessine, et se vide quand on décoche.",
+   "category": "liquides",
+   "file": "liquid-checkbox/liquid-checkbox.tsx",
+   "files": [
+    "liquid-checkbox/liquid-checkbox.tsx",
+    "liquid-checkbox/demo.tsx"
+   ],
+   "exportName": "LiquidCheckbox",
+   "dependencies": [
+    "@base-ui/react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-cases"
+  },
+  {
+   "slug": "liquid-cursor",
+   "name": "devl-liquid-cursor",
+   "title": "Curseur liquide",
+   "description": "Dans sa carte, le pointeur devient une goutte qui prend la forme des liens et boutons survolés.",
+   "category": "motion-liquide",
+   "file": "liquid-cursor/liquid-cursor.tsx",
+   "files": [
+    "liquid-cursor/liquid-cursor.tsx",
+    "liquid-cursor/demo.tsx"
+   ],
+   "exportName": "LiquidCursor",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-effets"
+  },
+  {
+   "slug": "liquid-fab",
+   "name": "devl-liquid-fab",
+   "title": "Bouton d'action liquide",
+   "description": "Un bouton rond qui fait sortir ses actions en gouttelettes, puis les ravale à la fermeture.",
+   "category": "motion-liquide",
+   "file": "liquid-fab/liquid-fab.tsx",
+   "files": [
+    "liquid-fab/liquid-fab.tsx",
+    "liquid-fab/demo.tsx",
+    "ui/tooltip.tsx"
+   ],
+   "exportName": "LiquidFab",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-effets"
+  },
+  {
+   "slug": "liquid-progress",
+   "name": "devl-liquid-progress",
+   "title": "Barre de progression liquide",
+   "description": "Chaque bond pousse le liquide vers l'avant et son front ondule avant de se poser.",
+   "category": "liquides",
+   "file": "liquid-progress/liquid-progress.tsx",
+   "files": [
+    "liquid-progress/liquid-progress.tsx",
+    "liquid-progress/demo.tsx",
+    "ui/button.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "LiquidProgress",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "r-progression"
+  },
+  {
+   "slug": "liquid-segments",
+   "name": "devl-liquid-segments",
+   "title": "Sélecteur à segments liquides",
+   "description": "La pastille choisie s'étire, se divise et se reforme en glissant, et se fait glisser directement.",
+   "category": "liquides",
+   "file": "liquid-segments/liquid-segments.tsx",
+   "files": [
+    "liquid-segments/liquid-segments.tsx",
+    "liquid-segments/demo.tsx"
+   ],
+   "exportName": "LiquidSegments",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-segmentes"
+  },
+  {
+   "slug": "liquid-slider",
+   "name": "devl-liquid-slider",
+   "title": "Curseur à goutte",
+   "description": "Le pouce est une goutte qui s'étire, fond dans la piste et fait bourgeonner une bulle de valeur.",
+   "category": "liquides",
+   "file": "liquid-slider/liquid-slider.tsx",
+   "files": [
+    "liquid-slider/liquid-slider.tsx",
+    "liquid-slider/demo.tsx"
+   ],
+   "exportName": "LiquidSlider",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-curseurs"
+  },
+  {
+   "slug": "liquid-switch",
+   "name": "devl-liquid-switch",
+   "title": "Interrupteur liquide",
+   "description": "Le pouce s'étire en traversant, traîne deux gouttes et les ravale en arrivant.",
+   "category": "liquides",
+   "file": "liquid-switch/liquid-switch.tsx",
+   "files": [
+    "liquid-switch/liquid-switch.tsx",
+    "liquid-switch/demo.tsx"
+   ],
+   "exportName": "LiquidSwitch",
+   "dependencies": [
+    "@base-ui/react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-interrupteurs"
+  },
+  {
+   "slug": "live-poll",
+   "name": "devl-live-poll",
+   "title": "Sondage en direct",
+   "description": "Les barres prennent leur part à chaque vote, votre choix reste marqué et la clôture fige le gagnant.",
+   "category": "collaboration",
+   "file": "live-poll/live-poll.tsx",
+   "files": [
+    "live-poll/live-poll.tsx",
+    "live-poll/demo.tsx",
+    "ui/button.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "LivePoll",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "col-commentaires"
+  },
+  {
+   "slug": "mail",
+   "name": "devl-mail",
+   "title": "Messagerie trois panneaux",
+   "description": "J et K parcourent les fils, E archive avec annulation, R ouvre une réponse rapide.",
+   "category": "ecrans-app",
+   "file": "mail/mail.tsx",
+   "files": [
+    "mail/mail.tsx",
+    "mail/demo.tsx",
+    "ui/avatar.tsx",
+    "ui/button.tsx",
+    "ui/kbd.tsx",
+    "ui/spinner.tsx",
+    "ui/tooltip.tsx"
+   ],
+   "exportName": "Mail",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "col-messagerie"
+  },
+  {
+   "slug": "margin-notes",
+   "name": "devl-margin-notes",
+   "title": "Annotations dessinées dans la marge",
+   "description": "Un stylo de relecture dessine cercles, soulignés, cadres et ratures, puis des flèches vers des notes.",
+   "category": "motion-texte",
+   "file": "margin-notes/margin-notes.tsx",
+   "files": [
+    "margin-notes/margin-notes.tsx",
+    "margin-notes/demo.tsx",
+    "ui/button.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "MarginNotes",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "mega-footer",
+   "name": "devl-mega-footer",
+   "title": "Grand pied de page complet",
+   "description": "Colonnes de liens, inscription à la lettre, pastille de statut, langue et thème, mentions légales et grand logotype.",
+   "category": "blocs-marketing",
+   "file": "mega-footer/mega-footer.tsx",
+   "files": [
+    "mega-footer/mega-footer.tsx",
+    "mega-footer/demo.tsx",
+    "ui/_popup.ts",
+    "ui/select.tsx"
+   ],
+   "exportName": "MegaFooter",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-pieds"
+  },
+  {
+   "slug": "mention-picker",
+   "name": "devl-mention-picker",
+   "title": "Mentions avec @",
+   "description": "Taper @ ouvre un choix de personnes, fichiers et canaux au curseur ; la mention devient un jeton insécable.",
+   "category": "conversation",
+   "file": "mention-picker/mention-picker.tsx",
+   "files": [
+    "mention-picker/mention-picker.tsx",
+    "mention-picker/demo.tsx"
+   ],
+   "exportName": "MentionPicker",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "col-commentaires"
+  },
+  {
+   "slug": "milestone-rail",
+   "name": "devl-milestone-rail",
+   "title": "Rail d'étapes d'accueil",
+   "description": "Les étapes sur un rail vertical qui se remplit, avec barre et pourcentage en haut.",
+   "category": "accueil",
+   "file": "milestone-rail/milestone-rail.tsx",
+   "files": [
+    "milestone-rail/milestone-rail.tsx",
+    "milestone-rail/demo.tsx",
+    "ui/button.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "MilestoneRail",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-etapes"
+  },
+  {
+   "slug": "mini-sheet",
+   "name": "devl-mini-sheet",
+   "title": "Mini tableur",
+   "description": "Sélection de plages, saisie, copier-coller depuis un tableur, tri animé et annulation.",
+   "category": "chiffres",
+   "file": "mini-sheet/mini-sheet.tsx",
+   "files": [
+    "mini-sheet/mini-sheet.tsx",
+    "mini-sheet/demo.tsx",
+    "ui/button.tsx",
+    "ui/kbd.tsx",
+    "ui/spinner.tsx",
+    "ui/table.tsx"
+   ],
+   "exportName": "MiniSheet",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-tableaux"
+  },
+  {
+   "slug": "model-switcher",
+   "name": "devl-model-switcher",
+   "title": "Choix du modèle d'IA",
+   "description": "Comparer vitesse, qualité et coût au survol, activer la réflexion et régler l'effort, avec latence et prix qui suivent.",
+   "category": "conversation",
+   "file": "model-switcher/model-switcher.tsx",
+   "files": [
+    "model-switcher/model-switcher.tsx",
+    "model-switcher/demo.tsx",
+    "ui/_popup.ts",
+    "ui/popover.tsx",
+    "ui/slider.tsx",
+    "ui/switch.tsx"
+   ],
+   "exportName": "ModelSwitcher",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-segmentes"
+  },
+  {
+   "slug": "money-input",
+   "name": "devl-money-input",
+   "title": "Champ de montant",
+   "description": "Les chiffres se groupent en tapant sans perdre le curseur, selon les règles de chaque devise, limites en vue.",
+   "category": "formulaires",
+   "file": "money-input/money-input.tsx",
+   "files": [
+    "money-input/money-input.tsx",
+    "money-input/demo.tsx",
+    "ui/_popup.ts",
+    "ui/button.tsx",
+    "ui/menu.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "MoneyInput",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-champs"
+  },
+  {
+   "slug": "money",
+   "name": "devl-money",
+   "title": "Finances personnelles",
+   "description": "Le solde roule selon le compte, un paiement se répercute partout : transactions, dépenses et budgets.",
+   "category": "ecrans-app",
+   "file": "money/money.tsx",
+   "files": [
+    "money/money.tsx",
+    "money/demo.tsx",
+    "ui/avatar.tsx",
+    "ui/badge.tsx",
+    "ui/button.tsx",
+    "ui/input-group.tsx",
+    "ui/input.tsx",
+    "ui/spinner.tsx",
+    "ui/textarea.tsx"
+   ],
+   "exportName": "Money",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-tableaux-de-bord"
+  },
+  {
+   "slug": "morph-icons",
+   "name": "devl-morph-icons",
+   "title": "Icônes qui se transforment",
+   "description": "Menu en croix, lecture en pause, plus en coche, soleil en lune : les traits pivotent et s'étirent sur un ressort.",
+   "category": "motion-surfaces",
+   "file": "morph-icons/morph-icons.tsx",
+   "files": [
+    "morph-icons/morph-icons.tsx",
+    "morph-icons/demo.tsx"
+   ],
+   "exportName": "MorphIcon",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-effets"
+  },
+  {
+   "slug": "music-player",
+   "name": "devl-music-player",
+   "title": "Lecteur de musique",
+   "description": "Pochette, forme d'onde à parcourir, file à réordonner et paroles qui suivent la chanson.",
+   "category": "ecrans-app",
+   "file": "music-player/music-player.tsx",
+   "files": [
+    "music-player/music-player.tsx",
+    "music-player/demo.tsx",
+    "ui/button.tsx",
+    "ui/slider.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "MusicPlayer",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "m-lecteurs"
+  },
+  {
+   "slug": "newsletter-cta",
+   "name": "devl-newsletter-cta",
+   "title": "Inscription à la lettre d'information",
+   "description": "Un champ e-mail qui vérifie en direct, repère les fautes de frappe, tremble sur une adresse fausse et se change en confirmation.",
+   "category": "blocs-marketing",
+   "file": "newsletter-cta/newsletter-cta.tsx",
+   "files": [
+    "newsletter-cta/newsletter-cta.tsx",
+    "newsletter-cta/demo.tsx",
+    "ui/button.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "NewsletterCta",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-newsletter"
+  },
+  {
+   "slug": "night-owl",
+   "name": "devl-night-owl",
+   "title": "Chouette de nuit",
+   "description": "Une chouette sur sa branche qui suit le curseur et penche la tête, éveillée en sombre, somnolente en clair.",
+   "category": "illus-personnages",
+   "file": "night-owl/night-owl.tsx",
+   "files": [
+    "night-owl/night-owl.tsx",
+    "night-owl/demo.tsx"
+   ],
+   "exportName": "NightOwl",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "il-interface"
+  },
+  {
+   "slug": "no-results",
+   "name": "devl-no-results",
+   "title": "Aucun résultat",
+   "description": "La requête répétée, la correction suggérée, le filtre qui cache des résultats et des recherches populaires.",
+   "category": "etats",
+   "file": "no-results/no-results.tsx",
+   "files": [
+    "no-results/no-results.tsx",
+    "no-results/demo.tsx",
+    "ui/_popup.ts",
+    "ui/button.tsx",
+    "ui/input-group.tsx",
+    "ui/input.tsx",
+    "ui/menu.tsx",
+    "ui/spinner.tsx",
+    "ui/textarea.tsx"
+   ],
+   "exportName": "NoResults",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "r-vides"
+  },
+  {
+   "slug": "not-found",
+   "name": "devl-not-found",
+   "title": "Page 404 à boussole",
+   "description": "Une boussole qui cherche le nord, une correction « vouliez-vous dire », une recherche intégrée et les pages les plus consultées.",
+   "category": "blocs-marketing",
+   "file": "not-found/not-found.tsx",
+   "files": [
+    "not-found/not-found.tsx",
+    "not-found/demo.tsx",
+    "ui/button.tsx",
+    "ui/input-group.tsx",
+    "ui/input.tsx",
+    "ui/spinner.tsx",
+    "ui/textarea.tsx"
+   ],
+   "exportName": "NotFound",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-erreurs"
+  },
+  {
+   "slug": "notes",
+   "name": "devl-notes",
+   "title": "Application de notes",
+   "description": "Dossiers, notes épinglées, recherche surlignée et un éditeur où « [] », « - » et « # » formatent la ligne.",
+   "category": "ecrans-app",
+   "file": "notes/notes.tsx",
+   "files": [
+    "notes/notes.tsx",
+    "notes/demo.tsx",
+    "ui/_popup.ts",
+    "ui/button.tsx",
+    "ui/input-group.tsx",
+    "ui/input.tsx",
+    "ui/menu.tsx",
+    "ui/spinner.tsx",
+    "ui/textarea.tsx"
+   ],
+   "exportName": "Notes",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "col-projets"
+  },
+  {
+   "slug": "notification-centre",
+   "name": "devl-notification-centre",
+   "title": "Centre de notifications",
+   "description": "Un panneau qui sort de la cloche : onglets, groupes par jour, demandes à approuver et archivage avec annulation.",
+   "category": "espace",
+   "file": "notification-centre/notification-centre.tsx",
+   "files": [
+    "notification-centre/notification-centre.tsx",
+    "notification-centre/demo.tsx",
+    "ui/button.tsx",
+    "ui/portal-container.tsx",
+    "ui/spinner.tsx",
+    "ui/tabs.tsx"
+   ],
+   "exportName": "NotificationCentre",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "r-notifications"
+  },
+  {
+   "slug": "notification-matrix",
+   "name": "devl-notification-matrix",
+   "title": "Matrice des notifications",
+   "description": "Les événements en lignes, e-mail, push et application en colonnes : cases de groupe partielles, lignes verrouillées et barre d'enregistrement.",
+   "category": "blocs-app",
+   "file": "notification-matrix/notification-matrix.tsx",
+   "files": [
+    "notification-matrix/notification-matrix.tsx",
+    "notification-matrix/demo.tsx",
+    "ui/button.tsx",
+    "ui/checkbox.tsx",
+    "ui/spinner.tsx",
+    "ui/switch.tsx",
+    "ui/tooltip.tsx"
+   ],
+   "exportName": "NotificationMatrix",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "r-notifications"
+  },
+  {
+   "slug": "notification-settings",
+   "name": "devl-notification-settings",
+   "title": "Réglages des notifications",
+   "description": "Canaux à régler, choix par événement, heures calmes sur une petite piste de 24 h.",
+   "category": "ecrans-reglages",
+   "file": "notification-settings/notification-settings.tsx",
+   "files": [
+    "notification-settings/notification-settings.tsx",
+    "notification-settings/demo.tsx",
+    "ui/_popup.ts",
+    "ui/segmented-control.tsx",
+    "ui/select.tsx",
+    "ui/switch.tsx",
+    "ui/toggle-group.tsx",
+    "ui/toggle.tsx"
+   ],
+   "exportName": "NotificationSettings",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-reglages"
+  },
+  {
+   "slug": "nudge",
+   "name": "devl-nudge",
+   "title": "Suggestion avec niveau de confiance",
+   "description": "Une proposition claire, sa fiabilité, deux alternatives et un court délai pour annuler.",
+   "category": "ecriture",
+   "file": "nudge/nudge.tsx",
+   "files": [
+    "nudge/nudge.tsx",
+    "nudge/demo.tsx",
+    "ui/button.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "Nudge",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-saisie"
+  },
+  {
+   "slug": "order-tracker",
+   "name": "devl-order-tracker",
+   "title": "Suivi de commande",
+   "description": "Arrivée estimée, étapes dont l'actuelle pulse, scans du transporteur qui arrivent et un peu de confettis à la livraison.",
+   "category": "commerce",
+   "file": "order-tracker/order-tracker.tsx",
+   "files": [
+    "order-tracker/order-tracker.tsx",
+    "order-tracker/demo.tsx"
+   ],
+   "exportName": "OrderTracker",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "co-produits"
+  },
+  {
+   "slug": "password-strength",
+   "name": "devl-password-strength",
+   "title": "Robustesse du mot de passe",
+   "description": "Il repère mots courants, années et suites du clavier, estime le temps de cassage et dit ce qu'il reste à faire.",
+   "category": "formulaires",
+   "file": "password-strength/password-strength.tsx",
+   "files": [
+    "password-strength/password-strength.tsx",
+    "password-strength/demo.tsx",
+    "ui/button.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "PasswordStrength",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-code"
+  },
+  {
+   "slug": "payment-failed",
+   "name": "devl-payment-failed",
+   "title": "Paiement refusé",
+   "description": "La carte et la raison, le délai de grâce qui décompte, et les solutions : réessayer, changer de carte ou en ajouter une.",
+   "category": "etats",
+   "file": "payment-failed/payment-failed.tsx",
+   "files": [
+    "payment-failed/payment-failed.tsx",
+    "payment-failed/demo.tsx",
+    "ui/badge.tsx",
+    "ui/button.tsx",
+    "ui/collapsible.tsx",
+    "ui/input.tsx",
+    "ui/radio-group.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "PaymentFailed",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "co-paiement"
+  },
+  {
+   "slug": "phone-field",
+   "name": "devl-phone-field",
+   "title": "Champ de numéro de téléphone",
+   "description": "Choix du pays avec recherche, format local en tapant, zéro initial retiré et pays reconnu au collage.",
+   "category": "formulaires",
+   "file": "phone-field/phone-field.tsx",
+   "files": [
+    "phone-field/phone-field.tsx",
+    "phone-field/demo.tsx",
+    "ui/button.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "PhoneField",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-champs"
+  },
+  {
+   "slug": "plan-review",
+   "name": "devl-plan-review",
+   "title": "Relecture du plan d'un agent",
+   "description": "Renommer, réordonner ou retirer des étapes avant le départ, puis suivre chacune et reprendre à celle qui a échoué.",
+   "category": "confiance",
+   "file": "plan-review/plan-review.tsx",
+   "files": [
+    "plan-review/plan-review.tsx",
+    "plan-review/demo.tsx",
+    "ui/button.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "PlanReview",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-validation"
+  },
+  {
+   "slug": "plant-progress",
+   "name": "devl-plant-progress",
+   "title": "Plante qui pousse avec la progression",
+   "description": "La tige monte, une feuille s'ouvre à chaque étape et la plante fleurit à 100 %.",
+   "category": "illus-fete",
+   "file": "plant-progress/plant-progress.tsx",
+   "files": [
+    "plant-progress/plant-progress.tsx",
+    "plant-progress/demo.tsx",
+    "ui/slider.tsx"
+   ],
+   "exportName": "PlantProgress",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "il-interface"
+  },
+  {
+   "slug": "pour-hero",
+   "name": "devl-pour-hero",
+   "title": "Héros au titre liquide",
+   "description": "Un titre qui coule goutte à goutte, éclabousse en tombant et se fige en vrai texte sélectionnable, avec un bouton goutte.",
+   "category": "blocs-marketing",
+   "file": "pour-hero/pour-hero.tsx",
+   "files": [
+    "pour-hero/pour-hero.tsx",
+    "pour-hero/demo.tsx"
+   ],
+   "exportName": "PourHero",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-heros"
+  },
+  {
+   "slug": "pour-progress",
+   "name": "devl-pour-progress",
+   "title": "Progression qui se verse",
+   "description": "Un filet coule d'en haut, la surface clapote puis se pose sur la valeur ; à 100 %, une onde part.",
+   "category": "motion-liquide",
+   "file": "pour-progress/pour-progress.tsx",
+   "files": [
+    "pour-progress/pour-progress.tsx",
+    "pour-progress/demo.tsx",
+    "ui/button.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "PourProgress",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-effets"
+  },
+  {
+   "slug": "press-ripple",
+   "name": "devl-press-ripple",
+   "title": "Onde au toucher",
+   "description": "Une onde calme part du point pressé, épouse les coins et va au bout même sur un appui bref.",
+   "category": "motion-surfaces",
+   "file": "press-ripple/press-ripple.tsx",
+   "files": [
+    "press-ripple/press-ripple.tsx",
+    "press-ripple/demo.tsx",
+    "ui/button.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "Ripple",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-effets"
+  },
+  {
+   "slug": "pricing-table",
+   "name": "devl-pricing-table",
+   "title": "Grille de tarifs à trois formules",
+   "description": "Trois formules côte à côte, bascule mensuel / annuel qui fait rouler les prix, et tableau complet des fonctions à déplier.",
+   "category": "blocs-marketing",
+   "file": "pricing-table/pricing-table.tsx",
+   "files": [
+    "pricing-table/pricing-table.tsx",
+    "pricing-table/demo.tsx",
+    "ui/button.tsx",
+    "ui/collapsible.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "PricingTable",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-tarifs"
+  },
+  {
+   "slug": "profile-settings",
+   "name": "devl-profile-settings",
+   "title": "Réglages du profil",
+   "description": "Recadrer la photo, réserver un nom d'utilisateur avec vérification en direct et voir son heure locale.",
+   "category": "ecrans-reglages",
+   "file": "profile-settings/profile-settings.tsx",
+   "files": [
+    "profile-settings/profile-settings.tsx",
+    "profile-settings/demo.tsx",
+    "ui/_dialog.tsx",
+    "ui/_popup.ts",
+    "ui/badge.tsx",
+    "ui/button.tsx",
+    "ui/dialog.tsx",
+    "ui/input-group.tsx",
+    "ui/input.tsx",
+    "ui/select.tsx",
+    "ui/slider.tsx",
+    "ui/spinner.tsx",
+    "ui/textarea.tsx"
+   ],
+   "exportName": "ProfileSettings",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-reglages"
+  },
+  {
+   "slug": "profile",
+   "name": "devl-profile",
+   "title": "Profil social",
+   "description": "Couverture peinte, bouton Suivre, abonnés qui roulent, publications, réponses et médias.",
+   "category": "ecrans-app",
+   "file": "profile/profile.tsx",
+   "files": [
+    "profile/profile.tsx",
+    "profile/demo.tsx",
+    "ui/_popup.ts",
+    "ui/avatar.tsx",
+    "ui/button.tsx",
+    "ui/menu.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "Profile",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-reglages"
+  },
+  {
+   "slug": "project-pulse",
+   "name": "devl-project-pulse",
+   "title": "Pouls d'un projet",
+   "description": "Un projet en deux lignes qui s'ouvre sur ses tâches ; l'anneau donne un arc à chaque tâche, à la couleur de son responsable.",
+   "category": "collaboration",
+   "file": "project-pulse/project-pulse.tsx",
+   "files": [
+    "project-pulse/project-pulse.tsx",
+    "project-pulse/demo.tsx",
+    "ui/_popup.ts",
+    "ui/avatar.tsx",
+    "ui/menu.tsx"
+   ],
+   "exportName": "ProjectPulse",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "col-projets"
+  },
+  {
+   "slug": "prompt-test-bench",
+   "name": "devl-prompt-test-bench",
+   "title": "Banc d'essai de prompts",
+   "description": "Taux de réussite par version face au seuil, diff des changements et cas de test à relancer.",
+   "category": "ecrans-app",
+   "file": "prompt-test-bench/prompt-test-bench.tsx",
+   "files": [
+    "prompt-test-bench/prompt-test-bench.tsx",
+    "prompt-test-bench/demo.tsx",
+    "ui/_popup.ts",
+    "ui/avatar.tsx",
+    "ui/badge.tsx",
+    "ui/button.tsx",
+    "ui/select.tsx",
+    "ui/spinner.tsx",
+    "ui/tabs.tsx",
+    "ui/tooltip.tsx"
+   ],
+   "exportName": "PromptTestBench",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-pages"
+  },
+  {
+   "slug": "quota-ring",
+   "name": "devl-quota-ring",
+   "title": "Anneaux de quota",
+   "description": "Des anneaux d'usage qui changent de teinte aux seuils, avec le détail et la remise à zéro en info-bulle.",
+   "category": "statuts",
+   "file": "quota-ring/quota-ring.tsx",
+   "files": [
+    "quota-ring/quota-ring.tsx",
+    "quota-ring/demo.tsx",
+    "ui/button.tsx",
+    "ui/spinner.tsx",
+    "ui/tooltip.tsx"
+   ],
+   "exportName": "QuotaRing",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "r-progression"
+  },
+  {
+   "slug": "quote-reply",
+   "name": "devl-quote-reply",
+   "title": "Répondre en citant",
+   "description": "Sélectionner un passage donne une action Citer ; l'extrait suit dans la zone de saisie jusqu'à l'envoi.",
+   "category": "collaboration",
+   "file": "quote-reply/quote-reply.tsx",
+   "files": [
+    "quote-reply/quote-reply.tsx",
+    "quote-reply/demo.tsx"
+   ],
+   "exportName": "QuoteReply",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "col-commentaires"
+  },
+  {
+   "slug": "quote-wall",
+   "name": "devl-quote-wall",
+   "title": "Mur de témoignages défilant",
+   "description": "Des citations clients en colonnes qui défilent en sens contraires et s'arrêtent dès qu'on en lit une.",
+   "category": "blocs-marketing",
+   "file": "quote-wall/quote-wall.tsx",
+   "files": [
+    "quote-wall/quote-wall.tsx",
+    "quote-wall/demo.tsx"
+   ],
+   "exportName": "QuoteWall",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-temoignages"
+  },
+  {
+   "slug": "reaction-picker",
+   "name": "devl-reaction-picker",
+   "title": "Choix de réaction",
+   "description": "Le smiley déverse un plateau d'emojis ; on glisse jusqu'à l'un d'eux et il se pose en puce comptée.",
+   "category": "collaboration",
+   "file": "reaction-picker/reaction-picker.tsx",
+   "files": [
+    "reaction-picker/reaction-picker.tsx",
+    "reaction-picker/demo.tsx"
+   ],
+   "exportName": "ReactionPicker",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "col-commentaires"
+  },
+  {
+   "slug": "read-receipts",
+   "name": "devl-read-receipts",
+   "title": "Accusés de lecture",
+   "description": "De petits visages descendent la conversation au fil de la lecture et se regroupent en +N.",
+   "category": "collaboration",
+   "file": "read-receipts/read-receipts.tsx",
+   "files": [
+    "read-receipts/read-receipts.tsx",
+    "read-receipts/demo.tsx",
+    "ui/tooltip.tsx"
+   ],
+   "exportName": "ReadReceipts",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "col-commentaires"
+  },
+  {
+   "slug": "recall",
+   "name": "devl-recall",
+   "title": "Mémoire de l'assistant",
+   "description": "Tout ce qu'il retient, par groupes filtrables, chaque souvenir modifiable, en pause ou oublié, avec annulation.",
+   "category": "confiance",
+   "file": "recall/recall.tsx",
+   "files": [
+    "recall/recall.tsx",
+    "recall/demo.tsx",
+    "ui/switch.tsx"
+   ],
+   "exportName": "Recall",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-agents"
+  },
+  {
+   "slug": "redline",
+   "name": "devl-redline",
+   "title": "Corrections suggérées dans le texte",
+   "description": "Les modifications marquées dans la phrase, à garder ou rejeter au clic ou au clavier, avec annulation.",
+   "category": "ecriture",
+   "file": "redline/redline.tsx",
+   "files": [
+    "redline/redline.tsx",
+    "redline/demo.tsx",
+    "ui/button.tsx",
+    "ui/kbd.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "Redline",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-artefacts"
+  },
+  {
+   "slug": "reply-toolbar",
+   "name": "devl-reply-toolbar",
+   "title": "Barre d'actions sous une réponse d'IA",
+   "description": "Copier, régénérer avec choix de version, avis et lecture à voix haute, chaque action répond.",
+   "category": "conversation",
+   "file": "reply-toolbar/reply-toolbar.tsx",
+   "files": [
+    "reply-toolbar/reply-toolbar.tsx",
+    "reply-toolbar/demo.tsx",
+    "ui/tooltip.tsx"
+   ],
+   "exportName": "ReplyToolbar",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-docks"
+  },
+  {
+   "slug": "request-access",
+   "name": "devl-request-access",
+   "title": "Demande d'accès à un document",
+   "description": "La page d'un document privé : compte connecté, changement de compte, note facultative et suivi de la demande envoyée.",
+   "category": "blocs-etats",
+   "file": "request-access/request-access.tsx",
+   "files": [
+    "request-access/request-access.tsx",
+    "request-access/demo.tsx",
+    "ui/_popup.ts",
+    "ui/button.tsx",
+    "ui/input.tsx",
+    "ui/label.tsx",
+    "ui/menu.tsx",
+    "ui/spinner.tsx",
+    "ui/textarea.tsx"
+   ],
+   "exportName": "RequestAccess",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "r-vides"
+  },
+  {
+   "slug": "request-builder",
+   "name": "devl-request-builder",
+   "title": "Constructeur de requêtes API",
+   "description": "Méthode, URL dont les paramètres deviennent des champs, en-têtes, corps JSON vérifié et réponse avec statut.",
+   "category": "outils-dev",
+   "file": "request-builder/request-builder.tsx",
+   "files": [
+    "request-builder/request-builder.tsx",
+    "request-builder/demo.tsx",
+    "ui/_popup.ts",
+    "ui/button.tsx",
+    "ui/checkbox.tsx",
+    "ui/kbd.tsx",
+    "ui/select.tsx",
+    "ui/spinner.tsx",
+    "ui/tabs.tsx"
+   ],
+   "exportName": "RequestBuilder",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-dev"
+  },
+  {
+   "slug": "revenue-overview",
+   "name": "devl-revenue-overview",
+   "title": "Récit du chiffre d'affaires",
+   "description": "Une grande courbe annotée à parcourir face à la période précédente et un résumé en phrase dont les chiffres roulent.",
+   "category": "ecrans-app",
+   "file": "revenue-overview/revenue-overview.tsx",
+   "files": [
+    "revenue-overview/revenue-overview.tsx",
+    "revenue-overview/demo.tsx",
+    "ui/_popup.ts",
+    "ui/avatar.tsx",
+    "ui/button.tsx",
+    "ui/empty.tsx",
+    "ui/menu.tsx",
+    "ui/segmented-control.tsx",
+    "ui/spinner.tsx",
+    "ui/tooltip.tsx"
+   ],
+   "exportName": "RevenueStory",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-tableaux-de-bord"
+  },
+  {
+   "slug": "review-feed",
+   "name": "devl-review-feed",
+   "title": "Fil des commentaires",
+   "description": "Tous les commentaires d'une page : ouverts ou résolus, à cocher, ou / pour les résumer ou en faire des tâches.",
+   "category": "collaboration",
+   "file": "review-feed/review-feed.tsx",
+   "files": [
+    "review-feed/review-feed.tsx",
+    "review-feed/demo.tsx",
+    "ui/tabs.tsx"
+   ],
+   "exportName": "ReviewFeed",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "col-commentaires"
+  },
+  {
+   "slug": "rewind",
+   "name": "devl-rewind",
+   "title": "Remonter le temps d'un agent",
+   "description": "Parcourir les changements d'un agent sur une frise ; ceux qu'on ne peut pas défaire bloquent la tête de lecture.",
+   "category": "confiance",
+   "file": "rewind/rewind.tsx",
+   "files": [
+    "rewind/rewind.tsx",
+    "rewind/demo.tsx",
+    "ui/button.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "Rewind",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "col-historique"
+  },
+  {
+   "slug": "routing-rules",
+   "name": "devl-routing-rules",
+   "title": "Règles de routage d'un formulaire",
+   "description": "Si la taille et la région correspondent, envoyer à la bonne équipe ; routes à réordonner et part du mois dernier.",
+   "category": "filtres",
+   "file": "routing-rules/routing-rules.tsx",
+   "files": [
+    "routing-rules/routing-rules.tsx",
+    "routing-rules/demo.tsx",
+    "ui/_popup.ts",
+    "ui/button.tsx",
+    "ui/input.tsx",
+    "ui/menu.tsx",
+    "ui/select.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "RoutingRules",
+   "dependencies": [
+    "@base-ui/react",
+    "@qnot/core",
+    "@qnot/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-filtres"
+  },
+  {
+   "slug": "rule-builder",
+   "name": "devl-rule-builder",
+   "title": "Constructeur de requêtes imbriquées",
+   "description": "Où, et, ou, groupes dans des groupes, et la requête SQL, JSON et en clair qui se met à jour.",
+   "category": "filtres",
+   "file": "rule-builder/rule-builder.tsx",
+   "files": [
+    "rule-builder/rule-builder.tsx",
+    "rule-builder/demo.tsx",
+    "ui/_popup.ts",
+    "ui/button.tsx",
+    "ui/input.tsx",
+    "ui/menu.tsx",
+    "ui/select.tsx",
+    "ui/spinner.tsx",
+    "ui/tabs.tsx",
+    "ui/tooltip.tsx"
+   ],
+   "exportName": "RuleBuilder",
+   "dependencies": [
+    "@base-ui/react",
+    "@qnot/core",
+    "@qnot/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-filtres"
+  },
+  {
+   "slug": "run-list",
+   "name": "devl-run-list",
+   "title": "Liste des agents en arrière-plan",
+   "description": "Chronos en direct, comptes par statut et un clic pour voir les dernières étapes ou valider.",
+   "category": "agents",
+   "file": "run-list/run-list.tsx",
+   "files": [
+    "run-list/run-list.tsx",
+    "run-list/demo.tsx",
+    "ui/badge.tsx",
+    "ui/button.tsx",
+    "ui/spinner.tsx",
+    "ui/tabs.tsx"
+   ],
+   "exportName": "RunList",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-raisonnement"
+  },
+  {
+   "slug": "run-replay",
+   "name": "devl-run-replay",
+   "title": "Rejouer l'exécution d'un agent",
+   "description": "Étapes du plan cochées, appels d'outils dans un journal, pause avant envoi et brouillon qui se remplit.",
+   "category": "ecrans-app",
+   "file": "run-replay/run-replay.tsx",
+   "files": [
+    "run-replay/run-replay.tsx",
+    "run-replay/demo.tsx",
+    "ui/_popup.ts",
+    "ui/badge.tsx",
+    "ui/button.tsx",
+    "ui/checkbox.tsx",
+    "ui/menu.tsx",
+    "ui/skeleton.tsx",
+    "ui/spinner.tsx",
+    "ui/tabs.tsx"
+   ],
+   "exportName": "RunReplay",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-agents"
+  },
+  {
+   "slug": "sales-overview",
+   "name": "devl-sales-overview",
+   "title": "Vue des ventes sur un an",
+   "description": "Choisissez un indicateur : la courbe mensuelle, les meilleures ventes et la répartition par canal le suivent, en ligne ou en barres.",
+   "category": "blocs-app",
+   "file": "sales-overview/sales-overview.tsx",
+   "files": [
+    "sales-overview/sales-overview.tsx",
+    "sales-overview/demo.tsx"
+   ],
+   "exportName": "SalesOverview",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-tableaux-de-bord"
+  },
+  {
+   "slug": "saved-views",
+   "name": "devl-saved-views",
+   "title": "Vues enregistrées",
+   "description": "Des filtres gardés en onglets nommés : point de modification, enregistrer, abandonner ou dupliquer, lien partageable.",
+   "category": "filtres",
+   "file": "saved-views/saved-views.tsx",
+   "files": [
+    "saved-views/saved-views.tsx",
+    "saved-views/demo.tsx",
+    "ui/_popup.ts",
+    "ui/button.tsx",
+    "ui/input.tsx",
+    "ui/menu.tsx",
+    "ui/popover.tsx",
+    "ui/spinner.tsx",
+    "ui/tabs.tsx"
+   ],
+   "exportName": "SavedViews",
+   "dependencies": [
+    "@base-ui/react",
+    "@qnot/core",
+    "@qnot/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "d-filtres"
+  },
+  {
+   "slug": "search-scan",
+   "name": "devl-search-scan",
+   "title": "Loupe qui parcourt une page",
+   "description": "Illustration de recherche : une loupe lit la page en grossissant les lignes jusqu'au mot cherché.",
+   "category": "illus-etats",
+   "file": "search-scan/search-scan.tsx",
+   "files": [
+    "search-scan/search-scan.tsx",
+    "search-scan/demo.tsx"
+   ],
+   "exportName": "SearchScan",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "il-interface"
+  },
+  {
+   "slug": "security-settings",
+   "name": "devl-security-settings",
+   "title": "Réglages de sécurité",
+   "description": "Mot de passe, double authentification, passkeys et sessions, avec un anneau des étapes recommandées.",
+   "category": "ecrans-reglages",
+   "file": "security-settings/security-settings.tsx",
+   "files": [
+    "security-settings/security-settings.tsx",
+    "security-settings/demo.tsx",
+    "ui/_popup.ts",
+    "ui/badge.tsx",
+    "ui/button.tsx",
+    "ui/input.tsx",
+    "ui/label.tsx",
+    "ui/menu.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "SecuritySettings",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-reglages"
+  },
+  {
+   "slug": "segment-builder",
+   "name": "devl-segment-builder",
+   "title": "Constructeur de segment",
+   "description": "Quelques règles et l'audience se forme : effectif qui roule, barre de taille et personnes qui entrent et sortent.",
+   "category": "filtres",
+   "file": "segment-builder/segment-builder.tsx",
+   "files": [
+    "segment-builder/segment-builder.tsx",
+    "segment-builder/demo.tsx",
+    "ui/_popup.ts",
+    "ui/button.tsx",
+    "ui/input.tsx",
+    "ui/select.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "SegmentBuilder",
+   "dependencies": [
+    "@base-ui/react",
+    "@qnot/core",
+    "@qnot/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-filtres"
+  },
+  {
+   "slug": "server-rack",
+   "name": "devl-server-rack",
+   "title": "Baie de serveurs",
+   "description": "Des unités qui ronronnent et clignotent ; au survol, l'une avance et montre ses disques.",
+   "category": "illus-objets",
+   "file": "server-rack/server-rack.tsx",
+   "files": [
+    "server-rack/server-rack.tsx",
+    "server-rack/demo.tsx"
+   ],
+   "exportName": "ServerRack",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "il-interface"
+  },
+  {
+   "slug": "settings-and-plans",
+   "name": "devl-settings-and-plans",
+   "title": "Réglages de l'espace et formules",
+   "description": "Espace, membres, clés API et facturation dans un seul écran, avec barre des modifications non enregistrées.",
+   "category": "ecrans-app",
+   "file": "settings-and-plans/settings-and-plans.tsx",
+   "files": [
+    "settings-and-plans/settings-and-plans.tsx",
+    "settings-and-plans/demo.tsx",
+    "ui/_dialog.tsx",
+    "ui/_popup.ts",
+    "ui/alert-dialog.tsx",
+    "ui/alert.tsx",
+    "ui/avatar.tsx",
+    "ui/badge.tsx",
+    "ui/button.tsx",
+    "ui/input-group.tsx",
+    "ui/input.tsx",
+    "ui/label.tsx",
+    "ui/menu.tsx",
+    "ui/select.tsx",
+    "ui/spinner.tsx",
+    "ui/switch.tsx",
+    "ui/textarea.tsx"
+   ],
+   "exportName": "SettingsAndPlans",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-reglages"
+  },
+  {
+   "slug": "shield-lock",
+   "name": "devl-shield-lock",
+   "title": "Bouclier et cadenas",
+   "description": "Un bouclier qui se remplit pendant la vérification d'une passkey ; le cadenas se referme quand le niveau le dépasse.",
+   "category": "illus-objets",
+   "file": "shield-lock/shield-lock.tsx",
+   "files": [
+    "shield-lock/shield-lock.tsx",
+    "shield-lock/demo.tsx"
+   ],
+   "exportName": "ShieldLock",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "il-interface"
+  },
+  {
+   "slug": "sign-in-card",
+   "name": "devl-sign-in-card",
+   "title": "Carte de connexion",
+   "description": "E-mail et mot de passe, bascule vers le lien magique, passkey et SSO, secousse en cas d'erreur et écran « vérifiez votre boîte ».",
+   "category": "blocs-auth",
+   "file": "sign-in-card/sign-in-card.tsx",
+   "files": [
+    "sign-in-card/sign-in-card.tsx",
+    "sign-in-card/demo.tsx",
+    "ui/button.tsx",
+    "ui/input-group.tsx",
+    "ui/input.tsx",
+    "ui/spinner.tsx",
+    "ui/textarea.tsx"
+   ],
+   "exportName": "SignInCard",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-connexion"
+  },
+  {
+   "slug": "sign-up",
+   "name": "devl-sign-up",
+   "title": "Inscription centrée",
+   "description": "Nom, e-mail professionnel et mot de passe dont la consigne se valide en tapant, erreurs en ligne.",
+   "category": "ecrans-auth",
+   "file": "sign-up/sign-up.tsx",
+   "files": [
+    "sign-up/sign-up.tsx",
+    "sign-up/demo.tsx",
+    "ui/button.tsx",
+    "ui/input-group.tsx",
+    "ui/input.tsx",
+    "ui/label.tsx",
+    "ui/spinner.tsx",
+    "ui/textarea.tsx"
+   ],
+   "exportName": "SignUp",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-connexion"
+  },
+  {
+   "slug": "since-you-left",
+   "name": "devl-since-you-left",
+   "title": "Depuis votre dernière visite",
+   "description": "Un indicateur par ligne : petite courbe, valeur actuelle et variation qui sait quand la baisse est une bonne nouvelle.",
+   "category": "chiffres",
+   "file": "since-you-left/since-you-left.tsx",
+   "files": [
+    "since-you-left/since-you-left.tsx",
+    "since-you-left/demo.tsx",
+    "ui/tabs.tsx"
+   ],
+   "exportName": "SinceYouLeft",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-etapes"
+  },
+  {
+   "slug": "slash-menu",
+   "name": "devl-slash-menu",
+   "title": "Menu de commandes « / »",
+   "description": "Taper / ouvre un menu au curseur qui insère un titre, une tâche, un encadré, du code.",
+   "category": "conversation",
+   "file": "slash-menu/slash-menu.tsx",
+   "files": [
+    "slash-menu/slash-menu.tsx",
+    "slash-menu/demo.tsx"
+   ],
+   "exportName": "SlashMenu",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "co-produits"
+  },
+  {
+   "slug": "smart-search",
+   "name": "devl-smart-search",
+   "title": "Recherche à filtres tapés",
+   "description": "status:open owner:me priority>2 devient des puces et un tableau filtré, avec complétion par Tab.",
+   "category": "filtres",
+   "file": "smart-search/smart-search.tsx",
+   "files": [
+    "smart-search/smart-search.tsx",
+    "smart-search/demo.tsx",
+    "ui/kbd.tsx"
+   ],
+   "exportName": "SmartSearch",
+   "dependencies": [
+    "@base-ui/react",
+    "@qnot/core",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-filtres"
+  },
+  {
+   "slug": "something-went-wrong",
+   "name": "devl-something-went-wrong",
+   "title": "Page d'erreur d'application",
+   "description": "Un petit glyphe tramé, un Réessayer qui échoue puis réussit, un détail d'erreur à copier et un lien pour signaler.",
+   "category": "blocs-etats",
+   "file": "something-went-wrong/something-went-wrong.tsx",
+   "files": [
+    "something-went-wrong/something-went-wrong.tsx",
+    "something-went-wrong/demo.tsx",
+    "ui/button.tsx",
+    "ui/collapsible.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "SomethingWentWrong",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "r-vides"
+  },
+  {
+   "slug": "sparkline-table",
+   "name": "devl-sparkline-table",
+   "title": "Tableau à mini-courbes",
+   "description": "Chaque ligne avec sa courbe sur 24 h, une variation qui sait quand plus bas est mieux, et un tri animé.",
+   "category": "chiffres",
+   "file": "sparkline-table/sparkline-table.tsx",
+   "files": [
+    "sparkline-table/sparkline-table.tsx",
+    "sparkline-table/demo.tsx"
+   ],
+   "exportName": "SparklineTable",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "d-tableaux"
+  },
+  {
+   "slug": "spawn-tree",
+   "name": "devl-spawn-tree",
+   "title": "Arbre des sous-agents",
+   "description": "Quel agent a lancé lequel, avec le temps et le coût de chacun, et le total de chaque branche.",
+   "category": "agents",
+   "file": "spawn-tree/spawn-tree.tsx",
+   "files": [
+    "spawn-tree/spawn-tree.tsx",
+    "spawn-tree/demo.tsx",
+    "ui/button.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "SpawnTree",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-arbres"
+  },
+  {
+   "slug": "split-card",
+   "name": "devl-split-card",
+   "title": "Total et sa répartition",
+   "description": "Changer de période fait rouler les chiffres, réajuste la barre et réordonne les lignes.",
+   "category": "chiffres",
+   "file": "split-card/split-card.tsx",
+   "files": [
+    "split-card/split-card.tsx",
+    "split-card/demo.tsx",
+    "ui/tabs.tsx"
+   ],
+   "exportName": "SplitCard",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-indicateurs"
+  },
+  {
+   "slug": "split-shell",
+   "name": "devl-split-shell",
+   "title": "Cadre de travail avec un agent",
+   "description": "Tâches à gauche, fil au centre et panneau de travail redimensionnable pour suivre ses appels d'outils.",
+   "category": "ecrans-app",
+   "file": "split-shell/split-shell.tsx",
+   "files": [
+    "split-shell/split-shell.tsx",
+    "split-shell/demo.tsx",
+    "ui/avatar.tsx",
+    "ui/badge.tsx",
+    "ui/button.tsx",
+    "ui/checkbox.tsx",
+    "ui/kbd.tsx",
+    "ui/spinner.tsx",
+    "ui/tabs.tsx",
+    "ui/tooltip.tsx"
+   ],
+   "exportName": "SplitShell",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-coques"
+  },
+  {
+   "slug": "split-sign-up",
+   "name": "devl-split-sign-up",
+   "title": "Inscription en deux panneaux",
+   "description": "Un formulaire qui valide en direct à côté d'un aperçu du produit et de témoignages qui tournent.",
+   "category": "blocs-auth",
+   "file": "split-sign-up/split-sign-up.tsx",
+   "files": [
+    "split-sign-up/split-sign-up.tsx",
+    "split-sign-up/demo.tsx",
+    "ui/button.tsx",
+    "ui/checkbox.tsx",
+    "ui/input-group.tsx",
+    "ui/input.tsx",
+    "ui/spinner.tsx",
+    "ui/textarea.tsx"
+   ],
+   "exportName": "SplitSignUp",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-connexion"
+  },
+  {
+   "slug": "star-and-emoji-rating",
+   "name": "devl-star-and-emoji-rating",
+   "title": "Note en étoiles et en visage",
+   "description": "Des étoiles à demi-pas et un visage qui passe de grognon à ravi en glissant.",
+   "category": "formulaires",
+   "file": "star-and-emoji-rating/star-and-emoji-rating.tsx",
+   "files": [
+    "star-and-emoji-rating/star-and-emoji-rating.tsx",
+    "star-and-emoji-rating/demo.tsx"
+   ],
+   "exportName": "StarRating",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-notation"
+  },
+  {
+   "slug": "status-console",
+   "name": "devl-status-console",
+   "title": "Console d'exploitation",
+   "description": "Services avec leurs courbes p95, incident qui passe d'enquête à résolu et correctif qui se déploie.",
+   "category": "ecrans-app",
+   "file": "status-console/status-console.tsx",
+   "files": [
+    "status-console/status-console.tsx",
+    "status-console/demo.tsx",
+    "ui/avatar.tsx",
+    "ui/button.tsx",
+    "ui/kbd.tsx",
+    "ui/spinner.tsx",
+    "ui/tooltip.tsx"
+   ],
+   "exportName": "StatusConsole",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-tableaux-de-bord"
+  },
+  {
+   "slug": "status-page",
+   "name": "devl-status-page",
+   "title": "Page de statut publique",
+   "description": "Un bandeau qui nomme l'incident, 90 jours de disponibilité à parcourir, la chronologie et un abonnement aux alertes.",
+   "category": "blocs-app",
+   "file": "status-page/status-page.tsx",
+   "files": [
+    "status-page/status-page.tsx",
+    "status-page/demo.tsx",
+    "ui/button.tsx",
+    "ui/input.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "StatusPage",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-tableaux-de-bord"
+  },
+  {
+   "slug": "step-flow",
+   "name": "devl-step-flow",
+   "title": "Inscription en trois étapes",
+   "description": "La barre se remplit à chaque étape, la carte s'ajuste à son contenu et chaque champ dit ce qui manque.",
+   "category": "formulaires",
+   "file": "step-flow/step-flow.tsx",
+   "files": [
+    "step-flow/step-flow.tsx",
+    "step-flow/demo.tsx",
+    "ui/button.tsx",
+    "ui/input.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "StepFlow",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-etapes"
+  },
+  {
+   "slug": "streamed-reply",
+   "name": "devl-streamed-reply",
+   "title": "Réponse sourcée en flux",
+   "description": "Elle lit ses sources puis s'écrit mot à mot, avec des pastilles numérotées pour voir chaque source.",
+   "category": "conversation",
+   "file": "streamed-reply/streamed-reply.tsx",
+   "files": [
+    "streamed-reply/streamed-reply.tsx",
+    "streamed-reply/demo.tsx",
+    "ui/_popup.ts",
+    "ui/preview-card.tsx"
+   ],
+   "exportName": "StreamedReply",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-raisonnement"
+  },
+  {
+   "slug": "swarm",
+   "name": "devl-swarm",
+   "title": "Essaim de tâches en alvéoles",
+   "description": "Un gros travail réparti en alvéoles qui se remplissent ; reprises et échecs visibles, coût et temps restant en haut.",
+   "category": "agents",
+   "file": "swarm/swarm.tsx",
+   "files": [
+    "swarm/swarm.tsx",
+    "swarm/demo.tsx",
+    "ui/badge.tsx",
+    "ui/button.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "Swarm",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-agents"
+  },
+  {
+   "slug": "swatch-card",
+   "name": "devl-swatch-card",
+   "title": "Fiche produit à coloris",
+   "description": "La gourde dessinée change de couleur avec les pastilles et de taille avec le format, et le prix roule.",
+   "category": "commerce",
+   "file": "swatch-card/swatch-card.tsx",
+   "files": [
+    "swatch-card/swatch-card.tsx",
+    "swatch-card/demo.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "SwatchCard",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "co-produits"
+  },
+  {
+   "slug": "sync-pair",
+   "name": "devl-sync-pair",
+   "title": "Synchronisation ordinateur et téléphone",
+   "description": "Un document fait l'aller-retour entre ordinateur et téléphone ; deux versions se rejoignent et fusionnent.",
+   "category": "illus-connexions",
+   "file": "sync-pair/sync-pair.tsx",
+   "files": [
+    "sync-pair/sync-pair.tsx",
+    "sync-pair/demo.tsx"
+   ],
+   "exportName": "SyncPair",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "il-interface"
+  },
+  {
+   "slug": "tally-hero",
+   "name": "devl-tally-hero",
+   "title": "Héros au grand total",
+   "description": "Un chiffre géant qui roule chiffre après chiffre pendant que le relevé détaillé s'imprime ligne par ligne.",
+   "category": "blocs-marketing",
+   "file": "tally-hero/tally-hero.tsx",
+   "files": [
+    "tally-hero/tally-hero.tsx",
+    "tally-hero/demo.tsx",
+    "ui/button.tsx",
+    "ui/segmented-control.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "TallyHero",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-heros"
+  },
+  {
+   "slug": "task-card",
+   "name": "devl-task-card",
+   "title": "Carte de tâche",
+   "description": "Avancement de la liste, responsables et échéance qui passe du gris à l'alerte quand elle glisse.",
+   "category": "espace",
+   "file": "task-card/task-card.tsx",
+   "files": [
+    "task-card/task-card.tsx",
+    "task-card/demo.tsx",
+    "ui/_popup.ts",
+    "ui/avatar.tsx",
+    "ui/button.tsx",
+    "ui/checkbox.tsx",
+    "ui/menu.tsx",
+    "ui/spinner.tsx",
+    "ui/tooltip.tsx"
+   ],
+   "exportName": "TaskCard",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "col-projets"
+  },
+  {
+   "slug": "team-chat",
+   "name": "devl-team-chat",
+   "title": "Messagerie d'équipe",
+   "description": "Canaux et messages directs, réactions qui comptent, fils dans un panneau et un collègue qui répond.",
+   "category": "ecrans-app",
+   "file": "team-chat/team-chat.tsx",
+   "files": [
+    "team-chat/team-chat.tsx",
+    "team-chat/demo.tsx",
+    "ui/_popup.ts",
+    "ui/avatar.tsx",
+    "ui/button.tsx",
+    "ui/kbd.tsx",
+    "ui/popover.tsx",
+    "ui/spinner.tsx",
+    "ui/tooltip.tsx"
+   ],
+   "exportName": "TeamChat",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "col-messagerie"
+  },
+  {
+   "slug": "team-grid",
+   "name": "devl-team-grid",
+   "title": "Grille de l'équipe",
+   "description": "Cartes à initiales teintées, rôles et heure locale qui tourne ; au survol, une courte bio glisse par-dessus.",
+   "category": "blocs-marketing",
+   "file": "team-grid/team-grid.tsx",
+   "files": [
+    "team-grid/team-grid.tsx",
+    "team-grid/demo.tsx"
+   ],
+   "exportName": "TeamGrid",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-equipe"
+  },
+  {
+   "slug": "team-roles",
+   "name": "devl-team-roles",
+   "title": "Membres et rôles",
+   "description": "Inviter, gérer membres et invitations, et régler une matrice rôles par permissions.",
+   "category": "ecrans-reglages",
+   "file": "team-roles/team-roles.tsx",
+   "files": [
+    "team-roles/team-roles.tsx",
+    "team-roles/demo.tsx",
+    "ui/_dialog.tsx",
+    "ui/_popup.ts",
+    "ui/alert-dialog.tsx",
+    "ui/avatar.tsx",
+    "ui/button.tsx",
+    "ui/input.tsx",
+    "ui/menu.tsx",
+    "ui/select.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "TeamRoles",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-reglages"
+  },
+  {
+   "slug": "terminal",
+   "name": "devl-terminal",
+   "title": "Terminal qui rejoue une session",
+   "description": "Commandes tapées, sortie en couleurs ANSI, indicateurs qui finissent en coche et barre d'état.",
+   "category": "outils-dev",
+   "file": "terminal/terminal.tsx",
+   "files": [
+    "terminal/terminal.tsx",
+    "terminal/demo.tsx",
+    "ui/button.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "Terminal",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-dev"
+  },
+  {
+   "slug": "theme-studio",
+   "name": "devl-theme-studio",
+   "title": "Atelier de thème",
+   "description": "Choisir la teinte d'accent, l'arrondi et la densité, voir une carte d'exemple changer, puis copier les variables CSS.",
+   "category": "espace",
+   "file": "theme-studio/theme-studio.tsx",
+   "files": [
+    "theme-studio/theme-studio.tsx",
+    "theme-studio/demo.tsx",
+    "ui/slider.tsx"
+   ],
+   "exportName": "ThemeStudio",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "out-motion"
+  },
+  {
+   "slug": "ticket-tear",
+   "name": "devl-ticket-tear",
+   "title": "Billet qui se déchire",
+   "description": "Une fois réservé, le billet se déchire le long des pointillés et le talon tombe en tournoyant.",
+   "category": "motion-fete",
+   "file": "ticket-tear/ticket-tear.tsx",
+   "files": [
+    "ticket-tear/ticket-tear.tsx",
+    "ticket-tear/demo.tsx",
+    "ui/button.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "TicketTear",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-celebrations"
+  },
+  {
+   "slug": "time-wheel",
+   "name": "devl-time-wheel",
+   "title": "Sélecteur d'heure à molette",
+   "description": "Heures et minutes sur un tambour qui tourne avec élan et se cale, au toucher, au pavé ou au clavier.",
+   "category": "formulaires",
+   "file": "time-wheel/time-wheel.tsx",
+   "files": [
+    "time-wheel/time-wheel.tsx",
+    "time-wheel/demo.tsx",
+    "ui/button.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "TimeWheel",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "c-selecteurs"
+  },
+  {
+   "slug": "token-budget",
+   "name": "devl-token-budget",
+   "title": "Budget de contexte en jetons",
+   "description": "Ce qui remplit le contexte du modèle, en cellules ou en treemap ; on retire un fichier inutile.",
+   "category": "agents",
+   "file": "token-budget/token-budget.tsx",
+   "files": [
+    "token-budget/token-budget.tsx",
+    "token-budget/demo.tsx",
+    "ui/button.tsx",
+    "ui/segmented-control.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "TokenBudget",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-raisonnement"
+  },
+  {
+   "slug": "tool-receipt",
+   "name": "devl-tool-receipt",
+   "title": "Reçus des appels d'outils",
+   "description": "Chaque appel s'imprime comme un ticket avec durée, jetons et coût ; un clic déroule arguments et résultat.",
+   "category": "agents",
+   "file": "tool-receipt/tool-receipt.tsx",
+   "files": [
+    "tool-receipt/tool-receipt.tsx",
+    "tool-receipt/demo.tsx",
+    "ui/button.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "ToolReceipt",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient",
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-raisonnement"
+  },
+  {
+   "slug": "triage-desk",
+   "name": "devl-triage-desk",
+   "title": "Bureau de tri des sorties d'agent",
+   "description": "Une carte à la fois, la plus risquée d'abord, passages douteux expliqués, une touche pour valider, modifier ou rejeter.",
+   "category": "confiance",
+   "file": "triage-desk/triage-desk.tsx",
+   "files": [
+    "triage-desk/triage-desk.tsx",
+    "triage-desk/demo.tsx",
+    "ui/button.tsx",
+    "ui/kbd.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "TriageDesk",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-validation"
+  },
+  {
+   "slug": "two-step-setup",
+   "name": "devl-two-step-setup",
+   "title": "Activation de la double authentification",
+   "description": "Trois étapes : scanner le QR ou copier la clé, saisir les six chiffres, puis garder les codes de secours.",
+   "category": "blocs-auth",
+   "file": "two-step-setup/two-step-setup.tsx",
+   "files": [
+    "two-step-setup/two-step-setup.tsx",
+    "two-step-setup/demo.tsx",
+    "ui/button.tsx",
+    "ui/checkbox.tsx",
+    "ui/otp-field.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "TwoStepSetup",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-connexion"
+  },
+  {
+   "slug": "typing-indicators",
+   "name": "devl-typing-indicators",
+   "title": "Indicateurs de saisie",
+   "description": "Quatre façons de dire qu'une réponse arrive : bulle, ligne nommée, pile de visages et assistant au travail.",
+   "category": "conversation",
+   "file": "typing-indicators/typing-indicators.tsx",
+   "files": [
+    "typing-indicators/typing-indicators.tsx",
+    "typing-indicators/demo.tsx"
+   ],
+   "exportName": "TypingDots",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-statuts"
+  },
+  {
+   "slug": "unplugged",
+   "name": "devl-unplugged",
+   "title": "Prise débranchée",
+   "description": "Illustration hors connexion : une prise se balance près de sa fiche jusqu'à ce que Reconnecter la branche.",
+   "category": "illus-etats",
+   "file": "unplugged/unplugged.tsx",
+   "files": [
+    "unplugged/unplugged.tsx",
+    "unplugged/demo.tsx",
+    "ui/button.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "Unplugged",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "il-interface"
+  },
+  {
+   "slug": "upload-cloud",
+   "name": "devl-upload-cloud",
+   "title": "Nuage d'envoi",
+   "description": "Un nuage souple descend chercher le fichier, remplit un anneau avec le pourcentage et finit sur une coche.",
+   "category": "illus-etats",
+   "file": "upload-cloud/upload-cloud.tsx",
+   "files": [
+    "upload-cloud/upload-cloud.tsx",
+    "upload-cloud/demo.tsx"
+   ],
+   "exportName": "UploadCloud",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "il-interface"
+  },
+  {
+   "slug": "upload-failed",
+   "name": "devl-upload-failed",
+   "title": "Envois de fichiers échoués",
+   "description": "Chaque fichier en échec dit pourquoi, à côté de la solution, et la reprise repart d'où l'envoi s'est arrêté.",
+   "category": "etats",
+   "file": "upload-failed/upload-failed.tsx",
+   "files": [
+    "upload-failed/upload-failed.tsx",
+    "upload-failed/demo.tsx",
+    "ui/button.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "UploadFailed",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-fichiers"
+  },
+  {
+   "slug": "upload-tray",
+   "name": "devl-upload-tray",
+   "title": "Plateau d'envoi de fichiers",
+   "description": "Chaque fichier déposé a sa carte, son type en couleur, sa progression et son temps restant.",
+   "category": "formulaires",
+   "file": "upload-tray/upload-tray.tsx",
+   "files": [
+    "upload-tray/upload-tray.tsx",
+    "upload-tray/demo.tsx"
+   ],
+   "exportName": "UploadTray",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-fichiers"
+  },
+  {
+   "slug": "verify-email",
+   "name": "devl-verify-email",
+   "title": "Vérification de l'e-mail",
+   "description": "Le code à six chiffres en 3 + 3, secousse si c'est faux, renvoi avec décompte et icône qui devient une coche.",
+   "category": "ecrans-auth",
+   "file": "verify-email/verify-email.tsx",
+   "files": [
+    "verify-email/verify-email.tsx",
+    "verify-email/demo.tsx",
+    "ui/button.tsx",
+    "ui/otp-field.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "VerifyEmail",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-connexion"
+  },
+  {
+   "slug": "versus-table",
+   "name": "devl-versus-table",
+   "title": "Tableau comparatif « nous contre l'ancien »",
+   "description": "Une colonne mise en avant, des coches qui apparaissent au défilement, un en-tête collant et une version mobile un rival à la fois.",
+   "category": "blocs-marketing",
+   "file": "versus-table/versus-table.tsx",
+   "files": [
+    "versus-table/versus-table.tsx",
+    "versus-table/demo.tsx",
+    "ui/button.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "VersusTable",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-tarifs"
+  },
+  {
+   "slug": "video-call",
+   "name": "devl-video-call",
+   "title": "Appel vidéo",
+   "description": "La grille se réorganise quand les gens arrivent ou partent, la personne qui parle est mise en avant, réactions et discussion.",
+   "category": "ecrans-app",
+   "file": "video-call/video-call.tsx",
+   "files": [
+    "video-call/video-call.tsx",
+    "video-call/demo.tsx",
+    "ui/_popup.ts",
+    "ui/avatar.tsx",
+    "ui/button.tsx",
+    "ui/input-group.tsx",
+    "ui/input.tsx",
+    "ui/kbd.tsx",
+    "ui/menu.tsx",
+    "ui/popover.tsx",
+    "ui/spinner.tsx",
+    "ui/textarea.tsx",
+    "ui/tooltip.tsx"
+   ],
+   "exportName": "VideoCall",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "m-lecteurs"
+  },
+  {
+   "slug": "waitlist",
+   "name": "devl-waitlist",
+   "title": "Carte de liste d'attente",
+   "description": "Votre rang qui descend chiffre par chiffre, un lien de parrainage et les amis inscrits qui vous font avancer.",
+   "category": "blocs-auth",
+   "file": "waitlist/waitlist.tsx",
+   "files": [
+    "waitlist/waitlist.tsx",
+    "waitlist/demo.tsx",
+    "ui/button.tsx",
+    "ui/input.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "Waitlist",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-connexion"
+  },
+  {
+   "slug": "webhook-inspector",
+   "name": "devl-webhook-inspector",
+   "title": "Inspecteur de webhooks",
+   "description": "Livraisons avec statut et latence, détail du contenu, des en-têtes et de la réponse, et relivraison.",
+   "category": "outils-dev",
+   "file": "webhook-inspector/webhook-inspector.tsx",
+   "files": [
+    "webhook-inspector/webhook-inspector.tsx",
+    "webhook-inspector/demo.tsx",
+    "ui/button.tsx",
+    "ui/spinner.tsx"
+   ],
+   "exportName": "WebhookInspector",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-dev"
+  },
+  {
+   "slug": "webhook-relay",
+   "name": "devl-webhook-relay",
+   "title": "Relais de webhooks",
+   "description": "Des événements partent d'un relais vers trois destinations ; l'un échoue, revient et réessaie avec un délai croissant.",
+   "category": "illus-connexions",
+   "file": "webhook-relay/webhook-relay.tsx",
+   "files": [
+    "webhook-relay/webhook-relay.tsx",
+    "webhook-relay/demo.tsx"
+   ],
+   "exportName": "WebhookRelay",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "il-interface"
+  },
+  {
+   "slug": "wordmark-ticker",
+   "name": "devl-wordmark-ticker",
+   "title": "Bandeau de logotypes clients",
+   "description": "Une bande de logotypes fictifs qui ralentit sous le curseur, se lance d'un geste et se met en pause d'un clic.",
+   "category": "blocs-marketing",
+   "file": "wordmark-ticker/wordmark-ticker.tsx",
+   "files": [
+    "wordmark-ticker/wordmark-ticker.tsx",
+    "wordmark-ticker/demo.tsx"
+   ],
+   "exportName": "WordmarkTicker",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-logos"
+  },
+  {
+   "slug": "working-out-loud",
+   "name": "devl-working-out-loud",
+   "title": "Agent qui réfléchit à voix haute",
+   "description": "Un chrono, des étapes qui se cochent sur un rail, des sources qui arrivent et un résumé final.",
+   "category": "conversation",
+   "file": "working-out-loud/working-out-loud.tsx",
+   "files": [
+    "working-out-loud/working-out-loud.tsx",
+    "working-out-loud/demo.tsx"
+   ],
+   "exportName": "WorkingOutLoud",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-raisonnement"
+  }
+ ]
+}

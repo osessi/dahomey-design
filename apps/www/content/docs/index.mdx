@@ -1,0 +1,29 @@
+---
+title: Introduction
+description: Des composants React aux couleurs du Dahomey, à installer avec la CLI shadcn.
+icon: home
+---
+
+Dahomey Design est un registre de composants compatible shadcn, publié sous le nom `@dahomey`.
+Chaque élément est un fichier source que tu copies dans ton projet : tu le lis, tu le modifies, il t'appartient.
+
+## Ce qui le distingue
+
+- **Le Fa comme signature.** Les signes du Fa, système de divination du Bénin (deux colonnes de quatre marques, simples ou doubles, 256 combinaisons), dessinent le chargement (`Fa Loader`), les avatars (`Avatar Dù`) et le repère de la page active dans cette documentation.
+- **Ifa, l'orbe.** Un orbe WebGL avec des yeux, qui exprime l'état d'un assistant IA : en veille, à l'écoute, en réflexion, en action, en train de parler. Sans WebGL ou avec les mouvements réduits, il affiche une version fixe.
+- **Dix thèmes.** Latérite, Kente, Ouidah, Encre et six autres, en clair comme en sombre. Tout suit la couleur primaire du thème, ce site compris.
+- **Sobre.** Pas de dégradé décoratif, pas de halo, pas d'ombre colorée. Un seul ornement : le liseré argenté, réservé aux éléments mis en avant.
+
+## Compatible shadcn
+
+Les éléments s'installent avec la CLI shadcn et lisent les mêmes variables (`--background`, `--primary`, `--border`…) : tes composants existants gardent leur thème, et la CLI n'ajoute à ton `globals.css` que les variables qui lui manquent.
+
+Les éléments s'installent dans leur propre dossier, `components/dahomey/`, et n'écrasent jamais tes composants shadcn. Les composants interactifs reposent sur Base UI, comme les styles `base-*` de shadcn : ils s'utilisent avec `render` plutôt qu'`asChild`. Tout est détaillé dans [Installation](/docs/installation#compatibilite).
+
+## Pile technique
+
+React 19, Tailwind CSS v4, TypeScript strict. Les composants interactifs reposent sur Base UI ; l'orbe utilise three.js.
+
+## Licence
+
+Code sous licence MIT. Créé par Sêssi Olivier KAKPO.

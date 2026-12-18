@@ -1,0 +1,3953 @@
+{
+ "id": "cojeev",
+ "name": "Cojeev UI",
+ "homepage": "https://cojeev.com/ui",
+ "licence": {
+  "spdx": "MIT",
+  "copyright": "Copyright (c) 2026 Sanjay Kumar",
+  "url": "https://github.com/luv-jeri/cojeev-ui"
+ },
+ "page": {
+  "route": "cojeev",
+  "title": "Cojeev",
+  "section": "composants",
+  "icon": "cojeev",
+  "lead": "Un système complet aux gestes vivants : formulaires, superpositions, graphiques, typographie animée, fonds et sculptures. Ses jetons pointent sur ceux de Dahomey : chaque composant suit ton thème, en clair comme en sombre."
+ },
+ "preview": {
+  "size": "md",
+  "interactive": true,
+  "width": 520
+ },
+ "count": 156,
+ "categories": [
+  {
+   "id": "actions",
+   "label": "Actions",
+   "count": 7
+  },
+  {
+   "id": "formulaires",
+   "label": "Formulaires",
+   "count": 20
+  },
+  {
+   "id": "mise-en-page",
+   "label": "Mise en page",
+   "count": 17
+  },
+  {
+   "id": "navigation",
+   "label": "Navigation",
+   "count": 9
+  },
+  {
+   "id": "affichage",
+   "label": "Affichage",
+   "count": 13
+  },
+  {
+   "id": "retours",
+   "label": "Retours",
+   "count": 7
+  },
+  {
+   "id": "conversation",
+   "label": "Conversation",
+   "count": 7
+  },
+  {
+   "id": "graphiques",
+   "label": "Graphiques",
+   "count": 8
+  },
+  {
+   "id": "typographie",
+   "label": "Typographie",
+   "count": 16
+  },
+  {
+   "id": "effets",
+   "label": "Effets",
+   "count": 19
+  },
+  {
+   "id": "fonds",
+   "label": "Fonds",
+   "count": 13
+  },
+  {
+   "id": "sculptures",
+   "label": "Sculptures 3D",
+   "count": 1
+  },
+  {
+   "id": "creatif",
+   "label": "Créatif",
+   "count": 4
+  },
+  {
+   "id": "compositions",
+   "label": "Compositions",
+   "count": 9
+  },
+  {
+   "id": "outils",
+   "label": "Outils",
+   "count": 5
+  },
+  {
+   "id": "fondations",
+   "label": "Fondations",
+   "count": 1
+  }
+ ],
+ "items": [
+  {
+   "slug": "core",
+   "name": "cojeev-core",
+   "title": "Cojeev core",
+   "description": "Cojeev tokens, fonts, reset, and Tailwind v4 theme bridge.",
+   "category": "fondations",
+   "file": "lib/utils.ts",
+   "files": [
+    "lib/utils.ts",
+    "lib/appearance-tokens.ts",
+    "lib/assembly-geometry.ts",
+    "lib/bento-layout.ts",
+    "lib/bloom-engine.ts",
+    "lib/chart-geometry.ts",
+    "lib/control-appearance.ts",
+    "lib/glyph-mesh.ts",
+    "lib/icon-data.ts",
+    "lib/living-shader.ts",
+    "lib/lucide-icon-data.ts",
+    "lib/lucide-icon-names.ts",
+    "lib/marquee-motion.ts",
+    "lib/number-motion.ts",
+    "lib/pointer-geometry.ts",
+    "lib/reference-additions-math.ts",
+    "lib/reference-additions-portal.ts",
+    "lib/reference-effect-geometry.ts",
+    "lib/reference-field-paint.ts",
+    "lib/reference-gallery-geometry.ts",
+    "lib/reference-gallery-motion.ts",
+    "lib/reference-layouts.ts",
+    "lib/reference-ref.ts",
+    "lib/reference-text-math.ts",
+    "lib/reference-text-motion.ts",
+    "lib/sculpture-flow.ts",
+    "lib/sculpture-geometry.ts",
+    "lib/sculpture-particles.ts",
+    "lib/sculpture-raster.ts",
+    "lib/sculpture-stage-geometry.ts",
+    "lib/shape-data.ts",
+    "lib/signature-shapes.ts",
+    "lib/stack-outline.ts",
+    "lib/subtle-backgrounds.ts",
+    "lib/text-lines.ts",
+    "lib/text-relay.ts",
+    "lib/text-ribbon-path.ts",
+    "lib/use-chart-motion.ts",
+    "motion/body.ts",
+    "motion/category.ts",
+    "motion/choreography.ts",
+    "motion/clock.ts",
+    "motion/flow-motion.ts",
+    "motion/flow-press.ts",
+    "motion/flow.ts",
+    "motion/geometry.ts",
+    "motion/morph-paint.ts",
+    "motion/progress-geometry.ts",
+    "motion/refs.ts",
+    "motion/scroll-thumb.ts",
+    "motion/settings.ts",
+    "motion/shapes.ts",
+    "motion/slider-geometry.ts",
+    "motion/theme-transition.ts",
+    "motion/use-depth.ts",
+    "motion/use-disclosure-height.ts",
+    "motion/use-flow.ts",
+    "motion/use-guidance-motion.ts",
+    "motion/use-morph.ts",
+    "motion/use-motion-visibility.ts",
+    "motion/use-organic-value.ts",
+    "motion/use-reduced-motion.ts",
+    "styles/tokens.css",
+    "styles/base.css",
+    "styles/morph.css",
+    "styles/flow-press.css",
+    "NOTICES.txt"
+   ],
+   "exportName": null,
+   "dependencies": [
+    "class-variance-authority",
+    "clsx",
+    "tailwind-merge",
+    "tw-animate-css",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": false,
+   "preview": false,
+   "usage": "out-motion"
+  },
+  {
+   "slug": "accordion",
+   "name": "cojeev-accordion",
+   "title": "Accordion",
+   "description": "Organizes related sections into expandable panels so readers can open the details they need.",
+   "category": "mise-en-page",
+   "file": "ui/accordion.tsx",
+   "files": [
+    "ui/accordion.tsx",
+    "styles/accordion.css"
+   ],
+   "exportName": "Accordion",
+   "dependencies": [
+    "class-variance-authority",
+    "@radix-ui/react-accordion"
+   ],
+   "needs": [
+    "core",
+    "icon"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-accordeons"
+  },
+  {
+   "slug": "accordion-gallery",
+   "name": "cojeev-accordion-gallery",
+   "title": "Accordion Gallery",
+   "description": "A selected image panel opens to reveal its label, story and action.",
+   "category": "creatif",
+   "file": "ui/accordion-gallery.tsx",
+   "files": [
+    "ui/accordion-gallery.tsx",
+    "styles/accordion-gallery.css"
+   ],
+   "exportName": "AccordionGallery",
+   "dependencies": [],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "m-images"
+  },
+  {
+   "slug": "action-dock",
+   "name": "cojeev-action-dock",
+   "title": "Action dock",
+   "description": "A reusable action dock composed from Cojeev base components.",
+   "category": "compositions",
+   "file": "ui/action-dock.tsx",
+   "files": [
+    "ui/action-dock.tsx"
+   ],
+   "exportName": "ActionDock",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "organism-composition"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-docks"
+  },
+  {
+   "slug": "activity-feed",
+   "name": "cojeev-activity-feed",
+   "title": "Activity feed",
+   "description": "An ordered, date-grouped history in three looks (a living thread, a quiet ledger or gathered bursts), with readable actors and timestamps, and updates that keep your place.",
+   "category": "affichage",
+   "file": "ui/activity-feed.tsx",
+   "files": [
+    "ui/activity-feed.tsx",
+    "lib/activity-motion.tsx",
+    "lib/milestone-travel.tsx",
+    "styles/activity-feed.css"
+   ],
+   "exportName": "ActivityFeed",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "core",
+    "animated-icon",
+    "avatar",
+    "badge",
+    "button",
+    "empty",
+    "item",
+    "presence",
+    "typography"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-listes"
+  },
+  {
+   "slug": "adjuster",
+   "name": "cojeev-adjuster",
+   "title": "Motion Adjuster",
+   "description": "Provides live controls for the shared motion settings and editable body profiles used across the library.",
+   "category": "outils",
+   "file": "ui/adjuster.tsx",
+   "files": [
+    "ui/adjuster.tsx",
+    "styles/adjuster.css"
+   ],
+   "exportName": "Adjuster",
+   "dependencies": [
+    "class-variance-authority"
+   ],
+   "needs": [
+    "core",
+    "button",
+    "icon",
+    "code-block",
+    "label",
+    "slider",
+    "switch",
+    "tabs",
+    "typography"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "out-motion"
+  },
+  {
+   "slug": "agent-chat",
+   "name": "cojeev-agent-chat",
+   "title": "Agent chat",
+   "description": "A composable agent conversation with a bounded thread, draft composer, attachments, progress, explicit permissions and choice prompts.",
+   "category": "conversation",
+   "file": "ui/agent-chat.tsx",
+   "files": [
+    "ui/agent-chat.tsx",
+    "styles/agent-chat.css"
+   ],
+   "exportName": "AgentChat",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "icon",
+    "agent-state",
+    "button",
+    "message",
+    "message-scroller",
+    "attachment",
+    "questionnaire",
+    "avatar",
+    "bubble",
+    "input",
+    "presence",
+    "input-group"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-agents"
+  },
+  {
+   "slug": "agent-state",
+   "name": "cojeev-agent-state",
+   "title": "Agent state",
+   "description": "A sculpted, living status field that changes contour and color as an agent thinks, works, asks for input, or finishes.",
+   "category": "conversation",
+   "file": "ui/agent-state.tsx",
+   "files": [
+    "ui/agent-state.tsx",
+    "styles/agent-state.css"
+   ],
+   "exportName": "AgentState",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "core"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-agents"
+  },
+  {
+   "slug": "alert",
+   "name": "cojeev-alert",
+   "title": "Alert",
+   "description": "An authored note, attached-action banner or folded dispatch that makes the message and its next step clear.",
+   "category": "retours",
+   "file": "ui/alert.tsx",
+   "files": [
+    "ui/alert.tsx",
+    "styles/alert.css"
+   ],
+   "exportName": "Alert",
+   "dependencies": [
+    "class-variance-authority"
+   ],
+   "needs": [
+    "core",
+    "button"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-alertes"
+  },
+  {
+   "slug": "alert-dialog",
+   "name": "cojeev-alert-dialog",
+   "title": "Alert Dialog",
+   "description": "Pauses a workflow for a focused confirmation before a consequential action proceeds.",
+   "category": "retours",
+   "file": "ui/alert-dialog.tsx",
+   "files": [
+    "ui/alert-dialog.tsx",
+    "styles/alert-dialog.css"
+   ],
+   "exportName": "AlertDialog",
+   "dependencies": [
+    "class-variance-authority",
+    "@radix-ui/react-alert-dialog"
+   ],
+   "needs": [
+    "core",
+    "button"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-alertes"
+  },
+  {
+   "slug": "ambient-background",
+   "name": "cojeev-ambient-background",
+   "title": "Ambient background",
+   "description": "Adds a quiet animated composition around content, with decorative shapes kept behind a readable surface.",
+   "category": "fonds",
+   "file": "ui/ambient-background.tsx",
+   "files": [
+    "ui/ambient-background.tsx",
+    "styles/ambient-background.css"
+   ],
+   "exportName": "AmbientBackground",
+   "dependencies": [
+    "class-variance-authority"
+   ],
+   "needs": [
+    "core",
+    "shape"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-arriere-plans"
+  },
+  {
+   "slug": "animated-icon",
+   "name": "cojeev-animated-icon",
+   "title": "Animated icon",
+   "description": "Replayable micro-interactions for the full Cojeev icon library, with semantic motion families and optional visual treatments.",
+   "category": "effets",
+   "file": "ui/animated-icon.tsx",
+   "files": [
+    "ui/animated-icon.tsx",
+    "styles/animated-icon.css"
+   ],
+   "exportName": "AnimatedIcon",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "core",
+    "icon"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-micro"
+  },
+  {
+   "slug": "animated-number",
+   "name": "cojeev-animated-number",
+   "title": "Animated number",
+   "description": "A smooth, interruptible number transition for totals, metrics and small moments of progress.",
+   "category": "typographie",
+   "file": "ui/animated-number.tsx",
+   "files": [
+    "ui/animated-number.tsx",
+    "styles/animated-number.css"
+   ],
+   "exportName": "AnimatedNumber",
+   "dependencies": [],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-chiffres"
+  },
+  {
+   "slug": "appearance",
+   "name": "cojeev-appearance",
+   "title": "Appearance",
+   "description": "Choose from six coordinated palettes and adjust reading contrast across the application.",
+   "category": "outils",
+   "file": "ui/appearance.tsx",
+   "files": [
+    "ui/appearance.tsx",
+    "styles/appearance.css"
+   ],
+   "exportName": "AppearanceProvider",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "button",
+    "scroll-area",
+    "label",
+    "slider",
+    "select",
+    "popover",
+    "shape",
+    "animated-icon",
+    "tooltip"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "out-motion"
+  },
+  {
+   "slug": "area-chart",
+   "name": "cojeev-area-chart",
+   "title": "Area chart",
+   "description": "Layered area charts with shared series colors, responsive bounds and a keyboard data inspector.",
+   "category": "graphiques",
+   "file": "ui/area-chart.tsx",
+   "files": [
+    "ui/area-chart.tsx",
+    "lib/chart-cartesian.tsx"
+   ],
+   "exportName": "AreaChart",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "core",
+    "chart"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-aires"
+  },
+  {
+   "slug": "article-headings",
+   "name": "cojeev-article-headings",
+   "title": "Article Headings",
+   "description": "Semantic article headings resolve through a brief, grapheme-safe noise frontier.",
+   "category": "typographie",
+   "file": "ui/article-headings.tsx",
+   "files": [
+    "ui/article-headings.tsx",
+    "styles/article-headings.css"
+   ],
+   "exportName": "ArticleHeadings",
+   "dependencies": [],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-blog"
+  },
+  {
+   "slug": "aspect-ratio",
+   "name": "cojeev-aspect-ratio",
+   "title": "Aspect Ratio",
+   "description": "Keeps a media container at a chosen width-to-height ratio as its available width changes.",
+   "category": "mise-en-page",
+   "file": "ui/aspect-ratio.tsx",
+   "files": [
+    "ui/aspect-ratio.tsx",
+    "styles/aspect-ratio.css"
+   ],
+   "exportName": "AspectRatio",
+   "dependencies": [
+    "class-variance-authority"
+   ],
+   "needs": [
+    "core"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-bento"
+  },
+  {
+   "slug": "assembly-part",
+   "name": "cojeev-assembly-part",
+   "title": "Assembly part",
+   "description": "A persistent native component moving between a floating organism and its measured layout.",
+   "category": "compositions",
+   "file": "ui/assembly-part.tsx",
+   "files": [
+    "ui/assembly-part.tsx",
+    "styles/assembly-part.css"
+   ],
+   "exportName": "AssemblyPart",
+   "dependencies": [
+    "@radix-ui/react-slot",
+    "motion"
+   ],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-objets"
+  },
+  {
+   "slug": "attachment",
+   "name": "cojeev-attachment",
+   "title": "Attachment",
+   "description": "Presents a file name, type, metadata, and nearby actions as a compact attachment row.",
+   "category": "conversation",
+   "file": "ui/attachment.tsx",
+   "files": [
+    "ui/attachment.tsx",
+    "styles/attachment.css"
+   ],
+   "exportName": "Attachment",
+   "dependencies": [
+    "class-variance-authority"
+   ],
+   "needs": [
+    "core",
+    "icon"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-fichiers"
+  },
+  {
+   "slug": "avatar",
+   "name": "cojeev-avatar",
+   "title": "Avatar",
+   "description": "Portraits, identity rows and participant groups that keep the person recognizable—with artwork, initials and independent shape choices.",
+   "category": "affichage",
+   "file": "ui/avatar.tsx",
+   "files": [
+    "ui/avatar.tsx",
+    "styles/avatar.css"
+   ],
+   "exportName": "Avatar",
+   "dependencies": [
+    "@radix-ui/react-avatar",
+    "class-variance-authority"
+   ],
+   "needs": [
+    "core",
+    "button"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "av-composants"
+  },
+  {
+   "slug": "badge",
+   "name": "cojeev-badge",
+   "title": "Badge",
+   "description": "Stamp a review state, attach a filing tag or count a collection. Three compact treatments with one clear meaning in text.",
+   "category": "affichage",
+   "file": "ui/badge.tsx",
+   "files": [
+    "ui/badge.tsx",
+    "styles/badge.css",
+    "styles/control-appearance.css"
+   ],
+   "exportName": "Badge",
+   "dependencies": [
+    "class-variance-authority"
+   ],
+   "needs": [
+    "core"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-badges"
+  },
+  {
+   "slug": "bar-chart",
+   "name": "cojeev-bar-chart",
+   "title": "Bar chart",
+   "description": "Compare series with grouped, stacked or horizontal bars and a shared interactive tooltip.",
+   "category": "graphiques",
+   "file": "ui/bar-chart.tsx",
+   "files": [
+    "ui/bar-chart.tsx",
+    "lib/chart-cartesian.tsx"
+   ],
+   "exportName": "BarChart",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "core",
+    "chart"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "bento-builder",
+   "name": "cojeev-bento-builder",
+   "title": "Bento Builder",
+   "description": "An editable Bento canvas with complete partitions, content swapping, snapped neighbor resizing, history and usable layout export.",
+   "category": "mise-en-page",
+   "file": "ui/bento-builder.tsx",
+   "files": [
+    "ui/bento-builder.tsx",
+    "styles/bento-builder.css"
+   ],
+   "exportName": "BentoBuilder",
+   "dependencies": [
+    "react-dom"
+   ],
+   "needs": [
+    "core",
+    "bento-grid",
+    "button",
+    "input",
+    "native-select",
+    "icon",
+    "scroll-area"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-bento"
+  },
+  {
+   "slug": "bento-grid",
+   "name": "cojeev-bento-grid",
+   "title": "Bento Grid",
+   "description": "A complete canvas of rounded cards or organically interlocking pieces. Compose a layout, then install just the lightweight renderer.",
+   "category": "mise-en-page",
+   "file": "ui/bento-grid.tsx",
+   "files": [
+    "ui/bento-grid.tsx",
+    "styles/bento-grid.css"
+   ],
+   "exportName": "BentoGrid",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-bento"
+  },
+  {
+   "slug": "breadcrumb",
+   "name": "cojeev-breadcrumb",
+   "title": "Breadcrumb",
+   "description": "Find your place with a complete trail, a pocket-sized ancestor menu or a connected directory path.",
+   "category": "navigation",
+   "file": "ui/breadcrumb.tsx",
+   "files": [
+    "ui/breadcrumb.tsx",
+    "styles/breadcrumb.css"
+   ],
+   "exportName": "Breadcrumb",
+   "dependencies": [
+    "@radix-ui/react-slot",
+    "class-variance-authority"
+   ],
+   "needs": [
+    "core",
+    "icon"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-fil"
+  },
+  {
+   "slug": "bubble",
+   "name": "cojeev-bubble",
+   "title": "Bubble",
+   "description": "Groups conversational content and timestamps into visually distinct message bubbles.",
+   "category": "conversation",
+   "file": "ui/bubble.tsx",
+   "files": [
+    "ui/bubble.tsx",
+    "styles/bubble.css"
+   ],
+   "exportName": "Bubble",
+   "dependencies": [
+    "motion",
+    "class-variance-authority"
+   ],
+   "needs": [
+    "core",
+    "button"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-conversation"
+  },
+  {
+   "slug": "button",
+   "name": "cojeev-button",
+   "title": "Button",
+   "description": "Triggers an action with native button behavior and an optional busy indicator.",
+   "category": "actions",
+   "file": "ui/button.tsx",
+   "files": [
+    "ui/button.tsx",
+    "styles/button.css",
+    "styles/control-appearance.css"
+   ],
+   "exportName": "Button",
+   "dependencies": [
+    "@radix-ui/react-slot",
+    "class-variance-authority"
+   ],
+   "needs": [
+    "core",
+    "spinner",
+    "presence"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-boutons"
+  },
+  {
+   "slug": "button-group",
+   "name": "cojeev-button-group",
+   "title": "Button Group",
+   "description": "Places related actions together and can track one selected button value.",
+   "category": "actions",
+   "file": "ui/button-group.tsx",
+   "files": [
+    "ui/button-group.tsx",
+    "styles/button-group.css"
+   ],
+   "exportName": "ButtonGroup",
+   "dependencies": [
+    "class-variance-authority"
+   ],
+   "needs": [
+    "core",
+    "button",
+    "icon"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-boutons"
+  },
+  {
+   "slug": "calendar",
+   "name": "cojeev-calendar",
+   "title": "Calendar",
+   "description": "Choose one appointment day, a continuous date range, or separate days in an accessible month grid.",
+   "category": "formulaires",
+   "file": "ui/calendar.tsx",
+   "files": [
+    "ui/calendar.tsx",
+    "styles/calendar.css"
+   ],
+   "exportName": "Calendar",
+   "dependencies": [
+    "motion",
+    "react-day-picker",
+    "class-variance-authority"
+   ],
+   "needs": [
+    "core",
+    "icon"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "c-selecteurs"
+  },
+  {
+   "slug": "card",
+   "name": "cojeev-card",
+   "title": "Card",
+   "description": "Groups related content, metadata, and actions into a distinct surface.",
+   "category": "mise-en-page",
+   "file": "ui/card.tsx",
+   "files": [
+    "ui/card.tsx",
+    "styles/card.css"
+   ],
+   "exportName": "Card",
+   "dependencies": [
+    "class-variance-authority"
+   ],
+   "needs": [
+    "core",
+    "button"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-cartes"
+  },
+  {
+   "slug": "caret-swap",
+   "name": "cojeev-caret-swap",
+   "title": "Caret Swap",
+   "description": "A colored caret block consumes a phrase before typing its replacement in whole graphemes.",
+   "category": "typographie",
+   "file": "ui/caret-swap.tsx",
+   "files": [
+    "ui/caret-swap.tsx",
+    "styles/caret-swap.css"
+   ],
+   "exportName": "CaretSwap",
+   "dependencies": [],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "carousel",
+   "name": "cojeev-carousel",
+   "title": "Carousel",
+   "description": "Browse a peeking shelf, a full reading spread or a miniature index of ideas, with native scrolling and a shared organic scrollbar.",
+   "category": "navigation",
+   "file": "ui/carousel.tsx",
+   "files": [
+    "ui/carousel.tsx",
+    "styles/carousel.css"
+   ],
+   "exportName": "Carousel",
+   "dependencies": [
+    "@radix-ui/react-slot",
+    "class-variance-authority"
+   ],
+   "needs": [
+    "core",
+    "icon",
+    "button",
+    "scroll-area"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "m-carrousels"
+  },
+  {
+   "slug": "chart",
+   "name": "cojeev-chart",
+   "title": "Chart",
+   "description": "Compose an understandable chart from a frame, labelled series, inspectable plot and accessible values.",
+   "category": "graphiques",
+   "file": "ui/chart.tsx",
+   "files": [
+    "ui/chart.tsx",
+    "styles/chart.css"
+   ],
+   "exportName": "Chart",
+   "dependencies": [
+    "motion",
+    "class-variance-authority"
+   ],
+   "needs": [
+    "core",
+    "card",
+    "button",
+    "label",
+    "select",
+    "presence",
+    "chart-tooltip",
+    "table"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "chart-tooltip",
+   "name": "cojeev-chart-tooltip",
+   "title": "Dynamic chart tooltip",
+   "description": "Compare a point, read its known subtotal or rank its series. Values update in place and keep their series colours.",
+   "category": "graphiques",
+   "file": "ui/chart-tooltip.tsx",
+   "files": [
+    "ui/chart-tooltip.tsx"
+   ],
+   "exportName": "ChartTooltip",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "core",
+    "card"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-base"
+  },
+  {
+   "slug": "checkbox",
+   "name": "cojeev-checkbox",
+   "title": "Checkbox",
+   "description": "Captures an independent checked, unchecked, or indeterminate choice.",
+   "category": "formulaires",
+   "file": "ui/checkbox.tsx",
+   "files": [
+    "ui/checkbox.tsx",
+    "lib/selector.tsx",
+    "styles/checkbox.css",
+    "styles/control-appearance.css",
+    "styles/choice-foundations.css"
+   ],
+   "exportName": "Checkbox",
+   "dependencies": [
+    "class-variance-authority",
+    "@radix-ui/react-checkbox",
+    "motion"
+   ],
+   "needs": [
+    "core"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-cases"
+  },
+  {
+   "slug": "click-spark",
+   "name": "cojeev-click-spark",
+   "title": "Click Spark",
+   "description": "A finite spray of accent marks responds to a real activation.",
+   "category": "effets",
+   "file": "ui/click-spark.tsx",
+   "files": [
+    "ui/click-spark.tsx",
+    "lib/reference-field.tsx",
+    "styles/click-spark.css"
+   ],
+   "exportName": "ClickSpark",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "core"
+   ],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-celebrations"
+  },
+  {
+   "slug": "code-block",
+   "name": "cojeev-code-block",
+   "title": "Code block",
+   "description": "Displays a code snippet with an optional caption, language label, wrapping, and copy feedback.",
+   "category": "outils",
+   "file": "ui/code-block.tsx",
+   "files": [
+    "ui/code-block.tsx",
+    "styles/code-block.css"
+   ],
+   "exportName": "CodeBlock",
+   "dependencies": [
+    "prismjs@1.30.0"
+   ],
+   "needs": [
+    "core",
+    "button",
+    "typography",
+    "scroll-area",
+    "animated-icon",
+    "icon",
+    "pattern-background"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-code"
+  },
+  {
+   "slug": "collapsible",
+   "name": "cojeev-collapsible",
+   "title": "Collapsible",
+   "description": "Shows or hides one optional section without leaving the surrounding layout.",
+   "category": "mise-en-page",
+   "file": "ui/collapsible.tsx",
+   "files": [
+    "ui/collapsible.tsx",
+    "styles/collapsible.css"
+   ],
+   "exportName": "Collapsible",
+   "dependencies": [
+    "class-variance-authority",
+    "@radix-ui/react-collapsible"
+   ],
+   "needs": [
+    "core",
+    "icon"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-accordeons"
+  },
+  {
+   "slug": "combobox",
+   "name": "cojeev-combobox",
+   "title": "Combobox",
+   "description": "Filters a list of options through text input and stores one selected value.",
+   "category": "formulaires",
+   "file": "ui/combobox.tsx",
+   "files": [
+    "ui/combobox.tsx",
+    "styles/combobox.css"
+   ],
+   "exportName": "Combobox",
+   "dependencies": [
+    "class-variance-authority",
+    "cmdk",
+    "@radix-ui/react-popover"
+   ],
+   "needs": [
+    "core",
+    "scroll-area",
+    "input",
+    "animated-icon",
+    "icon",
+    "command",
+    "item-adornment"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-listes"
+  },
+  {
+   "slug": "command",
+   "name": "cojeev-command",
+   "title": "Command",
+   "description": "Builds a searchable command list that users can navigate and activate from the keyboard.",
+   "category": "outils",
+   "file": "ui/command.tsx",
+   "files": [
+    "ui/command.tsx",
+    "styles/command.css"
+   ],
+   "exportName": "Command",
+   "dependencies": [
+    "class-variance-authority",
+    "cmdk"
+   ],
+   "needs": [
+    "core",
+    "scroll-area",
+    "dialog",
+    "item-adornment",
+    "icon"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-commandes"
+  },
+  {
+   "slug": "context-menu",
+   "name": "cojeev-context-menu",
+   "title": "Context Menu",
+   "description": "Reveals contextual actions for a target through a context-menu interaction.",
+   "category": "actions",
+   "file": "ui/context-menu.tsx",
+   "files": [
+    "ui/context-menu.tsx",
+    "styles/context-menu.css"
+   ],
+   "exportName": "ContextMenu",
+   "dependencies": [
+    "class-variance-authority",
+    "@radix-ui/react-context-menu"
+   ],
+   "needs": [
+    "core",
+    "scroll-area",
+    "item-adornment",
+    "animated-icon"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-menus"
+  },
+  {
+   "slug": "contours-background",
+   "name": "cojeev-contours-background",
+   "title": "Contours background",
+   "description": "Nested organic contour lines with generous space between islands.",
+   "category": "fonds",
+   "file": "ui/contours-background.tsx",
+   "files": [
+    "ui/contours-background.tsx"
+   ],
+   "exportName": "ContoursBackground",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "pattern-background"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-fonds-motifs"
+  },
+  {
+   "slug": "conversation-panel",
+   "name": "cojeev-conversation-panel",
+   "title": "Conversation panel",
+   "description": "A reusable conversation panel composed from Cojeev base components.",
+   "category": "compositions",
+   "file": "ui/conversation-panel.tsx",
+   "files": [
+    "ui/conversation-panel.tsx"
+   ],
+   "exportName": "ConversationPanel",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "organism-composition"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-conversation"
+  },
+  {
+   "slug": "data-table",
+   "name": "cojeev-data-table",
+   "title": "Data Table",
+   "description": "Displays records with client-side filtering, sortable columns, and paginated rows.",
+   "category": "affichage",
+   "file": "ui/data-table.tsx",
+   "files": [
+    "ui/data-table.tsx",
+    "styles/data-table.css"
+   ],
+   "exportName": "DataTable",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "table",
+    "pagination",
+    "button",
+    "icon"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "d-tableaux"
+  },
+  {
+   "slug": "date-picker",
+   "name": "cojeev-date-picker",
+   "title": "Date Picker",
+   "description": "Choose one day, a range, or multiple dates from a labelled field and calendar popover.",
+   "category": "formulaires",
+   "file": "ui/date-picker.tsx",
+   "files": [
+    "ui/date-picker.tsx",
+    "styles/date-picker.css",
+    "styles/control-appearance.css"
+   ],
+   "exportName": "DatePicker",
+   "dependencies": [
+    "class-variance-authority"
+   ],
+   "needs": [
+    "core",
+    "calendar",
+    "popover",
+    "icon",
+    "button",
+    "scroll-area"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "c-selecteurs"
+  },
+  {
+   "slug": "dialog",
+   "name": "cojeev-dialog",
+   "title": "Dialog",
+   "description": "A decision slip, focused editor or illustrated exhibit. Give one task your attention without losing your place.",
+   "category": "mise-en-page",
+   "file": "ui/dialog.tsx",
+   "files": [
+    "ui/dialog.tsx",
+    "styles/dialog.css"
+   ],
+   "exportName": "Dialog",
+   "dependencies": [
+    "class-variance-authority",
+    "@radix-ui/react-dialog"
+   ],
+   "needs": [
+    "core",
+    "button",
+    "icon",
+    "scroll-area"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-fenetres"
+  },
+  {
+   "slug": "direction",
+   "name": "cojeev-direction",
+   "title": "Direction",
+   "description": "Sets a text direction for a subtree and shares it with direction-aware primitives.",
+   "category": "mise-en-page",
+   "file": "ui/direction.tsx",
+   "files": [
+    "ui/direction.tsx",
+    "styles/direction.css"
+   ],
+   "exportName": "Direction",
+   "dependencies": [
+    "@radix-ui/react-direction"
+   ],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-bento"
+  },
+  {
+   "slug": "dither-dissolve",
+   "name": "cojeev-dither-dissolve",
+   "title": "Dither Dissolve",
+   "description": "Caller scenes exchange beneath a deterministic ordered dither cover.",
+   "category": "effets",
+   "file": "ui/dither-dissolve.tsx",
+   "files": [
+    "ui/dither-dissolve.tsx",
+    "styles/dither-dissolve.css"
+   ],
+   "exportName": "DitherDissolve",
+   "dependencies": [],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-effets"
+  },
+  {
+   "slug": "dock",
+   "name": "cojeev-dock",
+   "title": "Dock",
+   "description": "A compact workspace launcher with a magnifying glass bar, raised shelf and labelled vertical rail.",
+   "category": "navigation",
+   "file": "ui/dock.tsx",
+   "files": [
+    "ui/dock.tsx",
+    "styles/dock.css"
+   ],
+   "exportName": "Dock",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "scroll-area"
+   ],
+   "review": [
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-docks"
+  },
+  {
+   "slug": "dots-background",
+   "name": "cojeev-dots-background",
+   "title": "Dots background",
+   "description": "An evenly spaced field of fine points for quiet, familiar structure.",
+   "category": "fonds",
+   "file": "ui/dots-background.tsx",
+   "files": [
+    "ui/dots-background.tsx"
+   ],
+   "exportName": "DotsBackground",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "pattern-background"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-fonds-motifs"
+  },
+  {
+   "slug": "drawer",
+   "name": "cojeev-drawer",
+   "title": "Drawer",
+   "description": "Presents dialog content in a drawer surface while keeping the current page underneath.",
+   "category": "mise-en-page",
+   "file": "ui/drawer.tsx",
+   "files": [
+    "ui/drawer.tsx",
+    "styles/drawer.css"
+   ],
+   "exportName": "Drawer",
+   "dependencies": [
+    "class-variance-authority",
+    "@radix-ui/react-dialog"
+   ],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-fenetres"
+  },
+  {
+   "slug": "dropdown-menu",
+   "name": "cojeev-dropdown-menu",
+   "title": "Dropdown Menu",
+   "description": "Opens a compact menu of actions or stateful choices from a visible trigger.",
+   "category": "actions",
+   "file": "ui/dropdown-menu.tsx",
+   "files": [
+    "ui/dropdown-menu.tsx",
+    "styles/dropdown-menu.css"
+   ],
+   "exportName": "DropdownMenu",
+   "dependencies": [
+    "class-variance-authority",
+    "@radix-ui/react-dropdown-menu"
+   ],
+   "needs": [
+    "core",
+    "scroll-area",
+    "item-adornment",
+    "animated-icon"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-menus"
+  },
+  {
+   "slug": "dropzone",
+   "name": "cojeev-dropzone",
+   "title": "Dropzone",
+   "description": "Collects local files through drag and drop or a native file picker and reports the selection.",
+   "category": "formulaires",
+   "file": "ui/dropzone.tsx",
+   "files": [
+    "ui/dropzone.tsx",
+    "styles/dropzone.css"
+   ],
+   "exportName": "Dropzone",
+   "dependencies": [
+    "class-variance-authority"
+   ],
+   "needs": [
+    "core",
+    "shape",
+    "icon",
+    "presence"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-fichiers"
+  },
+  {
+   "slug": "elastic-mesh",
+   "name": "cojeev-elastic-mesh",
+   "title": "Elastic Mesh",
+   "description": "A triangulated printed sheet stretches toward the pointer and springs home.",
+   "category": "effets",
+   "file": "ui/elastic-mesh.tsx",
+   "files": [
+    "ui/elastic-mesh.tsx",
+    "lib/reference-field.tsx",
+    "styles/elastic-mesh.css"
+   ],
+   "exportName": "ElasticMesh",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "core"
+   ],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-effets"
+  },
+  {
+   "slug": "empty",
+   "name": "cojeev-empty",
+   "title": "Empty",
+   "description": "Explains an empty collection or unavailable result and creates space for a useful next step.",
+   "category": "retours",
+   "file": "ui/empty.tsx",
+   "files": [
+    "ui/empty.tsx",
+    "styles/empty.css"
+   ],
+   "exportName": "Empty",
+   "dependencies": [
+    "class-variance-authority"
+   ],
+   "needs": [
+    "core",
+    "card"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-vides"
+  },
+  {
+   "slug": "falling-text",
+   "name": "cojeev-falling-text",
+   "title": "Falling Text",
+   "description": "Measured word rectangles fall, collide and settle inside a bounded stage.",
+   "category": "typographie",
+   "file": "ui/falling-text.tsx",
+   "files": [
+    "ui/falling-text.tsx",
+    "styles/falling-text.css"
+   ],
+   "exportName": "FallingText",
+   "dependencies": [],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "field",
+   "name": "cojeev-field",
+   "title": "Field",
+   "description": "Connects a form control with its label, description, and validation message.",
+   "category": "formulaires",
+   "file": "ui/field.tsx",
+   "files": [
+    "ui/field.tsx",
+    "styles/field.css",
+    "styles/control-appearance.css"
+   ],
+   "exportName": "Field",
+   "dependencies": [
+    "@radix-ui/react-slot",
+    "class-variance-authority"
+   ],
+   "needs": [
+    "core",
+    "label"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-champs"
+  },
+  {
+   "slug": "float-layer",
+   "name": "cojeev-float-layer",
+   "title": "Float layer",
+   "description": "An entrance, scroll depth and gentle idle movement for a real component or a group of elements.",
+   "category": "effets",
+   "file": "ui/float-layer.tsx",
+   "files": [
+    "ui/float-layer.tsx",
+    "styles/float-layer.css"
+   ],
+   "exportName": "FloatLayer",
+   "dependencies": [
+    "@radix-ui/react-slot",
+    "motion"
+   ],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-survol"
+  },
+  {
+   "slug": "focus-session",
+   "name": "cojeev-focus-session",
+   "title": "Focus session",
+   "description": "A local focus timer composed from Cojeev cards, progress, badges and native controls.",
+   "category": "compositions",
+   "file": "ui/focus-session.tsx",
+   "files": [
+    "ui/focus-session.tsx"
+   ],
+   "exportName": "FocusSession",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "organism-composition"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "c-evenements"
+  },
+  {
+   "slug": "folds-background",
+   "name": "cojeev-folds-background",
+   "title": "Folds background",
+   "description": "Quiet faceted planes inspired by folded paper, without busy linework.",
+   "category": "fonds",
+   "file": "ui/folds-background.tsx",
+   "files": [
+    "ui/folds-background.tsx"
+   ],
+   "exportName": "FoldsBackground",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "pattern-background"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-arriere-plans"
+  },
+  {
+   "slug": "ghost-cursor",
+   "name": "cojeev-ghost-cursor",
+   "title": "Ghost Cursor",
+   "description": "A translucent ink impression follows a local pointer with soft inertia.",
+   "category": "effets",
+   "file": "ui/ghost-cursor.tsx",
+   "files": [
+    "ui/ghost-cursor.tsx",
+    "lib/reference-field.tsx",
+    "styles/ghost-cursor.css"
+   ],
+   "exportName": "GhostCursor",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "core"
+   ],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-curseurs"
+  },
+  {
+   "slug": "grain-dissolve",
+   "name": "cojeev-grain-dissolve",
+   "title": "Grain Dissolve",
+   "description": "Caller scenes dissolve through a grainy pigment field with a soft focus exchange.",
+   "category": "effets",
+   "file": "ui/grain-dissolve.tsx",
+   "files": [
+    "ui/grain-dissolve.tsx",
+    "styles/grain-dissolve.css"
+   ],
+   "exportName": "GrainDissolve",
+   "dependencies": [],
+   "needs": [
+    "core"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-arriere-plans"
+  },
+  {
+   "slug": "grid-background",
+   "name": "cojeev-grid-background",
+   "title": "Grid background",
+   "description": "Hairline rules that give canvases and working surfaces a gentle rhythm.",
+   "category": "fonds",
+   "file": "ui/grid-background.tsx",
+   "files": [
+    "ui/grid-background.tsx"
+   ],
+   "exportName": "GridBackground",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "pattern-background"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-fonds-motifs"
+  },
+  {
+   "slug": "guided-pointer",
+   "name": "cojeev-guided-pointer",
+   "title": "Guided pointer",
+   "description": "An illustrated pointer moves between story waypoints, with a small arrival or hold cue.",
+   "category": "effets",
+   "file": "ui/guided-pointer.tsx",
+   "files": [
+    "ui/guided-pointer.tsx",
+    "styles/guided-pointer.css"
+   ],
+   "exportName": "GuidedPointer",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "icon"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-curseurs"
+  },
+  {
+   "slug": "hover-card",
+   "name": "cojeev-hover-card",
+   "title": "Hover Card",
+   "description": "A person, an excerpt or a small visual study—three considered previews, close to the thing you are exploring.",
+   "category": "affichage",
+   "file": "ui/hover-card.tsx",
+   "files": [
+    "ui/hover-card.tsx",
+    "styles/hover-card.css"
+   ],
+   "exportName": "HoverCard",
+   "dependencies": [
+    "class-variance-authority",
+    "@radix-ui/react-hover-card"
+   ],
+   "needs": [
+    "core",
+    "scroll-area"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-infobulles"
+  },
+  {
+   "slug": "icon",
+   "name": "cojeev-icon",
+   "title": "Icon library",
+   "description": "1,722 icon names with Cojeev micro-interactions, outline, duotone and organic treatments, built on Lucide geometry.",
+   "category": "affichage",
+   "file": "ui/icon.tsx",
+   "files": [
+    "ui/icon.tsx",
+    "styles/icon.css"
+   ],
+   "exportName": "Icon",
+   "dependencies": [
+    "class-variance-authority"
+   ],
+   "needs": [
+    "core"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-icones"
+  },
+  {
+   "slug": "image-masking",
+   "name": "cojeev-image-masking",
+   "title": "Image Masking",
+   "description": "Caller images are framed by original Cojeev silhouettes using CSS masks or SVG clip paths.",
+   "category": "creatif",
+   "file": "ui/image-masking.tsx",
+   "files": [
+    "ui/image-masking.tsx",
+    "styles/image-masking.css"
+   ],
+   "exportName": "ImageMasking",
+   "dependencies": [],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "m-images"
+  },
+  {
+   "slug": "image-trail",
+   "name": "cojeev-image-trail",
+   "title": "Image Trail",
+   "description": "Distance-triggered image impressions follow the pointer and fade away.",
+   "category": "effets",
+   "file": "ui/image-trail.tsx",
+   "files": [
+    "ui/image-trail.tsx",
+    "lib/reference-field.tsx",
+    "styles/image-trail.css"
+   ],
+   "exportName": "ImageTrail",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "core"
+   ],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "m-images"
+  },
+  {
+   "slug": "infinite-spiral",
+   "name": "cojeev-infinite-spiral",
+   "title": "Infinite Spiral",
+   "description": "Helical image cards recycle through depth with explicit previous, next and pause controls.",
+   "category": "creatif",
+   "file": "ui/infinite-spiral.tsx",
+   "files": [
+    "ui/infinite-spiral.tsx",
+    "styles/infinite-spiral.css"
+   ],
+   "exportName": "InfiniteSpiral",
+   "dependencies": [],
+   "needs": [
+    "core"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "m-images"
+  },
+  {
+   "slug": "input",
+   "name": "cojeev-input",
+   "title": "Input",
+   "description": "Collects a single-line value through a native input with optional composed affixes and clearing controls.",
+   "category": "formulaires",
+   "file": "ui/input.tsx",
+   "files": [
+    "ui/input.tsx",
+    "styles/input.css",
+    "styles/control-appearance.css"
+   ],
+   "exportName": "Input",
+   "dependencies": [
+    "class-variance-authority"
+   ],
+   "needs": [
+    "core",
+    "icon",
+    "button"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-champs"
+  },
+  {
+   "slug": "input-group",
+   "name": "cojeev-input-group",
+   "title": "Input Group",
+   "description": "Combines a text control with adjacent prefixes, suffixes, or actions in one input surface.",
+   "category": "formulaires",
+   "file": "ui/input-group.tsx",
+   "files": [
+    "ui/input-group.tsx",
+    "styles/input-group.css",
+    "styles/control-appearance.css"
+   ],
+   "exportName": "InputGroup",
+   "dependencies": [
+    "class-variance-authority"
+   ],
+   "needs": [
+    "core",
+    "button",
+    "input",
+    "textarea"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-champs"
+  },
+  {
+   "slug": "input-otp",
+   "name": "cojeev-input-otp",
+   "title": "Input OTP",
+   "description": "Presents a single code input as a sequence of visible character slots.",
+   "category": "formulaires",
+   "file": "ui/input-otp.tsx",
+   "files": [
+    "ui/input-otp.tsx",
+    "styles/input-otp.css"
+   ],
+   "exportName": "InputOTP",
+   "dependencies": [
+    "class-variance-authority",
+    "input-otp"
+   ],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-code"
+  },
+  {
+   "slug": "invite-card",
+   "name": "cojeev-invite-card",
+   "title": "Invite card",
+   "description": "An event invitation with participant avatars and a reversible local RSVP, composed from Cojeev primitives.",
+   "category": "compositions",
+   "file": "ui/invite-card.tsx",
+   "files": [
+    "ui/invite-card.tsx"
+   ],
+   "exportName": "InviteCard",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "organism-composition"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "col-membres"
+  },
+  {
+   "slug": "item",
+   "name": "cojeev-item",
+   "title": "Item",
+   "description": "A notebook ledger, an illustrated collection or an actionable detail. Three readable arrangements for the things you want to keep together.",
+   "category": "affichage",
+   "file": "ui/item.tsx",
+   "files": [
+    "ui/item.tsx",
+    "styles/item.css",
+    "styles/control-appearance.css"
+   ],
+   "exportName": "Item",
+   "dependencies": [
+    "class-variance-authority"
+   ],
+   "needs": [
+    "core"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-listes"
+  },
+  {
+   "slug": "item-adornment",
+   "name": "cojeev-item-adornment",
+   "title": "Item adornment",
+   "description": "Coloured organic shapes for list items, with deterministic automatic selection and custom icon or no-icon options.",
+   "category": "outils",
+   "file": "ui/item-adornment.tsx",
+   "files": [
+    "ui/item-adornment.tsx",
+    "styles/item-adornment.css"
+   ],
+   "exportName": "ItemAdornment",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "icon",
+    "shape",
+    "animated-icon"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-listes"
+  },
+  {
+   "slug": "kbd",
+   "name": "cojeev-kbd",
+   "title": "Kbd",
+   "description": "Formats a key or key combination as a recognizable keyboard instruction.",
+   "category": "affichage",
+   "file": "ui/kbd.tsx",
+   "files": [
+    "ui/kbd.tsx",
+    "styles/kbd.css"
+   ],
+   "exportName": "Kbd",
+   "dependencies": [
+    "class-variance-authority"
+   ],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-clavier"
+  },
+  {
+   "slug": "label",
+   "name": "cojeev-label",
+   "title": "Label",
+   "description": "Provides a native form label plus compact stat-label primitives for named values.",
+   "category": "formulaires",
+   "file": "ui/label.tsx",
+   "files": [
+    "ui/label.tsx",
+    "styles/label.css"
+   ],
+   "exportName": "Label",
+   "dependencies": [
+    "class-variance-authority"
+   ],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-champs"
+  },
+  {
+   "slug": "line-chart",
+   "name": "cojeev-line-chart",
+   "title": "Line chart",
+   "description": "Track changes using linear, smooth or step lines with accessible point inspection.",
+   "category": "graphiques",
+   "file": "ui/line-chart.tsx",
+   "files": [
+    "ui/line-chart.tsx",
+    "lib/chart-cartesian.tsx"
+   ],
+   "exportName": "LineChart",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "core",
+    "chart"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "linear-modal",
+   "name": "cojeev-linear-modal",
+   "title": "Linear Modal",
+   "description": "Follow a card, image and title into a full detail, then back. Card, Centered and browsable Gallery preserve the reference's shared-layout journey.",
+   "category": "mise-en-page",
+   "file": "ui/linear-modal.tsx",
+   "files": [
+    "ui/linear-modal.tsx",
+    "styles/linear-modal.css"
+   ],
+   "exportName": "LinearModal",
+   "dependencies": [
+    "@radix-ui/react-dialog",
+    "motion"
+   ],
+   "needs": [
+    "core",
+    "button",
+    "icon",
+    "scroll-area",
+    "dialog"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-fenetres"
+  },
+  {
+   "slug": "living-link",
+   "name": "cojeev-living-link",
+   "title": "Living link",
+   "description": "A native link with a drawn ink contour, directional underline reveals, or an organic pigment wash.",
+   "category": "navigation",
+   "file": "ui/living-link.tsx",
+   "files": [
+    "ui/living-link.tsx",
+    "styles/living-link.css"
+   ],
+   "exportName": "LivingLink",
+   "dependencies": [],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-sommaires"
+  },
+  {
+   "slug": "magic-rings",
+   "name": "cojeev-magic-rings",
+   "title": "Magic Rings",
+   "description": "Open concentric rings expand in Cojeev colors and respond to pointer position.",
+   "category": "fonds",
+   "file": "ui/magic-rings.tsx",
+   "files": [
+    "ui/magic-rings.tsx",
+    "lib/reference-field.tsx",
+    "styles/magic-rings.css"
+   ],
+   "exportName": "MagicRings",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "core"
+   ],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-arriere-plans"
+  },
+  {
+   "slug": "marker",
+   "name": "cojeev-marker",
+   "title": "Marker",
+   "description": "Separates or annotates a sequence with a short event, status, or time label.",
+   "category": "conversation",
+   "file": "ui/marker.tsx",
+   "files": [
+    "ui/marker.tsx",
+    "styles/marker.css"
+   ],
+   "exportName": "Marker",
+   "dependencies": [
+    "class-variance-authority"
+   ],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-conversation"
+  },
+  {
+   "slug": "marquee",
+   "name": "cojeev-marquee",
+   "title": "Marquee",
+   "description": "A measured moving list with optional perspective and a rhythm that follows scrolling.",
+   "category": "effets",
+   "file": "ui/marquee.tsx",
+   "files": [
+    "ui/marquee.tsx",
+    "styles/marquee.css"
+   ],
+   "exportName": "Marquee",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "button",
+    "typography"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-defilement"
+  },
+  {
+   "slug": "menubar",
+   "name": "cojeev-menubar",
+   "title": "Menubar",
+   "description": "Groups application commands into a horizontal row of keyboard-navigable menus.",
+   "category": "actions",
+   "file": "ui/menubar.tsx",
+   "files": [
+    "ui/menubar.tsx",
+    "styles/menubar.css"
+   ],
+   "exportName": "Menubar",
+   "dependencies": [
+    "class-variance-authority",
+    "@radix-ui/react-menubar"
+   ],
+   "needs": [
+    "core",
+    "scroll-area",
+    "item-adornment",
+    "animated-icon"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-docks"
+  },
+  {
+   "slug": "message",
+   "name": "cojeev-message",
+   "title": "Message",
+   "description": "Structures a conversational or activity entry with a main content area and supporting description.",
+   "category": "conversation",
+   "file": "ui/message.tsx",
+   "files": [
+    "ui/message.tsx",
+    "styles/message.css"
+   ],
+   "exportName": "Message",
+   "dependencies": [
+    "class-variance-authority"
+   ],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-conversation"
+  },
+  {
+   "slug": "message-scroller",
+   "name": "cojeev-message-scroller",
+   "title": "Message Scroller",
+   "description": "Keeps a conversation near its latest content while allowing readers to scroll back without being pulled down.",
+   "category": "conversation",
+   "file": "ui/message-scroller.tsx",
+   "files": [
+    "ui/message-scroller.tsx",
+    "styles/message-scroller.css"
+   ],
+   "exportName": "MessageScroller",
+   "dependencies": [
+    "class-variance-authority"
+   ],
+   "needs": [
+    "core",
+    "button",
+    "scroll-area"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-conversation"
+  },
+  {
+   "slug": "meta-balls",
+   "name": "cojeev-meta-balls",
+   "title": "Meta Balls",
+   "description": "Moving scalar-field bodies merge and separate through liquid contours.",
+   "category": "fonds",
+   "file": "ui/meta-balls.tsx",
+   "files": [
+    "ui/meta-balls.tsx",
+    "lib/reference-field.tsx",
+    "styles/meta-balls.css"
+   ],
+   "exportName": "MetaBalls",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "core"
+   ],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-arriere-plans"
+  },
+  {
+   "slug": "milestone-path",
+   "name": "cojeev-milestone-path",
+   "title": "Milestone path",
+   "description": "Follow caller-owned progress or a running workflow as a connected Journey, a scrollable Sequence or a compact checkpoint Review, with durations, details, nested steps and the one action a stalled step needs.",
+   "category": "affichage",
+   "file": "ui/milestone-path.tsx",
+   "files": [
+    "ui/milestone-path.tsx",
+    "lib/milestone-travel.tsx",
+    "styles/milestone-path.css"
+   ],
+   "exportName": "MilestonePath",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "badge",
+    "button",
+    "empty",
+    "typography",
+    "scroll-area"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-chronologies"
+  },
+  {
+   "slug": "motion-drawer",
+   "name": "cojeev-motion-drawer",
+   "title": "Motion Drawer",
+   "description": "A reference-faithful edge drawer, floating quick panel, layered workspace and bottom action tray.",
+   "category": "mise-en-page",
+   "file": "ui/motion-drawer.tsx",
+   "files": [
+    "ui/motion-drawer.tsx",
+    "styles/motion-drawer.css"
+   ],
+   "exportName": "MotionDrawer",
+   "dependencies": [
+    "@radix-ui/react-dialog",
+    "@radix-ui/react-direction",
+    "motion"
+   ],
+   "needs": [
+    "core",
+    "button",
+    "icon",
+    "scroll-area"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-fenetres"
+  },
+  {
+   "slug": "multi-select",
+   "name": "cojeev-multi-select",
+   "title": "Multi-select",
+   "description": "Searchable multiple choices with removable selections, form values and clear validation.",
+   "category": "formulaires",
+   "file": "ui/multi-select.tsx",
+   "files": [
+    "ui/multi-select.tsx",
+    "styles/multi-select.css",
+    "styles/control-appearance.css"
+   ],
+   "exportName": "MultiSelect",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "scroll-area",
+    "badge",
+    "button",
+    "checkbox",
+    "item-adornment",
+    "animated-icon",
+    "icon",
+    "input",
+    "label",
+    "popover"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-listes"
+  },
+  {
+   "slug": "native-select",
+   "name": "cojeev-native-select",
+   "title": "Native Select",
+   "description": "Uses the browser’s native select control to choose from a compact list of options.",
+   "category": "formulaires",
+   "file": "ui/native-select.tsx",
+   "files": [
+    "ui/native-select.tsx",
+    "styles/native-select.css",
+    "styles/control-appearance.css"
+   ],
+   "exportName": "NativeSelect",
+   "dependencies": [
+    "class-variance-authority"
+   ],
+   "needs": [
+    "core"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-listes"
+  },
+  {
+   "slug": "navigation-menu",
+   "name": "cojeev-navigation-menu",
+   "title": "Navigation Menu",
+   "description": "Organizes destination links and optional expandable navigation panels.",
+   "category": "navigation",
+   "file": "ui/navigation-menu.tsx",
+   "files": [
+    "ui/navigation-menu.tsx",
+    "styles/navigation-menu.css"
+   ],
+   "exportName": "NavigationMenu",
+   "dependencies": [
+    "class-variance-authority",
+    "@radix-ui/react-navigation-menu",
+    "motion"
+   ],
+   "needs": [
+    "core",
+    "scroll-area",
+    "presence",
+    "item-adornment",
+    "animated-icon"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-menus"
+  },
+  {
+   "slug": "number-input",
+   "name": "cojeev-number-input",
+   "title": "Number input",
+   "description": "A number field with readable formatting, a native editing caret and expressive stepping.",
+   "category": "formulaires",
+   "file": "ui/number-input.tsx",
+   "files": [
+    "ui/number-input.tsx",
+    "styles/number-input.css",
+    "styles/control-appearance.css"
+   ],
+   "exportName": "NumberInput",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "animated-number",
+    "icon",
+    "button"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-nombres"
+  },
+  {
+   "slug": "option-wheel",
+   "name": "cojeev-option-wheel",
+   "title": "Option Wheel",
+   "description": "A paper dial, aligned reel or compact readout for choosing one direction with pointer, wheel or keyboard.",
+   "category": "formulaires",
+   "file": "ui/option-wheel.tsx",
+   "files": [
+    "ui/option-wheel.tsx",
+    "styles/option-wheel.css"
+   ],
+   "exportName": "OptionWheel",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "button",
+    "icon"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-listes"
+  },
+  {
+   "slug": "orbit-images",
+   "name": "cojeev-orbit-images",
+   "title": "Orbit Images",
+   "description": "An orbit of supplied images frames stationary content.",
+   "category": "creatif",
+   "file": "ui/orbit-images.tsx",
+   "files": [
+    "ui/orbit-images.tsx",
+    "styles/orbit-images.css"
+   ],
+   "exportName": "OrbitImages",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "m-images"
+  },
+  {
+   "slug": "organism-assembly",
+   "name": "cojeev-organism-assembly",
+   "title": "Organism assembly",
+   "description": "An interactive studio that gathers floating shapes into six reusable compositions.",
+   "category": "compositions",
+   "file": "ui/organism-assembly.tsx",
+   "files": [
+    "ui/organism-assembly.tsx",
+    "styles/organism-assembly.css"
+   ],
+   "exportName": "OrganismAssembly",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "organism-composition",
+    "button",
+    "icon"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-objets"
+  },
+  {
+   "slug": "organism-composition",
+   "name": "cojeev-organism-composition",
+   "title": "Organism composition",
+   "description": "Six useful compositions made from persistent Cojeev base components, with organic assembly and native controls.",
+   "category": "compositions",
+   "file": "ui/organism-composition.tsx",
+   "files": [
+    "ui/organism-composition.tsx",
+    "lib/assembly-particles.tsx",
+    "styles/organism-composition.css"
+   ],
+   "exportName": "OrganismComposition",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "core",
+    "card",
+    "avatar",
+    "badge",
+    "bubble",
+    "input-group",
+    "message-scroller",
+    "button",
+    "icon",
+    "animated-icon",
+    "item",
+    "progress",
+    "typography",
+    "shape",
+    "presence",
+    "assembly-part"
+   ],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-conversation"
+  },
+  {
+   "slug": "pagination",
+   "name": "cojeev-pagination",
+   "title": "Pagination",
+   "description": "Lets users move between numbered pages and see their current position.",
+   "category": "navigation",
+   "file": "ui/pagination.tsx",
+   "files": [
+    "ui/pagination.tsx",
+    "styles/pagination.css"
+   ],
+   "exportName": "Pagination",
+   "dependencies": [
+    "class-variance-authority"
+   ],
+   "needs": [
+    "core",
+    "button",
+    "icon",
+    "input"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-pagination"
+  },
+  {
+   "slug": "particle-text",
+   "name": "cojeev-particle-text",
+   "title": "Particle Text",
+   "description": "Particles sampled from real glyph pixels gather into a readable phrase and repel the local pointer.",
+   "category": "typographie",
+   "file": "ui/particle-text.tsx",
+   "files": [
+    "ui/particle-text.tsx",
+    "styles/particle-text.css"
+   ],
+   "exportName": "ParticleText",
+   "dependencies": [],
+   "needs": [
+    "core"
+   ],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "pattern-background",
+   "name": "cojeev-pattern-background",
+   "title": "Pattern background",
+   "description": "Eight distinct, lightweight backgrounds behind content, with a plain option and adjustable spacing, color and strength.",
+   "category": "fonds",
+   "file": "ui/pattern-background.tsx",
+   "files": [
+    "ui/pattern-background.tsx",
+    "styles/pattern-background.css"
+   ],
+   "exportName": "PatternBackground",
+   "dependencies": [],
+   "needs": [
+    "core"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-fonds-motifs"
+  },
+  {
+   "slug": "pebbles-background",
+   "name": "cojeev-pebbles-background",
+   "title": "Pebbles background",
+   "description": "Sparse, softly irregular pebble outlines distributed across the surface.",
+   "category": "fonds",
+   "file": "ui/pebbles-background.tsx",
+   "files": [
+    "ui/pebbles-background.tsx"
+   ],
+   "exportName": "PebblesBackground",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "pattern-background"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-arriere-plans"
+  },
+  {
+   "slug": "pie-chart",
+   "name": "cojeev-pie-chart",
+   "title": "Pie chart",
+   "description": "Show proportions using themed pie and donut layouts, with readable totals and segment inspection.",
+   "category": "graphiques",
+   "file": "ui/pie-chart.tsx",
+   "files": [
+    "ui/pie-chart.tsx",
+    "lib/chart-circular.tsx"
+   ],
+   "exportName": "PieChart",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "core",
+    "chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-secteurs"
+  },
+  {
+   "slug": "pixel-swap",
+   "name": "cojeev-pixel-swap",
+   "title": "Pixel Swap",
+   "description": "A staggered tile mask exchanges two compositions without duplicating their interactive content.",
+   "category": "effets",
+   "file": "ui/pixel-swap.tsx",
+   "files": [
+    "ui/pixel-swap.tsx",
+    "styles/pixel-swap.css"
+   ],
+   "exportName": "PixelSwap",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-effets"
+  },
+  {
+   "slug": "popover",
+   "name": "cojeev-popover",
+   "title": "Popover",
+   "description": "Places a dismissible panel next to a trigger for a small contextual task or set of controls.",
+   "category": "mise-en-page",
+   "file": "ui/popover.tsx",
+   "files": [
+    "ui/popover.tsx",
+    "styles/popover.css"
+   ],
+   "exportName": "Popover",
+   "dependencies": [
+    "class-variance-authority",
+    "@radix-ui/react-popover"
+   ],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-menus"
+  },
+  {
+   "slug": "presence",
+   "name": "cojeev-presence",
+   "title": "Presence",
+   "description": "MotionPresence keeps keyed children mounted for their exits. MotionSurface adds coordinated lifecycle states to an existing primitive.",
+   "category": "effets",
+   "file": "ui/presence.tsx",
+   "files": [
+    "ui/presence.tsx",
+    "styles/presence.css"
+   ],
+   "exportName": "MotionPresence",
+   "dependencies": [
+    "motion",
+    "@radix-ui/react-slot"
+   ],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "col-commentaires"
+  },
+  {
+   "slug": "profile-card",
+   "name": "cojeev-profile-card",
+   "title": "Profile card",
+   "description": "A reusable profile card composed from Cojeev base components.",
+   "category": "compositions",
+   "file": "ui/profile-card.tsx",
+   "files": [
+    "ui/profile-card.tsx"
+   ],
+   "exportName": "ProfileCard",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "organism-composition"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-cartes"
+  },
+  {
+   "slug": "progress",
+   "name": "cojeev-progress",
+   "title": "Progress",
+   "description": "One measured amount, explained as an inline task, a small report or connected milestones—with independent organic track geometry.",
+   "category": "retours",
+   "file": "ui/progress.tsx",
+   "files": [
+    "ui/progress.tsx",
+    "styles/progress.css"
+   ],
+   "exportName": "Progress",
+   "dependencies": [
+    "motion",
+    "class-variance-authority"
+   ],
+   "needs": [
+    "core"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-progression"
+  },
+  {
+   "slug": "questionnaire",
+   "name": "cojeev-questionnaire",
+   "title": "Questionnaire",
+   "description": "A little guided brief: open questions, a focused journey or a two-column worksheet with living choice marks and honest completion progress.",
+   "category": "formulaires",
+   "file": "ui/questionnaire.tsx",
+   "files": [
+    "ui/questionnaire.tsx",
+    "lib/selector.tsx",
+    "styles/questionnaire.css",
+    "styles/control-appearance.css"
+   ],
+   "exportName": "Questionnaire",
+   "dependencies": [
+    "class-variance-authority",
+    "motion"
+   ],
+   "needs": [
+    "core",
+    "label",
+    "progress"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-formulaires"
+  },
+  {
+   "slug": "radar-chart",
+   "name": "cojeev-radar-chart",
+   "title": "Radar chart",
+   "description": "Compare several dimensions with a shared radar scale and contextual series highlighting.",
+   "category": "graphiques",
+   "file": "ui/radar-chart.tsx",
+   "files": [
+    "ui/radar-chart.tsx"
+   ],
+   "exportName": "RadarChart",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "core",
+    "chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-radar"
+  },
+  {
+   "slug": "radial-chart",
+   "name": "cojeev-radial-chart",
+   "title": "Radial chart",
+   "description": "Show progress against a shared maximum using full rings or semicircles.",
+   "category": "graphiques",
+   "file": "ui/radial-chart.tsx",
+   "files": [
+    "ui/radial-chart.tsx",
+    "lib/chart-circular.tsx"
+   ],
+   "exportName": "RadialChart",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "core",
+    "chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-radial"
+  },
+  {
+   "slug": "radio-group",
+   "name": "cojeev-radio-group",
+   "title": "Radio group",
+   "description": "Lets users select one option from a labeled set of mutually exclusive choices.",
+   "category": "formulaires",
+   "file": "ui/radio-group.tsx",
+   "files": [
+    "ui/radio-group.tsx",
+    "lib/selector.tsx",
+    "styles/radio-group.css",
+    "styles/control-appearance.css",
+    "styles/choice-foundations.css"
+   ],
+   "exportName": "RadioGroup",
+   "dependencies": [
+    "class-variance-authority",
+    "@radix-ui/react-radio-group",
+    "motion"
+   ],
+   "needs": [
+    "core"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-cases"
+  },
+  {
+   "slug": "reading-trail",
+   "name": "cojeev-reading-trail",
+   "title": "Reading trail",
+   "description": "Keep your place with a connected spine, an expandable bookmark or a descriptive chapter overview—all following actual reading progress.",
+   "category": "navigation",
+   "file": "ui/reading-trail.tsx",
+   "files": [
+    "ui/reading-trail.tsx",
+    "styles/reading-trail.css"
+   ],
+   "exportName": "ReadingTrail",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "button",
+    "icon",
+    "collapsible"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-sommaires"
+  },
+  {
+   "slug": "resizable",
+   "name": "cojeev-resizable",
+   "title": "Resizable",
+   "description": "Divides a region into panels whose relative sizes can be adjusted with a separator.",
+   "category": "mise-en-page",
+   "file": "ui/resizable.tsx",
+   "files": [
+    "ui/resizable.tsx",
+    "styles/resizable.css"
+   ],
+   "exportName": "ResizablePanelGroup",
+   "dependencies": [
+    "class-variance-authority",
+    "react-resizable-panels"
+   ],
+   "needs": [
+    "core",
+    "scroll-area"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-bento"
+  },
+  {
+   "slug": "ripple-distortion",
+   "name": "cojeev-ripple-distortion",
+   "title": "Ripple Distortion",
+   "description": "Pointer impulses send expanding waves through a textured print.",
+   "category": "effets",
+   "file": "ui/ripple-distortion.tsx",
+   "files": [
+    "ui/ripple-distortion.tsx",
+    "lib/reference-field.tsx",
+    "styles/ripple-distortion.css"
+   ],
+   "exportName": "RippleDistortion",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "core"
+   ],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-effets"
+  },
+  {
+   "slug": "scroll-area",
+   "name": "cojeev-scroll-area",
+   "title": "Scroll Area",
+   "description": "Contains overflowing content in a bounded viewport with styled scrollbars.",
+   "category": "mise-en-page",
+   "file": "ui/scroll-area.tsx",
+   "files": [
+    "ui/scroll-area.tsx",
+    "styles/scroll-area.css"
+   ],
+   "exportName": "ScrollArea",
+   "dependencies": [
+    "motion",
+    "class-variance-authority",
+    "@radix-ui/react-scroll-area"
+   ],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-bento"
+  },
+  {
+   "slug": "scroll-expand",
+   "name": "cojeev-scroll-expand",
+   "title": "Scroll Expand",
+   "description": "A framed composition opens as native scroll or controlled progress advances.",
+   "category": "effets",
+   "file": "ui/scroll-expand.tsx",
+   "files": [
+    "ui/scroll-expand.tsx",
+    "styles/scroll-expand.css"
+   ],
+   "exportName": "ScrollExpand",
+   "dependencies": [],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-defilement"
+  },
+  {
+   "slug": "scroll-organism",
+   "name": "cojeev-scroll-organism",
+   "title": "Scroll organism",
+   "description": "A softly stretching companion driven by native document scrolling.",
+   "category": "effets",
+   "file": "ui/scroll-organism.tsx",
+   "files": [
+    "ui/scroll-organism.tsx",
+    "styles/scroll-organism.css"
+   ],
+   "exportName": "ScrollOrganism",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "core",
+    "shape"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-defilement"
+  },
+  {
+   "slug": "scroll-reveal",
+   "name": "cojeev-scroll-reveal",
+   "title": "Scroll Reveal",
+   "description": "Native scroll progress resolves word opacity and blur while leveling the phrase.",
+   "category": "typographie",
+   "file": "ui/scroll-reveal.tsx",
+   "files": [
+    "ui/scroll-reveal.tsx",
+    "styles/scroll-reveal.css"
+   ],
+   "exportName": "ScrollReveal",
+   "dependencies": [],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-defilement"
+  },
+  {
+   "slug": "select",
+   "name": "cojeev-select",
+   "title": "Select",
+   "description": "Opens a list of options from a trigger and stores one selected value.",
+   "category": "formulaires",
+   "file": "ui/select.tsx",
+   "files": [
+    "ui/select.tsx",
+    "styles/select.css",
+    "styles/control-appearance.css"
+   ],
+   "exportName": "Select",
+   "dependencies": [
+    "class-variance-authority",
+    "@radix-ui/react-select"
+   ],
+   "needs": [
+    "core",
+    "scroll-area",
+    "item-adornment",
+    "animated-icon",
+    "icon"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-listes"
+  },
+  {
+   "slug": "separator",
+   "name": "cojeev-separator",
+   "title": "Separator",
+   "description": "Divides adjacent content with a horizontal or vertical rule.",
+   "category": "mise-en-page",
+   "file": "ui/separator.tsx",
+   "files": [
+    "ui/separator.tsx",
+    "styles/separator.css"
+   ],
+   "exportName": "Separator",
+   "dependencies": [
+    "class-variance-authority"
+   ],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-cadres"
+  },
+  {
+   "slug": "shape",
+   "name": "cojeev-shape",
+   "title": "Shape studio",
+   "description": "One shape studio: twelve compatible living contours, layered artwork and the complete original mask inventory. Compose it here, then take the SVG or React code.",
+   "category": "affichage",
+   "file": "ui/shape.tsx",
+   "files": [
+    "ui/shape.tsx",
+    "styles/shape.css"
+   ],
+   "exportName": "Shape",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-icones"
+  },
+  {
+   "slug": "shape-artwork",
+   "name": "cojeev-shape-artwork",
+   "title": "Shape artwork",
+   "description": "An original SVG silhouette with a cast shadow and a rotated rear outline. The same vector layers power its live preview and standalone SVG export.",
+   "category": "effets",
+   "file": "ui/shape-artwork.tsx",
+   "files": [
+    "ui/shape-artwork.tsx",
+    "styles/shape-artwork.css"
+   ],
+   "exportName": "ShapeArtwork",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "core"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-objets"
+  },
+  {
+   "slug": "shape-scene",
+   "name": "cojeev-shape-scene",
+   "title": "Shape scene",
+   "description": "A tactile 3D composition made from Cojeev shapes, with a static fallback and motion preferences built in.",
+   "category": "sculptures",
+   "file": "ui/shape-scene.tsx",
+   "files": [
+    "ui/shape-scene.tsx",
+    "lib/sculpture-material.tsx",
+    "styles/shape-scene.css"
+   ],
+   "exportName": "ShapeScene",
+   "dependencies": [
+    "three@0.185.1"
+   ],
+   "needs": [
+    "core",
+    "shape"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-objets"
+  },
+  {
+   "slug": "sheet",
+   "name": "cojeev-sheet",
+   "title": "Sheet",
+   "description": "Opens a side surface for focused secondary content while the current page remains in place.",
+   "category": "mise-en-page",
+   "file": "ui/sheet.tsx",
+   "files": [
+    "ui/sheet.tsx",
+    "styles/sheet.css"
+   ],
+   "exportName": "Sheet",
+   "dependencies": [
+    "class-variance-authority",
+    "@radix-ui/react-dialog",
+    "@radix-ui/react-direction"
+   ],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-fenetres"
+  },
+  {
+   "slug": "sidebar",
+   "name": "cojeev-sidebar",
+   "title": "Sidebar",
+   "description": "A paper folio, a readable compact index and a motion drawer. Three calm ways to keep the same workspace within reach.",
+   "category": "navigation",
+   "file": "ui/sidebar.tsx",
+   "files": [
+    "ui/sidebar.tsx",
+    "styles/sidebar.css"
+   ],
+   "exportName": "Sidebar",
+   "dependencies": [
+    "@radix-ui/react-slot",
+    "class-variance-authority"
+   ],
+   "needs": [
+    "core",
+    "icon",
+    "button"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-laterales"
+  },
+  {
+   "slug": "skeleton",
+   "name": "cojeev-skeleton",
+   "title": "Skeleton",
+   "description": "Give unavailable content a useful outline: a reading page, a person or a board of ideas, with three quiet-safe paint effects.",
+   "category": "retours",
+   "file": "ui/skeleton.tsx",
+   "files": [
+    "ui/skeleton.tsx",
+    "styles/skeleton.css"
+   ],
+   "exportName": "Skeleton",
+   "dependencies": [
+    "class-variance-authority",
+    "motion"
+   ],
+   "needs": [
+    "core",
+    "card"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ch-squelettes"
+  },
+  {
+   "slug": "slider",
+   "name": "cojeev-slider",
+   "title": "Slider",
+   "description": "Adjusts one or more numeric values by moving labeled thumbs along a track.",
+   "category": "formulaires",
+   "file": "ui/slider.tsx",
+   "files": [
+    "ui/slider.tsx",
+    "styles/slider.css"
+   ],
+   "exportName": "Slider",
+   "dependencies": [
+    "motion",
+    "class-variance-authority",
+    "@radix-ui/react-slider"
+   ],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-curseurs"
+  },
+  {
+   "slug": "spinner",
+   "name": "cojeev-spinner",
+   "title": "Loading",
+   "description": "Three indeterminate signals: a morphing Bloom, gathering Orbit or handing-off Relay. The original small seed stays the default.",
+   "category": "retours",
+   "file": "ui/spinner.tsx",
+   "files": [
+    "ui/spinner.tsx",
+    "styles/spinner.css"
+   ],
+   "exportName": "Spinner",
+   "dependencies": [
+    "class-variance-authority",
+    "motion"
+   ],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ch-interface"
+  },
+  {
+   "slug": "sprouts-background",
+   "name": "cojeev-sprouts-background",
+   "title": "Sprouts background",
+   "description": "Small paired leaves and seed-like marks with plenty of open space.",
+   "category": "fonds",
+   "file": "ui/sprouts-background.tsx",
+   "files": [
+    "ui/sprouts-background.tsx"
+   ],
+   "exportName": "SproutsBackground",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "pattern-background"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-arriere-plans"
+  },
+  {
+   "slug": "strands",
+   "name": "cojeev-strands",
+   "title": "Strands",
+   "description": "A bundle of colored ribbons moves through a bounded sine field.",
+   "category": "fonds",
+   "file": "ui/strands.tsx",
+   "files": [
+    "ui/strands.tsx",
+    "lib/reference-field.tsx",
+    "styles/strands.css"
+   ],
+   "exportName": "Strands",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "core"
+   ],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-arriere-plans"
+  },
+  {
+   "slug": "sunwash-background",
+   "name": "cojeev-sunwash-background",
+   "title": "Sunwash background",
+   "description": "Broad, soft pools of color that leave the content in focus.",
+   "category": "fonds",
+   "file": "ui/sunwash-background.tsx",
+   "files": [
+    "ui/sunwash-background.tsx"
+   ],
+   "exportName": "SunwashBackground",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "pattern-background"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-arriere-plans"
+  },
+  {
+   "slug": "swapy",
+   "name": "cojeev-swapy",
+   "title": "Swapy",
+   "description": "Cards swap positions through a drag handle or keyboard controls and retain their order in React state.",
+   "category": "mise-en-page",
+   "file": "ui/swapy.tsx",
+   "files": [
+    "ui/swapy.tsx",
+    "styles/swapy.css"
+   ],
+   "exportName": "Swapy",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-bento"
+  },
+  {
+   "slug": "swarm-cursor",
+   "name": "cojeev-swarm-cursor",
+   "title": "Swarm Cursor",
+   "description": "A local flock of colored seeds follows the pointer and scatters on activation.",
+   "category": "effets",
+   "file": "ui/swarm-cursor.tsx",
+   "files": [
+    "ui/swarm-cursor.tsx",
+    "lib/reference-field.tsx",
+    "styles/swarm-cursor.css"
+   ],
+   "exportName": "SwarmCursor",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "core"
+   ],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-curseurs"
+  },
+  {
+   "slug": "switch",
+   "name": "cojeev-switch",
+   "title": "Switch",
+   "description": "Turns a named binary setting on or off.",
+   "category": "formulaires",
+   "file": "ui/switch.tsx",
+   "files": [
+    "ui/switch.tsx",
+    "styles/switch.css",
+    "styles/control-appearance.css",
+    "styles/choice-foundations.css"
+   ],
+   "exportName": "Switch",
+   "dependencies": [
+    "class-variance-authority",
+    "@radix-ui/react-switch"
+   ],
+   "needs": [
+    "core"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-interrupteurs"
+  },
+  {
+   "slug": "table",
+   "name": "cojeev-table",
+   "title": "Tables",
+   "description": "Scan a compact ledger, explore detailed records or compare them side by side. One Tables guide for native parts and the composed DataTable.",
+   "category": "affichage",
+   "file": "ui/table.tsx",
+   "files": [
+    "ui/table.tsx",
+    "styles/table.css"
+   ],
+   "exportName": "Table",
+   "dependencies": [
+    "class-variance-authority"
+   ],
+   "needs": [
+    "core",
+    "scroll-area"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "d-tableaux"
+  },
+  {
+   "slug": "tabs",
+   "name": "cojeev-tabs",
+   "title": "Tabs",
+   "description": "Switches between related content panels while keeping the available views visible.",
+   "category": "navigation",
+   "file": "ui/tabs.tsx",
+   "files": [
+    "ui/tabs.tsx",
+    "styles/tabs.css"
+   ],
+   "exportName": "Tabs",
+   "dependencies": [
+    "class-variance-authority",
+    "@radix-ui/react-tabs"
+   ],
+   "needs": [
+    "core",
+    "presence"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-onglets"
+  },
+  {
+   "slug": "target-cursor",
+   "name": "cojeev-target-cursor",
+   "title": "Target Cursor",
+   "description": "Local corner brackets follow real controls on hover and keyboard focus.",
+   "category": "effets",
+   "file": "ui/target-cursor.tsx",
+   "files": [
+    "ui/target-cursor.tsx",
+    "styles/target-cursor.css"
+   ],
+   "exportName": "TargetCursor",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-curseurs"
+  },
+  {
+   "slug": "text-reveal",
+   "name": "cojeev-text-reveal",
+   "title": "Text reveal",
+   "description": "Readable word, grapheme, phrase or measured-line arrivals with soft focus, fold and organic scale choices.",
+   "category": "typographie",
+   "file": "ui/text-reveal.tsx",
+   "files": [
+    "ui/text-reveal.tsx",
+    "styles/text-reveal.css"
+   ],
+   "exportName": "TextReveal",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-apparitions"
+  },
+  {
+   "slug": "text-ribbon",
+   "name": "cojeev-text-ribbon",
+   "title": "Text ribbon",
+   "description": "A measured phrase follows six original SVG paths, with direct manipulation and gentle changes of pace.",
+   "category": "typographie",
+   "file": "ui/text-ribbon.tsx",
+   "files": [
+    "ui/text-ribbon.tsx",
+    "styles/text-ribbon.css"
+   ],
+   "exportName": "TextRibbon",
+   "dependencies": [],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "textarea",
+   "name": "cojeev-textarea",
+   "title": "Textarea",
+   "description": "Collects multiline text and offers composer and character-count parts for longer input.",
+   "category": "formulaires",
+   "file": "ui/textarea.tsx",
+   "files": [
+    "ui/textarea.tsx",
+    "styles/textarea.css",
+    "styles/control-appearance.css"
+   ],
+   "exportName": "Textarea",
+   "dependencies": [
+    "class-variance-authority"
+   ],
+   "needs": [
+    "core",
+    "scroll-area"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-zones"
+  },
+  {
+   "slug": "toast",
+   "name": "cojeev-toast",
+   "title": "Toast",
+   "description": "Reports a brief outcome in a notification area without moving the user away from the current task.",
+   "category": "retours",
+   "file": "ui/toast.tsx",
+   "files": [
+    "ui/toast.tsx",
+    "styles/toast.css"
+   ],
+   "exportName": "Toast",
+   "dependencies": [
+    "class-variance-authority",
+    "@radix-ui/react-toast"
+   ],
+   "needs": [
+    "core",
+    "button",
+    "icon"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-notifications"
+  },
+  {
+   "slug": "toggle",
+   "name": "cojeev-toggle",
+   "title": "Toggle",
+   "description": "A small action with a lasting state: a toolbar tool, a paper bookmark or a descriptive preference. Native targets stay put while the painted surface responds.",
+   "category": "actions",
+   "file": "ui/toggle.tsx",
+   "files": [
+    "ui/toggle.tsx",
+    "styles/toggle.css",
+    "styles/control-appearance.css"
+   ],
+   "exportName": "Toggle",
+   "dependencies": [
+    "class-variance-authority",
+    "@radix-ui/react-toggle"
+   ],
+   "needs": [
+    "core"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-interrupteurs"
+  },
+  {
+   "slug": "toggle-group",
+   "name": "cojeev-toggle-group",
+   "title": "Toggle Group",
+   "description": "Groups pressable choices that can allow one or several selected values.",
+   "category": "actions",
+   "file": "ui/toggle-group.tsx",
+   "files": [
+    "ui/toggle-group.tsx",
+    "styles/toggle-group.css"
+   ],
+   "exportName": "ToggleGroup",
+   "dependencies": [
+    "class-variance-authority",
+    "@radix-ui/react-toggle-group"
+   ],
+   "needs": [
+    "core",
+    "toggle"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-segmentes"
+  },
+  {
+   "slug": "tooltip",
+   "name": "cojeev-tooltip",
+   "title": "Tooltip",
+   "description": "Precise ink callouts, useful keyboard hints and small paper annotations. Short explanations that appear where attention already is.",
+   "category": "affichage",
+   "file": "ui/tooltip.tsx",
+   "files": [
+    "ui/tooltip.tsx",
+    "styles/tooltip.css"
+   ],
+   "exportName": "Tooltip",
+   "dependencies": [
+    "class-variance-authority",
+    "@radix-ui/react-tooltip"
+   ],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-infobulles"
+  },
+  {
+   "slug": "tree",
+   "name": "cojeev-tree",
+   "title": "Tree",
+   "description": "A controlled branch ledger for supplied hierarchical data, with separate disclosure, selection and trailing actions.",
+   "category": "affichage",
+   "file": "ui/tree.tsx",
+   "files": [
+    "ui/tree.tsx",
+    "styles/tree.css"
+   ],
+   "exportName": "Tree",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "button",
+    "icon"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-arbres"
+  },
+  {
+   "slug": "typography",
+   "name": "cojeev-typography",
+   "title": "Typography",
+   "description": "Provides text roles for headings, body copy, metadata, values, and identifiers.",
+   "category": "typographie",
+   "file": "ui/typography.tsx",
+   "files": [
+    "ui/typography.tsx",
+    "styles/typography.css"
+   ],
+   "exportName": "Typography",
+   "dependencies": [
+    "class-variance-authority"
+   ],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-typographie"
+  },
+  {
+   "slug": "typography-vortex",
+   "name": "cojeev-typography-vortex",
+   "title": "Typography Vortex",
+   "description": "Nested rotating glyph rings with a local dissolution lens and a finite suction pulse.",
+   "category": "typographie",
+   "file": "ui/typography-vortex.tsx",
+   "files": [
+    "ui/typography-vortex.tsx",
+    "styles/typography-vortex.css"
+   ],
+   "exportName": "TypographyVortex",
+   "dependencies": [],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-typographie"
+  },
+  {
+   "slug": "variable-proximity",
+   "name": "cojeev-variable-proximity",
+   "title": "Variable Proximity",
+   "description": "Pointer distance changes the real variable-font weight of individual graphemes.",
+   "category": "typographie",
+   "file": "ui/variable-proximity.tsx",
+   "files": [
+    "ui/variable-proximity.tsx",
+    "styles/variable-proximity.css"
+   ],
+   "exportName": "VariableProximity",
+   "dependencies": [],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "warp-text",
+   "name": "cojeev-warp-text",
+   "title": "Warp Text",
+   "description": "Rendered text deforms through a slowly changing noise displacement.",
+   "category": "typographie",
+   "file": "ui/warp-text.tsx",
+   "files": [
+    "ui/warp-text.tsx",
+    "styles/warp-text.css"
+   ],
+   "exportName": "WarpText",
+   "dependencies": [],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "wave-wipe",
+   "name": "cojeev-wave-wipe",
+   "title": "Wave Wipe",
+   "description": "An organic wave rises across caller content to reveal the next scene.",
+   "category": "effets",
+   "file": "ui/wave-wipe.tsx",
+   "files": [
+    "ui/wave-wipe.tsx",
+    "styles/wave-wipe.css"
+   ],
+   "exportName": "WaveWipe",
+   "dependencies": [],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-transitions"
+  },
+  {
+   "slug": "weave-background",
+   "name": "cojeev-weave-background",
+   "title": "Weave background",
+   "description": "Interlaced thread-like strokes with visible over-and-under crossings.",
+   "category": "fonds",
+   "file": "ui/weave-background.tsx",
+   "files": [
+    "ui/weave-background.tsx"
+   ],
+   "exportName": "WeaveBackground",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "pattern-background"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-fonds-motifs"
+  },
+  {
+   "slug": "word-relay",
+   "name": "cojeev-word-relay",
+   "title": "Word relay",
+   "description": "Exchanges phrases, words or letters inside a stable wrapping footprint, with interruptible motion and explicit navigation.",
+   "category": "typographie",
+   "file": "ui/word-relay.tsx",
+   "files": [
+    "ui/word-relay.tsx",
+    "styles/word-relay.css"
+   ],
+   "exportName": "WordRelay",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "word-stream",
+   "name": "cojeev-word-stream",
+   "title": "Word Stream",
+   "description": "Phrases build word by word, drift left and run out before the final phrase holds.",
+   "category": "typographie",
+   "file": "ui/word-stream.tsx",
+   "files": [
+    "ui/word-stream.tsx",
+    "styles/word-stream.css"
+   ],
+   "exportName": "WordStream",
+   "dependencies": [],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "work-side-panel",
+   "name": "cojeev-work-side-panel",
+   "title": "Work side panel",
+   "description": "A reusable work side panel composed from Cojeev base components.",
+   "category": "compositions",
+   "file": "ui/work-side-panel.tsx",
+   "files": [
+    "ui/work-side-panel.tsx"
+   ],
+   "exportName": "WorkSidePanel",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "organism-composition"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "col-projets"
+  },
+  {
+   "slug": "writing-caret",
+   "name": "cojeev-writing-caret",
+   "title": "Writing caret",
+   "description": "A quiet writing mark with a short, deliberate blink sequence.",
+   "category": "typographie",
+   "file": "ui/writing-caret.tsx",
+   "files": [
+    "ui/writing-caret.tsx",
+    "styles/writing-caret.css"
+   ],
+   "exportName": "WritingCaret",
+   "dependencies": [],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-zones"
+  },
+  {
+   "slug": "zoom-words",
+   "name": "cojeev-zoom-words",
+   "title": "Zoom Words",
+   "description": "An enlarged camera follows measured centers along a growing word line.",
+   "category": "typographie",
+   "file": "ui/zoom-words.tsx",
+   "files": [
+    "ui/zoom-words.tsx",
+    "styles/zoom-words.css"
+   ],
+   "exportName": "ZoomWords",
+   "dependencies": [],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  }
+ ]
+}

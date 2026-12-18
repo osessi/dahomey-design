@@ -1,0 +1,202 @@
+/*
+ * Item page: tones, code colours and the circuit table of contents.
+ * Everything is scoped to .dh-item so it drops into the docs shell as is.
+ */
+.dh-item {
+  --hair: rgb(245 246 240 / 0.08);
+  --soft: color-mix(in srgb, var(--primary) 14%, transparent);
+  /* Brand colours lifted toward the text colour, so they read on any surface. */
+  --ink-1: color-mix(in oklab, var(--primary) 78%, var(--foreground));
+  --ink-2: color-mix(in oklab, var(--brand-2) 70%, var(--foreground));
+  --ink-3: color-mix(in oklab, var(--brand-3) 72%, var(--foreground));
+  font-size: 14px;
+  line-height: 1.55;
+}
+[data-theme="light"] .dh-item {
+  --hair: rgb(23 23 20 / 0.1);
+  --ink-1: color-mix(in oklab, var(--primary) 82%, var(--foreground));
+  --ink-2: color-mix(in oklab, var(--brand-2) 78%, var(--foreground));
+  --ink-3: color-mix(in oklab, var(--brand-3) 62%, var(--foreground));
+}
+
+.dh-item section[id] {
+  scroll-margin-top: 80px;
+}
+
+/* ---------- code ---------- */
+.dh-code {
+  margin: 0;
+  font: 13px/1.7 var(--font-mono);
+  tab-size: 2;
+  white-space: pre;
+  color: var(--foreground);
+}
+.dh-code-line {
+  display: block;
+  min-height: 1.7em;
+}
+.dh-item .hl-k {
+  color: var(--ink-2);
+}
+.dh-item .hl-s {
+  color: var(--ink-3);
+}
+.dh-item .hl-t {
+  color: var(--ink-1);
+}
+.dh-item .hl-n {
+  color: var(--ink-3);
+}
+.dh-item .hl-a {
+  color: color-mix(in oklab, var(--foreground) 78%, var(--muted-foreground));
+}
+.dh-item .hl-f {
+  color: var(--foreground);
+}
+.dh-item .hl-c {
+  color: var(--faint);
+}
+.dh-item .hl-p {
+  color: var(--muted-foreground);
+}
+
+/* ---------- live editor (CodeMirror) ---------- */
+.dh-item .cm-editor {
+  background: transparent;
+  font: 13px/1.7 var(--font-mono);
+  outline: none;
+}
+.dh-item .cm-editor .cm-scroller {
+  font: inherit;
+  line-height: 1.7;
+}
+.dh-item .cm-editor .cm-content {
+  padding: 16px 0;
+  caret-color: var(--primary);
+}
+.dh-item .cm-editor .cm-line {
+  padding: 0 20px 0 6px;
+}
+.dh-item .cm-editor .cm-gutters {
+  background: transparent;
+  border: 0;
+  color: var(--faint);
+  padding-left: 10px;
+}
+.dh-item .cm-editor .cm-lineNumbers .cm-gutterElement {
+  min-width: 24px;
+  padding: 0 6px 0 0;
+  font-size: 11.5px;
+}
+.dh-item .cm-editor .cm-activeLine,
+.dh-item .cm-editor .cm-activeLineGutter {
+  background: color-mix(in srgb, var(--foreground) 3.5%, transparent);
+}
+.dh-item .cm-editor .cm-activeLineGutter {
+  color: var(--foreground);
+}
+.dh-item .cm-editor .cm-cursor {
+  border-left: 2px solid var(--primary);
+}
+.dh-item .cm-editor .cm-selectionBackground,
+.dh-item .cm-editor.cm-focused .cm-selectionBackground,
+.dh-item .cm-editor .cm-content ::selection {
+  background: color-mix(in srgb, var(--primary) 28%, transparent) !important;
+}
+.dh-item .cm-editor .cm-matchingBracket {
+  background: color-mix(in srgb, var(--primary) 18%, transparent);
+  outline: 0;
+}
+.dh-item .cm-editor.cm-focused {
+  outline: none;
+}
+
+/* ---------- tabs inside cards (the shared look comes from .dh-seg-tabs) ---------- */
+.dh-card-tabs[data-slot="tabs-list"] {
+  height: 32px;
+}
+.dh-card-tabs [data-slot="tabs-trigger"] {
+  padding-inline: 12px;
+}
+
+/* ---------- circuit table of contents ---------- */
+.dh-circuit-trace {
+  stroke: var(--hair);
+  stroke-width: 1.5;
+  fill: none;
+}
+.dh-circuit-lit {
+  stroke: var(--primary);
+  stroke-width: 1.5;
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  /* The one glow the style allows: the lit trace. */
+  filter: drop-shadow(0 0 4px var(--primary));
+  transition: stroke-dashoffset 0.6s cubic-bezier(0.6, 0, 0.2, 1);
+}
+.dh-circuit-node {
+  fill: var(--background);
+  stroke: var(--hair);
+  stroke-width: 1.5;
+  transition: fill 0.3s, stroke 0.3s;
+}
+.dh-circuit-node[data-lit] {
+  stroke: color-mix(in srgb, var(--primary) 55%, transparent);
+}
+.dh-circuit-node[data-active] {
+  stroke: var(--primary);
+  fill: var(--primary);
+  filter: drop-shadow(0 0 5px var(--primary));
+}
+.dh-circuit-spark {
+  fill: #fff;
+  filter: drop-shadow(0 0 4px var(--primary));
+}
+[data-theme="light"] .dh-circuit-spark {
+  fill: var(--primary);
+}
+@media (prefers-reduced-motion: reduce) {
+  .dh-circuit-lit,
+  .dh-circuit-node {
+    transition: none;
+  }
+  .dh-circuit-spark {
+    display: none;
+  }
+}
+
+/* ---------- theme cards: « Choisir » on hover, « Actif » when selected ---------- */
+.dh-theme-card .dh-theme-tag {
+  opacity: 0;
+  transform: translateY(2px);
+  transition: opacity 0.2s, transform 0.2s, background-color 0.25s, color 0.25s;
+}
+.dh-theme-card:hover .dh-theme-tag,
+.dh-theme-card:focus-visible .dh-theme-tag,
+.dh-theme-card[data-active] .dh-theme-tag {
+  opacity: 1;
+  transform: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .dh-theme-card .dh-theme-tag {
+    transition: none;
+  }
+}
+
+/* Preview frame in mobile mode. */
+.dh-frame-mobile {
+  width: min(390px, 100%);
+}
+
+/* Fullscreen preview. */
+.dh-view:fullscreen {
+  background: var(--background);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  border-radius: 0;
+}
+.dh-view:fullscreen .dh-canvas {
+  flex: 1;
+}

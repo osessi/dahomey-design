@@ -1,0 +1,5728 @@
+{
+ "id": "evilcharts",
+ "name": "EvilCharts",
+ "homepage": "https://evilcharts.com",
+ "licence": {
+  "spdx": "MIT",
+  "copyright": "Copyright (c) 2026 Gurbinder",
+  "url": "https://github.com/legions-developer/evilcharts"
+ },
+ "page": {
+  "route": "evilcharts",
+  "title": "EvilCharts",
+  "section": "graphiques",
+  "icon": "evilcharts",
+  "lead": "graphiques Recharts et ECharts : aires, lignes, barres, composés, radar, secteurs, radial, Sankey et cartes de chaleur, chacun dans ses variantes (infobulles, légendes, sélection, chargement)."
+ },
+ "preview": {
+  "size": "md",
+  "interactive": true,
+  "frame": [
+   720,
+   420
+  ]
+ },
+ "count": 283,
+ "categories": [
+  {
+   "id": "area",
+   "label": "Aires",
+   "count": 42
+  },
+  {
+   "id": "line",
+   "label": "Lignes",
+   "count": 58
+  },
+  {
+   "id": "bar",
+   "label": "Barres",
+   "count": 42
+  },
+  {
+   "id": "composed",
+   "label": "Composés",
+   "count": 25
+  },
+  {
+   "id": "radar",
+   "label": "Radar",
+   "count": 10
+  },
+  {
+   "id": "pie",
+   "label": "Secteurs",
+   "count": 15
+  },
+  {
+   "id": "radial",
+   "label": "Radial",
+   "count": 7
+  },
+  {
+   "id": "sankey",
+   "label": "Sankey",
+   "count": 15
+  },
+  {
+   "id": "heatmap",
+   "label": "Cartes de chaleur",
+   "count": 13
+  },
+  {
+   "id": "blocs",
+   "label": "Blocs",
+   "count": 27
+  },
+  {
+   "id": "base",
+   "label": "Composants de base",
+   "count": 29
+  }
+ ],
+ "items": [
+  {
+   "slug": "recharts-chart",
+   "name": "evil-recharts-chart",
+   "title": "Chart (ECharts)",
+   "description": "",
+   "category": "base",
+   "file": "ui/recharts-chart.tsx",
+   "files": [
+    "ui/recharts-chart.tsx"
+   ],
+   "exportName": "ChartContainer",
+   "dependencies": [
+    "recharts"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "g-base"
+  },
+  {
+   "slug": "recharts-tooltip",
+   "name": "evil-recharts-tooltip",
+   "title": "Tooltip (ECharts)",
+   "description": "",
+   "category": "base",
+   "file": "ui/recharts-tooltip.tsx",
+   "files": [
+    "ui/recharts-tooltip.tsx"
+   ],
+   "exportName": "ChartTooltip",
+   "dependencies": [
+    "recharts"
+   ],
+   "needs": [],
+   "review": [
+    "gradient",
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-base"
+  },
+  {
+   "slug": "recharts-legend",
+   "name": "evil-recharts-legend",
+   "title": "Legend (ECharts)",
+   "description": "",
+   "category": "base",
+   "file": "ui/recharts-legend.tsx",
+   "files": [
+    "ui/recharts-legend.tsx"
+   ],
+   "exportName": "ChartLegend",
+   "dependencies": [
+    "recharts"
+   ],
+   "needs": [],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-base"
+  },
+  {
+   "slug": "recharts-dot",
+   "name": "evil-recharts-dot",
+   "title": "Dot (ECharts)",
+   "description": "",
+   "category": "base",
+   "file": "ui/recharts-dot.tsx",
+   "files": [
+    "ui/recharts-dot.tsx"
+   ],
+   "exportName": "ChartDot",
+   "dependencies": [
+    "recharts"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "g-base"
+  },
+  {
+   "slug": "recharts-brush",
+   "name": "evil-recharts-brush",
+   "title": "Brush (ECharts)",
+   "description": "",
+   "category": "base",
+   "file": "ui/recharts-brush.tsx",
+   "files": [
+    "ui/recharts-brush.tsx"
+   ],
+   "exportName": "Brush",
+   "dependencies": [
+    "recharts"
+   ],
+   "needs": [
+    "recharts-chart"
+   ],
+   "review": [
+    "gradient",
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-base"
+  },
+  {
+   "slug": "recharts-background",
+   "name": "evil-recharts-background",
+   "title": "Background (ECharts)",
+   "description": "",
+   "category": "base",
+   "file": "ui/recharts-background.tsx",
+   "files": [
+    "ui/recharts-background.tsx"
+   ],
+   "exportName": "ChartBackground",
+   "dependencies": [
+    "recharts"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "g-base"
+  },
+  {
+   "slug": "echarts-chart",
+   "name": "evil-echarts-chart",
+   "title": "Chart (ECharts)",
+   "description": "",
+   "category": "base",
+   "file": "ui/echarts-chart.tsx",
+   "files": [
+    "ui/echarts-chart.tsx"
+   ],
+   "exportName": "ECHARTS_RENDERERS",
+   "dependencies": [
+    "echarts"
+   ],
+   "needs": [],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-base"
+  },
+  {
+   "slug": "echarts-tooltip",
+   "name": "evil-echarts-tooltip",
+   "title": "Tooltip (ECharts)",
+   "description": "",
+   "category": "base",
+   "file": "ui/echarts-tooltip.tsx",
+   "files": [
+    "ui/echarts-tooltip.tsx"
+   ],
+   "exportName": null,
+   "dependencies": [
+    "echarts"
+   ],
+   "needs": [
+    "echarts-chart"
+   ],
+   "review": [
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-base"
+  },
+  {
+   "slug": "echarts-legend",
+   "name": "evil-echarts-legend",
+   "title": "Legend (ECharts)",
+   "description": "",
+   "category": "base",
+   "file": "ui/echarts-legend.tsx",
+   "files": [
+    "ui/echarts-legend.tsx"
+   ],
+   "exportName": "LegendIndicator",
+   "dependencies": [],
+   "needs": [
+    "echarts-chart"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-base"
+  },
+  {
+   "slug": "echarts-dot",
+   "name": "evil-echarts-dot",
+   "title": "Dot (ECharts)",
+   "description": "",
+   "category": "base",
+   "file": "ui/echarts-dot.tsx",
+   "files": [
+    "ui/echarts-dot.tsx"
+   ],
+   "exportName": "DOT_SIZES",
+   "dependencies": [
+    "echarts"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "g-base"
+  },
+  {
+   "slug": "echarts-brush",
+   "name": "evil-echarts-brush",
+   "title": "Brush (ECharts)",
+   "description": "",
+   "category": "base",
+   "file": "ui/echarts-brush.tsx",
+   "files": [
+    "ui/echarts-brush.tsx"
+   ],
+   "exportName": "Brush",
+   "dependencies": [
+    "echarts"
+   ],
+   "needs": [
+    "echarts-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-base"
+  },
+  {
+   "slug": "echarts-area-chart",
+   "name": "evil-echarts-area-chart",
+   "title": "Graphique aires (ECharts)",
+   "description": "Area chart component rendered with Apache ECharts",
+   "category": "base",
+   "file": "charts/echarts-area-chart.tsx",
+   "files": [
+    "charts/echarts-area-chart.tsx"
+   ],
+   "exportName": "EChartsAreaChart",
+   "dependencies": [
+    "echarts",
+    "motion"
+   ],
+   "needs": [
+    "echarts-chart",
+    "echarts-tooltip",
+    "echarts-legend",
+    "echarts-dot",
+    "echarts-brush"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-base"
+  },
+  {
+   "slug": "echarts-line-chart",
+   "name": "evil-echarts-line-chart",
+   "title": "Graphique lignes (ECharts)",
+   "description": "Line chart component rendered with Apache ECharts",
+   "category": "base",
+   "file": "charts/echarts-line-chart.tsx",
+   "files": [
+    "charts/echarts-line-chart.tsx"
+   ],
+   "exportName": "EChartsLineChart",
+   "dependencies": [
+    "echarts",
+    "motion"
+   ],
+   "needs": [
+    "echarts-chart",
+    "echarts-dot",
+    "echarts-tooltip",
+    "echarts-legend",
+    "echarts-brush"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-base"
+  },
+  {
+   "slug": "echarts-bar-chart",
+   "name": "evil-echarts-bar-chart",
+   "title": "Graphique barres (ECharts)",
+   "description": "Bar chart component rendered with Apache ECharts",
+   "category": "base",
+   "file": "charts/echarts-bar-chart.tsx",
+   "files": [
+    "charts/echarts-bar-chart.tsx"
+   ],
+   "exportName": "EChartsBarChart",
+   "dependencies": [
+    "echarts",
+    "motion"
+   ],
+   "needs": [
+    "echarts-chart",
+    "echarts-tooltip",
+    "echarts-dot",
+    "echarts-legend",
+    "echarts-brush"
+   ],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-base"
+  },
+  {
+   "slug": "echarts-composed-chart",
+   "name": "evil-echarts-composed-chart",
+   "title": "Graphique composé (ECharts)",
+   "description": "Composed chart component rendered with Apache ECharts",
+   "category": "base",
+   "file": "charts/echarts-composed-chart.tsx",
+   "files": [
+    "charts/echarts-composed-chart.tsx"
+   ],
+   "exportName": "EChartsComposedChart",
+   "dependencies": [
+    "echarts",
+    "motion"
+   ],
+   "needs": [
+    "echarts-chart",
+    "echarts-tooltip",
+    "echarts-dot",
+    "echarts-legend",
+    "echarts-brush"
+   ],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-base"
+  },
+  {
+   "slug": "echarts-radar-chart",
+   "name": "evil-echarts-radar-chart",
+   "title": "Graphique radar (ECharts)",
+   "description": "Radar chart component rendered with Apache ECharts",
+   "category": "base",
+   "file": "charts/echarts-radar-chart.tsx",
+   "files": [
+    "charts/echarts-radar-chart.tsx"
+   ],
+   "exportName": "EChartsRadarChart",
+   "dependencies": [
+    "echarts",
+    "motion"
+   ],
+   "needs": [
+    "echarts-chart",
+    "echarts-tooltip",
+    "echarts-dot",
+    "echarts-legend"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-base"
+  },
+  {
+   "slug": "echarts-pie-chart",
+   "name": "evil-echarts-pie-chart",
+   "title": "Graphique secteurs (ECharts)",
+   "description": "Pie chart component rendered with Apache ECharts",
+   "category": "base",
+   "file": "charts/echarts-pie-chart.tsx",
+   "files": [
+    "charts/echarts-pie-chart.tsx"
+   ],
+   "exportName": "EChartsPieChart",
+   "dependencies": [
+    "echarts",
+    "motion"
+   ],
+   "needs": [
+    "echarts-chart",
+    "echarts-tooltip",
+    "echarts-legend"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-base"
+  },
+  {
+   "slug": "echarts-radial-chart",
+   "name": "evil-echarts-radial-chart",
+   "title": "Graphique radial (ECharts)",
+   "description": "Radial chart component rendered with Apache ECharts",
+   "category": "base",
+   "file": "charts/echarts-radial-chart.tsx",
+   "files": [
+    "charts/echarts-radial-chart.tsx"
+   ],
+   "exportName": "EChartsRadialChart",
+   "dependencies": [
+    "echarts",
+    "motion"
+   ],
+   "needs": [
+    "echarts-chart",
+    "echarts-tooltip",
+    "echarts-legend"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-base"
+  },
+  {
+   "slug": "echarts-sankey-chart",
+   "name": "evil-echarts-sankey-chart",
+   "title": "Graphique Sankey (ECharts)",
+   "description": "Sankey chart component rendered with Apache ECharts",
+   "category": "base",
+   "file": "charts/echarts-sankey-chart.tsx",
+   "files": [
+    "charts/echarts-sankey-chart.tsx"
+   ],
+   "exportName": "EChartsSankeyChart",
+   "dependencies": [
+    "echarts",
+    "motion"
+   ],
+   "needs": [
+    "echarts-chart",
+    "echarts-tooltip"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-base"
+  },
+  {
+   "slug": "echarts-heatmap-chart",
+   "name": "evil-echarts-heatmap-chart",
+   "title": "Graphique carte de chaleur (ECharts)",
+   "description": "Calendar heatmap component rendered with Apache ECharts — GitHub contribution graph style",
+   "category": "base",
+   "file": "charts/echarts-heatmap-chart.tsx",
+   "files": [
+    "charts/echarts-heatmap-chart.tsx"
+   ],
+   "exportName": "EChartsHeatmapChart",
+   "dependencies": [
+    "echarts",
+    "motion"
+   ],
+   "needs": [
+    "echarts-chart",
+    "echarts-tooltip"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-base"
+  },
+  {
+   "slug": "recharts-area-chart",
+   "name": "evil-recharts-area-chart",
+   "title": "Graphique aires (ECharts)",
+   "description": "Area chart component",
+   "category": "base",
+   "file": "charts/recharts-area-chart.tsx",
+   "files": [
+    "charts/recharts-area-chart.tsx"
+   ],
+   "exportName": "EvilAreaChart",
+   "dependencies": [
+    "recharts",
+    "motion"
+   ],
+   "needs": [
+    "recharts-chart",
+    "recharts-tooltip",
+    "recharts-legend",
+    "recharts-dot",
+    "recharts-brush",
+    "recharts-background"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-base"
+  },
+  {
+   "slug": "recharts-line-chart",
+   "name": "evil-recharts-line-chart",
+   "title": "Graphique lignes (ECharts)",
+   "description": "Line chart component",
+   "category": "base",
+   "file": "charts/recharts-line-chart.tsx",
+   "files": [
+    "charts/recharts-line-chart.tsx"
+   ],
+   "exportName": "EvilLineChart",
+   "dependencies": [
+    "recharts",
+    "motion"
+   ],
+   "needs": [
+    "recharts-chart",
+    "recharts-tooltip",
+    "recharts-legend",
+    "recharts-dot",
+    "recharts-brush",
+    "recharts-background"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-base"
+  },
+  {
+   "slug": "recharts-bar-chart",
+   "name": "evil-recharts-bar-chart",
+   "title": "Graphique barres (ECharts)",
+   "description": "Bar chart component",
+   "category": "base",
+   "file": "charts/recharts-bar-chart.tsx",
+   "files": [
+    "charts/recharts-bar-chart.tsx"
+   ],
+   "exportName": "EvilBarChart",
+   "dependencies": [
+    "recharts",
+    "motion"
+   ],
+   "needs": [
+    "recharts-chart",
+    "recharts-tooltip",
+    "recharts-legend",
+    "recharts-brush",
+    "recharts-background"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-base"
+  },
+  {
+   "slug": "recharts-composed-chart",
+   "name": "evil-recharts-composed-chart",
+   "title": "Graphique composé (ECharts)",
+   "description": "Composed chart component combining bar and line charts",
+   "category": "base",
+   "file": "charts/recharts-composed-chart.tsx",
+   "files": [
+    "charts/recharts-composed-chart.tsx"
+   ],
+   "exportName": "EvilComposedChart",
+   "dependencies": [
+    "recharts",
+    "motion"
+   ],
+   "needs": [
+    "recharts-chart",
+    "recharts-tooltip",
+    "recharts-legend",
+    "recharts-dot",
+    "recharts-brush",
+    "recharts-background"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-base"
+  },
+  {
+   "slug": "recharts-pie-chart",
+   "name": "evil-recharts-pie-chart",
+   "title": "Graphique secteurs (ECharts)",
+   "description": "Pie chart component with donut, gradient, and glow effects",
+   "category": "base",
+   "file": "charts/recharts-pie-chart.tsx",
+   "files": [
+    "charts/recharts-pie-chart.tsx"
+   ],
+   "exportName": "EvilPieChart",
+   "dependencies": [
+    "recharts",
+    "motion"
+   ],
+   "needs": [
+    "recharts-chart",
+    "recharts-tooltip",
+    "recharts-legend",
+    "recharts-background"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-base"
+  },
+  {
+   "slug": "recharts-radial-chart",
+   "name": "evil-recharts-radial-chart",
+   "title": "Graphique radial (ECharts)",
+   "description": "Radial bar chart component with full and semi-circle variants",
+   "category": "base",
+   "file": "charts/recharts-radial-chart.tsx",
+   "files": [
+    "charts/recharts-radial-chart.tsx"
+   ],
+   "exportName": "EvilRadialChart",
+   "dependencies": [
+    "recharts",
+    "motion"
+   ],
+   "needs": [
+    "recharts-chart",
+    "recharts-tooltip",
+    "recharts-legend",
+    "recharts-background"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-base"
+  },
+  {
+   "slug": "recharts-radar-chart",
+   "name": "evil-recharts-radar-chart",
+   "title": "Graphique radar (ECharts)",
+   "description": "Radar chart component with filled and lines variants",
+   "category": "base",
+   "file": "charts/recharts-radar-chart.tsx",
+   "files": [
+    "charts/recharts-radar-chart.tsx"
+   ],
+   "exportName": "EvilRadarChart",
+   "dependencies": [
+    "recharts",
+    "motion"
+   ],
+   "needs": [
+    "recharts-chart",
+    "recharts-tooltip",
+    "recharts-legend",
+    "recharts-dot",
+    "recharts-background"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-base"
+  },
+  {
+   "slug": "recharts-sankey-chart",
+   "name": "evil-recharts-sankey-chart",
+   "title": "Graphique Sankey (ECharts)",
+   "description": "Sankey chart component for visualizing flow data with nodes and links",
+   "category": "base",
+   "file": "charts/recharts-sankey-chart.tsx",
+   "files": [
+    "charts/recharts-sankey-chart.tsx"
+   ],
+   "exportName": "EvilSankeyChart",
+   "dependencies": [
+    "recharts",
+    "motion"
+   ],
+   "needs": [
+    "recharts-chart",
+    "recharts-tooltip",
+    "recharts-background"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-base"
+  },
+  {
+   "slug": "recharts-heatmap-chart",
+   "name": "evil-recharts-heatmap-chart",
+   "title": "Graphique carte de chaleur (ECharts)",
+   "description": "Calendar heatmap component rendered with Recharts — GitHub contribution graph style",
+   "category": "base",
+   "file": "charts/recharts-heatmap-chart.tsx",
+   "files": [
+    "charts/recharts-heatmap-chart.tsx"
+   ],
+   "exportName": "EvilHeatmapChart",
+   "dependencies": [
+    "recharts",
+    "motion"
+   ],
+   "needs": [
+    "recharts-chart",
+    "recharts-tooltip"
+   ],
+   "review": [
+    "gradient",
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-base"
+  },
+  {
+   "slug": "ex-hover-highlight-echarts-area-chart",
+   "name": "evil-ex-hover-highlight-echarts-area-chart",
+   "title": "Hover highlight, aires (ECharts)",
+   "description": "",
+   "category": "area",
+   "file": "examples/echarts/ex-hover-highlight-echarts-area-chart.tsx",
+   "files": [
+    "examples/echarts/ex-hover-highlight-echarts-area-chart.tsx"
+   ],
+   "exportName": "EChartsExampleAreaChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-area-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-aires"
+  },
+  {
+   "slug": "ex-echarts-area-chart",
+   "name": "evil-ex-echarts-area-chart",
+   "title": "Par défaut, aires (ECharts)",
+   "description": "",
+   "category": "area",
+   "file": "examples/echarts/ex-echarts-area-chart.tsx",
+   "files": [
+    "examples/echarts/ex-echarts-area-chart.tsx"
+   ],
+   "exportName": "EChartsExampleAreaChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-area-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-aires"
+  },
+  {
+   "slug": "ex-svg-renderer-echarts-area-chart",
+   "name": "evil-ex-svg-renderer-echarts-area-chart",
+   "title": "Svg renderer, aires (ECharts)",
+   "description": "",
+   "category": "area",
+   "file": "examples/echarts/ex-svg-renderer-echarts-area-chart.tsx",
+   "files": [
+    "examples/echarts/ex-svg-renderer-echarts-area-chart.tsx"
+   ],
+   "exportName": "EChartsSvgRendererAreaChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-area-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-aires"
+  },
+  {
+   "slug": "ex-brush-echarts-area-chart",
+   "name": "evil-ex-brush-echarts-area-chart",
+   "title": "Brush, aires (ECharts)",
+   "description": "",
+   "category": "area",
+   "file": "examples/echarts/ex-brush-echarts-area-chart.tsx",
+   "files": [
+    "examples/echarts/ex-brush-echarts-area-chart.tsx"
+   ],
+   "exportName": "EChartsExampleBrushAreaChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-area-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-aires"
+  },
+  {
+   "slug": "ex-buffer-echarts-area-chart",
+   "name": "evil-ex-buffer-echarts-area-chart",
+   "title": "Buffer, aires (ECharts)",
+   "description": "",
+   "category": "area",
+   "file": "examples/echarts/ex-buffer-echarts-area-chart.tsx",
+   "files": [
+    "examples/echarts/ex-buffer-echarts-area-chart.tsx"
+   ],
+   "exportName": "EChartsExampleAreaChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-area-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-aires"
+  },
+  {
+   "slug": "ex-hover-reveal-echarts-area-chart",
+   "name": "evil-ex-hover-reveal-echarts-area-chart",
+   "title": "Hover reveal, aires (ECharts)",
+   "description": "",
+   "category": "area",
+   "file": "examples/echarts/ex-hover-reveal-echarts-area-chart.tsx",
+   "files": [
+    "examples/echarts/ex-hover-reveal-echarts-area-chart.tsx"
+   ],
+   "exportName": "EChartsExampleAreaChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-area-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-aires"
+  },
+  {
+   "slug": "ex-animated-dashed-stroke-echarts-area-chart",
+   "name": "evil-ex-animated-dashed-stroke-echarts-area-chart",
+   "title": "Animated dashed stroke, aires (ECharts)",
+   "description": "",
+   "category": "area",
+   "file": "examples/echarts/ex-animated-dashed-stroke-echarts-area-chart.tsx",
+   "files": [
+    "examples/echarts/ex-animated-dashed-stroke-echarts-area-chart.tsx"
+   ],
+   "exportName": "EChartsExampleAreaChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-area-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-aires"
+  },
+  {
+   "slug": "ex-bump-curve-type-echarts-area-chart",
+   "name": "evil-ex-bump-curve-type-echarts-area-chart",
+   "title": "Bump curve type, aires (ECharts)",
+   "description": "",
+   "category": "area",
+   "file": "examples/echarts/ex-bump-curve-type-echarts-area-chart.tsx",
+   "files": [
+    "examples/echarts/ex-bump-curve-type-echarts-area-chart.tsx"
+   ],
+   "exportName": "EChartsExampleAreaChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-area-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-aires"
+  },
+  {
+   "slug": "ex-dashed-stroke-echarts-area-chart",
+   "name": "evil-ex-dashed-stroke-echarts-area-chart",
+   "title": "Dashed stroke, aires (ECharts)",
+   "description": "",
+   "category": "area",
+   "file": "examples/echarts/ex-dashed-stroke-echarts-area-chart.tsx",
+   "files": [
+    "examples/echarts/ex-dashed-stroke-echarts-area-chart.tsx"
+   ],
+   "exportName": "EChartsExampleAreaChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-area-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-aires"
+  },
+  {
+   "slug": "ex-default-type-echarts-area-chart",
+   "name": "evil-ex-default-type-echarts-area-chart",
+   "title": "Default type, aires (ECharts)",
+   "description": "",
+   "category": "area",
+   "file": "examples/echarts/ex-default-type-echarts-area-chart.tsx",
+   "files": [
+    "examples/echarts/ex-default-type-echarts-area-chart.tsx"
+   ],
+   "exportName": "EChartsExampleAreaChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-area-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-aires"
+  },
+  {
+   "slug": "ex-dotted-area-variant-echarts-area-chart",
+   "name": "evil-ex-dotted-area-variant-echarts-area-chart",
+   "title": "Dotted area variant, aires (ECharts)",
+   "description": "",
+   "category": "area",
+   "file": "examples/echarts/ex-dotted-area-variant-echarts-area-chart.tsx",
+   "files": [
+    "examples/echarts/ex-dotted-area-variant-echarts-area-chart.tsx"
+   ],
+   "exportName": "EChartsExampleAreaChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-area-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-aires"
+  },
+  {
+   "slug": "ex-expanded-type-echarts-area-chart",
+   "name": "evil-ex-expanded-type-echarts-area-chart",
+   "title": "Expanded type, aires (ECharts)",
+   "description": "",
+   "category": "area",
+   "file": "examples/echarts/ex-expanded-type-echarts-area-chart.tsx",
+   "files": [
+    "examples/echarts/ex-expanded-type-echarts-area-chart.tsx"
+   ],
+   "exportName": "EChartsExampleAreaChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-area-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-aires"
+  },
+  {
+   "slug": "ex-gradient-area-variant-echarts-area-chart",
+   "name": "evil-ex-gradient-area-variant-echarts-area-chart",
+   "title": "Gradient area variant, aires (ECharts)",
+   "description": "",
+   "category": "area",
+   "file": "examples/echarts/ex-gradient-area-variant-echarts-area-chart.tsx",
+   "files": [
+    "examples/echarts/ex-gradient-area-variant-echarts-area-chart.tsx"
+   ],
+   "exportName": "EChartsExampleAreaChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-area-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-aires"
+  },
+  {
+   "slug": "ex-gradient-colors-echarts-area-chart",
+   "name": "evil-ex-gradient-colors-echarts-area-chart",
+   "title": "Gradient colors, aires (ECharts)",
+   "description": "",
+   "category": "area",
+   "file": "examples/echarts/ex-gradient-colors-echarts-area-chart.tsx",
+   "files": [
+    "examples/echarts/ex-gradient-colors-echarts-area-chart.tsx"
+   ],
+   "exportName": "EChartsExampleAreaChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-area-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-aires"
+  },
+  {
+   "slug": "ex-gradient-colors-bump-echarts-area-chart",
+   "name": "evil-ex-gradient-colors-bump-echarts-area-chart",
+   "title": "Gradient colors bump, aires (ECharts)",
+   "description": "",
+   "category": "area",
+   "file": "examples/echarts/ex-gradient-colors-bump-echarts-area-chart.tsx",
+   "files": [
+    "examples/echarts/ex-gradient-colors-bump-echarts-area-chart.tsx"
+   ],
+   "exportName": "EChartsExampleAreaChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-area-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-aires"
+  },
+  {
+   "slug": "ex-gradient-reverse-area-variant-echarts-area-chart",
+   "name": "evil-ex-gradient-reverse-area-variant-echarts-area-chart",
+   "title": "Gradient reverse area variant, aires (ECharts)",
+   "description": "",
+   "category": "area",
+   "file": "examples/echarts/ex-gradient-reverse-area-variant-echarts-area-chart.tsx",
+   "files": [
+    "examples/echarts/ex-gradient-reverse-area-variant-echarts-area-chart.tsx"
+   ],
+   "exportName": "EChartsExampleAreaChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-area-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-aires"
+  },
+  {
+   "slug": "ex-hatched-area-variant-echarts-area-chart",
+   "name": "evil-ex-hatched-area-variant-echarts-area-chart",
+   "title": "Hatched area variant, aires (ECharts)",
+   "description": "",
+   "category": "area",
+   "file": "examples/echarts/ex-hatched-area-variant-echarts-area-chart.tsx",
+   "files": [
+    "examples/echarts/ex-hatched-area-variant-echarts-area-chart.tsx"
+   ],
+   "exportName": "EChartsExampleAreaChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-area-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-aires"
+  },
+  {
+   "slug": "ex-lines-area-variant-echarts-area-chart",
+   "name": "evil-ex-lines-area-variant-echarts-area-chart",
+   "title": "Lines area variant, aires (ECharts)",
+   "description": "",
+   "category": "area",
+   "file": "examples/echarts/ex-lines-area-variant-echarts-area-chart.tsx",
+   "files": [
+    "examples/echarts/ex-lines-area-variant-echarts-area-chart.tsx"
+   ],
+   "exportName": "EChartsExampleAreaChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-area-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-aires"
+  },
+  {
+   "slug": "ex-monotoney-curve-type-echarts-area-chart",
+   "name": "evil-ex-monotoney-curve-type-echarts-area-chart",
+   "title": "Monotoney curve type, aires (ECharts)",
+   "description": "",
+   "category": "area",
+   "file": "examples/echarts/ex-monotoney-curve-type-echarts-area-chart.tsx",
+   "files": [
+    "examples/echarts/ex-monotoney-curve-type-echarts-area-chart.tsx"
+   ],
+   "exportName": "EChartsExampleAreaChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-area-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-aires"
+  },
+  {
+   "slug": "ex-solid-area-variant-echarts-area-chart",
+   "name": "evil-ex-solid-area-variant-echarts-area-chart",
+   "title": "Solid area variant, aires (ECharts)",
+   "description": "",
+   "category": "area",
+   "file": "examples/echarts/ex-solid-area-variant-echarts-area-chart.tsx",
+   "files": [
+    "examples/echarts/ex-solid-area-variant-echarts-area-chart.tsx"
+   ],
+   "exportName": "EChartsExampleAreaChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-area-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-aires"
+  },
+  {
+   "slug": "ex-solid-stroke-echarts-area-chart",
+   "name": "evil-ex-solid-stroke-echarts-area-chart",
+   "title": "Solid stroke, aires (ECharts)",
+   "description": "",
+   "category": "area",
+   "file": "examples/echarts/ex-solid-stroke-echarts-area-chart.tsx",
+   "files": [
+    "examples/echarts/ex-solid-stroke-echarts-area-chart.tsx"
+   ],
+   "exportName": "EChartsExampleAreaChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-area-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-aires"
+  },
+  {
+   "slug": "ex-stacked-type-echarts-area-chart",
+   "name": "evil-ex-stacked-type-echarts-area-chart",
+   "title": "Stacked type, aires (ECharts)",
+   "description": "",
+   "category": "area",
+   "file": "examples/echarts/ex-stacked-type-echarts-area-chart.tsx",
+   "files": [
+    "examples/echarts/ex-stacked-type-echarts-area-chart.tsx"
+   ],
+   "exportName": "EChartsExampleAreaChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-area-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-aires"
+  },
+  {
+   "slug": "ex-step-curve-type-echarts-area-chart",
+   "name": "evil-ex-step-curve-type-echarts-area-chart",
+   "title": "Step curve type, aires (ECharts)",
+   "description": "",
+   "category": "area",
+   "file": "examples/echarts/ex-step-curve-type-echarts-area-chart.tsx",
+   "files": [
+    "examples/echarts/ex-step-curve-type-echarts-area-chart.tsx"
+   ],
+   "exportName": "EChartsExampleAreaChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-area-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-aires"
+  },
+  {
+   "slug": "ex-echarts-line-chart",
+   "name": "evil-ex-echarts-line-chart",
+   "title": "Par défaut, lignes (ECharts)",
+   "description": "",
+   "category": "line",
+   "file": "examples/echarts/ex-echarts-line-chart.tsx",
+   "files": [
+    "examples/echarts/ex-echarts-line-chart.tsx"
+   ],
+   "exportName": "EChartsExampleLineChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-line-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "ex-svg-renderer-echarts-line-chart",
+   "name": "evil-ex-svg-renderer-echarts-line-chart",
+   "title": "Svg renderer, lignes (ECharts)",
+   "description": "",
+   "category": "line",
+   "file": "examples/echarts/ex-svg-renderer-echarts-line-chart.tsx",
+   "files": [
+    "examples/echarts/ex-svg-renderer-echarts-line-chart.tsx"
+   ],
+   "exportName": "EChartsSvgRendererLineChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-line-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "ex-gradient-colors-echarts-line-chart",
+   "name": "evil-ex-gradient-colors-echarts-line-chart",
+   "title": "Gradient colors, lignes (ECharts)",
+   "description": "",
+   "category": "line",
+   "file": "examples/echarts/ex-gradient-colors-echarts-line-chart.tsx",
+   "files": [
+    "examples/echarts/ex-gradient-colors-echarts-line-chart.tsx"
+   ],
+   "exportName": "EChartsExampleLineChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-line-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "ex-gradient-colors-bump-echarts-line-chart",
+   "name": "evil-ex-gradient-colors-bump-echarts-line-chart",
+   "title": "Gradient colors bump, lignes (ECharts)",
+   "description": "",
+   "category": "line",
+   "file": "examples/echarts/ex-gradient-colors-bump-echarts-line-chart.tsx",
+   "files": [
+    "examples/echarts/ex-gradient-colors-bump-echarts-line-chart.tsx"
+   ],
+   "exportName": "EChartsExampleLineChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-line-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "ex-bump-curve-type-echarts-line-chart",
+   "name": "evil-ex-bump-curve-type-echarts-line-chart",
+   "title": "Bump curve type, lignes (ECharts)",
+   "description": "",
+   "category": "line",
+   "file": "examples/echarts/ex-bump-curve-type-echarts-line-chart.tsx",
+   "files": [
+    "examples/echarts/ex-bump-curve-type-echarts-line-chart.tsx"
+   ],
+   "exportName": "EChartsExampleLineChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-line-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "ex-step-curve-type-echarts-line-chart",
+   "name": "evil-ex-step-curve-type-echarts-line-chart",
+   "title": "Step curve type, lignes (ECharts)",
+   "description": "",
+   "category": "line",
+   "file": "examples/echarts/ex-step-curve-type-echarts-line-chart.tsx",
+   "files": [
+    "examples/echarts/ex-step-curve-type-echarts-line-chart.tsx"
+   ],
+   "exportName": "EChartsExampleLineChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-line-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "ex-monotoney-curve-type-echarts-line-chart",
+   "name": "evil-ex-monotoney-curve-type-echarts-line-chart",
+   "title": "Monotoney curve type, lignes (ECharts)",
+   "description": "",
+   "category": "line",
+   "file": "examples/echarts/ex-monotoney-curve-type-echarts-line-chart.tsx",
+   "files": [
+    "examples/echarts/ex-monotoney-curve-type-echarts-line-chart.tsx"
+   ],
+   "exportName": "EChartsExampleLineChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-line-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "ex-solid-stroke-echarts-line-chart",
+   "name": "evil-ex-solid-stroke-echarts-line-chart",
+   "title": "Solid stroke, lignes (ECharts)",
+   "description": "",
+   "category": "line",
+   "file": "examples/echarts/ex-solid-stroke-echarts-line-chart.tsx",
+   "files": [
+    "examples/echarts/ex-solid-stroke-echarts-line-chart.tsx"
+   ],
+   "exportName": "EChartsExampleLineChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-line-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "ex-dashed-stroke-echarts-line-chart",
+   "name": "evil-ex-dashed-stroke-echarts-line-chart",
+   "title": "Dashed stroke, lignes (ECharts)",
+   "description": "",
+   "category": "line",
+   "file": "examples/echarts/ex-dashed-stroke-echarts-line-chart.tsx",
+   "files": [
+    "examples/echarts/ex-dashed-stroke-echarts-line-chart.tsx"
+   ],
+   "exportName": "EChartsExampleLineChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-line-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "ex-animated-dashed-stroke-echarts-line-chart",
+   "name": "evil-ex-animated-dashed-stroke-echarts-line-chart",
+   "title": "Animated dashed stroke, lignes (ECharts)",
+   "description": "",
+   "category": "line",
+   "file": "examples/echarts/ex-animated-dashed-stroke-echarts-line-chart.tsx",
+   "files": [
+    "examples/echarts/ex-animated-dashed-stroke-echarts-line-chart.tsx"
+   ],
+   "exportName": "EChartsExampleLineChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-line-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "ex-glowing-desktop-echarts-line-chart",
+   "name": "evil-ex-glowing-desktop-echarts-line-chart",
+   "title": "Glowing desktop, lignes (ECharts)",
+   "description": "",
+   "category": "line",
+   "file": "examples/echarts/ex-glowing-desktop-echarts-line-chart.tsx",
+   "files": [
+    "examples/echarts/ex-glowing-desktop-echarts-line-chart.tsx"
+   ],
+   "exportName": "EChartsExampleLineChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-line-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "ex-glowing-mobile-echarts-line-chart",
+   "name": "evil-ex-glowing-mobile-echarts-line-chart",
+   "title": "Glowing mobile, lignes (ECharts)",
+   "description": "",
+   "category": "line",
+   "file": "examples/echarts/ex-glowing-mobile-echarts-line-chart.tsx",
+   "files": [
+    "examples/echarts/ex-glowing-mobile-echarts-line-chart.tsx"
+   ],
+   "exportName": "EChartsExampleLineChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-line-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "ex-buffer-echarts-line-chart",
+   "name": "evil-ex-buffer-echarts-line-chart",
+   "title": "Buffer, lignes (ECharts)",
+   "description": "",
+   "category": "line",
+   "file": "examples/echarts/ex-buffer-echarts-line-chart.tsx",
+   "files": [
+    "examples/echarts/ex-buffer-echarts-line-chart.tsx"
+   ],
+   "exportName": "EChartsExampleLineChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-line-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "ex-hover-reveal-echarts-line-chart",
+   "name": "evil-ex-hover-reveal-echarts-line-chart",
+   "title": "Hover reveal, lignes (ECharts)",
+   "description": "",
+   "category": "line",
+   "file": "examples/echarts/ex-hover-reveal-echarts-line-chart.tsx",
+   "files": [
+    "examples/echarts/ex-hover-reveal-echarts-line-chart.tsx"
+   ],
+   "exportName": "EChartsExampleLineChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-line-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "ex-dot-default-echarts-line-chart",
+   "name": "evil-ex-dot-default-echarts-line-chart",
+   "title": "Dot default, lignes (ECharts)",
+   "description": "",
+   "category": "line",
+   "file": "examples/echarts/ex-dot-default-echarts-line-chart.tsx",
+   "files": [
+    "examples/echarts/ex-dot-default-echarts-line-chart.tsx"
+   ],
+   "exportName": "EChartsDotDefaultLineChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-line-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "ex-dot-border-echarts-line-chart",
+   "name": "evil-ex-dot-border-echarts-line-chart",
+   "title": "Dot border, lignes (ECharts)",
+   "description": "",
+   "category": "line",
+   "file": "examples/echarts/ex-dot-border-echarts-line-chart.tsx",
+   "files": [
+    "examples/echarts/ex-dot-border-echarts-line-chart.tsx"
+   ],
+   "exportName": "EChartsDotBorderLineChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-line-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "ex-dot-colored-border-echarts-line-chart",
+   "name": "evil-ex-dot-colored-border-echarts-line-chart",
+   "title": "Dot colored border, lignes (ECharts)",
+   "description": "",
+   "category": "line",
+   "file": "examples/echarts/ex-dot-colored-border-echarts-line-chart.tsx",
+   "files": [
+    "examples/echarts/ex-dot-colored-border-echarts-line-chart.tsx"
+   ],
+   "exportName": "EChartsDotColoredBorderLineChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-line-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "ex-dot-ping-echarts-line-chart",
+   "name": "evil-ex-dot-ping-echarts-line-chart",
+   "title": "Dot ping, lignes (ECharts)",
+   "description": "",
+   "category": "line",
+   "file": "examples/echarts/ex-dot-ping-echarts-line-chart.tsx",
+   "files": [
+    "examples/echarts/ex-dot-ping-echarts-line-chart.tsx"
+   ],
+   "exportName": "EChartsDotPingLineChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-line-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "ex-legend-square-echarts-line-chart",
+   "name": "evil-ex-legend-square-echarts-line-chart",
+   "title": "Legend square, lignes (ECharts)",
+   "description": "",
+   "category": "line",
+   "file": "examples/echarts/ex-legend-square-echarts-line-chart.tsx",
+   "files": [
+    "examples/echarts/ex-legend-square-echarts-line-chart.tsx"
+   ],
+   "exportName": "EChartsLegendSquareLineChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-line-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "ex-legend-circle-echarts-line-chart",
+   "name": "evil-ex-legend-circle-echarts-line-chart",
+   "title": "Legend circle, lignes (ECharts)",
+   "description": "",
+   "category": "line",
+   "file": "examples/echarts/ex-legend-circle-echarts-line-chart.tsx",
+   "files": [
+    "examples/echarts/ex-legend-circle-echarts-line-chart.tsx"
+   ],
+   "exportName": "EChartsLegendCircleLineChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-line-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "ex-legend-circle-outline-echarts-line-chart",
+   "name": "evil-ex-legend-circle-outline-echarts-line-chart",
+   "title": "Legend circle outline, lignes (ECharts)",
+   "description": "",
+   "category": "line",
+   "file": "examples/echarts/ex-legend-circle-outline-echarts-line-chart.tsx",
+   "files": [
+    "examples/echarts/ex-legend-circle-outline-echarts-line-chart.tsx"
+   ],
+   "exportName": "EChartsLegendCircleOutlineLineChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-line-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "ex-legend-rounded-square-echarts-line-chart",
+   "name": "evil-ex-legend-rounded-square-echarts-line-chart",
+   "title": "Legend rounded square, lignes (ECharts)",
+   "description": "",
+   "category": "line",
+   "file": "examples/echarts/ex-legend-rounded-square-echarts-line-chart.tsx",
+   "files": [
+    "examples/echarts/ex-legend-rounded-square-echarts-line-chart.tsx"
+   ],
+   "exportName": "EChartsLegendRoundedSquareLineChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-line-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "ex-legend-rounded-square-outline-echarts-line-chart",
+   "name": "evil-ex-legend-rounded-square-outline-echarts-line-chart",
+   "title": "Legend rounded square outline, lignes (ECharts)",
+   "description": "",
+   "category": "line",
+   "file": "examples/echarts/ex-legend-rounded-square-outline-echarts-line-chart.tsx",
+   "files": [
+    "examples/echarts/ex-legend-rounded-square-outline-echarts-line-chart.tsx"
+   ],
+   "exportName": "EChartsLegendRoundedSquareOutlineLineChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-line-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "ex-legend-vertical-bar-echarts-line-chart",
+   "name": "evil-ex-legend-vertical-bar-echarts-line-chart",
+   "title": "Legend vertical bar, lignes (ECharts)",
+   "description": "",
+   "category": "line",
+   "file": "examples/echarts/ex-legend-vertical-bar-echarts-line-chart.tsx",
+   "files": [
+    "examples/echarts/ex-legend-vertical-bar-echarts-line-chart.tsx"
+   ],
+   "exportName": "EChartsLegendVerticalBarLineChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-line-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "ex-legend-horizontal-bar-echarts-line-chart",
+   "name": "evil-ex-legend-horizontal-bar-echarts-line-chart",
+   "title": "Legend horizontal bar, lignes (ECharts)",
+   "description": "",
+   "category": "line",
+   "file": "examples/echarts/ex-legend-horizontal-bar-echarts-line-chart.tsx",
+   "files": [
+    "examples/echarts/ex-legend-horizontal-bar-echarts-line-chart.tsx"
+   ],
+   "exportName": "EChartsLegendHorizontalBarLineChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-line-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "ex-echarts-bar-chart",
+   "name": "evil-ex-echarts-bar-chart",
+   "title": "Par défaut, barres (ECharts)",
+   "description": "",
+   "category": "bar",
+   "file": "examples/echarts/ex-echarts-bar-chart.tsx",
+   "files": [
+    "examples/echarts/ex-echarts-bar-chart.tsx"
+   ],
+   "exportName": "EChartsExampleBarChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-bar-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "ex-svg-renderer-echarts-bar-chart",
+   "name": "evil-ex-svg-renderer-echarts-bar-chart",
+   "title": "Svg renderer, barres (ECharts)",
+   "description": "",
+   "category": "bar",
+   "file": "examples/echarts/ex-svg-renderer-echarts-bar-chart.tsx",
+   "files": [
+    "examples/echarts/ex-svg-renderer-echarts-bar-chart.tsx"
+   ],
+   "exportName": "EChartsSvgRendererBarChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-bar-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "ex-buffer-echarts-bar-chart",
+   "name": "evil-ex-buffer-echarts-bar-chart",
+   "title": "Buffer, barres (ECharts)",
+   "description": "",
+   "category": "bar",
+   "file": "examples/echarts/ex-buffer-echarts-bar-chart.tsx",
+   "files": [
+    "examples/echarts/ex-buffer-echarts-bar-chart.tsx"
+   ],
+   "exportName": "EChartsExampleBarChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-bar-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "ex-gradient-colors-echarts-bar-chart",
+   "name": "evil-ex-gradient-colors-echarts-bar-chart",
+   "title": "Gradient colors, barres (ECharts)",
+   "description": "",
+   "category": "bar",
+   "file": "examples/echarts/ex-gradient-colors-echarts-bar-chart.tsx",
+   "files": [
+    "examples/echarts/ex-gradient-colors-echarts-bar-chart.tsx"
+   ],
+   "exportName": "EChartsExampleBarChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-bar-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "ex-default-variant-echarts-bar-chart",
+   "name": "evil-ex-default-variant-echarts-bar-chart",
+   "title": "Default variant, barres (ECharts)",
+   "description": "",
+   "category": "bar",
+   "file": "examples/echarts/ex-default-variant-echarts-bar-chart.tsx",
+   "files": [
+    "examples/echarts/ex-default-variant-echarts-bar-chart.tsx"
+   ],
+   "exportName": "EChartsExampleBarChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-bar-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "ex-expandable-variant-echarts-bar-chart",
+   "name": "evil-ex-expandable-variant-echarts-bar-chart",
+   "title": "Expandable variant, barres (ECharts)",
+   "description": "",
+   "category": "bar",
+   "file": "examples/echarts/ex-expandable-variant-echarts-bar-chart.tsx",
+   "files": [
+    "examples/echarts/ex-expandable-variant-echarts-bar-chart.tsx"
+   ],
+   "exportName": "EChartsExampleBarChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-bar-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "ex-max-highlight-echarts-bar-chart",
+   "name": "evil-ex-max-highlight-echarts-bar-chart",
+   "title": "Max highlight, barres (ECharts)",
+   "description": "",
+   "category": "bar",
+   "file": "examples/echarts/ex-max-highlight-echarts-bar-chart.tsx",
+   "files": [
+    "examples/echarts/ex-max-highlight-echarts-bar-chart.tsx"
+   ],
+   "exportName": "EChartsExampleBarChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-bar-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "ex-blocks-variant-echarts-bar-chart",
+   "name": "evil-ex-blocks-variant-echarts-bar-chart",
+   "title": "Blocks variant, barres (ECharts)",
+   "description": "",
+   "category": "bar",
+   "file": "examples/echarts/ex-blocks-variant-echarts-bar-chart.tsx",
+   "files": [
+    "examples/echarts/ex-blocks-variant-echarts-bar-chart.tsx"
+   ],
+   "exportName": "EChartsExampleBarChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-bar-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "ex-hatched-variant-echarts-bar-chart",
+   "name": "evil-ex-hatched-variant-echarts-bar-chart",
+   "title": "Hatched variant, barres (ECharts)",
+   "description": "",
+   "category": "bar",
+   "file": "examples/echarts/ex-hatched-variant-echarts-bar-chart.tsx",
+   "files": [
+    "examples/echarts/ex-hatched-variant-echarts-bar-chart.tsx"
+   ],
+   "exportName": "EChartsExampleBarChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-bar-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "ex-duotone-variant-echarts-bar-chart",
+   "name": "evil-ex-duotone-variant-echarts-bar-chart",
+   "title": "Duotone variant, barres (ECharts)",
+   "description": "",
+   "category": "bar",
+   "file": "examples/echarts/ex-duotone-variant-echarts-bar-chart.tsx",
+   "files": [
+    "examples/echarts/ex-duotone-variant-echarts-bar-chart.tsx"
+   ],
+   "exportName": "EChartsExampleBarChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-bar-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "ex-duotone-reverse-variant-echarts-bar-chart",
+   "name": "evil-ex-duotone-reverse-variant-echarts-bar-chart",
+   "title": "Duotone reverse variant, barres (ECharts)",
+   "description": "",
+   "category": "bar",
+   "file": "examples/echarts/ex-duotone-reverse-variant-echarts-bar-chart.tsx",
+   "files": [
+    "examples/echarts/ex-duotone-reverse-variant-echarts-bar-chart.tsx"
+   ],
+   "exportName": "EChartsExampleBarChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-bar-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "ex-gradient-variant-echarts-bar-chart",
+   "name": "evil-ex-gradient-variant-echarts-bar-chart",
+   "title": "Gradient variant, barres (ECharts)",
+   "description": "",
+   "category": "bar",
+   "file": "examples/echarts/ex-gradient-variant-echarts-bar-chart.tsx",
+   "files": [
+    "examples/echarts/ex-gradient-variant-echarts-bar-chart.tsx"
+   ],
+   "exportName": "EChartsExampleBarChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-bar-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "ex-stripped-variant-echarts-bar-chart",
+   "name": "evil-ex-stripped-variant-echarts-bar-chart",
+   "title": "Stripped variant, barres (ECharts)",
+   "description": "",
+   "category": "bar",
+   "file": "examples/echarts/ex-stripped-variant-echarts-bar-chart.tsx",
+   "files": [
+    "examples/echarts/ex-stripped-variant-echarts-bar-chart.tsx"
+   ],
+   "exportName": "EChartsExampleBarChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-bar-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "ex-stacked-type-echarts-bar-chart",
+   "name": "evil-ex-stacked-type-echarts-bar-chart",
+   "title": "Stacked type, barres (ECharts)",
+   "description": "",
+   "category": "bar",
+   "file": "examples/echarts/ex-stacked-type-echarts-bar-chart.tsx",
+   "files": [
+    "examples/echarts/ex-stacked-type-echarts-bar-chart.tsx"
+   ],
+   "exportName": "EChartsExampleBarChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-bar-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "ex-percent-type-echarts-bar-chart",
+   "name": "evil-ex-percent-type-echarts-bar-chart",
+   "title": "Percent type, barres (ECharts)",
+   "description": "",
+   "category": "bar",
+   "file": "examples/echarts/ex-percent-type-echarts-bar-chart.tsx",
+   "files": [
+    "examples/echarts/ex-percent-type-echarts-bar-chart.tsx"
+   ],
+   "exportName": "EChartsExampleBarChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-bar-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "ex-horizontal-layout-echarts-bar-chart",
+   "name": "evil-ex-horizontal-layout-echarts-bar-chart",
+   "title": "Horizontal layout, barres (ECharts)",
+   "description": "",
+   "category": "bar",
+   "file": "examples/echarts/ex-horizontal-layout-echarts-bar-chart.tsx",
+   "files": [
+    "examples/echarts/ex-horizontal-layout-echarts-bar-chart.tsx"
+   ],
+   "exportName": "EChartsExampleBarChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-bar-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "ex-hover-highlight-echarts-bar-chart",
+   "name": "evil-ex-hover-highlight-echarts-bar-chart",
+   "title": "Hover highlight, barres (ECharts)",
+   "description": "",
+   "category": "bar",
+   "file": "examples/echarts/ex-hover-highlight-echarts-bar-chart.tsx",
+   "files": [
+    "examples/echarts/ex-hover-highlight-echarts-bar-chart.tsx"
+   ],
+   "exportName": "EChartsExampleBarChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-bar-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "ex-glowing-desktop-echarts-bar-chart",
+   "name": "evil-ex-glowing-desktop-echarts-bar-chart",
+   "title": "Glowing desktop, barres (ECharts)",
+   "description": "",
+   "category": "bar",
+   "file": "examples/echarts/ex-glowing-desktop-echarts-bar-chart.tsx",
+   "files": [
+    "examples/echarts/ex-glowing-desktop-echarts-bar-chart.tsx"
+   ],
+   "exportName": "EChartsExampleBarChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-bar-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "ex-glowing-mobile-echarts-bar-chart",
+   "name": "evil-ex-glowing-mobile-echarts-bar-chart",
+   "title": "Glowing mobile, barres (ECharts)",
+   "description": "",
+   "category": "bar",
+   "file": "examples/echarts/ex-glowing-mobile-echarts-bar-chart.tsx",
+   "files": [
+    "examples/echarts/ex-glowing-mobile-echarts-bar-chart.tsx"
+   ],
+   "exportName": "EChartsExampleBarChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-bar-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "ex-tooltip-default-echarts-bar-chart",
+   "name": "evil-ex-tooltip-default-echarts-bar-chart",
+   "title": "Tooltip default, barres (ECharts)",
+   "description": "",
+   "category": "bar",
+   "file": "examples/echarts/ex-tooltip-default-echarts-bar-chart.tsx",
+   "files": [
+    "examples/echarts/ex-tooltip-default-echarts-bar-chart.tsx"
+   ],
+   "exportName": "EChartsExampleBarChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-bar-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "ex-tooltip-frosted-glass-echarts-bar-chart",
+   "name": "evil-ex-tooltip-frosted-glass-echarts-bar-chart",
+   "title": "Tooltip frosted glass, barres (ECharts)",
+   "description": "",
+   "category": "bar",
+   "file": "examples/echarts/ex-tooltip-frosted-glass-echarts-bar-chart.tsx",
+   "files": [
+    "examples/echarts/ex-tooltip-frosted-glass-echarts-bar-chart.tsx"
+   ],
+   "exportName": "EChartsExampleBarChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-bar-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "ex-chart-config-default-echarts-bar-chart",
+   "name": "evil-ex-chart-config-default-echarts-bar-chart",
+   "title": "Chart config default, barres (ECharts)",
+   "description": "",
+   "category": "bar",
+   "file": "examples/echarts/ex-chart-config-default-echarts-bar-chart.tsx",
+   "files": [
+    "examples/echarts/ex-chart-config-default-echarts-bar-chart.tsx"
+   ],
+   "exportName": "EChartsExampleBarChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-bar-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "ex-chart-config-icons-echarts-bar-chart",
+   "name": "evil-ex-chart-config-icons-echarts-bar-chart",
+   "title": "Chart config icons, barres (ECharts)",
+   "description": "",
+   "category": "bar",
+   "file": "examples/echarts/ex-chart-config-icons-echarts-bar-chart.tsx",
+   "files": [
+    "examples/echarts/ex-chart-config-icons-echarts-bar-chart.tsx"
+   ],
+   "exportName": "EChartsExampleBarChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-bar-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "ex-echarts-composed-chart",
+   "name": "evil-ex-echarts-composed-chart",
+   "title": "Par défaut, composé (ECharts)",
+   "description": "",
+   "category": "composed",
+   "file": "examples/echarts/ex-echarts-composed-chart.tsx",
+   "files": [
+    "examples/echarts/ex-echarts-composed-chart.tsx"
+   ],
+   "exportName": "EChartsExampleComposedChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-composed-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-composes"
+  },
+  {
+   "slug": "ex-svg-renderer-echarts-composed-chart",
+   "name": "evil-ex-svg-renderer-echarts-composed-chart",
+   "title": "Svg renderer, composé (ECharts)",
+   "description": "",
+   "category": "composed",
+   "file": "examples/echarts/ex-svg-renderer-echarts-composed-chart.tsx",
+   "files": [
+    "examples/echarts/ex-svg-renderer-echarts-composed-chart.tsx"
+   ],
+   "exportName": "EChartsSvgRendererComposedChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-composed-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-composes"
+  },
+  {
+   "slug": "ex-gradient-colors-echarts-composed-chart",
+   "name": "evil-ex-gradient-colors-echarts-composed-chart",
+   "title": "Gradient colors, composé (ECharts)",
+   "description": "",
+   "category": "composed",
+   "file": "examples/echarts/ex-gradient-colors-echarts-composed-chart.tsx",
+   "files": [
+    "examples/echarts/ex-gradient-colors-echarts-composed-chart.tsx"
+   ],
+   "exportName": "EChartsExampleComposedChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-composed-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-composes"
+  },
+  {
+   "slug": "ex-hatched-variant-echarts-composed-chart",
+   "name": "evil-ex-hatched-variant-echarts-composed-chart",
+   "title": "Hatched variant, composé (ECharts)",
+   "description": "",
+   "category": "composed",
+   "file": "examples/echarts/ex-hatched-variant-echarts-composed-chart.tsx",
+   "files": [
+    "examples/echarts/ex-hatched-variant-echarts-composed-chart.tsx"
+   ],
+   "exportName": "EChartsExampleComposedChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-composed-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-composes"
+  },
+  {
+   "slug": "ex-duotone-variant-echarts-composed-chart",
+   "name": "evil-ex-duotone-variant-echarts-composed-chart",
+   "title": "Duotone variant, composé (ECharts)",
+   "description": "",
+   "category": "composed",
+   "file": "examples/echarts/ex-duotone-variant-echarts-composed-chart.tsx",
+   "files": [
+    "examples/echarts/ex-duotone-variant-echarts-composed-chart.tsx"
+   ],
+   "exportName": "EChartsExampleComposedChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-composed-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-composes"
+  },
+  {
+   "slug": "ex-gradient-variant-echarts-composed-chart",
+   "name": "evil-ex-gradient-variant-echarts-composed-chart",
+   "title": "Gradient variant, composé (ECharts)",
+   "description": "",
+   "category": "composed",
+   "file": "examples/echarts/ex-gradient-variant-echarts-composed-chart.tsx",
+   "files": [
+    "examples/echarts/ex-gradient-variant-echarts-composed-chart.tsx"
+   ],
+   "exportName": "EChartsExampleComposedChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-composed-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-composes"
+  },
+  {
+   "slug": "ex-stripped-variant-echarts-composed-chart",
+   "name": "evil-ex-stripped-variant-echarts-composed-chart",
+   "title": "Stripped variant, composé (ECharts)",
+   "description": "",
+   "category": "composed",
+   "file": "examples/echarts/ex-stripped-variant-echarts-composed-chart.tsx",
+   "files": [
+    "examples/echarts/ex-stripped-variant-echarts-composed-chart.tsx"
+   ],
+   "exportName": "EChartsExampleComposedChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-composed-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-composes"
+  },
+  {
+   "slug": "ex-dashed-stroke-echarts-composed-chart",
+   "name": "evil-ex-dashed-stroke-echarts-composed-chart",
+   "title": "Dashed stroke, composé (ECharts)",
+   "description": "",
+   "category": "composed",
+   "file": "examples/echarts/ex-dashed-stroke-echarts-composed-chart.tsx",
+   "files": [
+    "examples/echarts/ex-dashed-stroke-echarts-composed-chart.tsx"
+   ],
+   "exportName": "EChartsExampleComposedChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-composed-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-composes"
+  },
+  {
+   "slug": "ex-animated-dashed-stroke-echarts-composed-chart",
+   "name": "evil-ex-animated-dashed-stroke-echarts-composed-chart",
+   "title": "Animated dashed stroke, composé (ECharts)",
+   "description": "",
+   "category": "composed",
+   "file": "examples/echarts/ex-animated-dashed-stroke-echarts-composed-chart.tsx",
+   "files": [
+    "examples/echarts/ex-animated-dashed-stroke-echarts-composed-chart.tsx"
+   ],
+   "exportName": "EChartsExampleComposedChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-composed-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-composes"
+  },
+  {
+   "slug": "ex-bump-curve-echarts-composed-chart",
+   "name": "evil-ex-bump-curve-echarts-composed-chart",
+   "title": "Bump curve, composé (ECharts)",
+   "description": "",
+   "category": "composed",
+   "file": "examples/echarts/ex-bump-curve-echarts-composed-chart.tsx",
+   "files": [
+    "examples/echarts/ex-bump-curve-echarts-composed-chart.tsx"
+   ],
+   "exportName": "EChartsExampleComposedChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-composed-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-composes"
+  },
+  {
+   "slug": "ex-dots-echarts-composed-chart",
+   "name": "evil-ex-dots-echarts-composed-chart",
+   "title": "Dots, composé (ECharts)",
+   "description": "",
+   "category": "composed",
+   "file": "examples/echarts/ex-dots-echarts-composed-chart.tsx",
+   "files": [
+    "examples/echarts/ex-dots-echarts-composed-chart.tsx"
+   ],
+   "exportName": "EChartsExampleComposedChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-composed-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-composes"
+  },
+  {
+   "slug": "ex-hover-highlight-echarts-composed-chart",
+   "name": "evil-ex-hover-highlight-echarts-composed-chart",
+   "title": "Hover highlight, composé (ECharts)",
+   "description": "",
+   "category": "composed",
+   "file": "examples/echarts/ex-hover-highlight-echarts-composed-chart.tsx",
+   "files": [
+    "examples/echarts/ex-hover-highlight-echarts-composed-chart.tsx"
+   ],
+   "exportName": "EChartsExampleComposedChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-composed-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-composes"
+  },
+  {
+   "slug": "ex-glowing-echarts-composed-chart",
+   "name": "evil-ex-glowing-echarts-composed-chart",
+   "title": "Glowing, composé (ECharts)",
+   "description": "",
+   "category": "composed",
+   "file": "examples/echarts/ex-glowing-echarts-composed-chart.tsx",
+   "files": [
+    "examples/echarts/ex-glowing-echarts-composed-chart.tsx"
+   ],
+   "exportName": "EChartsExampleComposedChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-composed-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-composes"
+  },
+  {
+   "slug": "ex-echarts-radar-chart",
+   "name": "evil-ex-echarts-radar-chart",
+   "title": "Par défaut, radar (ECharts)",
+   "description": "",
+   "category": "radar",
+   "file": "examples/echarts/ex-echarts-radar-chart.tsx",
+   "files": [
+    "examples/echarts/ex-echarts-radar-chart.tsx"
+   ],
+   "exportName": "EChartsExampleRadarChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-radar-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-radar"
+  },
+  {
+   "slug": "ex-svg-renderer-echarts-radar-chart",
+   "name": "evil-ex-svg-renderer-echarts-radar-chart",
+   "title": "Svg renderer, radar (ECharts)",
+   "description": "",
+   "category": "radar",
+   "file": "examples/echarts/ex-svg-renderer-echarts-radar-chart.tsx",
+   "files": [
+    "examples/echarts/ex-svg-renderer-echarts-radar-chart.tsx"
+   ],
+   "exportName": "EChartsSvgRendererRadarChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-radar-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-radar"
+  },
+  {
+   "slug": "ex-lines-variant-echarts-radar-chart",
+   "name": "evil-ex-lines-variant-echarts-radar-chart",
+   "title": "Lines variant, radar (ECharts)",
+   "description": "",
+   "category": "radar",
+   "file": "examples/echarts/ex-lines-variant-echarts-radar-chart.tsx",
+   "files": [
+    "examples/echarts/ex-lines-variant-echarts-radar-chart.tsx"
+   ],
+   "exportName": "EChartsExampleRadarChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-radar-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-radar"
+  },
+  {
+   "slug": "ex-circle-grid-echarts-radar-chart",
+   "name": "evil-ex-circle-grid-echarts-radar-chart",
+   "title": "Circle grid, radar (ECharts)",
+   "description": "",
+   "category": "radar",
+   "file": "examples/echarts/ex-circle-grid-echarts-radar-chart.tsx",
+   "files": [
+    "examples/echarts/ex-circle-grid-echarts-radar-chart.tsx"
+   ],
+   "exportName": "EChartsExampleRadarChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-radar-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-radar"
+  },
+  {
+   "slug": "ex-gradient-colors-echarts-radar-chart",
+   "name": "evil-ex-gradient-colors-echarts-radar-chart",
+   "title": "Gradient colors, radar (ECharts)",
+   "description": "",
+   "category": "radar",
+   "file": "examples/echarts/ex-gradient-colors-echarts-radar-chart.tsx",
+   "files": [
+    "examples/echarts/ex-gradient-colors-echarts-radar-chart.tsx"
+   ],
+   "exportName": "EChartsExampleRadarChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-radar-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-radar"
+  },
+  {
+   "slug": "ex-echarts-pie-chart",
+   "name": "evil-ex-echarts-pie-chart",
+   "title": "Par défaut, secteurs (ECharts)",
+   "description": "",
+   "category": "pie",
+   "file": "examples/echarts/ex-echarts-pie-chart.tsx",
+   "files": [
+    "examples/echarts/ex-echarts-pie-chart.tsx"
+   ],
+   "exportName": "EChartsExamplePieChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-pie-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-secteurs"
+  },
+  {
+   "slug": "ex-svg-renderer-echarts-pie-chart",
+   "name": "evil-ex-svg-renderer-echarts-pie-chart",
+   "title": "Svg renderer, secteurs (ECharts)",
+   "description": "",
+   "category": "pie",
+   "file": "examples/echarts/ex-svg-renderer-echarts-pie-chart.tsx",
+   "files": [
+    "examples/echarts/ex-svg-renderer-echarts-pie-chart.tsx"
+   ],
+   "exportName": "EChartsSvgRendererPieChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-pie-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-secteurs"
+  },
+  {
+   "slug": "ex-gradient-colors-echarts-pie-chart",
+   "name": "evil-ex-gradient-colors-echarts-pie-chart",
+   "title": "Gradient colors, secteurs (ECharts)",
+   "description": "",
+   "category": "pie",
+   "file": "examples/echarts/ex-gradient-colors-echarts-pie-chart.tsx",
+   "files": [
+    "examples/echarts/ex-gradient-colors-echarts-pie-chart.tsx"
+   ],
+   "exportName": "EChartsExamplePieChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-pie-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-secteurs"
+  },
+  {
+   "slug": "ex-donut-echarts-pie-chart",
+   "name": "evil-ex-donut-echarts-pie-chart",
+   "title": "Donut, secteurs (ECharts)",
+   "description": "",
+   "category": "pie",
+   "file": "examples/echarts/ex-donut-echarts-pie-chart.tsx",
+   "files": [
+    "examples/echarts/ex-donut-echarts-pie-chart.tsx"
+   ],
+   "exportName": "EChartsExamplePieChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-pie-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-secteurs"
+  },
+  {
+   "slug": "ex-padded-echarts-pie-chart",
+   "name": "evil-ex-padded-echarts-pie-chart",
+   "title": "Padded, secteurs (ECharts)",
+   "description": "",
+   "category": "pie",
+   "file": "examples/echarts/ex-padded-echarts-pie-chart.tsx",
+   "files": [
+    "examples/echarts/ex-padded-echarts-pie-chart.tsx"
+   ],
+   "exportName": "EChartsExamplePieChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-pie-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-secteurs"
+  },
+  {
+   "slug": "ex-overlapping-padded-echarts-pie-chart",
+   "name": "evil-ex-overlapping-padded-echarts-pie-chart",
+   "title": "Overlapping padded, secteurs (ECharts)",
+   "description": "",
+   "category": "pie",
+   "file": "examples/echarts/ex-overlapping-padded-echarts-pie-chart.tsx",
+   "files": [
+    "examples/echarts/ex-overlapping-padded-echarts-pie-chart.tsx"
+   ],
+   "exportName": "EChartsExamplePieChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-pie-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-secteurs"
+  },
+  {
+   "slug": "ex-labels-echarts-pie-chart",
+   "name": "evil-ex-labels-echarts-pie-chart",
+   "title": "Labels, secteurs (ECharts)",
+   "description": "",
+   "category": "pie",
+   "file": "examples/echarts/ex-labels-echarts-pie-chart.tsx",
+   "files": [
+    "examples/echarts/ex-labels-echarts-pie-chart.tsx"
+   ],
+   "exportName": "EChartsExamplePieChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-pie-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-secteurs"
+  },
+  {
+   "slug": "ex-outside-labels-echarts-pie-chart",
+   "name": "evil-ex-outside-labels-echarts-pie-chart",
+   "title": "Outside labels, secteurs (ECharts)",
+   "description": "",
+   "category": "pie",
+   "file": "examples/echarts/ex-outside-labels-echarts-pie-chart.tsx",
+   "files": [
+    "examples/echarts/ex-outside-labels-echarts-pie-chart.tsx"
+   ],
+   "exportName": "EChartsExamplePieChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-pie-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-secteurs"
+  },
+  {
+   "slug": "ex-echarts-radial-chart",
+   "name": "evil-ex-echarts-radial-chart",
+   "title": "Par défaut, radial (ECharts)",
+   "description": "",
+   "category": "radial",
+   "file": "examples/echarts/ex-echarts-radial-chart.tsx",
+   "files": [
+    "examples/echarts/ex-echarts-radial-chart.tsx"
+   ],
+   "exportName": "EChartsExampleRadialChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-radial-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-radial"
+  },
+  {
+   "slug": "ex-svg-renderer-echarts-radial-chart",
+   "name": "evil-ex-svg-renderer-echarts-radial-chart",
+   "title": "Svg renderer, radial (ECharts)",
+   "description": "",
+   "category": "radial",
+   "file": "examples/echarts/ex-svg-renderer-echarts-radial-chart.tsx",
+   "files": [
+    "examples/echarts/ex-svg-renderer-echarts-radial-chart.tsx"
+   ],
+   "exportName": "EChartsSvgRendererRadialChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-radial-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-radial"
+  },
+  {
+   "slug": "ex-semi-variant-echarts-radial-chart",
+   "name": "evil-ex-semi-variant-echarts-radial-chart",
+   "title": "Semi variant, radial (ECharts)",
+   "description": "",
+   "category": "radial",
+   "file": "examples/echarts/ex-semi-variant-echarts-radial-chart.tsx",
+   "files": [
+    "examples/echarts/ex-semi-variant-echarts-radial-chart.tsx"
+   ],
+   "exportName": "EChartsExampleRadialChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-radial-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-radial"
+  },
+  {
+   "slug": "ex-gradient-colors-echarts-radial-chart",
+   "name": "evil-ex-gradient-colors-echarts-radial-chart",
+   "title": "Gradient colors, radial (ECharts)",
+   "description": "",
+   "category": "radial",
+   "file": "examples/echarts/ex-gradient-colors-echarts-radial-chart.tsx",
+   "files": [
+    "examples/echarts/ex-gradient-colors-echarts-radial-chart.tsx"
+   ],
+   "exportName": "EChartsExampleRadialChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-radial-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-radial"
+  },
+  {
+   "slug": "ex-echarts-sankey-chart",
+   "name": "evil-ex-echarts-sankey-chart",
+   "title": "Par défaut, Sankey (ECharts)",
+   "description": "",
+   "category": "sankey",
+   "file": "examples/echarts/ex-echarts-sankey-chart.tsx",
+   "files": [
+    "examples/echarts/ex-echarts-sankey-chart.tsx"
+   ],
+   "exportName": "EChartsExampleSankeyChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-sankey-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-flux"
+  },
+  {
+   "slug": "ex-svg-renderer-echarts-sankey-chart",
+   "name": "evil-ex-svg-renderer-echarts-sankey-chart",
+   "title": "Svg renderer, Sankey (ECharts)",
+   "description": "",
+   "category": "sankey",
+   "file": "examples/echarts/ex-svg-renderer-echarts-sankey-chart.tsx",
+   "files": [
+    "examples/echarts/ex-svg-renderer-echarts-sankey-chart.tsx"
+   ],
+   "exportName": "EChartsSvgRendererSankeyChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-sankey-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-flux"
+  },
+  {
+   "slug": "ex-gradient-colors-echarts-sankey-chart",
+   "name": "evil-ex-gradient-colors-echarts-sankey-chart",
+   "title": "Gradient colors, Sankey (ECharts)",
+   "description": "",
+   "category": "sankey",
+   "file": "examples/echarts/ex-gradient-colors-echarts-sankey-chart.tsx",
+   "files": [
+    "examples/echarts/ex-gradient-colors-echarts-sankey-chart.tsx"
+   ],
+   "exportName": "EChartsExampleSankeyChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-sankey-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-flux"
+  },
+  {
+   "slug": "ex-solid-link-variant-echarts-sankey-chart",
+   "name": "evil-ex-solid-link-variant-echarts-sankey-chart",
+   "title": "Solid link variant, Sankey (ECharts)",
+   "description": "",
+   "category": "sankey",
+   "file": "examples/echarts/ex-solid-link-variant-echarts-sankey-chart.tsx",
+   "files": [
+    "examples/echarts/ex-solid-link-variant-echarts-sankey-chart.tsx"
+   ],
+   "exportName": "EChartsExampleSankeyChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-sankey-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-flux"
+  },
+  {
+   "slug": "ex-source-link-variant-echarts-sankey-chart",
+   "name": "evil-ex-source-link-variant-echarts-sankey-chart",
+   "title": "Source link variant, Sankey (ECharts)",
+   "description": "",
+   "category": "sankey",
+   "file": "examples/echarts/ex-source-link-variant-echarts-sankey-chart.tsx",
+   "files": [
+    "examples/echarts/ex-source-link-variant-echarts-sankey-chart.tsx"
+   ],
+   "exportName": "EChartsExampleSankeyChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-sankey-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-flux"
+  },
+  {
+   "slug": "ex-labeled-nodes-echarts-sankey-chart",
+   "name": "evil-ex-labeled-nodes-echarts-sankey-chart",
+   "title": "Labeled nodes, Sankey (ECharts)",
+   "description": "",
+   "category": "sankey",
+   "file": "examples/echarts/ex-labeled-nodes-echarts-sankey-chart.tsx",
+   "files": [
+    "examples/echarts/ex-labeled-nodes-echarts-sankey-chart.tsx"
+   ],
+   "exportName": "EChartsExampleSankeyChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-sankey-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-flux"
+  },
+  {
+   "slug": "ex-outside-labels-echarts-sankey-chart",
+   "name": "evil-ex-outside-labels-echarts-sankey-chart",
+   "title": "Outside labels, Sankey (ECharts)",
+   "description": "",
+   "category": "sankey",
+   "file": "examples/echarts/ex-outside-labels-echarts-sankey-chart.tsx",
+   "files": [
+    "examples/echarts/ex-outside-labels-echarts-sankey-chart.tsx"
+   ],
+   "exportName": "EChartsExampleSankeyChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-sankey-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-flux"
+  },
+  {
+   "slug": "ex-solid-labeled-nodes-echarts-sankey-chart",
+   "name": "evil-ex-solid-labeled-nodes-echarts-sankey-chart",
+   "title": "Solid labeled nodes, Sankey (ECharts)",
+   "description": "",
+   "category": "sankey",
+   "file": "examples/echarts/ex-solid-labeled-nodes-echarts-sankey-chart.tsx",
+   "files": [
+    "examples/echarts/ex-solid-labeled-nodes-echarts-sankey-chart.tsx"
+   ],
+   "exportName": "EChartsExampleSankeyChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-sankey-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-flux"
+  },
+  {
+   "slug": "ex-area-chart",
+   "name": "evil-ex-area-chart",
+   "title": "Par défaut, aires (Recharts)",
+   "description": "",
+   "category": "area",
+   "file": "examples/recharts/ex-area-chart.tsx",
+   "files": [
+    "examples/recharts/ex-area-chart.tsx"
+   ],
+   "exportName": "EvilExampleAreaChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-area-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-aires"
+  },
+  {
+   "slug": "ex-brush-area-chart",
+   "name": "evil-ex-brush-area-chart",
+   "title": "Brush, aires (Recharts)",
+   "description": "",
+   "category": "area",
+   "file": "examples/recharts/ex-brush-area-chart.tsx",
+   "files": [
+    "examples/recharts/ex-brush-area-chart.tsx"
+   ],
+   "exportName": "EvilExampleBrushAreaChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-area-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-aires"
+  },
+  {
+   "slug": "ex-gradient-colors-area-chart",
+   "name": "evil-ex-gradient-colors-area-chart",
+   "title": "Gradient colors, aires (Recharts)",
+   "description": "",
+   "category": "area",
+   "file": "examples/recharts/ex-gradient-colors-area-chart.tsx",
+   "files": [
+    "examples/recharts/ex-gradient-colors-area-chart.tsx"
+   ],
+   "exportName": "EvilExampleAreaChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-area-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-aires"
+  },
+  {
+   "slug": "ex-gradient-colors-bump-area-chart",
+   "name": "evil-ex-gradient-colors-bump-area-chart",
+   "title": "Gradient colors bump, aires (Recharts)",
+   "description": "",
+   "category": "area",
+   "file": "examples/recharts/ex-gradient-colors-bump-area-chart.tsx",
+   "files": [
+    "examples/recharts/ex-gradient-colors-bump-area-chart.tsx"
+   ],
+   "exportName": "EvilExampleAreaChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-area-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-aires"
+  },
+  {
+   "slug": "ex-default-type-area-chart",
+   "name": "evil-ex-default-type-area-chart",
+   "title": "Default type, aires (Recharts)",
+   "description": "",
+   "category": "area",
+   "file": "examples/recharts/ex-default-type-area-chart.tsx",
+   "files": [
+    "examples/recharts/ex-default-type-area-chart.tsx"
+   ],
+   "exportName": "EvilExampleAreaChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-area-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-aires"
+  },
+  {
+   "slug": "ex-stacked-type-area-chart",
+   "name": "evil-ex-stacked-type-area-chart",
+   "title": "Stacked type, aires (Recharts)",
+   "description": "",
+   "category": "area",
+   "file": "examples/recharts/ex-stacked-type-area-chart.tsx",
+   "files": [
+    "examples/recharts/ex-stacked-type-area-chart.tsx"
+   ],
+   "exportName": "EvilExampleAreaChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-area-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-aires"
+  },
+  {
+   "slug": "ex-expanded-type-area-chart",
+   "name": "evil-ex-expanded-type-area-chart",
+   "title": "Expanded type, aires (Recharts)",
+   "description": "",
+   "category": "area",
+   "file": "examples/recharts/ex-expanded-type-area-chart.tsx",
+   "files": [
+    "examples/recharts/ex-expanded-type-area-chart.tsx"
+   ],
+   "exportName": "EvilExampleAreaChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-area-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-aires"
+  },
+  {
+   "slug": "ex-bump-curve-type-area-chart",
+   "name": "evil-ex-bump-curve-type-area-chart",
+   "title": "Bump curve type, aires (Recharts)",
+   "description": "",
+   "category": "area",
+   "file": "examples/recharts/ex-bump-curve-type-area-chart.tsx",
+   "files": [
+    "examples/recharts/ex-bump-curve-type-area-chart.tsx"
+   ],
+   "exportName": "EvilExampleAreaChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-area-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-aires"
+  },
+  {
+   "slug": "ex-step-curve-type-area-chart",
+   "name": "evil-ex-step-curve-type-area-chart",
+   "title": "Step curve type, aires (Recharts)",
+   "description": "",
+   "category": "area",
+   "file": "examples/recharts/ex-step-curve-type-area-chart.tsx",
+   "files": [
+    "examples/recharts/ex-step-curve-type-area-chart.tsx"
+   ],
+   "exportName": "EvilExampleAreaChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-area-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-aires"
+  },
+  {
+   "slug": "ex-monotoney-curve-type-area-chart",
+   "name": "evil-ex-monotoney-curve-type-area-chart",
+   "title": "Monotoney curve type, aires (Recharts)",
+   "description": "",
+   "category": "area",
+   "file": "examples/recharts/ex-monotoney-curve-type-area-chart.tsx",
+   "files": [
+    "examples/recharts/ex-monotoney-curve-type-area-chart.tsx"
+   ],
+   "exportName": "EvilExampleAreaChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-area-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-aires"
+  },
+  {
+   "slug": "ex-solid-stroke-area-chart",
+   "name": "evil-ex-solid-stroke-area-chart",
+   "title": "Solid stroke, aires (Recharts)",
+   "description": "",
+   "category": "area",
+   "file": "examples/recharts/ex-solid-stroke-area-chart.tsx",
+   "files": [
+    "examples/recharts/ex-solid-stroke-area-chart.tsx"
+   ],
+   "exportName": "EvilExampleAreaChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-area-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-aires"
+  },
+  {
+   "slug": "ex-dashed-stroke-area-chart",
+   "name": "evil-ex-dashed-stroke-area-chart",
+   "title": "Dashed stroke, aires (Recharts)",
+   "description": "",
+   "category": "area",
+   "file": "examples/recharts/ex-dashed-stroke-area-chart.tsx",
+   "files": [
+    "examples/recharts/ex-dashed-stroke-area-chart.tsx"
+   ],
+   "exportName": "EvilExampleAreaChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-area-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-aires"
+  },
+  {
+   "slug": "ex-animated-dashed-stroke-area-chart",
+   "name": "evil-ex-animated-dashed-stroke-area-chart",
+   "title": "Animated dashed stroke, aires (Recharts)",
+   "description": "",
+   "category": "area",
+   "file": "examples/recharts/ex-animated-dashed-stroke-area-chart.tsx",
+   "files": [
+    "examples/recharts/ex-animated-dashed-stroke-area-chart.tsx"
+   ],
+   "exportName": "EvilExampleAreaChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-area-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-aires"
+  },
+  {
+   "slug": "ex-gradient-area-variant-area-chart",
+   "name": "evil-ex-gradient-area-variant-area-chart",
+   "title": "Gradient area variant, aires (Recharts)",
+   "description": "",
+   "category": "area",
+   "file": "examples/recharts/ex-gradient-area-variant-area-chart.tsx",
+   "files": [
+    "examples/recharts/ex-gradient-area-variant-area-chart.tsx"
+   ],
+   "exportName": "EvilExampleAreaChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-area-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-aires"
+  },
+  {
+   "slug": "ex-gradient-reverse-area-variant-area-chart",
+   "name": "evil-ex-gradient-reverse-area-variant-area-chart",
+   "title": "Gradient reverse area variant, aires (Recharts)",
+   "description": "",
+   "category": "area",
+   "file": "examples/recharts/ex-gradient-reverse-area-variant-area-chart.tsx",
+   "files": [
+    "examples/recharts/ex-gradient-reverse-area-variant-area-chart.tsx"
+   ],
+   "exportName": "EvilExampleAreaChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-area-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-aires"
+  },
+  {
+   "slug": "ex-solid-area-variant-area-chart",
+   "name": "evil-ex-solid-area-variant-area-chart",
+   "title": "Solid area variant, aires (Recharts)",
+   "description": "",
+   "category": "area",
+   "file": "examples/recharts/ex-solid-area-variant-area-chart.tsx",
+   "files": [
+    "examples/recharts/ex-solid-area-variant-area-chart.tsx"
+   ],
+   "exportName": "EvilExampleAreaChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-area-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-aires"
+  },
+  {
+   "slug": "ex-dotted-area-variant-area-chart",
+   "name": "evil-ex-dotted-area-variant-area-chart",
+   "title": "Dotted area variant, aires (Recharts)",
+   "description": "",
+   "category": "area",
+   "file": "examples/recharts/ex-dotted-area-variant-area-chart.tsx",
+   "files": [
+    "examples/recharts/ex-dotted-area-variant-area-chart.tsx"
+   ],
+   "exportName": "EvilExampleAreaChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-area-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-aires"
+  },
+  {
+   "slug": "ex-lines-area-variant-area-chart",
+   "name": "evil-ex-lines-area-variant-area-chart",
+   "title": "Lines area variant, aires (Recharts)",
+   "description": "",
+   "category": "area",
+   "file": "examples/recharts/ex-lines-area-variant-area-chart.tsx",
+   "files": [
+    "examples/recharts/ex-lines-area-variant-area-chart.tsx"
+   ],
+   "exportName": "EvilExampleAreaChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-area-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-aires"
+  },
+  {
+   "slug": "ex-hatched-area-variant-area-chart",
+   "name": "evil-ex-hatched-area-variant-area-chart",
+   "title": "Hatched area variant, aires (Recharts)",
+   "description": "",
+   "category": "area",
+   "file": "examples/recharts/ex-hatched-area-variant-area-chart.tsx",
+   "files": [
+    "examples/recharts/ex-hatched-area-variant-area-chart.tsx"
+   ],
+   "exportName": "EvilExampleAreaChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-area-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-aires"
+  },
+  {
+   "slug": "ex-line-chart",
+   "name": "evil-ex-line-chart",
+   "title": "Par défaut, lignes (Recharts)",
+   "description": "",
+   "category": "line",
+   "file": "examples/recharts/ex-line-chart.tsx",
+   "files": [
+    "examples/recharts/ex-line-chart.tsx"
+   ],
+   "exportName": "EvilExampleLineChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-line-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "ex-dot-default-line-chart",
+   "name": "evil-ex-dot-default-line-chart",
+   "title": "Dot default, lignes (Recharts)",
+   "description": "",
+   "category": "line",
+   "file": "examples/recharts/ex-dot-default-line-chart.tsx",
+   "files": [
+    "examples/recharts/ex-dot-default-line-chart.tsx"
+   ],
+   "exportName": "DotDefaultLineChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-line-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "ex-dot-border-line-chart",
+   "name": "evil-ex-dot-border-line-chart",
+   "title": "Dot border, lignes (Recharts)",
+   "description": "",
+   "category": "line",
+   "file": "examples/recharts/ex-dot-border-line-chart.tsx",
+   "files": [
+    "examples/recharts/ex-dot-border-line-chart.tsx"
+   ],
+   "exportName": "DotBorderLineChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-line-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "ex-dot-colored-border-line-chart",
+   "name": "evil-ex-dot-colored-border-line-chart",
+   "title": "Dot colored border, lignes (Recharts)",
+   "description": "",
+   "category": "line",
+   "file": "examples/recharts/ex-dot-colored-border-line-chart.tsx",
+   "files": [
+    "examples/recharts/ex-dot-colored-border-line-chart.tsx"
+   ],
+   "exportName": "DotColoredBorderLineChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-line-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "ex-gradient-colors-line-chart",
+   "name": "evil-ex-gradient-colors-line-chart",
+   "title": "Gradient colors, lignes (Recharts)",
+   "description": "",
+   "category": "line",
+   "file": "examples/recharts/ex-gradient-colors-line-chart.tsx",
+   "files": [
+    "examples/recharts/ex-gradient-colors-line-chart.tsx"
+   ],
+   "exportName": "EvilExampleLineChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-line-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "ex-gradient-colors-bump-line-chart",
+   "name": "evil-ex-gradient-colors-bump-line-chart",
+   "title": "Gradient colors bump, lignes (Recharts)",
+   "description": "",
+   "category": "line",
+   "file": "examples/recharts/ex-gradient-colors-bump-line-chart.tsx",
+   "files": [
+    "examples/recharts/ex-gradient-colors-bump-line-chart.tsx"
+   ],
+   "exportName": "EvilExampleLineChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-line-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "ex-bump-curve-type-line-chart",
+   "name": "evil-ex-bump-curve-type-line-chart",
+   "title": "Bump curve type, lignes (Recharts)",
+   "description": "",
+   "category": "line",
+   "file": "examples/recharts/ex-bump-curve-type-line-chart.tsx",
+   "files": [
+    "examples/recharts/ex-bump-curve-type-line-chart.tsx"
+   ],
+   "exportName": "EvilExampleLineChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-line-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "ex-step-curve-type-line-chart",
+   "name": "evil-ex-step-curve-type-line-chart",
+   "title": "Step curve type, lignes (Recharts)",
+   "description": "",
+   "category": "line",
+   "file": "examples/recharts/ex-step-curve-type-line-chart.tsx",
+   "files": [
+    "examples/recharts/ex-step-curve-type-line-chart.tsx"
+   ],
+   "exportName": "EvilExampleLineChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-line-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "ex-monotoney-curve-type-line-chart",
+   "name": "evil-ex-monotoney-curve-type-line-chart",
+   "title": "Monotoney curve type, lignes (Recharts)",
+   "description": "",
+   "category": "line",
+   "file": "examples/recharts/ex-monotoney-curve-type-line-chart.tsx",
+   "files": [
+    "examples/recharts/ex-monotoney-curve-type-line-chart.tsx"
+   ],
+   "exportName": "EvilExampleLineChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-line-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "ex-solid-stroke-line-chart",
+   "name": "evil-ex-solid-stroke-line-chart",
+   "title": "Solid stroke, lignes (Recharts)",
+   "description": "",
+   "category": "line",
+   "file": "examples/recharts/ex-solid-stroke-line-chart.tsx",
+   "files": [
+    "examples/recharts/ex-solid-stroke-line-chart.tsx"
+   ],
+   "exportName": "EvilExampleLineChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-line-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "ex-dashed-stroke-line-chart",
+   "name": "evil-ex-dashed-stroke-line-chart",
+   "title": "Dashed stroke, lignes (Recharts)",
+   "description": "",
+   "category": "line",
+   "file": "examples/recharts/ex-dashed-stroke-line-chart.tsx",
+   "files": [
+    "examples/recharts/ex-dashed-stroke-line-chart.tsx"
+   ],
+   "exportName": "EvilExampleLineChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-line-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "ex-animated-dashed-stroke-line-chart",
+   "name": "evil-ex-animated-dashed-stroke-line-chart",
+   "title": "Animated dashed stroke, lignes (Recharts)",
+   "description": "",
+   "category": "line",
+   "file": "examples/recharts/ex-animated-dashed-stroke-line-chart.tsx",
+   "files": [
+    "examples/recharts/ex-animated-dashed-stroke-line-chart.tsx"
+   ],
+   "exportName": "EvilExampleLineChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-line-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "ex-glowing-desktop-line-chart",
+   "name": "evil-ex-glowing-desktop-line-chart",
+   "title": "Glowing desktop, lignes (Recharts)",
+   "description": "",
+   "category": "line",
+   "file": "examples/recharts/ex-glowing-desktop-line-chart.tsx",
+   "files": [
+    "examples/recharts/ex-glowing-desktop-line-chart.tsx"
+   ],
+   "exportName": "EvilExampleLineChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-line-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "ex-glowing-mobile-line-chart",
+   "name": "evil-ex-glowing-mobile-line-chart",
+   "title": "Glowing mobile, lignes (Recharts)",
+   "description": "",
+   "category": "line",
+   "file": "examples/recharts/ex-glowing-mobile-line-chart.tsx",
+   "files": [
+    "examples/recharts/ex-glowing-mobile-line-chart.tsx"
+   ],
+   "exportName": "EvilExampleLineChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-line-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "ex-buffer-line-chart",
+   "name": "evil-ex-buffer-line-chart",
+   "title": "Buffer, lignes (Recharts)",
+   "description": "",
+   "category": "line",
+   "file": "examples/recharts/ex-buffer-line-chart.tsx",
+   "files": [
+    "examples/recharts/ex-buffer-line-chart.tsx"
+   ],
+   "exportName": "EvilExampleLineChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-line-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "ex-bg-dots-line-chart",
+   "name": "evil-ex-bg-dots-line-chart",
+   "title": "Bg dots, lignes (Recharts)",
+   "description": "",
+   "category": "line",
+   "file": "examples/recharts/ex-bg-dots-line-chart.tsx",
+   "files": [
+    "examples/recharts/ex-bg-dots-line-chart.tsx"
+   ],
+   "exportName": "EvilExampleLineChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-line-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "ex-bg-grid-line-chart",
+   "name": "evil-ex-bg-grid-line-chart",
+   "title": "Bg grid, lignes (Recharts)",
+   "description": "",
+   "category": "line",
+   "file": "examples/recharts/ex-bg-grid-line-chart.tsx",
+   "files": [
+    "examples/recharts/ex-bg-grid-line-chart.tsx"
+   ],
+   "exportName": "EvilExampleLineChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-line-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "ex-bg-cross-hatch-line-chart",
+   "name": "evil-ex-bg-cross-hatch-line-chart",
+   "title": "Bg cross hatch, lignes (Recharts)",
+   "description": "",
+   "category": "line",
+   "file": "examples/recharts/ex-bg-cross-hatch-line-chart.tsx",
+   "files": [
+    "examples/recharts/ex-bg-cross-hatch-line-chart.tsx"
+   ],
+   "exportName": "EvilExampleLineChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-line-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "ex-bg-diagonal-lines-line-chart",
+   "name": "evil-ex-bg-diagonal-lines-line-chart",
+   "title": "Bg diagonal lines, lignes (Recharts)",
+   "description": "",
+   "category": "line",
+   "file": "examples/recharts/ex-bg-diagonal-lines-line-chart.tsx",
+   "files": [
+    "examples/recharts/ex-bg-diagonal-lines-line-chart.tsx"
+   ],
+   "exportName": "EvilExampleLineChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-line-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "ex-bg-plus-line-chart",
+   "name": "evil-ex-bg-plus-line-chart",
+   "title": "Bg plus, lignes (Recharts)",
+   "description": "",
+   "category": "line",
+   "file": "examples/recharts/ex-bg-plus-line-chart.tsx",
+   "files": [
+    "examples/recharts/ex-bg-plus-line-chart.tsx"
+   ],
+   "exportName": "EvilExampleLineChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-line-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "ex-bg-falling-triangles-line-chart",
+   "name": "evil-ex-bg-falling-triangles-line-chart",
+   "title": "Bg falling triangles, lignes (Recharts)",
+   "description": "",
+   "category": "line",
+   "file": "examples/recharts/ex-bg-falling-triangles-line-chart.tsx",
+   "files": [
+    "examples/recharts/ex-bg-falling-triangles-line-chart.tsx"
+   ],
+   "exportName": "EvilExampleLineChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-line-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "ex-bg-4-pointed-star-line-chart",
+   "name": "evil-ex-bg-4-pointed-star-line-chart",
+   "title": "Bg 4 pointed star, lignes (Recharts)",
+   "description": "",
+   "category": "line",
+   "file": "examples/recharts/ex-bg-4-pointed-star-line-chart.tsx",
+   "files": [
+    "examples/recharts/ex-bg-4-pointed-star-line-chart.tsx"
+   ],
+   "exportName": "EvilExampleLineChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-line-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "ex-bg-tiny-checkers-line-chart",
+   "name": "evil-ex-bg-tiny-checkers-line-chart",
+   "title": "Bg tiny checkers, lignes (Recharts)",
+   "description": "",
+   "category": "line",
+   "file": "examples/recharts/ex-bg-tiny-checkers-line-chart.tsx",
+   "files": [
+    "examples/recharts/ex-bg-tiny-checkers-line-chart.tsx"
+   ],
+   "exportName": "EvilExampleLineChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-line-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "ex-bg-overlapping-circles-line-chart",
+   "name": "evil-ex-bg-overlapping-circles-line-chart",
+   "title": "Bg overlapping circles, lignes (Recharts)",
+   "description": "",
+   "category": "line",
+   "file": "examples/recharts/ex-bg-overlapping-circles-line-chart.tsx",
+   "files": [
+    "examples/recharts/ex-bg-overlapping-circles-line-chart.tsx"
+   ],
+   "exportName": "EvilExampleLineChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-line-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "ex-bg-wiggle-lines-line-chart",
+   "name": "evil-ex-bg-wiggle-lines-line-chart",
+   "title": "Bg wiggle lines, lignes (Recharts)",
+   "description": "",
+   "category": "line",
+   "file": "examples/recharts/ex-bg-wiggle-lines-line-chart.tsx",
+   "files": [
+    "examples/recharts/ex-bg-wiggle-lines-line-chart.tsx"
+   ],
+   "exportName": "EvilExampleLineChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-line-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "ex-bg-bubbles-line-chart",
+   "name": "evil-ex-bg-bubbles-line-chart",
+   "title": "Bg bubbles, lignes (Recharts)",
+   "description": "",
+   "category": "line",
+   "file": "examples/recharts/ex-bg-bubbles-line-chart.tsx",
+   "files": [
+    "examples/recharts/ex-bg-bubbles-line-chart.tsx"
+   ],
+   "exportName": "EvilExampleLineChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-line-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "ex-buffer-bar-chart",
+   "name": "evil-ex-buffer-bar-chart",
+   "title": "Buffer, barres (Recharts)",
+   "description": "",
+   "category": "bar",
+   "file": "examples/recharts/ex-buffer-bar-chart.tsx",
+   "files": [
+    "examples/recharts/ex-buffer-bar-chart.tsx"
+   ],
+   "exportName": "EvilExampleBarChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-bar-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "ex-bar-chart",
+   "name": "evil-ex-bar-chart",
+   "title": "Par défaut, barres (Recharts)",
+   "description": "",
+   "category": "bar",
+   "file": "examples/recharts/ex-bar-chart.tsx",
+   "files": [
+    "examples/recharts/ex-bar-chart.tsx"
+   ],
+   "exportName": "EvilExampleBarChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-bar-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "ex-gradient-colors-bar-chart",
+   "name": "evil-ex-gradient-colors-bar-chart",
+   "title": "Gradient colors, barres (Recharts)",
+   "description": "",
+   "category": "bar",
+   "file": "examples/recharts/ex-gradient-colors-bar-chart.tsx",
+   "files": [
+    "examples/recharts/ex-gradient-colors-bar-chart.tsx"
+   ],
+   "exportName": "EvilExampleBarChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-bar-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "ex-default-variant-bar-chart",
+   "name": "evil-ex-default-variant-bar-chart",
+   "title": "Default variant, barres (Recharts)",
+   "description": "",
+   "category": "bar",
+   "file": "examples/recharts/ex-default-variant-bar-chart.tsx",
+   "files": [
+    "examples/recharts/ex-default-variant-bar-chart.tsx"
+   ],
+   "exportName": "EvilExampleBarChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-bar-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "ex-hatched-variant-bar-chart",
+   "name": "evil-ex-hatched-variant-bar-chart",
+   "title": "Hatched variant, barres (Recharts)",
+   "description": "",
+   "category": "bar",
+   "file": "examples/recharts/ex-hatched-variant-bar-chart.tsx",
+   "files": [
+    "examples/recharts/ex-hatched-variant-bar-chart.tsx"
+   ],
+   "exportName": "EvilExampleBarChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-bar-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "ex-duotone-variant-bar-chart",
+   "name": "evil-ex-duotone-variant-bar-chart",
+   "title": "Duotone variant, barres (Recharts)",
+   "description": "",
+   "category": "bar",
+   "file": "examples/recharts/ex-duotone-variant-bar-chart.tsx",
+   "files": [
+    "examples/recharts/ex-duotone-variant-bar-chart.tsx"
+   ],
+   "exportName": "EvilExampleBarChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-bar-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "ex-duotone-reverse-variant-bar-chart",
+   "name": "evil-ex-duotone-reverse-variant-bar-chart",
+   "title": "Duotone reverse variant, barres (Recharts)",
+   "description": "",
+   "category": "bar",
+   "file": "examples/recharts/ex-duotone-reverse-variant-bar-chart.tsx",
+   "files": [
+    "examples/recharts/ex-duotone-reverse-variant-bar-chart.tsx"
+   ],
+   "exportName": "EvilExampleBarChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-bar-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "ex-gradient-variant-bar-chart",
+   "name": "evil-ex-gradient-variant-bar-chart",
+   "title": "Gradient variant, barres (Recharts)",
+   "description": "",
+   "category": "bar",
+   "file": "examples/recharts/ex-gradient-variant-bar-chart.tsx",
+   "files": [
+    "examples/recharts/ex-gradient-variant-bar-chart.tsx"
+   ],
+   "exportName": "EvilExampleBarChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-bar-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "ex-stripped-variant-bar-chart",
+   "name": "evil-ex-stripped-variant-bar-chart",
+   "title": "Stripped variant, barres (Recharts)",
+   "description": "",
+   "category": "bar",
+   "file": "examples/recharts/ex-stripped-variant-bar-chart.tsx",
+   "files": [
+    "examples/recharts/ex-stripped-variant-bar-chart.tsx"
+   ],
+   "exportName": "EvilExampleBarChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-bar-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "ex-stacked-type-bar-chart",
+   "name": "evil-ex-stacked-type-bar-chart",
+   "title": "Stacked type, barres (Recharts)",
+   "description": "",
+   "category": "bar",
+   "file": "examples/recharts/ex-stacked-type-bar-chart.tsx",
+   "files": [
+    "examples/recharts/ex-stacked-type-bar-chart.tsx"
+   ],
+   "exportName": "EvilExampleBarChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-bar-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "ex-percent-type-bar-chart",
+   "name": "evil-ex-percent-type-bar-chart",
+   "title": "Percent type, barres (Recharts)",
+   "description": "",
+   "category": "bar",
+   "file": "examples/recharts/ex-percent-type-bar-chart.tsx",
+   "files": [
+    "examples/recharts/ex-percent-type-bar-chart.tsx"
+   ],
+   "exportName": "EvilExampleBarChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-bar-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "ex-horizontal-layout-bar-chart",
+   "name": "evil-ex-horizontal-layout-bar-chart",
+   "title": "Horizontal layout, barres (Recharts)",
+   "description": "",
+   "category": "bar",
+   "file": "examples/recharts/ex-horizontal-layout-bar-chart.tsx",
+   "files": [
+    "examples/recharts/ex-horizontal-layout-bar-chart.tsx"
+   ],
+   "exportName": "EvilExampleBarChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-bar-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "ex-hover-highlight-bar-chart",
+   "name": "evil-ex-hover-highlight-bar-chart",
+   "title": "Hover highlight, barres (Recharts)",
+   "description": "",
+   "category": "bar",
+   "file": "examples/recharts/ex-hover-highlight-bar-chart.tsx",
+   "files": [
+    "examples/recharts/ex-hover-highlight-bar-chart.tsx"
+   ],
+   "exportName": "EvilExampleBarChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-bar-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "ex-glowing-desktop-bar-chart",
+   "name": "evil-ex-glowing-desktop-bar-chart",
+   "title": "Glowing desktop, barres (Recharts)",
+   "description": "",
+   "category": "bar",
+   "file": "examples/recharts/ex-glowing-desktop-bar-chart.tsx",
+   "files": [
+    "examples/recharts/ex-glowing-desktop-bar-chart.tsx"
+   ],
+   "exportName": "EvilExampleBarChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-bar-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "ex-glowing-mobile-bar-chart",
+   "name": "evil-ex-glowing-mobile-bar-chart",
+   "title": "Glowing mobile, barres (Recharts)",
+   "description": "",
+   "category": "bar",
+   "file": "examples/recharts/ex-glowing-mobile-bar-chart.tsx",
+   "files": [
+    "examples/recharts/ex-glowing-mobile-bar-chart.tsx"
+   ],
+   "exportName": "EvilExampleBarChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-bar-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "ex-composed-chart",
+   "name": "evil-ex-composed-chart",
+   "title": "Par défaut, composé (Recharts)",
+   "description": "",
+   "category": "composed",
+   "file": "examples/recharts/ex-composed-chart.tsx",
+   "files": [
+    "examples/recharts/ex-composed-chart.tsx"
+   ],
+   "exportName": "EvilExampleComposedChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-composed-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-composes"
+  },
+  {
+   "slug": "ex-gradient-colors-composed-chart",
+   "name": "evil-ex-gradient-colors-composed-chart",
+   "title": "Gradient colors, composé (Recharts)",
+   "description": "",
+   "category": "composed",
+   "file": "examples/recharts/ex-gradient-colors-composed-chart.tsx",
+   "files": [
+    "examples/recharts/ex-gradient-colors-composed-chart.tsx"
+   ],
+   "exportName": "EvilExampleComposedChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-composed-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-composes"
+  },
+  {
+   "slug": "ex-hatched-variant-composed-chart",
+   "name": "evil-ex-hatched-variant-composed-chart",
+   "title": "Hatched variant, composé (Recharts)",
+   "description": "",
+   "category": "composed",
+   "file": "examples/recharts/ex-hatched-variant-composed-chart.tsx",
+   "files": [
+    "examples/recharts/ex-hatched-variant-composed-chart.tsx"
+   ],
+   "exportName": "EvilExampleComposedChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-composed-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-composes"
+  },
+  {
+   "slug": "ex-duotone-variant-composed-chart",
+   "name": "evil-ex-duotone-variant-composed-chart",
+   "title": "Duotone variant, composé (Recharts)",
+   "description": "",
+   "category": "composed",
+   "file": "examples/recharts/ex-duotone-variant-composed-chart.tsx",
+   "files": [
+    "examples/recharts/ex-duotone-variant-composed-chart.tsx"
+   ],
+   "exportName": "EvilExampleComposedChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-composed-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-composes"
+  },
+  {
+   "slug": "ex-gradient-variant-composed-chart",
+   "name": "evil-ex-gradient-variant-composed-chart",
+   "title": "Gradient variant, composé (Recharts)",
+   "description": "",
+   "category": "composed",
+   "file": "examples/recharts/ex-gradient-variant-composed-chart.tsx",
+   "files": [
+    "examples/recharts/ex-gradient-variant-composed-chart.tsx"
+   ],
+   "exportName": "EvilExampleComposedChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-composed-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-composes"
+  },
+  {
+   "slug": "ex-stripped-variant-composed-chart",
+   "name": "evil-ex-stripped-variant-composed-chart",
+   "title": "Stripped variant, composé (Recharts)",
+   "description": "",
+   "category": "composed",
+   "file": "examples/recharts/ex-stripped-variant-composed-chart.tsx",
+   "files": [
+    "examples/recharts/ex-stripped-variant-composed-chart.tsx"
+   ],
+   "exportName": "EvilExampleComposedChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-composed-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-composes"
+  },
+  {
+   "slug": "ex-dashed-stroke-composed-chart",
+   "name": "evil-ex-dashed-stroke-composed-chart",
+   "title": "Dashed stroke, composé (Recharts)",
+   "description": "",
+   "category": "composed",
+   "file": "examples/recharts/ex-dashed-stroke-composed-chart.tsx",
+   "files": [
+    "examples/recharts/ex-dashed-stroke-composed-chart.tsx"
+   ],
+   "exportName": "EvilExampleComposedChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-composed-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-composes"
+  },
+  {
+   "slug": "ex-animated-dashed-stroke-composed-chart",
+   "name": "evil-ex-animated-dashed-stroke-composed-chart",
+   "title": "Animated dashed stroke, composé (Recharts)",
+   "description": "",
+   "category": "composed",
+   "file": "examples/recharts/ex-animated-dashed-stroke-composed-chart.tsx",
+   "files": [
+    "examples/recharts/ex-animated-dashed-stroke-composed-chart.tsx"
+   ],
+   "exportName": "EvilExampleComposedChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-composed-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-composes"
+  },
+  {
+   "slug": "ex-bump-curve-composed-chart",
+   "name": "evil-ex-bump-curve-composed-chart",
+   "title": "Bump curve, composé (Recharts)",
+   "description": "",
+   "category": "composed",
+   "file": "examples/recharts/ex-bump-curve-composed-chart.tsx",
+   "files": [
+    "examples/recharts/ex-bump-curve-composed-chart.tsx"
+   ],
+   "exportName": "EvilExampleComposedChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-composed-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-composes"
+  },
+  {
+   "slug": "ex-dots-composed-chart",
+   "name": "evil-ex-dots-composed-chart",
+   "title": "Dots, composé (Recharts)",
+   "description": "",
+   "category": "composed",
+   "file": "examples/recharts/ex-dots-composed-chart.tsx",
+   "files": [
+    "examples/recharts/ex-dots-composed-chart.tsx"
+   ],
+   "exportName": "EvilExampleComposedChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-composed-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-composes"
+  },
+  {
+   "slug": "ex-hover-highlight-composed-chart",
+   "name": "evil-ex-hover-highlight-composed-chart",
+   "title": "Hover highlight, composé (Recharts)",
+   "description": "",
+   "category": "composed",
+   "file": "examples/recharts/ex-hover-highlight-composed-chart.tsx",
+   "files": [
+    "examples/recharts/ex-hover-highlight-composed-chart.tsx"
+   ],
+   "exportName": "EvilExampleComposedChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-composed-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-composes"
+  },
+  {
+   "slug": "ex-glowing-composed-chart",
+   "name": "evil-ex-glowing-composed-chart",
+   "title": "Glowing, composé (Recharts)",
+   "description": "",
+   "category": "composed",
+   "file": "examples/recharts/ex-glowing-composed-chart.tsx",
+   "files": [
+    "examples/recharts/ex-glowing-composed-chart.tsx"
+   ],
+   "exportName": "EvilExampleComposedChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-composed-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-composes"
+  },
+  {
+   "slug": "ex-pie-chart",
+   "name": "evil-ex-pie-chart",
+   "title": "Par défaut, secteurs (Recharts)",
+   "description": "",
+   "category": "pie",
+   "file": "examples/recharts/ex-pie-chart.tsx",
+   "files": [
+    "examples/recharts/ex-pie-chart.tsx"
+   ],
+   "exportName": "EvilExamplePieChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-pie-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-secteurs"
+  },
+  {
+   "slug": "ex-gradient-colors-pie-chart",
+   "name": "evil-ex-gradient-colors-pie-chart",
+   "title": "Gradient colors, secteurs (Recharts)",
+   "description": "",
+   "category": "pie",
+   "file": "examples/recharts/ex-gradient-colors-pie-chart.tsx",
+   "files": [
+    "examples/recharts/ex-gradient-colors-pie-chart.tsx"
+   ],
+   "exportName": "EvilExamplePieChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-pie-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-secteurs"
+  },
+  {
+   "slug": "ex-donut-pie-chart",
+   "name": "evil-ex-donut-pie-chart",
+   "title": "Donut, secteurs (Recharts)",
+   "description": "",
+   "category": "pie",
+   "file": "examples/recharts/ex-donut-pie-chart.tsx",
+   "files": [
+    "examples/recharts/ex-donut-pie-chart.tsx"
+   ],
+   "exportName": "EvilExamplePieChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-pie-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-secteurs"
+  },
+  {
+   "slug": "ex-padded-pie-chart",
+   "name": "evil-ex-padded-pie-chart",
+   "title": "Padded, secteurs (Recharts)",
+   "description": "",
+   "category": "pie",
+   "file": "examples/recharts/ex-padded-pie-chart.tsx",
+   "files": [
+    "examples/recharts/ex-padded-pie-chart.tsx"
+   ],
+   "exportName": "EvilExamplePieChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-pie-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-secteurs"
+  },
+  {
+   "slug": "ex-overlapping-padded-pie-chart",
+   "name": "evil-ex-overlapping-padded-pie-chart",
+   "title": "Overlapping padded, secteurs (Recharts)",
+   "description": "",
+   "category": "pie",
+   "file": "examples/recharts/ex-overlapping-padded-pie-chart.tsx",
+   "files": [
+    "examples/recharts/ex-overlapping-padded-pie-chart.tsx"
+   ],
+   "exportName": "EvilExamplePieChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-pie-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-secteurs"
+  },
+  {
+   "slug": "ex-labels-pie-chart",
+   "name": "evil-ex-labels-pie-chart",
+   "title": "Labels, secteurs (Recharts)",
+   "description": "",
+   "category": "pie",
+   "file": "examples/recharts/ex-labels-pie-chart.tsx",
+   "files": [
+    "examples/recharts/ex-labels-pie-chart.tsx"
+   ],
+   "exportName": "EvilExamplePieChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-pie-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-secteurs"
+  },
+  {
+   "slug": "ex-glowing-pie-chart",
+   "name": "evil-ex-glowing-pie-chart",
+   "title": "Glowing, secteurs (Recharts)",
+   "description": "",
+   "category": "pie",
+   "file": "examples/recharts/ex-glowing-pie-chart.tsx",
+   "files": [
+    "examples/recharts/ex-glowing-pie-chart.tsx"
+   ],
+   "exportName": "EvilExamplePieChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-pie-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-secteurs"
+  },
+  {
+   "slug": "ex-radial-chart",
+   "name": "evil-ex-radial-chart",
+   "title": "Par défaut, radial (Recharts)",
+   "description": "",
+   "category": "radial",
+   "file": "examples/recharts/ex-radial-chart.tsx",
+   "files": [
+    "examples/recharts/ex-radial-chart.tsx"
+   ],
+   "exportName": "EvilExampleRadialChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-radial-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-radial"
+  },
+  {
+   "slug": "ex-semi-variant-radial-chart",
+   "name": "evil-ex-semi-variant-radial-chart",
+   "title": "Semi variant, radial (Recharts)",
+   "description": "",
+   "category": "radial",
+   "file": "examples/recharts/ex-semi-variant-radial-chart.tsx",
+   "files": [
+    "examples/recharts/ex-semi-variant-radial-chart.tsx"
+   ],
+   "exportName": "EvilExampleRadialChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-radial-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-radial"
+  },
+  {
+   "slug": "ex-gradient-colors-radial-chart",
+   "name": "evil-ex-gradient-colors-radial-chart",
+   "title": "Gradient colors, radial (Recharts)",
+   "description": "",
+   "category": "radial",
+   "file": "examples/recharts/ex-gradient-colors-radial-chart.tsx",
+   "files": [
+    "examples/recharts/ex-gradient-colors-radial-chart.tsx"
+   ],
+   "exportName": "EvilExampleRadialChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-radial-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-radial"
+  },
+  {
+   "slug": "ex-radar-chart",
+   "name": "evil-ex-radar-chart",
+   "title": "Par défaut, radar (Recharts)",
+   "description": "",
+   "category": "radar",
+   "file": "examples/recharts/ex-radar-chart.tsx",
+   "files": [
+    "examples/recharts/ex-radar-chart.tsx"
+   ],
+   "exportName": "EvilExampleRadarChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-radar-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-radar"
+  },
+  {
+   "slug": "ex-lines-variant-radar-chart",
+   "name": "evil-ex-lines-variant-radar-chart",
+   "title": "Lines variant, radar (Recharts)",
+   "description": "",
+   "category": "radar",
+   "file": "examples/recharts/ex-lines-variant-radar-chart.tsx",
+   "files": [
+    "examples/recharts/ex-lines-variant-radar-chart.tsx"
+   ],
+   "exportName": "EvilExampleRadarChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-radar-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-radar"
+  },
+  {
+   "slug": "ex-circle-grid-radar-chart",
+   "name": "evil-ex-circle-grid-radar-chart",
+   "title": "Circle grid, radar (Recharts)",
+   "description": "",
+   "category": "radar",
+   "file": "examples/recharts/ex-circle-grid-radar-chart.tsx",
+   "files": [
+    "examples/recharts/ex-circle-grid-radar-chart.tsx"
+   ],
+   "exportName": "EvilExampleRadarChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-radar-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-radar"
+  },
+  {
+   "slug": "ex-gradient-colors-radar-chart",
+   "name": "evil-ex-gradient-colors-radar-chart",
+   "title": "Gradient colors, radar (Recharts)",
+   "description": "",
+   "category": "radar",
+   "file": "examples/recharts/ex-gradient-colors-radar-chart.tsx",
+   "files": [
+    "examples/recharts/ex-gradient-colors-radar-chart.tsx"
+   ],
+   "exportName": "EvilExampleRadarChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-radar-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-radar"
+  },
+  {
+   "slug": "ex-glowing-radar-chart",
+   "name": "evil-ex-glowing-radar-chart",
+   "title": "Glowing, radar (Recharts)",
+   "description": "",
+   "category": "radar",
+   "file": "examples/recharts/ex-glowing-radar-chart.tsx",
+   "files": [
+    "examples/recharts/ex-glowing-radar-chart.tsx"
+   ],
+   "exportName": "EvilExampleRadarChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-radar-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-radar"
+  },
+  {
+   "slug": "ex-sankey-chart",
+   "name": "evil-ex-sankey-chart",
+   "title": "Par défaut, Sankey (Recharts)",
+   "description": "",
+   "category": "sankey",
+   "file": "examples/recharts/ex-sankey-chart.tsx",
+   "files": [
+    "examples/recharts/ex-sankey-chart.tsx"
+   ],
+   "exportName": "EvilExampleSankeyChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-sankey-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-flux"
+  },
+  {
+   "slug": "ex-gradient-colors-sankey-chart",
+   "name": "evil-ex-gradient-colors-sankey-chart",
+   "title": "Gradient colors, Sankey (Recharts)",
+   "description": "",
+   "category": "sankey",
+   "file": "examples/recharts/ex-gradient-colors-sankey-chart.tsx",
+   "files": [
+    "examples/recharts/ex-gradient-colors-sankey-chart.tsx"
+   ],
+   "exportName": "EvilExampleSankeyChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-sankey-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-flux"
+  },
+  {
+   "slug": "ex-solid-link-variant-sankey-chart",
+   "name": "evil-ex-solid-link-variant-sankey-chart",
+   "title": "Solid link variant, Sankey (Recharts)",
+   "description": "",
+   "category": "sankey",
+   "file": "examples/recharts/ex-solid-link-variant-sankey-chart.tsx",
+   "files": [
+    "examples/recharts/ex-solid-link-variant-sankey-chart.tsx"
+   ],
+   "exportName": "EvilExampleSankeyChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-sankey-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-flux"
+  },
+  {
+   "slug": "ex-source-link-variant-sankey-chart",
+   "name": "evil-ex-source-link-variant-sankey-chart",
+   "title": "Source link variant, Sankey (Recharts)",
+   "description": "",
+   "category": "sankey",
+   "file": "examples/recharts/ex-source-link-variant-sankey-chart.tsx",
+   "files": [
+    "examples/recharts/ex-source-link-variant-sankey-chart.tsx"
+   ],
+   "exportName": "EvilExampleSankeyChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-sankey-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-flux"
+  },
+  {
+   "slug": "ex-labeled-nodes-sankey-chart",
+   "name": "evil-ex-labeled-nodes-sankey-chart",
+   "title": "Labeled nodes, Sankey (Recharts)",
+   "description": "",
+   "category": "sankey",
+   "file": "examples/recharts/ex-labeled-nodes-sankey-chart.tsx",
+   "files": [
+    "examples/recharts/ex-labeled-nodes-sankey-chart.tsx"
+   ],
+   "exportName": "EvilExampleLabeledNodesSankeyChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-sankey-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-flux"
+  },
+  {
+   "slug": "ex-outside-labels-sankey-chart",
+   "name": "evil-ex-outside-labels-sankey-chart",
+   "title": "Outside labels, Sankey (Recharts)",
+   "description": "",
+   "category": "sankey",
+   "file": "examples/recharts/ex-outside-labels-sankey-chart.tsx",
+   "files": [
+    "examples/recharts/ex-outside-labels-sankey-chart.tsx"
+   ],
+   "exportName": "EvilExampleOutsideLabelsSankeyChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-sankey-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-flux"
+  },
+  {
+   "slug": "ex-solid-labeled-nodes-sankey-chart",
+   "name": "evil-ex-solid-labeled-nodes-sankey-chart",
+   "title": "Solid labeled nodes, Sankey (Recharts)",
+   "description": "",
+   "category": "sankey",
+   "file": "examples/recharts/ex-solid-labeled-nodes-sankey-chart.tsx",
+   "files": [
+    "examples/recharts/ex-solid-labeled-nodes-sankey-chart.tsx"
+   ],
+   "exportName": "EvilExampleSolidLabeledNodesSankeyChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-sankey-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-flux"
+  },
+  {
+   "slug": "ex-heatmap-chart",
+   "name": "evil-ex-heatmap-chart",
+   "title": "Par défaut, carte de chaleur (Recharts)",
+   "description": "",
+   "category": "heatmap",
+   "file": "examples/recharts/ex-heatmap-chart.tsx",
+   "files": [
+    "examples/recharts/ex-heatmap-chart.tsx"
+   ],
+   "exportName": "EvilExampleHeatmapChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-heatmap-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-chaleur"
+  },
+  {
+   "slug": "ex-clickable-heatmap-chart",
+   "name": "evil-ex-clickable-heatmap-chart",
+   "title": "Clickable, carte de chaleur (Recharts)",
+   "description": "",
+   "category": "heatmap",
+   "file": "examples/recharts/ex-clickable-heatmap-chart.tsx",
+   "files": [
+    "examples/recharts/ex-clickable-heatmap-chart.tsx"
+   ],
+   "exportName": "EvilExampleHeatmapChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-heatmap-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-chaleur"
+  },
+  {
+   "slug": "ex-year-range-heatmap-chart",
+   "name": "evil-ex-year-range-heatmap-chart",
+   "title": "Year range, carte de chaleur (Recharts)",
+   "description": "",
+   "category": "heatmap",
+   "file": "examples/recharts/ex-year-range-heatmap-chart.tsx",
+   "files": [
+    "examples/recharts/ex-year-range-heatmap-chart.tsx"
+   ],
+   "exportName": "EvilExampleHeatmapChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-heatmap-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-chaleur"
+  },
+  {
+   "slug": "ex-monday-start-heatmap-chart",
+   "name": "evil-ex-monday-start-heatmap-chart",
+   "title": "Monday start, carte de chaleur (Recharts)",
+   "description": "",
+   "category": "heatmap",
+   "file": "examples/recharts/ex-monday-start-heatmap-chart.tsx",
+   "files": [
+    "examples/recharts/ex-monday-start-heatmap-chart.tsx"
+   ],
+   "exportName": "EvilExampleHeatmapChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-heatmap-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-chaleur"
+  },
+  {
+   "slug": "ex-rounded-cells-heatmap-chart",
+   "name": "evil-ex-rounded-cells-heatmap-chart",
+   "title": "Rounded cells, carte de chaleur (Recharts)",
+   "description": "",
+   "category": "heatmap",
+   "file": "examples/recharts/ex-rounded-cells-heatmap-chart.tsx",
+   "files": [
+    "examples/recharts/ex-rounded-cells-heatmap-chart.tsx"
+   ],
+   "exportName": "EvilExampleHeatmapChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-heatmap-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-chaleur"
+  },
+  {
+   "slug": "ex-thresholds-heatmap-chart",
+   "name": "evil-ex-thresholds-heatmap-chart",
+   "title": "Thresholds, carte de chaleur (Recharts)",
+   "description": "",
+   "category": "heatmap",
+   "file": "examples/recharts/ex-thresholds-heatmap-chart.tsx",
+   "files": [
+    "examples/recharts/ex-thresholds-heatmap-chart.tsx"
+   ],
+   "exportName": "EvilExampleHeatmapChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-heatmap-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-chaleur"
+  },
+  {
+   "slug": "ex-tooltip-default-bar-chart",
+   "name": "evil-ex-tooltip-default-bar-chart",
+   "title": "Tooltip default, barres (Recharts)",
+   "description": "",
+   "category": "bar",
+   "file": "examples/recharts/ex-tooltip-default-bar-chart.tsx",
+   "files": [
+    "examples/recharts/ex-tooltip-default-bar-chart.tsx"
+   ],
+   "exportName": "EvilExampleTooltipDefaultBarChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-bar-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "ex-tooltip-frosted-glass-bar-chart",
+   "name": "evil-ex-tooltip-frosted-glass-bar-chart",
+   "title": "Tooltip frosted glass, barres (Recharts)",
+   "description": "",
+   "category": "bar",
+   "file": "examples/recharts/ex-tooltip-frosted-glass-bar-chart.tsx",
+   "files": [
+    "examples/recharts/ex-tooltip-frosted-glass-bar-chart.tsx"
+   ],
+   "exportName": "EvilExampleTooltipFrostedGlassBarChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-bar-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "ex-legend-square-line-chart",
+   "name": "evil-ex-legend-square-line-chart",
+   "title": "Legend square, lignes (Recharts)",
+   "description": "",
+   "category": "line",
+   "file": "examples/recharts/ex-legend-square-line-chart.tsx",
+   "files": [
+    "examples/recharts/ex-legend-square-line-chart.tsx"
+   ],
+   "exportName": "EvilExampleLegendSquareLineChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-line-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "ex-legend-circle-line-chart",
+   "name": "evil-ex-legend-circle-line-chart",
+   "title": "Legend circle, lignes (Recharts)",
+   "description": "",
+   "category": "line",
+   "file": "examples/recharts/ex-legend-circle-line-chart.tsx",
+   "files": [
+    "examples/recharts/ex-legend-circle-line-chart.tsx"
+   ],
+   "exportName": "EvilExampleLegendCircleLineChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-line-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "ex-legend-circle-outline-line-chart",
+   "name": "evil-ex-legend-circle-outline-line-chart",
+   "title": "Legend circle outline, lignes (Recharts)",
+   "description": "",
+   "category": "line",
+   "file": "examples/recharts/ex-legend-circle-outline-line-chart.tsx",
+   "files": [
+    "examples/recharts/ex-legend-circle-outline-line-chart.tsx"
+   ],
+   "exportName": "EvilExampleLegendCircleOutlineLineChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-line-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "ex-legend-rounded-square-line-chart",
+   "name": "evil-ex-legend-rounded-square-line-chart",
+   "title": "Legend rounded square, lignes (Recharts)",
+   "description": "",
+   "category": "line",
+   "file": "examples/recharts/ex-legend-rounded-square-line-chart.tsx",
+   "files": [
+    "examples/recharts/ex-legend-rounded-square-line-chart.tsx"
+   ],
+   "exportName": "EvilExampleLegendRoundedSquareLineChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-line-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "ex-legend-rounded-square-outline-line-chart",
+   "name": "evil-ex-legend-rounded-square-outline-line-chart",
+   "title": "Legend rounded square outline, lignes (Recharts)",
+   "description": "",
+   "category": "line",
+   "file": "examples/recharts/ex-legend-rounded-square-outline-line-chart.tsx",
+   "files": [
+    "examples/recharts/ex-legend-rounded-square-outline-line-chart.tsx"
+   ],
+   "exportName": "EvilExampleLegendRoundedSquareOutlineLineChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-line-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "ex-legend-vertical-bar-line-chart",
+   "name": "evil-ex-legend-vertical-bar-line-chart",
+   "title": "Legend vertical bar, lignes (Recharts)",
+   "description": "",
+   "category": "line",
+   "file": "examples/recharts/ex-legend-vertical-bar-line-chart.tsx",
+   "files": [
+    "examples/recharts/ex-legend-vertical-bar-line-chart.tsx"
+   ],
+   "exportName": "EvilExampleLegendVerticalBarLineChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-line-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "ex-legend-horizontal-bar-line-chart",
+   "name": "evil-ex-legend-horizontal-bar-line-chart",
+   "title": "Legend horizontal bar, lignes (Recharts)",
+   "description": "",
+   "category": "line",
+   "file": "examples/recharts/ex-legend-horizontal-bar-line-chart.tsx",
+   "files": [
+    "examples/recharts/ex-legend-horizontal-bar-line-chart.tsx"
+   ],
+   "exportName": "EvilExampleLegendHorizontalBarLineChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-line-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "ex-chart-config-default-bar-chart",
+   "name": "evil-ex-chart-config-default-bar-chart",
+   "title": "Chart config default, barres (Recharts)",
+   "description": "",
+   "category": "bar",
+   "file": "examples/recharts/ex-chart-config-default-bar-chart.tsx",
+   "files": [
+    "examples/recharts/ex-chart-config-default-bar-chart.tsx"
+   ],
+   "exportName": "EvilExampleChartConfigDefaultBarChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-bar-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "ex-chart-config-icons-bar-chart",
+   "name": "evil-ex-chart-config-icons-bar-chart",
+   "title": "Chart config icons, barres (Recharts)",
+   "description": "",
+   "category": "bar",
+   "file": "examples/recharts/ex-chart-config-icons-bar-chart.tsx",
+   "files": [
+    "examples/recharts/ex-chart-config-icons-bar-chart.tsx"
+   ],
+   "exportName": "EvilExampleChartConfigIconsBarChart",
+   "dependencies": [],
+   "needs": [
+    "recharts-bar-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "ex-echarts-heatmap-chart",
+   "name": "evil-ex-echarts-heatmap-chart",
+   "title": "Par défaut, carte de chaleur (ECharts)",
+   "description": "",
+   "category": "heatmap",
+   "file": "examples/echarts/ex-echarts-heatmap-chart.tsx",
+   "files": [
+    "examples/echarts/ex-echarts-heatmap-chart.tsx"
+   ],
+   "exportName": "EChartsExampleHeatmapChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-heatmap-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-chaleur"
+  },
+  {
+   "slug": "ex-svg-renderer-echarts-heatmap-chart",
+   "name": "evil-ex-svg-renderer-echarts-heatmap-chart",
+   "title": "Svg renderer, carte de chaleur (ECharts)",
+   "description": "",
+   "category": "heatmap",
+   "file": "examples/echarts/ex-svg-renderer-echarts-heatmap-chart.tsx",
+   "files": [
+    "examples/echarts/ex-svg-renderer-echarts-heatmap-chart.tsx"
+   ],
+   "exportName": "EChartsExampleHeatmapChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-heatmap-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-chaleur"
+  },
+  {
+   "slug": "ex-monday-start-echarts-heatmap-chart",
+   "name": "evil-ex-monday-start-echarts-heatmap-chart",
+   "title": "Monday start, carte de chaleur (ECharts)",
+   "description": "",
+   "category": "heatmap",
+   "file": "examples/echarts/ex-monday-start-echarts-heatmap-chart.tsx",
+   "files": [
+    "examples/echarts/ex-monday-start-echarts-heatmap-chart.tsx"
+   ],
+   "exportName": "EChartsExampleHeatmapChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-heatmap-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-chaleur"
+  },
+  {
+   "slug": "ex-clickable-echarts-heatmap-chart",
+   "name": "evil-ex-clickable-echarts-heatmap-chart",
+   "title": "Clickable, carte de chaleur (ECharts)",
+   "description": "",
+   "category": "heatmap",
+   "file": "examples/echarts/ex-clickable-echarts-heatmap-chart.tsx",
+   "files": [
+    "examples/echarts/ex-clickable-echarts-heatmap-chart.tsx"
+   ],
+   "exportName": "EChartsExampleHeatmapChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-heatmap-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-chaleur"
+  },
+  {
+   "slug": "ex-year-range-echarts-heatmap-chart",
+   "name": "evil-ex-year-range-echarts-heatmap-chart",
+   "title": "Year range, carte de chaleur (ECharts)",
+   "description": "",
+   "category": "heatmap",
+   "file": "examples/echarts/ex-year-range-echarts-heatmap-chart.tsx",
+   "files": [
+    "examples/echarts/ex-year-range-echarts-heatmap-chart.tsx"
+   ],
+   "exportName": "EChartsExampleHeatmapChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-heatmap-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-chaleur"
+  },
+  {
+   "slug": "ex-rounded-cells-echarts-heatmap-chart",
+   "name": "evil-ex-rounded-cells-echarts-heatmap-chart",
+   "title": "Rounded cells, carte de chaleur (ECharts)",
+   "description": "",
+   "category": "heatmap",
+   "file": "examples/echarts/ex-rounded-cells-echarts-heatmap-chart.tsx",
+   "files": [
+    "examples/echarts/ex-rounded-cells-echarts-heatmap-chart.tsx"
+   ],
+   "exportName": "EChartsExampleHeatmapChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-heatmap-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-chaleur"
+  },
+  {
+   "slug": "ex-thresholds-echarts-heatmap-chart",
+   "name": "evil-ex-thresholds-echarts-heatmap-chart",
+   "title": "Thresholds, carte de chaleur (ECharts)",
+   "description": "",
+   "category": "heatmap",
+   "file": "examples/echarts/ex-thresholds-echarts-heatmap-chart.tsx",
+   "files": [
+    "examples/echarts/ex-thresholds-echarts-heatmap-chart.tsx"
+   ],
+   "exportName": "EChartsExampleHeatmapChart",
+   "dependencies": [],
+   "needs": [
+    "echarts-heatmap-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-chaleur"
+  },
+  {
+   "slug": "monospace-bar-chart",
+   "name": "evil-monospace-bar-chart",
+   "title": "Monospace, barres (Recharts)",
+   "description": "Monospace bar chart component",
+   "category": "blocs",
+   "file": "blocks/monospace-bar-chart.tsx",
+   "files": [
+    "blocks/monospace-bar-chart.tsx"
+   ],
+   "exportName": "EvilMonospaceBarChart",
+   "dependencies": [
+    "recharts",
+    "motion"
+   ],
+   "needs": [
+    "recharts-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-blocs"
+  },
+  {
+   "slug": "grid-bar-chart",
+   "name": "evil-grid-bar-chart",
+   "title": "Grid, barres (Recharts)",
+   "description": "Bar chart where each bar is composed of stacked 10x10px squares",
+   "category": "blocs",
+   "file": "blocks/grid-bar-chart.tsx",
+   "files": [
+    "blocks/grid-bar-chart.tsx"
+   ],
+   "exportName": "EvilGridBarChart",
+   "dependencies": [
+    "recharts"
+   ],
+   "needs": [
+    "recharts-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-blocs"
+  },
+  {
+   "slug": "isometric-bar-chart",
+   "name": "evil-isometric-bar-chart",
+   "title": "Isometric, barres (Recharts)",
+   "description": "Bar chart with isometric 3D-extruded bars and a highlighted max value",
+   "category": "blocs",
+   "file": "blocks/isometric-bar-chart.tsx",
+   "files": [
+    "blocks/isometric-bar-chart.tsx"
+   ],
+   "exportName": "EvilIsometricBarChart",
+   "dependencies": [
+    "recharts",
+    "motion"
+   ],
+   "needs": [
+    "recharts-chart"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-blocs"
+  },
+  {
+   "slug": "contributions-heatmap-chart",
+   "name": "evil-contributions-heatmap-chart",
+   "title": "Contributions, carte de chaleur (Recharts)",
+   "description": "GitHub-style contribution graph with a yearly total and longest-streak summary",
+   "category": "blocs",
+   "file": "blocks/contributions-heatmap-chart.tsx",
+   "files": [
+    "blocks/contributions-heatmap-chart.tsx"
+   ],
+   "exportName": "EvilContributionsHeatmapChart",
+   "dependencies": [
+    "recharts",
+    "motion"
+   ],
+   "needs": [
+    "recharts-heatmap-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-blocs"
+  },
+  {
+   "slug": "sales-heatmap-chart",
+   "name": "evil-sales-heatmap-chart",
+   "title": "Sales, carte de chaleur (Recharts)",
+   "description": "A year of shop orders on a Monday-first calendar: weekend peaks, a summer lull, and the holiday rush",
+   "category": "blocs",
+   "file": "blocks/sales-heatmap-chart.tsx",
+   "files": [
+    "blocks/sales-heatmap-chart.tsx"
+   ],
+   "exportName": "EvilSalesHeatmapChart",
+   "dependencies": [
+    "recharts",
+    "motion"
+   ],
+   "needs": [
+    "recharts-heatmap-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-blocs"
+  },
+  {
+   "slug": "workouts-heatmap-chart",
+   "name": "evil-workouts-heatmap-chart",
+   "title": "Workouts, carte de chaleur (Recharts)",
+   "description": "Clickable workout tracker with pinned duration levels, a day-detail header, and streak stats",
+   "category": "blocs",
+   "file": "blocks/workouts-heatmap-chart.tsx",
+   "files": [
+    "blocks/workouts-heatmap-chart.tsx"
+   ],
+   "exportName": "EvilWorkoutsHeatmapChart",
+   "dependencies": [
+    "recharts",
+    "motion"
+   ],
+   "needs": [
+    "recharts-heatmap-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-blocs"
+  },
+  {
+   "slug": "latency-echarts-area-chart",
+   "name": "evil-latency-echarts-area-chart",
+   "title": "Latency, aires (ECharts)",
+   "description": "Latency percentile monitor with an HTML stat row, on the ECharts area chart",
+   "category": "blocs",
+   "file": "blocks/latency-echarts-area-chart.tsx",
+   "files": [
+    "blocks/latency-echarts-area-chart.tsx"
+   ],
+   "exportName": "EChartsLatencyAreaChart",
+   "dependencies": [
+    "echarts",
+    "motion"
+   ],
+   "needs": [
+    "echarts-area-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-blocs"
+  },
+  {
+   "slug": "portfolio-echarts-area-chart",
+   "name": "evil-portfolio-echarts-area-chart",
+   "title": "Portfolio, aires (ECharts)",
+   "description": "Portfolio comparison card with hover-reveal, on the ECharts area chart",
+   "category": "blocs",
+   "file": "blocks/portfolio-echarts-area-chart.tsx",
+   "files": [
+    "blocks/portfolio-echarts-area-chart.tsx"
+   ],
+   "exportName": "EChartsPortfolioAreaChart",
+   "dependencies": [
+    "echarts",
+    "motion"
+   ],
+   "needs": [
+    "echarts-area-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-blocs"
+  },
+  {
+   "slug": "benchmark-echarts-area-chart",
+   "name": "evil-benchmark-echarts-area-chart",
+   "title": "Benchmark, aires (ECharts)",
+   "description": "Growth against a dashed benchmark — hatched lead area, rounded step plateaus",
+   "category": "blocs",
+   "file": "blocks/benchmark-echarts-area-chart.tsx",
+   "files": [
+    "blocks/benchmark-echarts-area-chart.tsx"
+   ],
+   "exportName": "EChartsBenchmarkAreaChart",
+   "dependencies": [
+    "echarts",
+    "motion"
+   ],
+   "needs": [
+    "echarts-area-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-blocs"
+  },
+  {
+   "slug": "audience-echarts-area-chart",
+   "name": "evil-audience-echarts-area-chart",
+   "title": "Audience, aires (ECharts)",
+   "description": "Audience growth card with a multi-stop gradient line and faded wash",
+   "category": "blocs",
+   "file": "blocks/audience-echarts-area-chart.tsx",
+   "files": [
+    "blocks/audience-echarts-area-chart.tsx"
+   ],
+   "exportName": "EChartsAudienceAreaChart",
+   "dependencies": [
+    "echarts",
+    "motion"
+   ],
+   "needs": [
+    "echarts-area-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-blocs"
+  },
+  {
+   "slug": "market-share-echarts-pie-chart",
+   "name": "evil-market-share-echarts-pie-chart",
+   "title": "Market share, secteurs (ECharts)",
+   "description": "Grayscale donut with a center total and a two-column value legend",
+   "category": "blocs",
+   "file": "blocks/market-share-echarts-pie-chart.tsx",
+   "files": [
+    "blocks/market-share-echarts-pie-chart.tsx"
+   ],
+   "exportName": "EChartsMarketSharePieChart",
+   "dependencies": [
+    "echarts",
+    "motion"
+   ],
+   "needs": [
+    "echarts-pie-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-blocs"
+  },
+  {
+   "slug": "progress-rings-echarts-pie-chart",
+   "name": "evil-progress-rings-echarts-pie-chart",
+   "title": "Progress rings, secteurs (ECharts)",
+   "description": "Dotted progress rings with a centered stat, built from per-dot pie sectors",
+   "category": "blocs",
+   "file": "blocks/progress-rings-echarts-pie-chart.tsx",
+   "files": [
+    "blocks/progress-rings-echarts-pie-chart.tsx"
+   ],
+   "exportName": "EChartsProgressRingsPieChart",
+   "dependencies": [
+    "echarts",
+    "motion"
+   ],
+   "needs": [
+    "echarts-pie-chart"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-blocs"
+  },
+  {
+   "slug": "budget-echarts-radial-chart",
+   "name": "evil-budget-echarts-radial-chart",
+   "title": "Budget, radial (ECharts)",
+   "description": "Budget breakdown card with four gauges and a value list, on the radial chart",
+   "category": "blocs",
+   "file": "blocks/budget-echarts-radial-chart.tsx",
+   "files": [
+    "blocks/budget-echarts-radial-chart.tsx"
+   ],
+   "exportName": "EChartsBudgetRadialChart",
+   "dependencies": [
+    "echarts",
+    "motion"
+   ],
+   "needs": [
+    "echarts-radial-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-blocs"
+  },
+  {
+   "slug": "ride-echarts-radial-chart",
+   "name": "evil-ride-echarts-radial-chart",
+   "title": "Ride, radial (ECharts)",
+   "description": "Activity summary card with a distance goal bar and three metric gauges",
+   "category": "blocs",
+   "file": "blocks/ride-echarts-radial-chart.tsx",
+   "files": [
+    "blocks/ride-echarts-radial-chart.tsx"
+   ],
+   "exportName": "EChartsRideRadialChart",
+   "dependencies": [
+    "echarts",
+    "motion"
+   ],
+   "needs": [
+    "echarts-radial-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-blocs"
+  },
+  {
+   "slug": "cache-tiers-echarts-radial-chart",
+   "name": "evil-cache-tiers-echarts-radial-chart",
+   "title": "Cache tiers, radial (ECharts)",
+   "description": "Semi-circle multi-ring gauge with a stat grid and a share legend",
+   "category": "blocs",
+   "file": "blocks/cache-tiers-echarts-radial-chart.tsx",
+   "files": [
+    "blocks/cache-tiers-echarts-radial-chart.tsx"
+   ],
+   "exportName": "EChartsCacheTiersRadialChart",
+   "dependencies": [
+    "echarts",
+    "motion"
+   ],
+   "needs": [
+    "echarts-radial-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-blocs"
+  },
+  {
+   "slug": "revenue-mix-echarts-pie-chart",
+   "name": "evil-revenue-mix-echarts-pie-chart",
+   "title": "Revenue mix, secteurs (ECharts)",
+   "description": "Gapped donut with a center total and a side legend of amounts",
+   "category": "blocs",
+   "file": "blocks/revenue-mix-echarts-pie-chart.tsx",
+   "files": [
+    "blocks/revenue-mix-echarts-pie-chart.tsx"
+   ],
+   "exportName": "EChartsRevenueMixPieChart",
+   "dependencies": [
+    "echarts",
+    "motion"
+   ],
+   "needs": [
+    "echarts-pie-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-blocs"
+  },
+  {
+   "slug": "reliability-score-echarts-pie-chart",
+   "name": "evil-reliability-score-echarts-pie-chart",
+   "title": "Reliability score, secteurs (ECharts)",
+   "description": "Banded score arc with a range scale, built from pie sectors",
+   "category": "blocs",
+   "file": "blocks/reliability-score-echarts-pie-chart.tsx",
+   "files": [
+    "blocks/reliability-score-echarts-pie-chart.tsx"
+   ],
+   "exportName": "EChartsReliabilityScorePieChart",
+   "dependencies": [
+    "echarts",
+    "motion"
+   ],
+   "needs": [
+    "echarts-pie-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-blocs"
+  },
+  {
+   "slug": "payouts-echarts-line-chart",
+   "name": "evil-payouts-echarts-line-chart",
+   "title": "Payouts, lignes (ECharts)",
+   "description": "Payout trend card with a glowing gradient line and stat rows",
+   "category": "blocs",
+   "file": "blocks/payouts-echarts-line-chart.tsx",
+   "files": [
+    "blocks/payouts-echarts-line-chart.tsx"
+   ],
+   "exportName": "EChartsPayoutsLineChart",
+   "dependencies": [
+    "echarts",
+    "motion"
+   ],
+   "needs": [
+    "echarts-line-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-blocs"
+  },
+  {
+   "slug": "shipments-echarts-line-chart",
+   "name": "evil-shipments-echarts-line-chart",
+   "title": "Shipments, lignes (ECharts)",
+   "description": "Week-over-week comparison with a solid and a dashed grayscale line",
+   "category": "blocs",
+   "file": "blocks/shipments-echarts-line-chart.tsx",
+   "files": [
+    "blocks/shipments-echarts-line-chart.tsx"
+   ],
+   "exportName": "EChartsShipmentsLineChart",
+   "dependencies": [
+    "echarts",
+    "motion"
+   ],
+   "needs": [
+    "echarts-line-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-blocs"
+  },
+  {
+   "slug": "grid-echarts-bar-chart",
+   "name": "evil-grid-echarts-bar-chart",
+   "title": "Grid, barres (ECharts)",
+   "description": "Bar chart whose columns are stacks of blocks, on the ECharts blocks variant",
+   "category": "blocs",
+   "file": "blocks/grid-echarts-bar-chart.tsx",
+   "files": [
+    "blocks/grid-echarts-bar-chart.tsx"
+   ],
+   "exportName": "EChartsGridBarChart",
+   "dependencies": [
+    "echarts",
+    "motion"
+   ],
+   "needs": [
+    "echarts-bar-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-blocs"
+  },
+  {
+   "slug": "monospace-echarts-bar-chart",
+   "name": "evil-monospace-echarts-bar-chart",
+   "title": "Monospace, barres (ECharts)",
+   "description": "Monospace sales card whose hairline bars expand on hover, on the ECharts bar chart",
+   "category": "blocs",
+   "file": "blocks/monospace-echarts-bar-chart.tsx",
+   "files": [
+    "blocks/monospace-echarts-bar-chart.tsx"
+   ],
+   "exportName": "EChartsMonospaceBarChart",
+   "dependencies": [
+    "echarts",
+    "motion"
+   ],
+   "needs": [
+    "echarts-bar-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-blocs"
+  },
+  {
+   "slug": "peak-echarts-bar-chart",
+   "name": "evil-peak-echarts-bar-chart",
+   "title": "Peak, barres (ECharts)",
+   "description": "Stacked weekly signups with only the best week in color",
+   "category": "blocs",
+   "file": "blocks/peak-echarts-bar-chart.tsx",
+   "files": [
+    "blocks/peak-echarts-bar-chart.tsx"
+   ],
+   "exportName": "EChartsPeakBarChart",
+   "dependencies": [
+    "echarts",
+    "motion"
+   ],
+   "needs": [
+    "echarts-bar-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-blocs"
+  },
+  {
+   "slug": "allocation-echarts-sankey-chart",
+   "name": "evil-allocation-echarts-sankey-chart",
+   "title": "Allocation, Sankey (ECharts)",
+   "description": "Fund allocation flow with labelled nodes and a stat row",
+   "category": "blocs",
+   "file": "blocks/allocation-echarts-sankey-chart.tsx",
+   "files": [
+    "blocks/allocation-echarts-sankey-chart.tsx"
+   ],
+   "exportName": "EChartsAllocationSankeyChart",
+   "dependencies": [
+    "echarts",
+    "motion"
+   ],
+   "needs": [
+    "echarts-sankey-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-blocs"
+  },
+  {
+   "slug": "pipeline-echarts-sankey-chart",
+   "name": "evil-pipeline-echarts-sankey-chart",
+   "title": "Pipeline, Sankey (ECharts)",
+   "description": "Revenue sources converging through a hub and fanning back out, with a centered total",
+   "category": "blocs",
+   "file": "blocks/pipeline-echarts-sankey-chart.tsx",
+   "files": [
+    "blocks/pipeline-echarts-sankey-chart.tsx"
+   ],
+   "exportName": "EChartsPipelineSankeyChart",
+   "dependencies": [
+    "echarts",
+    "motion"
+   ],
+   "needs": [
+    "echarts-sankey-chart"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-blocs"
+  },
+  {
+   "slug": "contributions-echarts-heatmap-chart",
+   "name": "evil-contributions-echarts-heatmap-chart",
+   "title": "Contributions, carte de chaleur (ECharts)",
+   "description": "GitHub-style contribution graph with a yearly total and longest-streak summary",
+   "category": "blocs",
+   "file": "blocks/contributions-echarts-heatmap-chart.tsx",
+   "files": [
+    "blocks/contributions-echarts-heatmap-chart.tsx"
+   ],
+   "exportName": "EChartsContributionsHeatmapChart",
+   "dependencies": [
+    "echarts",
+    "motion"
+   ],
+   "needs": [
+    "echarts-heatmap-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-blocs"
+  },
+  {
+   "slug": "sales-echarts-heatmap-chart",
+   "name": "evil-sales-echarts-heatmap-chart",
+   "title": "Sales, carte de chaleur (ECharts)",
+   "description": "A year of shop orders on a Monday-first calendar: weekend peaks, a summer lull, and the holiday rush",
+   "category": "blocs",
+   "file": "blocks/sales-echarts-heatmap-chart.tsx",
+   "files": [
+    "blocks/sales-echarts-heatmap-chart.tsx"
+   ],
+   "exportName": "EChartsSalesHeatmapChart",
+   "dependencies": [
+    "echarts",
+    "motion"
+   ],
+   "needs": [
+    "echarts-heatmap-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-blocs"
+  },
+  {
+   "slug": "workouts-echarts-heatmap-chart",
+   "name": "evil-workouts-echarts-heatmap-chart",
+   "title": "Workouts, carte de chaleur (ECharts)",
+   "description": "Clickable workout tracker with pinned duration levels, a day-detail header, and streak stats",
+   "category": "blocs",
+   "file": "blocks/workouts-echarts-heatmap-chart.tsx",
+   "files": [
+    "blocks/workouts-echarts-heatmap-chart.tsx"
+   ],
+   "exportName": "EChartsWorkoutsHeatmapChart",
+   "dependencies": [
+    "echarts",
+    "motion"
+   ],
+   "needs": [
+    "echarts-heatmap-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-blocs"
+  }
+ ]
+}

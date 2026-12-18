@@ -1,0 +1,286 @@
+/*
+ * Héros avec tableau de bord vivant, from uiception (https://uiception.com).
+ * Copyright (c) 2026 Jeffery Pippitt. MIT licence.
+ * Adapted for Dahomey Design: Dahomey tokens and paths. See THIRD_PARTY.md.
+ */
+.pp-root {
+  --pp-shell-bg: oklch(0.985 0 0);
+  --pp-border: rgb(0 0 0 / 0.1);
+  --pp-v-border: 1px dashed var(--pp-border);
+  --pp-h-border: 1px solid var(--pp-border);
+  --pp-accent: var(--foreground);
+  --pp-accent-muted: rgb(39 39 42 / 0.28);
+  --pp-accent-soft: rgb(39 39 42 / 0.06);
+  --pp-accent-ring: rgb(39 39 42 / 0.35);
+  --pp-accent-row: rgb(39 39 42 / 0.04);
+  --pp-muted: var(--muted-foreground);
+  --pp-dot-active: var(--foreground);
+  --pp-dot-idle: rgb(161 161 170 / 0.35);
+  --pp-radius: 0.75rem;
+  --pp-shadow: 0 24px 48px -28px rgb(0 0 0 / 0.12);
+  --pp-noise-opacity: 0.03;
+  border-top: var(--pp-h-border);
+  border-bottom: var(--pp-h-border);
+  border-left: var(--pp-v-border);
+  border-right: var(--pp-v-border);
+}
+
+:is(.dark, [data-theme="dark"]) .pp-root {
+  --pp-shell-bg: oklch(0.12 0 0);
+  --pp-border: rgb(255 255 255 / 0.1);
+  --pp-v-border: 1px dashed var(--pp-border);
+  --pp-h-border: 1px solid var(--pp-border);
+  --pp-accent: var(--background);
+  --pp-accent-muted: rgb(228 228 231 / 0.28);
+  --pp-accent-soft: rgb(228 228 231 / 0.08);
+  --pp-accent-ring: rgb(228 228 231 / 0.35);
+  --pp-accent-row: rgb(228 228 231 / 0.06);
+  --pp-muted: var(--muted-foreground);
+  --pp-dot-active: var(--background);
+  --pp-dot-idle: rgb(242 242 242 / 0.35);
+  --pp-shadow: 0 24px 48px -28px rgb(0 0 0 / 0.45);
+  --pp-noise-opacity: 0.05;
+}
+
+.pp-root::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: var(--pp-noise-opacity);
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-size: 128px 128px;
+}
+
+.hero-v9-metrics {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  border-bottom: var(--pp-h-border);
+}
+
+@media (min-width: 640px) {
+  .hero-v9-metrics {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.hero-v9-metrics .hero-v9-metric {
+  border-right: var(--pp-v-border);
+}
+
+.hero-v9-metrics .hero-v9-metric:nth-child(2n) {
+  border-right: none;
+}
+
+@media (min-width: 640px) {
+  .hero-v9-metrics .hero-v9-metric:nth-child(2n) {
+    border-right: var(--pp-v-border);
+  }
+
+  .hero-v9-metrics .hero-v9-metric:nth-child(4n) {
+    border-right: none;
+  }
+}
+
+.hero-v9-activity-panel {
+  border-bottom: var(--pp-h-border);
+}
+
+@media (min-width: 1024px) {
+  .hero-v9-activity-panel {
+    border-bottom: none;
+    border-right: var(--pp-v-border);
+  }
+}
+
+.hero-v9-panel-heading,
+.hero-v9-table-head,
+.hero-v9-table-row {
+  border-bottom: var(--pp-h-border);
+}
+
+.hero-v9-table-row:last-child {
+  border-bottom: none;
+}
+
+.hero-v9-panels {
+  min-height: 14rem;
+}
+
+.hero-v9-activity-chart {
+  width: 100%;
+  height: 100%;
+  min-height: 8rem;
+}
+
+.hero-v9-activity-chart-live {
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-v9-bar {
+  transform-origin: bottom;
+  transition: height 420ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.hero-v9-bar-live {
+  animation: hero-v9-bar-rise 580ms cubic-bezier(0.34, 1.2, 0.64, 1) backwards;
+}
+
+.hero-v9-bar-fill {
+  transform-origin: bottom;
+  animation: hero-v9-bar-wave var(--wave-duration, 2.4s) ease-in-out
+    var(--wave-delay, 0s) infinite alternate;
+  will-change: transform;
+}
+
+.hero-v9-bar-fill-new {
+  animation:
+    hero-v9-bar-wave var(--wave-duration, 2.4s) ease-in-out
+      var(--wave-delay, 0s) infinite alternate,
+    hero-v9-bar-print 900ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.hero-v9-bar-fill-hollow {
+  background-color: transparent;
+  border: 1px solid var(--pp-accent-muted);
+  transition:
+    background-color 400ms ease,
+    border-color 400ms ease;
+}
+
+.hero-v9-bar-fill-queued {
+  background-color: transparent;
+  border: 1px dashed var(--pp-accent-muted);
+  animation: hero-v9-bar-queued-pulse 2.6s ease-in-out infinite;
+}
+
+.hero-v9-metric-live {
+  animation: hero-v9-metric-tick 480ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.hero-v9-status-live {
+  animation:
+    hero-v9-dot-grow 2.4s ease-in-out infinite,
+    hero-v9-ring-expand 2.4s ease-out infinite;
+}
+
+.hero-v9-table-row-live {
+  transition: background-color 700ms ease;
+}
+
+.hero-v9-table-row-live:has(.hero-v9-status-live) {
+  background: var(--pp-accent-row);
+}
+
+@keyframes hero-v9-bar-rise {
+  from {
+    transform: scaleY(0.05);
+    opacity: 0;
+  }
+
+  65% {
+    opacity: 1;
+  }
+
+  to {
+    transform: scaleY(1);
+    opacity: 1;
+  }
+}
+
+@keyframes hero-v9-bar-wave {
+  0% {
+    transform: scaleY(0.92);
+  }
+
+  100% {
+    transform: scaleY(1.07);
+  }
+}
+
+@keyframes hero-v9-bar-print {
+  0% {
+    filter: brightness(1.55) saturate(1.25);
+  }
+
+  100% {
+    filter: brightness(1) saturate(1);
+  }
+}
+
+@keyframes hero-v9-bar-queued-pulse {
+  0%,
+  100% {
+    opacity: 0.55;
+  }
+
+  50% {
+    opacity: 1;
+  }
+}
+
+@keyframes hero-v9-metric-tick {
+  0% {
+    opacity: 0;
+    transform: translateY(-7px);
+    filter: blur(2px);
+  }
+
+  55% {
+    filter: blur(0);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
+  }
+}
+
+@keyframes hero-v9-dot-grow {
+  0%,
+  60%,
+  100% {
+    transform: scale(1);
+  }
+
+  35% {
+    transform: scale(1.4);
+  }
+}
+
+@keyframes hero-v9-ring-expand {
+  0%,
+  34% {
+    box-shadow: 0 0 0 0 var(--pp-accent-ring);
+  }
+
+  80% {
+    box-shadow: 0 0 0 7px transparent;
+  }
+
+  100% {
+    box-shadow: 0 0 0 0 transparent;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pp-root .animate-pulse {
+    animation: none;
+  }
+
+  .hero-v9-bar,
+  .hero-v9-bar-live,
+  .hero-v9-bar-fill,
+  .hero-v9-bar-fill-new,
+  .hero-v9-bar-fill-hollow,
+  .hero-v9-bar-fill-queued,
+  .hero-v9-metric-live,
+  .hero-v9-status-live,
+  .hero-v9-table-row-live {
+    animation: none;
+    transition: none;
+    filter: none;
+  }
+}

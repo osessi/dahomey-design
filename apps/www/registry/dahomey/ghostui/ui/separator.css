@@ -1,0 +1,28 @@
+/*
+ * Separator, from Ghost UI (https://ghost-ui.com).
+ * Copyright (c) 2026 Ghost UI. MIT licence.
+ * Adapted for Dahomey Design: Dahomey tokens and paths. See THIRD_PARTY.md.
+ */
+.ui-separator {
+  display: block;
+  flex: 0 0 auto;
+  width: 100%;
+  height: 0.5px;
+  margin: var(--space-2) 0;
+  border: 0;
+  background: var(--input);
+}
+
+.ui-separator[data-orientation="vertical"] {
+  align-self: center;
+  width: 0.5px;
+  height: var(--space-5);
+  min-height: var(--space-5);
+  margin: 0 var(--space-2);
+}
+
+@media (forced-colors: active) {
+  .ui-separator {
+    background: currentColor;
+  }
+}

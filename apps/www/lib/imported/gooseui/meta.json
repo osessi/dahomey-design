@@ -1,0 +1,514 @@
+{
+ "id": "gooseui",
+ "name": "GooseUI",
+ "homepage": "https://gooseui.pro",
+ "licence": {
+  "spdx": "MIT",
+  "copyright": "Copyright (c) 2024 GooseUI",
+  "url": "https://github.com/goosen-x/gooseui/blob/04221b0b206fe507111ed7cad0d906961cae4a9e/LICENSE"
+ },
+ "page": {
+  "route": "gooseui",
+  "title": "GooseUI",
+  "section": "composants",
+  "icon": "gooseui",
+  "lead": "composants et effets qui misent sur le HTML natif (dialog, popover, details) et des animations CSS : vidéo, stories, carte à gratter, recherche en cinq variantes. Chaque élément s'installe avec la scène de sa documentation."
+ },
+ "preview": {
+  "size": "md",
+  "interactive": true
+ },
+ "count": 21,
+ "categories": [
+  {
+   "id": "formulaires",
+   "label": "Champs et formulaires",
+   "count": 2
+  },
+  {
+   "id": "navigation",
+   "label": "Navigation et recherche",
+   "count": 4
+  },
+  {
+   "id": "retours",
+   "label": "Retours et chargements",
+   "count": 6
+  },
+  {
+   "id": "marketing",
+   "label": "Marketing",
+   "count": 2
+  },
+  {
+   "id": "medias",
+   "label": "Médias et vidéo",
+   "count": 5
+  },
+  {
+   "id": "effets",
+   "label": "Effets",
+   "count": 2
+  }
+ ],
+ "items": [
+  {
+   "slug": "language-switcher",
+   "name": "gooseui-language-switcher",
+   "title": "Sélecteur de langue",
+   "description": "Menu de langues dont les liens fonctionnent même sans JavaScript.",
+   "category": "navigation",
+   "file": "ui/language-switcher.tsx",
+   "files": [
+    "ui/language-switcher.tsx",
+    "previews/language-switcher.tsx"
+   ],
+   "exportName": "LanguageSwitcher",
+   "dependencies": [],
+   "needs": [
+    "dropdown-menu"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-menus"
+  },
+  {
+   "slug": "scroll-to-top",
+   "name": "gooseui-scroll-to-top",
+   "title": "Bouton de retour en haut",
+   "description": "Bouton flottant qui apparaît après un défilement et remonte en douceur, en plusieurs variantes.",
+   "category": "navigation",
+   "file": "ui/scroll-to-top.tsx",
+   "files": [
+    "ui/scroll-to-top.tsx",
+    "ui/scroll-to-top.client.tsx",
+    "previews/scroll-to-top.tsx",
+    "previews/kit/locale.ts"
+   ],
+   "exportName": "ScrollToTop",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-sommaires"
+  },
+  {
+   "slug": "search-panel",
+   "name": "gooseui-search-panel",
+   "title": "Panneau de recherche en cinq variantes",
+   "description": "Recherche instantanée, palette de commandes, recherche par périmètre, contextuelle ou fédérée, avec surlignage des correspondances.",
+   "category": "navigation",
+   "file": "ui/search-panel.tsx",
+   "files": [
+    "ui/search-panel.tsx",
+    "previews/search-panel.tsx",
+    "previews/kit/locale.ts",
+    "previews/kit/toast.tsx"
+   ],
+   "exportName": "SearchPanel",
+   "dependencies": [],
+   "needs": [
+    "highlight-text",
+    "kbd",
+    "toast"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-commandes"
+  },
+  {
+   "slug": "glitch-text",
+   "name": "gooseui-glitch-text",
+   "title": "Texte à effet glitch",
+   "description": "Texte animé qui se décale et se découpe par à-coups, en trois intensités.",
+   "category": "effets",
+   "file": "effects/glitch-text.tsx",
+   "files": [
+    "effects/glitch-text.tsx",
+    "previews/glitch-text.tsx",
+    "previews/kit/locale.ts"
+   ],
+   "exportName": "GlitchText",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "corner-badge",
+   "name": "gooseui-corner-badge",
+   "title": "Badge de coin à encoches",
+   "description": "Badge posé dans le coin d'une carte, découpé par deux encoches concaves.",
+   "category": "retours",
+   "file": "ui/corner-badge.tsx",
+   "files": [
+    "ui/corner-badge.tsx",
+    "previews/corner-badge.tsx"
+   ],
+   "exportName": "CornerBadge",
+   "dependencies": [],
+   "needs": [
+    "badge",
+    "button"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-badges"
+  },
+  {
+   "slug": "hover-scroll-screenshot",
+   "name": "gooseui-hover-scroll-screenshot",
+   "title": "Capture longue qui défile au survol",
+   "description": "Une capture de page entière défile dans un cadre fixe au survol.",
+   "category": "medias",
+   "file": "ui/hover-scroll-screenshot.tsx",
+   "files": [
+    "ui/hover-scroll-screenshot.tsx",
+    "previews/hover-scroll-screenshot.tsx",
+    "previews/kit/locale.ts"
+   ],
+   "exportName": "HoverScrollScreenshot",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-survol"
+  },
+  {
+   "slug": "step-progress",
+   "name": "gooseui-step-progress",
+   "title": "Barre d'étapes à tirets",
+   "description": "Barre d'avancement en tirets qui défilent, avec un point repère et un compteur 04 / 05.",
+   "category": "retours",
+   "file": "ui/step-progress.tsx",
+   "files": [
+    "ui/step-progress.tsx",
+    "previews/step-progress.tsx",
+    "previews/kit/locale.ts"
+   ],
+   "exportName": "StepProgress",
+   "dependencies": [],
+   "needs": [
+    "button"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-etapes"
+  },
+  {
+   "slug": "step-wizard",
+   "name": "gooseui-step-wizard",
+   "title": "Questionnaire une question par écran",
+   "description": "Une question à la fois, avec barre d'avancement, validation native et transition entre les étapes.",
+   "category": "formulaires",
+   "file": "ui/step-wizard.tsx",
+   "files": [
+    "ui/step-wizard.tsx",
+    "ui/step-wizard-client.tsx",
+    "previews/step-wizard.tsx",
+    "previews/kit/locale.ts"
+   ],
+   "exportName": "StepWizard",
+   "dependencies": [],
+   "needs": [
+    "input",
+    "option-picker"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-formulaires"
+  },
+  {
+   "slug": "testimonial-rotator",
+   "name": "gooseui-testimonial-rotator",
+   "title": "Témoignages en rotation",
+   "description": "Témoignages qui défilent seuls, avec un anneau d'avancement autour de l'avatar.",
+   "category": "marketing",
+   "file": "ui/testimonial-rotator.tsx",
+   "files": [
+    "ui/testimonial-rotator.tsx",
+    "previews/testimonial-rotator.tsx",
+    "previews/kit/locale.ts"
+   ],
+   "exportName": "TestimonialRotator",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-temoignages"
+  },
+  {
+   "slug": "video-dialog",
+   "name": "gooseui-video-dialog",
+   "title": "Vidéo qui s'ouvre en lecteur",
+   "description": "Aperçu vidéo qui s'agrandit en lecteur dans une fenêtre modale.",
+   "category": "medias",
+   "file": "ui/video-dialog.tsx",
+   "files": [
+    "ui/video-dialog.tsx",
+    "ui/video-dialog.client.tsx",
+    "previews/video-dialog.tsx",
+    "previews/kit/locale.ts",
+    "previews/kit/toast.tsx"
+   ],
+   "exportName": "VideoDialog",
+   "dependencies": [],
+   "needs": [
+    "toast"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "m-lecteurs"
+  },
+  {
+   "slug": "video-synced-steps",
+   "name": "gooseui-video-synced-steps",
+   "title": "Vidéo et étapes synchronisées",
+   "description": "Vidéo en boucle et liste d'étapes qui suit la lecture ; un clic sur une étape y saute.",
+   "category": "medias",
+   "file": "ui/video-synced-steps.tsx",
+   "files": [
+    "ui/video-synced-steps.tsx",
+    "previews/video-synced-steps.tsx",
+    "previews/kit/locale.ts"
+   ],
+   "exportName": "VideoSyncedSteps",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "m-lecteurs"
+  },
+  {
+   "slug": "burger-button",
+   "name": "gooseui-burger-button",
+   "title": "Bouton de menu qui devient une croix",
+   "description": "Bouton de menu aux traits inégaux qui se transforment en croix à l'ouverture.",
+   "category": "navigation",
+   "file": "ui/burger-button.tsx",
+   "files": [
+    "ui/burger-button.tsx",
+    "previews/burger-button.tsx"
+   ],
+   "exportName": "BurgerButton",
+   "dependencies": [],
+   "needs": [
+    "button"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-micro"
+  },
+  {
+   "slug": "floating-label-input",
+   "name": "gooseui-floating-label-input",
+   "title": "Champ à libellé flottant",
+   "description": "Champ et zone de texte dont le libellé monte au-dessus de la saisie au focus, avec aide, erreur et icône.",
+   "category": "formulaires",
+   "file": "ui/floating-label-input.tsx",
+   "files": [
+    "ui/floating-label-input.tsx",
+    "previews/floating-label-input.tsx"
+   ],
+   "exportName": "FloatingLabelInput",
+   "dependencies": [],
+   "needs": [
+    "button"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-champs"
+  },
+  {
+   "slug": "notification-prompt",
+   "name": "gooseui-notification-prompt",
+   "title": "Invitation à activer les notifications",
+   "description": "Bandeau qui demande l'autorisation des notifications du navigateur et suit la réponse.",
+   "category": "retours",
+   "file": "ui/notification-prompt.tsx",
+   "files": [
+    "ui/notification-prompt.tsx",
+    "previews/notification-prompt.tsx",
+    "previews/kit/locale.ts",
+    "previews/kit/toast.tsx"
+   ],
+   "exportName": "NotificationPrompt",
+   "dependencies": [],
+   "needs": [
+    "button",
+    "use-notification-permission",
+    "toast"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-notifications"
+  },
+  {
+   "slug": "paint-roller-loader",
+   "name": "gooseui-paint-roller-loader",
+   "title": "Chargement au rouleau de peinture",
+   "description": "Indicateur de chargement en CSS : un rouleau couvre une bande de peinture.",
+   "category": "retours",
+   "file": "ui/paint-roller-loader.tsx",
+   "files": [
+    "ui/paint-roller-loader.tsx",
+    "previews/paint-roller-loader.tsx",
+    "previews/kit/locale.ts"
+   ],
+   "exportName": "PaintRollerLoader",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ch-interface"
+  },
+  {
+   "slug": "relative-time",
+   "name": "gooseui-relative-time",
+   "title": "Date relative qui se met à jour",
+   "description": "« Il y a 5 minutes » qui se rafraîchit seul et signale une donnée périmée.",
+   "category": "retours",
+   "file": "ui/relative-time.tsx",
+   "files": [
+    "ui/relative-time.tsx",
+    "previews/relative-time.tsx",
+    "previews/kit/locale.ts"
+   ],
+   "exportName": "RelativeTime",
+   "dependencies": [],
+   "needs": [
+    "use-now"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "d-journaux"
+  },
+  {
+   "slug": "responsive-hint",
+   "name": "gooseui-responsive-hint",
+   "title": "Aide en infobulle ou en feuille",
+   "description": "Icône d'aide : une infobulle à la souris, une feuille du bas sur écran tactile.",
+   "category": "retours",
+   "file": "ui/responsive-hint.tsx",
+   "files": [
+    "ui/responsive-hint.tsx",
+    "previews/responsive-hint.tsx",
+    "previews/kit/locale.ts"
+   ],
+   "exportName": "ResponsiveHint",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "r-infobulles"
+  },
+  {
+   "slug": "dashed-line",
+   "name": "gooseui-dashed-line",
+   "title": "Ligne en tirets animés",
+   "description": "Séparateur en pointillés aux extrémités estompées, dont les tirets avancent.",
+   "category": "effets",
+   "file": "effects/dashed-line.tsx",
+   "files": [
+    "effects/dashed-line.tsx"
+   ],
+   "exportName": "DashedLine",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-effets"
+  },
+  {
+   "slug": "silhouette-reveal",
+   "name": "gooseui-silhouette-reveal",
+   "title": "Image révélée depuis sa silhouette",
+   "description": "Une image d'abord en silhouette, qui se dévoile en douceur.",
+   "category": "medias",
+   "file": "ui/silhouette-reveal.tsx",
+   "files": [
+    "ui/silhouette-reveal.tsx",
+    "previews/silhouette-reveal.tsx",
+    "previews/kit/locale.ts",
+    "previews/kit/toast.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "SilhouetteReveal",
+   "dependencies": [],
+   "needs": [
+    "toast",
+    "badge",
+    "button",
+    "card"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-apparitions"
+  },
+  {
+   "slug": "scratch-card",
+   "name": "gooseui-scratch-card",
+   "title": "Carte à gratter",
+   "description": "Contenu caché sous une couche à gratter à la souris ou au doigt, avec progression et révélation.",
+   "category": "marketing",
+   "file": "ui/scratch-card.tsx",
+   "files": [
+    "ui/scratch-card.tsx",
+    "ui/scratch-card.client.tsx",
+    "previews/scratch-card.tsx",
+    "previews/kit/locale.ts"
+   ],
+   "exportName": "ScratchCard",
+   "dependencies": [],
+   "needs": [
+    "button",
+    "copy-button"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "m-jeux"
+  },
+  {
+   "slug": "story-player",
+   "name": "gooseui-story-player",
+   "title": "Lecteur de stories",
+   "description": "Lecteur au format 9:16 avec progression segmentée, zones de tap et pause à l'appui.",
+   "category": "medias",
+   "file": "ui/story-player.tsx",
+   "files": [
+    "ui/story-player.tsx",
+    "ui/story-player.client.tsx",
+    "previews/story-player.tsx",
+    "previews/kit/locale.ts"
+   ],
+   "exportName": "StoryPlayer",
+   "dependencies": [],
+   "needs": [
+    "button"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "m-lecteurs"
+  }
+ ]
+}

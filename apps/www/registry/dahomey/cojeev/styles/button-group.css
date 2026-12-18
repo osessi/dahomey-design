@@ -1,0 +1,88 @@
+/*
+ * Button Group, from Cojeev UI (https://cojeev.com/ui).
+ * Copyright (c) 2026 Sanjay Kumar. MIT licence.
+ * Adapted for Dahomey Design: Dahomey tokens and paths. See THIRD_PARTY.md.
+ */
+@layer cojeev-states {
+[data-slot="button-group"] .v-btn {
+  background: transparent;
+  box-shadow: none;
+  color: var(--v-text-2);
+  border: 0;
+}
+[data-slot="button-group"] .v-btn:hover:not([aria-pressed="true"]) {
+  background: color-mix(in oklab, var(--card) 84%, var(--v-ink));
+  color: var(--v-text);
+}
+[data-slot="button-group"]
+  .v-btn:is([aria-pressed="true"], .-on) {
+  background: var(--v-ink);
+  color: var(--v-on-ink);
+}
+[data-slot="button-group"].-pink
+  .v-btn:is([aria-pressed="true"], .-on) {
+  background: var(--v-pink);
+  color: var(--v-on-accent);
+}
+[data-slot="button-group"] .v-btn .v-icon {
+  width: 15px;
+  height: 15px;
+}
+[data-slot="button-group"] .v-btn:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 1px;
+  border-radius: var(--r-pill);
+}
+[data-slot="button-group-utility"]
+  .v-ibtn:not([class*=" -"]):nth-child(3n + 1) {
+  background: var(--v-blue);
+}
+[data-slot="button-group-utility"]
+  .v-ibtn:not([class*=" -"]):nth-child(3n + 2) {
+  background: var(--v-yellow);
+}
+[data-slot="button-group-utility"] .v-ibtn:not([class*=" -"]):nth-child(3n) {
+  background: var(--v-pink);
+}
+.v-utility[data-slot="button-group-utility"] .v-ibtn.-ink {
+  background: var(--v-ink);
+  color: var(--v-on-ink);
+}
+[data-slot="button-group-utility"] .v-ibtn:hover {
+  filter: brightness(0.92);
+  z-index: 1;
+}
+[data-slot="button-group-utility"] .v-ibtn .v-icon {
+  width: 18px;
+  height: 18px;
+  stroke-width: 1.9;
+}
+[data-slot="button-group-utility"][data-shapes] {
+  border-radius: var(--r-card-sm);
+  padding: var(--s-1);
+  gap: var(--s-1);
+}
+[data-slot="button-group-utility"][data-shapes] .v-ibtn:nth-child(3n + 1) {
+  border-radius: var(--r-card-sm) var(--r-card-sm) var(--r-card-sm) var(--r-xs);
+}
+[data-slot="button-group-utility"][data-shapes] .v-ibtn:nth-child(3n + 2) {
+  border-radius: 46% 54% 50% 50%/50% 46% 54% 50%;
+}
+[data-slot="button-group-utility"][data-shapes] .v-ibtn:nth-child(3n) {
+  border-radius: var(--r-card-sm) var(--r-xs) var(--r-card-sm) var(--r-card-sm);
+}
+:root[data-theme="dark"]
+  :is([data-slot="button-group"], [data-slot="button-group-utility"]) {
+  background: var(--v-beige);
+}
+:root[data-theme="dark"] [data-slot="button-group"] [data-glide-active] {
+  color: var(--v-on-accent);
+}
+
+:root[data-theme="dark"] [data-slot="button-group"] .v-btn[aria-pressed="true"] {
+  background: var(--v-pink);
+  border-color: var(--v-pink);
+  color: var(--v-on-accent);
+}
+
+}

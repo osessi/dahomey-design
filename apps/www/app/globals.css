@@ -1,0 +1,114 @@
+@import "tailwindcss";
+@import "../styles/tokens.css";
+@import "../registry/dahomey/lib/silver.css";
+@import "../styles/knowns.css";
+@import "../styles/vipui.css";
+@import "../styles/typographie.css";
+@import "../styles/bjork.css";
+@import "../styles/chartory.css";
+@import "../styles/assistantui.css";
+@import "../styles/mdxcn.css";
+/* Uai (imported collection): its motion utilities, on Dahomey's tokens. */
+@import "../styles/uai.css";
+/* Wideset (imported collection): its tokens and utilities, drawn with Dahomey's tokens. */
+@import "../registry/dahomey/wideset/styles/wideset.css";
+@import "../registry/dahomey/bevel/styles/bevel.css";
+@import "../registry/dahomey/caliperui/styles/caliper.css";
+@import "../styles/geturui.css";
+@import "../styles/klar.css";
+/* mangacn (imported collection): its utilities and stepped motion, drawn with Dahomey's tokens. */
+@import "../registry/dahomey/mangacn/styles/mangacn.css";
+@import "../registry/dahomey/neonui/styles/neonui.css";
+/* Neumorphism UI (imported collection): its --neu-* variables, drawn with Dahomey's tokens. */
+@import "../registry/dahomey/neumorphism/styles/neumorphism.css";
+/* Kind UI charts (imported collection) style themselves with Tailwind classes shipped in the package. */
+@source "../node_modules/@kind-ui/charts/dist";
+/* vip/ui (imported collection) styles React Aria states with this plugin: `selected:`, `pressed:`, `entering:`…
+   On elements without data-rac it keeps the native variants. */
+@plugin "tailwindcss-react-aria-components";
+
+/* `dark:` utilities follow the data-theme attribute, not the OS setting. */
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-brand-2: var(--brand-2);
+  --color-brand-3: var(--brand-3);
+  --color-surface-1: var(--surface-1);
+  --color-surface-2: var(--surface-2);
+  --color-surface-3: var(--surface-3);
+  --radius-sm: calc(var(--radius) - 2px);
+  --radius-md: var(--radius);
+  --radius-lg: calc(var(--radius) + 4px);
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+  }
+}
+
+/*
+ * Segmented controls and tab lists of the site share one look: a quiet track
+ * and, for the chosen option, a raised tint with the foreground text.
+ */
+:root,
+[data-theme="dark"] {
+  --seg-track: color-mix(in srgb, var(--foreground) 5%, transparent);
+  --seg-thumb: color-mix(in srgb, var(--foreground) 12%, transparent);
+  --seg-shadow: 0 1px 2px rgb(0 0 0 / 0.32);
+}
+[data-theme="light"] {
+  --seg-track: color-mix(in srgb, var(--foreground) 6%, transparent);
+  --seg-thumb: var(--surface-1);
+  --seg-shadow: 0 1px 2px rgb(23 23 20 / 0.12), 0 1px 1px rgb(23 23 20 / 0.04);
+}
+.dh-seg-tabs[data-slot="tabs-list"] {
+  background: var(--seg-track);
+}
+.dh-seg-tabs [data-slot="tabs-indicator"] {
+  background: var(--seg-thumb);
+  box-shadow: var(--seg-shadow);
+  border-radius: 5px;
+}
+.dh-seg-tabs [data-slot="tabs-trigger"] {
+  border-radius: 5px;
+}
+.dh-seg-tabs [data-slot="tabs-trigger"]:focus-visible {
+  outline-offset: 1px;
+}
+
+/* Languages of the site (app/[locale]). Arabic, CJK and Devanagari letters join or sit on a full
+   em: the tight Latin tracking of the headings would break or crowd them, so they keep their own. */
+html:is([lang="ar"], [lang="zh-Hans"], [lang="ja"], [lang="hi"]) * {
+  letter-spacing: normal !important;
+}
+/* Arabic letters come from Noto Sans Arabic (OFL). Geist (next/font's family name) stays first, so Latin
+   text keeps it; Geist has no Arabic, so those letters fall through to Noto before any system font. */
+html[lang="ar"] body {
+  font-family: "Geist", var(--font-noto-arabic), var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+}

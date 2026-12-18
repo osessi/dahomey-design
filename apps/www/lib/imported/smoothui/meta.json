@@ -1,0 +1,4966 @@
+{
+ "id": "smoothui",
+ "name": "SmoothUI",
+ "homepage": "https://smoothui.dev",
+ "licence": {
+  "spdx": "MIT",
+  "copyright": "Copyright (c) 2024 Eduardo Calvo",
+  "url": "https://github.com/educlopez/smoothui"
+ },
+ "page": {
+  "route": "smoothui",
+  "title": "SmoothUI",
+  "section": "composants",
+  "icon": "smoothui",
+  "lead": "composants à ressorts : texte animé, transitions, formulaires, interface, IA, effets et sections de page, plus un rendu ASCII d'image et de vidéo. Chacun joue sa propre démo."
+ },
+ "preview": {
+  "size": "md",
+  "interactive": true,
+  "frame": [
+   720,
+   480
+  ],
+  "categorySize": {
+   "sections": "lg"
+  },
+  "categoryFrame": {
+   "sections": [
+    1280,
+    800
+   ]
+  }
+ },
+ "count": 232,
+ "categories": [
+  {
+   "id": "ascii",
+   "label": "Effets ASCII",
+   "count": 1
+  },
+  {
+   "id": "texte",
+   "label": "Texte animé",
+   "count": 34
+  },
+  {
+   "id": "transitions",
+   "label": "Transitions",
+   "count": 21
+  },
+  {
+   "id": "formulaires",
+   "label": "Formulaires",
+   "count": 21
+  },
+  {
+   "id": "interface",
+   "label": "Interface",
+   "count": 40
+  },
+  {
+   "id": "ia",
+   "label": "IA",
+   "count": 15
+  },
+  {
+   "id": "effets",
+   "label": "Effets et interactions",
+   "count": 72
+  },
+  {
+   "id": "sections",
+   "label": "Sections",
+   "count": 28
+  }
+ ],
+ "items": [
+  {
+   "slug": "data",
+   "name": "smooth-data",
+   "title": "Data",
+   "description": "",
+   "category": "effets",
+   "file": "lib/smoothui-data/app-icons.ts",
+   "files": [
+    "lib/smoothui-data/app-icons.ts",
+    "lib/smoothui-data/cast.ts",
+    "lib/smoothui-data/component-meta.ts",
+    "lib/smoothui-data/index.ts",
+    "lib/smoothui-data/people.ts",
+    "lib/smoothui-data/products.ts",
+    "lib/smoothui-data/scenes.ts",
+    "lib/smoothui-data/smoothui-schema.ts"
+   ],
+   "exportName": null,
+   "dependencies": [],
+   "needs": [
+    "morph-toggle"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-icones"
+  },
+  {
+   "slug": "cta-1",
+   "name": "smooth-cta-1",
+   "title": "Cta 1",
+   "description": "Centered CTA block with radial glow background",
+   "category": "sections",
+   "file": "cta-1/index.tsx",
+   "files": [
+    "cta-1/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "smooth-button"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-appels"
+  },
+  {
+   "slug": "cta-2",
+   "name": "smooth-cta-2",
+   "title": "Cta 2",
+   "description": "Split layout CTA block with text and illustration",
+   "category": "sections",
+   "file": "cta-2/index.tsx",
+   "files": [
+    "cta-2/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "smooth-button",
+    "data"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-appels"
+  },
+  {
+   "slug": "cta-3",
+   "name": "smooth-cta-3",
+   "title": "Cta 3",
+   "description": "Compact banner CTA block",
+   "category": "sections",
+   "file": "cta-3/index.tsx",
+   "files": [
+    "cta-3/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "smooth-button"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-appels"
+  },
+  {
+   "slug": "faq-1",
+   "name": "smooth-faq-1",
+   "title": "Faq 1",
+   "description": "FAQ grid block with categorized tabs and icons",
+   "category": "sections",
+   "file": "faq-1/index.tsx",
+   "files": [
+    "faq-1/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-faq"
+  },
+  {
+   "slug": "faq-2",
+   "name": "smooth-faq-2",
+   "title": "Faq 2",
+   "description": "FAQ accordion block with expandable questions",
+   "category": "sections",
+   "file": "faq-2/index.tsx",
+   "files": [
+    "faq-2/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "accordion"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-faq"
+  },
+  {
+   "slug": "faq-3",
+   "name": "smooth-faq-3",
+   "title": "Faq 3",
+   "description": "Searchable FAQ section with filter animations",
+   "category": "sections",
+   "file": "faq-3/index.tsx",
+   "files": [
+    "faq-3/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [
+    "accordion",
+    "field",
+    "input"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-faq"
+  },
+  {
+   "slug": "faq-4",
+   "name": "smooth-faq-4",
+   "title": "Faq 4",
+   "description": "Categorized FAQ section with tab navigation",
+   "category": "sections",
+   "file": "faq-4/index.tsx",
+   "files": [
+    "faq-4/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [
+    "accordion",
+    "tabs"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-faq"
+  },
+  {
+   "slug": "features-1",
+   "name": "smooth-features-1",
+   "title": "Features 1",
+   "description": "Feature grid block with animated cards",
+   "category": "sections",
+   "file": "features-1/index.tsx",
+   "files": [
+    "features-1/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-fonctionnalites"
+  },
+  {
+   "slug": "features-2",
+   "name": "smooth-features-2",
+   "title": "Features 2",
+   "description": "Bento grid features block with asymmetric layout",
+   "category": "sections",
+   "file": "features-2/index.tsx",
+   "files": [
+    "features-2/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-fonctionnalites"
+  },
+  {
+   "slug": "features-3",
+   "name": "smooth-features-3",
+   "title": "Features 3",
+   "description": "Alternating features block with side-by-side layout",
+   "category": "sections",
+   "file": "features-3/index.tsx",
+   "files": [
+    "features-3/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "data"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-fonctionnalites"
+  },
+  {
+   "slug": "footer-1",
+   "name": "smooth-footer-1",
+   "title": "Footer 1",
+   "description": "Simple footer block with links and social icons",
+   "category": "sections",
+   "file": "footer-1/index.tsx",
+   "files": [
+    "footer-1/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-pieds"
+  },
+  {
+   "slug": "footer-2",
+   "name": "smooth-footer-2",
+   "title": "Footer 2",
+   "description": "Complex footer block with newsletter and extended links",
+   "category": "sections",
+   "file": "footer-2/index.tsx",
+   "files": [
+    "footer-2/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "smooth-button",
+    "shared"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-pieds"
+  },
+  {
+   "slug": "header-1",
+   "name": "smooth-header-1",
+   "title": "Header 1",
+   "description": "Modern header block with navigation and mobile menu",
+   "category": "sections",
+   "file": "header-1/index.tsx",
+   "files": [
+    "header-1/index.tsx",
+    "header-1/hero-grid.module.css"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [
+    "smooth-button",
+    "shared"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-en-tetes"
+  },
+  {
+   "slug": "header-2",
+   "name": "smooth-header-2",
+   "title": "Header 2",
+   "description": "Header block with gradient logo and smooth animations",
+   "category": "sections",
+   "file": "header-2/index.tsx",
+   "files": [
+    "header-2/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [
+    "smooth-button",
+    "shared",
+    "data"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-en-tetes"
+  },
+  {
+   "slug": "header-3",
+   "name": "smooth-header-3",
+   "title": "Header 3",
+   "description": "Header block with gradient logo and smooth animations",
+   "category": "sections",
+   "file": "header-3/index.tsx",
+   "files": [
+    "header-3/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [
+    "avatar",
+    "smooth-button",
+    "shared",
+    "data"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-en-tetes"
+  },
+  {
+   "slug": "header-4",
+   "name": "smooth-header-4",
+   "title": "Header 4",
+   "description": "Interactive 3D grid hero header inspired by rauno.me 2024",
+   "category": "sections",
+   "file": "header-4/index.tsx",
+   "files": [
+    "header-4/index.tsx",
+    "header-4/hero-grid.module.css"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [
+    "smooth-button",
+    "shared"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-en-tetes"
+  },
+  {
+   "slug": "header-5",
+   "name": "smooth-header-5",
+   "title": "Header 5",
+   "description": "Spotlight hero block with dark theme and gradient text",
+   "category": "sections",
+   "file": "header-5/index.tsx",
+   "files": [
+    "header-5/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "smooth-button"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-en-tetes"
+  },
+  {
+   "slug": "header-6",
+   "name": "smooth-header-6",
+   "title": "Header 6",
+   "description": "Minimal hero block with clean typography",
+   "category": "sections",
+   "file": "header-6/index.tsx",
+   "files": [
+    "header-6/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-en-tetes"
+  },
+  {
+   "slug": "pricing-1",
+   "name": "smooth-pricing-1",
+   "title": "Pricing 1",
+   "description": "Simple pricing block with single plan",
+   "category": "sections",
+   "file": "pricing-1/index.tsx",
+   "files": [
+    "pricing-1/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "smooth-button",
+    "toggle-group"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-tarifs"
+  },
+  {
+   "slug": "pricing-2",
+   "name": "smooth-pricing-2",
+   "title": "Pricing 2",
+   "description": "Modern pricing block with three tiers",
+   "category": "sections",
+   "file": "pricing-2/index.tsx",
+   "files": [
+    "pricing-2/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "smooth-button",
+    "toggle-group"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-tarifs"
+  },
+  {
+   "slug": "pricing-3",
+   "name": "smooth-pricing-3",
+   "title": "Pricing 3",
+   "description": "Creative pricing block with two plans",
+   "category": "sections",
+   "file": "pricing-3/index.tsx",
+   "files": [
+    "pricing-3/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "smooth-button",
+    "toggle-group"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-tarifs"
+  },
+  {
+   "slug": "shared",
+   "name": "smooth-shared",
+   "title": "Shared",
+   "description": "Shared components for SmoothUI blocks",
+   "category": "effets",
+   "file": "shared/animated-group.tsx",
+   "files": [
+    "shared/animated-group.tsx",
+    "shared/animated-text.tsx",
+    "shared/hero-header.tsx",
+    "shared/index.ts",
+    "shared/logos.tsx",
+    "shared/newsletter-form.tsx"
+   ],
+   "exportName": "AnimatedGroup",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [
+    "smooth-button",
+    "field",
+    "input"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-apparitions"
+  },
+  {
+   "slug": "stats-1",
+   "name": "smooth-stats-1",
+   "title": "Stats 1",
+   "description": "Grid stats section block with hover effects",
+   "category": "sections",
+   "file": "stats-1/index.tsx",
+   "files": [
+    "stats-1/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-chiffres"
+  },
+  {
+   "slug": "stats-2",
+   "name": "smooth-stats-2",
+   "title": "Stats 2",
+   "description": "Cards stats section block with icons and trends",
+   "category": "sections",
+   "file": "stats-2/index.tsx",
+   "files": [
+    "stats-2/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-chiffres"
+  },
+  {
+   "slug": "team-1",
+   "name": "smooth-team-1",
+   "title": "Team 1",
+   "description": "Grid team section block with hover effects",
+   "category": "sections",
+   "file": "team-1/index.tsx",
+   "files": [
+    "team-1/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "data"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-equipe"
+  },
+  {
+   "slug": "team-2",
+   "name": "smooth-team-2",
+   "title": "Team 2",
+   "description": "Carousel team section block with auto-play",
+   "category": "sections",
+   "file": "team-2/index.tsx",
+   "files": [
+    "team-2/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "smooth-button",
+    "data"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-equipe"
+  },
+  {
+   "slug": "testimonials-1",
+   "name": "smooth-testimonials-1",
+   "title": "Testimonials 1",
+   "description": "Simple testimonials block with auto-rotating cards",
+   "category": "sections",
+   "file": "testimonials-1/index.tsx",
+   "files": [
+    "testimonials-1/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "data"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-temoignages"
+  },
+  {
+   "slug": "testimonials-2",
+   "name": "smooth-testimonials-2",
+   "title": "Testimonials 2",
+   "description": "Grid testimonials block with navigation arrows",
+   "category": "sections",
+   "file": "testimonials-2/index.tsx",
+   "files": [
+    "testimonials-2/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [
+    "avatar",
+    "smooth-button",
+    "data"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-temoignages"
+  },
+  {
+   "slug": "testimonials-3",
+   "name": "smooth-testimonials-3",
+   "title": "Testimonials 3",
+   "description": "Star testimonials block with grid layout",
+   "category": "sections",
+   "file": "testimonials-3/index.tsx",
+   "files": [
+    "testimonials-3/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [
+    "avatar",
+    "data"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-temoignages"
+  },
+  {
+   "slug": "accordion",
+   "name": "smooth-accordion",
+   "title": "Accordion",
+   "description": "Animated Accordion primitive for SmoothUI with CSS height panel and chevron rotation.",
+   "category": "interface",
+   "file": "accordion/index.tsx",
+   "files": [
+    "accordion/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-accordeons"
+  },
+  {
+   "slug": "agent-avatar",
+   "name": "smooth-agent-avatar",
+   "title": "Agent Avatar",
+   "description": "Canvas-based generative pixel avatar for AI agents, unique per seed.",
+   "category": "ia",
+   "file": "agent-avatar/index.tsx",
+   "files": [
+    "agent-avatar/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "av-composants"
+  },
+  {
+   "slug": "ai-approval",
+   "name": "smooth-ai-approval",
+   "title": "Ai Approval",
+   "description": "Human-in-the-loop approval card where the chosen option expands to fill the card while the alternatives collapse away.",
+   "category": "ia",
+   "file": "ai-approval/index.tsx",
+   "files": [
+    "ai-approval/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-validation"
+  },
+  {
+   "slug": "ai-artifact",
+   "name": "smooth-ai-artifact",
+   "title": "Ai Artifact",
+   "description": "Generated-artifact frame whose preview and code panes swap along a shared axis rather than cross-fading.",
+   "category": "ia",
+   "file": "ai-artifact/index.tsx",
+   "files": [
+    "ai-artifact/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [
+    "smooth-button"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-artefacts"
+  },
+  {
+   "slug": "ai-context-meter",
+   "name": "smooth-ai-context-meter",
+   "title": "Ai Context Meter",
+   "description": "Context window meter whose ring fills and shifts hue at the warning threshold, never changing size.",
+   "category": "ia",
+   "file": "ai-context-meter/index.tsx",
+   "files": [
+    "ai-context-meter/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-saisie"
+  },
+  {
+   "slug": "ai-core",
+   "name": "smooth-ai-core",
+   "title": "Ai Core",
+   "description": "Shared AI state contract, per-state motion presets and microphone amplitude hooks for SmoothUI AI components.",
+   "category": "ia",
+   "file": "ai-core/index.tsx",
+   "files": [
+    "ai-core/index.tsx"
+   ],
+   "exportName": "AI_STATE_MOTION",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-orbes"
+  },
+  {
+   "slug": "ai-diff",
+   "name": "smooth-ai-diff",
+   "title": "Ai Diff",
+   "description": "Proposed code or data edit where added lines wipe in from the left and rejected lines collapse to nothing.",
+   "category": "ia",
+   "file": "ai-diff/index.tsx",
+   "files": [
+    "ai-diff/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [
+    "smooth-button"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-code"
+  },
+  {
+   "slug": "ai-loader",
+   "name": "smooth-ai-loader",
+   "title": "Ai Loader",
+   "description": "Family of AI waiting indicators — dots, sweep bar and pixel grid — sharing one cycle length, with an optional elapsed counter.",
+   "category": "ia",
+   "file": "ai-loader/index.tsx",
+   "files": [
+    "ai-loader/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ch-interface"
+  },
+  {
+   "slug": "ai-prompt-input",
+   "name": "smooth-ai-prompt-input",
+   "title": "Ai Prompt Input",
+   "description": "AI prompt composer with autogrowing textarea, attachment chips and a send-to-stop path morph.",
+   "category": "ia",
+   "file": "ai-prompt-input/index.tsx",
+   "files": [
+    "ai-prompt-input/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [
+    "ai-core",
+    "smooth-button"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-saisie"
+  },
+  {
+   "slug": "ai-reasoning",
+   "name": "smooth-ai-reasoning",
+   "title": "Ai Reasoning",
+   "description": "Collapsible AI reasoning trace that shimmers only while the model works, reports how long it took and gets out of the way.",
+   "category": "ia",
+   "file": "ai-reasoning/index.tsx",
+   "files": [
+    "ai-reasoning/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-raisonnement"
+  },
+  {
+   "slug": "ai-response",
+   "name": "smooth-ai-response",
+   "title": "Ai Response",
+   "description": "Streaming assistant text where words animate in as they arrive, with a caret that rides the last glyph and inline citation pills.",
+   "category": "ia",
+   "file": "ai-response/index.tsx",
+   "files": [
+    "ai-response/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "lib"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-raisonnement"
+  },
+  {
+   "slug": "ai-suggestions",
+   "name": "smooth-ai-suggestions",
+   "title": "Ai Suggestions",
+   "description": "Prompt suggestion chips that radiate in from the centre of the row rather than sweeping left to right.",
+   "category": "ia",
+   "file": "ai-suggestions/index.tsx",
+   "files": [
+    "ai-suggestions/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [
+    "smooth-button"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-saisie"
+  },
+  {
+   "slug": "ai-task-list",
+   "name": "smooth-ai-task-list",
+   "title": "Ai Task List",
+   "description": "Live agent plan with nested steps, a drawn checkmark on completion and a travelling underline on whatever is running.",
+   "category": "ia",
+   "file": "ai-task-list/index.tsx",
+   "files": [
+    "ai-task-list/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-raisonnement"
+  },
+  {
+   "slug": "ai-tool-call",
+   "name": "smooth-ai-tool-call",
+   "title": "Ai Tool Call",
+   "description": "Collapsible tool invocation whose status badge is one ring that evolves — breathing, spinning, then drawing a check or a cross.",
+   "category": "ia",
+   "file": "ai-tool-call/index.tsx",
+   "files": [
+    "ai-tool-call/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [
+    "lib"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-raisonnement"
+  },
+  {
+   "slug": "alert",
+   "name": "smooth-alert",
+   "title": "Alert",
+   "description": "Inline Alert for SmoothUI — info, success, warning, and destructive banners.",
+   "category": "interface",
+   "file": "alert/index.tsx",
+   "files": [
+    "alert/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "r-alertes"
+  },
+  {
+   "slug": "animated-avatar-group",
+   "name": "smooth-animated-avatar-group",
+   "title": "Animated Avatar Group",
+   "description": "Stack of overlapping avatars with smooth expand/collapse animation",
+   "category": "effets",
+   "file": "animated-avatar-group/index.tsx",
+   "files": [
+    "animated-avatar-group/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "av-composants"
+  },
+  {
+   "slug": "animated-file-upload",
+   "name": "smooth-animated-file-upload",
+   "title": "Animated File Upload",
+   "description": "Animated drag-and-drop file upload component",
+   "category": "formulaires",
+   "file": "animated-file-upload/index.tsx",
+   "files": [
+    "animated-file-upload/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "smooth-button"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-fichiers"
+  },
+  {
+   "slug": "animated-list",
+   "name": "smooth-animated-list",
+   "title": "Animated List",
+   "description": "A list that animates additions, removals and reordering, with an optional auto-feed mode.",
+   "category": "effets",
+   "file": "animated-list/index.tsx",
+   "files": [
+    "animated-list/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "smooth-button"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-listes"
+  },
+  {
+   "slug": "animated-stepper",
+   "name": "smooth-animated-stepper",
+   "title": "Animated Stepper",
+   "description": "Animated stepper/wizard component with step transitions",
+   "category": "effets",
+   "file": "animated-stepper/index.tsx",
+   "files": [
+    "animated-stepper/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-etapes"
+  },
+  {
+   "slug": "animated-tags",
+   "name": "smooth-animated-tags",
+   "title": "Animated Tags",
+   "description": "A AnimatedTags component for SmoothUI.",
+   "category": "effets",
+   "file": "animated-tags/index.tsx",
+   "files": [
+    "animated-tags/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-etiquettes"
+  },
+  {
+   "slug": "aperture-blur-transition",
+   "name": "smooth-aperture-blur-transition",
+   "title": "Aperture Blur Transition",
+   "description": "Persistent WebGL shader transition wrapper that swaps content behind a cinematic aperture bloom.",
+   "category": "transitions",
+   "file": "aperture-blur-transition/index.tsx",
+   "files": [
+    "aperture-blur-transition/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-transitions"
+  },
+  {
+   "slug": "app-download-stack",
+   "name": "smooth-app-download-stack",
+   "title": "App Download Stack",
+   "description": "A AppDownloadStack component for SmoothUI.",
+   "category": "effets",
+   "file": "app-download-stack/index.tsx",
+   "files": [
+    "app-download-stack/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [
+    "smooth-button",
+    "lib",
+    "data"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-effets"
+  },
+  {
+   "slug": "arcade-pixel",
+   "name": "smooth-arcade-pixel",
+   "title": "Arcade Pixel",
+   "description": "An ArcadePixel component for SmoothUI.",
+   "category": "effets",
+   "file": "arcade-pixel/index.tsx",
+   "files": [
+    "arcade-pixel/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "ascii-render",
+   "name": "smooth-ascii-render",
+   "title": "Ascii Render",
+   "description": "An AsciiRender component for SmoothUI.",
+   "category": "ascii",
+   "file": "ascii-render/index.tsx",
+   "files": [
+    "ascii-render/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-ascii"
+  },
+  {
+   "slug": "aurora-curtain",
+   "name": "smooth-aurora-curtain",
+   "title": "Aurora Curtain",
+   "description": "An AuroraCurtain background component for SmoothUI.",
+   "category": "effets",
+   "file": "aurora-curtain/index.tsx",
+   "files": [
+    "aurora-curtain/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-transitions"
+  },
+  {
+   "slug": "avatar",
+   "name": "smooth-avatar",
+   "title": "Avatar",
+   "description": "Avatar, AvatarGroup, and status dot for SmoothUI with Base UI / Radix twins.",
+   "category": "interface",
+   "file": "avatar/index.tsx",
+   "files": [
+    "avatar/index.tsx"
+   ],
+   "exportName": "Avatar",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "av-composants"
+  },
+  {
+   "slug": "badge",
+   "name": "smooth-badge",
+   "title": "Badge",
+   "description": "Compact Badge and Status Dot for SmoothUI — labels, tags, and presence indicators.",
+   "category": "interface",
+   "file": "badge/index.tsx",
+   "files": [
+    "badge/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "lib"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-badges"
+  },
+  {
+   "slug": "blur-out-up",
+   "name": "smooth-blur-out-up",
+   "title": "Blur Out Up",
+   "description": "A BlurOutUp text animation component for SmoothUI.",
+   "category": "texte",
+   "file": "blur-out-up/index.tsx",
+   "files": [
+    "blur-out-up/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "book",
+   "name": "smooth-book",
+   "title": "Book",
+   "description": "A 3D CSS book component with perspective transforms and hover animation",
+   "category": "effets",
+   "file": "book/index.tsx",
+   "files": [
+    "book/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-effets"
+  },
+  {
+   "slug": "border-beam",
+   "name": "smooth-border-beam",
+   "title": "Border Beam",
+   "description": "A BorderBeam component for SmoothUI.",
+   "category": "effets",
+   "file": "border-beam/index.tsx",
+   "files": [
+    "border-beam/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-cadres"
+  },
+  {
+   "slug": "bottom-up-letters",
+   "name": "smooth-bottom-up-letters",
+   "title": "Bottom Up Letters",
+   "description": "A BottomUpLetters text animation component for SmoothUI.",
+   "category": "texte",
+   "file": "bottom-up-letters/index.tsx",
+   "files": [
+    "bottom-up-letters/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "breadcrumb",
+   "name": "smooth-breadcrumb",
+   "title": "Breadcrumb",
+   "description": "Animated breadcrumb navigation with stagger-in animation",
+   "category": "interface",
+   "file": "breadcrumb/index.tsx",
+   "files": [
+    "breadcrumb/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [
+    "lib"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-fil"
+  },
+  {
+   "slug": "breakable-vinyl",
+   "name": "smooth-breakable-vinyl",
+   "title": "Breakable Vinyl",
+   "description": "A draggable record sleeve with an extractable, breakable vinyl disc.",
+   "category": "effets",
+   "file": "breakable-vinyl/index.tsx",
+   "files": [
+    "breakable-vinyl/index.tsx",
+    "breakable-vinyl/vinyl-sounds.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "peelable-sticker"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "m-lecteurs"
+  },
+  {
+   "slug": "breakpoint-indicator",
+   "name": "smooth-breakpoint-indicator",
+   "title": "Breakpoint Indicator",
+   "description": "A BreakpointIndicator component for SmoothUI.",
+   "category": "interface",
+   "file": "breakpoint-indicator/index.tsx",
+   "files": [
+    "breakpoint-indicator/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-statuts"
+  },
+  {
+   "slug": "button-copy",
+   "name": "smooth-button-copy",
+   "title": "Button Copy",
+   "description": "A ButtonCopy component for SmoothUI.",
+   "category": "interface",
+   "file": "button-copy/index.tsx",
+   "files": [
+    "button-copy/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [
+    "smooth-button"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-boutons"
+  },
+  {
+   "slug": "card-swipe-deck",
+   "name": "smooth-card-swipe-deck",
+   "title": "Card Swipe Deck",
+   "description": "A CardSwipeDeck component for SmoothUI.",
+   "category": "effets",
+   "file": "card-swipe-deck/index.tsx",
+   "files": [
+    "card-swipe-deck/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-cartes"
+  },
+  {
+   "slug": "checkbox",
+   "name": "smooth-checkbox",
+   "title": "Checkbox",
+   "description": "An animated Checkbox component for SmoothUI with checkmark and indeterminate state animations.",
+   "category": "formulaires",
+   "file": "checkbox/index.tsx",
+   "files": [
+    "checkbox/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "motion"
+   ],
+   "needs": [
+    "lib"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-cases"
+  },
+  {
+   "slug": "checkbox-group",
+   "name": "smooth-checkbox-group",
+   "title": "Checkbox Group",
+   "description": "Checkbox Group for SmoothUI with parent/indeterminate support, Base UI twin and Radix-parity twin.",
+   "category": "formulaires",
+   "file": "checkbox-group/index.tsx",
+   "files": [
+    "checkbox-group/index.tsx"
+   ],
+   "exportName": "CheckboxGroup",
+   "dependencies": [
+    "@base-ui/react",
+    "motion"
+   ],
+   "needs": [
+    "lib"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-cases"
+  },
+  {
+   "slug": "chroma-blur-transition",
+   "name": "smooth-chroma-blur-transition",
+   "title": "Chroma Blur Transition",
+   "description": "Persistent WebGL shader transition wrapper that swaps content under a soft chromatic blur wash.",
+   "category": "transitions",
+   "file": "chroma-blur-transition/index.tsx",
+   "files": [
+    "chroma-blur-transition/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-transitions"
+  },
+  {
+   "slug": "clip-corners-button",
+   "name": "smooth-clip-corners-button",
+   "title": "Clip Corners Button",
+   "description": "A ClipCornersButton component for SmoothUI.",
+   "category": "effets",
+   "file": "clip-corners-button/index.tsx",
+   "files": [
+    "clip-corners-button/index.tsx"
+   ],
+   "exportName": "ClipCornersButton",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "smooth-button"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-boutons"
+  },
+  {
+   "slug": "code-block",
+   "name": "smooth-code-block",
+   "title": "Code Block",
+   "description": "A CodeBlock component for SmoothUI.",
+   "category": "interface",
+   "file": "code-block/index.tsx",
+   "files": [
+    "code-block/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [
+    "smooth-button"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-code"
+  },
+  {
+   "slug": "collapsible",
+   "name": "smooth-collapsible",
+   "title": "Collapsible",
+   "description": "Animated Collapsible primitive for SmoothUI with CSS height panel animation.",
+   "category": "interface",
+   "file": "collapsible/index.tsx",
+   "files": [
+    "collapsible/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-accordeons"
+  },
+  {
+   "slug": "command",
+   "name": "smooth-command",
+   "title": "Command",
+   "description": "Command palette for SmoothUI — cmdk list inside SmoothUI Dialog.",
+   "category": "interface",
+   "file": "command/index.tsx",
+   "files": [
+    "command/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "cmdk",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [
+    "dialog",
+    "kbd",
+    "fluid-hover-highlight",
+    "lib"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-commandes"
+  },
+  {
+   "slug": "content-skeleton",
+   "name": "smooth-content-skeleton",
+   "title": "Content Skeleton",
+   "description": "Animated skeleton loading placeholders",
+   "category": "interface",
+   "file": "content-skeleton/index.tsx",
+   "files": [
+    "content-skeleton/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ch-squelettes"
+  },
+  {
+   "slug": "contribution-graph",
+   "name": "smooth-contribution-graph",
+   "title": "Contribution Graph",
+   "description": "A ContributionGraph component for SmoothUI.",
+   "category": "effets",
+   "file": "contribution-graph/index.tsx",
+   "files": [
+    "contribution-graph/index.tsx"
+   ],
+   "exportName": "ContributionGraph",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "g-chaleur"
+  },
+  {
+   "slug": "count-badge",
+   "name": "smooth-count-badge",
+   "title": "Count Badge",
+   "description": "Animated notification badge with count and status variants",
+   "category": "interface",
+   "file": "count-badge/index.tsx",
+   "files": [
+    "count-badge/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "r-badges"
+  },
+  {
+   "slug": "country-picker",
+   "name": "smooth-country-picker",
+   "title": "Country Picker",
+   "description": "A CountryPicker component for SmoothUI.",
+   "category": "formulaires",
+   "file": "country-picker/index.tsx",
+   "files": [
+    "country-picker/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [
+    "smooth-button"
+   ],
+   "review": [
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-listes"
+  },
+  {
+   "slug": "coverflow-carousel",
+   "name": "smooth-coverflow-carousel",
+   "title": "Coverflow Carousel",
+   "description": "A CoverflowCarousel component for SmoothUI.",
+   "category": "effets",
+   "file": "coverflow-carousel/index.tsx",
+   "files": [
+    "coverflow-carousel/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "smooth-button"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "m-carrousels"
+  },
+  {
+   "slug": "cursor-follow",
+   "name": "smooth-cursor-follow",
+   "title": "Cursor Follow",
+   "description": "A CursorFollow component for SmoothUI.",
+   "category": "effets",
+   "file": "cursor-follow/index.tsx",
+   "files": [
+    "cursor-follow/index.tsx",
+    "cursor-follow/use-cursor-position.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-curseurs"
+  },
+  {
+   "slug": "cursor-image-trail",
+   "name": "smooth-cursor-image-trail",
+   "title": "Cursor Image Trail",
+   "description": "A CursorImageTrail component for SmoothUI.",
+   "category": "effets",
+   "file": "cursor-image-trail/index.tsx",
+   "files": [
+    "cursor-image-trail/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "m-images"
+  },
+  {
+   "slug": "depth-parallax-words",
+   "name": "smooth-depth-parallax-words",
+   "title": "Depth Parallax Words",
+   "description": "A DepthParallaxWords text animation component for SmoothUI.",
+   "category": "texte",
+   "file": "depth-parallax-words/index.tsx",
+   "files": [
+    "depth-parallax-words/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-defilement"
+  },
+  {
+   "slug": "dialog",
+   "name": "smooth-dialog",
+   "title": "Dialog",
+   "description": "Animated Dialog and AlertDialog components for SmoothUI.",
+   "category": "interface",
+   "file": "dialog/index.tsx",
+   "files": [
+    "dialog/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [
+    "lib"
+   ],
+   "review": [
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-fenetres"
+  },
+  {
+   "slug": "digit-roll",
+   "name": "smooth-digit-roll",
+   "title": "Digit Roll",
+   "description": "A numeric field with rolling digits, keyboard stepping and horizontal scrub-to-change.",
+   "category": "texte",
+   "file": "digit-roll/index.tsx",
+   "files": [
+    "digit-roll/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [
+    "smooth-button"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-chiffres"
+  },
+  {
+   "slug": "dither-chart",
+   "name": "smooth-dither-chart",
+   "title": "Dither Chart",
+   "description": "A DitherChart component for SmoothUI.",
+   "category": "effets",
+   "file": "dither-chart/index.tsx",
+   "files": [
+    "dither-chart/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "dither-image",
+   "name": "smooth-dither-image",
+   "title": "Dither Image",
+   "description": "A DitherImage component for SmoothUI.",
+   "category": "effets",
+   "file": "dither-image/index.tsx",
+   "files": [
+    "dither-image/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "m-images"
+  },
+  {
+   "slug": "dock",
+   "name": "smooth-dock",
+   "title": "Dock",
+   "description": "A Dock component for SmoothUI.",
+   "category": "effets",
+   "file": "dock/index.tsx",
+   "files": [
+    "dock/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-docks"
+  },
+  {
+   "slug": "dot-morph-button",
+   "name": "smooth-dot-morph-button",
+   "title": "Dot Morph Button",
+   "description": "A DotMorphButton component for SmoothUI.",
+   "category": "effets",
+   "file": "dot-morph-button/index.tsx",
+   "files": [
+    "dot-morph-button/index.tsx"
+   ],
+   "exportName": "DotMorphButton",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "smooth-button"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-boutons"
+  },
+  {
+   "slug": "drawer",
+   "name": "smooth-drawer",
+   "title": "Drawer",
+   "description": "An animated Drawer component for SmoothUI that slides from any side.",
+   "category": "interface",
+   "file": "drawer/index.tsx",
+   "files": [
+    "drawer/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "r-fenetres"
+  },
+  {
+   "slug": "drawing-cursor",
+   "name": "smooth-drawing-cursor",
+   "title": "Drawing Cursor",
+   "description": "A DrawingCursor component for SmoothUI.",
+   "category": "effets",
+   "file": "drawing-cursor/index.tsx",
+   "files": [
+    "drawing-cursor/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-curseurs"
+  },
+  {
+   "slug": "dropdown-menu",
+   "name": "smooth-dropdown-menu",
+   "title": "Dropdown Menu",
+   "description": "An animated Dropdown Menu component for SmoothUI with spring animations, nested submenus, and keyboard navigation.",
+   "category": "interface",
+   "file": "dropdown-menu/index.tsx",
+   "files": [
+    "dropdown-menu/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [
+    "lib"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-menus"
+  },
+  {
+   "slug": "duration-picker",
+   "name": "smooth-duration-picker",
+   "title": "Duration Picker",
+   "description": "A DurationPicker component for SmoothUI.",
+   "category": "formulaires",
+   "file": "duration-picker/index.tsx",
+   "files": [
+    "duration-picker/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "c-selecteurs"
+  },
+  {
+   "slug": "emboss-surface",
+   "name": "smooth-emboss-surface",
+   "title": "Emboss Surface",
+   "description": "An EmbossSurface component for SmoothUI.",
+   "category": "effets",
+   "file": "emboss-surface/index.tsx",
+   "files": [
+    "emboss-surface/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-effets"
+  },
+  {
+   "slug": "emoji-reaction",
+   "name": "smooth-emoji-reaction",
+   "title": "Emoji Reaction",
+   "description": "A reaction bar with particle bursts, a rolling odometer count, and a hover/focus emoji picker.",
+   "category": "effets",
+   "file": "emoji-reaction/index.tsx",
+   "files": [
+    "emoji-reaction/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-notation"
+  },
+  {
+   "slug": "empty",
+   "name": "smooth-empty",
+   "title": "Empty",
+   "description": "Empty state layout for SmoothUI — title, description, and optional action.",
+   "category": "interface",
+   "file": "empty/index.tsx",
+   "files": [
+    "empty/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "r-vides"
+  },
+  {
+   "slug": "expandable-cards",
+   "name": "smooth-expandable-cards",
+   "title": "Expandable Cards",
+   "description": "A ExpandableCards component for SmoothUI.",
+   "category": "effets",
+   "file": "expandable-cards/index.tsx",
+   "files": [
+    "expandable-cards/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "gradient",
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-cartes"
+  },
+  {
+   "slug": "expandable-navbar",
+   "name": "smooth-expandable-navbar",
+   "title": "Expandable Navbar",
+   "description": "An ExpandableNavbar component for SmoothUI.",
+   "category": "effets",
+   "file": "expandable-navbar/index.tsx",
+   "files": [
+    "expandable-navbar/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "smooth-button"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-en-tetes"
+  },
+  {
+   "slug": "fade-through",
+   "name": "smooth-fade-through",
+   "title": "Fade Through",
+   "description": "A FadeThrough text animation component for SmoothUI.",
+   "category": "transitions",
+   "file": "fade-through/index.tsx",
+   "files": [
+    "fade-through/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-transitions"
+  },
+  {
+   "slug": "favicon-search",
+   "name": "smooth-favicon-search",
+   "title": "Favicon Search",
+   "description": "A keyboard-driven search field that shows each result's favicon, with a combobox listbox and highlighted matches.",
+   "category": "effets",
+   "file": "favicon-search/index.tsx",
+   "files": [
+    "favicon-search/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [
+    "lib"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-champs"
+  },
+  {
+   "slug": "field",
+   "name": "smooth-field",
+   "title": "Field",
+   "description": "Base UI Field compound primitives for SmoothUI — label, description, control, and error.",
+   "category": "formulaires",
+   "file": "field/index.tsx",
+   "files": [
+    "field/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-champs"
+  },
+  {
+   "slug": "figma-comment",
+   "name": "smooth-figma-comment",
+   "title": "Figma Comment",
+   "description": "A FigmaComment component for SmoothUI.",
+   "category": "effets",
+   "file": "figma-comment/index.tsx",
+   "files": [
+    "figma-comment/index.tsx",
+    "figma-comment/use-click-outside.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "avatar",
+    "data"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "col-commentaires"
+  },
+  {
+   "slug": "file-tree",
+   "name": "smooth-file-tree",
+   "title": "File Tree",
+   "description": "A FileTree component for SmoothUI.",
+   "category": "interface",
+   "file": "file-tree/index.tsx",
+   "files": [
+    "file-tree/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-arbres"
+  },
+  {
+   "slug": "float-input",
+   "name": "smooth-float-input",
+   "title": "Float Input",
+   "description": "A FloatInput component for SmoothUI.",
+   "category": "formulaires",
+   "file": "float-input/index.tsx",
+   "files": [
+    "float-input/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-champs"
+  },
+  {
+   "slug": "floating-navbar",
+   "name": "smooth-floating-navbar",
+   "title": "Floating Navbar",
+   "description": "A FloatingNavbar component for SmoothUI.",
+   "category": "effets",
+   "file": "floating-navbar/index.tsx",
+   "files": [
+    "floating-navbar/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "smooth-button"
+   ],
+   "review": [
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-en-tetes"
+  },
+  {
+   "slug": "fluid-hover-highlight",
+   "name": "smooth-fluid-hover-highlight",
+   "title": "Fluid Hover Highlight",
+   "description": "",
+   "category": "effets",
+   "file": "fluid-hover-highlight/index.tsx",
+   "files": [
+    "fluid-hover-highlight/index.tsx"
+   ],
+   "exportName": "FluidHoverHighlight",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "lib"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-survol"
+  },
+  {
+   "slug": "focus-blur-resolve",
+   "name": "smooth-focus-blur-resolve",
+   "title": "Focus Blur Resolve",
+   "description": "A FocusBlurResolve text animation component for SmoothUI.",
+   "category": "texte",
+   "file": "focus-blur-resolve/index.tsx",
+   "files": [
+    "focus-blur-resolve/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "folder-reveal",
+   "name": "smooth-folder-reveal",
+   "title": "Folder Reveal",
+   "description": "A FolderReveal component for SmoothUI.",
+   "category": "effets",
+   "file": "folder-reveal/index.tsx",
+   "files": [
+    "folder-reveal/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-apparitions"
+  },
+  {
+   "slug": "form",
+   "name": "smooth-form",
+   "title": "Form",
+   "description": "A lightweight, composable Form component with animated error messages and full accessibility support.",
+   "category": "formulaires",
+   "file": "form/index.tsx",
+   "files": [
+    "form/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [
+    "lib"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-formulaires"
+  },
+  {
+   "slug": "github-stars-animation",
+   "name": "smooth-github-stars-animation",
+   "title": "Github Stars Animation",
+   "description": "A GitHubStarsAnimation component for SmoothUI.",
+   "category": "effets",
+   "file": "github-stars-animation/index.tsx",
+   "files": [
+    "github-stars-animation/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-chiffres"
+  },
+  {
+   "slug": "glass-card",
+   "name": "smooth-glass-card",
+   "title": "Glass Card",
+   "description": "A GlassCard component for SmoothUI.",
+   "category": "effets",
+   "file": "glass-card/index.tsx",
+   "files": [
+    "glass-card/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient",
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-cartes"
+  },
+  {
+   "slug": "glow-hover-card",
+   "name": "smooth-glow-hover-card",
+   "title": "Glow Hover Card",
+   "description": "A GlowHoverCards component for SmoothUI.",
+   "category": "effets",
+   "file": "glow-hover-card/index.tsx",
+   "files": [
+    "glow-hover-card/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-infobulles"
+  },
+  {
+   "slug": "gooey-filter",
+   "name": "smooth-gooey-filter",
+   "title": "Gooey Filter",
+   "description": "A GooeyFilter component for SmoothUI.",
+   "category": "effets",
+   "file": "gooey-filter/index.tsx",
+   "files": [
+    "gooey-filter/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-micro"
+  },
+  {
+   "slug": "gravity-letters",
+   "name": "smooth-gravity-letters",
+   "title": "Gravity Letters",
+   "description": "A GravityLetters component for SmoothUI.",
+   "category": "texte",
+   "file": "gravity-letters/index.tsx",
+   "files": [
+    "gravity-letters/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "gravity-stars",
+   "name": "smooth-gravity-stars",
+   "title": "Gravity Stars",
+   "description": "A GravityStars particle background component for SmoothUI.",
+   "category": "effets",
+   "file": "gravity-stars/index.tsx",
+   "files": [
+    "gravity-stars/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-arriere-plans"
+  },
+  {
+   "slug": "grid-loader",
+   "name": "smooth-grid-loader",
+   "title": "Grid Loader",
+   "description": "3x3 grid-based loading animation with preset patterns",
+   "category": "interface",
+   "file": "grid-loader/index.tsx",
+   "files": [
+    "grid-loader/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ch-interface"
+  },
+  {
+   "slug": "holographic-foil",
+   "name": "smooth-holographic-foil",
+   "title": "Holographic Foil",
+   "description": "A HolographicFoil component for SmoothUI.",
+   "category": "effets",
+   "file": "holographic-foil/index.tsx",
+   "files": [
+    "holographic-foil/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-effets"
+  },
+  {
+   "slug": "hover-expand",
+   "name": "smooth-hover-expand",
+   "title": "Hover Expand",
+   "description": "A HoverExpand component for SmoothUI.",
+   "category": "effets",
+   "file": "hover-expand/index.tsx",
+   "files": [
+    "hover-expand/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-survol"
+  },
+  {
+   "slug": "hover-image-list",
+   "name": "smooth-hover-image-list",
+   "title": "Hover Image List",
+   "description": "A HoverImageList component for SmoothUI.",
+   "category": "effets",
+   "file": "hover-image-list/index.tsx",
+   "files": [
+    "hover-image-list/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "m-images"
+  },
+  {
+   "slug": "image-generation-panel",
+   "name": "smooth-image-generation-panel",
+   "title": "Image Generation Panel",
+   "description": "A text-to-image generation console — prompt and settings up top, a full-width 2x2 batch resolving from low-res mosaic to sharp below.",
+   "category": "ia",
+   "file": "image-generation-panel/index.tsx",
+   "files": [
+    "image-generation-panel/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [
+    "ai-core",
+    "ai-loader",
+    "ai-prompt-input",
+    "lib"
+   ],
+   "review": [
+    "gradient",
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-artefacts"
+  },
+  {
+   "slug": "inline-testimonials",
+   "name": "smooth-inline-testimonials",
+   "title": "Inline Testimonials",
+   "description": "Testimonial quotes woven into a paragraph that expand inline on hover or focus.",
+   "category": "effets",
+   "file": "inline-testimonials/index.tsx",
+   "files": [
+    "inline-testimonials/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-temoignages"
+  },
+  {
+   "slug": "input",
+   "name": "smooth-input",
+   "title": "Input",
+   "description": "Base UI Input primitive for SmoothUI matching FieldControl styling. Base-only.",
+   "category": "formulaires",
+   "file": "input/index.tsx",
+   "files": [
+    "input/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-champs"
+  },
+  {
+   "slug": "input-group",
+   "name": "smooth-input-group",
+   "title": "Input Group",
+   "description": "Input Group with leading/trailing addons for SmoothUI form controls.",
+   "category": "formulaires",
+   "file": "input-group/index.tsx",
+   "files": [
+    "input-group/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-champs"
+  },
+  {
+   "slug": "interactive-image-selector",
+   "name": "smooth-interactive-image-selector",
+   "title": "Interactive Image Selector",
+   "description": "A InteractiveImageSelector component for SmoothUI.",
+   "category": "effets",
+   "file": "interactive-image-selector/index.tsx",
+   "files": [
+    "interactive-image-selector/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "gradient",
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "m-images"
+  },
+  {
+   "slug": "kbd",
+   "name": "smooth-kbd",
+   "title": "Kbd",
+   "description": "Keyboard key hint for SmoothUI — shortcuts and command affordances.",
+   "category": "interface",
+   "file": "kbd/index.tsx",
+   "files": [
+    "kbd/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-clavier"
+  },
+  {
+   "slug": "kinetic-center-build",
+   "name": "smooth-kinetic-center-build",
+   "title": "Kinetic Center Build",
+   "description": "A KineticCenterBuild text animation component for SmoothUI.",
+   "category": "texte",
+   "file": "kinetic-center-build/index.tsx",
+   "files": [
+    "kinetic-center-build/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "kinetic-type-scroll",
+   "name": "smooth-kinetic-type-scroll",
+   "title": "Kinetic Type Scroll",
+   "description": "A KineticTypeScroll text animation component for SmoothUI.",
+   "category": "texte",
+   "file": "kinetic-type-scroll/index.tsx",
+   "files": [
+    "kinetic-type-scroll/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-defilement"
+  },
+  {
+   "slug": "line-by-line-slide",
+   "name": "smooth-line-by-line-slide",
+   "title": "Line By Line Slide",
+   "description": "A LineByLineSlide text animation component for SmoothUI.",
+   "category": "texte",
+   "file": "line-by-line-slide/index.tsx",
+   "files": [
+    "line-by-line-slide/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "liquid-metal",
+   "name": "smooth-liquid-metal",
+   "title": "Liquid Metal",
+   "description": "A LiquidMetal component for SmoothUI.",
+   "category": "effets",
+   "file": "liquid-metal/index.tsx",
+   "files": [
+    "liquid-metal/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-effets"
+  },
+  {
+   "slug": "mac-terminal",
+   "name": "smooth-mac-terminal",
+   "title": "Mac Terminal",
+   "description": "A MacTerminal component for SmoothUI.",
+   "category": "effets",
+   "file": "mac-terminal/index.tsx",
+   "files": [
+    "mac-terminal/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-code"
+  },
+  {
+   "slug": "magnetic-field",
+   "name": "smooth-magnetic-field",
+   "title": "Magnetic Field",
+   "description": "A MagneticField component for SmoothUI.",
+   "category": "effets",
+   "file": "magnetic-field/index.tsx",
+   "files": [
+    "magnetic-field/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-arriere-plans"
+  },
+  {
+   "slug": "mask-reveal-up",
+   "name": "smooth-mask-reveal-up",
+   "title": "Mask Reveal Up",
+   "description": "A MaskRevealUp text animation component for SmoothUI.",
+   "category": "texte",
+   "file": "mask-reveal-up/index.tsx",
+   "files": [
+    "mask-reveal-up/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "m-masques"
+  },
+  {
+   "slug": "menubar",
+   "name": "smooth-menubar",
+   "title": "Menubar",
+   "description": "Desktop Menubar for SmoothUI with Base UI / Radix twins.",
+   "category": "interface",
+   "file": "menubar/index.tsx",
+   "files": [
+    "menubar/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-docks"
+  },
+  {
+   "slug": "meter",
+   "name": "smooth-meter",
+   "title": "Meter",
+   "description": "Semantic Meter for SmoothUI with Base UI twin and ARIA Radix-parity twin for gauges and capacity.",
+   "category": "interface",
+   "file": "meter/index.tsx",
+   "files": [
+    "meter/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "r-progression"
+  },
+  {
+   "slug": "micro-scale-fade",
+   "name": "smooth-micro-scale-fade",
+   "title": "Micro Scale Fade",
+   "description": "A MicroScaleFade text animation component for SmoothUI.",
+   "category": "texte",
+   "file": "micro-scale-fade/index.tsx",
+   "files": [
+    "micro-scale-fade/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-apparitions"
+  },
+  {
+   "slug": "morph-icon",
+   "name": "smooth-morph-icon",
+   "title": "Morph Icon",
+   "description": "A MorphIcon component for SmoothUI.",
+   "category": "effets",
+   "file": "morph-icon/index.tsx",
+   "files": [
+    "morph-icon/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-micro"
+  },
+  {
+   "slug": "morph-toggle",
+   "name": "smooth-morph-toggle",
+   "title": "Morph Toggle",
+   "description": "Animated toggle switch with morph and icon variants",
+   "category": "effets",
+   "file": "morph-toggle/index.tsx",
+   "files": [
+    "morph-toggle/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-interrupteurs"
+  },
+  {
+   "slug": "motion-loader",
+   "name": "smooth-motion-loader",
+   "title": "Motion Loader",
+   "description": "A MotionLoader component for SmoothUI.",
+   "category": "interface",
+   "file": "motion-loader/index.tsx",
+   "files": [
+    "motion-loader/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ch-interface"
+  },
+  {
+   "slug": "music-toggle",
+   "name": "smooth-music-toggle",
+   "title": "Music Toggle",
+   "description": "A play/pause control shaped like a spinning record, with a live waveform and seekable progress ring.",
+   "category": "effets",
+   "file": "music-toggle/index.tsx",
+   "files": [
+    "music-toggle/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-interrupteurs"
+  },
+  {
+   "slug": "navigation-menu",
+   "name": "smooth-navigation-menu",
+   "title": "Navigation Menu",
+   "description": "Site Navigation Menu for SmoothUI with Base UI / Radix twins.",
+   "category": "interface",
+   "file": "navigation-menu/index.tsx",
+   "files": [
+    "navigation-menu/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-menus"
+  },
+  {
+   "slug": "number-field",
+   "name": "smooth-number-field",
+   "title": "Number Field",
+   "description": "Number Field for SmoothUI with steppers, Base UI twin and Radix-parity twin.",
+   "category": "formulaires",
+   "file": "number-field/index.tsx",
+   "files": [
+    "number-field/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-nombres"
+  },
+  {
+   "slug": "number-flow",
+   "name": "smooth-number-flow",
+   "title": "Number Flow",
+   "description": "A NumberFlow component for SmoothUI.",
+   "category": "texte",
+   "file": "number-flow/index.tsx",
+   "files": [
+    "number-flow/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "smooth-button"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-chiffres"
+  },
+  {
+   "slug": "orb",
+   "name": "smooth-orb",
+   "title": "Orb",
+   "description": "An Orb component for SmoothUI.",
+   "category": "ia",
+   "file": "orb/index.tsx",
+   "files": [
+    "orb/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-orbes"
+  },
+  {
+   "slug": "orbital-image-wheel",
+   "name": "smooth-orbital-image-wheel",
+   "title": "Orbital Image Wheel",
+   "description": "An OrbitalImageWheel component for SmoothUI.",
+   "category": "effets",
+   "file": "orbital-image-wheel/index.tsx",
+   "files": [
+    "orbital-image-wheel/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "m-images"
+  },
+  {
+   "slug": "organic-merge-transition",
+   "name": "smooth-organic-merge-transition",
+   "title": "Organic Merge Transition",
+   "description": "A soft-min SDF merge transition with two organic expanding shapes.",
+   "category": "transitions",
+   "file": "organic-merge-transition/index.tsx",
+   "files": [
+    "organic-merge-transition/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [
+    "sdf-blob-transition"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-transitions"
+  },
+  {
+   "slug": "otp-field",
+   "name": "smooth-otp-field",
+   "title": "Otp Field",
+   "description": "OTP Field for SmoothUI with Base UI twin and Radix-parity twin for one-time codes.",
+   "category": "formulaires",
+   "file": "otp-field/index.tsx",
+   "files": [
+    "otp-field/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-code"
+  },
+  {
+   "slug": "page-preloader",
+   "name": "smooth-page-preloader",
+   "title": "Page Preloader",
+   "description": "A page-preloader curtain that plays once and then uncovers the page.",
+   "category": "effets",
+   "file": "page-preloader/index.tsx",
+   "files": [
+    "page-preloader/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ch-interface"
+  },
+  {
+   "slug": "pagination",
+   "name": "smooth-pagination",
+   "title": "Pagination",
+   "description": "Animated pagination with spring-based active page indicator",
+   "category": "interface",
+   "file": "pagination/index.tsx",
+   "files": [
+    "pagination/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [
+    "smooth-button",
+    "lib"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-pagination"
+  },
+  {
+   "slug": "parallax-layers",
+   "name": "smooth-parallax-layers",
+   "title": "Parallax Layers",
+   "description": "Multi-layer depth parallax for hero sections, with optional pointer-driven parallax.",
+   "category": "effets",
+   "file": "parallax-layers/index.tsx",
+   "files": [
+    "parallax-layers/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-defilement"
+  },
+  {
+   "slug": "peelable-sticker",
+   "name": "smooth-peelable-sticker",
+   "title": "Peelable Sticker",
+   "description": "A photo sticker with a physical peel, optional tearing and procedural sounds.",
+   "category": "effets",
+   "file": "peelable-sticker/index.tsx",
+   "files": [
+    "peelable-sticker/index.tsx",
+    "peelable-sticker/material-audio.ts",
+    "peelable-sticker/peel-sounds.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-effets"
+  },
+  {
+   "slug": "per-character-rise",
+   "name": "smooth-per-character-rise",
+   "title": "Per Character Rise",
+   "description": "A PerCharacterRise text animation component for SmoothUI.",
+   "category": "texte",
+   "file": "per-character-rise/index.tsx",
+   "files": [
+    "per-character-rise/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "per-word-crossfade",
+   "name": "smooth-per-word-crossfade",
+   "title": "Per Word Crossfade",
+   "description": "A PerWordCrossfade text animation component for SmoothUI.",
+   "category": "texte",
+   "file": "per-word-crossfade/index.tsx",
+   "files": [
+    "per-word-crossfade/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-apparitions"
+  },
+  {
+   "slug": "perspective-text-3d",
+   "name": "smooth-perspective-text-3d",
+   "title": "Perspective Text 3d",
+   "description": "A PerspectiveText3D text animation component for SmoothUI.",
+   "category": "texte",
+   "file": "perspective-text-3d/index.tsx",
+   "files": [
+    "perspective-text-3d/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "photo-stack",
+   "name": "smooth-photo-stack",
+   "title": "Photo Stack",
+   "description": "A PhotoStack component for SmoothUI.",
+   "category": "effets",
+   "file": "photo-stack/index.tsx",
+   "files": [
+    "photo-stack/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "m-images"
+  },
+  {
+   "slug": "pixel-brush-canvas",
+   "name": "smooth-pixel-brush-canvas",
+   "title": "Pixel Brush Canvas",
+   "description": "A PixelBrushCanvas component for SmoothUI.",
+   "category": "effets",
+   "file": "pixel-brush-canvas/index.tsx",
+   "files": [
+    "pixel-brush-canvas/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "glow",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-effets"
+  },
+  {
+   "slug": "pixel-flow-field",
+   "name": "smooth-pixel-flow-field",
+   "title": "Pixel Flow Field",
+   "description": "A PixelFlowField background component for SmoothUI.",
+   "category": "effets",
+   "file": "pixel-flow-field/index.tsx",
+   "files": [
+    "pixel-flow-field/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-arriere-plans"
+  },
+  {
+   "slug": "popover",
+   "name": "smooth-popover",
+   "title": "Popover",
+   "description": "Animated Popover component for SmoothUI with Base UI / Radix twins and Motion enter animations.",
+   "category": "interface",
+   "file": "popover/index.tsx",
+   "files": [
+    "popover/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "motion"
+   ],
+   "needs": [
+    "lib"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-menus"
+  },
+  {
+   "slug": "power-off-slide",
+   "name": "smooth-power-off-slide",
+   "title": "Power Off Slide",
+   "description": "A PowerOffSlide component for SmoothUI.",
+   "category": "formulaires",
+   "file": "power-off-slide/index.tsx",
+   "files": [
+    "power-off-slide/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-confirmation"
+  },
+  {
+   "slug": "preview-card",
+   "name": "smooth-preview-card",
+   "title": "Preview Card",
+   "description": "Hover preview card for SmoothUI with Base UI / Radix HoverCard twins and Motion overlay.",
+   "category": "interface",
+   "file": "preview-card/index.tsx",
+   "files": [
+    "preview-card/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "motion"
+   ],
+   "needs": [
+    "lib"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-infobulles"
+  },
+  {
+   "slug": "price-flow",
+   "name": "smooth-price-flow",
+   "title": "Price Flow",
+   "description": "A PriceFlow component for SmoothUI.",
+   "category": "texte",
+   "file": "price-flow/index.tsx",
+   "files": [
+    "price-flow/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-chiffres"
+  },
+  {
+   "slug": "prism-sweep-transition",
+   "name": "smooth-prism-sweep-transition",
+   "title": "Prism Sweep Transition",
+   "description": "A persistent WebGL prism sweep transition wrapper for route and state changes.",
+   "category": "transitions",
+   "file": "prism-sweep-transition/index.tsx",
+   "files": [
+    "prism-sweep-transition/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-transitions"
+  },
+  {
+   "slug": "product-card",
+   "name": "smooth-product-card",
+   "title": "Product Card",
+   "description": "Animated product card component for ecommerce",
+   "category": "effets",
+   "file": "product-card/index.tsx",
+   "files": [
+    "product-card/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "smooth-button"
+   ],
+   "review": [
+    "gradient",
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "co-produits"
+  },
+  {
+   "slug": "progress",
+   "name": "smooth-progress",
+   "title": "Progress",
+   "description": "Animated Progress for SmoothUI with Base UI / Radix twins, determinate and indeterminate states.",
+   "category": "interface",
+   "file": "progress/index.tsx",
+   "files": [
+    "progress/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "motion"
+   ],
+   "needs": [
+    "lib"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-progression"
+  },
+  {
+   "slug": "progressive-blur",
+   "name": "smooth-progressive-blur",
+   "title": "Progressive Blur",
+   "description": "A ProgressiveBlur component for SmoothUI.",
+   "category": "interface",
+   "file": "progressive-blur/index.tsx",
+   "files": [
+    "progressive-blur/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient",
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-effets"
+  },
+  {
+   "slug": "radial-circles-transition",
+   "name": "smooth-radial-circles-transition",
+   "title": "Radial Circles Transition",
+   "description": "A radial SDF circle pattern transition inspired by the Codrops radial circles step.",
+   "category": "transitions",
+   "file": "radial-circles-transition/index.tsx",
+   "files": [
+    "radial-circles-transition/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [
+    "sdf-blob-transition"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-transitions"
+  },
+  {
+   "slug": "radio-group",
+   "name": "smooth-radio-group",
+   "title": "Radio Group",
+   "description": "An animated Radio Group component for SmoothUI with selection indicator spring animation.",
+   "category": "formulaires",
+   "file": "radio-group/index.tsx",
+   "files": [
+    "radio-group/index.tsx"
+   ],
+   "exportName": "RadioGroup",
+   "dependencies": [
+    "@base-ui/react",
+    "motion"
+   ],
+   "needs": [
+    "lib"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-cases"
+  },
+  {
+   "slug": "ransom-note",
+   "name": "smooth-ransom-note",
+   "title": "Ransom Note",
+   "description": "A RansomNote component for SmoothUI.",
+   "category": "texte",
+   "file": "ransom-note/index.tsx",
+   "files": [
+    "ransom-note/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "reveal-text",
+   "name": "smooth-reveal-text",
+   "title": "Reveal Text",
+   "description": "A RevealText component for SmoothUI.",
+   "category": "texte",
+   "file": "reveal-text/index.tsx",
+   "files": [
+    "reveal-text/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-apparitions"
+  },
+  {
+   "slug": "reviews-carousel",
+   "name": "smooth-reviews-carousel",
+   "title": "Reviews Carousel",
+   "description": "A ReviewsCarousel component for SmoothUI.",
+   "category": "effets",
+   "file": "reviews-carousel/index.tsx",
+   "files": [
+    "reviews-carousel/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [
+    "smooth-button"
+   ],
+   "review": [
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-temoignages"
+  },
+  {
+   "slug": "rolling-text",
+   "name": "smooth-rolling-text",
+   "title": "Rolling Text",
+   "description": "A RollingText text animation component for SmoothUI.",
+   "category": "texte",
+   "file": "rolling-text/index.tsx",
+   "files": [
+    "rolling-text/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "scale-down-fade",
+   "name": "smooth-scale-down-fade",
+   "title": "Scale Down Fade",
+   "description": "A ScaleDownFade text animation component for SmoothUI.",
+   "category": "texte",
+   "file": "scale-down-fade/index.tsx",
+   "files": [
+    "scale-down-fade/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-apparitions"
+  },
+  {
+   "slug": "scramble-hover",
+   "name": "smooth-scramble-hover",
+   "title": "Scramble Hover",
+   "description": "A ScrambleHover component for SmoothUI.",
+   "category": "texte",
+   "file": "scramble-hover/index.tsx",
+   "files": [
+    "scramble-hover/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-survol"
+  },
+  {
+   "slug": "scroll-area",
+   "name": "smooth-scroll-area",
+   "title": "Scroll Area",
+   "description": "Styled Scroll Area for SmoothUI with Base UI / Radix twins and custom scrollbars.",
+   "category": "interface",
+   "file": "scroll-area/index.tsx",
+   "files": [
+    "scroll-area/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-bento"
+  },
+  {
+   "slug": "scroll-image-reveal",
+   "name": "smooth-scroll-image-reveal",
+   "title": "Scroll Image Reveal",
+   "description": "An image revealed by an animated mask as it scrolls into view, with a counter-parallax on the image.",
+   "category": "effets",
+   "file": "scroll-image-reveal/index.tsx",
+   "files": [
+    "scroll-image-reveal/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "m-images"
+  },
+  {
+   "slug": "scroll-progress",
+   "name": "smooth-scroll-progress",
+   "title": "Scroll Progress",
+   "description": "A reading-progress indicator with bar, ring, number and segmented variants.",
+   "category": "effets",
+   "file": "scroll-progress/index.tsx",
+   "files": [
+    "scroll-progress/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-sommaires"
+  },
+  {
+   "slug": "scroll-reveal-paragraph",
+   "name": "smooth-scroll-reveal-paragraph",
+   "title": "Scroll Reveal Paragraph",
+   "description": "A ScrollRevealParagraph component for SmoothUI.",
+   "category": "texte",
+   "file": "scroll-reveal-paragraph/index.tsx",
+   "files": [
+    "scroll-reveal-paragraph/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-defilement"
+  },
+  {
+   "slug": "scrollable-card-stack",
+   "name": "smooth-scrollable-card-stack",
+   "title": "Scrollable Card Stack",
+   "description": "A ScrollableCardStack component for SmoothUI.",
+   "category": "effets",
+   "file": "scrollable-card-stack/index.tsx",
+   "files": [
+    "scrollable-card-stack/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-cartes"
+  },
+  {
+   "slug": "scrubber",
+   "name": "smooth-scrubber",
+   "title": "Scrubber",
+   "description": "Design-tool style scrubber slider with animated thumb and built-in label",
+   "category": "formulaires",
+   "file": "scrubber/index.tsx",
+   "files": [
+    "scrubber/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-curseurs"
+  },
+  {
+   "slug": "sdf-blob-transition",
+   "name": "smooth-sdf-blob-transition",
+   "title": "Sdf Blob Transition",
+   "description": "A persistent WebGL SDF blob transition wrapper for route and state changes.",
+   "category": "transitions",
+   "file": "sdf-blob-transition/index.tsx",
+   "files": [
+    "sdf-blob-transition/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-transitions"
+  },
+  {
+   "slug": "sdf-circle-transition",
+   "name": "smooth-sdf-circle-transition",
+   "title": "Sdf Circle Transition",
+   "description": "A clean SDF circle reveal based on the first Codrops shader step.",
+   "category": "transitions",
+   "file": "sdf-circle-transition/index.tsx",
+   "files": [
+    "sdf-circle-transition/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [
+    "sdf-blob-transition"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-transitions"
+  },
+  {
+   "slug": "select",
+   "name": "smooth-select",
+   "title": "Select",
+   "description": "An animated Select dropdown component for SmoothUI wrapping Radix Select with smooth animations.",
+   "category": "formulaires",
+   "file": "select/index.tsx",
+   "files": [
+    "select/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [
+    "lib"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-listes"
+  },
+  {
+   "slug": "separator",
+   "name": "smooth-separator",
+   "title": "Separator",
+   "description": "Thin Separator for SmoothUI with Base UI / Radix twins, horizontal and vertical.",
+   "category": "interface",
+   "file": "separator/index.tsx",
+   "files": [
+    "separator/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-cadres"
+  },
+  {
+   "slug": "shader-reveal-circle-transition",
+   "name": "smooth-shader-reveal-circle-transition",
+   "title": "Shader Reveal Circle Transition",
+   "description": "Demo 3 adaptation: noisy circular reveal with radial interpolation.",
+   "category": "transitions",
+   "file": "shader-reveal-circle-transition/index.tsx",
+   "files": [
+    "shader-reveal-circle-transition/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [
+    "shader-reveal-transition"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-transitions"
+  },
+  {
+   "slug": "shader-reveal-luma-transition",
+   "name": "smooth-shader-reveal-luma-transition",
+   "title": "Shader Reveal Luma Transition",
+   "description": "Demo 5 adaptation: luminance-style vertical displacement translated into a shader overlay.",
+   "category": "transitions",
+   "file": "shader-reveal-luma-transition/index.tsx",
+   "files": [
+    "shader-reveal-luma-transition/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [
+    "shader-reveal-transition"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-transitions"
+  },
+  {
+   "slug": "shader-reveal-noise-transition",
+   "name": "smooth-shader-reveal-noise-transition",
+   "title": "Shader Reveal Noise Transition",
+   "description": "Demo 1 adaptation: 4D-noise threshold transition with an organic shader gate.",
+   "category": "transitions",
+   "file": "shader-reveal-noise-transition/index.tsx",
+   "files": [
+    "shader-reveal-noise-transition/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [
+    "shader-reveal-transition"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-transitions"
+  },
+  {
+   "slug": "shader-reveal-planetary-transition",
+   "name": "smooth-shader-reveal-planetary-transition",
+   "title": "Shader Reveal Planetary Transition",
+   "description": "Demo 6 adaptation: rotated displacement vectors with a planetary swirl feel.",
+   "category": "transitions",
+   "file": "shader-reveal-planetary-transition/index.tsx",
+   "files": [
+    "shader-reveal-planetary-transition/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [
+    "shader-reveal-transition"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-transitions"
+  },
+  {
+   "slug": "shader-reveal-push-transition",
+   "name": "smooth-shader-reveal-push-transition",
+   "title": "Shader Reveal Push Transition",
+   "description": "Demo 8 adaptation: procedural noise push/pull displacement.",
+   "category": "transitions",
+   "file": "shader-reveal-push-transition/index.tsx",
+   "files": [
+    "shader-reveal-push-transition/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [
+    "shader-reveal-transition"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-transitions"
+  },
+  {
+   "slug": "shader-reveal-stripes-transition",
+   "name": "smooth-shader-reveal-stripes-transition",
+   "title": "Shader Reveal Stripes Transition",
+   "description": "Demo 7 adaptation: divided UV stripe displacement with diagonal motion.",
+   "category": "transitions",
+   "file": "shader-reveal-stripes-transition/index.tsx",
+   "files": [
+    "shader-reveal-stripes-transition/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [
+    "shader-reveal-transition"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-transitions"
+  },
+  {
+   "slug": "shader-reveal-transition",
+   "name": "smooth-shader-reveal-transition",
+   "title": "Shader Reveal Transition",
+   "description": "A shared WebGL transition engine with eight shader-driven reveal variants.",
+   "category": "transitions",
+   "file": "shader-reveal-transition/index.tsx",
+   "files": [
+    "shader-reveal-transition/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-transitions"
+  },
+  {
+   "slug": "shader-reveal-wipe-transition",
+   "name": "smooth-shader-reveal-wipe-transition",
+   "title": "Shader Reveal Wipe Transition",
+   "description": "Demo 4 adaptation: displacement-noise horizontal wipe with a sharp eased edge.",
+   "category": "transitions",
+   "file": "shader-reveal-wipe-transition/index.tsx",
+   "files": [
+    "shader-reveal-wipe-transition/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [
+    "shader-reveal-transition"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-transitions"
+  },
+  {
+   "slug": "shader-reveal-zoom-transition",
+   "name": "smooth-shader-reveal-zoom-transition",
+   "title": "Shader Reveal Zoom Transition",
+   "description": "Demo 2 adaptation: vertical-progress zoom mix translated into a UI frame transition.",
+   "category": "transitions",
+   "file": "shader-reveal-zoom-transition/index.tsx",
+   "files": [
+    "shader-reveal-zoom-transition/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [
+    "shader-reveal-transition"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-transitions"
+  },
+  {
+   "slug": "shared-axis-x",
+   "name": "smooth-shared-axis-x",
+   "title": "Shared Axis X",
+   "description": "A SharedAxisX text animation component for SmoothUI.",
+   "category": "transitions",
+   "file": "shared-axis-x/index.tsx",
+   "files": [
+    "shared-axis-x/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-transitions"
+  },
+  {
+   "slug": "shared-axis-y",
+   "name": "smooth-shared-axis-y",
+   "title": "Shared Axis Y",
+   "description": "A SharedAxisY text animation component for SmoothUI.",
+   "category": "transitions",
+   "file": "shared-axis-y/index.tsx",
+   "files": [
+    "shared-axis-y/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-transitions"
+  },
+  {
+   "slug": "shared-axis-z",
+   "name": "smooth-shared-axis-z",
+   "title": "Shared Axis Z",
+   "description": "A SharedAxisZ text animation component for SmoothUI.",
+   "category": "transitions",
+   "file": "shared-axis-z/index.tsx",
+   "files": [
+    "shared-axis-z/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-transitions"
+  },
+  {
+   "slug": "shimmer-sweep",
+   "name": "smooth-shimmer-sweep",
+   "title": "Shimmer Sweep",
+   "description": "A ShimmerSweep text animation component for SmoothUI.",
+   "category": "effets",
+   "file": "shimmer-sweep/index.tsx",
+   "files": [
+    "shimmer-sweep/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-effets"
+  },
+  {
+   "slug": "shine-text",
+   "name": "smooth-shine-text",
+   "title": "Shine Text",
+   "description": "A ShineText light-sweep text animation component for SmoothUI.",
+   "category": "texte",
+   "file": "shine-text/index.tsx",
+   "files": [
+    "shine-text/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "lib"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "short-slide-down",
+   "name": "smooth-short-slide-down",
+   "title": "Short Slide Down",
+   "description": "A ShortSlideDown text animation component for SmoothUI.",
+   "category": "texte",
+   "file": "short-slide-down/index.tsx",
+   "files": [
+    "short-slide-down/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "short-slide-right",
+   "name": "smooth-short-slide-right",
+   "title": "Short Slide Right",
+   "description": "A ShortSlideRight text animation component for SmoothUI.",
+   "category": "texte",
+   "file": "short-slide-right/index.tsx",
+   "files": [
+    "short-slide-right/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "sidebar",
+   "name": "smooth-sidebar",
+   "title": "Sidebar",
+   "description": "Collapsible app sidebar shell for SmoothUI with provider and menu parts.",
+   "category": "interface",
+   "file": "sidebar/index.tsx",
+   "files": [
+    "sidebar/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "fluid-hover-highlight",
+    "lib"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-laterales"
+  },
+  {
+   "slug": "skeleton",
+   "name": "smooth-skeleton",
+   "title": "Skeleton",
+   "description": "Skeleton loading placeholders for SmoothUI with optional shimmer.",
+   "category": "interface",
+   "file": "skeleton/index.tsx",
+   "files": [
+    "skeleton/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "lib"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ch-squelettes"
+  },
+  {
+   "slug": "slider",
+   "name": "smooth-slider",
+   "title": "Slider",
+   "description": "Animated Slider primitive for SmoothUI with spring thumb press feedback.",
+   "category": "formulaires",
+   "file": "slider/index.tsx",
+   "files": [
+    "slider/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "motion"
+   ],
+   "needs": [
+    "lib"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-curseurs"
+  },
+  {
+   "slug": "smooth-button",
+   "name": "smooth-button",
+   "title": "Smooth Button",
+   "description": "A polished button component with gradient variants and press animation",
+   "category": "interface",
+   "file": "smooth-button/index.tsx",
+   "files": [
+    "smooth-button/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-boutons"
+  },
+  {
+   "slug": "social-hover-card",
+   "name": "smooth-social-hover-card",
+   "title": "Social Hover Card",
+   "description": "A profile hover card: avatar/handle trigger that expands into a preview with stats, bio and a follow action.",
+   "category": "effets",
+   "file": "social-hover-card/index.tsx",
+   "files": [
+    "social-hover-card/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [
+    "smooth-button"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-infobulles"
+  },
+  {
+   "slug": "social-selector",
+   "name": "smooth-social-selector",
+   "title": "Social Selector",
+   "description": "A SocialSelector component for SmoothUI.",
+   "category": "effets",
+   "file": "social-selector/index.tsx",
+   "files": [
+    "social-selector/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-listes"
+  },
+  {
+   "slug": "soft-blur-in",
+   "name": "smooth-soft-blur-in",
+   "title": "Soft Blur In",
+   "description": "A SoftBlurIn text animation component for SmoothUI.",
+   "category": "texte",
+   "file": "soft-blur-in/index.tsx",
+   "files": [
+    "soft-blur-in/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-apparitions"
+  },
+  {
+   "slug": "spinner",
+   "name": "smooth-spinner",
+   "title": "Spinner",
+   "description": "Accessible loading Spinner for SmoothUI with Motion and reduced-motion support.",
+   "category": "interface",
+   "file": "spinner/index.tsx",
+   "files": [
+    "spinner/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "lib"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ch-interface"
+  },
+  {
+   "slug": "spring-scale-in",
+   "name": "smooth-spring-scale-in",
+   "title": "Spring Scale In",
+   "description": "A SpringScaleIn text animation component for SmoothUI.",
+   "category": "texte",
+   "file": "spring-scale-in/index.tsx",
+   "files": [
+    "spring-scale-in/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-apparitions"
+  },
+  {
+   "slug": "squircle",
+   "name": "smooth-squircle",
+   "title": "Squircle",
+   "description": "A Squircle component for SmoothUI.",
+   "category": "interface",
+   "file": "squircle/index.tsx",
+   "files": [
+    "squircle/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-bento"
+  },
+  {
+   "slug": "stagger-from-center",
+   "name": "smooth-stagger-from-center",
+   "title": "Stagger From Center",
+   "description": "A StaggerFromCenter text animation component for SmoothUI.",
+   "category": "texte",
+   "file": "stagger-from-center/index.tsx",
+   "files": [
+    "stagger-from-center/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-apparitions"
+  },
+  {
+   "slug": "stagger-from-edges",
+   "name": "smooth-stagger-from-edges",
+   "title": "Stagger From Edges",
+   "description": "A StaggerFromEdges text animation component for SmoothUI.",
+   "category": "texte",
+   "file": "stagger-from-edges/index.tsx",
+   "files": [
+    "stagger-from-edges/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-apparitions"
+  },
+  {
+   "slug": "svg-clip-mask",
+   "name": "smooth-svg-clip-mask",
+   "title": "Svg Clip Mask",
+   "description": "Reveals any children through a custom SVG shape mask that can morph on a loop, on scroll, or on hover.",
+   "category": "effets",
+   "file": "svg-clip-mask/index.tsx",
+   "files": [
+    "svg-clip-mask/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "m-masques"
+  },
+  {
+   "slug": "svg-draw-on-scroll",
+   "name": "smooth-svg-draw-on-scroll",
+   "title": "Svg Draw On Scroll",
+   "description": "An SVG path that draws itself as you scroll, optionally with a marker riding the tip.",
+   "category": "effets",
+   "file": "svg-draw-on-scroll/index.tsx",
+   "files": [
+    "svg-draw-on-scroll/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-defilement"
+  },
+  {
+   "slug": "swap-panel",
+   "name": "smooth-swap-panel",
+   "title": "Swap Panel",
+   "description": "A SwapPanel component for SmoothUI.",
+   "category": "effets",
+   "file": "swap-panel/index.tsx",
+   "files": [
+    "swap-panel/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [
+    "smooth-button"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "co-portefeuille"
+  },
+  {
+   "slug": "switch",
+   "name": "smooth-switch",
+   "title": "Switch",
+   "description": "An animated Switch component for SmoothUI with a spring thumb toggle.",
+   "category": "formulaires",
+   "file": "switch/index.tsx",
+   "files": [
+    "switch/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "motion"
+   ],
+   "needs": [
+    "lib"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-interrupteurs"
+  },
+  {
+   "slug": "switchboard-card",
+   "name": "smooth-switchboard-card",
+   "title": "Switchboard Card",
+   "description": "A SwitchboardCard component with light grid illustration for SmoothUI.",
+   "category": "formulaires",
+   "file": "switchboard-card/index.tsx",
+   "files": [
+    "switchboard-card/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "gradient",
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-interrupteurs"
+  },
+  {
+   "slug": "tabs",
+   "name": "smooth-tabs",
+   "title": "Tabs",
+   "description": "Animated Tabs primitive for SmoothUI with Base Indicator and underline/pill/segment variants.",
+   "category": "interface",
+   "file": "tabs/index.tsx",
+   "files": [
+    "tabs/index.tsx",
+    "tabs/use-active-tab-indicator.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-onglets"
+  },
+  {
+   "slug": "text-morph",
+   "name": "smooth-text-morph",
+   "title": "Text Morph",
+   "description": "A TextMorph text animation component for SmoothUI.",
+   "category": "texte",
+   "file": "text-morph/index.tsx",
+   "files": [
+    "text-morph/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "textarea",
+   "name": "smooth-textarea",
+   "title": "Textarea",
+   "description": "Multi-line Textarea for SmoothUI matching Input / FieldControl styling. Base-only.",
+   "category": "texte",
+   "file": "textarea/index.tsx",
+   "files": [
+    "textarea/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-zones"
+  },
+  {
+   "slug": "theme-toggle",
+   "name": "smooth-theme-toggle",
+   "title": "Theme Toggle",
+   "description": "A light/dark/system theme switch with sun-moon, pill, switch and orb visual treatments.",
+   "category": "interface",
+   "file": "theme-toggle/index.tsx",
+   "files": [
+    "theme-toggle/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-interrupteurs"
+  },
+  {
+   "slug": "tilt-card",
+   "name": "smooth-tilt-card",
+   "title": "Tilt Card",
+   "description": "A TiltCard component for SmoothUI.",
+   "category": "effets",
+   "file": "tilt-card/index.tsx",
+   "files": [
+    "tilt-card/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-cartes"
+  },
+  {
+   "slug": "time-machine-stack",
+   "name": "smooth-time-machine-stack",
+   "title": "Time Machine Stack",
+   "description": "A TimeMachineStack component for SmoothUI.",
+   "category": "effets",
+   "file": "time-machine-stack/index.tsx",
+   "files": [
+    "time-machine-stack/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-effets"
+  },
+  {
+   "slug": "toast",
+   "name": "smooth-toast",
+   "title": "Toast",
+   "description": "Toast notifications for SmoothUI built on Base UI Toast manager with Motion polish. Base-only.",
+   "category": "interface",
+   "file": "toast/index.tsx",
+   "files": [
+    "toast/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [
+    "lib"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-notifications"
+  },
+  {
+   "slug": "toggle",
+   "name": "smooth-toggle",
+   "title": "Toggle",
+   "description": "Animated Toggle primitive for SmoothUI with press scale and pressed background.",
+   "category": "formulaires",
+   "file": "toggle/index.tsx",
+   "files": [
+    "toggle/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "motion"
+   ],
+   "needs": [
+    "lib"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-interrupteurs"
+  },
+  {
+   "slug": "toggle-group",
+   "name": "smooth-toggle-group",
+   "title": "Toggle Group",
+   "description": "Animated Toggle Group primitive for SmoothUI — segmented single or multi selection.",
+   "category": "formulaires",
+   "file": "toggle-group/index.tsx",
+   "files": [
+    "toggle-group/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "motion"
+   ],
+   "needs": [
+    "toggle"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-segmentes"
+  },
+  {
+   "slug": "toolbar",
+   "name": "smooth-toolbar",
+   "title": "Toolbar",
+   "description": "Accessible Toolbar for SmoothUI with Base UI / Radix twins for grouped controls.",
+   "category": "interface",
+   "file": "toolbar/index.tsx",
+   "files": [
+    "toolbar/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-docks"
+  },
+  {
+   "slug": "tooltip",
+   "name": "smooth-tooltip",
+   "title": "Tooltip",
+   "description": "Animated Tooltip component for SmoothUI with Base UI / Radix twins and Motion fade/scale.",
+   "category": "interface",
+   "file": "tooltip/index.tsx",
+   "files": [
+    "tooltip/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "r-infobulles"
+  },
+  {
+   "slug": "top-down-letters",
+   "name": "smooth-top-down-letters",
+   "title": "Top Down Letters",
+   "description": "A TopDownLetters text animation component for SmoothUI.",
+   "category": "texte",
+   "file": "top-down-letters/index.tsx",
+   "files": [
+    "top-down-letters/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "typewriter-text",
+   "name": "smooth-typewriter-text",
+   "title": "Typewriter Text",
+   "description": "A TypewriterText component for SmoothUI.",
+   "category": "texte",
+   "file": "typewriter-text/index.tsx",
+   "files": [
+    "typewriter-text/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "unlock-face-id",
+   "name": "smooth-unlock-face-id",
+   "title": "Unlock Face Id",
+   "description": "An UnlockFaceId component for SmoothUI.",
+   "category": "effets",
+   "file": "unlock-face-id/index.tsx",
+   "files": [
+    "unlock-face-id/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-micro"
+  },
+  {
+   "slug": "vector-editor-toolbar",
+   "name": "smooth-vector-editor-toolbar",
+   "title": "Vector Editor Toolbar",
+   "description": "A Figma-style floating vector toolbar with tool selection, nested flyouts and a contextual properties bar.",
+   "category": "effets",
+   "file": "vector-editor-toolbar/index.tsx",
+   "files": [
+    "vector-editor-toolbar/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-docks"
+  },
+  {
+   "slug": "wallet-card",
+   "name": "smooth-wallet-card",
+   "title": "Wallet Card",
+   "description": "A WalletCard component for SmoothUI.",
+   "category": "effets",
+   "file": "wallet-card/index.tsx",
+   "files": [
+    "wallet-card/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [
+    "smooth-button"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "co-portefeuille"
+  },
+  {
+   "slug": "warped-circle-transition",
+   "name": "smooth-warped-circle-transition",
+   "title": "Warped Circle Transition",
+   "description": "A wavy perimeter circle reveal inspired by the Codrops circle warping step.",
+   "category": "transitions",
+   "file": "warped-circle-transition/index.tsx",
+   "files": [
+    "warped-circle-transition/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [
+    "sdf-blob-transition"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-transitions"
+  },
+  {
+   "slug": "wave-text",
+   "name": "smooth-wave-text",
+   "title": "Wave Text",
+   "description": "A WaveText component for SmoothUI.",
+   "category": "texte",
+   "file": "wave-text/index.tsx",
+   "files": [
+    "wave-text/index.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "lib",
+   "name": "smooth-lib",
+   "title": "Lib",
+   "description": "Shared animation constants (springs, easing curves, durations) for SmoothUI components",
+   "category": "effets",
+   "file": "lib/animation.ts",
+   "files": [
+    "lib/animation.ts",
+    "lib/springs.ts",
+    "lib/use-fluid-hover.ts"
+   ],
+   "exportName": "SPRING_DEFAULT",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "out-motion"
+  }
+ ]
+}

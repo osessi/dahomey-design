@@ -1,0 +1,467 @@
+{
+  "categories": {
+    "actions": "Boutons et badges",
+    "formulaires": "Champs et contrôles",
+    "navigation": "Navigation et menus",
+    "fenetres": "Fenêtres et superpositions",
+    "affichage": "Affichage et retours",
+    "graphiques": "Graphiques",
+    "pages": "Pages modèles"
+  },
+  "listed": {
+    "button": "actions",
+    "badge": "actions",
+    "input": "formulaires",
+    "input-group": "formulaires",
+    "input-otp": "formulaires",
+    "textarea": "formulaires",
+    "checkbox": "formulaires",
+    "radio-group": "formulaires",
+    "switch": "formulaires",
+    "slider": "formulaires",
+    "select": "formulaires",
+    "tabs": "navigation",
+    "breadcrumb": "navigation",
+    "pagination": "navigation",
+    "dropdown-menu": "navigation",
+    "context-menu": "navigation",
+    "menubar": "navigation",
+    "navigation-menu": "navigation",
+    "command": "navigation",
+    "accordion": "navigation",
+    "dialog": "fenetres",
+    "alert-dialog": "fenetres",
+    "sheet": "fenetres",
+    "drawer": "fenetres",
+    "popover": "fenetres",
+    "hover-card": "fenetres",
+    "tooltip": "fenetres",
+    "card": "affichage",
+    "alert": "affichage",
+    "avatar": "affichage",
+    "progress": "affichage",
+    "skeleton": "affichage",
+    "table": "affichage",
+    "image-card": "affichage",
+    "marquee": "affichage",
+    "carousel": "affichage",
+    "resizable": "affichage",
+    "chart-revenue-target": "graphiques",
+    "chart-signup-conversion": "graphiques",
+    "chart-service-latency": "graphiques",
+    "chart-release-activity": "graphiques",
+    "chart-delivery-capacity": "graphiques",
+    "chart-build-duration": "graphiques",
+    "chart-work-allocation": "graphiques",
+    "chart-install-diagnostics": "graphiques",
+    "blog-template": "pages",
+    "portfolio-template": "pages",
+    "cms-template": "pages",
+    "link-hub-template": "pages",
+    "dashboard-template": "pages",
+    "landing-template": "pages"
+  },
+  "parts": [
+    "label",
+    "separator",
+    "collapsible",
+    "scroll-area",
+    "chart"
+  ],
+  "excludeReasons": {
+    "tokens": "replaced by Dahomey's tokens",
+    "deps": "needs a package the site does not have",
+    "duplicate": "duplicate",
+    "shell": "application shell"
+  },
+  "exclude": {
+    "neobrutal-ui": [
+      "tokens",
+      "the style base (colours, borders, shadows) is drawn from Dahomey's tokens in every file instead"
+    ],
+    "calendar": [
+      "deps",
+      "@daypicker/react (Dahomey's calendars use react-day-picker)"
+    ],
+    "sonner": [
+      "deps",
+      "sonner and next-themes"
+    ],
+    "form": [
+      "deps",
+      "react-hook-form and @hookform/resolvers"
+    ],
+    "sidebar": [
+      "shell",
+      "a whole page layout with a viewport hook, not a part to preview; Dahomey ships its app shells"
+    ],
+    "data-table": [
+      "deps",
+      "written for @tanstack/react-table 9 (useTable, tableFeatures); the site has version 8"
+    ]
+  },
+  "fr": {
+    "button": [
+      "Bouton à ombre portée nette",
+      "Bordure épaisse et ombre décalée à l'encre : le bouton s'enfonce au survol et au clic. Huit variantes, quatre tailles, boutons icône."
+    ],
+    "badge": [
+      "Badge à bordure épaisse",
+      "Étiquette compacte pour un statut, une catégorie ou une métadonnée, en aplat de la couleur du thème ou en neutre."
+    ],
+    "input": [
+      "Champ de texte à bordure épaisse",
+      "Champ de saisie courte cerclé d'encre, avec son libellé et un contour de focus net."
+    ],
+    "input-group": [
+      "Groupe de saisie avec boutons et icônes",
+      "Un champ composé d'icônes, de textes et de boutons placés en ligne ou au-dessus et au-dessous."
+    ],
+    "input-otp": [
+      "Code à usage unique en cases",
+      "Saisie segmentée d'un code de vérification, une case par chiffre, cases reliées par leurs bordures."
+    ],
+    "textarea": [
+      "Zone de texte à bordure épaisse",
+      "Champ multiligne pour un message plus long, même trait d'encre que les autres champs."
+    ],
+    "checkbox": [
+      "Case à cocher à bordure épaisse",
+      "Choix indépendants : la case se remplit de la couleur du thème une fois cochée."
+    ],
+    "radio-group": [
+      "Boutons radio à bordure épaisse",
+      "Un choix unique parmi plusieurs options, pastilles cerclées d'encre."
+    ],
+    "switch": [
+      "Interrupteur à ombre portée",
+      "Réglage marche ou arrêt : le curseur cerclé glisse sur une piste à ombre décalée."
+    ],
+    "slider": [
+      "Curseur à poignée carrée",
+      "Choix d'une valeur ou d'un intervalle sur une piste épaisse, horizontale ou verticale."
+    ],
+    "select": [
+      "Liste déroulante à bordure épaisse",
+      "Choix d'une valeur dans une liste qui s'ouvre sous un déclencheur à ombre portée."
+    ],
+    "tabs": [
+      "Onglets à bordure épaisse",
+      "Panneaux de contenu liés, l'onglet actif en aplat de la couleur du thème."
+    ],
+    "breadcrumb": [
+      "Fil d'Ariane",
+      "La position de la page dans l'arborescence, avec séparateurs et menu des niveaux masqués."
+    ],
+    "pagination": [
+      "Pagination à boutons en relief",
+      "Pages précédente, suivante et numérotées, la page courante enfoncée."
+    ],
+    "dropdown-menu": [
+      "Menu déroulant",
+      "Actions, cases à cocher, choix radio et sous-menus dans un panneau cerclé d'encre."
+    ],
+    "context-menu": [
+      "Menu contextuel",
+      "Menu d'actions qui s'ouvre au clic droit sur une zone, avec raccourcis et sous-menus."
+    ],
+    "menubar": [
+      "Barre de menus d'application",
+      "Menus horizontaux Fichier, Édition, Affichage avec commandes, raccourcis et sous-menus."
+    ],
+    "navigation-menu": [
+      "Menu de navigation de site",
+      "Liens de premier niveau qui déplient des panneaux de liens détaillés."
+    ],
+    "command": [
+      "Palette de commandes",
+      "Recherche d'actions et de pages au clavier, groupes, raccourcis et état vide."
+    ],
+    "accordion": [
+      "Accordéon à bordure épaisse",
+      "Sections empilées qui se déplient une à une, chacune dans son cadre à ombre portée."
+    ],
+    "dialog": [
+      "Fenêtre modale",
+      "Panneau au premier plan pour un formulaire court ou une action, fond assombri."
+    ],
+    "alert-dialog": [
+      "Fenêtre de confirmation",
+      "Demande de confirmation avant une action importante ou destructrice."
+    ],
+    "sheet": [
+      "Panneau latéral",
+      "Panneau modal qui entre par un bord de l'écran, au choix haut, bas, gauche ou droite."
+    ],
+    "drawer": [
+      "Tiroir glissant",
+      "Panneau qui glisse depuis le bas de l'écran et se ferme d'un geste."
+    ],
+    "popover": [
+      "Bulle de contenu",
+      "Panneau flottant ancré à un bouton pour un contenu ou un petit réglage."
+    ],
+    "hover-card": [
+      "Carte d'aperçu au survol",
+      "Une carte apparaît au survol d'un lien pour présenter ce qu'il ouvre."
+    ],
+    "tooltip": [
+      "Infobulle à bordure épaisse",
+      "Indication courte au survol ou au focus d'un élément."
+    ],
+    "card": [
+      "Carte à ombre portée",
+      "Conteneur cerclé d'encre avec en-tête, contenu et pied ; ici un formulaire de connexion."
+    ],
+    "alert": [
+      "Message d'alerte",
+      "Message bien visible pour une information, un avertissement ou une erreur, avec icône."
+    ],
+    "avatar": [
+      "Avatar cerclé",
+      "Une image ou des initiales qui identifient une personne, en groupe ou seule."
+    ],
+    "progress": [
+      "Barre de progression",
+      "Avancement d'une tâche dans une piste épaisse, avec libellé et valeur."
+    ],
+    "skeleton": [
+      "Squelette de chargement",
+      "Blocs de remplacement cerclés qui annoncent le contenu en cours de chargement."
+    ],
+    "table": [
+      "Tableau à bordure épaisse",
+      "Lignes et colonnes structurées avec en-tête, pied et totaux."
+    ],
+    "image-card": [
+      "Carte image avec légende",
+      "Une image dans un cadre épais et sa légende sous un trait d'encre."
+    ],
+    "marquee": [
+      "Bandeau défilant",
+      "Une bande de mots qui défile en boucle, avec un bouton pour la mettre en pause."
+    ],
+    "carousel": [
+      "Carrousel à boutons en relief",
+      "Diapositives parcourues avec les flèches précédente et suivante."
+    ],
+    "resizable": [
+      "Panneaux redimensionnables",
+      "Des panneaux séparés par des poignées que l'on fait glisser."
+    ],
+    "chart-revenue-target": [
+      "Revenu hebdomadaire et objectif",
+      "Barres du revenu par semaine, choix de la période, écart à l'objectif et tableau des valeurs exactes."
+    ],
+    "chart-signup-conversion": [
+      "Conversion des inscriptions par étape",
+      "Une cohorte étape par étape : pertes, taux de conversion et tableau des valeurs."
+    ],
+    "chart-service-latency": [
+      "Latence d'un service, p50 et p95",
+      "Deux courbes quotidiennes, choix du service, dépassements du budget et tableau des valeurs."
+    ],
+    "chart-release-activity": [
+      "Installations et mises à jour",
+      "Activité par période, en nombre ou en part, avec les valeurs exactes."
+    ],
+    "chart-delivery-capacity": [
+      "Capacité prévue et livrée",
+      "Travail prévu et livré par équipe, écart signé et valeurs exactes."
+    ],
+    "chart-build-duration": [
+      "Durée des compilations",
+      "Compilations à froid et en cache côte à côte, gain de temps et budget."
+    ],
+    "chart-work-allocation": [
+      "Répartition des heures prévues",
+      "Heures par chantier, choix de la période, inspecteur du chantier et parts du total."
+    ],
+    "chart-install-diagnostics": [
+      "Étapes d'une installation",
+      "Durée de chaque étape d'installation selon l'environnement, unités et parts."
+    ],
+    "blog-template": [
+      "Page de blog avec filtres",
+      "Archive d'articles avec thèmes, recherche, tri et pages de lecture."
+    ],
+    "portfolio-template": [
+      "Page portfolio d'atelier",
+      "Services, études de cas qui se déplient et demande de projet."
+    ],
+    "cms-template": [
+      "Espace d'édition de contenu",
+      "Édition d'un article avec aperçu, enregistrement local et retour en arrière."
+    ],
+    "link-hub-template": [
+      "Page de liens de profil",
+      "Un profil et ses liens classés par groupe, avec une adresse à copier."
+    ],
+    "dashboard-template": [
+      "Tableau de bord de projet",
+      "Recherche de tâches, filtres par statut et résumés d'avancement."
+    ],
+    "landing-template": [
+      "Page d'accueil de produit",
+      "Sections de fonctionnalités, facturation mensuelle ou annuelle et choix d'une offre."
+    ]
+  },
+  "people": {
+    "John Doe": "Koffi Mensah",
+    "@johndoe": "@koffimensah",
+    "Alex Doe": "Aïcha Bello",
+    "@alexbuilds": "@aichabello",
+    "Sora Han": "Mariam Sanni",
+    "Relay": "Lagune",
+    "@yahoo.com": "@lagune.example",
+    "@gmail.com": "@lagune.example",
+    "@hotmail.com": "@lagune.example",
+    "Login with Google": "Login with single sign-on",
+    "Google sign-in selected": "Single sign-on selected",
+    "/avatar-placeholder.svg": "/demo-media/avatars/bot-orb.webp",
+    "<span aria-hidden=\"true\">JD</span>": "<span aria-hidden=\"true\">KM</span>",
+    "tracking-tight\">relay</span>": "tracking-tight\">lagune</span>",
+    "\"PayPal\"": "\"Mobile money\""
+  },
+  "categoryWidth": {
+    "actions": 520,
+    "formulaires": 420,
+    "navigation": 480,
+    "fenetres": 420,
+    "affichage": 480,
+    "graphiques": 640,
+    "pages": 1200
+  },
+  "categorySize": {
+    "graphiques": "lg",
+    "pages": "lg"
+  },
+  "demoPatches": {
+    "image-card": [
+      [
+        "neobrutal-ui documentation preview",
+        "Pirogues on Lake Nokoué"
+      ],
+      [
+        "/preview.png",
+        "/demo-media/photos/ganvie-pirogue.webp"
+      ],
+      [
+        "Screenshot of the component documentation",
+        "Pirogues moored at Ganvié"
+      ]
+    ],
+    "accordion": [
+      [
+        "Does it work outside Next.js?",
+        "Does it work outside its starter app?"
+      ],
+      [
+        "fresh Next.js and Vite consumers",
+        "fresh web and desktop projects"
+      ]
+    ],
+    "popover": [
+      [
+        "\"Next.js consumer built\", \"Vite consumer built\"",
+        "\"Web app built\", \"Desktop app built\""
+      ]
+    ],
+    "dropdown-menu": [
+      [
+        "<DropdownMenuLabel>neobrutal-ui</DropdownMenuLabel>",
+        "<DropdownMenuLabel>Workspace</DropdownMenuLabel>"
+      ]
+    ],
+    "marquee": [
+      [
+        "[\"React 19\", \"Tailwind CSS\", \"Base UI\"]",
+        "[\"Thick borders\", \"Hard shadows\", \"Pressable buttons\"]"
+      ]
+    ],
+    "hover-card": [
+      [
+        "              neobrutal-ui\n",
+        "              Lagune Studio\n"
+      ],
+      [
+        "Editable React components",
+        "Editable components"
+      ],
+      [
+        "Install accessible Base UI components, themes, and templates through a shadcn-compatible\n          registry.",
+        "Install accessible components, themes, and templates through one registry."
+      ],
+      [
+        "Next.js</strong>templates",
+        "Page</strong>templates"
+      ]
+    ],
+    "navigation-menu": [
+      [
+        ">neobrutal-ui</div>",
+        ">Lagune UI</div>"
+      ],
+      [
+        "Editable React components built with Base UI and Tailwind CSS.",
+        "Editable components with thick borders and hard shadows."
+      ],
+      [
+        "Install components with the shadcn CLI or copy them manually.",
+        "Install components with the CLI or copy them manually."
+      ]
+    ],
+    "tooltip": [
+      [
+        "Verified in fresh Next.js and Vite projects.",
+        "Verified in fresh web and desktop projects."
+      ]
+    ]
+  },
+  "filePatches": {
+    "lib/link-hub-data.ts": [
+      [
+        "initials: \"AD\"",
+        "initials: \"AB\""
+      ],
+      [
+        "    id: \"github\",\n    group: \"Work\",\n    title: \"GitHub\",\n    detail: \"github.com\",\n    href: \"https://github.com\",",
+        "    id: \"code\",\n    group: \"Work\",\n    title: \"Code\",\n    detail: \"code.example\",\n    href: \"https://code.example\","
+      ],
+      [
+        "    title: \"X\",\n    detail: \"x.com\",\n    href: \"https://x.com\",",
+        "    title: \"Social\",\n    detail: \"social.example\",\n    href: \"https://social.example\","
+      ],
+      [
+        "detail: \"buttondown.email\",\n    href: \"https://buttondown.email\",",
+        "detail: \"letters.example\",\n    href: \"https://letters.example\","
+      ],
+      [
+        "    id: \"linkedin\",",
+        "    id: \"profile\","
+      ],
+      [
+        "    title: \"LinkedIn\",\n    detail: \"linkedin.com\",\n    href: \"https://www.linkedin.com\",",
+        "    title: \"Profile\",\n    detail: \"profile.example\",\n    href: \"https://profile.example\","
+      ]
+    ],
+    "templates/portfolio-template.tsx": [
+      [
+        "href=\"https://github.com\"",
+        "href=\"https://code.example\""
+      ],
+      [
+        "              GitHub\n",
+        "              Code\n"
+      ],
+      [
+        "href=\"https://www.linkedin.com\"",
+        "href=\"https://profile.example\""
+      ],
+      [
+        "              LinkedIn\n",
+        "              Profile\n"
+      ]
+    ]
+  }
+}

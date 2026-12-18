@@ -1,0 +1,61 @@
+/* Demo package of Dahomey Design (fictional content). Follows the host's theme when told. */
+:root {
+  --bg: #f8f8f5; --card: #ffffff; --card-2: #efeee8; --ink: #171714; --muted: #5f6058; --line: #e2e1da;
+  --accent: #2f8576; --accent-ink: #ffffff; --soft: color-mix(in oklab, var(--accent) 14%, transparent); --bad: #b4412c;
+  color-scheme: light;
+}
+html[data-host-theme="dark"] {
+  --bg: #0d0e0b; --card: #151610; --card-2: #1d1f18; --ink: #f5f6f0; --muted: #9da095; --line: #25271f;
+  --accent: #4fb3a2; --accent-ink: #0d0e0b; --bad: #e0705a;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body {
+  background: var(--bg); color: var(--ink);
+  font: 15px/1.6 "Geist", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+main { max-width: 760px; margin: 0 auto; padding: 36px 28px 40px; }
+.eyebrow { font: 500 11px/1 ui-monospace, "Geist Mono", monospace; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 0; }
+h1 { font-size: 26px; line-height: 1.2; letter-spacing: -.02em; margin: 10px 0 8px; }
+.lead { color: var(--muted); margin: 0 0 24px; max-width: 60ch; }
+.card { background: var(--card); border-radius: 12px; padding: 18px; }
+.grid { display: grid; gap: 8px; }
+@media (min-width: 620px) { .grid-3 { grid-template-columns: repeat(3, 1fr); } }
+.mail { background: var(--card); border-radius: 12px; overflow: hidden; }
+.mail-head { padding: 14px 18px; background: var(--card-2); display: grid; gap: 2px; font-size: 13px; }
+.mail-head b { font-weight: 600; }
+.mail-body { padding: 18px; display: grid; gap: 10px; }
+.spot { all: unset; cursor: pointer; border-radius: 6px; padding: 1px 4px; margin: 0 -4px; outline-offset: 2px; transition: background-color .15s; }
+.spot:hover { background: var(--card-2); }
+.spot:focus-visible { outline: 2px solid var(--accent); }
+.spot.found { background: var(--soft); box-shadow: inset 0 -2px 0 var(--accent); }
+.btn { all: unset; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; height: 36px; padding: 0 16px; border-radius: 8px; font-weight: 500; font-size: 14px; background: var(--accent); color: var(--accent-ink); transition: transform .12s, opacity .15s; }
+.btn:active { transform: scale(.98); }
+.btn:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.btn[disabled] { opacity: .45; cursor: not-allowed; }
+.btn.quiet { background: var(--card-2); color: var(--ink); }
+.foot { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 24px; flex-wrap: wrap; }
+.meter { display: flex; gap: 6px; align-items: center; color: var(--muted); font-size: 13px; }
+.dot { width: 8px; height: 8px; border-radius: 99px; background: var(--card-2); transition: background-color .2s; }
+.dot.on { background: var(--accent); }
+.tip { font-size: 13.5px; color: var(--muted); }
+.found-list { display: grid; gap: 6px; margin-top: 14px; padding: 0; list-style: none; }
+.found-list li { background: var(--card); border-radius: 10px; padding: 10px 14px; font-size: 14px; animation: in .3s ease-out both; }
+.found-list li b { color: var(--accent); font-weight: 600; }
+.option { all: unset; cursor: pointer; display: grid; gap: 2px; background: var(--card); border-radius: 10px; padding: 12px 14px; transition: background-color .15s; }
+.option:hover { background: var(--card-2); }
+.option:focus-visible { outline: 2px solid var(--accent); }
+.option code { font: 13px/1.4 ui-monospace, "Geist Mono", monospace; word-break: break-all; }
+.option small { color: var(--muted); font-size: 12.5px; }
+.option.good { background: var(--soft); }
+.option.bad { background: color-mix(in oklab, var(--bad) 14%, transparent); }
+.q { display: grid; gap: 8px; margin-bottom: 18px; }
+.q p { margin: 0; font-weight: 600; }
+.q label { display: flex; gap: 10px; align-items: center; background: var(--card); border-radius: 10px; padding: 10px 14px; cursor: pointer; font-size: 14px; }
+.q input { accent-color: var(--accent); width: 16px; height: 16px; margin: 0; }
+.score { font: 600 40px/1 ui-monospace, "Geist Mono", monospace; letter-spacing: -.02em; }
+[hidden] { display: none !important; }
+@keyframes in { from { opacity: 0; transform: translateY(4px); } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }

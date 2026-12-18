@@ -1,0 +1,467 @@
+{
+ "categories": {
+  "editeurs": "Éditeurs",
+  "champs": "Champs et messages"
+ },
+ "category": {
+  "full-editor": "editeurs",
+  "full-block-editor": "editeurs",
+  "simple-document-editor": "editeurs",
+  "note-page": "editeurs",
+  "comment-box": "champs",
+  "email-composer": "champs",
+  "rich-text-field": "champs"
+ },
+ "fr": {
+  "full-editor": [
+   "Éditeur de texte complet",
+   "Éditeur à barre d'outils complète : mise en forme, titres, listes, alignement, liens, encadrés, blocs de code, tableaux, images, intégrations, mentions, export Markdown."
+  ],
+  "full-block-editor": [
+   "Éditeur par blocs",
+   "Éditeur par blocs façon page de notes : menu « / », poignées de déplacement, menu flottant, tâches, tableaux, encadrés, blocs repliables."
+  ],
+  "simple-document-editor": [
+   "Éditeur de document",
+   "Éditeur de document avec en-tête, collaborateurs, partage, barre d'outils, polices, raccourcis et export Markdown."
+  ],
+  "note-page": [
+   "Page de notes",
+   "Page de notes avec titre éditable et éditeur par blocs : listes, tâches, citations, blocs repliables."
+  ],
+  "comment-box": [
+   "Zone de commentaires",
+   "Fil de commentaires : avatars, dates relatives, réactions emoji, réponses, mentions et éditeur pour publier."
+  ],
+  "email-composer": [
+   "Rédaction d'e-mail",
+   "Fenêtre de rédaction d'e-mail : destinataire, objet, corps en texte riche et envoi."
+  ],
+  "rich-text-field": [
+   "Champ de texte riche",
+   "Champ de formulaire en texte riche : libellé, aide, erreur, petite barre d'outils et compteur de caractères."
+  ],
+  "editor": [
+   "Éditeur riche (base)",
+   "La base des éditeurs à barre d'outils : contenu, barre, menu flottant, pied de page."
+  ],
+  "block-editor": [
+   "Éditeur par blocs (base)",
+   "La base des éditeurs par blocs : menu « / », menu flottant, poignées."
+  ]
+ },
+ "exclude": {
+  "mermaid": "needs the mermaid package (130 MB unpacked) for one diagram block; the editors keep every other extension"
+ },
+ "patches": {
+  "components/extensions/code-block/view.tsx": [
+   [
+    "re:const MermaidPreview = [\\s\\S]*?\\n};\\n\\n(?=export const CodeBlockView)",
+    ""
+   ],
+   [
+    "        {language === \"mermaid\" && <MermaidPreview code={code} />}\n",
+    ""
+   ]
+  ],
+  "components/templates/full-editor/index.tsx": [
+   [
+    "import { Mermaid } from \"@/components/extensions/mermaid\";\n",
+    ""
+   ],
+   [
+    "      Mermaid,\n",
+    ""
+   ]
+  ],
+  "components/templates/full-editor/toolbar.tsx": [
+   [
+    "import { MermaidToolbar } from \"@/components/extensions/mermaid/toolbar\";\n",
+    ""
+   ],
+   [
+    "      <MermaidToolbar editor={editor} />\n",
+    ""
+   ]
+  ],
+  "components/templates/full-block-editor/index.tsx": [
+   [
+    "import { Mermaid } from \"@/components/extensions/mermaid\";\n",
+    ""
+   ],
+   [
+    "      Mermaid,\n",
+    ""
+   ]
+  ],
+  "components/templates/full-block-editor/slash-items.tsx": [
+   [
+    "import { mermaidSlashCommandItem } from \"@/components/extensions/mermaid\";\n",
+    ""
+   ],
+   [
+    "  mermaidSlashCommandItem,\n",
+    ""
+   ]
+  ]
+ },
+ "copy": {
+  "components/templates/comment-box/index.tsx": [
+   [
+    "currentUser = { id: \"you\", name: \"You\" }",
+    "currentUser = { id: \"you\", name: \"Vous\" }"
+   ],
+   [
+    "placeholder = \"Add a comment…\"",
+    "placeholder = \"Ajouter un commentaire…\""
+   ],
+   [
+    "title = \"Comments\"",
+    "title = \"Commentaires\""
+   ],
+   [
+    "No comments yet. Start the conversation.",
+    "Aucun commentaire pour l'instant. Lancez la discussion."
+   ],
+   [
+    "<h3 className=\"text-sm font-semibold\">{title}</h3>",
+    "<h2 className=\"text-sm font-semibold\">{title}</h2>"
+   ]
+  ],
+  "components/templates/comment-box/composer.tsx": [
+   [
+    "submitLabel = \"Comment\"",
+    "submitLabel = \"Publier\""
+   ],
+   [
+    "                Cancel\n",
+    "                Annuler\n"
+   ],
+   [
+    "    editorProps: {\n      handleKeyDown: (view, event) => {",
+    "    editorProps: {\n      attributes: { \"aria-label\": \"Écrire un commentaire\" },\n      handleKeyDown: (view, event) => {"
+   ]
+  ],
+  "components/templates/comment-box/thread.tsx": [
+   [
+    "aria-label=\"Add reaction\"",
+    "aria-label=\"Ajouter une réaction\""
+   ],
+   [
+    "aria-label=\"Comment options\"",
+    "aria-label=\"Options du commentaire\""
+   ],
+   [
+    "        Copy text\n",
+    "        Copier le texte\n"
+   ],
+   [
+    "          Delete\n",
+    "          Supprimer\n"
+   ],
+   [
+    "          Reply\n",
+    "          Répondre\n"
+   ],
+   [
+    "{open ? \"Hide replies\" : `${count} ${count === 1 ? \"reply\" : \"replies\"}`}",
+    "{open ? \"Masquer les réponses\" : `${count} ${count === 1 ? \"réponse\" : \"réponses\"}`}"
+   ],
+   [
+    "placeholder={`Reply to ${to.author.name}…`}",
+    "placeholder={`Répondre à ${to.author.name}…`}"
+   ],
+   [
+    "submitLabel=\"Reply\"",
+    "submitLabel=\"Répondre\""
+   ],
+   [
+    "`React with ${emoji}`",
+    "`Réagir avec ${emoji}`"
+   ]
+  ],
+  "components/templates/comment-box/utils.ts": [
+   [
+    "new Intl.RelativeTimeFormat(undefined, { numeric: \"auto\" })",
+    "new Intl.RelativeTimeFormat(\"fr\", { numeric: \"auto\" })"
+   ],
+   [
+    "\"just now\"",
+    "\"à l'instant\""
+   ]
+  ],
+  "components/templates/email-composer/index.tsx": [
+   [
+    "title = \"New message\"",
+    "title = \"Nouveau message\""
+   ],
+   [
+    "\"Write your message…\"",
+    "\"Écrivez votre message…\""
+   ],
+   [
+    "Couldn’t send. Try again.",
+    "Envoi impossible. Réessayez."
+   ],
+   [
+    "{sending ? \"Sending…\" : \"Send\"}",
+    "{sending ? \"Envoi…\" : \"Envoyer\"}"
+   ],
+   [
+    "              Subject\n",
+    "              Objet\n"
+   ],
+   [
+    "              To\n",
+    "              À\n"
+   ],
+   [
+    "aria-label=\"Discard\"",
+    "aria-label=\"Supprimer le brouillon\""
+   ],
+   [
+    "title=\"Discard\"",
+    "title=\"Supprimer le brouillon\""
+   ],
+   [
+    "    editorProps: {\n      handleKeyDown: (_, event) => {",
+    "    editorProps: {\n      attributes: { \"aria-label\": \"Corps du message\" },\n      handleKeyDown: (_, event) => {"
+   ]
+  ],
+  "components/templates/simple-document-editor/index.tsx": [
+   [
+    "<span>{words.toLocaleString()} words</span>",
+    "<span>{words.toLocaleString(\"fr-FR\")} mots</span>"
+   ],
+   [
+    " min read",
+    " min de lecture"
+   ],
+   [
+    "              Share\n",
+    "              Partager\n"
+   ],
+   [
+    "path = [\"Product\", \"Specs\"]",
+    "path = [\"Produit\", \"Spécifications\"]"
+   ],
+   [
+    "  const editor = useEditor({\n",
+    "  const editor = useEditor({\n    editorProps: { attributes: { \"aria-label\": \"Document\" } },\n"
+   ]
+  ],
+  "components/templates/simple-document-editor/toolbar.tsx": [
+   [
+    "<RichTextEditor.Tooltip label=\"Insert\">",
+    "<RichTextEditor.Tooltip label=\"Insérer\">"
+   ],
+   [
+    "          Insert\n",
+    "          Insérer\n"
+   ],
+   [
+    "    <RichTextEditor.Tooltip label=\"Font\">\n      <DropdownMenuTrigger\n        aria-label=\"Font\"\n",
+    "    <RichTextEditor.Tooltip label=\"Police\">\n      <DropdownMenuTrigger\n"
+   ]
+  ],
+  "components/templates/simple-document-editor/constants.ts": [
+   [
+    "label: \"Paragraph\"",
+    "label: \"Paragraphe\""
+   ],
+   [
+    "label: \"Heading 1\"",
+    "label: \"Titre 1\""
+   ],
+   [
+    "label: \"Heading 2\"",
+    "label: \"Titre 2\""
+   ],
+   [
+    "label: \"Heading 3\"",
+    "label: \"Titre 3\""
+   ],
+   [
+    "label: \"Left\"",
+    "label: \"Gauche\""
+   ],
+   [
+    "label: \"Center\"",
+    "label: \"Centre\""
+   ],
+   [
+    "label: \"Right\"",
+    "label: \"Droite\""
+   ],
+   [
+    "label: \"Justify\"",
+    "label: \"Justifié\""
+   ]
+  ],
+  "components/templates/simple-document-editor/shortcuts.tsx": [
+   [
+    "        Shortcuts\n",
+    "        Raccourcis\n"
+   ]
+  ],
+  "components/templates/simple-document-editor/header.tsx": [
+   [
+    "aria-label=\"More options\"",
+    "aria-label=\"Plus d'options\""
+   ]
+  ],
+  "components/editor/footer.tsx": [
+   [
+    "                  words\n",
+    "                  mots\n"
+   ],
+   [
+    "                  characters\n",
+    "                  caractères\n"
+   ]
+  ],
+  "components/templates/note-page/index.tsx": [
+   [
+    "{words} {words === 1 ? \"word\" : \"words\"}",
+    "{words} {words === 1 ? \"mot\" : \"mots\"}"
+   ],
+   [
+    "attributes: { \"aria-label\": \"Page content\" }",
+    "attributes: { \"aria-label\": \"Contenu de la page\" }"
+   ]
+  ],
+  "components/templates/full-editor/index.tsx": [
+   [
+    "  const editor = useEditor({\n",
+    "  const editor = useEditor({\n    editorProps: { attributes: { \"aria-label\": \"Document\" } },\n"
+   ]
+  ],
+  "components/templates/full-block-editor/index.tsx": [
+   [
+    "  const editor = useEditor({\n",
+    "  const editor = useEditor({\n    editorProps: { attributes: { \"aria-label\": \"Document\" } },\n"
+   ]
+  ]
+ },
+ "demos": {
+  "full-editor": "import { FullEditor } from \"@/components/templates/full-editor\";\nimport { searchPeople } from \"./people\";\n\nconst CONTENT = `\n<h1 style=\"text-align: center;\">Bienvenue dans l'éditeur</h1>\n<p>Un éditeur de texte riche bâti sur <strong>Tiptap</strong>. Chaque commande de la barre d'outils est un composant à part : prenez celles qu'il vous faut et composez votre propre barre.</p>\n<hr>\n<h2>Mise en forme</h2>\n<p>La barre applique le <strong>gras</strong>, l'<em>italique</em>, le <u>souligné</u>, le <s>barré</s>, le <mark>surlignage</mark>, H<sub>2</sub>O (indice) et E=mc<sup>2</sup> (exposant). Le <code>code</code> en ligne aussi.</p>\n<h2>Titres</h2>\n<h3>Titre 3 : une partie</h3>\n<p>Six niveaux de titre, de H1 à H6, pour structurer un long document.</p>\n<h2>Listes</h2>\n<ul>\n  <li>Premier point</li>\n  <li>Un point avec du <strong>gras</strong> et de l'<em>italique</em></li>\n  <li>Un point imbriqué\n    <ul>\n      <li>Sous-point</li>\n      <li>Autre sous-point</li>\n    </ul>\n  </li>\n</ul>\n<ol>\n  <li>Première étape</li>\n  <li>Deuxième étape, avec un <a href=\"#\">lien</a></li>\n  <li>Troisième étape</li>\n</ol>\n<h2>Mentions</h2>\n<p>Tapez <code>@</code> pour citer quelqu'un, comme <span data-type=\"mention\" data-id=\"3\" data-label=\"Nadia Houngbo\"></span>. La liste se filtre pendant la frappe.</p>\n<h2>Encadrés</h2>\n<div data-type=\"callout\" data-variant=\"tip\"><p>Le bouton <strong>encadré</strong> de la barre, ou <code>&gt; [!NOTE]</code> suivi d'une espace, met en valeur une note, une astuce ou un avertissement. Cliquez l'icône pour changer de type.</p></div>\n<h2>Citation et code</h2>\n<blockquote><p>Une citation bien placée donne du poids au propos. Son filet reprend la couleur des bordures du thème.</p></blockquote>\n<pre><code class=\"language-javascript\">function bonjour(nom) {\n  return \\`Bonjour, \\${nom} !\\`;\n}</code></pre>\n<h2>Alignement</h2>\n<p style=\"text-align: left;\">Aligné à gauche, le réglage par défaut.</p>\n<p style=\"text-align: center;\">Centré, pour un titre ou un encadré.</p>\n<p style=\"text-align: right;\">Aligné à droite, pour une légende.</p>\n<h2>Tableau</h2>\n<p>Les colonnes se redimensionnent en tirant sur leur bord. Survolez le tableau pour voir ses commandes.</p>\n<table>\n  <thead><tr><th>Extension</th><th>Type</th><th>État</th></tr></thead>\n  <tbody>\n    <tr><td>Tableau</td><td>Bloc</td><td>Redimensionnable</td></tr>\n    <tr><td>Image</td><td>Bloc</td><td>Emplacement</td></tr>\n    <tr><td>Surlignage</td><td>Marque</td><td>Actif</td></tr>\n  </tbody>\n</table>\n`.trim();\n\nexport default function Demo() {\n  return (\n    <div className=\"h-[760px] w-full overflow-y-auto\">\n      <FullEditor className=\"w-full [&_.ProseMirror]:text-[15px]\" content={CONTENT} markdownFilename=\"document.md\" placeholder=\"Commencez à écrire…\" searchUsers={searchPeople} />\n    </div>\n  );\n}\n",
+  "full-block-editor": "import { FullBlockEditor } from \"@/components/templates/full-block-editor\";\nimport { searchPeople } from \"./people\";\n\nconst CONTENT = `\n<h1 style=\"text-align: center;\">Éditeur par blocs</h1>\n<p>Un éditeur par blocs bâti sur <strong>Tiptap</strong>. Tapez <code>/</code> pour ouvrir le menu et insérer un bloc, ou <code>@</code> pour citer quelqu'un comme <span data-type=\"mention\" data-id=\"1\" data-label=\"Aïcha Bello\"></span>. Tirez la poignée à gauche pour déplacer un bloc.</p>\n<h2>Mise en forme</h2>\n<p>Sélectionnez du texte pour voir le <strong>menu flottant</strong> et ses options de <em>mise en forme</em> : <u>souligné</u>, <s>barré</s>, <code>code en ligne</code>.</p>\n<h2>Liste de tâches</h2>\n<ul data-type=\"taskList\">\n  <li data-type=\"taskItem\" data-checked=\"true\">Concevoir l'interface du composant</li>\n  <li data-type=\"taskItem\" data-checked=\"true\">Construire le menu de commandes</li>\n  <li data-type=\"taskItem\" data-checked=\"false\">Ajouter les tableaux</li>\n  <li data-type=\"taskItem\" data-checked=\"false\">Rédiger la documentation</li>\n</ul>\n<h2>Tableau</h2>\n<table>\n  <thead><tr><th>Fonction</th><th>État</th><th>Priorité</th></tr></thead>\n  <tbody>\n    <tr><td>Menu flottant</td><td>Fait</td><td>Haute</td></tr>\n    <tr><td>Poignées</td><td>Fait</td><td>Haute</td></tr>\n    <tr><td>Tableaux</td><td>En cours</td><td>Moyenne</td></tr>\n  </tbody>\n</table>\n<h2>Encadré</h2>\n<div data-type=\"callout\" data-variant=\"info\"><p>Tapez <code>/callout</code> pour insérer un encadré, ou <code>&gt; [!WARNING]</code> suivi d'une espace. Cliquez l'icône pour passer d'info à astuce, avertissement, danger ou note.</p></div>\n<h2>Citation</h2>\n<blockquote><p>Chaque bloc se déplace, se modifie ou se supprime indépendamment des autres.</p></blockquote>\n`.trim();\n\nexport default function Demo() {\n  return (\n    <div className=\"h-[760px] w-full overflow-y-auto\">\n      <FullBlockEditor className=\"mx-auto w-full max-w-3xl text-foreground [&_.ProseMirror]:text-[15px]\" content={CONTENT} markdownFilename=\"document.md\" placeholder=\"Tapez / pour insérer un bloc…\" searchUsers={searchPeople} />\n    </div>\n  );\n}\n",
+  "comment-box": "import { CommentBox } from \"@/components/templates/comment-box\";\nimport { PEOPLE, ago, doc, text } from \"./people\";\n\nconst [aicha, koffi, nadia, romaric, fifame] = PEOPLE;\nconst person = (p: (typeof PEOPLE)[number]) => ({ avatar: p.avatar, description: p.description, id: p.id, name: p.label });\n\nconst COMMENTS = [\n  {\n    author: person(aicha),\n    content: doc(text(\"La nouvelle barre d'outils est bien plus légère. Peut-on avoir un \"), text(\"raccourci pour les tableaux\", \"bold\"), text(\" à la prochaine version ?\")),\n    createdAt: ago(180),\n    id: \"c1\",\n    reactions: [{ count: 3, emoji: \"👍\" }, { count: 1, emoji: \"🎉\", reacted: true }],\n    replies: [\n      { author: person(koffi), content: doc(text(\"+1, les tableaux sont ce qui me manque le plus.\")), createdAt: ago(150), id: \"c1-r1\", reactions: [{ count: 2, emoji: \"👍\" }] },\n      { author: person(fifame), content: doc(text(\"@Koffi Mensah \"), text(\"pareil\", \"italic\"), text(\". Je peux aider à tester.\")), createdAt: ago(40), id: \"c1-r2\" },\n    ],\n  },\n  { author: person(romaric), content: doc(text(\"D'accord. J'aimerais aussi \"), text(\"Mod+Shift+T\", \"code\"), text(\" pour insérer un tableau 3×3 sans passer par la fenêtre.\")), createdAt: ago(95), id: \"c2\", reactions: [{ count: 2, emoji: \"👀\" }] },\n  { author: person(nadia), content: doc(text(\"Ajouté à la feuille de route. Je partage une première version \"), text(\"vendredi\", \"italic\"), text(\".\")), createdAt: ago(12), id: \"c3\" },\n];\n\nexport default function Demo() {\n  return <CommentBox className=\"w-full\" currentUser={{ avatar: fifame.avatar, id: fifame.id, name: fifame.label }} initialComments={COMMENTS} />;\n}\n",
+  "email-composer": "import { EmailComposer } from \"@/components/templates/email-composer\";\nimport { text } from \"./people\";\n\nconst CONTENT = {\n  content: [\n    { content: [text(\"Bonjour Aïcha,\")], type: \"paragraph\" },\n    { content: [text(\"Merci d'avoir essayé l'éditeur. Votre essai comprend \"), text(\"tous les modèles\", \"bold\"), text(\" ; voici par quoi commencer :\")], type: \"paragraph\" },\n    { content: [\"Installer la zone de commentaires\", \"Ajouter une barre d'outils\", \"Partager un brouillon\"].map((item) => ({ content: [{ content: [text(item)], type: \"paragraph\" }], type: \"listItem\" })), type: \"bulletList\" },\n    { content: [text(\"Bien à vous, Fifamè\")], type: \"paragraph\" },\n  ],\n  type: \"doc\",\n};\n\nexport default function Demo() {\n  return <EmailComposer className=\"mx-auto w-full max-w-2xl\" initialContent={CONTENT} initialSubject=\"Votre essai de l'éditeur\" initialTo=\"aicha.bello@example.com\" onSend={() => {}} />;\n}\n",
+  "note-page": "import { NotePage } from \"@/components/templates/note-page\";\nimport { text } from \"./people\";\n\nconst CONTENT = {\n  content: [\n    { content: [text(\"Notes de la réunion de lundi. Tapez \"), text(\"/\", \"code\"), text(\" sur une ligne vide pour ajouter un bloc, ou tirez la poignée pour en déplacer un.\")], type: \"paragraph\" },\n    { attrs: { level: 2 }, content: [text(\"Décisions\")], type: \"heading\" },\n    { content: [\"Livrer le modèle de page de notes cette semaine\", \"Garder la version gratuite à une page, sans barre latérale\"].map((item) => ({ content: [{ content: [text(item)], type: \"paragraph\" }], type: \"listItem\" })), type: \"bulletList\" },\n    { attrs: { level: 2 }, content: [text(\"Prochaines étapes\")], type: \"heading\" },\n    {\n      content: ([[\"Rédiger la page de documentation\", true], [\"Enregistrer une courte démonstration\", false], [\"L'annoncer dans les nouveautés\", false]] as const).map(([item, checked]) => ({ attrs: { checked }, content: [{ content: [text(item)], type: \"paragraph\" }], type: \"taskItem\" })),\n      type: \"taskList\",\n    },\n    { content: [{ content: [text(\"Livrer petit, puis écouter.\", \"italic\")], type: \"paragraph\" }], type: \"blockquote\" },\n  ],\n  type: \"doc\",\n};\n\nexport default function Demo() {\n  return <NotePage className=\"mx-auto w-full max-w-3xl\" initialContent={CONTENT} initialTitle=\"Planification du T4\" />;\n}\n",
+  "rich-text-field": "import { useState } from \"react\";\nimport type { JSONContent } from \"@tiptap/core\";\nimport { RichTextField } from \"@/components/templates/rich-text-field\";\nimport { Button } from \"@/components/ui/button\";\nimport { text } from \"./people\";\n\nconst DESCRIPTION = { content: [{ content: [text(\"Une \"), text(\"jarre en terre cuite\", \"bold\"), text(\" façonnée à la main à Sè, cuite au bois et polie à la pierre.\")], type: \"paragraph\" }], type: \"doc\" };\n\nexport default function Demo() {\n  const [value, setValue] = useState<JSONContent>(DESCRIPTION);\n  const [error, setError] = useState<string>();\n  const [saved, setSaved] = useState(false);\n  return (\n    <form\n      className=\"mx-auto flex w-full max-w-md flex-col justify-center gap-4\"\n      onSubmit={(event) => {\n        event.preventDefault();\n        if (!JSON.stringify(value).includes('\"text\"')) {\n          setError(\"Ajoutez une courte description.\");\n          return;\n        }\n        setSaved(true);\n      }}\n    >\n      <RichTextField description=\"Affichée sur la fiche produit.\" error={error} label=\"Description\" maxLength={280} onChange={(next) => { setValue(next); setError(undefined); setSaved(false); }} value={value} />\n      <div className=\"flex items-center justify-end gap-3\">\n        {saved && <span className=\"text-xs text-muted-foreground\" role=\"status\">Description enregistrée</span>}\n        <Button size=\"sm\" type=\"submit\">Enregistrer</Button>\n      </div>\n    </form>\n  );\n}\n",
+  "simple-document-editor": "import { SimpleDocumentEditor } from \"@/components/templates/simple-document-editor\";\nimport { PEOPLE } from \"./people\";\n\nconst CONTENT = `\n<p>Nous refaisons le premier parcours pour que chaque nouvelle équipe partage son premier document en moins de <mark>deux minutes</mark>. Cette page suit le périmètre, les décisions et les questions ouvertes.</p>\n<h2>Objectifs</h2>\n<ul>\n  <li>Réduire la mise en route de sept étapes à trois</li>\n  <li>Inviter les coéquipiers avant le premier document</li>\n  <li>Remplacer la page vide par trois modèles de départ</li>\n</ul>\n<h2>Jalons</h2>\n<ul data-type=\"taskList\">\n  <li data-type=\"taskItem\" data-checked=\"true\">Interroger douze équipes parties la première semaine</li>\n  <li data-type=\"taskItem\" data-checked=\"true\">Prototyper le parcours en trois étapes</li>\n  <li data-type=\"taskItem\" data-checked=\"false\">Tester avec <strong>cinq</strong> nouvelles équipes</li>\n  <li data-type=\"taskItem\" data-checked=\"false\">Livrer derrière l'option <code>accueil-v2</code></li>\n</ul>\n`.trim();\n\nexport default function Demo() {\n  return (\n    <div className=\"h-[760px] w-full overflow-y-auto\">\n      <SimpleDocumentEditor className=\"w-full\" collaborators={PEOPLE.slice(0, 3).map((p) => ({ name: p.label, src: p.avatar ?? \"\" }))} initialContent={CONTENT} initialTitle=\"Refonte de l'accueil\" onShare={async () => {}} />\n    </div>\n  );\n}\n"
+ },
+ "people": "import type { MentionItem } from \"@/registry/dahomey/editorcn/extensions/mention\";\n\nconst avatar = (name: string) => `/demo-media/avatars/${name}.webp`;\n\n/** Neutral sample people for the previews (Dahomey's bot avatars). */\nexport const PEOPLE: MentionItem[] = [\n  { avatar: avatar(\"bot-orb\"), description: \"Responsable des données\", id: \"1\", label: \"Aïcha Bello\" },\n  { avatar: avatar(\"bot-cube\"), description: \"Ingénieur sécurité\", id: \"2\", label: \"Koffi Mensah\" },\n  { avatar: avatar(\"bot-capsule\"), description: \"Équipe produit\", id: \"3\", label: \"Nadia Houngbo\" },\n  { avatar: avatar(\"bot-drone\"), description: \"Infrastructure\", id: \"4\", label: \"Romaric Dossou\" },\n  { avatar: avatar(\"bot-monitor\"), description: \"Applications mobiles\", id: \"5\", label: \"Fifamè Adjovi\" },\n];\n\nexport const searchPeople = (query: string) => PEOPLE.filter((p) => p.label.toLowerCase().includes(query.toLowerCase()));\n\nexport const ago = (minutes: number) => new Date(Date.now() - minutes * 60_000).toISOString();\n\nexport const text = (value: string, mark?: string) => ({ marks: mark ? [{ type: mark }] : undefined, text: value, type: \"text\" });\n\nexport const doc = (...content: ReturnType<typeof text>[]) => ({ content: [{ content, type: \"paragraph\" }], type: \"doc\" });\n",
+ "labels": {
+  "Add column": "Ajouter une colonne",
+  "Insert column left": "Insérer une colonne à gauche",
+  "Insert column right": "Insérer une colonne à droite",
+  "Add row": "Ajouter une ligne",
+  "Insert row above": "Insérer une ligne au-dessus",
+  "Insert row below": "Insérer une ligne en dessous",
+  "Align center": "Centrer",
+  "Align justify": "Justifier",
+  "Align left": "Aligner à gauche",
+  "Align right": "Aligner à droite",
+  "Apply": "Appliquer",
+  "Blockquote": "Citation",
+  "Bold": "Gras",
+  "Bullet list": "Liste à puces",
+  "Callout": "Encadré",
+  "Danger": "Danger",
+  "Info": "Info",
+  "Note": "Note",
+  "Tip": "Astuce",
+  "Change callout type": "Changer le type d'encadré",
+  "Warning": "Attention",
+  "Cancel": "Annuler",
+  "Caption": "Légende",
+  "Write a caption...": "Écrire une légende…",
+  "Clear formatting": "Effacer la mise en forme",
+  "Code": "Code",
+  "More": "Plus",
+  "Code block": "Bloc de code",
+  "Column actions": "Actions de colonne",
+  "Columns": "Colonnes",
+  "Copied": "Copié",
+  "Copy": "Copier",
+  "Copy code": "Copier le code",
+  "Copy as Markdown": "Copier en Markdown",
+  "Copy source": "Copier la source",
+  "Delete column": "Supprimer la colonne",
+  "Delete": "Supprimer",
+  "Delete image": "Supprimer l'image",
+  "Delete row": "Supprimer la ligne",
+  "Delete table": "Supprimer le tableau",
+  "Duplicate": "Dupliquer",
+  "Edit": "Modifier",
+  "Embed image": "Intégrer une image",
+  "Works with any image from the web": "Toute image du web convient",
+  "Embed link": "Intégrer un lien",
+  "Emoji": "Emoji",
+  "Export Markdown": "Exporter en Markdown",
+  "Format code": "Formater le code",
+  "Full width": "Pleine largeur",
+  "Heading 1": "Titre 1",
+  "Heading 2": "Titre 2",
+  "Heading 3": "Titre 3",
+  "Heading 4": "Titre 4",
+  "Heading 5": "Titre 5",
+  "Heading 6": "Titre 6",
+  "Header row": "Ligne d'en-tête",
+  "Highlight": "Surligner",
+  "Horizontal rule": "Filet horizontal",
+  "Image": "Image",
+  "Image options": "Options de l'image",
+  "Add an image": "Ajouter une image",
+  "Paste the image link...": "Collez le lien de l'image…",
+  "Import Markdown": "Importer du Markdown",
+  "Insert table": "Insérer un tableau",
+  "Please enter a valid URL": "Saisissez une adresse valide",
+  "Italic": "Italique",
+  "Language": "Langage",
+  "Languages": "Langages",
+  "Preview": "Aperçu",
+  "Split": "Côte à côte",
+  "Link": "Lien",
+  "Open in new tab": "Ouvrir dans un nouvel onglet",
+  "Enter URL": "Adresse du lien",
+  "Open in same tab": "Ouvrir dans le même onglet",
+  "Save": "Enregistrer",
+  "Markdown": "Markdown",
+  "Merge cells": "Fusionner les cellules",
+  "No results": "Aucun résultat",
+  "Ordered list": "Liste numérotée",
+  "Redo": "Rétablir",
+  "Remove callout": "Retirer l'encadré",
+  "Use default icon": "Icône par défaut",
+  "Row actions": "Actions de ligne",
+  "Rows": "Lignes",
+  "Search actions": "Chercher une action",
+  "Search for a language": "Chercher un langage",
+  "Source code": "Code source",
+  "Split cell": "Scinder la cellule",
+  "Strikethrough": "Barré",
+  "Subscript": "Indice",
+  "Superscript": "Exposant",
+  "Table actions": "Actions du tableau",
+  "Task list": "Liste de tâches",
+  "Increase task level": "Monter la tâche d'un niveau",
+  "Decrease task level": "Descendre la tâche d'un niveau",
+  "to apply": "pour appliquer",
+  "to cancel": "pour annuler",
+  "Underline": "Souligné",
+  "Undo": "Annuler",
+  "Remove link": "Retirer le lien",
+  "Upload": "Téléverser",
+  "Drag & drop or click to upload": "Glissez-déposez ou cliquez pour téléverser",
+  "Wrap code": "Retour à la ligne",
+  "Quote": "Citation",
+  "Divider": "Séparateur",
+  "Heading": "Titre",
+  "Numbered list": "Liste numérotée",
+  "Text": "Texte",
+  "To-do list": "Liste de tâches"
+ }
+}

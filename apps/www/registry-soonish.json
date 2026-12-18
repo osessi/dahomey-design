@@ -1,0 +1,1965 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dahomey",
+  "homepage": "https://design.dahomey.dev",
+  "items": [
+    {
+      "name": "soonish-soonish",
+      "type": "registry:lib",
+      "title": "soonish",
+      "description": "Le moteur des chargements soonish : <Loader name=\"…\" />, ses données et ses feuilles de style.",
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/index.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/soonish/index.ts"
+        },
+        {
+          "path": "registry/dahomey/soonish/Loader.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/soonish/Loader.tsx"
+        },
+        {
+          "path": "registry/dahomey/soonish/types.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/soonish/types.ts"
+        },
+        {
+          "path": "registry/dahomey/soonish/layout.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/soonish/layout.ts"
+        },
+        {
+          "path": "registry/dahomey/soonish/data/loaders.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/soonish/data/loaders.ts"
+        },
+        {
+          "path": "registry/dahomey/soonish/engine/generated.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/soonish/engine/generated.ts"
+        },
+        {
+          "path": "registry/dahomey/soonish/engine/compile.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/soonish/engine/compile.ts"
+        },
+        {
+          "path": "registry/dahomey/soonish/engine/field.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/soonish/engine/field.ts"
+        },
+        {
+          "path": "registry/dahomey/soonish/styles/base.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/soonish/styles/base.css"
+        },
+        {
+          "path": "registry/dahomey/soonish/styles/fields.generated.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/soonish/styles/fields.generated.css"
+        }
+      ],
+      "meta": {
+        "title": "soonish",
+        "description": "Le moteur des chargements soonish : <Loader name=\"…\" />, ses données et ses feuilles de style.",
+        "category": "animations",
+        "source": "soonish",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-sweep",
+      "type": "registry:ui",
+      "title": "Balayage de gauche à droite",
+      "description": "Une vague de lumière traverse la grille colonne par colonne.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/sweep.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/sweep.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Balayage de gauche à droite",
+        "description": "Une vague de lumière traverse la grille colonne par colonne.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "ondes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-sparkle",
+      "type": "registry:ui",
+      "title": "Scintillement aléatoire",
+      "description": "Les points s'allument chacun à leur tour, au hasard, comme des étincelles.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/sparkle.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/sparkle.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Scintillement aléatoire",
+        "description": "Les points s'allument chacun à leur tour, au hasard, comme des étincelles.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "ondes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-heartbeat",
+      "type": "registry:ui",
+      "title": "Battement de cœur",
+      "description": "Toute la grille bat d'un même pouls, deux coups puis un repos.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/heartbeat.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/heartbeat.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Battement de cœur",
+        "description": "Toute la grille bat d'un même pouls, deux coups puis un repos.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "ondes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-orbit",
+      "type": "registry:ui",
+      "title": "Orbite sur le contour",
+      "description": "Une lumière fait le tour du cadre de la grille, le centre reste éteint.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/orbit.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/orbit.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Orbite sur le contour",
+        "description": "Une lumière fait le tour du cadre de la grille, le centre reste éteint.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "ondes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-breathe",
+      "type": "registry:ui",
+      "title": "Respiration en anneaux",
+      "description": "Les anneaux de la grille s'éclairent du bord vers le centre, lentement.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/breathe.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/breathe.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Respiration en anneaux",
+        "description": "Les anneaux de la grille s'éclairent du bord vers le centre, lentement.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "ondes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-stripes",
+      "type": "registry:ui",
+      "title": "Rayures obliques",
+      "description": "Des bandes diagonales défilent en continu.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/stripes.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/stripes.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Rayures obliques",
+        "description": "Des bandes diagonales défilent en continu.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "ondes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-falling",
+      "type": "registry:ui",
+      "title": "Chute en pluie fine",
+      "description": "La lumière descend ligne par ligne, légèrement décalée par colonne.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/falling.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/falling.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Chute en pluie fine",
+        "description": "La lumière descend ligne par ligne, légèrement décalée par colonne.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "ondes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-plasma",
+      "type": "registry:ui",
+      "title": "Plasma lent",
+      "description": "Une onde douce et longue glisse en diagonale sur toute la grille.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/plasma.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/plasma.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Plasma lent",
+        "description": "Une onde douce et longue glisse en diagonale sur toute la grille.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "ondes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-loadbar",
+      "type": "registry:ui",
+      "title": "Barre de chargement en points",
+      "description": "La grille se remplit point par point, ligne après ligne.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/loadbar.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/loadbar.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Barre de chargement en points",
+        "description": "La grille se remplit point par point, ligne après ligne.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "ondes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-knight-tour",
+      "type": "registry:ui",
+      "title": "Parcours du cavalier",
+      "description": "La lumière saute de case en case comme le cavalier aux échecs, sans repasser.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/knight-tour.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/knight-tour.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Parcours du cavalier",
+        "description": "La lumière saute de case en case comme le cavalier aux échecs, sans repasser.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "ondes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-vortex",
+      "type": "registry:ui",
+      "title": "Tourbillon",
+      "description": "Une spirale de lumière tourne autour du centre en s'en éloignant.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/vortex.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/vortex.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Tourbillon",
+        "description": "Une spirale de lumière tourne autour du centre en s'en éloignant.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "ondes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-sine-wave",
+      "type": "registry:ui",
+      "title": "Sinusoïde",
+      "description": "Une onde sinusoïdale ondule de gauche à droite.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/sine-wave.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/sine-wave.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Sinusoïde",
+        "description": "Une onde sinusoïdale ondule de gauche à droite.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "ondes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-life",
+      "type": "registry:ui",
+      "title": "Clignotements de vie",
+      "description": "Des motifs épars s'allument et s'éteignent comme des cellules.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/life.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/life.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Clignotements de vie",
+        "description": "Des motifs épars s'allument et s'éteignent comme des cellules.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "ondes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-quadrants",
+      "type": "registry:ui",
+      "title": "Quadrants tour à tour",
+      "description": "Les quatre quarts de la grille s'allument l'un après l'autre.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/quadrants.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/quadrants.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Quadrants tour à tour",
+        "description": "Les quatre quarts de la grille s'allument l'un après l'autre.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "ondes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-crossfade",
+      "type": "registry:ui",
+      "title": "Fondu en croix",
+      "description": "Les deux diagonales se croisent et se répondent en fondu.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/crossfade.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/crossfade.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Fondu en croix",
+        "description": "Les deux diagonales se croisent et se répondent en fondu.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "ondes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-glider",
+      "type": "registry:ui",
+      "title": "Planeur par paliers",
+      "description": "Une diagonale avance par sauts francs.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/glider.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/glider.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Planeur par paliers",
+        "description": "Une diagonale avance par sauts francs.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "ondes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-pong",
+      "type": "registry:ui",
+      "title": "Balle de pong",
+      "description": "Un point rebondit en diagonale contre les bords de la grille.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/pong.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/pong.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Balle de pong",
+        "description": "Un point rebondit en diagonale contre les bords de la grille.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "ondes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-concentric",
+      "type": "registry:ui",
+      "title": "Carrés concentriques",
+      "description": "Les anneaux carrés s'allument en alternance, du centre au bord.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/concentric.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/concentric.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Carrés concentriques",
+        "description": "Les anneaux carrés s'allument en alternance, du centre au bord.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "ondes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-twin-spirals",
+      "type": "registry:ui",
+      "title": "Spirales jumelles",
+      "description": "Deux bras de spirale tournent ensemble autour du centre.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/twin-spirals.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/twin-spirals.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Spirales jumelles",
+        "description": "Deux bras de spirale tournent ensemble autour du centre.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "ondes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-thinking",
+      "type": "registry:ui",
+      "title": "Réflexion",
+      "description": "Une houle douce monte et descend : l'agent réfléchit.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/thinking.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/thinking.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Réflexion",
+        "description": "Une houle douce monte et descend : l'agent réfléchit.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "agents",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-searching",
+      "type": "registry:ui",
+      "title": "Recherche",
+      "description": "Un faisceau descend la grille en s'élargissant depuis le milieu : l'agent cherche.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/searching.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/searching.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Recherche",
+        "description": "Un faisceau descend la grille en s'élargissant depuis le milieu : l'agent cherche.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "agents",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-finding",
+      "type": "registry:ui",
+      "title": "Trouvé",
+      "description": "La lumière converge du bord vers le centre : l'agent a trouvé.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/finding.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/finding.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Trouvé",
+        "description": "La lumière converge du bord vers le centre : l'agent a trouvé.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "agents",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-consolidating",
+      "type": "registry:ui",
+      "title": "Consolidation",
+      "description": "Les anneaux se resserrent vers le cœur : l'agent rassemble.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/consolidating.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/consolidating.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Consolidation",
+        "description": "Les anneaux se resserrent vers le cœur : l'agent rassemble.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "agents",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-streaming",
+      "type": "registry:ui",
+      "title": "Flux",
+      "description": "Des lignes défilent vers la droite en léger décalage : la réponse arrive.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/streaming.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/streaming.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Flux",
+        "description": "Des lignes défilent vers la droite en léger décalage : la réponse arrive.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "agents",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-reasoning",
+      "type": "registry:ui",
+      "title": "Raisonnement",
+      "description": "La lumière va des bords vers le centre et revient, en miroir.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/reasoning.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/reasoning.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Raisonnement",
+        "description": "La lumière va des bords vers le centre et revient, en miroir.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "agents",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-indexing",
+      "type": "registry:ui",
+      "title": "Indexation",
+      "description": "Une colonne de lumière parcourt la grille avec un décalage par ligne.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/indexing.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/indexing.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Indexation",
+        "description": "Une colonne de lumière parcourt la grille avec un décalage par ligne.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "agents",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-connecting",
+      "type": "registry:ui",
+      "title": "Connexion",
+      "description": "Des points alternés s'allument du centre vers l'extérieur.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/connecting.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/connecting.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Connexion",
+        "description": "Des points alternés s'allument du centre vers l'extérieur.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "agents",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-generating",
+      "type": "registry:ui",
+      "title": "Génération",
+      "description": "La grille se compose point par point, de haut en bas.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/generating.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/generating.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Génération",
+        "description": "La grille se compose point par point, de haut en bas.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "agents",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-reflecting",
+      "type": "registry:ui",
+      "title": "Retour sur soi",
+      "description": "Les lignes du haut et du bas se répondent vers le milieu.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/reflecting.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/reflecting.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Retour sur soi",
+        "description": "Les lignes du haut et du bas se répondent vers le milieu.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "agents",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-scale-ripple",
+      "type": "registry:ui",
+      "title": "Points qui grossissent en ondes",
+      "description": "Les points grandissent et rapetissent en cercles depuis le centre.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/scale-ripple.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/scale-ripple.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Points qui grossissent en ondes",
+        "description": "Les points grandissent et rapetissent en cercles depuis le centre.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "echelle",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-scale-wave",
+      "type": "registry:ui",
+      "title": "Vague de points qui grossissent",
+      "description": "Une vague de points qui gonflent traverse la grille.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/scale-wave.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/scale-wave.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Vague de points qui grossissent",
+        "description": "Une vague de points qui gonflent traverse la grille.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "echelle",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-scale-diag",
+      "type": "registry:ui",
+      "title": "Diagonale de points qui grossissent",
+      "description": "Les points gonflent en diagonale, d'un coin à l'autre.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/scale-diag.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/scale-diag.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Diagonale de points qui grossissent",
+        "description": "Les points gonflent en diagonale, d'un coin à l'autre.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "echelle",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-scale-pop",
+      "type": "registry:ui",
+      "title": "Points qui éclosent au hasard",
+      "description": "Chaque point gonfle et disparaît à son propre rythme.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/scale-pop.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/scale-pop.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Points qui éclosent au hasard",
+        "description": "Chaque point gonfle et disparaît à son propre rythme.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "echelle",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-scale-ring",
+      "type": "registry:ui",
+      "title": "Anneaux de points qui grossissent",
+      "description": "Les anneaux gonflent du bord vers le centre.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/scale-ring.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/scale-ring.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Anneaux de points qui grossissent",
+        "description": "Les anneaux gonflent du bord vers le centre.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "echelle",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-scale-check",
+      "type": "registry:ui",
+      "title": "Damier de points qui grossissent",
+      "description": "Les cases d'un damier gonflent en alternance.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/scale-check.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/scale-check.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Damier de points qui grossissent",
+        "description": "Les cases d'un damier gonflent en alternance.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "echelle",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-twist",
+      "type": "registry:ui",
+      "title": "Torsion",
+      "description": "Les points pivotent en grossissant, en cercles depuis le centre.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/twist.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/twist.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Torsion",
+        "description": "Les points pivotent en grossissant, en cercles depuis le centre.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "rebonds",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-squash",
+      "type": "registry:ui",
+      "title": "Écrasement",
+      "description": "Les points s'écrasent et rebondissent colonne par colonne.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/squash.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/squash.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Écrasement",
+        "description": "Les points s'écrasent et rebondissent colonne par colonne.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "rebonds",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-jelly",
+      "type": "registry:ui",
+      "title": "Gelée",
+      "description": "Les points tremblent comme de la gelée, en diagonale.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/jelly.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/jelly.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Gelée",
+        "description": "Les points tremblent comme de la gelée, en diagonale.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "rebonds",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-pop-rotate",
+      "type": "registry:ui",
+      "title": "Éclosion qui tourne",
+      "description": "Les points jaillissent en tournant, avec un léger dépassement.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/pop-rotate.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/pop-rotate.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Éclosion qui tourne",
+        "description": "Les points jaillissent en tournant, avec un léger dépassement.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "rebonds",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-skew",
+      "type": "registry:ui",
+      "title": "Inclinaison",
+      "description": "Les points s'inclinent ligne par ligne.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/skew.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/skew.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Inclinaison",
+        "description": "Les points s'inclinent ligne par ligne.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "rebonds",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-heartbeat-scale",
+      "type": "registry:ui",
+      "title": "Pouls qui gonfle",
+      "description": "Les points battent en gonflant, du centre vers les bords.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/heartbeat-scale.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/heartbeat-scale.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Pouls qui gonfle",
+        "description": "Les points battent en gonflant, du centre vers les bords.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "rebonds",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-drop",
+      "type": "registry:ui",
+      "title": "Goutte qui tombe",
+      "description": "Les points tombent et rebondissent en cascade.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/drop.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/drop.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Goutte qui tombe",
+        "description": "Les points tombent et rebondissent en cascade.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "rebonds",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-burst",
+      "type": "registry:ui",
+      "title": "Éclatement par paliers",
+      "description": "Une explosion de points part du centre par sauts francs.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/burst.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/burst.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Éclatement par paliers",
+        "description": "Une explosion de points part du centre par sauts francs.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "rebonds",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-spiral-scale",
+      "type": "registry:ui",
+      "title": "Spirale de points qui grossissent",
+      "description": "Les points gonflent un à un en tournant autour du centre.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/spiral-scale.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/spiral-scale.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Spirale de points qui grossissent",
+        "description": "Les points gonflent un à un en tournant autour du centre.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "rebonds",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-zigzag",
+      "type": "registry:ui",
+      "title": "Zigzag",
+      "description": "Les points gonflent en serpentant ligne par ligne.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/zigzag.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/zigzag.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Zigzag",
+        "description": "Les points gonflent en serpentant ligne par ligne.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "rebonds",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-round",
+      "type": "registry:ui",
+      "title": "Mandala rond",
+      "description": "Des cercles de lumière partent du centre.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/round.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/round.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Mandala rond",
+        "description": "Des cercles de lumière partent du centre.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "mandalas",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-square-mandala",
+      "type": "registry:ui",
+      "title": "Mandala carré",
+      "description": "Des carrés de lumière partent du centre.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/square-mandala.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/square-mandala.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Mandala carré",
+        "description": "Des carrés de lumière partent du centre.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "mandalas",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-diamond-mandala",
+      "type": "registry:ui",
+      "title": "Mandala en losange",
+      "description": "Des losanges de lumière partent du centre.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/diamond-mandala.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/diamond-mandala.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Mandala en losange",
+        "description": "Des losanges de lumière partent du centre.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "mandalas",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-cross",
+      "type": "registry:ui",
+      "title": "Croix",
+      "description": "Seule la croix centrale s'allume, du cœur vers ses bras.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/cross.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/cross.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Croix",
+        "description": "Seule la croix centrale s'allume, du cœur vers ses bras.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "mandalas",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-x-diagonal",
+      "type": "registry:ui",
+      "title": "Croix de Saint-André",
+      "description": "Seules les deux diagonales s'allument, du cœur vers les coins.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/x-diagonal.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/x-diagonal.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Croix de Saint-André",
+        "description": "Seules les deux diagonales s'allument, du cœur vers les coins.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "mandalas",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-star-burst",
+      "type": "registry:ui",
+      "title": "Étoile",
+      "description": "Une étoile à huit branches s'allume du centre vers les pointes.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/star-burst.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/star-burst.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Étoile",
+        "description": "Une étoile à huit branches s'allume du centre vers les pointes.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "mandalas",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-petal",
+      "type": "registry:ui",
+      "title": "Pétales",
+      "description": "Un motif de pétales s'illumine depuis le cœur.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/petal.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/petal.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Pétales",
+        "description": "Un motif de pétales s'illumine depuis le cœur.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "mandalas",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-snowflake",
+      "type": "registry:ui",
+      "title": "Flocon",
+      "description": "Un flocon s'illumine depuis le cœur.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/snowflake.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/snowflake.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Flocon",
+        "description": "Un flocon s'illumine depuis le cœur.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "mandalas",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-gear",
+      "type": "registry:ui",
+      "title": "Engrenage",
+      "description": "Une roue dentée s'illumine depuis le moyeu.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/gear.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/gear.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Engrenage",
+        "description": "Une roue dentée s'illumine depuis le moyeu.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "mandalas",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-kaleido",
+      "type": "registry:ui",
+      "title": "Kaléidoscope",
+      "description": "Un motif symétrique change en kaléidoscope.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/kaleido.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/kaleido.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Kaléidoscope",
+        "description": "Un motif symétrique change en kaléidoscope.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "mandalas",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-spiral-mandala",
+      "type": "registry:ui",
+      "title": "Mandala en spirale",
+      "description": "Une spirale symétrique s'enroule autour du centre.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/spiral-mandala.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/spiral-mandala.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Mandala en spirale",
+        "description": "Une spirale symétrique s'enroule autour du centre.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "mandalas",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-pulse-square",
+      "type": "registry:ui",
+      "title": "Carré qui pulse",
+      "description": "Le carré central et son cadre pulsent en alternance.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/pulse-square.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/pulse-square.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Carré qui pulse",
+        "description": "Le carré central et son cadre pulsent en alternance.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "mandalas",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-check-mandala",
+      "type": "registry:ui",
+      "title": "Mandala en damier",
+      "description": "Un damier s'éclaire en anneaux depuis le centre.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/check-mandala.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/check-mandala.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Mandala en damier",
+        "description": "Un damier s'éclaire en anneaux depuis le centre.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "mandalas",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-octagon",
+      "type": "registry:ui",
+      "title": "Octogone",
+      "description": "Un octogone s'illumine depuis le centre.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/octagon.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/octagon.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Octogone",
+        "description": "Un octogone s'illumine depuis le centre.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "mandalas",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-lotus",
+      "type": "registry:ui",
+      "title": "Lotus",
+      "description": "Une fleur de lotus s'ouvre depuis le cœur.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/lotus.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/lotus.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Lotus",
+        "description": "Une fleur de lotus s'ouvre depuis le cœur.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "mandalas",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-front-sweep",
+      "type": "registry:ui",
+      "title": "Front qui balaie",
+      "description": "Un front de lumière traverse la grille et revient.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/front-sweep.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/front-sweep.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Front qui balaie",
+        "description": "Un front de lumière traverse la grille et revient.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "motifs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-ripple-echo",
+      "type": "registry:ui",
+      "title": "Onde et son écho",
+      "description": "Une onde part du centre, suivie de son écho.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/ripple-echo.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/ripple-echo.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Onde et son écho",
+        "description": "Une onde part du centre, suivie de son écho.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "motifs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-pulse-beat",
+      "type": "registry:ui",
+      "title": "Pouls en deux temps",
+      "description": "La grille bat en double pulsation, chaque point sur sa courbe.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/pulse-beat.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/pulse-beat.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Pouls en deux temps",
+        "description": "La grille bat en double pulsation, chaque point sur sa courbe.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "motifs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-raindrop",
+      "type": "registry:ui",
+      "title": "Goutte dans l'eau",
+      "description": "Une goutte tombe et ses ondes s'étalent, chaque point sur sa propre courbe.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/raindrop.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/raindrop.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Goutte dans l'eau",
+        "description": "Une goutte tombe et ses ondes s'étalent, chaque point sur sa propre courbe.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "motifs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-pendulum",
+      "type": "registry:ui",
+      "title": "Pendule",
+      "description": "La lumière se balance d'un bord à l'autre comme un pendule.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/pendulum.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/pendulum.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Pendule",
+        "description": "La lumière se balance d'un bord à l'autre comme un pendule.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "motifs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-firefly",
+      "type": "registry:ui",
+      "title": "Lucioles",
+      "description": "Des points s'allument doucement et s'éteignent, chacun sur son propre rythme.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/firefly.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/firefly.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Lucioles",
+        "description": "Des points s'allument doucement et s'éteignent, chacun sur son propre rythme.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "motifs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-pinwheel",
+      "type": "registry:ui",
+      "title": "Moulinet",
+      "description": "Les bras d'un moulinet tournent autour du centre.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/pinwheel.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/pinwheel.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Moulinet",
+        "description": "Les bras d'un moulinet tournent autour du centre.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "motifs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-domino",
+      "type": "registry:ui",
+      "title": "Dominos",
+      "description": "Les points tombent l'un sur l'autre, s'écrasent, rebondissent et se relèvent.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/domino.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/domino.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Dominos",
+        "description": "Les points tombent l'un sur l'autre, s'écrasent, rebondissent et se relèvent.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "motifs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-corners",
+      "type": "registry:ui",
+      "title": "Coins",
+      "description": "La lumière part des quatre coins vers le centre.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/corners.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/corners.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Coins",
+        "description": "La lumière part des quatre coins vers le centre.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "motifs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    },
+    {
+      "name": "soonish-frame",
+      "type": "registry:ui",
+      "title": "Cadre",
+      "description": "Le cadre s'allume net, tient, puis retombe avec un léger creux.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/soonish-soonish.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/soonish/loaders/frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/soonish/loaders/frame.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Cadre",
+        "description": "Le cadre s'allume net, tient, puis retombe avec un léger creux.",
+        "category": "animations",
+        "source": "soonish",
+        "family": "motifs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Rushikesh Mahajan"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1325 @@
+{
+ "id": "soonish",
+ "name": "soonish",
+ "homepage": "https://soonish.rushikeshmahajan.com",
+ "licence": {
+  "spdx": "MIT",
+  "copyright": "Copyright (c) 2026 Rushikesh Mahajan",
+  "url": "https://github.com/rushikeshmahajann/soonish/blob/20da97a944d5954467d014a0dcaa5b8f58daad0d/LICENSE"
+ },
+ "page": {
+  "route": "soonish",
+  "title": "soonish",
+  "section": "animations",
+  "icon": "soonish",
+  "lead": "des indicateurs de chargement sur une grille de 5 × 5 points, en CSS pur, sans crochet ni JavaScript à l'image : ondes, états d'agent, mandalas, rebonds. Ils prennent la couleur primaire du thème et s'arrêtent avec le mouvement réduit."
+ },
+ "preview": {
+  "size": "sm",
+  "props": {
+   "size": 44,
+   "dotSize": 6,
+   "speed": 0.65
+  },
+  "detailProps": {
+   "size": 96,
+   "dotSize": 14,
+   "speed": 0.65
+  }
+ },
+ "count": 70,
+ "categories": [
+  {
+   "id": "ondes",
+   "label": "Ondes et balayages",
+   "count": 19
+  },
+  {
+   "id": "agents",
+   "label": "États d'agent",
+   "count": 10
+  },
+  {
+   "id": "echelle",
+   "label": "Points qui grossissent",
+   "count": 6
+  },
+  {
+   "id": "rebonds",
+   "label": "Rebonds et torsions",
+   "count": 10
+  },
+  {
+   "id": "mandalas",
+   "label": "Mandalas",
+   "count": 15
+  },
+  {
+   "id": "motifs",
+   "label": "Motifs et champs",
+   "count": 10
+  }
+ ],
+ "items": [
+  {
+   "slug": "sweep",
+   "name": "soonish-sweep",
+   "title": "Balayage de gauche à droite",
+   "description": "Une vague de lumière traverse la grille colonne par colonne.",
+   "category": "ondes",
+   "file": "loaders/sweep.tsx",
+   "files": [
+    "loaders/sweep.tsx"
+   ],
+   "exportName": "SweepLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-points"
+  },
+  {
+   "slug": "sparkle",
+   "name": "soonish-sparkle",
+   "title": "Scintillement aléatoire",
+   "description": "Les points s'allument chacun à leur tour, au hasard, comme des étincelles.",
+   "category": "ondes",
+   "file": "loaders/sparkle.tsx",
+   "files": [
+    "loaders/sparkle.tsx"
+   ],
+   "exportName": "SparkleLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-points"
+  },
+  {
+   "slug": "heartbeat",
+   "name": "soonish-heartbeat",
+   "title": "Battement de cœur",
+   "description": "Toute la grille bat d'un même pouls, deux coups puis un repos.",
+   "category": "ondes",
+   "file": "loaders/heartbeat.tsx",
+   "files": [
+    "loaders/heartbeat.tsx"
+   ],
+   "exportName": "HeartbeatLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-points"
+  },
+  {
+   "slug": "orbit",
+   "name": "soonish-orbit",
+   "title": "Orbite sur le contour",
+   "description": "Une lumière fait le tour du cadre de la grille, le centre reste éteint.",
+   "category": "ondes",
+   "file": "loaders/orbit.tsx",
+   "files": [
+    "loaders/orbit.tsx"
+   ],
+   "exportName": "OrbitLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-points"
+  },
+  {
+   "slug": "breathe",
+   "name": "soonish-breathe",
+   "title": "Respiration en anneaux",
+   "description": "Les anneaux de la grille s'éclairent du bord vers le centre, lentement.",
+   "category": "ondes",
+   "file": "loaders/breathe.tsx",
+   "files": [
+    "loaders/breathe.tsx"
+   ],
+   "exportName": "BreatheLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-points"
+  },
+  {
+   "slug": "stripes",
+   "name": "soonish-stripes",
+   "title": "Rayures obliques",
+   "description": "Des bandes diagonales défilent en continu.",
+   "category": "ondes",
+   "file": "loaders/stripes.tsx",
+   "files": [
+    "loaders/stripes.tsx"
+   ],
+   "exportName": "StripesLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-points"
+  },
+  {
+   "slug": "falling",
+   "name": "soonish-falling",
+   "title": "Chute en pluie fine",
+   "description": "La lumière descend ligne par ligne, légèrement décalée par colonne.",
+   "category": "ondes",
+   "file": "loaders/falling.tsx",
+   "files": [
+    "loaders/falling.tsx"
+   ],
+   "exportName": "FallingLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-points"
+  },
+  {
+   "slug": "plasma",
+   "name": "soonish-plasma",
+   "title": "Plasma lent",
+   "description": "Une onde douce et longue glisse en diagonale sur toute la grille.",
+   "category": "ondes",
+   "file": "loaders/plasma.tsx",
+   "files": [
+    "loaders/plasma.tsx"
+   ],
+   "exportName": "PlasmaLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-points"
+  },
+  {
+   "slug": "loadbar",
+   "name": "soonish-loadbar",
+   "title": "Barre de chargement en points",
+   "description": "La grille se remplit point par point, ligne après ligne.",
+   "category": "ondes",
+   "file": "loaders/loadbar.tsx",
+   "files": [
+    "loaders/loadbar.tsx"
+   ],
+   "exportName": "LoadbarLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-points"
+  },
+  {
+   "slug": "knight-tour",
+   "name": "soonish-knight-tour",
+   "title": "Parcours du cavalier",
+   "description": "La lumière saute de case en case comme le cavalier aux échecs, sans repasser.",
+   "category": "ondes",
+   "file": "loaders/knight-tour.tsx",
+   "files": [
+    "loaders/knight-tour.tsx"
+   ],
+   "exportName": "KnightTourLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-points"
+  },
+  {
+   "slug": "vortex",
+   "name": "soonish-vortex",
+   "title": "Tourbillon",
+   "description": "Une spirale de lumière tourne autour du centre en s'en éloignant.",
+   "category": "ondes",
+   "file": "loaders/vortex.tsx",
+   "files": [
+    "loaders/vortex.tsx"
+   ],
+   "exportName": "VortexLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-points"
+  },
+  {
+   "slug": "sine-wave",
+   "name": "soonish-sine-wave",
+   "title": "Sinusoïde",
+   "description": "Une onde sinusoïdale ondule de gauche à droite.",
+   "category": "ondes",
+   "file": "loaders/sine-wave.tsx",
+   "files": [
+    "loaders/sine-wave.tsx"
+   ],
+   "exportName": "SineWaveLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-points"
+  },
+  {
+   "slug": "life",
+   "name": "soonish-life",
+   "title": "Clignotements de vie",
+   "description": "Des motifs épars s'allument et s'éteignent comme des cellules.",
+   "category": "ondes",
+   "file": "loaders/life.tsx",
+   "files": [
+    "loaders/life.tsx"
+   ],
+   "exportName": "LifeLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-points"
+  },
+  {
+   "slug": "quadrants",
+   "name": "soonish-quadrants",
+   "title": "Quadrants tour à tour",
+   "description": "Les quatre quarts de la grille s'allument l'un après l'autre.",
+   "category": "ondes",
+   "file": "loaders/quadrants.tsx",
+   "files": [
+    "loaders/quadrants.tsx"
+   ],
+   "exportName": "QuadrantsLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-points"
+  },
+  {
+   "slug": "crossfade",
+   "name": "soonish-crossfade",
+   "title": "Fondu en croix",
+   "description": "Les deux diagonales se croisent et se répondent en fondu.",
+   "category": "ondes",
+   "file": "loaders/crossfade.tsx",
+   "files": [
+    "loaders/crossfade.tsx"
+   ],
+   "exportName": "CrossfadeLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-points"
+  },
+  {
+   "slug": "glider",
+   "name": "soonish-glider",
+   "title": "Planeur par paliers",
+   "description": "Une diagonale avance par sauts francs.",
+   "category": "ondes",
+   "file": "loaders/glider.tsx",
+   "files": [
+    "loaders/glider.tsx"
+   ],
+   "exportName": "GliderLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-points"
+  },
+  {
+   "slug": "pong",
+   "name": "soonish-pong",
+   "title": "Balle de pong",
+   "description": "Un point rebondit en diagonale contre les bords de la grille.",
+   "category": "ondes",
+   "file": "loaders/pong.tsx",
+   "files": [
+    "loaders/pong.tsx"
+   ],
+   "exportName": "PongLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-points"
+  },
+  {
+   "slug": "concentric",
+   "name": "soonish-concentric",
+   "title": "Carrés concentriques",
+   "description": "Les anneaux carrés s'allument en alternance, du centre au bord.",
+   "category": "ondes",
+   "file": "loaders/concentric.tsx",
+   "files": [
+    "loaders/concentric.tsx"
+   ],
+   "exportName": "ConcentricLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-points"
+  },
+  {
+   "slug": "twin-spirals",
+   "name": "soonish-twin-spirals",
+   "title": "Spirales jumelles",
+   "description": "Deux bras de spirale tournent ensemble autour du centre.",
+   "category": "ondes",
+   "file": "loaders/twin-spirals.tsx",
+   "files": [
+    "loaders/twin-spirals.tsx"
+   ],
+   "exportName": "TwinSpiralsLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-points"
+  },
+  {
+   "slug": "thinking",
+   "name": "soonish-thinking",
+   "title": "Réflexion",
+   "description": "Une houle douce monte et descend : l'agent réfléchit.",
+   "category": "agents",
+   "file": "loaders/thinking.tsx",
+   "files": [
+    "loaders/thinking.tsx"
+   ],
+   "exportName": "ThinkingLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-interface"
+  },
+  {
+   "slug": "searching",
+   "name": "soonish-searching",
+   "title": "Recherche",
+   "description": "Un faisceau descend la grille en s'élargissant depuis le milieu : l'agent cherche.",
+   "category": "agents",
+   "file": "loaders/searching.tsx",
+   "files": [
+    "loaders/searching.tsx"
+   ],
+   "exportName": "SearchingLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-interface"
+  },
+  {
+   "slug": "finding",
+   "name": "soonish-finding",
+   "title": "Trouvé",
+   "description": "La lumière converge du bord vers le centre : l'agent a trouvé.",
+   "category": "agents",
+   "file": "loaders/finding.tsx",
+   "files": [
+    "loaders/finding.tsx"
+   ],
+   "exportName": "FindingLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-interface"
+  },
+  {
+   "slug": "consolidating",
+   "name": "soonish-consolidating",
+   "title": "Consolidation",
+   "description": "Les anneaux se resserrent vers le cœur : l'agent rassemble.",
+   "category": "agents",
+   "file": "loaders/consolidating.tsx",
+   "files": [
+    "loaders/consolidating.tsx"
+   ],
+   "exportName": "ConsolidatingLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-interface"
+  },
+  {
+   "slug": "streaming",
+   "name": "soonish-streaming",
+   "title": "Flux",
+   "description": "Des lignes défilent vers la droite en léger décalage : la réponse arrive.",
+   "category": "agents",
+   "file": "loaders/streaming.tsx",
+   "files": [
+    "loaders/streaming.tsx"
+   ],
+   "exportName": "StreamingLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-interface"
+  },
+  {
+   "slug": "reasoning",
+   "name": "soonish-reasoning",
+   "title": "Raisonnement",
+   "description": "La lumière va des bords vers le centre et revient, en miroir.",
+   "category": "agents",
+   "file": "loaders/reasoning.tsx",
+   "files": [
+    "loaders/reasoning.tsx"
+   ],
+   "exportName": "ReasoningLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-interface"
+  },
+  {
+   "slug": "indexing",
+   "name": "soonish-indexing",
+   "title": "Indexation",
+   "description": "Une colonne de lumière parcourt la grille avec un décalage par ligne.",
+   "category": "agents",
+   "file": "loaders/indexing.tsx",
+   "files": [
+    "loaders/indexing.tsx"
+   ],
+   "exportName": "IndexingLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-interface"
+  },
+  {
+   "slug": "connecting",
+   "name": "soonish-connecting",
+   "title": "Connexion",
+   "description": "Des points alternés s'allument du centre vers l'extérieur.",
+   "category": "agents",
+   "file": "loaders/connecting.tsx",
+   "files": [
+    "loaders/connecting.tsx"
+   ],
+   "exportName": "ConnectingLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-interface"
+  },
+  {
+   "slug": "generating",
+   "name": "soonish-generating",
+   "title": "Génération",
+   "description": "La grille se compose point par point, de haut en bas.",
+   "category": "agents",
+   "file": "loaders/generating.tsx",
+   "files": [
+    "loaders/generating.tsx"
+   ],
+   "exportName": "GeneratingLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-interface"
+  },
+  {
+   "slug": "reflecting",
+   "name": "soonish-reflecting",
+   "title": "Retour sur soi",
+   "description": "Les lignes du haut et du bas se répondent vers le milieu.",
+   "category": "agents",
+   "file": "loaders/reflecting.tsx",
+   "files": [
+    "loaders/reflecting.tsx"
+   ],
+   "exportName": "ReflectingLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-interface"
+  },
+  {
+   "slug": "scale-ripple",
+   "name": "soonish-scale-ripple",
+   "title": "Points qui grossissent en ondes",
+   "description": "Les points grandissent et rapetissent en cercles depuis le centre.",
+   "category": "echelle",
+   "file": "loaders/scale-ripple.tsx",
+   "files": [
+    "loaders/scale-ripple.tsx"
+   ],
+   "exportName": "ScaleRippleLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-points"
+  },
+  {
+   "slug": "scale-wave",
+   "name": "soonish-scale-wave",
+   "title": "Vague de points qui grossissent",
+   "description": "Une vague de points qui gonflent traverse la grille.",
+   "category": "echelle",
+   "file": "loaders/scale-wave.tsx",
+   "files": [
+    "loaders/scale-wave.tsx"
+   ],
+   "exportName": "ScaleWaveLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-points"
+  },
+  {
+   "slug": "scale-diag",
+   "name": "soonish-scale-diag",
+   "title": "Diagonale de points qui grossissent",
+   "description": "Les points gonflent en diagonale, d'un coin à l'autre.",
+   "category": "echelle",
+   "file": "loaders/scale-diag.tsx",
+   "files": [
+    "loaders/scale-diag.tsx"
+   ],
+   "exportName": "ScaleDiagLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-points"
+  },
+  {
+   "slug": "scale-pop",
+   "name": "soonish-scale-pop",
+   "title": "Points qui éclosent au hasard",
+   "description": "Chaque point gonfle et disparaît à son propre rythme.",
+   "category": "echelle",
+   "file": "loaders/scale-pop.tsx",
+   "files": [
+    "loaders/scale-pop.tsx"
+   ],
+   "exportName": "ScalePopLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-points"
+  },
+  {
+   "slug": "scale-ring",
+   "name": "soonish-scale-ring",
+   "title": "Anneaux de points qui grossissent",
+   "description": "Les anneaux gonflent du bord vers le centre.",
+   "category": "echelle",
+   "file": "loaders/scale-ring.tsx",
+   "files": [
+    "loaders/scale-ring.tsx"
+   ],
+   "exportName": "ScaleRingLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-points"
+  },
+  {
+   "slug": "scale-check",
+   "name": "soonish-scale-check",
+   "title": "Damier de points qui grossissent",
+   "description": "Les cases d'un damier gonflent en alternance.",
+   "category": "echelle",
+   "file": "loaders/scale-check.tsx",
+   "files": [
+    "loaders/scale-check.tsx"
+   ],
+   "exportName": "ScaleCheckLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-points"
+  },
+  {
+   "slug": "twist",
+   "name": "soonish-twist",
+   "title": "Torsion",
+   "description": "Les points pivotent en grossissant, en cercles depuis le centre.",
+   "category": "rebonds",
+   "file": "loaders/twist.tsx",
+   "files": [
+    "loaders/twist.tsx"
+   ],
+   "exportName": "TwistLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-points"
+  },
+  {
+   "slug": "squash",
+   "name": "soonish-squash",
+   "title": "Écrasement",
+   "description": "Les points s'écrasent et rebondissent colonne par colonne.",
+   "category": "rebonds",
+   "file": "loaders/squash.tsx",
+   "files": [
+    "loaders/squash.tsx"
+   ],
+   "exportName": "SquashLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-points"
+  },
+  {
+   "slug": "jelly",
+   "name": "soonish-jelly",
+   "title": "Gelée",
+   "description": "Les points tremblent comme de la gelée, en diagonale.",
+   "category": "rebonds",
+   "file": "loaders/jelly.tsx",
+   "files": [
+    "loaders/jelly.tsx"
+   ],
+   "exportName": "JellyLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-points"
+  },
+  {
+   "slug": "pop-rotate",
+   "name": "soonish-pop-rotate",
+   "title": "Éclosion qui tourne",
+   "description": "Les points jaillissent en tournant, avec un léger dépassement.",
+   "category": "rebonds",
+   "file": "loaders/pop-rotate.tsx",
+   "files": [
+    "loaders/pop-rotate.tsx"
+   ],
+   "exportName": "PopRotateLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-points"
+  },
+  {
+   "slug": "skew",
+   "name": "soonish-skew",
+   "title": "Inclinaison",
+   "description": "Les points s'inclinent ligne par ligne.",
+   "category": "rebonds",
+   "file": "loaders/skew.tsx",
+   "files": [
+    "loaders/skew.tsx"
+   ],
+   "exportName": "SkewLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-points"
+  },
+  {
+   "slug": "heartbeat-scale",
+   "name": "soonish-heartbeat-scale",
+   "title": "Pouls qui gonfle",
+   "description": "Les points battent en gonflant, du centre vers les bords.",
+   "category": "rebonds",
+   "file": "loaders/heartbeat-scale.tsx",
+   "files": [
+    "loaders/heartbeat-scale.tsx"
+   ],
+   "exportName": "HeartbeatScaleLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-points"
+  },
+  {
+   "slug": "drop",
+   "name": "soonish-drop",
+   "title": "Goutte qui tombe",
+   "description": "Les points tombent et rebondissent en cascade.",
+   "category": "rebonds",
+   "file": "loaders/drop.tsx",
+   "files": [
+    "loaders/drop.tsx"
+   ],
+   "exportName": "DropLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-points"
+  },
+  {
+   "slug": "burst",
+   "name": "soonish-burst",
+   "title": "Éclatement par paliers",
+   "description": "Une explosion de points part du centre par sauts francs.",
+   "category": "rebonds",
+   "file": "loaders/burst.tsx",
+   "files": [
+    "loaders/burst.tsx"
+   ],
+   "exportName": "BurstLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-points"
+  },
+  {
+   "slug": "spiral-scale",
+   "name": "soonish-spiral-scale",
+   "title": "Spirale de points qui grossissent",
+   "description": "Les points gonflent un à un en tournant autour du centre.",
+   "category": "rebonds",
+   "file": "loaders/spiral-scale.tsx",
+   "files": [
+    "loaders/spiral-scale.tsx"
+   ],
+   "exportName": "SpiralScaleLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-points"
+  },
+  {
+   "slug": "zigzag",
+   "name": "soonish-zigzag",
+   "title": "Zigzag",
+   "description": "Les points gonflent en serpentant ligne par ligne.",
+   "category": "rebonds",
+   "file": "loaders/zigzag.tsx",
+   "files": [
+    "loaders/zigzag.tsx"
+   ],
+   "exportName": "ZigzagLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-points"
+  },
+  {
+   "slug": "round",
+   "name": "soonish-round",
+   "title": "Mandala rond",
+   "description": "Des cercles de lumière partent du centre.",
+   "category": "mandalas",
+   "file": "loaders/round.tsx",
+   "files": [
+    "loaders/round.tsx"
+   ],
+   "exportName": "RoundLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-formes"
+  },
+  {
+   "slug": "square-mandala",
+   "name": "soonish-square-mandala",
+   "title": "Mandala carré",
+   "description": "Des carrés de lumière partent du centre.",
+   "category": "mandalas",
+   "file": "loaders/square-mandala.tsx",
+   "files": [
+    "loaders/square-mandala.tsx"
+   ],
+   "exportName": "SquareMandalaLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-formes"
+  },
+  {
+   "slug": "diamond-mandala",
+   "name": "soonish-diamond-mandala",
+   "title": "Mandala en losange",
+   "description": "Des losanges de lumière partent du centre.",
+   "category": "mandalas",
+   "file": "loaders/diamond-mandala.tsx",
+   "files": [
+    "loaders/diamond-mandala.tsx"
+   ],
+   "exportName": "DiamondMandalaLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-formes"
+  },
+  {
+   "slug": "cross",
+   "name": "soonish-cross",
+   "title": "Croix",
+   "description": "Seule la croix centrale s'allume, du cœur vers ses bras.",
+   "category": "mandalas",
+   "file": "loaders/cross.tsx",
+   "files": [
+    "loaders/cross.tsx"
+   ],
+   "exportName": "CrossLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-formes"
+  },
+  {
+   "slug": "x-diagonal",
+   "name": "soonish-x-diagonal",
+   "title": "Croix de Saint-André",
+   "description": "Seules les deux diagonales s'allument, du cœur vers les coins.",
+   "category": "mandalas",
+   "file": "loaders/x-diagonal.tsx",
+   "files": [
+    "loaders/x-diagonal.tsx"
+   ],
+   "exportName": "XDiagonalLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-formes"
+  },
+  {
+   "slug": "star-burst",
+   "name": "soonish-star-burst",
+   "title": "Étoile",
+   "description": "Une étoile à huit branches s'allume du centre vers les pointes.",
+   "category": "mandalas",
+   "file": "loaders/star-burst.tsx",
+   "files": [
+    "loaders/star-burst.tsx"
+   ],
+   "exportName": "StarBurstLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-formes"
+  },
+  {
+   "slug": "petal",
+   "name": "soonish-petal",
+   "title": "Pétales",
+   "description": "Un motif de pétales s'illumine depuis le cœur.",
+   "category": "mandalas",
+   "file": "loaders/petal.tsx",
+   "files": [
+    "loaders/petal.tsx"
+   ],
+   "exportName": "PetalLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-formes"
+  },
+  {
+   "slug": "snowflake",
+   "name": "soonish-snowflake",
+   "title": "Flocon",
+   "description": "Un flocon s'illumine depuis le cœur.",
+   "category": "mandalas",
+   "file": "loaders/snowflake.tsx",
+   "files": [
+    "loaders/snowflake.tsx"
+   ],
+   "exportName": "SnowflakeLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-formes"
+  },
+  {
+   "slug": "gear",
+   "name": "soonish-gear",
+   "title": "Engrenage",
+   "description": "Une roue dentée s'illumine depuis le moyeu.",
+   "category": "mandalas",
+   "file": "loaders/gear.tsx",
+   "files": [
+    "loaders/gear.tsx"
+   ],
+   "exportName": "GearLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-formes"
+  },
+  {
+   "slug": "kaleido",
+   "name": "soonish-kaleido",
+   "title": "Kaléidoscope",
+   "description": "Un motif symétrique change en kaléidoscope.",
+   "category": "mandalas",
+   "file": "loaders/kaleido.tsx",
+   "files": [
+    "loaders/kaleido.tsx"
+   ],
+   "exportName": "KaleidoLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-formes"
+  },
+  {
+   "slug": "spiral-mandala",
+   "name": "soonish-spiral-mandala",
+   "title": "Mandala en spirale",
+   "description": "Une spirale symétrique s'enroule autour du centre.",
+   "category": "mandalas",
+   "file": "loaders/spiral-mandala.tsx",
+   "files": [
+    "loaders/spiral-mandala.tsx"
+   ],
+   "exportName": "SpiralMandalaLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-formes"
+  },
+  {
+   "slug": "pulse-square",
+   "name": "soonish-pulse-square",
+   "title": "Carré qui pulse",
+   "description": "Le carré central et son cadre pulsent en alternance.",
+   "category": "mandalas",
+   "file": "loaders/pulse-square.tsx",
+   "files": [
+    "loaders/pulse-square.tsx"
+   ],
+   "exportName": "PulseSquareLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-formes"
+  },
+  {
+   "slug": "check-mandala",
+   "name": "soonish-check-mandala",
+   "title": "Mandala en damier",
+   "description": "Un damier s'éclaire en anneaux depuis le centre.",
+   "category": "mandalas",
+   "file": "loaders/check-mandala.tsx",
+   "files": [
+    "loaders/check-mandala.tsx"
+   ],
+   "exportName": "CheckMandalaLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-formes"
+  },
+  {
+   "slug": "octagon",
+   "name": "soonish-octagon",
+   "title": "Octogone",
+   "description": "Un octogone s'illumine depuis le centre.",
+   "category": "mandalas",
+   "file": "loaders/octagon.tsx",
+   "files": [
+    "loaders/octagon.tsx"
+   ],
+   "exportName": "OctagonLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-formes"
+  },
+  {
+   "slug": "lotus",
+   "name": "soonish-lotus",
+   "title": "Lotus",
+   "description": "Une fleur de lotus s'ouvre depuis le cœur.",
+   "category": "mandalas",
+   "file": "loaders/lotus.tsx",
+   "files": [
+    "loaders/lotus.tsx"
+   ],
+   "exportName": "LotusLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-formes"
+  },
+  {
+   "slug": "front-sweep",
+   "name": "soonish-front-sweep",
+   "title": "Front qui balaie",
+   "description": "Un front de lumière traverse la grille et revient.",
+   "category": "motifs",
+   "file": "loaders/front-sweep.tsx",
+   "files": [
+    "loaders/front-sweep.tsx"
+   ],
+   "exportName": "FrontSweepLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-ondes"
+  },
+  {
+   "slug": "ripple-echo",
+   "name": "soonish-ripple-echo",
+   "title": "Onde et son écho",
+   "description": "Une onde part du centre, suivie de son écho.",
+   "category": "motifs",
+   "file": "loaders/ripple-echo.tsx",
+   "files": [
+    "loaders/ripple-echo.tsx"
+   ],
+   "exportName": "RippleEchoLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-ondes"
+  },
+  {
+   "slug": "pulse-beat",
+   "name": "soonish-pulse-beat",
+   "title": "Pouls en deux temps",
+   "description": "La grille bat en double pulsation, chaque point sur sa courbe.",
+   "category": "motifs",
+   "file": "loaders/pulse-beat.tsx",
+   "files": [
+    "loaders/pulse-beat.tsx"
+   ],
+   "exportName": "PulseBeatLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-ondes"
+  },
+  {
+   "slug": "raindrop",
+   "name": "soonish-raindrop",
+   "title": "Goutte dans l'eau",
+   "description": "Une goutte tombe et ses ondes s'étalent, chaque point sur sa propre courbe.",
+   "category": "motifs",
+   "file": "loaders/raindrop.tsx",
+   "files": [
+    "loaders/raindrop.tsx"
+   ],
+   "exportName": "RaindropLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-ondes"
+  },
+  {
+   "slug": "pendulum",
+   "name": "soonish-pendulum",
+   "title": "Pendule",
+   "description": "La lumière se balance d'un bord à l'autre comme un pendule.",
+   "category": "motifs",
+   "file": "loaders/pendulum.tsx",
+   "files": [
+    "loaders/pendulum.tsx"
+   ],
+   "exportName": "PendulumLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-ondes"
+  },
+  {
+   "slug": "firefly",
+   "name": "soonish-firefly",
+   "title": "Lucioles",
+   "description": "Des points s'allument doucement et s'éteignent, chacun sur son propre rythme.",
+   "category": "motifs",
+   "file": "loaders/firefly.tsx",
+   "files": [
+    "loaders/firefly.tsx"
+   ],
+   "exportName": "FireflyLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-ondes"
+  },
+  {
+   "slug": "pinwheel",
+   "name": "soonish-pinwheel",
+   "title": "Moulinet",
+   "description": "Les bras d'un moulinet tournent autour du centre.",
+   "category": "motifs",
+   "file": "loaders/pinwheel.tsx",
+   "files": [
+    "loaders/pinwheel.tsx"
+   ],
+   "exportName": "PinwheelLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-ondes"
+  },
+  {
+   "slug": "domino",
+   "name": "soonish-domino",
+   "title": "Dominos",
+   "description": "Les points tombent l'un sur l'autre, s'écrasent, rebondissent et se relèvent.",
+   "category": "motifs",
+   "file": "loaders/domino.tsx",
+   "files": [
+    "loaders/domino.tsx"
+   ],
+   "exportName": "DominoLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-ondes"
+  },
+  {
+   "slug": "corners",
+   "name": "soonish-corners",
+   "title": "Coins",
+   "description": "La lumière part des quatre coins vers le centre.",
+   "category": "motifs",
+   "file": "loaders/corners.tsx",
+   "files": [
+    "loaders/corners.tsx"
+   ],
+   "exportName": "CornersLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-ondes"
+  },
+  {
+   "slug": "frame",
+   "name": "soonish-frame",
+   "title": "Cadre",
+   "description": "Le cadre s'allume net, tient, puis retombe avec un léger creux.",
+   "category": "motifs",
+   "file": "loaders/frame.tsx",
+   "files": [
+    "loaders/frame.tsx"
+   ],
+   "exportName": "FrameLoader",
+   "dependencies": [],
+   "needs": [
+    "soonish"
+   ],
+   "preview": true,
+   "usage": "ch-ondes"
+  }
+ ]
+}

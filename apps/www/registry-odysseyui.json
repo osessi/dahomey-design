@@ -1,0 +1,345 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dahomey",
+  "homepage": "https://design.dahomey.dev",
+  "items": [
+    {
+      "name": "odyssey-thought-chain",
+      "type": "registry:ui",
+      "title": "Chaîne de réflexion",
+      "description": "Les étapes d'un raisonnement d'agent, faites, en cours ou à venir, chacune repliable avec ses sous-points, la ligne de progression et un titre qui scintille pendant le travail.",
+      "dependencies": [
+        "motion",
+        "lucide-react",
+        "@radix-ui/react-collapsible"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/odyssey-badge.json",
+        "https://design.dahomey.dev/r/odyssey-text-shimmer.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/odysseyui/ai/thought-chain.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/odysseyui/ai/thought-chain.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Chaîne de réflexion",
+        "description": "Les étapes d'un raisonnement d'agent, faites, en cours ou à venir, chacune repliable avec ses sous-points, la ligne de progression et un titre qui scintille pendant le travail.",
+        "category": "composants",
+        "source": "odysseyui",
+        "family": "ia",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "No licence published by the author; imported with the owner's decision of 7 Dec 2026, author credited: Shr3kx (Odyssey UI), https://github.com/shr3kx/odysseyUI"
+      }
+    },
+    {
+      "name": "odyssey-token-usage",
+      "type": "registry:ui",
+      "title": "Consommation de jetons",
+      "description": "Une carte qui détaille les jetons d'entrée et de sortie, leur coût, la part de chacun sur une barre, et le découpage de la consigne en jetons, avec une infobulle par type.",
+      "dependencies": [
+        "lucide-react",
+        "class-variance-authority"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/card.json",
+        "https://design.dahomey.dev/r/tooltip.json",
+        "https://design.dahomey.dev/r/odyssey-badge.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/odysseyui/ai/token-usage.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/odysseyui/ai/token-usage.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Consommation de jetons",
+        "description": "Une carte qui détaille les jetons d'entrée et de sortie, leur coût, la part de chacun sur une barre, et le découpage de la consigne en jetons, avec une infobulle par type.",
+        "category": "composants",
+        "source": "odysseyui",
+        "family": "ia",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "No licence published by the author; imported with the owner's decision of 7 Dec 2026, author credited: Shr3kx (Odyssey UI), https://github.com/shr3kx/odysseyUI"
+      }
+    },
+    {
+      "name": "odyssey-pricing-1",
+      "type": "registry:ui",
+      "title": "Tarifs à chiffres roulants",
+      "description": "Trois formules dans une grille à filets, repères en croix autour de la formule mise en avant, et des prix dont les chiffres roulent au passage à la facturation annuelle.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/button.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/odysseyui/pricings/pricing-1.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/odysseyui/pricings/pricing-1.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Tarifs à chiffres roulants",
+        "description": "Trois formules dans une grille à filets, repères en croix autour de la formule mise en avant, et des prix dont les chiffres roulent au passage à la facturation annuelle.",
+        "category": "composants",
+        "source": "odysseyui",
+        "family": "tarifs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "No licence published by the author; imported with the owner's decision of 7 Dec 2026, author credited: Shr3kx (Odyssey UI), https://github.com/shr3kx/odysseyUI"
+      }
+    },
+    {
+      "name": "odyssey-pricing-3",
+      "type": "registry:ui",
+      "title": "Tarifs à formule surélevée",
+      "description": "Trois colonnes asymétriques : la formule conseillée posée dans un encart surélevé avec son badge, l'offre entreprise sur devis.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/button.json",
+        "https://design.dahomey.dev/r/odyssey-badge.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/odysseyui/pricings/pricing-3.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/odysseyui/pricings/pricing-3.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Tarifs à formule surélevée",
+        "description": "Trois colonnes asymétriques : la formule conseillée posée dans un encart surélevé avec son badge, l'offre entreprise sur devis.",
+        "category": "composants",
+        "source": "odysseyui",
+        "family": "tarifs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "No licence published by the author; imported with the owner's decision of 7 Dec 2026, author credited: Shr3kx (Odyssey UI), https://github.com/shr3kx/odysseyUI"
+      }
+    },
+    {
+      "name": "odyssey-pricing-4",
+      "type": "registry:ui",
+      "title": "Tarifs en cartes teintées",
+      "description": "Trois cartes teintées aux couleurs du thème, étiquettes, lignes d'informations en pointillés et prix qui roulent au changement de facturation.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/button.json",
+        "https://design.dahomey.dev/r/odyssey-badge.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/odysseyui/pricings/pricing-4.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/odysseyui/pricings/pricing-4.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Tarifs en cartes teintées",
+        "description": "Trois cartes teintées aux couleurs du thème, étiquettes, lignes d'informations en pointillés et prix qui roulent au changement de facturation.",
+        "category": "composants",
+        "source": "odysseyui",
+        "family": "tarifs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "No licence published by the author; imported with the owner's decision of 7 Dec 2026, author credited: Shr3kx (Odyssey UI), https://github.com/shr3kx/odysseyUI"
+      }
+    },
+    {
+      "name": "odyssey-tree-filter",
+      "type": "registry:ui",
+      "title": "Filtre arborescent",
+      "description": "Un filtre en arbre avec recherche en direct, groupes qui se déplient, cases à trois états (cochée, partielle, vide) et compteurs.",
+      "dependencies": [
+        "motion",
+        "lucide-react",
+        "@radix-ui/react-collapsible"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/odysseyui/primitives/tree-filter.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/odysseyui/primitives/tree-filter.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Filtre arborescent",
+        "description": "Un filtre en arbre avec recherche en direct, groupes qui se déplient, cases à trois états (cochée, partielle, vide) et compteurs.",
+        "category": "composants",
+        "source": "odysseyui",
+        "family": "filtres",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "No licence published by the author; imported with the owner's decision of 7 Dec 2026, author credited: Shr3kx (Odyssey UI), https://github.com/shr3kx/odysseyUI"
+      }
+    },
+    {
+      "name": "odyssey-text-shimmer",
+      "type": "registry:ui",
+      "title": "components-texts-text-shimmer",
+      "description": "Sleek text shimmer effect.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/odysseyui/texts/text-shimmer.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/odysseyui/texts/text-shimmer.tsx"
+        }
+      ],
+      "meta": {
+        "title": "components-texts-text-shimmer",
+        "description": "Sleek text shimmer effect.",
+        "category": "composants",
+        "source": "odysseyui",
+        "family": "ia",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "No licence published by the author; imported with the owner's decision of 7 Dec 2026, author credited: Shr3kx (Odyssey UI), https://github.com/shr3kx/odysseyUI",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "odyssey-badge",
+      "type": "registry:ui",
+      "title": "components-ui-badge",
+      "description": "A badge component with semantic and color variants built on Base UI.",
+      "dependencies": [
+        "@base-ui/react",
+        "class-variance-authority"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/odysseyui/ui/badge.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/odysseyui/ui/badge.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "components-ui-badge",
+        "description": "A badge component with semantic and color variants built on Base UI.",
+        "category": "composants",
+        "source": "odysseyui",
+        "family": "tarifs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "No licence published by the author; imported with the owner's decision of 7 Dec 2026, author credited: Shr3kx (Odyssey UI), https://github.com/shr3kx/odysseyUI"
+      }
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+/**
+ * Features 13, from Calm UI (https://calmui.dev).
+ * Copyright 2025 Calm UI. MIT licence.
+ * Adapted for Dahomey Design: Dahomey tokens and paths. See THIRD_PARTY.md.
+ */
+
+const features = [
+  {
+    title: "Blazing Fast Performance",
+    description: "Optimized for speed with minimal loading times.",
+    image: "/demo-media/render-cup.webp",
+  },
+  {
+    title: "Fully Customizable",
+    description: "Tailor every component to match your brand or workflow.",
+    image: "/demo-media/render-envelope.webp",
+  },
+  {
+    title: "Developer-Friendly",
+    description: "Built with clean, modern code and best practices in mind.",
+    image: "/demo-media/render-cup.webp",
+  },
+  {
+    title: "Responsive by Default",
+    description:
+      "Every component is designed to look great on all screen sizes.",
+    image: "/demo-media/render-hut.webp",
+  },
+  {
+    title: "Accessible for Everyone",
+    description: "Built with accessibility best practices in mind.",
+    image: "/demo-media/render-calabash.webp",
+  },
+  {
+    title: "Seamless Integration",
+    description: "Easily connect with your favorite tools, APIs, and services.",
+    image: "/demo-media/render-laptop.webp",
+  },
+];
+
+const Features = () => {
+  return (
+    <div className="mx-auto flex max-w-7xl flex-col px-6 py-20">
+      <h2 className="text-pretty text-center font-medium text-4xl tracking-tight">
+        Built with intention
+      </h2>
+      <p className="mt-3 text-pretty text-center text-muted-foreground text-xl -tracking-[0.01em] sm:text-2xl">
+        Carefully structured blocks that feel right in projects
+      </p>
+
+      <div className="mx-auto mt-16 grid max-w-6xl grid-cols-1 gap-6 sm:mt-20 sm:grid-cols-2 lg:grid-cols-3">
+        {features.map((feature, index) => (
+          <div className="rounded-lg border border-border/80" key={index}>
+            <div className="mask-b-from-70% dark:mask-b-from-40% aspect-square w-full rounded-t-lg">
+              <img
+                alt=""
+                className="size-full rounded-t-lg object-cover"
+                src={feature.image}
+              />
+            </div>
+
+            <div className="-mt-3 p-6 pt-0">
+              <h3 className="font-medium text-xl tracking-[-0.005em]">
+                {feature.title}
+              </h3>
+              <p className="mt-2 text-foreground/80 text-lg">
+                {feature.description}
+              </p>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+};
+
+export default Features;

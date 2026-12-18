@@ -1,0 +1,1096 @@
+{
+ "id": "geturui",
+ "name": "GetUrUI",
+ "homepage": "https://geturui.com",
+ "licence": {
+  "spdx": "MIT",
+  "copyright": "Copyright (c) 2026 geturui.com",
+  "url": "https://geturui.com/legal/license"
+ },
+ "page": {
+  "route": "geturui",
+  "title": "GetUrUI",
+  "section": "composants",
+  "icon": "geturui",
+  "lead": "la bibliothèque libre de GetUrUI : blocs de page, cartes d'application composées (articles, avis, messagerie, réglages, tableaux de bord) et graphiques, tous animés au ressort. Chaque élément arrive avec son contenu d'exemple et s'installe avec les primitives qu'il utilise."
+ },
+ "preview": {
+  "size": "md",
+  "interactive": true,
+  "categorySize": {
+   "blocs": "lg",
+   "graphiques": "lg"
+  },
+  "categoryWidth": {
+   "blocs": 1200,
+   "contenus": 540,
+   "messagerie": 440,
+   "tableaux": 460,
+   "reglages": 440,
+   "graphiques": 680
+  },
+  "categoryFrame": {}
+ },
+ "count": 49,
+ "categories": [
+  {
+   "id": "blocs",
+   "label": "Blocs de page",
+   "count": 10
+  },
+  {
+   "id": "contenus",
+   "label": "Articles, avis et publications",
+   "count": 12
+  },
+  {
+   "id": "messagerie",
+   "label": "Messagerie",
+   "count": 4
+  },
+  {
+   "id": "tableaux",
+   "label": "Tableaux de bord et accueil",
+   "count": 10
+  },
+  {
+   "id": "reglages",
+   "label": "Réglages et menus",
+   "count": 8
+  },
+  {
+   "id": "graphiques",
+   "label": "Graphiques",
+   "count": 5
+  }
+ ],
+ "items": [
+  {
+   "slug": "blog-cards-editorial",
+   "name": "geturui-blog-cards-editorial",
+   "title": "Carte d'article éditoriale",
+   "description": "Carte d'article avec couverture typographique dessinée dont les calques bougent sous le pointeur, catégorie, extrait et signature.",
+   "category": "contenus",
+   "file": "examples/blog-cards/editorial.tsx",
+   "files": [
+    "examples/blog-cards/editorial.tsx"
+   ],
+   "exportName": "EditorialBlogCard",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "blocs-blog"
+  },
+  {
+   "slug": "blog-cards-compact-list",
+   "name": "geturui-blog-cards-compact-list",
+   "title": "Liste d'articles avec anneaux de lecture",
+   "description": "Liste d'articles avec anneaux de progression de lecture, surlignage qui glisse d'une ligne à l'autre et navigation aux flèches.",
+   "category": "contenus",
+   "file": "examples/blog-cards/compact-list.tsx",
+   "files": [
+    "examples/blog-cards/compact-list.tsx"
+   ],
+   "exportName": "CompactBlogList",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "blocs-blog"
+  },
+  {
+   "slug": "blog-cards-featured-split",
+   "name": "geturui-blog-cards-featured-split",
+   "title": "Carte de série d'articles",
+   "description": "Carte partagée pour une série en plusieurs parties : on passe d'une partie à l'autre, l'illustration et le texte se fondent dans le sens du déplacement.",
+   "category": "contenus",
+   "file": "examples/blog-cards/featured-split.tsx",
+   "files": [
+    "examples/blog-cards/featured-split.tsx"
+   ],
+   "exportName": "FeaturedBlogCard",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "blocs-blog"
+  },
+  {
+   "slug": "blog-cards-author",
+   "name": "geturui-blog-cards-author",
+   "title": "Carte d'article signée",
+   "description": "Carte centrée sur l'auteur avec citation en exergue, marque-page qui rebondit et compte, et action de copie du lien.",
+   "category": "contenus",
+   "file": "examples/blog-cards/author.tsx",
+   "files": [
+    "examples/blog-cards/author.tsx"
+   ],
+   "exportName": "AuthorBlogCard",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "blocs-blog"
+  },
+  {
+   "slug": "chat-bubbles-support-thread",
+   "name": "geturui-chat-bubbles-support-thread",
+   "title": "Conversation d'assistance",
+   "description": "Conversation avec le support : bulles groupées, réponses rapides en puces et indicateur de saisie avant chaque réponse.",
+   "category": "messagerie",
+   "file": "examples/chat-bubbles/support-thread.tsx",
+   "files": [
+    "examples/chat-bubbles/support-thread.tsx"
+   ],
+   "exportName": "SupportThread",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "col-messagerie"
+  },
+  {
+   "slug": "chat-bubbles-group-reactions",
+   "name": "geturui-chat-bubbles-group-reactions",
+   "title": "Discussion de groupe avec réactions",
+   "description": "Discussion de groupe : expéditeurs regroupés, réactions en pastilles dont le compte défile et sélecteur de réaction en ligne.",
+   "category": "messagerie",
+   "file": "examples/chat-bubbles/group-reactions.tsx",
+   "files": [
+    "examples/chat-bubbles/group-reactions.tsx"
+   ],
+   "exportName": "GroupChat",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "col-messagerie"
+  },
+  {
+   "slug": "chat-bubbles-attachments",
+   "name": "geturui-chat-bubbles-attachments",
+   "title": "Messages avec pièces jointes et note vocale",
+   "description": "Message fichier avec téléchargement en anneau de progression et note vocale à forme d'onde avec lecture positionnable et vitesse.",
+   "category": "messagerie",
+   "file": "examples/chat-bubbles/attachments.tsx",
+   "files": [
+    "examples/chat-bubbles/attachments.tsx"
+   ],
+   "exportName": "AttachmentMessages",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "col-messagerie"
+  },
+  {
+   "slug": "chat-bubbles-delivery-states",
+   "name": "geturui-chat-bubbles-delivery-states",
+   "title": "Messages avec états de remise",
+   "description": "Conversation privée où chaque message passe par envoi, envoyé, remis et lu, avec nouvel essai en cas d'échec.",
+   "category": "messagerie",
+   "file": "examples/chat-bubbles/delivery-states.tsx",
+   "files": [
+    "examples/chat-bubbles/delivery-states.tsx"
+   ],
+   "exportName": "DeliveryStates",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "col-messagerie"
+  },
+  {
+   "slug": "cta-banner",
+   "name": "geturui-cta-banner",
+   "title": "Bandeau d'appel à l'action",
+   "description": "Grand panneau d'appel à l'action : titre, deux boutons et une mise en page centrée ou alignée à gauche.",
+   "category": "blocs",
+   "file": "blocks/cta-banner.tsx",
+   "files": [
+    "blocks/cta-banner.tsx"
+   ],
+   "exportName": "CtaBanner",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [
+    "badge",
+    "button"
+   ],
+   "demo": false,
+   "preview": true,
+   "usage": "blocs-appels"
+  },
+  {
+   "slug": "faq-section",
+   "name": "geturui-faq-section",
+   "title": "Questions fréquentes avec carte de contact",
+   "description": "Section de questions fréquentes : titre, accordéon à ressort et carte « encore des questions ? » dont la pile d'avatars apparaît en rebondissant.",
+   "category": "blocs",
+   "file": "blocks/faq-section.tsx",
+   "files": [
+    "blocks/faq-section.tsx"
+   ],
+   "exportName": "FaqSection",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [
+    "accordion",
+    "button"
+   ],
+   "demo": false,
+   "preview": true,
+   "usage": "blocs-faq"
+  },
+  {
+   "slug": "feature-grid",
+   "name": "geturui-feature-grid",
+   "title": "Grille de fonctionnalités animées",
+   "description": "Grille de six fonctionnalités en bento, chaque case joue une petite animation vivante : commande tapée, bascule de thème, anneau de focus qui se déplace, compteur qui défile, barres à ressort, curseur qui clique.",
+   "category": "blocs",
+   "file": "blocks/feature-grid.tsx",
+   "files": [
+    "blocks/feature-grid.tsx"
+   ],
+   "exportName": "FeatureGrid",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [
+    "number-ticker",
+    "switch"
+   ],
+   "demo": false,
+   "preview": true,
+   "usage": "blocs-fonctionnalites"
+  },
+  {
+   "slug": "footer-block",
+   "name": "geturui-footer-block",
+   "title": "Pied de page avec lettre d'information",
+   "description": "Pied de page : présentation de la marque, quatre colonnes de liens, champ d'inscription qui passe à un état de succès et ligne de base avec liens légaux et pastille d'état.",
+   "category": "blocs",
+   "file": "blocks/footer-block.tsx",
+   "files": [
+    "blocks/footer-block.tsx"
+   ],
+   "exportName": "FooterBlock",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [
+    "badge",
+    "input"
+   ],
+   "demo": false,
+   "preview": true,
+   "usage": "blocs-pieds"
+  },
+  {
+   "slug": "hero-section",
+   "name": "geturui-hero-section",
+   "title": "Héros avec commande d'installation",
+   "description": "Héros marketing : pastille d'annonce qui pulse, titre révélé mot à mot avec un mot souligné, deux appels à l'action, commande d'installation à copier et capture produit faite de cartes d'interface animées.",
+   "category": "blocs",
+   "file": "blocks/hero-section.tsx",
+   "files": [
+    "blocks/hero-section.tsx"
+   ],
+   "exportName": "HeroSection",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [
+    "badge",
+    "button",
+    "copy-button",
+    "number-ticker",
+    "text-animation"
+   ],
+   "demo": false,
+   "preview": true,
+   "usage": "blocs-heros"
+  },
+  {
+   "slug": "integration-cards-connect-grid",
+   "name": "geturui-integration-cards-connect-grid",
+   "title": "Grille d'intégrations à connecter",
+   "description": "Grille d'applications avec filtres Toutes et Connectées, connexion qui tourne puis passe à Connectée, filtrage animé.",
+   "category": "tableaux",
+   "file": "examples/integration-cards/connect-grid.tsx",
+   "files": [
+    "examples/integration-cards/connect-grid.tsx"
+   ],
+   "exportName": "IntegrationGrid",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "ecrans-reglages"
+  },
+  {
+   "slug": "integration-cards-detail",
+   "name": "geturui-integration-cards-detail",
+   "title": "Autorisation d'une intégration",
+   "description": "Deux marques reliées, liste d'autorisations avec interrupteurs et portées obligatoires verrouillées, autorisation qui finit sur une coche dessinée.",
+   "category": "tableaux",
+   "file": "examples/integration-cards/detail.tsx",
+   "files": [
+    "examples/integration-cards/detail.tsx"
+   ],
+   "exportName": "IntegrationDetail",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "ecrans-reglages"
+  },
+  {
+   "slug": "integration-cards-sync-status",
+   "name": "geturui-integration-cards-sync-status",
+   "title": "État de synchronisation",
+   "description": "Santé d'une synchronisation : barres d'historique, avertissement d'échec qui se replie au nouvel essai, compteur d'enregistrements en direct et synchronisation automatique.",
+   "category": "tableaux",
+   "file": "examples/integration-cards/sync-status.tsx",
+   "files": [
+    "examples/integration-cards/sync-status.tsx"
+   ],
+   "exportName": "SyncStatusCard",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "d-journaux"
+  },
+  {
+   "slug": "line-charts-multi-series",
+   "name": "geturui-line-charts-multi-series",
+   "title": "Courbes à plusieurs séries",
+   "description": "Jusqu'à quatre séries, la première en couleur et les autres neutres ou pointillées ; la légende masque une série et l'axe se réajuste au ressort, le réticule lit chaque courbe.",
+   "category": "graphiques",
+   "file": "examples/line-charts/multi-series.tsx",
+   "files": [
+    "examples/line-charts/multi-series.tsx"
+   ],
+   "exportName": "MultiSeriesLineChart",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "line-charts-gradient-metric",
+   "name": "geturui-line-charts-gradient-metric",
+   "title": "Courbe d'un indicateur avec pic et creux",
+   "description": "Un indicateur au-dessus d'une aire en aplat, pic et creux annotés, moyenne en repère et titre qui suit le réticule.",
+   "category": "graphiques",
+   "file": "examples/line-charts/gradient-metric.tsx",
+   "files": [
+    "examples/line-charts/gradient-metric.tsx"
+   ],
+   "exportName": "GradientMetricChart",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": false,
+   "preview": true,
+   "usage": "g-aires"
+  },
+  {
+   "slug": "line-charts-period-comparison",
+   "name": "geturui-line-charts-period-comparison",
+   "title": "Comparaison de deux périodes",
+   "description": "La période en cours en trait plein face à la précédente en pointillés, l'écart ombré, avec onglets semaine, mois et trimestre qui transforment les deux courbes ensemble.",
+   "category": "graphiques",
+   "file": "examples/line-charts/period-comparison.tsx",
+   "files": [
+    "examples/line-charts/period-comparison.tsx"
+   ],
+   "exportName": "PeriodComparisonChart",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "line-charts-step-annotations",
+   "name": "geturui-line-charts-step-annotations",
+   "title": "Courbe en escalier annotée",
+   "description": "Courbe en escalier pour des valeurs qui changent par paliers, limite de formule en pointillés et notes numérotées qui ouvrent une bulle au survol ou au focus.",
+   "category": "graphiques",
+   "file": "examples/line-charts/step-annotations.tsx",
+   "files": [
+    "examples/line-charts/step-annotations.tsx"
+   ],
+   "exportName": "StepAnnotationsChart",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": false,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "logo-cloud",
+   "name": "geturui-logo-cloud",
+   "title": "Logos clients en bandeau ou en grille",
+   "description": "Bande de logos clients en logotypes typographiques, en défilement continu ou en grille où chaque logo se soulève pour révéler une légende.",
+   "category": "blocs",
+   "file": "blocks/logo-cloud.tsx",
+   "files": [
+    "blocks/logo-cloud.tsx"
+   ],
+   "exportName": "LogoCloud",
+   "dependencies": [],
+   "needs": [
+    "marquee"
+   ],
+   "demo": false,
+   "preview": true,
+   "usage": "blocs-logos"
+  },
+  {
+   "slug": "pricing-section",
+   "name": "geturui-pricing-section",
+   "title": "Tarifs par siège avec remise au volume",
+   "description": "Tableau de tarifs : bascule mensuel/annuel, curseur de sièges avec paliers de remise, prix qui défilent chiffre par chiffre à chaque changement, formule mise en avant.",
+   "category": "blocs",
+   "file": "blocks/pricing-section.tsx",
+   "files": [
+    "blocks/pricing-section.tsx"
+   ],
+   "exportName": "PricingSection",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [
+    "badge",
+    "button",
+    "number-ticker",
+    "range-slider",
+    "tabs"
+   ],
+   "demo": false,
+   "preview": true,
+   "usage": "blocs-tarifs"
+  },
+  {
+   "slug": "review-cards-summary",
+   "name": "geturui-review-cards-summary",
+   "title": "Résumé des notes avec histogramme",
+   "description": "Note moyenne qui défile au-dessus d'un histogramme d'étoiles dont les barres poussent et filtrent la liste.",
+   "category": "contenus",
+   "file": "examples/review-cards/summary.tsx",
+   "files": [
+    "examples/review-cards/summary.tsx"
+   ],
+   "exportName": "RatingSummaryCard",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "f-notation"
+  },
+  {
+   "slug": "review-cards-quote",
+   "name": "geturui-review-cards-quote",
+   "title": "Avis vérifié mis en avant",
+   "description": "Avis vérifié unique : étoiles qui rebondissent, texte qui s'ouvre au ressort avec « Lire la suite » et bouton « utile ».",
+   "category": "contenus",
+   "file": "examples/review-cards/quote.tsx",
+   "files": [
+    "examples/review-cards/quote.tsx"
+   ],
+   "exportName": "ReviewQuoteCard",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "f-notation"
+  },
+  {
+   "slug": "review-cards-write",
+   "name": "geturui-review-cards-write",
+   "title": "Rédaction d'un avis",
+   "description": "Note en étoiles avec aperçu au survol, étiquettes rapides, zone de texte comptée et remerciement en fondu.",
+   "category": "contenus",
+   "file": "examples/review-cards/write.tsx",
+   "files": [
+    "examples/review-cards/write.tsx"
+   ],
+   "exportName": "WriteReviewCard",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "f-notation"
+  },
+  {
+   "slug": "review-cards-compact",
+   "name": "geturui-review-cards-compact",
+   "title": "Liste d'avis compacte",
+   "description": "Lignes d'avis denses avec étoiles et votes « utile » optimistes dont le compte défile.",
+   "category": "contenus",
+   "file": "examples/review-cards/compact.tsx",
+   "files": [
+    "examples/review-cards/compact.tsx"
+   ],
+   "exportName": "CompactReviewList",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "f-notation"
+  },
+  {
+   "slug": "review-cards-photos",
+   "name": "geturui-review-cards-photos",
+   "title": "Avis avec photos",
+   "description": "Avis avec une bande de photos dessinées ; une miniature s'agrandit en visionneuse dans la carte, aux flèches et à Échap.",
+   "category": "contenus",
+   "file": "examples/review-cards/photos.tsx",
+   "files": [
+    "examples/review-cards/photos.tsx"
+   ],
+   "exportName": "PhotoReviewCard",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "f-notation"
+  },
+  {
+   "slug": "sign-up-form",
+   "name": "geturui-sign-up-form",
+   "title": "Carte d'inscription avec force du mot de passe",
+   "description": "Carte d'inscription : connexion unique, e-mail validé qui tremble en cas d'erreur, jauge animée de force du mot de passe, bouton à états et succès qui se dessine.",
+   "category": "blocs",
+   "file": "blocks/sign-up-form.tsx",
+   "files": [
+    "blocks/sign-up-form.tsx"
+   ],
+   "exportName": "SignUpForm",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [
+    "button",
+    "input"
+   ],
+   "demo": false,
+   "preview": true,
+   "usage": "ecrans-connexion"
+  },
+  {
+   "slug": "social-posts-text-post",
+   "name": "geturui-social-posts-text-post",
+   "title": "Publication texte",
+   "description": "Publication avec j'aime, partage et favori optimistes : les icônes rebondissent, le j'aime éclate et les compteurs défilent.",
+   "category": "contenus",
+   "file": "examples/social-posts/text-post.tsx",
+   "files": [
+    "examples/social-posts/text-post.tsx"
+   ],
+   "exportName": "TextPost",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "a-cartes"
+  },
+  {
+   "slug": "social-posts-poll",
+   "name": "geturui-social-posts-poll",
+   "title": "Publication sondage",
+   "description": "Sondage : voter fait pousser les barres de résultat et défiler les pourcentages, avec le choix marqué et l'annulation.",
+   "category": "contenus",
+   "file": "examples/social-posts/poll.tsx",
+   "files": [
+    "examples/social-posts/poll.tsx"
+   ],
+   "exportName": "PollPost",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "a-cartes"
+  },
+  {
+   "slug": "social-posts-link-preview",
+   "name": "geturui-social-posts-link-preview",
+   "title": "Publication avec aperçu de lien",
+   "description": "Publication au texte dépliable et aperçu de lien riche dont l'image dessinée glisse au survol, avec j'aime et copie du lien.",
+   "category": "contenus",
+   "file": "examples/social-posts/link-preview.tsx",
+   "files": [
+    "examples/social-posts/link-preview.tsx"
+   ],
+   "exportName": "LinkPreviewPost",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "a-cartes"
+  },
+  {
+   "slug": "sparkline-stats",
+   "name": "geturui-sparkline-stats",
+   "title": "Cartes d'indicateurs à mini-courbes",
+   "description": "Cartes d'indicateurs aux chiffres qui défilent, badge d'écart en hausse ou en baisse et mini-courbe qui se trace, avec réticule au survol ou aux flèches.",
+   "category": "graphiques",
+   "file": "charts/sparkline-stats.tsx",
+   "files": [
+    "charts/sparkline-stats.tsx"
+   ],
+   "exportName": "SparklineStats",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [
+    "number-ticker"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-blocs"
+  },
+  {
+   "slug": "stat-cards-kpi",
+   "name": "geturui-stat-cards-kpi",
+   "title": "Carte d'indicateur avec répartition",
+   "description": "Chiffre principal qui défile avec son écart, et répartition qui s'ouvre au ressort en barre empilée.",
+   "category": "tableaux",
+   "file": "examples/stat-cards/kpi.tsx",
+   "files": [
+    "examples/stat-cards/kpi.tsx"
+   ],
+   "exportName": "KpiCard",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "g-blocs"
+  },
+  {
+   "slug": "stat-cards-sparkline",
+   "name": "geturui-stat-cards-sparkline",
+   "title": "Carte d'indicateur avec mini-courbe",
+   "description": "Onglets de période qui redessinent la courbe ; le pointeur ou les flèches parcourent chaque point et le chiffre se fond.",
+   "category": "tableaux",
+   "file": "examples/stat-cards/sparkline.tsx",
+   "files": [
+    "examples/stat-cards/sparkline.tsx"
+   ],
+   "exportName": "SparklineStatCard",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": false,
+   "preview": true,
+   "usage": "g-blocs"
+  },
+  {
+   "slug": "stat-cards-goal",
+   "name": "geturui-stat-cards-goal",
+   "title": "Carte d'objectif en anneau",
+   "description": "Anneau de progression et pourcentage qui avancent à chaque étape ; les jalons se cochent et l'objectif passe à l'état atteint.",
+   "category": "tableaux",
+   "file": "examples/stat-cards/goal.tsx",
+   "files": [
+    "examples/stat-cards/goal.tsx"
+   ],
+   "exportName": "GoalRingCard",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "g-blocs"
+  },
+  {
+   "slug": "stat-cards-comparison",
+   "name": "geturui-stat-cards-comparison",
+   "title": "Carte de comparaison de périodes",
+   "description": "Onglets d'indicateur qui changent deux barres de période à ressort pendant que l'écart se fond.",
+   "category": "tableaux",
+   "file": "examples/stat-cards/comparison.tsx",
+   "files": [
+    "examples/stat-cards/comparison.tsx"
+   ],
+   "exportName": "ComparisonStatCard",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "g-blocs"
+  },
+  {
+   "slug": "stats-section",
+   "name": "geturui-stats-section",
+   "title": "Chiffres clés avec mini-courbes",
+   "description": "Quatre chiffres clés qui défilent chiffre par chiffre, chacun avec une mini-courbe qui se trace, remplit son aire et pose un point final à l'arrivée dans l'écran.",
+   "category": "blocs",
+   "file": "blocks/stats-section.tsx",
+   "files": [
+    "blocks/stats-section.tsx"
+   ],
+   "exportName": "StatsSection",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [
+    "number-ticker"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": false,
+   "preview": true,
+   "usage": "blocs-chiffres"
+  },
+  {
+   "slug": "switch-cards-notifications",
+   "name": "geturui-switch-cards-notifications",
+   "title": "Réglages de notifications",
+   "description": "Préférences e-mail et push par groupes ; le pouce s'étire à l'appui et une pastille « Enregistré » apparaît après chaque changement.",
+   "category": "reglages",
+   "file": "examples/switch-cards/notifications.tsx",
+   "files": [
+    "examples/switch-cards/notifications.tsx"
+   ],
+   "exportName": "NotificationSwitchCard",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "ecrans-reglages"
+  },
+  {
+   "slug": "switch-cards-plan-features",
+   "name": "geturui-switch-cards-plan-features",
+   "title": "Fonctions d'un espace par formule",
+   "description": "Bascules de fonctions d'un espace : les options filles s'ouvrent avec leur parent, une ligne verrouillée nomme sa formule, une barre d'enregistrement apparaît au premier changement.",
+   "category": "reglages",
+   "file": "examples/switch-cards/plan-features.tsx",
+   "files": [
+    "examples/switch-cards/plan-features.tsx"
+   ],
+   "exportName": "PlanFeatureCard",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "ecrans-reglages"
+  },
+  {
+   "slug": "switch-cards-privacy",
+   "name": "geturui-switch-cards-privacy",
+   "title": "Réglages de confidentialité",
+   "description": "Interrupteurs de confidentialité et de sécurité avec badge Protégé ou À risque ; couper un réglage sensible demande d'abord une confirmation.",
+   "category": "reglages",
+   "file": "examples/switch-cards/privacy.tsx",
+   "files": [
+    "examples/switch-cards/privacy.tsx"
+   ],
+   "exportName": "PrivacySwitchCard",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "ecrans-reglages"
+  },
+  {
+   "slug": "testimonials-wall",
+   "name": "geturui-testimonials-wall",
+   "title": "Mur de témoignages défilant",
+   "description": "Mur de citations avec avatars à initiales : deux rangées qui défilent en sens contraire, ou une maçonnerie dont les cartes apparaissent au défilement.",
+   "category": "blocs",
+   "file": "blocks/testimonials-wall.tsx",
+   "files": [
+    "blocks/testimonials-wall.tsx"
+   ],
+   "exportName": "TestimonialsWall",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [
+    "marquee"
+   ],
+   "demo": false,
+   "preview": true,
+   "usage": "blocs-temoignages"
+  },
+  {
+   "slug": "theme-switchers-segmented",
+   "name": "geturui-theme-switchers-segmented",
+   "title": "Sélecteur de thème segmenté",
+   "description": "Clair, sombre et système avec un curseur qui glisse et une icône qui tourne à l'arrivée ; en texte ou en icônes seules.",
+   "category": "reglages",
+   "file": "examples/theme-switchers/segmented.tsx",
+   "files": [
+    "examples/theme-switchers/segmented.tsx"
+   ],
+   "exportName": "ThemeSegmented",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "f-segmentes"
+  },
+  {
+   "slug": "theme-switchers-appearance-card",
+   "name": "geturui-theme-switchers-appearance-card",
+   "title": "Carte d'apparence",
+   "description": "Cartes de thème avec petites fenêtres dessinées dans les couleurs de chaque thème, sélection qui rebondit et curseur de taille de texte par paliers.",
+   "category": "reglages",
+   "file": "examples/theme-switchers/appearance-card.tsx",
+   "files": [
+    "examples/theme-switchers/appearance-card.tsx"
+   ],
+   "exportName": "AppearanceCard",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "ecrans-reglages"
+  },
+  {
+   "slug": "user-menus-avatar-dropdown",
+   "name": "geturui-user-menus-avatar-dropdown",
+   "title": "Menu de compte sous l'avatar",
+   "description": "Menu d'avatar de barre supérieure : changement d'espace dont la sélection glisse, ligne clair/sombre/système et raccourcis.",
+   "category": "reglages",
+   "file": "examples/user-menus/avatar-dropdown.tsx",
+   "files": [
+    "examples/user-menus/avatar-dropdown.tsx"
+   ],
+   "exportName": "AvatarDropdown",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-menus"
+  },
+  {
+   "slug": "user-menus-sidebar-footer",
+   "name": "geturui-user-menus-sidebar-footer",
+   "title": "Menu de compte en pied de barre latérale",
+   "description": "Bouton utilisateur du bas de la barre latérale ; le menu s'ouvre vers le haut avec une jauge de sièges, et Flèche haut l'ouvre sur la dernière ligne.",
+   "category": "reglages",
+   "file": "examples/user-menus/sidebar-footer.tsx",
+   "files": [
+    "examples/user-menus/sidebar-footer.tsx"
+   ],
+   "exportName": "SidebarUserMenu",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-menus"
+  },
+  {
+   "slug": "user-menus-command-profile",
+   "name": "geturui-user-menus-command-profile",
+   "title": "Menu de profil avec recherche",
+   "description": "Menu de profil avec champ de recherche : on tape pour filtrer des actions groupées, le surlignage glisse et chaque action montre son raccourci.",
+   "category": "reglages",
+   "file": "examples/user-menus/command-profile.tsx",
+   "files": [
+    "examples/user-menus/command-profile.tsx"
+   ],
+   "exportName": "CommandProfileMenu",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-menus"
+  },
+  {
+   "slug": "welcome-cards-today",
+   "name": "geturui-welcome-cards-today",
+   "title": "Carte d'accueil du jour",
+   "description": "Salutation selon l'heure, chiffres du jour qui défilent en cascade et bande « à suivre » qu'on parcourt.",
+   "category": "tableaux",
+   "file": "examples/welcome-cards/today.tsx",
+   "files": [
+    "examples/welcome-cards/today.tsx"
+   ],
+   "exportName": "WelcomeTodayCard",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "ecrans-accueil"
+  },
+  {
+   "slug": "welcome-cards-onboarding",
+   "name": "geturui-welcome-cards-onboarding",
+   "title": "Liste de démarrage",
+   "description": "Une étape ouverte à la fois : terminer une étape la coche, remplit son segment et passe à la suivante, puis la carte célèbre.",
+   "category": "tableaux",
+   "file": "examples/welcome-cards/onboarding.tsx",
+   "files": [
+    "examples/welcome-cards/onboarding.tsx"
+   ],
+   "exportName": "OnboardingChecklistCard",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "ecrans-accueil"
+  },
+  {
+   "slug": "welcome-cards-whats-new",
+   "name": "geturui-welcome-cards-whats-new",
+   "title": "Carte des nouveautés",
+   "description": "Carrousel de nouveautés à faire glisser, avec illustrations dessinées ; une fonction payante change le bouton en mise à niveau.",
+   "category": "tableaux",
+   "file": "examples/welcome-cards/whats-new.tsx",
+   "files": [
+    "examples/welcome-cards/whats-new.tsx"
+   ],
+   "exportName": "WhatsNewCard",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "ecrans-accueil"
+  }
+ ]
+}

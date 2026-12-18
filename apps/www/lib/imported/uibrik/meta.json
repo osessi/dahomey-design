@@ -1,0 +1,1656 @@
+{
+ "id": "uibrik",
+ "name": "uibrik",
+ "homepage": "https://uibrik.com",
+ "licence": {
+  "spdx": "MIT",
+  "copyright": "Copyright (c) 2026 uibrik",
+  "url": "https://github.com/Malay146/uibrik/blob/1d7f763117c1fdd194466dd8afa3adbb7dfc7f7a/LICENSE"
+ },
+ "page": {
+  "route": "uibrik",
+  "title": "uibrik",
+  "section": "composants",
+  "icon": "uibrik",
+  "lead": "composants animés au ressort (Motion) : boutons qui racontent leur action, champs qui réagissent, menus qui se déplient, textes qui s'assemblent, blocs d'application. Les éléments gratuits seulement."
+ },
+ "preview": {
+  "size": "md",
+  "interactive": true,
+  "categoryWidth": {
+   "saisie": 360,
+   "navigation": 440,
+   "blocs-site": 720,
+   "blocs-app": 560,
+   "graphiques": 440,
+   "mise-en-page": 440,
+   "identite": 320,
+   "medias": 520,
+   "avis": 460,
+   "donnees": 560,
+   "texte-entrees": 480,
+   "texte-transitions": 480,
+   "texte-interactif": 480,
+   "boutons": 360,
+   "etats": 360
+  },
+  "categorySize": {
+   "blocs-site": "lg",
+   "blocs-app": "lg",
+   "donnees": "lg",
+   "medias": "lg"
+  },
+  "categoryFrame": {}
+ },
+ "count": 74,
+ "categories": [
+  {
+   "id": "texte-entrees",
+   "label": "Apparitions de texte",
+   "count": 5
+  },
+  {
+   "id": "texte-transitions",
+   "label": "Transitions de texte",
+   "count": 3
+  },
+  {
+   "id": "texte-interactif",
+   "label": "Texte interactif",
+   "count": 3
+  },
+  {
+   "id": "boutons",
+   "label": "Boutons",
+   "count": 9
+  },
+  {
+   "id": "etats",
+   "label": "Changements d'état",
+   "count": 7
+  },
+  {
+   "id": "saisie",
+   "label": "Champs et saisie",
+   "count": 8
+  },
+  {
+   "id": "navigation",
+   "label": "Navigation",
+   "count": 11
+  },
+  {
+   "id": "avis",
+   "label": "Avis et retours",
+   "count": 2
+  },
+  {
+   "id": "donnees",
+   "label": "Données et code",
+   "count": 2
+  },
+  {
+   "id": "identite",
+   "label": "Avatars et badges",
+   "count": 2
+  },
+  {
+   "id": "mise-en-page",
+   "label": "Mise en page",
+   "count": 4
+  },
+  {
+   "id": "medias",
+   "label": "Médias",
+   "count": 2
+  },
+  {
+   "id": "graphiques",
+   "label": "Graphiques et chiffres",
+   "count": 5
+  },
+  {
+   "id": "blocs-site",
+   "label": "Blocs de site",
+   "count": 4
+  },
+  {
+   "id": "blocs-app",
+   "label": "Blocs d'application",
+   "count": 7
+  }
+ ],
+ "items": [
+  {
+   "slug": "amount-pad",
+   "name": "uibrik-amount-pad",
+   "title": "Saisie de montant à chiffres qui tombent",
+   "description": "Champ de montant : chaque chiffre tombe en place, les séparateurs glissent quand le nombre grandit et un chiffre de trop rebondit.",
+   "category": "saisie",
+   "file": "amount-pad/amount-pad.tsx",
+   "files": [
+    "amount-pad/amount-pad.tsx"
+   ],
+   "exportName": "AmountPad",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-nombres"
+  },
+  {
+   "slug": "anagram-shuffle",
+   "name": "uibrik-anagram-shuffle",
+   "title": "Mot qui se réarrange en anagramme",
+   "description": "Les lettres d'un mot se déplacent pour former l'anagramme suivante.",
+   "category": "texte-transitions",
+   "file": "anagram-shuffle/anagram-shuffle.tsx",
+   "files": [
+    "anagram-shuffle/anagram-shuffle.tsx"
+   ],
+   "exportName": "AnagramShuffle",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "archive-button",
+   "name": "uibrik-archive-button",
+   "title": "Bouton d'archivage avec annulation",
+   "description": "L'enveloppe tombe dans sa boîte, puis un anneau se vide autour de l'icône pendant le délai d'annulation.",
+   "category": "etats",
+   "file": "archive-button/archive-button.tsx",
+   "files": [
+    "archive-button/archive-button.tsx"
+   ],
+   "exportName": "ArchiveButton",
+   "dependencies": [
+    "motion",
+    "react-use-measure@^2.1.7"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "r-succes"
+  },
+  {
+   "slug": "avatar-upload",
+   "name": "uibrik-avatar-upload",
+   "title": "Envoi de photo de profil",
+   "description": "La photo choisie s'affiche floue et se précise à mesure qu'un anneau d'envoi se remplit autour de l'avatar.",
+   "category": "identite",
+   "file": "avatar-upload/avatar-upload.tsx",
+   "files": [
+    "avatar-upload/avatar-upload.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "AvatarUpload",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "av-composants"
+  },
+  {
+   "slug": "balloon-button",
+   "name": "uibrik-balloon-button",
+   "title": "Bouton gonflé en relief",
+   "description": "Bouton en demi-ballon dessiné en WebGL, avec ses plis le long de la couture et un enfoncement élastique à l'appui.",
+   "category": "boutons",
+   "file": "balloon-button/balloon-button.tsx",
+   "files": [
+    "balloon-button/balloon-button.tsx"
+   ],
+   "exportName": "BalloonButton",
+   "dependencies": [
+    "three@^0.186.1"
+   ],
+   "needs": [],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-boutons"
+  },
+  {
+   "slug": "bar-list",
+   "name": "uibrik-bar-list",
+   "title": "Classement en barres qui se réordonne",
+   "description": "Pages, sources ou pays classés en barres : les lignes glissent à leur nouveau rang quand on change de liste.",
+   "category": "graphiques",
+   "file": "bar-list/bar-list.tsx",
+   "files": [
+    "bar-list/bar-list.tsx",
+    "_charts/chart-kit.tsx"
+   ],
+   "exportName": "BarList",
+   "dependencies": [
+    "@number-flow/react@^0.6.2",
+    "lucide-react",
+    "motion",
+    "react-use-measure@^2.1.7"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "chain-copy",
+   "name": "uibrik-chain-copy",
+   "title": "Bouton copier le lien à chaîne",
+   "description": "L'icône de chaîne se brise au clic, puis se ressoude pendant que le libellé passe à « Copié ».",
+   "category": "boutons",
+   "file": "chain-copy/chain-copy.tsx",
+   "files": [
+    "chain-copy/chain-copy.tsx"
+   ],
+   "exportName": "ChainCopy",
+   "dependencies": [
+    "motion",
+    "react-use-measure@^2.1.7"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-boutons"
+  },
+  {
+   "slug": "collapsing-breadcrumb",
+   "name": "uibrik-collapsing-breadcrumb",
+   "title": "Fil d'Ariane qui se replie",
+   "description": "Les étapes du milieu se replient en points de suspension quand la place manque et se déplient au survol.",
+   "category": "navigation",
+   "file": "collapsing-breadcrumb/collapsing-breadcrumb.tsx",
+   "files": [
+    "collapsing-breadcrumb/collapsing-breadcrumb.tsx"
+   ],
+   "exportName": "CollapsingBreadcrumb",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-fil"
+  },
+  {
+   "slug": "consequence-button",
+   "name": "uibrik-consequence-button",
+   "title": "Bouton qui annonce son effet",
+   "description": "Au survol, le bouton s'élargit pour montrer ce que le clic va faire (branche, cible) avant qu'on s'engage.",
+   "category": "boutons",
+   "file": "consequence-button/consequence-button.tsx",
+   "files": [
+    "consequence-button/consequence-button.tsx"
+   ],
+   "exportName": "ConsequenceButton",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-boutons"
+  },
+  {
+   "slug": "disabled-reason",
+   "name": "uibrik-disabled-reason",
+   "title": "Bouton désactivé qui explique pourquoi",
+   "description": "Pressé, le bouton désactivé tremble, dit ce qui bloque et place le focus sur le champ à corriger.",
+   "category": "etats",
+   "file": "disabled-reason/disabled-reason.tsx",
+   "files": [
+    "disabled-reason/disabled-reason.tsx"
+   ],
+   "exportName": "DisabledReason",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-boutons"
+  },
+  {
+   "slug": "draggable-letters",
+   "name": "uibrik-draggable-letters",
+   "title": "Lettres à étirer",
+   "description": "Les lettres se tirent à la souris et reviennent en place sur un ressort.",
+   "category": "texte-interactif",
+   "file": "draggable-letters/draggable-letters.tsx",
+   "files": [
+    "draggable-letters/draggable-letters.tsx"
+   ],
+   "exportName": "DraggableLetters",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "effort-dial",
+   "name": "uibrik-effort-dial",
+   "title": "Cadran d'effort client",
+   "description": "Jauge de score d'effort : l'arc se remplit en suivant le bouton, les graduations s'allument à son passage.",
+   "category": "avis",
+   "file": "effort-dial/effort-dial.tsx",
+   "files": [
+    "effort-dial/effort-dial.tsx"
+   ],
+   "exportName": "EffortDial",
+   "dependencies": [
+    "lucide-react",
+    "motion",
+    "react-use-measure@^2.1.7"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-notation"
+  },
+  {
+   "slug": "elastic-slider",
+   "name": "uibrik-elastic-slider",
+   "title": "Curseur élastique",
+   "description": "Curseur qui s'étire comme du caoutchouc au-delà de ses bornes, puis revient.",
+   "category": "saisie",
+   "file": "elastic-slider/elastic-slider.tsx",
+   "files": [
+    "elastic-slider/elastic-slider.tsx"
+   ],
+   "exportName": "ElasticSlider",
+   "dependencies": [
+    "@number-flow/react@^0.6.2",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-curseurs"
+  },
+  {
+   "slug": "energy-flow",
+   "name": "uibrik-energy-flow",
+   "title": "Carte de flux d'énergie domestique",
+   "description": "Solaire, batterie, réseau et maison reliés par des points qui circulent à la vitesse de la puissance en kW.",
+   "category": "blocs-app",
+   "file": "energy-flow/energy-flow.tsx",
+   "files": [
+    "energy-flow/energy-flow.tsx"
+   ],
+   "exportName": "EnergyFlow",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-maquettes"
+  },
+  {
+   "slug": "event-feed",
+   "name": "uibrik-event-feed",
+   "title": "Fil d'évènements en direct",
+   "description": "Les nouveaux évènements arrivent en haut, poussent les autres et vieillissent en temps réel.",
+   "category": "blocs-app",
+   "file": "event-feed/event-feed.tsx",
+   "files": [
+    "event-feed/event-feed.tsx"
+   ],
+   "exportName": "EventFeed",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "d-journaux"
+  },
+  {
+   "slug": "expand-button",
+   "name": "uibrik-expand-button",
+   "title": "Bouton icône qui révèle son libellé",
+   "description": "Le bouton d'icône s'ouvre sur un ressort pour afficher son libellé au survol ou au clavier.",
+   "category": "boutons",
+   "file": "expand-button/expand-button.tsx",
+   "files": [
+    "expand-button/expand-button.tsx"
+   ],
+   "exportName": "ExpandButton",
+   "dependencies": [
+    "motion",
+    "react-use-measure@^2.1.7"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-boutons"
+  },
+  {
+   "slug": "fade-left-to-right",
+   "name": "uibrik-fade-left-to-right",
+   "title": "Texte révélé de gauche à droite",
+   "description": "Un masque au bord doux dévoile le texte de gauche à droite.",
+   "category": "texte-entrees",
+   "file": "fade-left-to-right/fade-left-to-right.tsx",
+   "files": [
+    "fade-left-to-right/fade-left-to-right.tsx"
+   ],
+   "exportName": "FadeLeftToRight",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "file-card",
+   "name": "uibrik-file-card",
+   "title": "Carte de document à coin corné",
+   "description": "Le coin de la page se soulève au survol pour montrer la suivante, les anciennes versions empilées derrière.",
+   "category": "blocs-app",
+   "file": "file-card/file-card.tsx",
+   "files": [
+    "file-card/file-card.tsx"
+   ],
+   "exportName": "FileCard",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "col-fichiers"
+  },
+  {
+   "slug": "filter-grid",
+   "name": "uibrik-filter-grid",
+   "title": "Grille de tuiles filtrée par onglets",
+   "description": "Les tuiles glissent à leur nouvelle place, celles qui partent s'estompent, les nouvelles apparaissent une à une.",
+   "category": "mise-en-page",
+   "file": "filter-grid/filter-grid.tsx",
+   "files": [
+    "filter-grid/filter-grid.tsx"
+   ],
+   "exportName": "FilterGrid",
+   "dependencies": [
+    "lucide-react",
+    "motion",
+    "react-use-measure@^2.1.7"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-bento"
+  },
+  {
+   "slug": "fold-tabs",
+   "name": "uibrik-fold-tabs",
+   "title": "Onglets qui deviennent accordéon",
+   "description": "Quand le conteneur rétrécit, les onglets se replient en accordéon en emportant la pastille active.",
+   "category": "mise-en-page",
+   "file": "fold-tabs/fold-tabs.tsx",
+   "files": [
+    "fold-tabs/fold-tabs.tsx"
+   ],
+   "exportName": "FoldTabs",
+   "dependencies": [
+    "lucide-react",
+    "motion",
+    "react-use-measure@^2.1.7"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-onglets"
+  },
+  {
+   "slug": "fold-toolbar",
+   "name": "uibrik-fold-toolbar",
+   "title": "Barre d'outils qui se déplie",
+   "description": "Un bouton d'icône se déplie en plateau d'outils et se replie sur l'outil choisi.",
+   "category": "navigation",
+   "file": "fold-toolbar/fold-toolbar.tsx",
+   "files": [
+    "fold-toolbar/fold-toolbar.tsx"
+   ],
+   "exportName": "FoldToolbar",
+   "dependencies": [
+    "lucide-react",
+    "motion",
+    "react-use-measure@^2.1.7"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-docks"
+  },
+  {
+   "slug": "folder-faq",
+   "name": "uibrik-folder-faq",
+   "title": "Questions fréquentes en dossiers suspendus",
+   "description": "Chaque question dépasse sur son onglet ; l'ouvrir la sort de la pile pendant que les dossiers de devant descendent.",
+   "category": "blocs-site",
+   "file": "folder-faq/folder-faq.tsx",
+   "files": [
+    "folder-faq/folder-faq.tsx"
+   ],
+   "exportName": "FolderFaq",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient",
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-faq"
+  },
+  {
+   "slug": "folder-peek",
+   "name": "uibrik-folder-peek",
+   "title": "Dossier qui laisse voir ses fichiers",
+   "description": "Les aperçus montent et s'éventaillent au survol, sortent en liste à l'ouverture, et le dossier accepte les fichiers déposés.",
+   "category": "medias",
+   "file": "folder-peek/folder-peek.tsx",
+   "files": [
+    "folder-peek/folder-peek.tsx"
+   ],
+   "exportName": "FolderPeek",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "col-fichiers"
+  },
+  {
+   "slug": "gauge-dial",
+   "name": "uibrik-gauge-dial",
+   "title": "Jauge à cadran réglable",
+   "description": "Cadran de 240 degrés avec bouton à ressort, graduations allumées et pastille de zone ; au glisser ou aux flèches.",
+   "category": "graphiques",
+   "file": "gauge-dial/gauge-dial.tsx",
+   "files": [
+    "gauge-dial/gauge-dial.tsx"
+   ],
+   "exportName": "GaugeDial",
+   "dependencies": [
+    "@number-flow/react@^0.6.2",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-radial"
+  },
+  {
+   "slug": "gliding-tooltip",
+   "name": "uibrik-gliding-tooltip",
+   "title": "Infobulle qui glisse entre les boutons",
+   "description": "Une seule infobulle pour une rangée de boutons d'icônes : elle glisse d'un bouton à l'autre en ajustant sa largeur.",
+   "category": "navigation",
+   "file": "gliding-tooltip/gliding-tooltip.tsx",
+   "files": [
+    "gliding-tooltip/gliding-tooltip.tsx"
+   ],
+   "exportName": "GlidingTooltip",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "r-infobulles"
+  },
+  {
+   "slug": "hamburger-sheet",
+   "name": "uibrik-hamburger-sheet",
+   "title": "Menu burger qui devient panneau",
+   "description": "Le bouton grandit en panneau depuis son coin pendant que les trois traits se croisent en croix de fermeture.",
+   "category": "navigation",
+   "file": "hamburger-sheet/hamburger-sheet.tsx",
+   "files": [
+    "hamburger-sheet/hamburger-sheet.tsx"
+   ],
+   "exportName": "HamburgerSheet",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-menus"
+  },
+  {
+   "slug": "inline-confirm",
+   "name": "uibrik-inline-confirm",
+   "title": "Confirmation dans le bouton",
+   "description": "Le bouton de suppression se divise en Annuler et Confirmer sans rien déplacer autour.",
+   "category": "boutons",
+   "file": "inline-confirm/inline-confirm.tsx",
+   "files": [
+    "inline-confirm/inline-confirm.tsx"
+   ],
+   "exportName": "InlineConfirm",
+   "dependencies": [
+    "lucide-react",
+    "motion",
+    "react-use-measure@^2.1.7"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-confirmation"
+  },
+  {
+   "slug": "interest-picker",
+   "name": "uibrik-interest-picker",
+   "title": "Choix de centres d'intérêt",
+   "description": "Les pastilles choisies montent dans un plateau, le compteur roule et le bouton s'active une fois assez de choix faits.",
+   "category": "blocs-app",
+   "file": "interest-picker/interest-picker.tsx",
+   "files": [
+    "interest-picker/interest-picker.tsx",
+    "_onboarding/onboarding-kit.tsx"
+   ],
+   "exportName": "InterestPicker",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-accueil"
+  },
+  {
+   "slug": "jiggle-grid",
+   "name": "uibrik-jiggle-grid",
+   "title": "Grille d'icônes à réarranger",
+   "description": "Comme sur un téléphone : un appui long fait trembler les tuiles, on en glisse une et les autres s'écartent.",
+   "category": "mise-en-page",
+   "file": "jiggle-grid/jiggle-grid.tsx",
+   "files": [
+    "jiggle-grid/jiggle-grid.tsx"
+   ],
+   "exportName": "JiggleGrid",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-bento"
+  },
+  {
+   "slug": "kpi-tile",
+   "name": "uibrik-kpi-tile",
+   "title": "Indicateur avec mini-courbe à parcourir",
+   "description": "Chiffre clé avec sa variation et une courbe qu'on parcourt du doigt pour lire chaque jour.",
+   "category": "graphiques",
+   "file": "kpi-tile/kpi-tile.tsx",
+   "files": [
+    "kpi-tile/kpi-tile.tsx",
+    "_charts/chart-kit.tsx"
+   ],
+   "exportName": "KpiTile",
+   "dependencies": [
+    "@number-flow/react@^0.6.2",
+    "lucide-react",
+    "motion",
+    "react-use-measure@^2.1.7"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-blocs"
+  },
+  {
+   "slug": "large-title-header",
+   "name": "uibrik-large-title-header",
+   "title": "Grand titre qui rejoint la barre",
+   "description": "Le grand titre monte avec le contenu et vient se loger dans la barre du haut au défilement.",
+   "category": "navigation",
+   "file": "large-title-header/large-title-header.tsx",
+   "files": [
+    "large-title-header/large-title-header.tsx"
+   ],
+   "exportName": "LargeTitleHeader",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-en-tetes"
+  },
+  {
+   "slug": "lean-scramble",
+   "name": "uibrik-lean-scramble",
+   "title": "Mots qui penchent et se brouillent",
+   "description": "Sous le pointeur, les mots se penchent et leurs lettres se brouillent.",
+   "category": "texte-interactif",
+   "file": "lean-scramble/lean-scramble.tsx",
+   "files": [
+    "lean-scramble/lean-scramble.tsx"
+   ],
+   "exportName": "LeanScramble",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "line-rise",
+   "name": "uibrik-line-rise",
+   "title": "Texte qui monte ligne par ligne",
+   "description": "Chaque ligne du paragraphe monte en place à son tour.",
+   "category": "texte-entrees",
+   "file": "line-rise/line-rise.tsx",
+   "files": [
+    "line-rise/line-rise.tsx"
+   ],
+   "exportName": "LineRise",
+   "dependencies": [
+    "@chenglou/pretext@^0.0.9",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "live-kbd",
+   "name": "uibrik-live-kbd",
+   "title": "Raccourci clavier qui s'enfonce",
+   "description": "Les touches s'enfoncent quand on presse les vraies, puis déclenchent l'action : on apprend le raccourci en l'utilisant.",
+   "category": "etats",
+   "file": "live-kbd/live-kbd.tsx",
+   "files": [
+    "live-kbd/live-kbd.tsx"
+   ],
+   "exportName": "LiveKbd",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-clavier"
+  },
+  {
+   "slug": "nps-strip",
+   "name": "uibrik-nps-strip",
+   "title": "Note de recommandation de 0 à 10",
+   "description": "La note glisse sur une seule piste dans la couleur de son groupe et la question qui suit change avec elle.",
+   "category": "avis",
+   "file": "nps-strip/nps-strip.tsx",
+   "files": [
+    "nps-strip/nps-strip.tsx"
+   ],
+   "exportName": "NpsStrip",
+   "dependencies": [
+    "lucide-react",
+    "motion",
+    "react-use-measure@^2.1.7"
+   ],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "f-notation"
+  },
+  {
+   "slug": "on-this-page",
+   "name": "uibrik-on-this-page",
+   "title": "Sommaire « Sur cette page » qui suit la lecture",
+   "description": "Un point suit le défilement sur un rail, les sous-parties s'ouvrent quand on les atteint, un clic y mène.",
+   "category": "navigation",
+   "file": "on-this-page/on-this-page.tsx",
+   "files": [
+    "on-this-page/on-this-page.tsx"
+   ],
+   "exportName": "OnThisPage",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-sommaires"
+  },
+  {
+   "slug": "org-chart",
+   "name": "uibrik-org-chart",
+   "title": "Organigramme à parcourir",
+   "description": "Organigramme à déplacer et zoomer : les équipes sortent de leur responsable, recherche, minicarte et fiches.",
+   "category": "blocs-app",
+   "file": "org-chart/org-chart.tsx",
+   "files": [
+    "org-chart/org-chart.tsx",
+    "_app/app-kit.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "OrgChart",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient",
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "col-membres"
+  },
+  {
+   "slug": "package-tracker",
+   "name": "uibrik-package-tracker",
+   "title": "Suivi de colis sur une ville isométrique",
+   "description": "Le trajet d'un colis tracé dans une ville isométrique, avec livreur, étapes et réponses rapides.",
+   "category": "blocs-app",
+   "file": "package-tracker/package-tracker.tsx",
+   "files": [
+    "package-tracker/package-tracker.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "PackageTracker",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "co-produits"
+  },
+  {
+   "slug": "page-indicator",
+   "name": "uibrik-page-indicator",
+   "title": "Indicateur de page à tirets",
+   "description": "Tirets de pagination à cliquer, faire glisser, parcourir aux flèches ou saisir.",
+   "category": "navigation",
+   "file": "page-indicator/page-indicator.tsx",
+   "files": [
+    "page-indicator/page-indicator.tsx"
+   ],
+   "exportName": "PageIndicator",
+   "dependencies": [
+    "@number-flow/react@^0.6.2",
+    "motion",
+    "react-use-measure@^2.1.7"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-pagination"
+  },
+  {
+   "slug": "plucked-curve",
+   "name": "uibrik-plucked-curve",
+   "title": "Texte sur une corde pincée",
+   "description": "Le texte suit une courbe qui vibre comme une corde pincée.",
+   "category": "texte-entrees",
+   "file": "plucked-curve/plucked-curve.tsx",
+   "files": [
+    "plucked-curve/plucked-curve.tsx"
+   ],
+   "exportName": "PluckedCurve",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "podcast-chapters",
+   "name": "uibrik-podcast-chapters",
+   "title": "Lecteur d'épisode à chapitres",
+   "description": "Forme d'onde découpée en chapitres, transcription qui s'écrit, marque-pages et vitesses de lecture.",
+   "category": "medias",
+   "file": "podcast-chapters/podcast-chapters.tsx",
+   "files": [
+    "podcast-chapters/podcast-chapters.tsx"
+   ],
+   "exportName": "PodcastChapters",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": false,
+   "preview": true,
+   "usage": "m-lecteurs"
+  },
+  {
+   "slug": "print-button",
+   "name": "uibrik-print-button",
+   "title": "Bouton d'impression qui sort les pages",
+   "description": "Une feuille sort de l'imprimante pour chaque page pendant que le compte monte, puis une coche apparaît.",
+   "category": "etats",
+   "file": "print-button/print-button.tsx",
+   "files": [
+    "print-button/print-button.tsx"
+   ],
+   "exportName": "PrintButton",
+   "dependencies": [
+    "@number-flow/react@^0.6.2",
+    "motion",
+    "react-use-measure@^2.1.7"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-micro"
+  },
+  {
+   "slug": "priority-navbar",
+   "name": "uibrik-priority-navbar",
+   "title": "Barre de navigation qui range le surplus",
+   "description": "La barre garde les liens qui tiennent et range les autres, un à un, dans un menu « Plus » qui les compte.",
+   "category": "blocs-site",
+   "file": "priority-navbar/priority-navbar.tsx",
+   "files": [
+    "priority-navbar/priority-navbar.tsx"
+   ],
+   "exportName": "PriorityNavbar",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-en-tetes"
+  },
+  {
+   "slug": "progress-dots",
+   "name": "uibrik-progress-dots",
+   "title": "Points de progression en pastille",
+   "description": "Le point actif s'étire en pastille qui se remplit ; au survol la rangée s'ouvre en étapes nommées.",
+   "category": "navigation",
+   "file": "progress-dots/progress-dots.tsx",
+   "files": [
+    "progress-dots/progress-dots.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "ProgressDots",
+   "dependencies": [
+    "lucide-react",
+    "motion",
+    "react-use-measure@^2.1.7"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-pagination"
+  },
+  {
+   "slug": "progress-submit",
+   "name": "uibrik-progress-submit",
+   "title": "Bouton d'envoi qui se remplit avec le formulaire",
+   "description": "Le bouton se remplit à mesure que les champs sont faits, s'allume à la fin, puis affiche chargement et validation.",
+   "category": "boutons",
+   "file": "progress-submit/progress-submit.tsx",
+   "files": [
+    "progress-submit/progress-submit.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "ProgressSubmit",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-boutons"
+  },
+  {
+   "slug": "redact-reveal",
+   "name": "uibrik-redact-reveal",
+   "title": "Ligne caviardée puis révélée",
+   "description": "Des barres noires caviardent une ligne, puis se lèvent pour révéler la suivante.",
+   "category": "texte-transitions",
+   "file": "redact-reveal/redact-reveal.tsx",
+   "files": [
+    "redact-reveal/redact-reveal.tsx"
+   ],
+   "exportName": "RedactReveal",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "reject-drop-input",
+   "name": "uibrik-reject-drop-input",
+   "title": "Champ qui rejette les caractères interdits",
+   "description": "Un caractère refusé apparaît, rougit, bascule et tombe hors du champ.",
+   "category": "saisie",
+   "file": "reject-drop-input/reject-drop-input.tsx",
+   "files": [
+    "reject-drop-input/reject-drop-input.tsx"
+   ],
+   "exportName": "RejectDropInput",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-champs"
+  },
+  {
+   "slug": "ripple-to-still",
+   "name": "uibrik-ripple-to-still",
+   "title": "Texte qui ondule puis se calme",
+   "description": "Le texte ondule comme de l'eau, puis s'immobilise.",
+   "category": "texte-entrees",
+   "file": "ripple-to-still/ripple-to-still.tsx",
+   "files": [
+    "ripple-to-still/ripple-to-still.tsx"
+   ],
+   "exportName": "RippleToStill",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "rust-text",
+   "name": "uibrik-rust-text",
+   "title": "Texte qui rouille",
+   "description": "Lettres en acier brossé qui rouillent et s'écaillent, polies à nouveau au passage du pointeur.",
+   "category": "texte-interactif",
+   "file": "rust-text/rust-text.tsx",
+   "files": [
+    "rust-text/rust-text.tsx"
+   ],
+   "exportName": "RustText",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "scramble-to-word",
+   "name": "uibrik-scramble-to-word",
+   "title": "Tableau à palettes qui affiche un mot",
+   "description": "Les cases d'un tableau à palettes défilent jusqu'au mot suivant.",
+   "category": "texte-transitions",
+   "file": "scramble-to-word/scramble-to-word.tsx",
+   "files": [
+    "scramble-to-word/scramble-to-word.tsx"
+   ],
+   "exportName": "ScrambleToWord",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "section-pill",
+   "name": "uibrik-section-pill",
+   "title": "Pastille de section flottante",
+   "description": "Une pastille nomme la section lue, avec un anneau d'avancement, et s'ouvre sur la liste complète.",
+   "category": "navigation",
+   "file": "section-pill/section-pill.tsx",
+   "files": [
+    "section-pill/section-pill.tsx"
+   ],
+   "exportName": "SectionPill",
+   "dependencies": [
+    "lucide-react",
+    "motion",
+    "react-use-measure@^2.1.7"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-sommaires"
+  },
+  {
+   "slug": "send",
+   "name": "uibrik-send",
+   "title": "Envoi de fichier en avion de papier",
+   "description": "L'envoi se remplit, puis un avion de papier s'envole de la carte.",
+   "category": "etats",
+   "file": "send/send.tsx",
+   "files": [
+    "send/send.tsx"
+   ],
+   "exportName": "EXIT_STYLES",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-fichiers"
+  },
+  {
+   "slug": "setup-checklist",
+   "name": "uibrik-setup-checklist",
+   "title": "Liste de premiers pas avec anneau",
+   "description": "Terminer une tâche trace sa coche, replie la ligne et envoie un point dans l'anneau segmenté.",
+   "category": "blocs-app",
+   "file": "setup-checklist/setup-checklist.tsx",
+   "files": [
+    "setup-checklist/setup-checklist.tsx"
+   ],
+   "exportName": "SetupChecklist",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-accueil"
+  },
+  {
+   "slug": "share-menu",
+   "name": "uibrik-share-menu",
+   "title": "Menu de partage qui se déplie",
+   "description": "Le bouton Partager s'ouvre en pastille d'options et se redimensionne pour les contenir.",
+   "category": "boutons",
+   "file": "share-menu/share-menu.tsx",
+   "files": [
+    "share-menu/share-menu.tsx"
+   ],
+   "exportName": "ShareMenu",
+   "dependencies": [
+    "lucide-react",
+    "motion",
+    "react-use-measure@^2.1.7"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-boutons"
+  },
+  {
+   "slug": "sleep-stages",
+   "name": "uibrik-sleep-stages",
+   "title": "Semaine de sommeil en hypnogrammes",
+   "description": "Un hypnogramme par nuit : éveil, sommeil paradoxal, léger et profond, avec score et durée.",
+   "category": "graphiques",
+   "file": "sleep-stages/sleep-stages.tsx",
+   "files": [
+    "sleep-stages/sleep-stages.tsx"
+   ],
+   "exportName": "SleepStages",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "g-composes"
+  },
+  {
+   "slug": "smart-paste",
+   "name": "uibrik-smart-paste",
+   "title": "Champ de lien qui devient pastille",
+   "description": "Un lien collé se replie en pastille avec titre et domaine ; Retour arrière le redéplie en texte.",
+   "category": "saisie",
+   "file": "smart-paste/smart-paste.tsx",
+   "files": [
+    "smart-paste/smart-paste.tsx"
+   ],
+   "exportName": "SmartPaste",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-champs"
+  },
+  {
+   "slug": "spill-textarea",
+   "name": "uibrik-spill-textarea",
+   "title": "Zone de texte qui déborde",
+   "description": "Un anneau se remplit à l'écriture ; au-delà de la limite chaque lettre rougit, bascule et tombe.",
+   "category": "saisie",
+   "file": "spill-textarea/spill-textarea.tsx",
+   "files": [
+    "spill-textarea/spill-textarea.tsx"
+   ],
+   "exportName": "SpillTextarea",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-zones"
+  },
+  {
+   "slug": "split-accordion",
+   "name": "uibrik-split-accordion",
+   "title": "Accordéon qui se scinde",
+   "description": "Ouvrir une section la détache de ses voisines avec une marge qui s'ouvre et des coins arrondis.",
+   "category": "blocs-site",
+   "file": "split-accordion/split-accordion.tsx",
+   "files": [
+    "split-accordion/split-accordion.tsx"
+   ],
+   "exportName": "SplitAccordion",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-faq"
+  },
+  {
+   "slug": "split-bar",
+   "name": "uibrik-split-bar",
+   "title": "Barre de répartition reliée à une liste",
+   "description": "Les parts d'un tout sur une barre, reliées à une liste ; les segments glissent quand les données changent.",
+   "category": "graphiques",
+   "file": "split-bar/split-bar.tsx",
+   "files": [
+    "split-bar/split-bar.tsx",
+    "_charts/chart-kit.tsx"
+   ],
+   "exportName": "SplitBar",
+   "dependencies": [
+    "@number-flow/react@^0.6.2",
+    "lucide-react",
+    "motion",
+    "react-use-measure@^2.1.7"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "split-panes",
+   "name": "uibrik-split-panes",
+   "title": "Panneaux redimensionnables",
+   "description": "Panneaux qui suivent le pointeur, se replient en rail d'icônes sous leur minimum et quand la place manque.",
+   "category": "mise-en-page",
+   "file": "split-panes/split-panes.tsx",
+   "files": [
+    "split-panes/split-panes.tsx"
+   ],
+   "exportName": "SplitPanes",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-bento"
+  },
+  {
+   "slug": "stack-trace",
+   "name": "uibrik-stack-trace",
+   "title": "Carte d'erreur avec pile d'appels",
+   "description": "L'erreur, sa fréquence et une barre par heure ; un clic ouvre la pile d'appels et le code source.",
+   "category": "donnees",
+   "file": "stack-trace/stack-trace.tsx",
+   "files": [
+    "stack-trace/stack-trace.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "StackTrace",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-dev"
+  },
+  {
+   "slug": "stepper-button",
+   "name": "uibrik-stepper-button",
+   "title": "Bouton panier qui devient compteur",
+   "description": "Le bouton « Ajouter au panier » se transforme en sélecteur de quantité dans la même pastille.",
+   "category": "boutons",
+   "file": "stepper-button/stepper-button.tsx",
+   "files": [
+    "stepper-button/stepper-button.tsx"
+   ],
+   "exportName": "StepperButton",
+   "dependencies": [
+    "@number-flow/react@^0.6.2",
+    "lucide-react",
+    "motion",
+    "react-use-measure@^2.1.7"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-nombres"
+  },
+  {
+   "slug": "strike-todos",
+   "name": "uibrik-strike-todos",
+   "title": "Liste de tâches barrées",
+   "description": "Cocher une tâche la barre d'un trait ; la décocher efface le trait.",
+   "category": "donnees",
+   "file": "strike-todos/strike-todos.tsx",
+   "files": [
+    "strike-todos/strike-todos.tsx"
+   ],
+   "exportName": "StrikeTodos",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "col-projets"
+  },
+  {
+   "slug": "swap-fields",
+   "name": "uibrik-swap-fields",
+   "title": "Champs départ et arrivée à intervertir",
+   "description": "Les deux champs échangent leur place en arcs opposés en emportant leur valeur.",
+   "category": "saisie",
+   "file": "swap-fields/swap-fields.tsx",
+   "files": [
+    "swap-fields/swap-fields.tsx"
+   ],
+   "exportName": "SwapFields",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-champs"
+  },
+  {
+   "slug": "sync-button",
+   "name": "uibrik-sync-button",
+   "title": "Bouton de synchronisation",
+   "description": "Les flèches tournent, ralentissent jusqu'à l'arrêt, tracent une coche et tiennent « Synchronisé il y a 3 min » à jour.",
+   "category": "etats",
+   "file": "sync-button/sync-button.tsx",
+   "files": [
+    "sync-button/sync-button.tsx"
+   ],
+   "exportName": "SyncButton",
+   "dependencies": [
+    "motion",
+    "react-use-measure@^2.1.7"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-micro"
+  },
+  {
+   "slug": "tactile-toggle",
+   "name": "uibrik-tactile-toggle",
+   "title": "Interrupteur tactile",
+   "description": "Le bouton de l'interrupteur s'écrase sous le doigt, se fait glisser et revient sur un ressort.",
+   "category": "boutons",
+   "file": "tactile-toggle/tactile-toggle.tsx",
+   "files": [
+    "tactile-toggle/tactile-toggle.tsx"
+   ],
+   "exportName": "TactileToggle",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-interrupteurs"
+  },
+  {
+   "slug": "tactile-toggles",
+   "name": "uibrik-tactile-toggles",
+   "title": "Liste de réglages à interrupteurs tactiles",
+   "description": "Interrupteurs qui s'écrasent sous le doigt ; la ligne se teinte légèrement quand on l'active.",
+   "category": "saisie",
+   "file": "tactile-toggles/tactile-toggles.tsx",
+   "files": [
+    "tactile-toggles/tactile-toggles.tsx"
+   ],
+   "exportName": "TactileToggles",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-interrupteurs"
+  },
+  {
+   "slug": "tear-off-tabs",
+   "name": "uibrik-tear-off-tabs",
+   "title": "Onglets à détacher en fenêtre",
+   "description": "On réordonne les onglets ou on en tire un vers le bas jusqu'à ce qu'il devienne une fenêtre flottante.",
+   "category": "navigation",
+   "file": "tear-off-tabs/tear-off-tabs.tsx",
+   "files": [
+    "tear-off-tabs/tear-off-tabs.tsx"
+   ],
+   "exportName": "TearOffTabs",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-onglets"
+  },
+  {
+   "slug": "testimonial-notifications",
+   "name": "uibrik-testimonial-notifications",
+   "title": "Témoignages en notifications",
+   "description": "Les témoignages arrivent comme des notifications d'écran verrouillé et s'empilent ; un clic en ouvre un.",
+   "category": "blocs-site",
+   "file": "testimonial-notifications/testimonial-notifications.tsx",
+   "files": [
+    "testimonial-notifications/testimonial-notifications.tsx"
+   ],
+   "exportName": "TestimonialNotifications",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-temoignages"
+  },
+  {
+   "slug": "tick-nav",
+   "name": "uibrik-tick-nav",
+   "title": "Navigation sur une règle graduée",
+   "description": "Les graduations grossissent comme un dock sous le pointeur et sortent leur libellé.",
+   "category": "navigation",
+   "file": "tick-nav/tick-nav.tsx",
+   "files": [
+    "tick-nav/tick-nav.tsx"
+   ],
+   "exportName": "TickNav",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-sommaires"
+  },
+  {
+   "slug": "tracking-in",
+   "name": "uibrik-tracking-in",
+   "title": "Texte qui resserre ses lettres",
+   "description": "Les lignes s'ouvrent lettres espacées, puis les espaces se referment un à un.",
+   "category": "texte-entrees",
+   "file": "tracking-in/tracking-in.tsx",
+   "files": [
+    "tracking-in/tracking-in.tsx"
+   ],
+   "exportName": "TrackingIn",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "typing-dots",
+   "name": "uibrik-typing-dots",
+   "title": "Indicateur de saisie qui devient message",
+   "description": "La bulle grandit des trois points jusqu'au message, qui arrive à leur place.",
+   "category": "etats",
+   "file": "typing-dots/typing-dots.tsx",
+   "files": [
+    "typing-dots/typing-dots.tsx"
+   ],
+   "exportName": "TypingDots",
+   "dependencies": [
+    "motion",
+    "react-use-measure@^2.1.7"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "col-messagerie"
+  },
+  {
+   "slug": "verified-badge",
+   "name": "uibrik-verified-badge",
+   "title": "Badge vérifié qui s'appose",
+   "description": "Un sceau festonné s'appose en tournant et trace sa coche.",
+   "category": "identite",
+   "file": "verified-badge/verified-badge.tsx",
+   "files": [
+    "verified-badge/verified-badge.tsx"
+   ],
+   "exportName": "VerifiedBadge",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "r-badges"
+  },
+  {
+   "slug": "waitlist-input",
+   "name": "uibrik-waitlist-input",
+   "title": "Champ de liste d'attente",
+   "description": "Le bouton intégré se réduit en chargement puis laisse place à une confirmation au même endroit.",
+   "category": "saisie",
+   "file": "waitlist-input/waitlist-input.tsx",
+   "files": [
+    "waitlist-input/waitlist-input.tsx"
+   ],
+   "exportName": "WaitlistInput",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-newsletter"
+  }
+ ]
+}

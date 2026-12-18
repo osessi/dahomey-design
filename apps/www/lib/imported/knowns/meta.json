@@ -1,0 +1,3497 @@
+{
+ "id": "knowns",
+ "name": "Knowns UI",
+ "homepage": "https://knowns-ui.com",
+ "licence": {
+  "spdx": "MIT",
+  "copyright": "Copyright (c) 2026 Knowns Lab",
+  "url": "https://knowns-ui.com/license"
+ },
+ "page": {
+  "route": "knowns",
+  "title": "Knowns",
+  "section": "composants",
+  "icon": "knowns",
+  "lead": "écrans pour produits d'IA : agents en direct, traces, chat, réglages, CRM, sections marketing, illustrations et arrière-plans, chacun avec sa démo."
+ },
+ "preview": {
+  "size": "md",
+  "interactive": true,
+  "width": 560,
+  "categorySize": {
+   "marketing": "lg",
+   "structure": "lg",
+   "modeles": "lg",
+   "backgrounds": "lg",
+   "contenu": "lg",
+   "compte": "lg",
+   "crm": "lg",
+   "espace": "lg",
+   "agents": "lg",
+   "traces": "lg"
+  },
+  "categoryWidth": {
+   "marketing": 1200,
+   "structure": 1200,
+   "modeles": 1280,
+   "contenu": 1100,
+   "compte": 980,
+   "crm": 980,
+   "espace": 980,
+   "agents": 980,
+   "traces": 980
+  },
+  "categoryFrame": {
+   "backgrounds": [
+    1200,
+    520
+   ],
+   "modeles": [
+    1280,
+    800
+   ]
+  }
+ },
+ "count": 138,
+ "categories": [
+  {
+   "id": "agents",
+   "label": "Agents",
+   "count": 7
+  },
+  {
+   "id": "traces",
+   "label": "Exécutions et revues",
+   "count": 9
+  },
+  {
+   "id": "chat",
+   "label": "Chat",
+   "count": 10
+  },
+  {
+   "id": "crm",
+   "label": "CRM",
+   "count": 3
+  },
+  {
+   "id": "analytique",
+   "label": "Analytique",
+   "count": 4
+  },
+  {
+   "id": "compte",
+   "label": "Compte et réglages",
+   "count": 16
+  },
+  {
+   "id": "espace",
+   "label": "Espace de travail",
+   "count": 7
+  },
+  {
+   "id": "contenu",
+   "label": "Contenu",
+   "count": 6
+  },
+  {
+   "id": "education",
+   "label": "Éducation",
+   "count": 2
+  },
+  {
+   "id": "structure",
+   "label": "Structure de site et d'app",
+   "count": 6
+  },
+  {
+   "id": "marketing",
+   "label": "Marketing",
+   "count": 19
+  },
+  {
+   "id": "modeles",
+   "label": "Modèles",
+   "count": 2
+  },
+  {
+   "id": "illustrations",
+   "label": "Illustrations",
+   "count": 6
+  },
+  {
+   "id": "backgrounds",
+   "label": "Arrière-plans",
+   "count": 14
+  },
+  {
+   "id": "actions",
+   "label": "Actions",
+   "count": 2
+  },
+  {
+   "id": "formulaires",
+   "label": "Formulaires",
+   "count": 7
+  },
+  {
+   "id": "donnees",
+   "label": "Affichage de données",
+   "count": 11
+  },
+  {
+   "id": "retours",
+   "label": "Retours",
+   "count": 1
+  },
+  {
+   "id": "fenetres",
+   "label": "Fenêtres",
+   "count": 1
+  },
+  {
+   "id": "effets",
+   "label": "Effets",
+   "count": 3
+  },
+  {
+   "id": "text-animations",
+   "label": "Animations de texte",
+   "count": 2
+  }
+ ],
+ "items": [
+  {
+   "slug": "action-button",
+   "title": "Bouton qui suit une exécution",
+   "description": "Un seul bouton qui passe de Lancer à En cours puis Terminé, sans changer d'élément.",
+   "category": "actions",
+   "name": "knowns-action-button",
+   "file": "action-button/action-button.tsx",
+   "files": [
+    "action-button/action-button.tsx"
+   ],
+   "exportName": "ActionButton",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "button",
+    "motion",
+    "spinner"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-boutons"
+  },
+  {
+   "slug": "agent-cli-neutral-session",
+   "title": "Session d'agent en terminal",
+   "description": "La session d'un agent de code dans un terminal : consigne, réflexion, appels d'outils, diff, liste de tâches et barre d'état.",
+   "category": "agents",
+   "name": "knowns-agent-cli-neutral-session",
+   "file": "agent-cli-neutral/neutral-session.tsx",
+   "files": [
+    "agent-cli-neutral/neutral-session.tsx"
+   ],
+   "exportName": "NeutralSession",
+   "dependencies": [],
+   "needs": [
+    "agent-cli-core",
+    "agent-cli-neutral"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-agents"
+  },
+  {
+   "slug": "agent-cursors",
+   "title": "Curseurs d'agents sur un document",
+   "description": "Des agents qui modifient un document comme des coéquipiers : curseurs nommés, suggestions à accepter, commentaires en marge.",
+   "category": "agents",
+   "name": "knowns-agent-cursors",
+   "file": "agent-cursors/agent-cursors.tsx",
+   "files": [
+    "agent-cursors/agent-cursors.tsx",
+    "agent-cursors/cursor-parts.tsx",
+    "agent-cursors/cursor-physics.ts",
+    "agent-cursors/cursors-model.ts"
+   ],
+   "exportName": "AgentCursors",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "knowns-icons",
+    "button",
+    "motion",
+    "segmented-control"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-agents"
+  },
+  {
+   "slug": "agent-fleet",
+   "title": "Flotte d'agents",
+   "description": "Tous les agents d'un coup d'œil : tâche en cours, état, coût, sous-agents et demandes en attente.",
+   "category": "agents",
+   "name": "knowns-agent-fleet",
+   "file": "agent-fleet/agent-fleet.tsx",
+   "files": [
+    "agent-fleet/agent-fleet.tsx",
+    "agent-fleet/fleet-utils.ts"
+   ],
+   "exportName": "AgentFleet",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "knowns-floating",
+    "knowns-icons",
+    "button",
+    "dialog",
+    "motion",
+    "status-dot",
+    "toggle-group"
+   ],
+   "review": [
+    "gradient",
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-agents"
+  },
+  {
+   "slug": "agent-graph",
+   "title": "Graphe d'agents en direct",
+   "description": "Le graphe vivant des agents et des outils qu'ils appellent, alimenté par une exécution rejouée.",
+   "category": "traces",
+   "name": "knowns-agent-graph",
+   "file": "agent-graph/agent-graph.tsx",
+   "files": [
+    "agent-graph/agent-graph.tsx",
+    "agent-graph/bipartite.ts",
+    "agent-graph/detail-card.tsx",
+    "agent-graph/frame.ts",
+    "agent-graph/layout.ts",
+    "agent-graph/object-glyphs.tsx",
+    "agent-graph/pulse-layer.tsx",
+    "agent-graph/radial.ts",
+    "agent-graph/routing.ts",
+    "agent-graph/tree.ts"
+   ],
+   "exportName": "AgentGraph",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "knowns-icons",
+    "badge",
+    "button",
+    "motion"
+   ],
+   "review": [
+    "gradient",
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-flux"
+  },
+  {
+   "slug": "agent-handoff",
+   "title": "Relais entre agents",
+   "description": "Qui a passé quoi à qui, avec le contexte transmis à chaque relais.",
+   "category": "traces",
+   "name": "knowns-agent-handoff",
+   "file": "agent-handoff/agent-handoff.tsx",
+   "files": [
+    "agent-handoff/agent-handoff.tsx",
+    "agent-handoff/handoff-map.ts"
+   ],
+   "exportName": "AgentHandoff",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "knowns-icons",
+    "button",
+    "motion",
+    "spinner",
+    "tooltip"
+   ],
+   "review": [
+    "gradient",
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-agents"
+  },
+  {
+   "slug": "agent-lanes",
+   "title": "Couloirs d'agents",
+   "description": "Un couloir par agent sur une fenêtre de temps : les tâches s'y allongent en direct.",
+   "category": "traces",
+   "name": "knowns-agent-lanes",
+   "file": "agent-lanes/agent-lanes.tsx",
+   "files": [
+    "agent-lanes/agent-lanes.tsx"
+   ],
+   "exportName": "AgentLanes",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "knowns-icons",
+    "button",
+    "motion"
+   ],
+   "review": [
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-agents"
+  },
+  {
+   "slug": "agent-loader",
+   "title": "Indicateur de phase d'agent",
+   "description": "Un glyphe animé par phase (réflexion, recherche, lecture, écriture, outil, attente, fini, échec) et son minuteur.",
+   "category": "traces",
+   "name": "knowns-agent-loader",
+   "file": "agent-loader/agent-loader.tsx",
+   "files": [
+    "agent-loader/agent-loader.tsx",
+    "agent-loader/agent-loader-utils.ts"
+   ],
+   "exportName": "AgentLoader",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "motion",
+    "shimmer-text"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ch-interface"
+  },
+  {
+   "slug": "agent-monitor",
+   "title": "Moniteur d'un agent",
+   "description": "Un agent au travail sur une carte : étape en cours, historique, coût et accord demandé au clavier.",
+   "category": "agents",
+   "name": "knowns-agent-monitor",
+   "file": "agent-monitor/agent-monitor.tsx",
+   "files": [
+    "agent-monitor/agent-monitor.tsx",
+    "agent-monitor/monitor-utils.ts"
+   ],
+   "exportName": "AgentMonitor",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "knowns-icons",
+    "button",
+    "kbd",
+    "motion",
+    "popover"
+   ],
+   "review": [
+    "gradient",
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-agents"
+  },
+  {
+   "slug": "agent-plan",
+   "title": "Plan d'agent coché en direct",
+   "description": "Les étapes qu'un agent prévoit, cochées au fil de l'eau, avec étape remplacée et étape soumise à accord.",
+   "category": "traces",
+   "name": "knowns-agent-plan",
+   "file": "agent-plan/agent-plan.tsx",
+   "files": [
+    "agent-plan/agent-plan.tsx",
+    "agent-plan/plan-utils.ts"
+   ],
+   "exportName": "AgentPlan",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "approval-prompt",
+    "button",
+    "motion",
+    "spinner"
+   ],
+   "review": [
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-raisonnement"
+  },
+  {
+   "slug": "ai-answer",
+   "title": "Réponse IA avec sources",
+   "description": "Une réponse rédigée avec étapes, sources numérotées, citations, suggestions de suite et retour.",
+   "category": "chat",
+   "name": "knowns-ai-answer",
+   "file": "ai-answer/ai-answer.tsx",
+   "files": [
+    "ai-answer/ai-answer.tsx",
+    "ai-answer/ai-answer-utils.ts"
+   ],
+   "exportName": "AiAnswer",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "button",
+    "motion",
+    "spinner",
+    "tooltip"
+   ],
+   "review": [
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-citations"
+  },
+  {
+   "slug": "answer-pad",
+   "title": "Pavé de réponse de quiz",
+   "description": "La vue téléphone d'un élève face à une question en direct : grandes cibles et compte à rebours.",
+   "category": "education",
+   "name": "knowns-answer-pad",
+   "file": "answer-pad/answer-pad.tsx",
+   "files": [
+    "answer-pad/answer-pad.tsx"
+   ],
+   "exportName": "AnswerPad",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "quiz"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "col-education"
+  },
+  {
+   "slug": "approval-prompt",
+   "title": "Demande d'accord d'agent",
+   "description": "Les demandes d'un agent en attente d'une décision : Autoriser ou Refuser, avec l'historique.",
+   "category": "traces",
+   "name": "knowns-approval-prompt",
+   "file": "approval-prompt/approval-prompt.tsx",
+   "files": [
+    "approval-prompt/approval-prompt.tsx"
+   ],
+   "exportName": "ApprovalPrompt",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "knowns-icons",
+    "button",
+    "code-block",
+    "motion"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-validation"
+  },
+  {
+   "slug": "permission-request",
+   "title": "Demande de permission de commande",
+   "description": "Un agent demande à lancer une commande : la commande exacte, son risque, ce qu'elle change et la durée de l'autorisation.",
+   "category": "agents",
+   "name": "knowns-permission-request",
+   "file": "autonomy/permission-request.tsx",
+   "files": [
+    "autonomy/permission-request.tsx",
+    "autonomy/permission-request-utils.ts"
+   ],
+   "exportName": "PermissionRequest",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "knowns-icons",
+    "button",
+    "code-block",
+    "kbd"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "col-membres"
+  },
+  {
+   "slug": "area-trend-card",
+   "title": "Carte de tendance en aires",
+   "description": "Un total et ses parties dans le temps, en aires empilées, avec l'écart et le choix de période.",
+   "category": "analytique",
+   "name": "knowns-area-trend-card",
+   "file": "blocks/analytics/area-trend-card.tsx",
+   "files": [
+    "blocks/analytics/area-trend-card.tsx"
+   ],
+   "exportName": "AreaTrendCard",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "animated-number",
+    "chart",
+    "dropdown"
+   ],
+   "review": [
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-cartes"
+  },
+  {
+   "slug": "eval-score",
+   "title": "Score d'évaluation",
+   "description": "Un score sur 100 fait de sous-scores pondérés, en jauge, avec le passage d'un essai à l'autre.",
+   "category": "analytique",
+   "name": "knowns-eval-score",
+   "file": "blocks/analytics/eval-score.tsx",
+   "files": [
+    "blocks/analytics/eval-score.tsx"
+   ],
+   "exportName": "EvalScore",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "animated-number",
+    "button",
+    "card",
+    "chart",
+    "motion"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-radial"
+  },
+  {
+   "slug": "funnel-chart",
+   "title": "Entonnoir de conversion",
+   "description": "Les étapes du premier contact au dernier sur une même échelle, avec la plus forte perte signalée.",
+   "category": "analytique",
+   "name": "knowns-funnel-chart",
+   "file": "blocks/analytics/funnel-chart.tsx",
+   "files": [
+    "blocks/analytics/funnel-chart.tsx",
+    "blocks/analytics/funnel-chart-utils.ts"
+   ],
+   "exportName": "FunnelChart",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "badge",
+    "progress"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-distributions"
+  },
+  {
+   "slug": "goal-rings",
+   "title": "Anneaux d'objectifs",
+   "description": "Des anneaux de progression et leur chiffre, avec la moyenne au centre.",
+   "category": "analytique",
+   "name": "knowns-goal-rings",
+   "file": "blocks/analytics/goal-rings.tsx",
+   "files": [
+    "blocks/analytics/goal-rings.tsx"
+   ],
+   "exportName": "GoalRings",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "animated-number",
+    "card",
+    "chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-radial"
+  },
+  {
+   "slug": "app-shell",
+   "title": "Coque d'application",
+   "description": "Le cadre d'une application connectée : espaces, navigation repliable, fil d'Ariane et recherche.",
+   "category": "structure",
+   "name": "knowns-app-shell",
+   "file": "blocks/app-shell/app-shell.tsx",
+   "files": [
+    "blocks/app-shell/app-shell.tsx"
+   ],
+   "exportName": "AppShell",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "breadcrumb",
+    "home-link",
+    "kbd",
+    "sidebar"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-coques"
+  },
+  {
+   "slug": "activity-feed",
+   "title": "Fil d'activité",
+   "description": "Ce que les personnes et les agents ont fait, avec non-lus, filtres par type et Tout marquer comme lu.",
+   "category": "espace",
+   "name": "knowns-activity-feed",
+   "file": "blocks/application/activity-feed.tsx",
+   "files": [
+    "blocks/application/activity-feed.tsx",
+    "blocks/application/app-feed-utils.ts",
+    "blocks/application/activity-utils.ts"
+   ],
+   "exportName": "ActivityFeed",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "avatar",
+    "button",
+    "motion",
+    "segmented-control"
+   ],
+   "review": [
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-listes"
+  },
+  {
+   "slug": "notification-center",
+   "title": "Panneau de notifications",
+   "description": "Notifications groupées par jour, avec onglets, état lu et actions d'agent en ligne.",
+   "category": "compte",
+   "name": "knowns-notification-center",
+   "file": "blocks/application/notification-center.tsx",
+   "files": [
+    "blocks/application/notification-center.tsx",
+    "blocks/application/app-feed-utils.ts",
+    "blocks/application/notification-utils.ts"
+   ],
+   "exportName": "NotificationCenter",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "avatar",
+    "button",
+    "dialog",
+    "popover",
+    "tabs"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-notifications"
+  },
+  {
+   "slug": "auth-card",
+   "title": "Carte de connexion par code",
+   "description": "Connexion ou inscription par code envoyé par courriel, avec renvoi et délais gérés.",
+   "category": "compte",
+   "name": "knowns-auth-card",
+   "file": "blocks/auth/auth-card.tsx",
+   "files": [
+    "blocks/auth/auth-card.tsx",
+    "blocks/auth/auth-utils.ts",
+    "blocks/auth/social-buttons.tsx"
+   ],
+   "exportName": "AuthCard",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "button",
+    "input",
+    "otp-input",
+    "social-button"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-connexion"
+  },
+  {
+   "slug": "auth-page",
+   "title": "Page de connexion en deux panneaux",
+   "description": "La page autour de la carte de connexion : un panneau de marque avec arrière-plan, le formulaire à côté.",
+   "category": "compte",
+   "name": "knowns-auth-page",
+   "file": "blocks/auth/auth-page.tsx",
+   "files": [
+    "blocks/auth/auth-page.tsx"
+   ],
+   "exportName": "AuthPage",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "auth-card"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-connexion"
+  },
+  {
+   "slug": "ascii-field",
+   "title": "Champ de caractères ASCII",
+   "description": "Des glyphes monospace qui se resserrent autour du pointeur ou d'un foyer qui erre.",
+   "category": "backgrounds",
+   "name": "knowns-ascii-field",
+   "file": "blocks/backgrounds/ascii-field.tsx",
+   "files": [
+    "blocks/backgrounds/ascii-field.tsx"
+   ],
+   "exportName": "AsciiField",
+   "dependencies": [],
+   "needs": [
+    "illustrations-core",
+    "backgrounds-core"
+   ],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-arriere-plans"
+  },
+  {
+   "slug": "contours",
+   "title": "Courbes de niveau",
+   "description": "Des lignes topographiques sur un relief qui monte et descend lentement.",
+   "category": "backgrounds",
+   "name": "knowns-contours",
+   "file": "blocks/backgrounds/contours.tsx",
+   "files": [
+    "blocks/backgrounds/contours.tsx"
+   ],
+   "exportName": "Contours",
+   "dependencies": [],
+   "needs": [
+    "illustrations-core",
+    "backgrounds-core"
+   ],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-fonds-motifs"
+  },
+  {
+   "slug": "cube-field",
+   "title": "Champ de cubes",
+   "description": "Une trame de petits cubes ombrés soulevés par le pointeur.",
+   "category": "backgrounds",
+   "name": "knowns-cube-field",
+   "file": "blocks/backgrounds/cube-field.tsx",
+   "files": [
+    "blocks/backgrounds/cube-field.tsx"
+   ],
+   "exportName": "CubeField",
+   "dependencies": [],
+   "needs": [
+    "illustrations-core",
+    "backgrounds-core"
+   ],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-fonds-motifs"
+  },
+  {
+   "slug": "dither-field",
+   "title": "Champ tramé",
+   "description": "Une lumière douce rendue en points de trame ordonnée, nette à toutes les tailles.",
+   "category": "backgrounds",
+   "name": "knowns-dither-field",
+   "file": "blocks/backgrounds/dither-field.tsx",
+   "files": [
+    "blocks/backgrounds/dither-field.tsx",
+    "blocks/backgrounds/dither-field-utils.ts"
+   ],
+   "exportName": "DitherField",
+   "dependencies": [],
+   "needs": [
+    "illustrations-core",
+    "backgrounds-core"
+   ],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-fonds-motifs"
+  },
+  {
+   "slug": "dither-wave",
+   "title": "Vague tramée",
+   "description": "Une bande de cellules tramées dont le bord ondule lentement.",
+   "category": "backgrounds",
+   "name": "knowns-dither-wave",
+   "file": "blocks/backgrounds/dither-wave.tsx",
+   "files": [
+    "blocks/backgrounds/dither-wave.tsx",
+    "blocks/backgrounds/dither-wave-utils.ts"
+   ],
+   "exportName": "DitherWave",
+   "dependencies": [],
+   "needs": [
+    "illustrations-core",
+    "backgrounds-core",
+    "dither-field"
+   ],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-fonds-motifs"
+  },
+  {
+   "slug": "dot-ripple",
+   "title": "Ondes sur grille de points",
+   "description": "Deux ondulations lentes qui se croisent sur une grille de points ; le pointeur en ajoute une.",
+   "category": "backgrounds",
+   "name": "knowns-dot-ripple",
+   "file": "blocks/backgrounds/dot-ripple.tsx",
+   "files": [
+    "blocks/backgrounds/dot-ripple.tsx"
+   ],
+   "exportName": "DotRipple",
+   "dependencies": [],
+   "needs": [
+    "illustrations-core",
+    "backgrounds-core"
+   ],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-fonds-motifs"
+  },
+  {
+   "slug": "dot-spotlight",
+   "title": "Projecteur sur grille de points",
+   "description": "Une grille de points discrète qu'une lumière soulève là où elle passe.",
+   "category": "backgrounds",
+   "name": "knowns-dot-spotlight",
+   "file": "blocks/backgrounds/dot-spotlight.tsx",
+   "files": [
+    "blocks/backgrounds/dot-spotlight.tsx"
+   ],
+   "exportName": "DotSpotlight",
+   "dependencies": [],
+   "needs": [
+    "illustrations-core",
+    "backgrounds-core"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-fonds-motifs"
+  },
+  {
+   "slug": "flickering-grid",
+   "title": "Grille scintillante",
+   "description": "De petits carrés qui s'allument quelques-uns à la fois.",
+   "category": "backgrounds",
+   "name": "knowns-flickering-grid",
+   "file": "blocks/backgrounds/flickering-grid.tsx",
+   "files": [
+    "blocks/backgrounds/flickering-grid.tsx"
+   ],
+   "exportName": "FlickeringGrid",
+   "dependencies": [],
+   "needs": [
+    "illustrations-core",
+    "backgrounds-core"
+   ],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-fonds-motifs"
+  },
+  {
+   "slug": "grid-pattern",
+   "title": "Quadrillage au trait",
+   "description": "Une grille fine dont quelques cases allumées échangent leur place.",
+   "category": "backgrounds",
+   "name": "knowns-grid-pattern",
+   "file": "blocks/backgrounds/grid-pattern.tsx",
+   "files": [
+    "blocks/backgrounds/grid-pattern.tsx"
+   ],
+   "exportName": "GridPattern",
+   "dependencies": [],
+   "needs": [
+    "illustrations-core",
+    "backgrounds-core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-fonds-motifs"
+  },
+  {
+   "slug": "halftone-drift",
+   "title": "Trame de demi-teintes",
+   "description": "Une trame inclinée dont les points grossissent et rétrécissent en dérivant.",
+   "category": "backgrounds",
+   "name": "knowns-halftone-drift",
+   "file": "blocks/backgrounds/halftone-drift.tsx",
+   "files": [
+    "blocks/backgrounds/halftone-drift.tsx"
+   ],
+   "exportName": "HalftoneDrift",
+   "dependencies": [],
+   "needs": [
+    "illustrations-core",
+    "backgrounds-core"
+   ],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-fonds-motifs"
+  },
+  {
+   "slug": "node-field",
+   "title": "Champ de nœuds reliés",
+   "description": "Des points qui dérivent et se relient d'un trait quand ils se rapprochent.",
+   "category": "backgrounds",
+   "name": "knowns-node-field",
+   "file": "blocks/backgrounds/node-field.tsx",
+   "files": [
+    "blocks/backgrounds/node-field.tsx"
+   ],
+   "exportName": "NodeField",
+   "dependencies": [],
+   "needs": [
+    "illustrations-core",
+    "backgrounds-core"
+   ],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-fonds-motifs"
+  },
+  {
+   "slug": "perspective-grid",
+   "title": "Sol en perspective",
+   "description": "Une grille qui file vers un horizon qui s'efface.",
+   "category": "backgrounds",
+   "name": "knowns-perspective-grid",
+   "file": "blocks/backgrounds/perspective-grid.tsx",
+   "files": [
+    "blocks/backgrounds/perspective-grid.tsx"
+   ],
+   "exportName": "PerspectiveGrid",
+   "dependencies": [],
+   "needs": [
+    "illustrations-core",
+    "backgrounds-core"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-fonds-motifs"
+  },
+  {
+   "slug": "rain-field",
+   "title": "Pluie de lumière",
+   "description": "Des traits fins qui tombent à des vitesses différentes derrière une trame de points.",
+   "category": "backgrounds",
+   "name": "knowns-rain-field",
+   "file": "blocks/backgrounds/rain-field.tsx",
+   "files": [
+    "blocks/backgrounds/rain-field.tsx"
+   ],
+   "exportName": "RainField",
+   "dependencies": [],
+   "needs": [
+    "illustrations-core",
+    "backgrounds-core"
+   ],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-arriere-plans"
+  },
+  {
+   "slug": "signal-lines",
+   "title": "Pistes et impulsions",
+   "description": "Des pistes routées où passent des impulsions, comme des appels entre agents.",
+   "category": "backgrounds",
+   "name": "knowns-signal-lines",
+   "file": "blocks/backgrounds/signal-lines.tsx",
+   "files": [
+    "blocks/backgrounds/signal-lines.tsx"
+   ],
+   "exportName": "SignalLines",
+   "dependencies": [],
+   "needs": [
+    "illustrations-core",
+    "backgrounds-core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-fonds-motifs"
+  },
+  {
+   "slug": "catalog-grid",
+   "title": "Grille de catalogue",
+   "description": "Onglets de catégories et vignettes dessinées, avec compte et nouveautés.",
+   "category": "contenu",
+   "name": "knowns-catalog-grid",
+   "file": "blocks/catalog/catalog-grid.tsx",
+   "files": [
+    "blocks/catalog/catalog-grid.tsx",
+    "blocks/catalog/autopilot.tsx",
+    "blocks/catalog/catalog-utils.ts",
+    "blocks/catalog/placeholder.tsx",
+    "blocks/catalog/sketch.tsx"
+   ],
+   "exportName": "CatalogGrid",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "input",
+    "segmented-control",
+    "skeleton",
+    "toggle-group"
+   ],
+   "review": [
+    "gradient",
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "co-produits"
+  },
+  {
+   "slug": "conversation-list",
+   "title": "Liste de conversations",
+   "description": "L'historique des discussions : recherche, épinglées, groupes par jour, renommer et supprimer.",
+   "category": "chat",
+   "name": "knowns-conversation-list",
+   "file": "blocks/chat/conversation-list.tsx",
+   "files": [
+    "blocks/chat/conversation-list.tsx",
+    "blocks/chat/conversation-list-utils.ts"
+   ],
+   "exportName": "ConversationList",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "button",
+    "input",
+    "menu"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-conversation"
+  },
+  {
+   "slug": "order-summary",
+   "title": "Récapitulatif de commande",
+   "description": "Les lignes achetées, un code promo, la TVA et le total à payer.",
+   "category": "compte",
+   "name": "knowns-order-summary",
+   "file": "blocks/checkout/order-summary.tsx",
+   "files": [
+    "blocks/checkout/order-summary.tsx",
+    "blocks/checkout/checkout-utils.ts",
+    "card-input/card-input-utils.ts"
+   ],
+   "exportName": "OrderSummary",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "button",
+    "input",
+    "motion"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "co-paiement"
+  },
+  {
+   "slug": "payment-form",
+   "title": "Formulaire de paiement",
+   "description": "L'étape de paiement : courriel du reçu, carte avec détection du réseau, et bouton au montant.",
+   "category": "compte",
+   "name": "knowns-payment-form",
+   "file": "blocks/checkout/payment-form.tsx",
+   "files": [
+    "blocks/checkout/payment-form.tsx",
+    "blocks/checkout/checkout-utils.ts"
+   ],
+   "exportName": "PaymentForm",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "alert",
+    "button",
+    "card-input",
+    "input"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "co-paiement"
+  },
+  {
+   "slug": "receipt-card",
+   "title": "Reçu de paiement",
+   "description": "Le reçu après paiement : montant, numéro, moyen de paiement, lignes et téléchargement.",
+   "category": "compte",
+   "name": "knowns-receipt-card",
+   "file": "blocks/checkout/receipt-card.tsx",
+   "files": [
+    "blocks/checkout/receipt-card.tsx",
+    "card-input/card-brand-glyph.tsx",
+    "blocks/checkout/checkout-utils.ts",
+    "card-input/card-input-utils.ts"
+   ],
+   "exportName": "ReceiptCard",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "button"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "co-factures"
+  },
+  {
+   "slug": "cookie-consent",
+   "title": "Bandeau de cookies",
+   "description": "Tout accepter, tout refuser ou personnaliser, sans bloquer la page.",
+   "category": "compte",
+   "name": "knowns-cookie-consent",
+   "file": "blocks/consent/cookie-consent.tsx",
+   "files": [
+    "blocks/consent/cookie-consent.tsx",
+    "blocks/consent/consent-utils.ts"
+   ],
+   "exportName": "CookieConsent",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "button",
+    "dialog",
+    "switch"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-alertes"
+  },
+  {
+   "slug": "blog-grid",
+   "title": "Grille de blog",
+   "description": "Un article à la une et une grille d'articles filtrable par étiquette.",
+   "category": "contenu",
+   "name": "knowns-blog-grid",
+   "file": "blocks/content/blog-grid.tsx",
+   "files": [
+    "blocks/content/blog-grid.tsx"
+   ],
+   "exportName": "BlogGrid",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "button",
+    "content-core",
+    "pagination",
+    "toggle-group"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-blog"
+  },
+  {
+   "slug": "blog-post",
+   "title": "Page d'article",
+   "description": "Un article de blog : en-tête, typographie, encadrés, tableau et articles liés.",
+   "category": "contenu",
+   "name": "knowns-blog-post",
+   "file": "blocks/content/blog-post.tsx",
+   "files": [
+    "blocks/content/blog-post.tsx"
+   ],
+   "exportName": "BlogPost",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "blog-grid",
+    "button",
+    "content-core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-blog"
+  },
+  {
+   "slug": "changelog-feed",
+   "title": "Journal des nouveautés",
+   "description": "Versions datées avec étiquettes Nouveau, Amélioré, Corrigé, résumé et liens.",
+   "category": "contenu",
+   "name": "knowns-changelog-feed",
+   "file": "blocks/content/changelog-feed.tsx",
+   "files": [
+    "blocks/content/changelog-feed.tsx"
+   ],
+   "exportName": "ChangelogFeed",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "content-core",
+    "toggle-group"
+   ],
+   "review": [
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-changelog"
+  },
+  {
+   "slug": "search-results",
+   "title": "Page de résultats de recherche",
+   "description": "Champ de recherche, nombre et temps de réponse, filtres par type et extraits surlignés.",
+   "category": "contenu",
+   "name": "knowns-search-results",
+   "file": "blocks/content/search-results.tsx",
+   "files": [
+    "blocks/content/search-results.tsx"
+   ],
+   "exportName": "SearchResults",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "content-core",
+    "input",
+    "pagination",
+    "toggle-group"
+   ],
+   "review": [
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-champs"
+  },
+  {
+   "slug": "deal-pipeline",
+   "title": "Pipeline de ventes",
+   "description": "Colonnes d'étapes avec valeur pondérée ; les affaires se déplacent d'une étape à l'autre.",
+   "category": "crm",
+   "name": "knowns-deal-pipeline",
+   "file": "blocks/crm/deal-pipeline.tsx",
+   "files": [
+    "blocks/crm/deal-pipeline.tsx",
+    "blocks/crm/deal-pipeline-utils.ts"
+   ],
+   "exportName": "DealPipeline",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "avatar",
+    "motion"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "col-crm"
+  },
+  {
+   "slug": "record-header",
+   "title": "En-tête de fiche contact",
+   "description": "Le haut d'une fiche CRM : nom, rôle, étape, propriétaire, actions rapides et faits clés.",
+   "category": "crm",
+   "name": "knowns-record-header",
+   "file": "blocks/crm/record-header.tsx",
+   "files": [
+    "blocks/crm/record-header.tsx",
+    "blocks/crm/record-header-utils.ts"
+   ],
+   "exportName": "RecordHeader",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "avatar",
+    "badge",
+    "button",
+    "tag",
+    "tooltip"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "col-crm"
+  },
+  {
+   "slug": "record-timeline",
+   "title": "Historique d'une fiche",
+   "description": "Courriels, appels, réunions, notes et changements d'étape, groupés par jour et filtrables.",
+   "category": "crm",
+   "name": "knowns-record-timeline",
+   "file": "blocks/crm/record-timeline.tsx",
+   "files": [
+    "blocks/crm/record-timeline.tsx",
+    "blocks/crm/record-timeline-utils.ts"
+   ],
+   "exportName": "RecordTimeline",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "avatar",
+    "badge",
+    "button",
+    "filter-chips",
+    "textarea"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "col-crm"
+  },
+  {
+   "slug": "class-roster",
+   "title": "Liste de classe",
+   "description": "Les élèves avec la présence du jour, la moyenne et la dernière activité.",
+   "category": "education",
+   "name": "knowns-class-roster",
+   "file": "blocks/education/class-roster.tsx",
+   "files": [
+    "blocks/education/class-roster.tsx"
+   ],
+   "exportName": "ClassRoster",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "avatar",
+    "badge",
+    "button",
+    "class-core",
+    "data-table"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "col-education"
+  },
+  {
+   "slug": "error-pages",
+   "title": "Page 404",
+   "description": "Une page introuvable avec illustration, recherche et liens utiles.",
+   "category": "structure",
+   "name": "knowns-error-pages",
+   "file": "blocks/error/error-pages.tsx",
+   "files": [
+    "blocks/error/error-pages.tsx",
+    "blocks/error/error-utils.ts"
+   ],
+   "exportName": "ErrorLayout",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "button",
+    "input"
+   ],
+   "review": [
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-erreurs"
+  },
+  {
+   "slug": "category-budget",
+   "title": "Budget par catégorie",
+   "description": "Le budget du mois par catégorie : anneau, rythme de dépense et alertes.",
+   "category": "espace",
+   "name": "knowns-category-budget",
+   "file": "blocks/expense/category-budget.tsx",
+   "files": [
+    "blocks/expense/category-budget.tsx"
+   ],
+   "exportName": "CategoryBudget",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "badge",
+    "button",
+    "chart",
+    "expense-core",
+    "motion",
+    "segmented-control",
+    "sheet",
+    "switch"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "co-factures"
+  },
+  {
+   "slug": "subscriptions",
+   "title": "Abonnements détectés",
+   "description": "Les prélèvements récurrents, les prochains débits de la semaine et ceux qui ne servent plus.",
+   "category": "espace",
+   "name": "knowns-subscriptions",
+   "file": "blocks/expense/subscriptions.tsx",
+   "files": [
+    "blocks/expense/subscriptions.tsx"
+   ],
+   "exportName": "Subscriptions",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "badge",
+    "button",
+    "chart",
+    "expense-core",
+    "sheet",
+    "switch"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "co-abonnements"
+  },
+  {
+   "slug": "transactions-list",
+   "title": "Liste de transactions",
+   "description": "Les dépenses groupées par jour, avec catégorie, carte, reçu manquant et recatégorisation.",
+   "category": "espace",
+   "name": "knowns-transactions-list",
+   "file": "blocks/expense/transactions-list.tsx",
+   "files": [
+    "blocks/expense/transactions-list.tsx"
+   ],
+   "exportName": "TransactionsList",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "button",
+    "checkbox",
+    "empty",
+    "expense-core",
+    "input",
+    "sheet",
+    "skeleton",
+    "switch"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "co-factures"
+  },
+  {
+   "slug": "bento-section",
+   "title": "Section bento",
+   "description": "Un titre et un mur de tuiles de tailles variées, chacune avec un contenu vivant.",
+   "category": "marketing",
+   "name": "knowns-bento-section",
+   "file": "blocks/marketing/bento-section.tsx",
+   "files": [
+    "blocks/marketing/bento-section.tsx",
+    "blocks/marketing/bento-section-utils.ts",
+    "blocks/marketing/use-reveal.ts"
+   ],
+   "exportName": "BentoSection",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "marketing-core",
+    "motion"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-bento"
+  },
+  {
+   "slug": "contact-section",
+   "title": "Section contact",
+   "description": "Les moyens de contact à côté d'un formulaire avec sujet et message.",
+   "category": "marketing",
+   "name": "knowns-contact-section",
+   "file": "blocks/marketing/contact-section.tsx",
+   "files": [
+    "blocks/marketing/contact-section.tsx"
+   ],
+   "exportName": "ContactSection",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "button",
+    "input",
+    "marketing-2b-core",
+    "marketing-core",
+    "select"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-contact"
+  },
+  {
+   "slug": "cta-section",
+   "title": "Appel à l'action final",
+   "description": "Un titre, une phrase et deux boutons pour clore une page.",
+   "category": "marketing",
+   "name": "knowns-cta-section",
+   "file": "blocks/marketing/cta-section.tsx",
+   "files": [
+    "blocks/marketing/cta-section.tsx"
+   ],
+   "exportName": "CTASection",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "button",
+    "input",
+    "marketing-core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-appels"
+  },
+  {
+   "slug": "display-heading",
+   "title": "Grand titre d'accroche",
+   "description": "Un titre de 72 à 96 px avec un mot souligné et une action.",
+   "category": "marketing",
+   "name": "knowns-display-heading",
+   "file": "blocks/marketing/display-heading.tsx",
+   "files": [
+    "blocks/marketing/display-heading.tsx",
+    "blocks/marketing/display-heading-utils.ts"
+   ],
+   "exportName": "DisplayHeading",
+   "dependencies": [],
+   "needs": [
+    "knowns-core"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-heros"
+  },
+  {
+   "slug": "faq-section",
+   "title": "Section questions fréquentes",
+   "description": "Questions en accordéon, filtres par thème, recherche et contact.",
+   "category": "marketing",
+   "name": "knowns-faq-section",
+   "file": "blocks/marketing/faq-section.tsx",
+   "files": [
+    "blocks/marketing/faq-section.tsx"
+   ],
+   "exportName": "FaqSection",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "accordion",
+    "input",
+    "marketing-2b-core",
+    "marketing-core"
+   ],
+   "review": [
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-faq"
+  },
+  {
+   "slug": "feature-grid",
+   "title": "Grille de fonctionnalités",
+   "description": "Les fonctionnalités en trois colonnes, chacune avec icône, titre et texte.",
+   "category": "marketing",
+   "name": "knowns-feature-grid",
+   "file": "blocks/marketing/feature-grid.tsx",
+   "files": [
+    "blocks/marketing/feature-grid.tsx"
+   ],
+   "exportName": "FeatureGrid",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "marketing-core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-fonctionnalites"
+  },
+  {
+   "slug": "feature-trio",
+   "title": "Trois cartes de fonctionnalités",
+   "description": "Trois cartes calmes, chacune avec une phrase forte et un visuel vivant.",
+   "category": "marketing",
+   "name": "knowns-feature-trio",
+   "file": "blocks/marketing/feature-trio.tsx",
+   "files": [
+    "blocks/marketing/feature-trio.tsx",
+    "blocks/marketing/use-reveal.ts"
+   ],
+   "exportName": "FeatureTrio",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "marketing-core",
+    "motion"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-fonctionnalites"
+  },
+  {
+   "slug": "footer-status",
+   "title": "Pied de page avec état du service",
+   "description": "Liens, état du service et barre de disponibilité sur 30 jours.",
+   "category": "marketing",
+   "name": "knowns-footer-status",
+   "file": "blocks/marketing/footer-status.tsx",
+   "files": [
+    "blocks/marketing/footer-status.tsx",
+    "blocks/marketing/footer-parts.tsx"
+   ],
+   "exportName": "FooterStatus",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "home-link",
+    "status-dot",
+    "uptime-bar"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-pieds"
+  },
+  {
+   "slug": "footer-wordmark",
+   "title": "Pied de page à grand logotype",
+   "description": "Un pied de page qui se termine sur le nom de la marque, aussi large que la page.",
+   "category": "marketing",
+   "name": "knowns-footer-wordmark",
+   "file": "blocks/marketing/footer-wordmark.tsx",
+   "files": [
+    "blocks/marketing/footer-wordmark.tsx",
+    "blocks/marketing/footer-parts.tsx"
+   ],
+   "exportName": "FooterWordmark",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "home-link"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-pieds"
+  },
+  {
+   "slug": "frame",
+   "title": "Cadre de page au trait fin",
+   "description": "La structure d'une page de lancement : cadre centré, sections et grilles séparées par des traits fins.",
+   "category": "marketing",
+   "name": "knowns-frame",
+   "file": "blocks/marketing/frame.tsx",
+   "files": [
+    "blocks/marketing/frame.tsx",
+    "blocks/marketing/frame-utils.ts"
+   ],
+   "exportName": "FrameRoot",
+   "dependencies": [],
+   "needs": [
+    "knowns-core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-cadres"
+  },
+  {
+   "slug": "hero",
+   "title": "Section d'accueil centrée",
+   "description": "Accroche, titre, phrase, deux actions et preuve sociale sur un arrière-plan.",
+   "category": "marketing",
+   "name": "knowns-hero",
+   "file": "blocks/marketing/hero.tsx",
+   "files": [
+    "blocks/marketing/hero.tsx"
+   ],
+   "exportName": "Backdrop",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "avatar",
+    "marketing-core",
+    "word-rotate"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-heros"
+  },
+  {
+   "slug": "logo-cloud",
+   "title": "Nuage de logos clients",
+   "description": "Une grille de noms ou de logos de clients, discrets jusqu'au survol.",
+   "category": "marketing",
+   "name": "knowns-logo-cloud",
+   "file": "blocks/marketing/logo-cloud.tsx",
+   "files": [
+    "blocks/marketing/logo-cloud.tsx",
+    "blocks/marketing/logo-cloud-utils.ts"
+   ],
+   "exportName": "LogoCloud",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "illustrations-core",
+    "marketing-core",
+    "marquee",
+    "pixel-wave"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-logos"
+  },
+  {
+   "slug": "newsletter",
+   "title": "Inscription à la lettre",
+   "description": "Une carte d'inscription par courriel avec vérification et confirmation.",
+   "category": "marketing",
+   "name": "knowns-newsletter",
+   "file": "blocks/marketing/newsletter.tsx",
+   "files": [
+    "blocks/marketing/newsletter.tsx"
+   ],
+   "exportName": "Newsletter",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "button",
+    "input",
+    "marketing-2b-core",
+    "marketing-core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-newsletter"
+  },
+  {
+   "slug": "reply-wall",
+   "title": "Mur de réponses",
+   "description": "Des messages d'utilisateurs en colonnes qui défilent doucement.",
+   "category": "marketing",
+   "name": "knowns-reply-wall",
+   "file": "blocks/marketing/reply-wall.tsx",
+   "files": [
+    "blocks/marketing/reply-wall.tsx",
+    "blocks/marketing/reply-wall-utils.ts"
+   ],
+   "exportName": "ReplyWall",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "marketing-2b-core",
+    "marketing-core",
+    "marquee",
+    "social-post"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-temoignages"
+  },
+  {
+   "slug": "stats-band",
+   "title": "Bande de chiffres clés",
+   "description": "Trois chiffres qui s'animent à l'apparition, avec tendance et contexte.",
+   "category": "marketing",
+   "name": "knowns-stats-band",
+   "file": "blocks/marketing/stats-band.tsx",
+   "files": [
+    "blocks/marketing/stats-band.tsx"
+   ],
+   "exportName": "StatsBand",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "chart",
+    "marketing-core",
+    "number-ticker"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-chiffres"
+  },
+  {
+   "slug": "team-grid",
+   "title": "Grille d'équipe",
+   "description": "Les personnes derrière le produit : photo, rôle, ville et biographie.",
+   "category": "marketing",
+   "name": "knowns-team-grid",
+   "file": "blocks/marketing/team-grid.tsx",
+   "files": [
+    "blocks/marketing/team-grid.tsx"
+   ],
+   "exportName": "TeamGrid",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "avatar",
+    "marketing-2b-core",
+    "marketing-core",
+    "social"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-equipe"
+  },
+  {
+   "slug": "testimonials",
+   "title": "Témoignages",
+   "description": "Citations de clients en mosaïque, avec note et citation mise en avant.",
+   "category": "marketing",
+   "name": "knowns-testimonials",
+   "file": "blocks/marketing/testimonials.tsx",
+   "files": [
+    "blocks/marketing/testimonials.tsx"
+   ],
+   "exportName": "Testimonials",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "avatar",
+    "marketing-2b-core",
+    "marketing-core"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-temoignages"
+  },
+  {
+   "slug": "typed-search-demo",
+   "title": "Recherche qui se tape seule",
+   "description": "Un champ qui tape des requêtes d'exemple tour à tour, avec leurs résultats.",
+   "category": "marketing",
+   "name": "knowns-typed-search-demo",
+   "file": "blocks/marketing/typed-search-demo.tsx",
+   "files": [
+    "blocks/marketing/typed-search-demo.tsx",
+    "blocks/marketing/typed-search-demo-utils.ts"
+   ],
+   "exportName": "TypedSearchDemo",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "illustrations-core",
+    "marquee",
+    "motion",
+    "typewriter"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-champs"
+  },
+  {
+   "slug": "onboarding-checklist",
+   "title": "Liste de démarrage",
+   "description": "Les premières étapes avec progression, étape en cours, étape verrouillée et rappel.",
+   "category": "compte",
+   "name": "knowns-onboarding-checklist",
+   "file": "blocks/onboarding/onboarding-checklist.tsx",
+   "files": [
+    "blocks/onboarding/onboarding-checklist.tsx",
+    "blocks/onboarding/onboarding-utils.ts"
+   ],
+   "exportName": "OnboardingChecklist",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "button",
+    "progress"
+   ],
+   "review": [
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-accueil"
+  },
+  {
+   "slug": "booking-card",
+   "title": "Carte de réservation",
+   "description": "Un calendrier, les créneaux libres du jour et la durée, pour réserver un appel.",
+   "category": "espace",
+   "name": "knowns-booking-card",
+   "file": "blocks/schedule/booking-card.tsx",
+   "files": [
+    "blocks/schedule/booking-card.tsx",
+    "blocks/schedule/schedule-utils.ts"
+   ],
+   "exportName": "BookingCard",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "button",
+    "calendar",
+    "motion",
+    "segmented-control",
+    "select",
+    "textarea",
+    "time-slots"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "c-reservation"
+  },
+  {
+   "slug": "day-agenda",
+   "title": "Agenda du jour",
+   "description": "Un calendrier du mois à côté des évènements du jour choisi.",
+   "category": "espace",
+   "name": "knowns-day-agenda",
+   "file": "blocks/schedule/day-agenda.tsx",
+   "files": [
+    "blocks/schedule/day-agenda.tsx",
+    "blocks/schedule/schedule-utils.ts"
+   ],
+   "exportName": "DayAgenda",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "avatar",
+    "badge",
+    "button",
+    "calendar",
+    "segmented-control"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "c-vues"
+  },
+  {
+   "slug": "time-range-card",
+   "title": "Carte de plage horaire",
+   "description": "Choisir un début et une fin, avec des durées prêtes à l'emploi.",
+   "category": "espace",
+   "name": "knowns-time-range-card",
+   "file": "blocks/schedule/time-range-card.tsx",
+   "files": [
+    "blocks/schedule/time-range-card.tsx",
+    "blocks/schedule/schedule-utils.ts"
+   ],
+   "exportName": "TimeRangeCard",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "button",
+    "calendar",
+    "segmented-control",
+    "select"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "c-selecteurs"
+  },
+  {
+   "slug": "settings-api-keys",
+   "title": "Réglages des clés d'API",
+   "description": "Clés de production et de test, inactivité signalée, création et révocation.",
+   "category": "compte",
+   "name": "knowns-settings-api-keys",
+   "file": "blocks/settings/settings-api-keys.tsx",
+   "files": [
+    "blocks/settings/settings-api-keys.tsx"
+   ],
+   "exportName": "ApiKeysSettings",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "badge",
+    "button",
+    "checkbox",
+    "dialog",
+    "hold-button",
+    "input",
+    "menu",
+    "motion",
+    "secret-field",
+    "segmented-control",
+    "select",
+    "settings-layout",
+    "skeleton"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-reglages"
+  },
+  {
+   "slug": "settings-billing",
+   "title": "Réglages de facturation",
+   "description": "Formule en cours, consommation, moyen de paiement et factures.",
+   "category": "compte",
+   "name": "knowns-settings-billing",
+   "file": "blocks/settings/settings-billing.tsx",
+   "files": [
+    "blocks/settings/settings-billing.tsx"
+   ],
+   "exportName": "BillingSettings",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "badge",
+    "button",
+    "dialog",
+    "progress",
+    "settings-layout"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-reglages"
+  },
+  {
+   "slug": "settings-license-key",
+   "title": "Réglages des clés de licence",
+   "description": "Clés de licence à afficher, copier ou régénérer, avec les activations.",
+   "category": "compte",
+   "name": "knowns-settings-license-key",
+   "file": "blocks/settings/settings-license-key.tsx",
+   "files": [
+    "blocks/settings/settings-license-key.tsx"
+   ],
+   "exportName": "LicenseKeySettings",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "badge",
+    "button",
+    "dialog",
+    "progress",
+    "secret-field",
+    "settings-layout",
+    "tooltip"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-reglages"
+  },
+  {
+   "slug": "settings-notifications",
+   "title": "Réglages des notifications",
+   "description": "Évènements par canal, résumé périodique et heures calmes.",
+   "category": "compte",
+   "name": "knowns-settings-notifications",
+   "file": "blocks/settings/settings-notifications.tsx",
+   "files": [
+    "blocks/settings/settings-notifications.tsx"
+   ],
+   "exportName": "NotificationSettings",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "checkbox",
+    "input",
+    "segmented-control",
+    "settings-layout",
+    "switch"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-reglages"
+  },
+  {
+   "slug": "settings-profile",
+   "title": "Réglages du profil",
+   "description": "Photo, nom, identifiant, courriel et biographie, avec enregistrement.",
+   "category": "compte",
+   "name": "knowns-settings-profile",
+   "file": "blocks/settings/settings-profile.tsx",
+   "files": [
+    "blocks/settings/settings-profile.tsx"
+   ],
+   "exportName": "ProfileSettings",
+   "dependencies": [],
+   "needs": [
+    "avatar",
+    "button",
+    "dialog",
+    "input",
+    "otp-input",
+    "settings-layout"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-reglages"
+  },
+  {
+   "slug": "settings-security",
+   "title": "Réglages de sécurité",
+   "description": "Connexions associées et sessions actives, avec déconnexion à distance.",
+   "category": "compte",
+   "name": "knowns-settings-security",
+   "file": "blocks/settings/settings-security.tsx",
+   "files": [
+    "blocks/settings/settings-security.tsx"
+   ],
+   "exportName": "SecuritySettings",
+   "dependencies": [],
+   "needs": [
+    "badge",
+    "button",
+    "settings-layout"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-reglages"
+  },
+  {
+   "slug": "settings-team",
+   "title": "Réglages de l'équipe",
+   "description": "Inviter, changer les rôles, retirer, et suivre les invitations en attente.",
+   "category": "compte",
+   "name": "knowns-settings-team",
+   "file": "blocks/settings/settings-team.tsx",
+   "files": [
+    "blocks/settings/settings-team.tsx"
+   ],
+   "exportName": "TeamSettings",
+   "dependencies": [],
+   "needs": [
+    "avatar",
+    "badge",
+    "button",
+    "dialog",
+    "input",
+    "select",
+    "settings-layout"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-reglages"
+  },
+  {
+   "slug": "setup-wizard",
+   "title": "Assistant de configuration",
+   "description": "Une configuration en plusieurs étapes avec validation, étape facultative, vérification et succès.",
+   "category": "compte",
+   "name": "knowns-setup-wizard",
+   "file": "blocks/setup/setup-wizard.tsx",
+   "files": [
+    "blocks/setup/setup-wizard.tsx",
+    "blocks/setup/setup-utils.ts"
+   ],
+   "exportName": "SetupWizard",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "button",
+    "stepper"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-accueil"
+  },
+  {
+   "slug": "sidebar",
+   "title": "Barre latérale d'application",
+   "description": "Navigation arborescente au clavier, compteurs, favoris et mode rail.",
+   "category": "structure",
+   "name": "knowns-sidebar",
+   "file": "blocks/sidebar/sidebar.tsx",
+   "files": [
+    "blocks/sidebar/sidebar.tsx",
+    "blocks/sidebar/sidebar-utils.ts"
+   ],
+   "exportName": "Sidebar",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "kbd",
+    "motion",
+    "popover",
+    "sheet",
+    "team-switcher",
+    "tooltip"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-laterales"
+  },
+  {
+   "slug": "announcement-bar",
+   "title": "Barre d'annonce",
+   "description": "Une annonce au-dessus de l'en-tête, avec lien, compte à rebours et fermeture.",
+   "category": "structure",
+   "name": "knowns-announcement-bar",
+   "file": "blocks/site/announcement-bar.tsx",
+   "files": [
+    "blocks/site/announcement-bar.tsx",
+    "blocks/site/site-utils.ts"
+   ],
+   "exportName": "AnnouncementBar",
+   "dependencies": [],
+   "needs": [
+    "knowns-core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-appels"
+  },
+  {
+   "slug": "announcement-pill",
+   "title": "Pastille d'annonce qui s'ouvre",
+   "description": "Une pastille Nouveau au-dessus du titre qui s'ouvre en petite carte de nouveautés.",
+   "category": "marketing",
+   "name": "knowns-announcement-pill",
+   "file": "blocks/site/announcement-pill.tsx",
+   "files": [
+    "blocks/site/announcement-pill.tsx"
+   ],
+   "exportName": "AnnouncementPill",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "knowns-floating",
+    "changelog-feed",
+    "content-core",
+    "motion"
+   ],
+   "review": [
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-appels"
+  },
+  {
+   "slug": "site-footer",
+   "title": "Pied de page de site",
+   "description": "Marque, colonnes de liens, lettre, état du service, thème et mentions.",
+   "category": "structure",
+   "name": "knowns-site-footer",
+   "file": "blocks/site/site-footer.tsx",
+   "files": [
+    "blocks/site/site-footer.tsx",
+    "blocks/site/site-utils.ts"
+   ],
+   "exportName": "SiteFooter",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "backgrounds-core",
+    "accordion",
+    "button",
+    "dither-wave",
+    "home-link",
+    "input",
+    "segmented-control",
+    "social"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-pieds"
+  },
+  {
+   "slug": "site-header",
+   "title": "En-tête de site",
+   "description": "En-tête avec méga-menu, menus déroulants, recherche, connexion et action.",
+   "category": "structure",
+   "name": "knowns-site-header",
+   "file": "blocks/site/site-header.tsx",
+   "files": [
+    "blocks/site/site-header.tsx",
+    "blocks/site/site-utils.ts"
+   ],
+   "exportName": "SiteHeader",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "accordion",
+    "button",
+    "home-link",
+    "kbd",
+    "motion",
+    "theme-toggle"
+   ],
+   "review": [
+    "glow",
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-en-tetes"
+  },
+  {
+   "slug": "template-app-dashboard",
+   "title": "Modèle de tableau de bord",
+   "description": "Un tableau de bord complet sur la coque d'application : chiffres, flotte d'agents et activité.",
+   "category": "modeles",
+   "name": "knowns-template-app-dashboard",
+   "file": "blocks/templates/app-dashboard.tsx",
+   "files": [
+    "blocks/templates/app-dashboard.tsx"
+   ],
+   "exportName": "AppDashboardTemplate",
+   "dependencies": [],
+   "needs": [
+    "agent-fleet",
+    "app-shell",
+    "badge",
+    "button",
+    "progress",
+    "user-menu"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-tableaux-de-bord"
+  },
+  {
+   "slug": "template-docs-site",
+   "title": "Modèle de site de documentation",
+   "description": "Un site de documentation : accueil avec recherche, puis pages avec barre latérale et sommaire.",
+   "category": "modeles",
+   "name": "knowns-template-docs-site",
+   "file": "blocks/templates/docs-site.tsx",
+   "files": [
+    "blocks/templates/docs-site.tsx"
+   ],
+   "exportName": "DocsSiteTemplate",
+   "dependencies": [],
+   "needs": [
+    "docs-install",
+    "docs-layout",
+    "docs-page-header",
+    "docs-toc",
+    "sidebar-docs",
+    "site-header"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-aide"
+  },
+  {
+   "slug": "call-overlay",
+   "title": "Superposition d'appel vocal",
+   "description": "Un appel avec une assistante vocale et un enregistrement : minuteur, micro, attente et fin.",
+   "category": "agents",
+   "name": "knowns-call-overlay",
+   "file": "call-overlay/call-overlay.tsx",
+   "files": [
+    "call-overlay/call-overlay.tsx",
+    "call-overlay/call-state.ts"
+   ],
+   "exportName": "CallOverlay",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "button",
+    "live-activity",
+    "motion",
+    "status-dot",
+    "tooltip"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-voix"
+  },
+  {
+   "slug": "card-input",
+   "title": "Champ de carte bancaire",
+   "description": "Numéro, expiration et code de sécurité dans un seul champ, avec détection du réseau.",
+   "category": "formulaires",
+   "name": "knowns-card-input",
+   "file": "card-input/card-input.tsx",
+   "files": [
+    "card-input/card-input.tsx",
+    "card-input/card-brand-glyph.tsx",
+    "card-input/card-input-utils.ts"
+   ],
+   "exportName": "CardInput",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "input",
+    "knowns-field"
+   ],
+   "review": [
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "co-paiement"
+  },
+  {
+   "slug": "chat-composer",
+   "title": "Zone de saisie d'agent",
+   "description": "Texte qui s'agrandit, pièces jointes, choix du modèle, du mode et du dossier.",
+   "category": "chat",
+   "name": "knowns-chat-composer",
+   "file": "chat-composer/chat-composer.tsx",
+   "files": [
+    "chat-composer/chat-composer.tsx",
+    "chat-composer/composer-utils.ts",
+    "chat-composer/use-autosize.ts"
+   ],
+   "exportName": "ChatComposer",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "knowns-icons",
+    "avatar",
+    "button",
+    "emoji-picker",
+    "menu",
+    "motion",
+    "tooltip"
+   ],
+   "review": [
+    "gradient",
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-saisie"
+  },
+  {
+   "slug": "citation-fly",
+   "title": "Citations qui s'envolent",
+   "description": "Une réponse dont la citation choisie s'envole vers la carte de sa source.",
+   "category": "chat",
+   "name": "knowns-citation-fly",
+   "file": "citation-fly/citation-fly.tsx",
+   "files": [
+    "citation-fly/citation-fly.tsx",
+    "citation-fly/citation-fly-utils.ts"
+   ],
+   "exportName": "CitationFly",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "motion"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-citations"
+  },
+  {
+   "slug": "clarify-choice",
+   "title": "Question de clarification",
+   "description": "L'agent demande lequel de deux choix vous vouliez dire, avec réponse libre.",
+   "category": "chat",
+   "name": "knowns-clarify-choice",
+   "file": "clarify-choice/clarify-choice.tsx",
+   "files": [
+    "clarify-choice/clarify-choice.tsx",
+    "clarify-choice/clarify-choice-utils.ts"
+   ],
+   "exportName": "ClarifyChoice",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "button",
+    "kbd"
+   ],
+   "review": [
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-raisonnement"
+  },
+  {
+   "slug": "comment",
+   "title": "Fil de commentaires",
+   "description": "Commentaires avec mentions, réactions, agent participant et réponse.",
+   "category": "donnees",
+   "name": "knowns-comment",
+   "file": "comment/comment.tsx",
+   "files": [
+    "comment/comment.tsx",
+    "comment/comment-utils.ts",
+    "chat-composer/use-autosize.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "knowns-floating",
+    "avatar",
+    "button",
+    "emoji-picker",
+    "empty",
+    "menu",
+    "motion",
+    "skeleton",
+    "tooltip"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "col-commentaires"
+  },
+  {
+   "slug": "context-window",
+   "title": "Fenêtre de contexte",
+   "description": "Ce qui remplit le contexte d'un modèle, en cellules, avec fichiers retirables et compaction.",
+   "category": "agents",
+   "name": "knowns-context-window",
+   "file": "context-window/context-window.tsx",
+   "files": [
+    "context-window/context-window.tsx",
+    "context-window/context-cells.tsx",
+    "context-window/context-utils.ts"
+   ],
+   "exportName": "ContextWindow",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "button",
+    "motion",
+    "tooltip"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-saisie"
+  },
+  {
+   "slug": "countdown",
+   "title": "Compte à rebours",
+   "description": "Jours, heures, minutes et secondes, en chiffres simples ou en volets.",
+   "category": "donnees",
+   "name": "knowns-countdown",
+   "file": "countdown/countdown.tsx",
+   "files": [
+    "countdown/countdown.tsx",
+    "countdown/countdown-utils.ts"
+   ],
+   "exportName": "Countdown",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "motion"
+   ],
+   "review": [
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "c-evenements"
+  },
+  {
+   "slug": "emoji-picker",
+   "title": "Sélecteur d'émojis",
+   "description": "Recherche par nom, catégories et teintes de peau.",
+   "category": "formulaires",
+   "name": "knowns-emoji-picker",
+   "file": "emoji-picker/emoji-picker.tsx",
+   "files": [
+    "emoji-picker/emoji-picker.tsx",
+    "emoji-picker/emoji-data.ts",
+    "emoji-picker/emoji-picker-utils.ts"
+   ],
+   "exportName": "EmojiPicker",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "button",
+    "popover",
+    "tooltip"
+   ],
+   "review": [
+    "glow",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-notation"
+  },
+  {
+   "slug": "fan-stack",
+   "title": "Pile de cartes en éventail",
+   "description": "Des cartes empilées qui s'ouvrent en éventail au survol ou au clavier.",
+   "category": "effets",
+   "name": "knowns-fan-stack",
+   "file": "fan-stack.tsx",
+   "files": [
+    "fan-stack.tsx"
+   ],
+   "exportName": "FanStack",
+   "dependencies": [],
+   "needs": [
+    "knowns-core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-cartes"
+  },
+  {
+   "slug": "file-result",
+   "title": "Fichier produit par un agent",
+   "description": "La carte d'un fichier créé : en cours, prêt à ouvrir ou en échec avec relance.",
+   "category": "chat",
+   "name": "knowns-file-result",
+   "file": "file-result/file-result.tsx",
+   "files": [
+    "file-result/file-result.tsx",
+    "file-result/file-result-utils.ts"
+   ],
+   "exportName": "FileResult",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "button",
+    "progress"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-artefacts"
+  },
+  {
+   "slug": "filter-chips",
+   "title": "Filtres en pastilles",
+   "description": "Une barre de filtres : une pastille par champ avec opérateur et valeurs.",
+   "category": "donnees",
+   "name": "knowns-filter-chips",
+   "file": "filter-chips.tsx",
+   "files": [
+    "filter-chips.tsx",
+    "filter-chips-utils.ts"
+   ],
+   "exportName": "FilterChips",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "avatar",
+    "button",
+    "combobox",
+    "input",
+    "menu",
+    "popover"
+   ],
+   "review": [
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "d-filtres"
+  },
+  {
+   "slug": "floating-dock",
+   "title": "Panneau flottant",
+   "description": "Un panneau épinglé dans un coin de l'écran ou d'une zone.",
+   "category": "fenetres",
+   "name": "knowns-floating-dock",
+   "file": "floating-dock.tsx",
+   "files": [
+    "floating-dock.tsx"
+   ],
+   "exportName": "FloatingDock",
+   "dependencies": [],
+   "needs": [
+    "knowns-core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-docks"
+  },
+  {
+   "slug": "ghost-text",
+   "title": "Complétion en texte fantôme",
+   "description": "Une suggestion discrète après le curseur, acceptée avec Tab.",
+   "category": "chat",
+   "name": "knowns-ghost-text",
+   "file": "ghost-text/ghost-text.tsx",
+   "files": [
+    "ghost-text/ghost-text.tsx",
+    "ghost-text/ghost-utils.ts"
+   ],
+   "exportName": "GhostText",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "input",
+    "kbd"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-saisie"
+  },
+  {
+   "slug": "heading-mark",
+   "title": "Icônes dans un titre",
+   "description": "Des icônes qui prennent la place de mots dans une phrase de titre.",
+   "category": "donnees",
+   "name": "knowns-heading-mark",
+   "file": "heading-mark.tsx",
+   "files": [
+    "heading-mark.tsx",
+    "heading-mark-utils.ts"
+   ],
+   "exportName": "HeadingMark",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "fan-stack",
+    "motion",
+    "tooltip"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-typographie"
+  },
+  {
+   "slug": "hold-button",
+   "title": "Bouton à maintenir",
+   "description": "Une action risquée qui ne part qu'après un appui maintenu.",
+   "category": "actions",
+   "name": "knowns-hold-button",
+   "file": "hold-button/hold-button.tsx",
+   "files": [
+    "hold-button/hold-button.tsx",
+    "hold-button/hold-button-utils.ts"
+   ],
+   "exportName": "HoldButton",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "motion",
+    "spinner"
+   ],
+   "review": [
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-boutons"
+  },
+  {
+   "slug": "context-memory",
+   "title": "Illustration de mémoire d'agent",
+   "description": "Une longue conversation se résume en notes, puis l'exécution suivante en rappelle une.",
+   "category": "illustrations",
+   "name": "knowns-context-memory",
+   "file": "illustrations/context-memory.tsx",
+   "files": [
+    "illustrations/context-memory.tsx"
+   ],
+   "exportName": "ContextMemory",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "illustrations-core",
+    "badge",
+    "motion"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "il-interface"
+  },
+  {
+   "slug": "empty-states",
+   "title": "États vides illustrés",
+   "description": "Des scènes calmes pour aucune exécution, rien à valider, aucun agent, aucun résultat.",
+   "category": "illustrations",
+   "name": "knowns-empty-states",
+   "file": "illustrations/empty-states.tsx",
+   "files": [
+    "illustrations/empty-states.tsx"
+   ],
+   "exportName": "NoRuns",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "illustrations-core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "il-interface"
+  },
+  {
+   "slug": "prompt-to-team",
+   "title": "Illustration consigne vers équipe",
+   "description": "Une consigne se tape puis se répartit entre une équipe d'agents.",
+   "category": "illustrations",
+   "name": "knowns-prompt-to-team",
+   "file": "illustrations/prompt-to-team.tsx",
+   "files": [
+    "illustrations/prompt-to-team.tsx"
+   ],
+   "exportName": "PromptToTeam",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "illustrations-core",
+    "knowns-icons"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "il-interface"
+  },
+  {
+   "slug": "run-pulse",
+   "title": "Illustration d'équipe d'agents",
+   "description": "Un petit graphe vivant : un pilote, ses agents et leurs outils.",
+   "category": "illustrations",
+   "name": "knowns-run-pulse",
+   "file": "illustrations/run-pulse.tsx",
+   "files": [
+    "illustrations/run-pulse.tsx"
+   ],
+   "exportName": "RunPulse",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "illustrations-core",
+    "knowns-icons"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "il-interface"
+  },
+  {
+   "slug": "tab-overload",
+   "title": "Illustration de fenêtres empilées",
+   "description": "Des fenêtres qui se chevauchent ; la mise en avant passe de l'une à l'autre.",
+   "category": "illustrations",
+   "name": "knowns-tab-overload",
+   "file": "illustrations/tab-overload.tsx",
+   "files": [
+    "illustrations/tab-overload.tsx"
+   ],
+   "exportName": "TabOverload",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "illustrations-core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "il-interface"
+  },
+  {
+   "slug": "tool-beam",
+   "title": "Illustration d'outils connectés",
+   "description": "Votre produit entre les outils qu'il relie, avec des données qui circulent.",
+   "category": "illustrations",
+   "name": "knowns-tool-beam",
+   "file": "illustrations/tool-beam.tsx",
+   "files": [
+    "illustrations/tool-beam.tsx"
+   ],
+   "exportName": "ToolBeam",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "illustrations-core",
+    "knowns-icons"
+   ],
+   "review": [
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "il-interface"
+  },
+  {
+   "slug": "issue-chip",
+   "title": "Pastille de ticket",
+   "description": "Un ticket en pastille : état, identifiant et titre, ou création d'un nouveau.",
+   "category": "donnees",
+   "name": "knowns-issue-chip",
+   "file": "issue-chip.tsx",
+   "files": [
+    "issue-chip.tsx"
+   ],
+   "exportName": "IssueChip",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "kbd"
+   ],
+   "review": [
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "col-projets"
+  },
+  {
+   "slug": "json-inspector",
+   "title": "Inspecteur JSON",
+   "description": "Lire un JSON en arbre : replier, chercher, copier une valeur ou un chemin.",
+   "category": "traces",
+   "name": "knowns-json-inspector",
+   "file": "json-inspector/json-inspector.tsx",
+   "files": [
+    "json-inspector/json-inspector.tsx",
+    "json-inspector/json-inspector-utils.ts"
+   ],
+   "exportName": "JsonInspector",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "kbd",
+    "knowns-field",
+    "motion"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-code"
+  },
+  {
+   "slug": "magnet-chips",
+   "title": "Suggestions aimantées",
+   "description": "Des suggestions de consigne qui se penchent vers le pointeur puis s'envolent dans le champ.",
+   "category": "chat",
+   "name": "knowns-magnet-chips",
+   "file": "magnet-chips/magnet-chips.tsx",
+   "files": [
+    "magnet-chips/magnet-chips.tsx",
+    "magnet-chips/magnet-chips-utils.ts"
+   ],
+   "exportName": "MagnetChips",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "motion"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-saisie"
+  },
+  {
+   "slug": "marked-heading",
+   "title": "Titre annoté",
+   "description": "Un titre avec des marques d'éditeur : sélection, surlignage, accent et rature.",
+   "category": "donnees",
+   "name": "knowns-marked-heading",
+   "file": "marked-heading.tsx",
+   "files": [
+    "marked-heading.tsx",
+    "marked-heading-utils.ts"
+   ],
+   "exportName": "MarkedHeading",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "motion"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-typographie"
+  },
+  {
+   "slug": "message-actions",
+   "title": "Actions sous un message",
+   "description": "Copier, régénérer avec versions, avis et menu, sous une réponse.",
+   "category": "chat",
+   "name": "knowns-message-actions",
+   "file": "message-actions/message-actions.tsx",
+   "files": [
+    "message-actions/message-actions.tsx",
+    "message-actions/message-actions-utils.ts"
+   ],
+   "exportName": "MessageActions",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "button",
+    "input",
+    "menu",
+    "motion",
+    "toggle-group",
+    "tooltip"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-conversation"
+  },
+  {
+   "slug": "now-playing",
+   "title": "Lecteur en cours",
+   "description": "Un lecteur audio compact : pochette, progression, lecture et volume.",
+   "category": "contenu",
+   "name": "knowns-now-playing",
+   "file": "now-playing/now-playing.tsx",
+   "files": [
+    "now-playing/now-playing.tsx",
+    "now-playing/now-playing-utils.ts",
+    "now-playing/use-audio-player.ts"
+   ],
+   "exportName": "NowPlaying",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "button",
+    "live-activity",
+    "slider"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "m-lecteurs"
+  },
+  {
+   "slug": "parallax-card",
+   "title": "Cartes à parallaxe",
+   "description": "Des cartes qui s'inclinent légèrement sous le pointeur, avec média débordant.",
+   "category": "effets",
+   "name": "knowns-parallax-card",
+   "file": "parallax-card.tsx",
+   "files": [
+    "parallax-card.tsx"
+   ],
+   "exportName": "ParallaxCard",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "illustrations-core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-cartes"
+  },
+  {
+   "slug": "password-strength",
+   "title": "Force du mot de passe",
+   "description": "Jauge segmentée, règles vérifiées en direct et génération d'un mot de passe solide.",
+   "category": "formulaires",
+   "name": "knowns-password-strength",
+   "file": "password-strength.tsx",
+   "files": [
+    "password-strength.tsx"
+   ],
+   "exportName": "PasswordStrength",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "button",
+    "motion"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-code"
+  },
+  {
+   "slug": "pill-picker",
+   "title": "Pastilles de propriétés",
+   "description": "Statut, priorité, responsable, étiquettes et échéance en pastilles à choix.",
+   "category": "formulaires",
+   "name": "knowns-pill-picker",
+   "file": "pill-picker.tsx",
+   "files": [
+    "pill-picker.tsx",
+    "pill-picker-utils.ts"
+   ],
+   "exportName": "PillPicker",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "calendar",
+    "combobox",
+    "menu",
+    "popover"
+   ],
+   "review": [
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-etiquettes"
+  },
+  {
+   "slug": "pixel-wave",
+   "title": "Transition en vague de points",
+   "description": "Une vue passe à la suivante à travers une vague de points.",
+   "category": "effets",
+   "name": "knowns-pixel-wave",
+   "file": "pixel-wave/pixel-wave.tsx",
+   "files": [
+    "pixel-wave/pixel-wave.tsx",
+    "pixel-wave/pixel-wave-utils.ts"
+   ],
+   "exportName": "PixelWave",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "motion"
+   ],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-transitions"
+  },
+  {
+   "slug": "priority-bars",
+   "title": "Barres de priorité",
+   "description": "La priorité en trois barres montantes, et un carré pour l'urgent.",
+   "category": "donnees",
+   "name": "knowns-priority-bars",
+   "file": "priority-bars.tsx",
+   "files": [
+    "priority-bars.tsx"
+   ],
+   "exportName": "PriorityBars",
+   "dependencies": [],
+   "needs": [
+    "knowns-core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-listes"
+  },
+  {
+   "slug": "question-card",
+   "title": "Carte de question de quiz",
+   "description": "Une question à choix, la vérification et l'explication.",
+   "category": "formulaires",
+   "name": "knowns-question-card",
+   "file": "question-card/question-card.tsx",
+   "files": [
+    "question-card/question-card.tsx"
+   ],
+   "exportName": "QuestionCard",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "motion",
+    "quiz",
+    "quiz-glyphs"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "col-education"
+  },
+  {
+   "slug": "related-links",
+   "title": "Liens associés",
+   "description": "Les liens d'un élément groupés : bloqué par, bloque, lié.",
+   "category": "donnees",
+   "name": "knowns-related-links",
+   "file": "related-links.tsx",
+   "files": [
+    "related-links.tsx",
+    "related-links-utils.ts"
+   ],
+   "exportName": "RelatedLinks",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "button",
+    "motion"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-sommaires"
+  },
+  {
+   "slug": "save-state",
+   "title": "État d'enregistrement",
+   "description": "Enregistrement, enregistré, hors ligne, échec ou conflit, dans l'en-tête d'un éditeur.",
+   "category": "retours",
+   "name": "knowns-save-state",
+   "file": "save-state/save-state.tsx",
+   "files": [
+    "save-state/save-state.tsx",
+    "save-state/save-state-utils.ts"
+   ],
+   "exportName": "SaveState",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "button",
+    "motion",
+    "spinner",
+    "status-dot",
+    "tooltip"
+   ],
+   "review": [
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-statuts"
+  },
+  {
+   "slug": "secret-field",
+   "title": "Champ de clé secrète",
+   "description": "Une clé masquée jusqu'à son préfixe et ses 4 derniers caractères, à révéler ou copier.",
+   "category": "formulaires",
+   "name": "knowns-secret-field",
+   "file": "secret-field/secret-field.tsx",
+   "files": [
+    "secret-field/secret-field.tsx",
+    "secret-field/secret-field-utils.ts"
+   ],
+   "exportName": "SecretField",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "knowns-field",
+    "motion"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-code"
+  },
+  {
+   "slug": "social-post",
+   "title": "Carte de message social",
+   "description": "Un message avec avatar, identifiant, texte et date.",
+   "category": "donnees",
+   "name": "knowns-social-post",
+   "file": "social-post.tsx",
+   "files": [
+    "social-post.tsx",
+    "social-post-utils.ts"
+   ],
+   "exportName": "SocialPost",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "avatar",
+    "social"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-cartes"
+  },
+  {
+   "slug": "shimmer-text",
+   "title": "Texte qui scintille",
+   "description": "Une bande lumineuse qui traverse un libellé en cours, comme Réflexion…",
+   "category": "text-animations",
+   "name": "knowns-shimmer-text",
+   "file": "text-animation/shimmer-text.tsx",
+   "files": [
+    "text-animation/shimmer-text.tsx"
+   ],
+   "exportName": "ShimmerText",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "text-animation-core"
+   ],
+   "review": [
+    "gradient",
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "typewriter",
+   "title": "Texte tapé à la machine",
+   "description": "Tape, se trompe, efface et retape ; ou fait défiler des phrases.",
+   "category": "text-animations",
+   "name": "knowns-typewriter",
+   "file": "text-animation/typewriter.tsx",
+   "files": [
+    "text-animation/typewriter.tsx"
+   ],
+   "exportName": "Typewriter",
+   "dependencies": [],
+   "needs": [
+    "text-animation-core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "thinking-state",
+   "title": "État de réflexion d'agent",
+   "description": "Ce que fait l'agent avant de répondre : étapes, sources consultées et raisonnement.",
+   "category": "chat",
+   "name": "knowns-thinking-state",
+   "file": "thinking-state/thinking-state.tsx",
+   "files": [
+    "thinking-state/thinking-state.tsx",
+    "thinking-state/thinking-utils.ts"
+   ],
+   "exportName": "ThinkingState",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "knowns-icons",
+    "badge",
+    "button",
+    "spinner",
+    "thinking-indicator",
+    "tooltip"
+   ],
+   "review": [
+    "gradient",
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-raisonnement"
+  },
+  {
+   "slug": "time-slots",
+   "title": "Créneaux horaires",
+   "description": "Les heures d'une journée à choisir, les créneaux pris grisés.",
+   "category": "formulaires",
+   "name": "knowns-time-slots",
+   "file": "time-slots/time-slots.tsx",
+   "files": [
+    "time-slots/time-slots.tsx",
+    "time-slots/slots.ts"
+   ],
+   "exportName": "TimeSlots",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "calendar"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "c-reservation"
+  },
+  {
+   "slug": "timeline-scrubber",
+   "title": "Curseur de frise temporelle",
+   "description": "Un axe de temps avec graduations et un repère à faire glisser.",
+   "category": "donnees",
+   "name": "knowns-timeline-scrubber",
+   "file": "timeline-scrubber/timeline-scrubber.tsx",
+   "files": [
+    "timeline-scrubber/timeline-scrubber.tsx",
+    "timeline-scrubber/timeline-scrubber-utils.ts"
+   ],
+   "exportName": "TimelineScrubber",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "motion"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-curseurs"
+  },
+  {
+   "slug": "tool-call-card",
+   "title": "Carte d'appel d'outil",
+   "description": "Un appel d'outil en ligne ou en carte : état, durée, arguments, résultat ou erreur.",
+   "category": "traces",
+   "name": "knowns-tool-call-card",
+   "file": "tool-call-card/tool-call-card.tsx",
+   "files": [
+    "tool-call-card/tool-call-card.tsx"
+   ],
+   "exportName": "ToolCallCard",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "knowns-icons",
+    "code-block",
+    "motion"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-raisonnement"
+  },
+  {
+   "slug": "trace-waterfall",
+   "title": "Trace en cascade",
+   "description": "Chaque appel d'une exécution sur un même axe de temps, imbriqué par appelant.",
+   "category": "traces",
+   "name": "knowns-trace-waterfall",
+   "file": "trace-waterfall/trace-waterfall.tsx",
+   "files": [
+    "trace-waterfall/trace-waterfall.tsx",
+    "trace-waterfall/waterfall-utils.ts"
+   ],
+   "exportName": "TraceWaterfall",
+   "dependencies": [],
+   "needs": [
+    "knowns-core",
+    "knowns-icons",
+    "button",
+    "code-block",
+    "input",
+    "segmented-control",
+    "tooltip"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-raisonnement"
+  },
+  {
+   "slug": "uptime-bar",
+   "title": "Barre de disponibilité",
+   "description": "Une ligne de barres par jour : disponible, dégradé ou en panne.",
+   "category": "donnees",
+   "name": "knowns-uptime-bar",
+   "file": "uptime-bar/uptime-bar.tsx",
+   "files": [
+    "uptime-bar/uptime-bar.tsx",
+    "uptime-bar/uptime-bar-utils.ts"
+   ],
+   "exportName": "UptimeBar",
+   "dependencies": [],
+   "needs": [
+    "knowns-core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-mini"
+  }
+ ]
+}

@@ -1,0 +1,1630 @@
+{
+ "id": "aicanvas",
+ "name": "AI Canvas",
+ "homepage": "https://aicanvas.me",
+ "licence": {
+  "spdx": "MIT",
+  "copyright": "Copyright (c) 2026 AI Canvas",
+  "url": "https://github.com/aicanvas-me/aicanvas/blob/5304e37f4e7a8ce4dacd59c4a8f04873fde676d8/LICENSE"
+ },
+ "page": {
+  "route": "aicanvas",
+  "title": "AI Canvas",
+  "section": "composants",
+  "icon": "aicanvas",
+  "lead": "composants finis et animés : arrière-plans interactifs, typographie cinétique, piles de cartes, widgets et une collection en verre. Chaque élément s'affiche tel qu'il s'installe, avec son contenu d'exemple."
+ },
+ "preview": {
+  "size": "md",
+  "interactive": true,
+  "categorySize": {
+   "backgrounds": "lg",
+   "galeries": "lg"
+  }
+ },
+ "count": 72,
+ "categories": [
+  {
+   "id": "backgrounds",
+   "label": "Arrière-plans interactifs",
+   "count": 13
+  },
+  {
+   "id": "text-animations",
+   "label": "Typographie animée",
+   "count": 8
+  },
+  {
+   "id": "interrupteurs",
+   "label": "Interrupteurs et bascules",
+   "count": 3
+  },
+  {
+   "id": "boutons",
+   "label": "Boutons animés",
+   "count": 3
+  },
+  {
+   "id": "cartes",
+   "label": "Piles de cartes",
+   "count": 8
+  },
+  {
+   "id": "galeries",
+   "label": "Galeries et carrousels",
+   "count": 5
+  },
+  {
+   "id": "progression",
+   "label": "Progression et envois",
+   "count": 3
+  },
+  {
+   "id": "horloges",
+   "label": "Horloges et calendriers",
+   "count": 2
+  },
+  {
+   "id": "widgets",
+   "label": "Widgets",
+   "count": 4
+  },
+  {
+   "id": "fenetres",
+   "label": "Fenêtres et présence",
+   "count": 2
+  },
+  {
+   "id": "navigation",
+   "label": "Navigation",
+   "count": 2
+  },
+  {
+   "id": "objets-3d",
+   "label": "Objets 3D",
+   "count": 2
+  },
+  {
+   "id": "verre",
+   "label": "Verre",
+   "count": 17
+  }
+ ],
+ "items": [
+  {
+   "slug": "wave-lines",
+   "name": "aicanvas-wave-lines",
+   "title": "Rideau de lignes ondulantes",
+   "description": "Des lignes verticales serrées ondulent sur deux vagues superposées, se resserrent et respirent ; le survol envoie une vague à travers le cadre.",
+   "category": "backgrounds",
+   "file": "wave-lines.tsx",
+   "files": [
+    "wave-lines.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-fonds-motifs"
+  },
+  {
+   "slug": "distortion-grid",
+   "name": "aicanvas-distortion-grid",
+   "title": "Grille qui ondule",
+   "description": "Une grille de lignes fines ondule en longues vagues lentes ; le curseur repousse la trame autour de lui.",
+   "category": "backgrounds",
+   "file": "distortion-grid.tsx",
+   "files": [
+    "distortion-grid.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-fonds-motifs"
+  },
+  {
+   "slug": "grid-lines",
+   "name": "aicanvas-grid-lines",
+   "title": "Grille-loupe de points reliés",
+   "description": "Des points reliés par des traits fins ; le curseur bombe la grille comme une loupe en passant.",
+   "category": "backgrounds",
+   "file": "grid-lines.tsx",
+   "files": [
+    "grid-lines.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-fonds-motifs"
+  },
+  {
+   "slug": "bubble-field",
+   "name": "aicanvas-bubble-field",
+   "title": "Champ de bulles qui éclatent",
+   "description": "Une grille de cercles au trait éclate près du curseur, s'agrandit, s'efface puis se reforme.",
+   "category": "backgrounds",
+   "file": "bubble-field.tsx",
+   "files": [
+    "bubble-field.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-arriere-plans"
+  },
+  {
+   "slug": "noise-bg",
+   "name": "aicanvas-noise-bg",
+   "title": "Grain qui s'illumine",
+   "description": "Un semis de points au hasard ; le survol les éclaire et tisse entre eux des liens organiques.",
+   "category": "backgrounds",
+   "file": "noise-bg.tsx",
+   "files": [
+    "noise-bg.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-arriere-plans"
+  },
+  {
+   "slug": "mark-toggle",
+   "name": "aicanvas-mark-toggle",
+   "title": "Interrupteur croix-coche",
+   "description": "Un interrupteur aux tons de terre et de sable : l'icône du bouton passe d'une croix à une coche en glissant.",
+   "category": "interrupteurs",
+   "file": "mark-toggle.tsx",
+   "files": [
+    "mark-toggle.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-interrupteurs"
+  },
+  {
+   "slug": "taga-toggle",
+   "name": "aicanvas-taga-toggle",
+   "title": "Interrupteur à frimousse",
+   "description": "Un interrupteur avec un visage sur le bouton : endormi à l'arrêt, souriant en marche, la piste se réchauffe.",
+   "category": "interrupteurs",
+   "file": "taga-toggle.tsx",
+   "files": [
+    "taga-toggle.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-interrupteurs"
+  },
+  {
+   "slug": "blind-pull-toggle",
+   "name": "aicanvas-blind-pull-toggle",
+   "title": "Cordon de store clair-sombre",
+   "description": "Un sélecteur de mode clair ou sombre en forme de cordon de store : on tire, les lamelles tournent et l'icône change.",
+   "category": "interrupteurs",
+   "file": "blind-pull-toggle.tsx",
+   "files": [
+    "blind-pull-toggle.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-interrupteurs"
+  },
+  {
+   "slug": "x-grid",
+   "name": "aicanvas-x-grid",
+   "title": "Grille de croix en constellation",
+   "description": "Une grille de croix qui s'allument au passage du curseur et se relient à leurs voisines par des traits.",
+   "category": "backgrounds",
+   "file": "x-grid.tsx",
+   "files": [
+    "x-grid.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-fonds-motifs"
+  },
+  {
+   "slug": "radial-toolbar",
+   "name": "aicanvas-radial-toolbar",
+   "title": "Barre d'outils radiale",
+   "description": "Un menu contextuel qui déploie les outils de mise en forme en cercle autour d'un bouton central.",
+   "category": "navigation",
+   "file": "radial-toolbar.tsx",
+   "files": [
+    "radial-toolbar.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-docks"
+  },
+  {
+   "slug": "dot-grid",
+   "name": "aicanvas-dot-grid",
+   "title": "Grille de points réactive",
+   "description": "Une grille de points qui réagit au curseur : les points proches grossissent et se décalent.",
+   "category": "backgrounds",
+   "file": "dot-grid.tsx",
+   "files": [
+    "dot-grid.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-fonds-motifs"
+  },
+  {
+   "slug": "charging-widget",
+   "name": "aicanvas-charging-widget",
+   "title": "Widget de recharge",
+   "description": "Un widget de batterie qui se remplit avec son pourcentage et son état de charge.",
+   "category": "progression",
+   "file": "charging-widget.tsx",
+   "files": [
+    "charging-widget.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "r-progression"
+  },
+  {
+   "slug": "runway-loader",
+   "name": "aicanvas-runway-loader",
+   "title": "Barre de progression en piste d'envol",
+   "description": "Un avion roule sur une piste qui sert de barre de progression, lève le nez et décolle à 100 %.",
+   "category": "progression",
+   "file": "runway-loader.tsx",
+   "files": [
+    "runway-loader.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-progression"
+  },
+  {
+   "slug": "flip-calendar",
+   "name": "aicanvas-flip-calendar",
+   "title": "Calendrier à volets",
+   "description": "Un calendrier de bureau du 1 au 31 qui tourne ses pages comme une horloge à volets.",
+   "category": "horloges",
+   "file": "flip-calendar.tsx",
+   "files": [
+    "flip-calendar.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "c-evenements"
+  },
+  {
+   "slug": "glitch-button",
+   "name": "aicanvas-glitch-button",
+   "title": "Bouton à brouillage terminal",
+   "description": "Un bouton façon terminal dont le libellé se brouille en caractères aléatoires au survol.",
+   "category": "boutons",
+   "file": "glitch-button.tsx",
+   "files": [
+    "glitch-button.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-boutons"
+  },
+  {
+   "slug": "traveldeck",
+   "name": "aicanvas-traveldeck",
+   "title": "Pile de cartes de voyage",
+   "description": "Une pile de cartes de destinations : on tire la carte de devant vers le bas pour révéler la suivante, avec un compteur d'hôtels animé.",
+   "category": "cartes",
+   "file": "traveldeck.tsx",
+   "files": [
+    "traveldeck.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-cartes"
+  },
+  {
+   "slug": "particle-sphere",
+   "name": "aicanvas-particle-sphere",
+   "title": "Sphère de particules en 3D",
+   "description": "Une sphère de particules en three.js qui tourne lentement et se déforme au passage du curseur.",
+   "category": "objets-3d",
+   "file": "particle-sphere.tsx",
+   "files": [
+    "particle-sphere.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "three"
+   ],
+   "needs": [],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-objets"
+  },
+  {
+   "slug": "polaroid-stack",
+   "name": "aicanvas-polaroid-stack",
+   "title": "Pile de polaroïds",
+   "description": "Une pile de photos façon polaroïd ; un clic fait passer la photo du dessus sous la pile.",
+   "category": "galeries",
+   "file": "polaroid-stack.tsx",
+   "files": [
+    "polaroid-stack.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "m-images"
+  },
+  {
+   "slug": "sphere-lines",
+   "name": "aicanvas-sphere-lines",
+   "title": "Globe en fil de fer",
+   "description": "Un globe en fil de fer traversé par une bande d'onde lente ; le survol fait frémir les lignes sous le curseur.",
+   "category": "backgrounds",
+   "file": "sphere-lines.tsx",
+   "files": [
+    "sphere-lines.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-fonds-motifs"
+  },
+  {
+   "slug": "magnetic-dots",
+   "name": "aicanvas-magnetic-dots",
+   "title": "Points aimantés",
+   "description": "Une trame dense de points attirés par le curseur, qui reviennent en place avec un rebond élastique.",
+   "category": "backgrounds",
+   "file": "magnetic-dots.tsx",
+   "files": [
+    "magnetic-dots.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-fonds-motifs"
+  },
+  {
+   "slug": "magnetic-logo-cluster",
+   "name": "aicanvas-magnetic-logo-cluster",
+   "title": "Grappe de pastilles aimantées",
+   "description": "Des pastilles qui dérivent doucement et s'écartent ou s'attirent selon la position du curseur.",
+   "category": "backgrounds",
+   "file": "magnetic-logo-cluster.tsx",
+   "files": [
+    "magnetic-logo-cluster.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-arriere-plans"
+  },
+  {
+   "slug": "particle-constellation",
+   "name": "aicanvas-particle-constellation",
+   "title": "Toile d'araignée élastique",
+   "description": "Une toile dont les fils ploient au repos ; le survol pousse chaque nœud qui revient sous tension.",
+   "category": "backgrounds",
+   "file": "particle-constellation.tsx",
+   "files": [
+    "particle-constellation.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-arriere-plans"
+  },
+  {
+   "slug": "neon-clock",
+   "name": "aicanvas-neon-clock",
+   "title": "Horloge à sept segments",
+   "description": "Une horloge LCD rétro à sept segments : heure vive avec deux-points qui clignotent, jour de la semaine et date complète.",
+   "category": "horloges",
+   "file": "neon-clock.tsx",
+   "files": [
+    "neon-clock.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "c-evenements"
+  },
+  {
+   "slug": "noise-field",
+   "name": "aicanvas-noise-field",
+   "title": "Champ de flèches au vent",
+   "description": "Une grille de flèches menée par un bruit de vagues dérive comme sous le vent ; au survol, elles pointent vers le curseur.",
+   "category": "backgrounds",
+   "file": "noise-field.tsx",
+   "files": [
+    "noise-field.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-arriere-plans"
+  },
+  {
+   "slug": "emoji-burst",
+   "name": "aicanvas-emoji-burst",
+   "title": "Bouton à pluie d'émojis",
+   "description": "Un bouton qui projette des émojis dans toutes les directions ; cinq jeux d'émojis se succèdent à chaque clic.",
+   "category": "boutons",
+   "file": "emoji-burst.tsx",
+   "files": [
+    "emoji-burst.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-celebrations"
+  },
+  {
+   "slug": "glass-navbar",
+   "name": "aicanvas-glass-navbar",
+   "title": "Barre de navigation en verre",
+   "description": "Une barre de navigation en verre dépoli avec indicateur d'onglet animé et entrée à ressort.",
+   "category": "verre",
+   "file": "glass-navbar.tsx",
+   "files": [
+    "glass-navbar.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-verre"
+  },
+  {
+   "slug": "glass-tab-bar",
+   "name": "aicanvas-glass-tab-bar",
+   "title": "Onglets pilule en verre",
+   "description": "Une barre d'onglets en verre avec un indicateur qui glisse d'un onglet à l'autre.",
+   "category": "verre",
+   "file": "glass-tab-bar.tsx",
+   "files": [
+    "glass-tab-bar.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-verre"
+  },
+  {
+   "slug": "glass-tags",
+   "name": "aicanvas-glass-tags",
+   "title": "Étiquettes en verre",
+   "description": "Des étiquettes pilule en verre à sélectionner, chacune avec sa couleur et une coche animée.",
+   "category": "verre",
+   "file": "glass-tags.tsx",
+   "files": [
+    "glass-tags.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient",
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-verre"
+  },
+  {
+   "slug": "glass-card",
+   "name": "aicanvas-glass-card",
+   "title": "Cartes en verre inclinables",
+   "description": "Des cartes en verre qui s'inclinent en 3D au survol avec un ressort.",
+   "category": "verre",
+   "file": "glass-card.tsx",
+   "files": [
+    "glass-card.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient",
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-verre"
+  },
+  {
+   "slug": "glass-modal",
+   "name": "aicanvas-glass-modal",
+   "title": "Fenêtre en verre",
+   "description": "Une fenêtre centrée en verre profond, avec entrée à ressort et contenu qui apparaît en cascade.",
+   "category": "verre",
+   "file": "glass-modal.tsx",
+   "files": [
+    "glass-modal.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient",
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-verre"
+  },
+  {
+   "slug": "glass-dock",
+   "name": "aicanvas-glass-dock",
+   "title": "Dock en verre",
+   "description": "Un dock en verre dont les icônes grossissent à l'approche du curseur.",
+   "category": "verre",
+   "file": "glass-dock.tsx",
+   "files": [
+    "glass-dock.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-verre"
+  },
+  {
+   "slug": "glass-slider",
+   "name": "aicanvas-glass-slider",
+   "title": "Curseurs en verre",
+   "description": "Des curseurs de valeur aux pistes en verre et aux boutons qui grossissent quand on les tire.",
+   "category": "verre",
+   "file": "glass-slider.tsx",
+   "files": [
+    "glass-slider.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient",
+    "glow",
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-verre"
+  },
+  {
+   "slug": "glass-toggle",
+   "name": "aicanvas-glass-toggle",
+   "title": "Interrupteurs en verre",
+   "description": "Des interrupteurs dans un boîtier en verre, avec une animation de ressort à l'effet liquide.",
+   "category": "verre",
+   "file": "glass-toggle.tsx",
+   "files": [
+    "glass-toggle.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient",
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-verre"
+  },
+  {
+   "slug": "glass-music-player",
+   "name": "aicanvas-glass-music-player",
+   "title": "Lecteur de musique en verre",
+   "description": "Un mini-lecteur en verre avec vinyle qui tourne et barre de progression animée.",
+   "category": "verre",
+   "file": "glass-music-player.tsx",
+   "files": [
+    "glass-music-player.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient",
+    "glow",
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-verre"
+  },
+  {
+   "slug": "glass-notification",
+   "name": "aicanvas-glass-notification",
+   "title": "Notifications en verre",
+   "description": "Une pile de notifications en verre à balayer pour les fermer, qui se réorganise avec un ressort.",
+   "category": "verre",
+   "file": "glass-notification.tsx",
+   "files": [
+    "glass-notification.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient",
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-verre"
+  },
+  {
+   "slug": "glass-sidebar",
+   "name": "aicanvas-glass-sidebar",
+   "title": "Barre latérale en verre",
+   "description": "Une barre latérale en verre repliable, en icônes seules ou avec libellés.",
+   "category": "verre",
+   "file": "glass-sidebar.tsx",
+   "files": [
+    "glass-sidebar.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-verre"
+  },
+  {
+   "slug": "glass-user-menu",
+   "name": "aicanvas-glass-user-menu",
+   "title": "Menu utilisateur en verre",
+   "description": "Un avatar en verre qui ouvre un menu déroulant groupé, avec déconnexion.",
+   "category": "verre",
+   "file": "glass-user-menu.tsx",
+   "files": [
+    "glass-user-menu.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient",
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-verre"
+  },
+  {
+   "slug": "glass-toast",
+   "name": "aicanvas-glass-toast",
+   "title": "Toasts en verre",
+   "description": "Une pile de toasts en verre en quatre variantes, avec barre de fermeture automatique.",
+   "category": "verre",
+   "file": "glass-toast.tsx",
+   "files": [
+    "glass-toast.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-verre"
+  },
+  {
+   "slug": "glass-search-bar",
+   "name": "aicanvas-glass-search-bar",
+   "title": "Recherche en verre",
+   "description": "Une barre de recherche en verre avec suggestions qui s'ouvrent en liste animée.",
+   "category": "verre",
+   "file": "glass-search-bar.tsx",
+   "files": [
+    "glass-search-bar.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient",
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-verre"
+  },
+  {
+   "slug": "glass-stepper",
+   "name": "aicanvas-glass-stepper",
+   "title": "Sélecteur de quantité en verre",
+   "description": "Un sélecteur numérique en verre dont le chiffre bascule avec un ressort, bornes et pas réglables.",
+   "category": "verre",
+   "file": "glass-stepper.tsx",
+   "files": [
+    "glass-stepper.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient",
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-verre"
+  },
+  {
+   "slug": "glass-progress",
+   "name": "aicanvas-glass-progress",
+   "title": "Progression en verre",
+   "description": "Un panneau de barres de progression en verre avec compteurs animés et bouton pour rejouer.",
+   "category": "verre",
+   "file": "glass-progress.tsx",
+   "files": [
+    "glass-progress.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient",
+    "glow",
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-verre"
+  },
+  {
+   "slug": "glass-ai-compose",
+   "name": "aicanvas-glass-ai-compose",
+   "title": "Saisie IA en verre",
+   "description": "Un champ de saisie pour assistant en verre, avec ajout d'image, recherche web et choix du modèle.",
+   "category": "verre",
+   "file": "glass-ai-compose.tsx",
+   "files": [
+    "glass-ai-compose.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient",
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-verre"
+  },
+  {
+   "slug": "meet-the-crew",
+   "name": "aicanvas-meet-the-crew",
+   "title": "Pile de portraits de l'équipe",
+   "description": "Une pile de portraits en éventail à faire défiler, pour présenter une équipe ou choisir un avatar.",
+   "category": "cartes",
+   "file": "meet-the-crew.tsx",
+   "files": [
+    "meet-the-crew.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "col-membres"
+  },
+  {
+   "slug": "task-cards",
+   "name": "aicanvas-task-cards",
+   "title": "Pile de cartes de tâches",
+   "description": "Une pile de cartes de projet, chacune avec sa couleur, son statut et son échéance ; on glisse pour passer à la suivante.",
+   "category": "cartes",
+   "file": "task-cards.tsx",
+   "files": [
+    "task-cards.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "col-projets"
+  },
+  {
+   "slug": "slide-deck",
+   "name": "aicanvas-slide-deck",
+   "title": "Diaporama de cartes éditoriales",
+   "description": "Une pile de quatre diapositives éditoriales à parcourir d'un glissement ou d'un clic.",
+   "category": "galeries",
+   "file": "slide-deck.tsx",
+   "files": [
+    "slide-deck.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "m-carrousels"
+  },
+  {
+   "slug": "label-cards",
+   "name": "aicanvas-label-cards",
+   "title": "Étiquettes éparpillées",
+   "description": "Des étiquettes en aplats de couleur posées en vrac ; un clic en amène une au centre avec un ressort.",
+   "category": "cartes",
+   "file": "label-cards.tsx",
+   "files": [
+    "label-cards.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-cartes"
+  },
+  {
+   "slug": "ai-job-cards",
+   "name": "aicanvas-ai-job-cards",
+   "title": "Piles d'offres d'emploi",
+   "description": "Trois piles d'offres d'emploi à faire défiler d'un glissement, avec un signet à activer.",
+   "category": "cartes",
+   "file": "ai-job-cards.tsx",
+   "files": [
+    "ai-job-cards.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-cartes"
+  },
+  {
+   "slug": "danger-stripes",
+   "name": "aicanvas-danger-stripes",
+   "title": "Rubans de chantier",
+   "description": "Trois rubans de signalisation croisés sur fond orange ; le survol les fait trembler, le clic les agite davantage.",
+   "category": "widgets",
+   "file": "danger-stripes.tsx",
+   "files": [
+    "danger-stripes.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-objets"
+  },
+  {
+   "slug": "sticker-wall",
+   "name": "aicanvas-sticker-wall",
+   "title": "Mur d'autocollants",
+   "description": "Un mur de notes et d'émojis à jeter et empiler, avec une vraie physique 2D.",
+   "category": "widgets",
+   "file": "sticker-wall.tsx",
+   "files": [
+    "sticker-wall.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "matter-js",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-objets"
+  },
+  {
+   "slug": "peel-corner-reveal",
+   "name": "aicanvas-peel-corner-reveal",
+   "title": "Carte à coin décollable",
+   "description": "Une carte portrait dont le coin se décolle au toucher pour révéler un QR code de connexion Wi-Fi.",
+   "category": "cartes",
+   "file": "peel-corner-reveal.tsx",
+   "files": [
+    "peel-corner-reveal.tsx",
+    "kit/qr-code-svg.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion",
+    "qrcode"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-cartes"
+  },
+  {
+   "slug": "jar-of-emotions",
+   "name": "aicanvas-jar-of-emotions",
+   "title": "Bocal à réactions",
+   "description": "Un bocal en verre : un clic sur une réaction ouvre le couvercle et l'émoji tombe en rebondissant.",
+   "category": "widgets",
+   "file": "jar-of-emotions.tsx",
+   "files": [
+    "jar-of-emotions.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "matter-js",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-notation"
+  },
+  {
+   "slug": "responsive-letters",
+   "name": "aicanvas-responsive-letters",
+   "title": "Lettres qui cèdent sous le curseur",
+   "description": "Chaque lettre réagit à la proximité du curseur : graisse, chasse, italique et espacement se déforment comme sous une pression.",
+   "category": "text-animations",
+   "file": "responsive-letters.tsx",
+   "files": [
+    "responsive-letters.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "good-vibes",
+   "name": "aicanvas-good-vibes",
+   "title": "Lettres qui grossissent au survol",
+   "description": "Une typographie dont chaque lettre double de taille et prend du gras au passage du curseur.",
+   "category": "text-animations",
+   "file": "good-vibes.tsx",
+   "files": [
+    "good-vibes.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "playful",
+   "name": "aicanvas-playful",
+   "title": "Lettres qui sautent",
+   "description": "Une typographie cinétique : les lettres sautent, tombent et pivotent à l'approche du curseur.",
+   "category": "text-animations",
+   "file": "playful.tsx",
+   "files": [
+    "playful.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "orbit",
+   "name": "aicanvas-orbit",
+   "title": "Texte en orbite",
+   "description": "Un texte disposé en cercle qui tourne ; le survol ralentit la rotation et pousse les lettres vers l'extérieur.",
+   "category": "text-animations",
+   "file": "orbit.tsx",
+   "files": [
+    "orbit.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "halo-type",
+   "name": "aicanvas-halo-type",
+   "title": "Anneau de texte en 3D",
+   "description": "Un anneau de texte qui tourne en 3D : l'arc avant se lit à l'endroit, l'arc arrière à l'envers.",
+   "category": "text-animations",
+   "file": "halo-type.tsx",
+   "files": [
+    "halo-type.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "slice-type",
+   "name": "aicanvas-slice-type",
+   "title": "Mot qui se dédouble",
+   "description": "Un tour typographique : au repos un mot ambigu, au survol il se sépare en deux mots, l'un monte, l'autre descend.",
+   "category": "text-animations",
+   "file": "slice-type.tsx",
+   "files": [
+    "slice-type.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "stack-tower",
+   "name": "aicanvas-stack-tower",
+   "title": "Tour de mots en cylindre",
+   "description": "Une colonne de douze mots qui se lit comme un cylindre en rotation ; le survol éclaire une ligne sans casser le rythme.",
+   "category": "text-animations",
+   "file": "stack-tower.tsx",
+   "files": [
+    "stack-tower.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "ripple-type",
+   "name": "aicanvas-ripple-type",
+   "title": "Texte qui ondule au vent",
+   "description": "Un texte SVG déformé par un filtre de turbulence ; on allume le ventilateur et les lettres ondulent.",
+   "category": "text-animations",
+   "file": "ripple-type.tsx",
+   "files": [
+    "ripple-type.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "radial-cards",
+   "name": "aicanvas-radial-cards",
+   "title": "Cartes santé en corolle",
+   "description": "Sept cartes de mesures de santé s'ouvrent en fleur qui tourne lentement ; un clic amène un pétale au premier plan.",
+   "category": "cartes",
+   "file": "radial-cards.tsx",
+   "files": [
+    "radial-cards.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-indicateurs"
+  },
+  {
+   "slug": "new-project-modal",
+   "name": "aicanvas-new-project-modal",
+   "title": "Création de projet en un geste",
+   "description": "Un bouton qui se transforme en formulaire de création de projet : titre, description, couleur, confidentialité et validation.",
+   "category": "fenetres",
+   "file": "new-project-modal.tsx",
+   "files": [
+    "new-project-modal.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-fenetres"
+  },
+  {
+   "slug": "voice-chat-pill",
+   "name": "aicanvas-voice-chat-pill",
+   "title": "Pastille de session en direct",
+   "description": "Une pastille de présence avec indicateur de parole et avatars superposés ; un clic ouvre la liste des participants.",
+   "category": "fenetres",
+   "file": "voice-chat-pill.tsx",
+   "files": [
+    "voice-chat-pill.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "col-commentaires"
+  },
+  {
+   "slug": "upload-progress",
+   "name": "aicanvas-upload-progress",
+   "title": "Envoi de fichiers détaillé",
+   "description": "Un module d'envoi repliable avec barre chatoyante ; déplié, il montre chaque fichier, le temps restant et les commandes pause, reprise et arrêt.",
+   "category": "progression",
+   "file": "upload-progress.tsx",
+   "files": [
+    "upload-progress.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-fichiers"
+  },
+  {
+   "slug": "curious-ai",
+   "name": "aicanvas-curious-ai",
+   "title": "Orbe curieux aux yeux qui suivent",
+   "description": "Un orbe 3D en three.js à la surface plissée, dont les yeux suivent le curseur et clignent entre deux regards.",
+   "category": "objets-3d",
+   "file": "curious-ai.tsx",
+   "files": [
+    "curious-ai.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion",
+    "three"
+   ],
+   "needs": [],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-orbes"
+  },
+  {
+   "slug": "cube-carousel",
+   "name": "aicanvas-cube-carousel",
+   "title": "Cube photo en 3D",
+   "description": "Un cube en 3D avec une photo sur chaque face ; on le fait tourner librement à la main et il ralentit tout seul.",
+   "category": "galeries",
+   "file": "cube-carousel.tsx",
+   "files": [
+    "cube-carousel.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "m-carrousels"
+  },
+  {
+   "slug": "interactive-card-stack",
+   "name": "aicanvas-interactive-card-stack",
+   "title": "Pile de photos à balayer",
+   "description": "Une pile de photos à faire défiler d'un balayage, la carte suivante remonte avec un ressort.",
+   "category": "galeries",
+   "file": "interactive-card-stack.tsx",
+   "files": [
+    "interactive-card-stack.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "m-carrousels"
+  },
+  {
+   "slug": "product-card-deck",
+   "name": "aicanvas-product-card-deck",
+   "title": "Pile de fiches produit",
+   "description": "Une pile de fiches produit à feuilleter une à une d'un geste.",
+   "category": "cartes",
+   "file": "product-card-deck.tsx",
+   "files": [
+    "product-card-deck.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "co-produits"
+  },
+  {
+   "slug": "mood-tracker",
+   "name": "aicanvas-mood-tracker",
+   "title": "Suivi d'humeur",
+   "description": "Une carte pour dire comment on se sent : six visages, un curseur segmenté, et le visage, le libellé et la couleur changent avec l'humeur.",
+   "category": "widgets",
+   "file": "mood-tracker.tsx",
+   "files": [
+    "mood-tracker.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-notation"
+  },
+  {
+   "slug": "delete-button",
+   "name": "aicanvas-delete-button",
+   "title": "Suppression avec compte à rebours",
+   "description": "Un bouton rouge qui lance un compte à rebours de cinq secondes avant de supprimer, annulable d'un geste.",
+   "category": "boutons",
+   "file": "delete-button.tsx",
+   "files": [
+    "delete-button.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-confirmation"
+  },
+  {
+   "slug": "expanding-tabs",
+   "name": "aicanvas-expanding-tabs",
+   "title": "Onglets qui s'étirent",
+   "description": "Une barre d'onglets en pastilles d'icônes ; un clic étire l'onglet choisi en pilule avec son libellé.",
+   "category": "navigation",
+   "file": "expanding-tabs.tsx",
+   "files": [
+    "expanding-tabs.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-onglets"
+  },
+  {
+   "slug": "scroll-wipe-gallery",
+   "name": "aicanvas-scroll-wipe-gallery",
+   "title": "Galerie qui se dévoile au défilement",
+   "description": "Une galerie plein cadre pilotée par le défilement : chaque photo entre par un bord différent.",
+   "category": "galeries",
+   "file": "scroll-wipe-gallery.tsx",
+   "files": [
+    "scroll-wipe-gallery.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-defilement"
+  },
+  {
+   "slug": "diamond-grid",
+   "name": "aicanvas-diamond-grid",
+   "title": "Grille de losanges et étincelles",
+   "description": "Une trame discrète de losanges ; des étincelles propagent la lumière jusqu'à ce que les fronts se rejoignent.",
+   "category": "backgrounds",
+   "file": "diamond-grid.tsx",
+   "files": [
+    "diamond-grid.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-fonds-motifs"
+  }
+ ]
+}

@@ -1,0 +1,178 @@
+{
+ "id": "ghostui",
+ "name": "Ghost UI",
+ "homepage": "https://ghost-ui.com",
+ "licence": {
+  "spdx": "MIT",
+  "copyright": "Copyright (c) 2026 Ghost UI",
+  "url": "https://github.com/collectivecreation/ghost-ui/blob/41cb8ecf71e00bc5e1e757373e2b30c3295428aa/LICENSE"
+ },
+ "page": {
+  "route": "ghostui",
+  "title": "Ghost UI",
+  "section": "composants",
+  "icon": "ghostui",
+  "lead": "des composants calmes qui laissent de la place pour réfléchir : une carte postale à deux faces, une matrice de choix pour les questionnaires, un classement par glisser-déposer et des textes à trous."
+ },
+ "preview": {
+  "size": "md",
+  "interactive": true,
+  "categoryWidth": {
+   "cartes": 640,
+   "formulaires": 560,
+   "exercices": 640
+  },
+  "categorySize": {
+   "cartes": "lg",
+   "formulaires": "lg",
+   "exercices": "lg"
+  }
+ },
+ "count": 4,
+ "categories": [
+  {
+   "id": "cartes",
+   "label": "Cartes",
+   "count": 1
+  },
+  {
+   "id": "formulaires",
+   "label": "Formulaires",
+   "count": 2
+  },
+  {
+   "id": "exercices",
+   "label": "Exercices",
+   "count": 1
+  }
+ ],
+ "items": [
+  {
+   "slug": "postcard",
+   "name": "ghostui-postcard",
+   "title": "Carte postale à deux faces",
+   "description": "Une carte postale qu'on retourne : la photo et la citation au recto, la lettre, les tampons et l'adresse au verso, avec un sélecteur recto/verso.",
+   "category": "cartes",
+   "file": "ui/postcard.tsx",
+   "files": [
+    "ui/postcard.tsx",
+    "ui/postcard.css",
+    "ui/postcard-only.tsx",
+    "ui/postcard-default.tsx",
+    "ui/postcard-progress.tsx"
+   ],
+   "exportName": "Postcard",
+   "dependencies": [
+    "@base-ui/react",
+    "motion",
+    "lucide-react",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "button",
+    "tabs",
+    "progress",
+    "ghost-tokens",
+    "link",
+    "kbd",
+    "dialog"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-cartes"
+  },
+  {
+   "slug": "choice-matrix",
+   "name": "ghostui-choice-matrix",
+   "title": "Matrice de choix pour questionnaire",
+   "description": "Une grille de questions en lignes et de réponses en colonnes, à choix unique ou multiple, utilisable au clavier.",
+   "category": "formulaires",
+   "file": "ui/choice-matrix.tsx",
+   "files": [
+    "ui/choice-matrix.tsx",
+    "ui/choice-matrix.css"
+   ],
+   "exportName": "ChoiceMatrix",
+   "dependencies": [
+    "@base-ui/react",
+    "lucide-react"
+   ],
+   "needs": [
+    "ghost-tokens",
+    "foundation",
+    "radio-group",
+    "checkbox",
+    "checkbox-group"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-cases"
+  },
+  {
+   "slug": "ranking-field",
+   "name": "ghostui-ranking-field",
+   "title": "Classement par glisser-déposer",
+   "description": "Une liste à ordonner en glissant les éléments ou avec les flèches, pour exprimer des priorités.",
+   "category": "formulaires",
+   "file": "ui/ranking-field.tsx",
+   "files": [
+    "ui/ranking-field.tsx",
+    "ui/ranking-field.css",
+    "ui/internal/drag-drop.tsx"
+   ],
+   "exportName": "RankingField",
+   "dependencies": [
+    "@base-ui/react",
+    "lucide-react",
+    "react-aria"
+   ],
+   "needs": [
+    "ghost-tokens",
+    "foundation",
+    "button",
+    "input",
+    "button-group"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-formulaires"
+  },
+  {
+   "slug": "fill-in-the-blank",
+   "name": "ghostui-fill-in-the-blank",
+   "title": "Texte à trous",
+   "description": "Un exercice de texte à compléter : des trous à taper, à choisir ou à glisser dans la phrase.",
+   "category": "exercices",
+   "file": "ui/fill-in-the-blank.tsx",
+   "files": [
+    "ui/fill-in-the-blank.tsx",
+    "ui/fill-in-the-blank.css",
+    "ui/internal/drag-drop.tsx"
+   ],
+   "exportName": "FillInTheBlank",
+   "dependencies": [
+    "@base-ui/react",
+    "lucide-react",
+    "react-aria"
+   ],
+   "needs": [
+    "ghost-tokens",
+    "foundation",
+    "input",
+    "select",
+    "button",
+    "separator",
+    "kbd",
+    "tooltip",
+    "scroll-area"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "col-education"
+  }
+ ]
+}

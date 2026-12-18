@@ -1,0 +1,3789 @@
+{
+ "id": "klar",
+ "name": "Klar",
+ "homepage": "https://klar.run",
+ "licence": {
+  "spdx": "MIT",
+  "copyright": "Copyright (c) 2026 The Klar authors",
+  "url": "https://github.com/klar-run/klar/blob/dff08d840daea53565561d2e24064b7cbd1498f4/LICENSE"
+ },
+ "page": {
+  "route": "klar",
+  "title": "Klar",
+  "section": "graphiques",
+  "icon": "klar",
+  "lead": "les graphiques de Klar, dessinés à la main en SVG sans bibliothèque de graphiques : marchés, sciences, pilotage, ingénierie et les douze tableaux de bord d'exemple. Chaque graphique arrive dans la scène où Klar le présente, avec ses données d'exemple, et s'installe avec le kit qu'il partage."
+ },
+ "preview": {
+  "size": "lg",
+  "interactive": true,
+  "width": 720,
+  "categoryWidth": {
+   "tableaux": 1280,
+   "mini": 720
+  },
+  "categoryFrame": {
+   "tableaux": [
+    1280,
+    860
+   ]
+  },
+  "categorySize": {
+   "tableaux": "lg"
+  }
+ },
+ "count": 106,
+ "categories": [
+  {
+   "id": "temps",
+   "label": "Évolution dans le temps",
+   "count": 14
+  },
+  {
+   "id": "comparaison",
+   "label": "Comparaison",
+   "count": 8
+  },
+  {
+   "id": "parts",
+   "label": "Parts d'un tout",
+   "count": 7
+  },
+  {
+   "id": "distributions",
+   "label": "Distributions",
+   "count": 7
+  },
+  {
+   "id": "flux",
+   "label": "Flux et étapes",
+   "count": 8
+  },
+  {
+   "id": "relations",
+   "label": "Relations",
+   "count": 9
+  },
+  {
+   "id": "hierarchies",
+   "label": "Hiérarchies",
+   "count": 2
+  },
+  {
+   "id": "espace",
+   "label": "Cartes et réseaux",
+   "count": 6
+  },
+  {
+   "id": "marches",
+   "label": "Marchés",
+   "count": 4
+  },
+  {
+   "id": "statistiques",
+   "label": "Statistiques",
+   "count": 8
+  },
+  {
+   "id": "progression",
+   "label": "Progression et jauges",
+   "count": 8
+  },
+  {
+   "id": "planning",
+   "label": "Planning et calendriers",
+   "count": 7
+  },
+  {
+   "id": "mini",
+   "label": "Mini-graphiques et indicateurs",
+   "count": 6
+  },
+  {
+   "id": "tableaux",
+   "label": "Tableaux de bord",
+   "count": 12
+  }
+ ],
+ "items": [
+  {
+   "slug": "spend-sankey",
+   "name": "klar-spend-sankey",
+   "title": "Sankey dépenses vers revenus",
+   "description": "Le ruban de chaque canal s'affine de sa part des dépenses à sa part des revenus attribués : les canaux efficaces s'évasent.",
+   "category": "flux",
+   "file": "dashboards/halo/SpendSankey.tsx",
+   "files": [
+    "dashboards/halo/SpendSankey.tsx",
+    "ui/primitives.tsx",
+    "dashboards/halo/data.ts",
+    "dashboards/halo/ui.tsx",
+    "dashboards/halo/context.ts",
+    "charts/basic/core.tsx",
+    "charts/basic/util-a.ts",
+    "charts/a11y.tsx",
+    "charts/export.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-flux"
+  },
+  {
+   "slug": "journey-flow",
+   "name": "klar-journey-flow",
+   "title": "Parcours d'activation",
+   "description": "Les utilisateurs traversent les étapes d'activation en un seul flux, les abandons se détachent vers des sorties nommées.",
+   "category": "flux",
+   "file": "dashboards/beacon/JourneyFlow.tsx",
+   "files": [
+    "dashboards/beacon/JourneyFlow.tsx",
+    "charts/basic/core.tsx",
+    "charts/basic/util-a.ts",
+    "charts/a11y.tsx",
+    "dashboards/beacon/data.ts",
+    "charts/export.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-flux"
+  },
+  {
+   "slug": "hex-funnel",
+   "name": "klar-hex-funnel",
+   "title": "Entonnoir de résultats en hexagone",
+   "description": "Six pétales pour six issues de consultation, chacun éclairé de l'intérieur selon son nombre.",
+   "category": "flux",
+   "file": "dashboards/lumen/HexFunnel.tsx",
+   "files": [
+    "dashboards/lumen/HexFunnel.tsx",
+    "charts/a11y.tsx",
+    "charts/basic/util-a.ts",
+    "dashboards/lumen/data.ts",
+    "charts/export.ts",
+    "charts/basic/core.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-flux"
+  },
+  {
+   "slug": "stage-flow",
+   "name": "klar-stage-flow",
+   "title": "Flux d'étapes commerciales",
+   "description": "La valeur du pipeline se resserre d'étape en étape sur le trimestre, les affaires perdues se détachent par-dessous.",
+   "category": "flux",
+   "file": "dashboards/cadence/StageFlow.tsx",
+   "files": [
+    "dashboards/cadence/StageFlow.tsx",
+    "charts/bars.tsx",
+    "charts/basic/core.tsx",
+    "charts/basic/util-a.ts",
+    "charts/a11y.tsx",
+    "dashboards/cadence/data.ts",
+    "charts/bi/interaction.ts",
+    "charts/export.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-flux"
+  },
+  {
+   "slug": "mrr-bridge",
+   "name": "klar-mrr-bridge",
+   "title": "Pont de revenu récurrent",
+   "description": "Le revenu mensuel récurrent d'un mois à l'autre en cascade flottante sur axe brisé, mouvement par mouvement.",
+   "category": "flux",
+   "file": "dashboards/recur/MrrBridge.tsx",
+   "files": [
+    "dashboards/recur/MrrBridge.tsx",
+    "charts/bars.tsx",
+    "charts/basic/core.tsx",
+    "charts/basic/util-a.ts",
+    "charts/a11y.tsx",
+    "dashboards/recur/data.ts",
+    "charts/bi/interaction.ts",
+    "charts/export.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "plan-flow",
+   "name": "klar-plan-flow",
+   "title": "Rubans de passage entre formules",
+   "description": "Les comptes qui changent de formule d'un mois à l'autre, à l'échelle du revenu, avec les départs signalés.",
+   "category": "flux",
+   "file": "dashboards/recur/PlanFlow.tsx",
+   "files": [
+    "dashboards/recur/PlanFlow.tsx",
+    "charts/bars.tsx",
+    "charts/basic/core.tsx",
+    "charts/basic/util-a.ts",
+    "charts/a11y.tsx",
+    "dashboards/recur/data.ts",
+    "charts/bi/interaction.ts",
+    "charts/export.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-flux"
+  },
+  {
+   "slug": "hiring-pipeline",
+   "name": "klar-hiring-pipeline",
+   "title": "Pipeline de recrutement",
+   "description": "Les postes ouverts en lignes de candidats en points, rangés par étape d'entretien face aux délais cibles.",
+   "category": "flux",
+   "file": "dashboards/atrium/HiringPipeline.tsx",
+   "files": [
+    "dashboards/atrium/HiringPipeline.tsx",
+    "ui/primitives.tsx",
+    "ui/layout.tsx",
+    "charts/a11y.tsx",
+    "charts/basic/util-a.ts",
+    "dashboards/atrium/data.ts",
+    "charts/export.ts",
+    "charts/basic/core.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-flux"
+  },
+  {
+   "slug": "latency-fan",
+   "name": "klar-latency-fan",
+   "title": "Éventail des percentiles de latence",
+   "description": "La médiane au cœur des bandes p75, p90 et p99, face à l'objectif de service et à une fenêtre d'incident.",
+   "category": "temps",
+   "file": "dashboards/synapse/LatencyFan.tsx",
+   "files": [
+    "dashboards/synapse/LatencyFan.tsx",
+    "charts/lines.tsx",
+    "charts/basic/core.tsx",
+    "charts/basic/util-a.ts",
+    "charts/a11y.tsx",
+    "dashboards/synapse/data.ts",
+    "charts/bars.tsx",
+    "charts/bi/interaction.ts",
+    "charts/export.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "latency-heat",
+   "name": "klar-latency-heat",
+   "title": "Carte de chaleur des latences",
+   "description": "Six heures de requêtes classées par temps de réponse, avec repères de déploiement et bande d'incident.",
+   "category": "temps",
+   "file": "dashboards/sentinel/LatencyHeat.tsx",
+   "files": [
+    "dashboards/sentinel/LatencyHeat.tsx",
+    "charts/lines.tsx",
+    "charts/a11y.tsx",
+    "charts/basic/core.tsx",
+    "charts/basic/util-a.ts",
+    "dashboards/sentinel/data.ts",
+    "charts/bars.tsx",
+    "charts/bi/interaction.ts",
+    "charts/export.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-chaleur"
+  },
+  {
+   "slug": "progress-matrix",
+   "name": "klar-progress-matrix",
+   "title": "Progression en matrice de points",
+   "description": "Le revenu quotidien en colonnes de cases, la part influencée dans une seconde teinte, face à un objectif pointillé.",
+   "category": "temps",
+   "file": "dashboards/beacon/ProgressMatrix.tsx",
+   "files": [
+    "dashboards/beacon/ProgressMatrix.tsx",
+    "charts/basic/util-a.ts",
+    "charts/a11y.tsx",
+    "dashboards/beacon/data.ts",
+    "charts/basic/core.tsx",
+    "charts/export.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "kit-dot-matrix",
+   "name": "klar-kit-dot-matrix",
+   "title": "Matrice de points",
+   "description": "Des valeurs en points empilés, une colonne par période, avec une plage mise en avant ; ici trente jours de revenu.",
+   "category": "temps",
+   "file": "charts/matrix.tsx",
+   "files": [
+    "charts/matrix.tsx",
+    "charts/a11y.tsx",
+    "charts/basic/core.tsx",
+    "charts/bars.tsx",
+    "charts/bi/interaction.ts",
+    "charts/export.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "revenue-spend",
+   "name": "klar-revenue-spend",
+   "title": "Revenus face aux dépenses",
+   "description": "Revenu attribué et dépenses quotidiennes sur deux axes, avec évènements de campagne et bande de rendement dessous.",
+   "category": "temps",
+   "file": "dashboards/halo/RevenueSpend.tsx",
+   "files": [
+    "dashboards/halo/RevenueSpend.tsx",
+    "ui/primitives.tsx",
+    "charts/bars.tsx",
+    "charts/lines.tsx",
+    "dashboards/halo/data.ts",
+    "dashboards/halo/ui.tsx",
+    "dashboards/halo/context.ts",
+    "charts/basic/util-a.ts",
+    "charts/a11y.tsx",
+    "charts/basic/core.tsx",
+    "charts/bi/interaction.ts",
+    "charts/export.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-composes"
+  },
+  {
+   "slug": "savings-projection",
+   "name": "klar-savings-projection",
+   "title": "Projection d'épargne",
+   "description": "L'épargne réalisée puis une prévision pointillée dans une bande de confiance qui s'élargit, avec le moment où l'objectif est atteint.",
+   "category": "temps",
+   "file": "dashboards/hearth/Projection.tsx",
+   "files": [
+    "dashboards/hearth/Projection.tsx",
+    "ui/primitives.tsx",
+    "ui/layout.tsx",
+    "charts/bars.tsx",
+    "charts/a11y.tsx",
+    "charts/basic/util-a.ts",
+    "dashboards/hearth/data.ts",
+    "charts/basic/core.tsx",
+    "charts/bi/interaction.ts",
+    "charts/export.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-aires"
+  },
+  {
+   "slug": "headcount-flow",
+   "name": "klar-headcount-flow",
+   "title": "Croissance des effectifs",
+   "description": "Les effectifs face au plan sur douze mois, arrivées au-dessus et départs au-dessous d'un axe commun.",
+   "category": "temps",
+   "file": "dashboards/atrium/HeadcountFlow.tsx",
+   "files": [
+    "dashboards/atrium/HeadcountFlow.tsx",
+    "ui/layout.tsx",
+    "ui/primitives.tsx",
+    "charts/lines.tsx",
+    "charts/bars.tsx",
+    "charts/a11y.tsx",
+    "charts/basic/util-a.ts",
+    "dashboards/atrium/data.ts",
+    "charts/basic/core.tsx",
+    "charts/bi/interaction.ts",
+    "charts/export.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-composes"
+  },
+  {
+   "slug": "retention-curves",
+   "name": "klar-retention-curves",
+   "title": "Courbes de rétention",
+   "description": "Rétention nette moyenne du revenu par mois depuis l'inscription, face aux meilleures et aux plus faibles cohortes.",
+   "category": "temps",
+   "file": "dashboards/recur/CohortTriangle.tsx",
+   "files": [
+    "dashboards/recur/CohortTriangle.tsx",
+    "charts/lines.tsx",
+    "charts/basic/core.tsx",
+    "charts/basic/util-a.ts",
+    "charts/a11y.tsx",
+    "dashboards/recur/data.ts",
+    "charts/bars.tsx",
+    "charts/bi/interaction.ts",
+    "charts/export.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "glow",
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "kit-tick-bars",
+   "name": "klar-kit-tick-bars",
+   "title": "Barres en traits fins",
+   "description": "De fins traits pour une longue suite de valeurs, qui s'éclairent à partir d'un point choisi.",
+   "category": "temps",
+   "file": "charts/matrix.tsx",
+   "files": [
+    "charts/matrix.tsx",
+    "charts/a11y.tsx",
+    "charts/basic/core.tsx",
+    "charts/bars.tsx",
+    "charts/bi/interaction.ts",
+    "charts/export.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "kit-dot-columns",
+   "name": "klar-kit-dot-columns",
+   "title": "Colonnes de points",
+   "description": "Un point par période à sa valeur, avec une bande qui marque la plage habituelle.",
+   "category": "temps",
+   "file": "charts/matrix.tsx",
+   "files": [
+    "charts/matrix.tsx",
+    "charts/a11y.tsx",
+    "charts/basic/core.tsx",
+    "charts/bars.tsx",
+    "charts/bi/interaction.ts",
+    "charts/export.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "deal-swarm",
+   "name": "klar-deal-swarm",
+   "title": "Essaim des affaires",
+   "description": "Chaque affaire ouverte en cercle : jours dans l'étape en abscisse, étape par couloir, taille selon le montant, couleur selon le risque.",
+   "category": "distributions",
+   "file": "dashboards/cadence/DealSwarm.tsx",
+   "files": [
+    "dashboards/cadence/DealSwarm.tsx",
+    "charts/bars.tsx",
+    "charts/basic/util-a.ts",
+    "charts/a11y.tsx",
+    "ui/primitives.tsx",
+    "dashboards/cadence/data.ts",
+    "charts/basic/core.tsx",
+    "charts/bi/interaction.ts",
+    "charts/export.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-distributions"
+  },
+  {
+   "slug": "tenure-ridgeline",
+   "name": "klar-tenure-ridgeline",
+   "title": "Crêtes d'ancienneté",
+   "description": "La répartition des années d'ancienneté par service, avec la médiane marquée.",
+   "category": "distributions",
+   "file": "dashboards/atrium/TenureRidgeline.tsx",
+   "files": [
+    "dashboards/atrium/TenureRidgeline.tsx",
+    "ui/layout.tsx",
+    "charts/lines.tsx",
+    "charts/a11y.tsx",
+    "charts/basic/util-a.ts",
+    "dashboards/atrium/data.ts",
+    "ui/primitives.tsx",
+    "charts/basic/core.tsx",
+    "charts/bars.tsx",
+    "charts/bi/interaction.ts",
+    "charts/export.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-distributions"
+  },
+  {
+   "slug": "dwell-ridges",
+   "name": "klar-dwell-ridges",
+   "title": "Crêtes de temps d'attente",
+   "description": "Pour chaque port, combien de conteneurs ont attendu chaque nombre de jours entre déchargement et sortie.",
+   "category": "distributions",
+   "file": "dashboards/meridian/Panels.tsx",
+   "files": [
+    "dashboards/meridian/Panels.tsx",
+    "charts/radial.tsx",
+    "charts/lines.tsx",
+    "ui/layout.tsx",
+    "ui/primitives.tsx",
+    "charts/a11y.tsx",
+    "charts/basic/util-a.ts",
+    "dashboards/meridian/data.ts",
+    "charts/basic/core.tsx",
+    "charts/bi/interaction.ts",
+    "charts/bars.tsx",
+    "charts/export.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-distributions"
+  },
+  {
+   "slug": "dwell-timeline",
+   "name": "klar-dwell-timeline",
+   "title": "Chronologie des expéditions",
+   "description": "Les expéditions clés sur quatorze jours, découpées en segments d'étape, avec retards, aujourd'hui et arrivées prévues.",
+   "category": "planning",
+   "file": "dashboards/meridian/DwellTimeline.tsx",
+   "files": [
+    "dashboards/meridian/DwellTimeline.tsx",
+    "charts/bars.tsx",
+    "charts/a11y.tsx",
+    "charts/basic/util-a.ts",
+    "dashboards/meridian/data.ts",
+    "charts/basic/core.tsx",
+    "charts/bi/interaction.ts",
+    "charts/export.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-chronologies"
+  },
+  {
+   "slug": "cashflow-calendar",
+   "name": "klar-cashflow-calendar",
+   "title": "Calendrier de trésorerie",
+   "description": "Un mois d'entrées et de sorties jour par jour, avec paies, factures et solde de chaque semaine.",
+   "category": "planning",
+   "file": "dashboards/hearth/CashflowCalendar.tsx",
+   "files": [
+    "dashboards/hearth/CashflowCalendar.tsx",
+    "ui/layout.tsx",
+    "ui/primitives.tsx",
+    "charts/a11y.tsx",
+    "charts/basic/core.tsx",
+    "charts/basic/util-a.ts",
+    "dashboards/hearth/data.ts",
+    "charts/export.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "c-vues"
+  },
+  {
+   "slug": "radial-clock",
+   "name": "klar-radial-clock",
+   "title": "Horloge des commandes sur 24 h",
+   "description": "Les commandes par heure aujourd'hui face à la moyenne des quatre derniers mêmes jours, sur un cadran.",
+   "category": "planning",
+   "file": "dashboards/fieldstone/RadialClock.tsx",
+   "files": [
+    "dashboards/fieldstone/RadialClock.tsx",
+    "ui/layout.tsx",
+    "ui/primitives.tsx",
+    "charts/radial.tsx",
+    "charts/a11y.tsx",
+    "charts/basic/util-a.ts",
+    "dashboards/fieldstone/data.ts",
+    "charts/basic/core.tsx",
+    "charts/bi/interaction.ts",
+    "charts/export.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-radial"
+  },
+  {
+   "slug": "trace-waterfall",
+   "name": "klar-trace-waterfall",
+   "title": "Cascade d'une trace",
+   "description": "Les étapes d'une requête sur un axe en millisecondes, l'appel au modèle séparé entre préremplissage et jetons diffusés.",
+   "category": "planning",
+   "file": "dashboards/synapse/TraceWaterfall.tsx",
+   "files": [
+    "dashboards/synapse/TraceWaterfall.tsx",
+    "charts/a11y.tsx",
+    "dashboards/synapse/data.ts",
+    "charts/export.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "d-dev"
+  },
+  {
+   "slug": "flight-timeline",
+   "name": "klar-flight-timeline",
+   "title": "Plan de diffusion des campagnes",
+   "description": "Les campagnes du trimestre en barres remplies selon le rythme de budget, avec aujourd'hui et les temps forts commerciaux.",
+   "category": "planning",
+   "file": "dashboards/halo/FlightTimeline.tsx",
+   "files": [
+    "dashboards/halo/FlightTimeline.tsx",
+    "ui/primitives.tsx",
+    "ui/layout.tsx",
+    "dashboards/halo/data.ts",
+    "dashboards/halo/ui.tsx",
+    "dashboards/halo/context.ts",
+    "charts/basic/util-a.ts",
+    "charts/a11y.tsx",
+    "charts/basic/core.tsx",
+    "charts/export.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "c-vues"
+  },
+  {
+   "slug": "lead-sources",
+   "name": "klar-lead-sources",
+   "title": "Radar des sources de contacts",
+   "description": "D'où viennent les consultations : tableau classé à côté d'une forme radar qui change selon la mesure.",
+   "category": "comparaison",
+   "file": "dashboards/lumen/LeadSources.tsx",
+   "files": [
+    "dashboards/lumen/LeadSources.tsx",
+    "ui/layout.tsx",
+    "charts/a11y.tsx",
+    "charts/basic/util-a.ts",
+    "dashboards/lumen/data.ts",
+    "ui/primitives.tsx",
+    "charts/export.ts",
+    "charts/basic/core.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-radar"
+  },
+  {
+   "slug": "kit-hatch-columns",
+   "name": "klar-kit-hatch-columns",
+   "title": "Colonnes sur pistes hachurées",
+   "description": "De hautes colonnes sur pistes hachurées avec ligne d'objectif et annotations ; ici la part de chacun dans le sprint.",
+   "category": "comparaison",
+   "file": "charts/bars.tsx",
+   "files": [
+    "charts/bars.tsx",
+    "charts/a11y.tsx",
+    "charts/basic/core.tsx",
+    "charts/bi/interaction.ts",
+    "charts/export.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "eval-radar",
+   "name": "klar-eval-radar",
+   "title": "Radar d'évaluation d'un modèle",
+   "description": "Les six scores d'évaluation d'un modèle candidat sur ceux de la version en service, avec l'écart par axe.",
+   "category": "comparaison",
+   "file": "dashboards/synapse/EvalRadar.tsx",
+   "files": [
+    "dashboards/synapse/EvalRadar.tsx",
+    "charts/radial.tsx",
+    "charts/a11y.tsx",
+    "dashboards/synapse/data.ts",
+    "charts/basic/core.tsx",
+    "charts/bi/interaction.ts",
+    "charts/export.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-radar"
+  },
+  {
+   "slug": "product-grid",
+   "name": "klar-product-grid",
+   "title": "Grille de produits dessinés",
+   "description": "Les meilleures ventes de céramique, chacune dessinée en SVG, avec unités, revenu, stock et tendance.",
+   "category": "comparaison",
+   "file": "dashboards/fieldstone/ProductGrid.tsx",
+   "files": [
+    "dashboards/fieldstone/ProductGrid.tsx",
+    "ui/primitives.tsx",
+    "ui/layout.tsx",
+    "charts/lines.tsx",
+    "charts/a11y.tsx",
+    "dashboards/fieldstone/data.ts",
+    "dashboards/fieldstone/ProductArt.tsx",
+    "charts/basic/core.tsx",
+    "charts/bars.tsx",
+    "charts/bi/interaction.ts",
+    "charts/export.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "co-produits"
+  },
+  {
+   "slug": "conversion-columns",
+   "name": "klar-conversion-columns",
+   "title": "Colonnes de conversion",
+   "description": "La conversion de la consultation à l'intervention par groupe d'actes, avec le nombre de cas et le taux global.",
+   "category": "comparaison",
+   "file": "dashboards/lumen/panels.tsx",
+   "files": [
+    "dashboards/lumen/panels.tsx",
+    "ui/primitives.tsx",
+    "ui/layout.tsx",
+    "charts/bars.tsx",
+    "charts/lines.tsx",
+    "charts/a11y.tsx",
+    "charts/basic/util-a.ts",
+    "dashboards/lumen/data.ts",
+    "dashboards/lumen/HexFunnel.tsx",
+    "charts/basic/core.tsx",
+    "charts/bi/interaction.ts",
+    "charts/export.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "org-sunburst",
+   "name": "klar-org-sunburst",
+   "title": "Soleil de l'organisation",
+   "description": "Les services et leurs équipes en deux anneaux à l'échelle des effectifs, avec légende liée.",
+   "category": "parts",
+   "file": "dashboards/atrium/OrgSunburst.tsx",
+   "files": [
+    "dashboards/atrium/OrgSunburst.tsx",
+    "ui/layout.tsx",
+    "ui/primitives.tsx",
+    "charts/radial.tsx",
+    "charts/a11y.tsx",
+    "charts/basic/util-a.ts",
+    "dashboards/atrium/data.ts",
+    "charts/basic/core.tsx",
+    "charts/bi/interaction.ts",
+    "charts/export.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-secteurs"
+  },
+  {
+   "slug": "kit-waffle",
+   "name": "klar-kit-waffle",
+   "title": "Gaufre de répartition",
+   "description": "Cent carrés colorés selon la part ; ici où se trouve chaque conteneur en ce moment.",
+   "category": "parts",
+   "file": "charts/matrix.tsx",
+   "files": [
+    "charts/matrix.tsx",
+    "charts/a11y.tsx",
+    "charts/basic/core.tsx",
+    "charts/bars.tsx",
+    "charts/bi/interaction.ts",
+    "charts/export.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-secteurs"
+  },
+  {
+   "slug": "kit-stack-bar",
+   "name": "klar-kit-stack-bar",
+   "title": "Barre de répartition",
+   "description": "Une seule barre partagée en parts ; ici promoteurs, passifs et détracteurs.",
+   "category": "parts",
+   "file": "charts/bars.tsx",
+   "files": [
+    "charts/bars.tsx",
+    "charts/a11y.tsx",
+    "charts/basic/core.tsx",
+    "charts/bi/interaction.ts",
+    "charts/export.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "usage-heatmap",
+   "name": "klar-usage-heatmap",
+   "title": "Matrice d'usage",
+   "description": "Les jetons de chaque produit répartis par famille de modèles, avec totaux de lignes et de colonnes.",
+   "category": "parts",
+   "file": "dashboards/synapse/panels.tsx",
+   "files": [
+    "dashboards/synapse/panels.tsx",
+    "charts/lines.tsx",
+    "charts/radial.tsx",
+    "charts/basic/core.tsx",
+    "charts/basic/util-a.ts",
+    "charts/a11y.tsx",
+    "dashboards/synapse/data.ts",
+    "charts/bars.tsx",
+    "charts/bi/interaction.ts",
+    "charts/export.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-chaleur"
+  },
+  {
+   "slug": "kit-segment-meter",
+   "name": "klar-kit-segment-meter",
+   "title": "Jauge en segments",
+   "description": "Un total partagé en hauts segments nommés, le reste hachuré ; ici la capacité d'une équipe.",
+   "category": "parts",
+   "file": "charts/bars.tsx",
+   "files": [
+    "charts/bars.tsx",
+    "charts/a11y.tsx",
+    "charts/basic/core.tsx",
+    "charts/bi/interaction.ts",
+    "charts/export.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-progression"
+  },
+  {
+   "slug": "quota-pacing",
+   "name": "klar-quota-pacing",
+   "title": "Cadran de rythme des objectifs",
+   "description": "Un arc par commercial face à une aiguille pour le temps écoulé du trimestre : qui est en avance se voit.",
+   "category": "progression",
+   "file": "dashboards/cadence/QuotaPacing.tsx",
+   "files": [
+    "dashboards/cadence/QuotaPacing.tsx",
+    "charts/radial.tsx",
+    "charts/lines.tsx",
+    "charts/basic/util-a.ts",
+    "charts/a11y.tsx",
+    "ui/primitives.tsx",
+    "dashboards/cadence/data.ts",
+    "charts/basic/core.tsx",
+    "charts/bi/interaction.ts",
+    "charts/bars.tsx",
+    "charts/export.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-radial"
+  },
+  {
+   "slug": "spend-rings",
+   "name": "klar-spend-rings",
+   "title": "Anneaux de dépenses",
+   "description": "Un anneau par poste de budget, encoché à sa limite, le dépassement continuant en rouge.",
+   "category": "progression",
+   "file": "dashboards/hearth/SpendRings.tsx",
+   "files": [
+    "dashboards/hearth/SpendRings.tsx",
+    "ui/layout.tsx",
+    "ui/primitives.tsx",
+    "charts/a11y.tsx",
+    "charts/basic/util-a.ts",
+    "dashboards/hearth/data.ts",
+    "charts/export.ts",
+    "charts/basic/core.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-radial"
+  },
+  {
+   "slug": "error-budget",
+   "name": "klar-error-budget",
+   "title": "Jauge de budget d'erreurs",
+   "description": "Ce qui reste du budget d'erreurs sur trente jours, et la vitesse à laquelle il se consomme.",
+   "category": "progression",
+   "file": "dashboards/sentinel/Panels.tsx",
+   "files": [
+    "dashboards/sentinel/Panels.tsx",
+    "charts/radial.tsx",
+    "charts/lines.tsx",
+    "ui/primitives.tsx",
+    "ui/layout.tsx",
+    "charts/a11y.tsx",
+    "charts/basic/util-a.ts",
+    "dashboards/sentinel/data.ts",
+    "charts/basic/core.tsx",
+    "charts/bi/interaction.ts",
+    "charts/bars.tsx",
+    "charts/export.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-radial"
+  },
+  {
+   "slug": "kit-status-strip",
+   "name": "klar-kit-status-strip",
+   "title": "Bande d'états quotidiens",
+   "description": "Un bloc par jour coloré selon l'état ; ici quatre-vingt-dix jours de disponibilité par service.",
+   "category": "progression",
+   "file": "charts/matrix.tsx",
+   "files": [
+    "charts/matrix.tsx",
+    "charts/a11y.tsx",
+    "charts/basic/core.tsx",
+    "charts/bars.tsx",
+    "charts/bi/interaction.ts",
+    "charts/export.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-mini"
+  },
+  {
+   "slug": "kit-pill-meter",
+   "name": "klar-kit-pill-meter",
+   "title": "Jauge en pastilles",
+   "description": "Une rangée de pastilles allumées jusqu'à une part, qui se réchauffent ; ici le revenu par acte.",
+   "category": "progression",
+   "file": "charts/bars.tsx",
+   "files": [
+    "charts/bars.tsx",
+    "charts/a11y.tsx",
+    "charts/basic/core.tsx",
+    "charts/bi/interaction.ts",
+    "charts/export.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-progression"
+  },
+  {
+   "slug": "kit-radial-bars",
+   "name": "klar-kit-radial-bars",
+   "title": "Barres radiales",
+   "description": "Des arcs concentriques, un par élément, chacun rempli à sa part ; ici les dépenses face au budget.",
+   "category": "progression",
+   "file": "charts/radial.tsx",
+   "files": [
+    "charts/radial.tsx",
+    "charts/a11y.tsx",
+    "charts/basic/core.tsx",
+    "charts/bi/interaction.ts",
+    "charts/export.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-radial"
+  },
+  {
+   "slug": "lane-map",
+   "name": "klar-lane-map",
+   "title": "Carte des routes maritimes en points",
+   "description": "Un monde dessiné en points avec les routes entre ports, à l'échelle du volume et colorées selon l'état.",
+   "category": "espace",
+   "file": "dashboards/meridian/LaneMap.tsx",
+   "files": [
+    "dashboards/meridian/LaneMap.tsx",
+    "charts/a11y.tsx",
+    "charts/basic/util-a.ts",
+    "dashboards/meridian/data.ts",
+    "dashboards/meridian/world.ts",
+    "charts/export.ts",
+    "charts/basic/core.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "geo-cartes"
+  },
+  {
+   "slug": "hex-map",
+   "name": "klar-hex-map",
+   "title": "Carte en tuiles hexagonales",
+   "description": "Le revenu par État sur des tuiles hexagonales égales : les petits territoires se lisent aussi bien que les grands.",
+   "category": "espace",
+   "file": "dashboards/fieldstone/HexMap.tsx",
+   "files": [
+    "dashboards/fieldstone/HexMap.tsx",
+    "ui/layout.tsx",
+    "ui/primitives.tsx",
+    "charts/a11y.tsx",
+    "charts/basic/util-a.ts",
+    "dashboards/fieldstone/data.ts",
+    "charts/export.ts",
+    "charts/basic/core.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "geo-cartes"
+  },
+  {
+   "slug": "topology",
+   "name": "klar-topology",
+   "title": "Topologie des services",
+   "description": "Les services en nœuds et les appels en liens, colorés selon l'état, avec le trafic qui circule sur chaque lien.",
+   "category": "espace",
+   "file": "dashboards/sentinel/Topology.tsx",
+   "files": [
+    "dashboards/sentinel/Topology.tsx",
+    "charts/radial.tsx",
+    "charts/a11y.tsx",
+    "charts/basic/util-a.ts",
+    "dashboards/sentinel/data.ts",
+    "charts/basic/core.tsx",
+    "charts/bi/interaction.ts",
+    "charts/export.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-flux"
+  },
+  {
+   "slug": "roas-bubbles",
+   "name": "klar-roas-bubbles",
+   "title": "Bulles de rendement publicitaire",
+   "description": "Dépense des campagnes face au rendement sur échelle logarithmique, bulles à l'échelle du revenu, séparées par l'objectif.",
+   "category": "espace",
+   "file": "dashboards/halo/RoasBubbles.tsx",
+   "files": [
+    "dashboards/halo/RoasBubbles.tsx",
+    "ui/layout.tsx",
+    "dashboards/halo/data.ts",
+    "dashboards/halo/ui.tsx",
+    "dashboards/halo/context.ts",
+    "charts/basic/util-a.ts",
+    "charts/a11y.tsx",
+    "ui/primitives.tsx",
+    "charts/basic/core.tsx",
+    "charts/export.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-chaleur"
+  },
+  {
+   "slug": "meridian-kpis",
+   "name": "klar-meridian-kpis",
+   "title": "Bande d'indicateurs logistiques",
+   "description": "Cinq chiffres, chacun sur son micro-graphique : modes, ponctualité, attente, gravité et rythme carbone.",
+   "category": "mini",
+   "file": "dashboards/meridian/Kpis.tsx",
+   "files": [
+    "dashboards/meridian/Kpis.tsx",
+    "ui/primitives.tsx",
+    "dashboards/meridian/data.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-blocs"
+  },
+  {
+   "slug": "kit-pulse",
+   "name": "klar-kit-pulse",
+   "title": "Pouls en direct",
+   "description": "Une ligne de battement qui dit qu'un chiffre est en direct.",
+   "category": "mini",
+   "file": "charts/lines.tsx",
+   "files": [
+    "charts/lines.tsx",
+    "charts/a11y.tsx",
+    "charts/basic/core.tsx",
+    "charts/bars.tsx",
+    "charts/bi/interaction.ts",
+    "charts/export.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-mini"
+  },
+  {
+   "slug": "sprint-dial",
+   "name": "klar-sprint-dial",
+   "title": "Cadran de sprint",
+   "description": "Un cadran gradué sur 270° qui se remplit à une valeur, assez petit pour tenir à côté d'un chiffre.",
+   "category": "mini",
+   "file": "dashboards/orbit/SprintDial.tsx",
+   "files": [
+    "dashboards/orbit/SprintDial.tsx",
+    "charts/radial.tsx",
+    "charts/a11y.tsx",
+    "charts/basic/core.tsx",
+    "charts/bi/interaction.ts",
+    "charts/export.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-radial"
+  },
+  {
+   "slug": "fieldstone-kpis",
+   "name": "klar-fieldstone-kpis",
+   "title": "Rangée d'indicateurs de boutique",
+   "description": "Revenu cumulé, ventes horaires, objectif en barre, histogramme du panier moyen et clients fidèles.",
+   "category": "mini",
+   "file": "dashboards/fieldstone/Kpis.tsx",
+   "files": [
+    "dashboards/fieldstone/Kpis.tsx",
+    "ui/layout.tsx",
+    "ui/primitives.tsx",
+    "charts/lines.tsx",
+    "dashboards/fieldstone/data.ts",
+    "charts/a11y.tsx",
+    "charts/basic/core.tsx",
+    "charts/bars.tsx",
+    "charts/bi/interaction.ts",
+    "charts/export.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-blocs"
+  },
+  {
+   "slug": "synapse-kpis",
+   "name": "klar-synapse-kpis",
+   "title": "Bande d'indicateurs d'exploitation de modèles",
+   "description": "Jetons par heure, dépense face au budget, règle de latence, taux de réussite des évaluations et part du cache.",
+   "category": "mini",
+   "file": "dashboards/synapse/panels.tsx",
+   "files": [
+    "dashboards/synapse/panels.tsx",
+    "charts/lines.tsx",
+    "charts/radial.tsx",
+    "charts/basic/core.tsx",
+    "charts/basic/util-a.ts",
+    "charts/a11y.tsx",
+    "dashboards/synapse/data.ts",
+    "charts/bars.tsx",
+    "charts/bi/interaction.ts",
+    "charts/export.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-blocs"
+  },
+  {
+   "slug": "basic-bubble",
+   "name": "klar-basic-bubble",
+   "title": "Graphique à bulles",
+   "description": "Un nuage de points dont l'aire des bulles porte une troisième mesure et la couleur une quatrième, avec légende de taille et étiquettes sans chevauchement.",
+   "category": "relations",
+   "file": "charts/basic/BubbleChart.tsx",
+   "files": [
+    "charts/basic/BubbleChart.tsx",
+    "charts/a11y.tsx",
+    "charts/basic/core.tsx",
+    "charts/basic/util-a.ts",
+    "charts/export.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-chaleur"
+  },
+  {
+   "slug": "basic-kpi-card",
+   "name": "klar-basic-kpi-card",
+   "title": "Carte d'indicateur avec écart",
+   "description": "Un grand chiffre, une pastille d'écart qui sait si une hausse est bonne ou mauvaise, la période de comparaison et une mini-courbe, des mini-barres ou une progression.",
+   "category": "mini",
+   "file": "charts/basic/KpiCard.tsx",
+   "files": [
+    "charts/basic/KpiCard.tsx",
+    "charts/a11y.tsx",
+    "charts/basic/core.tsx",
+    "charts/basic/util-b.ts",
+    "charts/export.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-blocs"
+  },
+  {
+   "slug": "basic-data-table",
+   "name": "klar-basic-data-table",
+   "title": "Tableau avec graphiques en ligne",
+   "description": "Des lignes avec un graphique par type de colonne : barres en cellule, écarts, mini-courbes, cellules de chaleur, badges et progression, en-têtes triables et total.",
+   "category": "comparaison",
+   "file": "charts/basic/DataTable.tsx",
+   "files": [
+    "charts/basic/DataTable.tsx",
+    "ui/primitives.tsx",
+    "charts/basic/core.tsx",
+    "charts/basic/util-b.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "d-tableaux"
+  },
+  {
+   "slug": "basic-linear-meter",
+   "name": "klar-basic-linear-meter",
+   "title": "Jauge linéaire à seuils",
+   "description": "La progression vers un objectif sur une piste graduée avec zones de seuil, repère de cible et valeur précédente, assez compacte pour un tableau de scores.",
+   "category": "progression",
+   "file": "charts/basic/LinearMeter.tsx",
+   "files": [
+    "charts/basic/LinearMeter.tsx",
+    "charts/a11y.tsx",
+    "charts/basic/core.tsx",
+    "charts/basic/util-b.ts",
+    "charts/export.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-progression"
+  },
+  {
+   "slug": "basic-timeline",
+   "name": "klar-basic-timeline",
+   "title": "Frise d'évènements",
+   "description": "Des évènements sur un axe de temps, étiquettes alternées pour ne jamais se chevaucher, périodes en plages et repère d'aujourd'hui.",
+   "category": "planning",
+   "file": "charts/basic/Timeline.tsx",
+   "files": [
+    "charts/basic/Timeline.tsx",
+    "charts/a11y.tsx",
+    "charts/basic/core.tsx",
+    "charts/basic/util-b.ts",
+    "charts/export.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-chronologies"
+  },
+  {
+   "slug": "basic-small-multiples",
+   "name": "klar-basic-small-multiples",
+   "title": "Petits multiples",
+   "description": "Un petit panneau de courbe par série dans une grille, échelle commune ou propre, les autres en contexte, dernière valeur et écart.",
+   "category": "temps",
+   "file": "charts/basic/SmallMultiples.tsx",
+   "files": [
+    "charts/basic/SmallMultiples.tsx",
+    "charts/a11y.tsx",
+    "charts/basic/core.tsx",
+    "charts/basic/util-a.ts",
+    "charts/basic/util-b.ts",
+    "charts/export.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "fin-yield-curve",
+   "name": "klar-fin-yield-curve",
+   "title": "Courbe des taux",
+   "description": "La structure par terme du jour face à il y a un mois et un an, avec l'inversion ombrée et l'écart 2-10 ans signalé.",
+   "category": "marches",
+   "file": "charts/finance/YieldCurve.tsx",
+   "files": [
+    "charts/finance/YieldCurve.tsx",
+    "charts/lines.tsx",
+    "charts/a11y.tsx",
+    "charts/bi/interaction.ts",
+    "charts/finance/parts.tsx",
+    "charts/finance/util.ts",
+    "charts/basic/core.tsx",
+    "charts/bars.tsx",
+    "charts/export.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-finance"
+  },
+  {
+   "slug": "fin-vol-surface",
+   "name": "klar-fin-vol-surface",
+   "title": "Surface de volatilité",
+   "description": "La volatilité implicite par prix d'exercice et échéance en grille de contours, liée au sourire de chaque échéance et à la structure à la monnaie.",
+   "category": "marches",
+   "file": "charts/finance/VolSurface.tsx",
+   "files": [
+    "charts/finance/VolSurface.tsx",
+    "charts/lines.tsx",
+    "charts/a11y.tsx",
+    "charts/bi/interaction.ts",
+    "charts/finance/parts.tsx",
+    "charts/finance/util.ts",
+    "charts/basic/core.tsx",
+    "charts/bars.tsx",
+    "charts/export.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-finance"
+  },
+  {
+   "slug": "fin-correlation",
+   "name": "klar-fin-correlation",
+   "title": "Matrice de corrélation",
+   "description": "Les corrélations deux à deux de douze actifs, regroupées pour rapprocher les marchés liés, chaque marque à l'échelle de la force du lien.",
+   "category": "relations",
+   "file": "charts/finance/CorrelationMatrix.tsx",
+   "files": [
+    "charts/finance/CorrelationMatrix.tsx",
+    "charts/a11y.tsx",
+    "charts/bi/interaction.ts",
+    "charts/finance/util.ts",
+    "charts/export.ts",
+    "charts/basic/core.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-chaleur"
+  },
+  {
+   "slug": "fin-monthly-returns",
+   "name": "klar-fin-monthly-returns",
+   "title": "Tableau des rendements mensuels",
+   "description": "Une grille année par mois de rendements en cellules divergentes, avec le cumul de l'année, la référence et un mode d'excédent.",
+   "category": "marches",
+   "file": "charts/finance/MonthlyReturns.tsx",
+   "files": [
+    "charts/finance/MonthlyReturns.tsx",
+    "charts/a11y.tsx",
+    "charts/bi/interaction.ts",
+    "charts/science/parts.tsx",
+    "charts/finance/parts.tsx",
+    "charts/finance/util.ts",
+    "charts/export.ts",
+    "charts/basic/core.tsx",
+    "charts/science/util.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-finance"
+  },
+  {
+   "slug": "fin-option-payoff",
+   "name": "klar-fin-option-payoff",
+   "title": "Diagramme de gain d'options",
+   "description": "Le profit d'une stratégie d'options à plusieurs jambes selon le prix du sous-jacent, à l'échéance et aujourd'hui, avec points morts et gains extrêmes.",
+   "category": "marches",
+   "file": "charts/finance/OptionPayoff.tsx",
+   "files": [
+    "charts/finance/OptionPayoff.tsx",
+    "charts/a11y.tsx",
+    "charts/bi/interaction.ts",
+    "charts/science/parts.tsx",
+    "charts/finance/parts.tsx",
+    "charts/finance/util.ts",
+    "charts/export.ts",
+    "charts/basic/core.tsx",
+    "charts/science/util.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-finance"
+  },
+  {
+   "slug": "sci-spectrogram",
+   "name": "klar-sci-spectrogram",
+   "title": "Spectrogramme",
+   "description": "La puissance temps-fréquence en dB, avec harmoniques annotées et bandes de repère, pour repérer tons, balayages et résonances.",
+   "category": "temps",
+   "file": "charts/science/Spectrogram.tsx",
+   "files": [
+    "charts/science/Spectrogram.tsx",
+    "charts/a11y.tsx",
+    "charts/science/parts.tsx",
+    "charts/science/util.ts",
+    "charts/export.ts",
+    "charts/basic/core.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "canvas colours",
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-chaleur"
+  },
+  {
+   "slug": "sci-raincloud",
+   "name": "klar-sci-raincloud",
+   "title": "Graphique en nuage de pluie",
+   "description": "Demi-violon, boîte à moustaches et points bruts par groupe sur une ligne : la forme, le résumé et chaque observation à la fois.",
+   "category": "distributions",
+   "file": "charts/science/Raincloud.tsx",
+   "files": [
+    "charts/science/Raincloud.tsx",
+    "charts/a11y.tsx",
+    "charts/science/parts.tsx",
+    "charts/science/util.ts",
+    "charts/export.ts",
+    "charts/basic/core.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-distributions"
+  },
+  {
+   "slug": "sci-histogram-density",
+   "name": "klar-sci-histogram-density",
+   "title": "Histogramme avec densité",
+   "description": "Un histogramme avec sa densité de noyau, une loi normale ajustée, les queues de quantiles et un encadré de résumé.",
+   "category": "distributions",
+   "file": "charts/science/HistogramDensity.tsx",
+   "files": [
+    "charts/science/HistogramDensity.tsx",
+    "charts/a11y.tsx",
+    "charts/science/parts.tsx",
+    "charts/science/util.ts",
+    "charts/export.ts",
+    "charts/basic/core.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-distributions"
+  },
+  {
+   "slug": "sci-kaplan-meier",
+   "name": "klar-sci-kaplan-meier",
+   "title": "Courbes de survie de Kaplan-Meier",
+   "description": "Courbes de survie avec bandes de confiance, censures, médianes, test du log-rank et effectifs à risque sous l'axe.",
+   "category": "statistiques",
+   "file": "charts/science/KaplanMeier.tsx",
+   "files": [
+    "charts/science/KaplanMeier.tsx",
+    "charts/a11y.tsx",
+    "charts/science/parts.tsx",
+    "charts/science/util.ts",
+    "charts/export.ts",
+    "charts/basic/core.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "sci-forest-plot",
+   "name": "klar-sci-forest-plot",
+   "title": "Graphique en forêt",
+   "description": "Les estimations des études à l'échelle de leur poids avec le losange combiné, un tableau et une note d'hétérogénéité : le résumé d'une méta-analyse.",
+   "category": "statistiques",
+   "file": "charts/science/ForestPlot.tsx",
+   "files": [
+    "charts/science/ForestPlot.tsx",
+    "charts/a11y.tsx",
+    "charts/science/parts.tsx",
+    "charts/science/util.ts",
+    "charts/export.ts",
+    "charts/basic/core.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-distributions"
+  },
+  {
+   "slug": "sci-regression-scatter",
+   "name": "klar-sci-regression-scatter",
+   "title": "Nuage avec régression",
+   "description": "Un nuage groupé avec ajustement des moindres carrés, bandes de confiance et de prédiction, densités marginales et équation.",
+   "category": "relations",
+   "file": "charts/science/RegressionScatter.tsx",
+   "files": [
+    "charts/science/RegressionScatter.tsx",
+    "charts/a11y.tsx",
+    "charts/science/parts.tsx",
+    "charts/science/util.ts",
+    "charts/export.ts",
+    "charts/basic/core.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-chaleur"
+  },
+  {
+   "slug": "sci-hexbin",
+   "name": "klar-sci-hexbin",
+   "title": "Densité en hexagones",
+   "description": "Des milliers de points regroupés en hexagones sur une rampe de couleur avec contours de densité, quand le nuage est trop dense.",
+   "category": "relations",
+   "file": "charts/science/HexbinDensity.tsx",
+   "files": [
+    "charts/science/HexbinDensity.tsx",
+    "charts/lines.tsx",
+    "charts/a11y.tsx",
+    "charts/science/parts.tsx",
+    "charts/science/util.ts",
+    "charts/basic/core.tsx",
+    "charts/bars.tsx",
+    "charts/bi/interaction.ts",
+    "charts/export.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-chaleur"
+  },
+  {
+   "slug": "sci-qq-plot",
+   "name": "klar-sci-qq-plot",
+   "title": "Diagramme quantile-quantile",
+   "description": "Quantiles de l'échantillon face aux quantiles normaux avec droite de référence, enveloppe à 95 % et tests de normalité.",
+   "category": "statistiques",
+   "file": "charts/science/QQPlot.tsx",
+   "files": [
+    "charts/science/QQPlot.tsx",
+    "charts/a11y.tsx",
+    "charts/science/parts.tsx",
+    "charts/science/science-b-util.ts",
+    "charts/science/util.ts",
+    "charts/export.ts",
+    "charts/basic/core.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-distributions"
+  },
+  {
+   "slug": "sci-bland-altman",
+   "name": "klar-sci-bland-altman",
+   "title": "Diagramme de Bland-Altman",
+   "description": "L'accord entre deux méthodes de mesure : différence selon la moyenne, biais, limites d'accord et leurs bandes de confiance.",
+   "category": "statistiques",
+   "file": "charts/science/BlandAltman.tsx",
+   "files": [
+    "charts/science/BlandAltman.tsx",
+    "charts/a11y.tsx",
+    "charts/science/parts.tsx",
+    "charts/science/science-b-util.ts",
+    "charts/science/util.ts",
+    "charts/export.ts",
+    "charts/basic/core.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-distributions"
+  },
+  {
+   "slug": "sci-dose-response",
+   "name": "klar-sci-dose-response",
+   "title": "Courbe dose-réponse",
+   "description": "Ajustements logistiques à quatre paramètres sur axe de concentration logarithmique, barres d'erreur, bandes de confiance et CE50.",
+   "category": "relations",
+   "file": "charts/science/DoseResponse.tsx",
+   "files": [
+    "charts/science/DoseResponse.tsx",
+    "charts/a11y.tsx",
+    "charts/science/parts.tsx",
+    "charts/science/science-b-util.ts",
+    "charts/science/util.ts",
+    "charts/export.ts",
+    "charts/basic/core.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "sci-volcano",
+   "name": "klar-sci-volcano",
+   "title": "Graphique en volcan",
+   "description": "Le changement d'expression face à la significativité pour chaque gène, avec seuils, nombre de hausses et de baisses et meilleurs résultats nommés.",
+   "category": "statistiques",
+   "file": "charts/science/VolcanoPlot.tsx",
+   "files": [
+    "charts/science/VolcanoPlot.tsx",
+    "charts/a11y.tsx",
+    "charts/science/parts.tsx",
+    "charts/science/science-c-util.ts",
+    "charts/science/util.ts",
+    "charts/export.ts",
+    "charts/basic/core.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "canvas colours",
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-chaleur"
+  },
+  {
+   "slug": "sci-manhattan",
+   "name": "klar-sci-manhattan",
+   "title": "Graphique de Manhattan",
+   "description": "Les p-valeurs d'association de chaque variant le long du génome, avec seuils de significativité, loci nommés et panneau Q-Q.",
+   "category": "statistiques",
+   "file": "charts/science/ManhattanPlot.tsx",
+   "files": [
+    "charts/science/ManhattanPlot.tsx",
+    "charts/a11y.tsx",
+    "charts/science/parts.tsx",
+    "charts/science/science-c-util.ts",
+    "charts/science/util.ts",
+    "charts/export.ts",
+    "charts/basic/core.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "canvas colours",
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-distributions"
+  },
+  {
+   "slug": "sci-clustered-heatmap",
+   "name": "klar-sci-clustered-heatmap",
+   "title": "Carte de chaleur regroupée",
+   "description": "Une matrice réordonnée par regroupement hiérarchique des lignes et colonnes, avec dendrogrammes et bandes d'annotation.",
+   "category": "relations",
+   "file": "charts/science/ClusteredHeatmap.tsx",
+   "files": [
+    "charts/science/ClusteredHeatmap.tsx",
+    "charts/a11y.tsx",
+    "charts/science/parts.tsx",
+    "charts/science/science-c-util.ts",
+    "charts/science/util.ts",
+    "charts/export.ts",
+    "charts/basic/core.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "canvas colours",
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-chaleur"
+  },
+  {
+   "slug": "sci-pca-biplot",
+   "name": "klar-sci-pca-biplot",
+   "title": "Biplot d'analyse en composantes principales",
+   "description": "Les scores colorés par groupe avec ellipses à 95 %, flèches des variables et bande des valeurs propres.",
+   "category": "relations",
+   "file": "charts/science/PCABiplot.tsx",
+   "files": [
+    "charts/science/PCABiplot.tsx",
+    "charts/a11y.tsx",
+    "charts/science/parts.tsx",
+    "charts/science/util.ts",
+    "charts/export.ts",
+    "charts/basic/core.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-chaleur"
+  },
+  {
+   "slug": "sci-roc-pr",
+   "name": "klar-sci-roc-pr",
+   "title": "Courbes ROC et précision-rappel",
+   "description": "Courbes ROC ou précision-rappel pour jusqu'à quatre classifieurs, avec aires sous la courbe et seuil déplaçable.",
+   "category": "statistiques",
+   "file": "charts/science/RocPrCurve.tsx",
+   "files": [
+    "charts/science/RocPrCurve.tsx",
+    "charts/a11y.tsx",
+    "charts/science/parts.tsx",
+    "charts/science/util.ts",
+    "charts/export.ts",
+    "charts/basic/core.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "sci-confusion-matrix",
+   "name": "klar-sci-confusion-matrix",
+   "title": "Matrice de confusion",
+   "description": "Matrice annotée en nombres ou en parts, diagonale mise en avant, précision, rappel et F1 par classe en marge.",
+   "category": "statistiques",
+   "file": "charts/science/ConfusionMatrix.tsx",
+   "files": [
+    "charts/science/ConfusionMatrix.tsx",
+    "charts/a11y.tsx",
+    "charts/science/parts.tsx",
+    "charts/science/util.ts",
+    "charts/export.ts",
+    "charts/basic/core.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-chaleur"
+  },
+  {
+   "slug": "sci-contour-density",
+   "name": "klar-sci-contour-density",
+   "title": "Densité en courbes de niveau",
+   "description": "Une densité à deux dimensions en bandes de contour, avec contours par groupe et bandes de densité marginales.",
+   "category": "relations",
+   "file": "charts/science/ContourDensity.tsx",
+   "files": [
+    "charts/science/ContourDensity.tsx",
+    "charts/a11y.tsx",
+    "charts/science/parts.tsx",
+    "charts/science/science-e-util.ts",
+    "charts/science/util.ts",
+    "charts/export.ts",
+    "charts/basic/core.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-chaleur"
+  },
+  {
+   "slug": "sci-upset",
+   "name": "klar-sci-upset",
+   "title": "Graphique UpSet",
+   "description": "Les intersections d'ensembles au-delà d'un diagramme de Venn : barres de taille au-dessus d'une matrice de points.",
+   "category": "parts",
+   "file": "charts/science/UpSetPlot.tsx",
+   "files": [
+    "charts/science/UpSetPlot.tsx",
+    "charts/a11y.tsx",
+    "charts/science/parts.tsx",
+    "charts/science/util.ts",
+    "charts/export.ts",
+    "charts/basic/core.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "bi-bump",
+   "name": "klar-bi-bump",
+   "title": "Graphique de classement",
+   "description": "Les rangs sur huit trimestres en couloirs lissés : qui monte, qui recule et quand l'ordre change.",
+   "category": "temps",
+   "file": "charts/bi/BumpChart.tsx",
+   "files": [
+    "charts/bi/BumpChart.tsx",
+    "charts/a11y.tsx",
+    "charts/bi/Readout.tsx",
+    "charts/bi/interaction.ts",
+    "charts/bi/util.ts",
+    "charts/export.ts",
+    "charts/basic/core.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "bi-pareto",
+   "name": "klar-bi-pareto",
+   "title": "Diagramme de Pareto",
+   "description": "Les causes triées de la plus grande à la plus petite avec la part cumulée sur un second axe, les quelques causes essentielles ombrées.",
+   "category": "parts",
+   "file": "charts/bi/ParetoChart.tsx",
+   "files": [
+    "charts/bi/ParetoChart.tsx",
+    "charts/bars.tsx",
+    "charts/lines.tsx",
+    "charts/a11y.tsx",
+    "charts/bi/Readout.tsx",
+    "charts/bi/interaction.ts",
+    "charts/bi/util.ts",
+    "charts/basic/core.tsx",
+    "charts/export.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "canvas colours",
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-composes"
+  },
+  {
+   "slug": "bi-control-chart",
+   "name": "klar-bi-control-chart",
+   "title": "Carte de contrôle",
+   "description": "Un processus mesuré jour après jour face à sa ligne centrale et à ses limites, avec les violations de règles signalées.",
+   "category": "temps",
+   "file": "charts/bi/ControlChart.tsx",
+   "files": [
+    "charts/bi/ControlChart.tsx",
+    "charts/a11y.tsx",
+    "charts/science/parts.tsx",
+    "charts/bi/Readout.tsx",
+    "charts/bi/interaction.ts",
+    "charts/bi/util.ts",
+    "charts/bi/bi-b-util.ts",
+    "charts/export.ts",
+    "charts/basic/core.tsx",
+    "charts/science/util.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "bi-variance",
+   "name": "klar-bi-variance",
+   "title": "Graphique d'écarts",
+   "description": "Réalisé et prévision face au plan et à l'année précédente par période, écarts absolus en barres et relatifs en épingles.",
+   "category": "comparaison",
+   "file": "charts/bi/VarianceChart.tsx",
+   "files": [
+    "charts/bi/VarianceChart.tsx",
+    "charts/a11y.tsx",
+    "charts/bi/Readout.tsx",
+    "charts/bi/interaction.ts",
+    "charts/bi/util.ts",
+    "charts/export.ts",
+    "charts/basic/core.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "bi-tornado",
+   "name": "klar-bi-tornado",
+   "title": "Graphique en tornade",
+   "description": "Chaque variable d'un modèle déplacée seule de sa valeur basse à haute, en barres de part et d'autre du cas de base, triées par amplitude.",
+   "category": "comparaison",
+   "file": "charts/bi/TornadoChart.tsx",
+   "files": [
+    "charts/bi/TornadoChart.tsx",
+    "charts/lines.tsx",
+    "charts/a11y.tsx",
+    "charts/bi/Readout.tsx",
+    "charts/bi/interaction.ts",
+    "charts/bi/util.ts",
+    "charts/basic/core.tsx",
+    "charts/bars.tsx",
+    "charts/export.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "bi-decomposition-tree",
+   "name": "klar-bi-decomposition-tree",
+   "title": "Arbre de décomposition",
+   "description": "Le total d'un indicateur décomposé dimension par dimension, en ouvrant l'élément choisi, avec parts et liens vers le parent.",
+   "category": "hierarchies",
+   "file": "charts/bi/DecompositionTree.tsx",
+   "files": [
+    "charts/bi/DecompositionTree.tsx",
+    "charts/a11y.tsx",
+    "charts/bi/Readout.tsx",
+    "charts/bi/interaction.ts",
+    "charts/bi/util.ts",
+    "charts/export.ts",
+    "charts/basic/core.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-flux"
+  },
+  {
+   "slug": "bi-choropleth",
+   "name": "klar-bi-choropleth",
+   "title": "Carte choroplèthe",
+   "description": "Pays ou régions remplis selon une valeur, en classes par quantiles, intervalles égaux ou continues.",
+   "category": "espace",
+   "file": "charts/bi/Choropleth.tsx",
+   "files": [
+    "charts/bi/Choropleth.tsx",
+    "charts/a11y.tsx",
+    "charts/bi/Readout.tsx",
+    "charts/bi/interaction.ts",
+    "charts/bi/util.ts",
+    "charts/bi/geo/geo.ts",
+    "charts/bi/geo/maps.ts",
+    "charts/export.ts",
+    "charts/basic/core.tsx",
+    "charts/bi/geo/world.ts",
+    "charts/bi/geo/us-states.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "geo-composants"
+  },
+  {
+   "slug": "bi-symbol-map",
+   "name": "klar-bi-symbol-map",
+   "title": "Carte à symboles proportionnels",
+   "description": "Des cercles à l'échelle de la valeur sur les villes ou les centres de régions, sur un fond de carte discret.",
+   "category": "espace",
+   "file": "charts/bi/SymbolMap.tsx",
+   "files": [
+    "charts/bi/SymbolMap.tsx",
+    "charts/a11y.tsx",
+    "charts/bi/Readout.tsx",
+    "charts/bi/interaction.ts",
+    "charts/bi/util.ts",
+    "charts/bi/geo/geo.ts",
+    "charts/bi/geo/maps.ts",
+    "charts/export.ts",
+    "charts/basic/core.tsx",
+    "charts/bi/geo/world.ts",
+    "charts/bi/geo/us-states.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "geo-composants"
+  },
+  {
+   "slug": "tech-gantt",
+   "name": "klar-tech-gantt",
+   "title": "Gantt avec dépendances",
+   "description": "Un plan de projet avec flèches de dépendance et chemin critique calculé : quelle tâche en retard décale la livraison.",
+   "category": "planning",
+   "file": "charts/tech/DependencyGantt.tsx",
+   "files": [
+    "charts/tech/DependencyGantt.tsx",
+    "charts/a11y.tsx",
+    "charts/tech/ui.tsx",
+    "charts/tech/util.ts",
+    "charts/export.ts",
+    "charts/basic/core.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "c-vues"
+  },
+  {
+   "slug": "tech-dendrogram",
+   "name": "klar-tech-dendrogram",
+   "title": "Dendrogramme radial",
+   "description": "Une hiérarchie en arbre radial, toutes les feuilles sur l'anneau extérieur, pour les taxonomies trop larges.",
+   "category": "hierarchies",
+   "file": "charts/tech/RadialDendrogram.tsx",
+   "files": [
+    "charts/tech/RadialDendrogram.tsx",
+    "charts/a11y.tsx",
+    "charts/radial.tsx",
+    "charts/science/parts.tsx",
+    "charts/tech/ui.tsx",
+    "charts/tech/util.ts",
+    "charts/export.ts",
+    "charts/basic/core.tsx",
+    "charts/bi/interaction.ts",
+    "charts/science/util.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-flux"
+  },
+  {
+   "slug": "tech-wind-rose",
+   "name": "klar-tech-wind-rose",
+   "title": "Rose des vents",
+   "description": "La fréquence de chaque direction, empilée par bande de vitesse sur une grille polaire, avec le vent dominant.",
+   "category": "distributions",
+   "file": "charts/tech/WindRose.tsx",
+   "files": [
+    "charts/tech/WindRose.tsx",
+    "charts/a11y.tsx",
+    "charts/radial.tsx",
+    "charts/science/parts.tsx",
+    "charts/tech/util.ts",
+    "charts/export.ts",
+    "charts/basic/core.tsx",
+    "charts/bi/interaction.ts",
+    "charts/science/util.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-radial"
+  },
+  {
+   "slug": "tech-burndown",
+   "name": "klar-tech-burndown",
+   "title": "Graphique d'avancement de sprint",
+   "description": "Le travail restant par jour face à une ligne idéale qui ne descend que les jours ouvrés, avec changements de périmètre et projection.",
+   "category": "progression",
+   "file": "charts/tech/Burndown.tsx",
+   "files": [
+    "charts/tech/Burndown.tsx",
+    "charts/a11y.tsx",
+    "charts/science/parts.tsx",
+    "charts/tech/ui.tsx",
+    "charts/tech/util.ts",
+    "charts/tech/tech-b-util.ts",
+    "charts/export.ts",
+    "charts/basic/core.tsx",
+    "charts/science/util.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "tech-cumulative-flow",
+   "name": "klar-tech-cumulative-flow",
+   "title": "Diagramme de flux cumulé",
+   "description": "Le nombre d'éléments dans chaque état jour par jour, avec travail en cours, débit et temps de cycle.",
+   "category": "flux",
+   "file": "charts/tech/CumulativeFlow.tsx",
+   "files": [
+    "charts/tech/CumulativeFlow.tsx",
+    "charts/a11y.tsx",
+    "charts/bi/Readout.tsx",
+    "charts/science/parts.tsx",
+    "charts/tech/ui.tsx",
+    "charts/tech/util.ts",
+    "charts/tech/tech-b-util.ts",
+    "charts/export.ts",
+    "charts/bi/util.ts",
+    "charts/basic/core.tsx",
+    "charts/science/util.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-aires"
+  },
+  {
+   "slug": "tech-latency-cdf",
+   "name": "klar-tech-latency-cdf",
+   "title": "Fonction de répartition des latences",
+   "description": "Répartition empirique des latences pour jusqu'à quatre séries, ou complémentaire en échelle logarithmique, avec repères p50 à p99,9.",
+   "category": "distributions",
+   "file": "charts/tech/LatencyCDF.tsx",
+   "files": [
+    "charts/tech/LatencyCDF.tsx",
+    "charts/a11y.tsx",
+    "charts/bi/Readout.tsx",
+    "charts/bi/util.ts",
+    "charts/science/parts.tsx",
+    "charts/science/util.ts",
+    "charts/tech/ui.tsx",
+    "charts/tech/util.ts",
+    "charts/tech/tech-b-util.ts",
+    "charts/export.ts",
+    "charts/basic/core.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "tech-adjacency-matrix",
+   "name": "klar-tech-adjacency-matrix",
+   "title": "Matrice d'adjacence",
+   "description": "Chaque nœud en ligne et en colonne, chaque cellule un lien ombré selon son poids, avec plusieurs ordres de tri.",
+   "category": "relations",
+   "file": "charts/tech/AdjacencyMatrix.tsx",
+   "files": [
+    "charts/tech/AdjacencyMatrix.tsx",
+    "charts/a11y.tsx",
+    "charts/bi/interaction.ts",
+    "charts/science/parts.tsx",
+    "charts/tech/ui.tsx",
+    "charts/tech/util.ts",
+    "charts/export.ts",
+    "charts/basic/core.tsx",
+    "charts/science/util.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-chaleur"
+  },
+  {
+   "slug": "dashboard-orbit",
+   "name": "klar-dashboard-orbit",
+   "title": "Espace d'équipe produit",
+   "description": "Capacité du sprint, charge et débit d'une équipe produit : jauge de capacité, colonnes hachurées, avancement.",
+   "category": "tableaux",
+   "file": "dashboards/orbit/FocusPunchcard.tsx",
+   "files": [
+    "dashboards/orbit/FocusPunchcard.tsx",
+    "dashboards/orbit/SprintDial.tsx",
+    "dashboards/orbit/index.tsx",
+    "charts/basic/util-a.ts",
+    "charts/a11y.tsx",
+    "charts/radial.tsx",
+    "shell/shell.tsx",
+    "ui/brands.tsx",
+    "ui/primitives.tsx",
+    "ui/layout.tsx",
+    "charts/lines.tsx",
+    "charts/bars.tsx",
+    "charts/basic/core.tsx",
+    "charts/export.ts",
+    "charts/bi/interaction.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-tableaux-de-bord"
+  },
+  {
+   "slug": "dashboard-lumen",
+   "name": "klar-dashboard-lumen",
+   "title": "Conversion des consultations d'une clinique",
+   "description": "Où une clinique gagne et perd ses patients, par acte et par conseiller : entonnoir hexagonal, radar des sources, colonnes de conversion.",
+   "category": "tableaux",
+   "file": "dashboards/lumen/Coaching.tsx",
+   "files": [
+    "dashboards/lumen/Coaching.tsx",
+    "dashboards/lumen/HexFunnel.tsx",
+    "dashboards/lumen/LeadSources.tsx",
+    "dashboards/lumen/data.ts",
+    "dashboards/lumen/index.tsx",
+    "dashboards/lumen/panels.tsx",
+    "ui/primitives.tsx",
+    "ui/layout.tsx",
+    "charts/a11y.tsx",
+    "charts/basic/util-a.ts",
+    "shell/shell.tsx",
+    "charts/bars.tsx",
+    "charts/lines.tsx",
+    "charts/export.ts",
+    "charts/basic/core.tsx",
+    "charts/bi/interaction.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "glow",
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-tableaux-de-bord"
+  },
+  {
+   "slug": "dashboard-hearth",
+   "name": "klar-dashboard-hearth",
+   "title": "Budget du foyer",
+   "description": "Un tableau de budget familial partagé avec factures, objectifs et rythme de trésorerie.",
+   "category": "tableaux",
+   "file": "dashboards/hearth/Board.tsx",
+   "files": [
+    "dashboards/hearth/Board.tsx",
+    "dashboards/hearth/CashflowCalendar.tsx",
+    "dashboards/hearth/Projection.tsx",
+    "dashboards/hearth/SpendRings.tsx",
+    "dashboards/hearth/data.ts",
+    "dashboards/hearth/index.tsx",
+    "ui/primitives.tsx",
+    "ui/layout.tsx",
+    "charts/a11y.tsx",
+    "charts/basic/core.tsx",
+    "charts/basic/util-a.ts",
+    "charts/bars.tsx",
+    "shell/shell.tsx",
+    "charts/matrix.tsx",
+    "charts/export.ts",
+    "charts/bi/interaction.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "glow",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-tableaux-de-bord"
+  },
+  {
+   "slug": "dashboard-beacon",
+   "name": "klar-dashboard-beacon",
+   "title": "Objectifs d'activation",
+   "description": "Accueil des utilisateurs piloté par le produit : parcours, relances et revenu influencé, avec un agent.",
+   "category": "tableaux",
+   "file": "dashboards/beacon/AgentPanel.tsx",
+   "files": [
+    "dashboards/beacon/AgentPanel.tsx",
+    "dashboards/beacon/JourneyFlow.tsx",
+    "dashboards/beacon/ProgressMatrix.tsx",
+    "dashboards/beacon/data.ts",
+    "dashboards/beacon/index.tsx",
+    "shell/shell.tsx",
+    "ui/primitives.tsx",
+    "charts/basic/core.tsx",
+    "charts/basic/util-a.ts",
+    "charts/a11y.tsx",
+    "ui/layout.tsx",
+    "charts/lines.tsx",
+    "charts/export.ts",
+    "charts/bars.tsx",
+    "charts/bi/interaction.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-tableaux-de-bord"
+  },
+  {
+   "slug": "dashboard-meridian",
+   "name": "klar-dashboard-meridian",
+   "title": "Tour de contrôle du fret",
+   "description": "Fret maritime et routier en direct : routes, temps d'attente, transporteurs et exceptions.",
+   "category": "tableaux",
+   "file": "dashboards/meridian/DwellTimeline.tsx",
+   "files": [
+    "dashboards/meridian/DwellTimeline.tsx",
+    "dashboards/meridian/Exceptions.tsx",
+    "dashboards/meridian/Kpis.tsx",
+    "dashboards/meridian/LaneMap.tsx",
+    "dashboards/meridian/Panels.tsx",
+    "dashboards/meridian/data.ts",
+    "dashboards/meridian/index.tsx",
+    "dashboards/meridian/world.ts",
+    "charts/bars.tsx",
+    "charts/a11y.tsx",
+    "charts/basic/util-a.ts",
+    "shell/shell.tsx",
+    "ui/primitives.tsx",
+    "ui/layout.tsx",
+    "charts/radial.tsx",
+    "charts/lines.tsx",
+    "charts/basic/core.tsx",
+    "charts/bi/interaction.ts",
+    "charts/export.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-tableaux-de-bord"
+  },
+  {
+   "slug": "dashboard-recur",
+   "name": "klar-dashboard-recur",
+   "title": "Indicateurs de revenu récurrent",
+   "description": "Le revenu d'abonnement d'un logiciel B2B : mouvements, cohortes et passages entre formules.",
+   "category": "tableaux",
+   "file": "dashboards/recur/CohortTriangle.tsx",
+   "files": [
+    "dashboards/recur/CohortTriangle.tsx",
+    "dashboards/recur/Kpis.tsx",
+    "dashboards/recur/MrrBridge.tsx",
+    "dashboards/recur/MrrGrowth.tsx",
+    "dashboards/recur/Panels.tsx",
+    "dashboards/recur/PlanFlow.tsx",
+    "dashboards/recur/data.ts",
+    "dashboards/recur/index.tsx",
+    "charts/lines.tsx",
+    "charts/basic/core.tsx",
+    "charts/basic/util-a.ts",
+    "charts/a11y.tsx",
+    "charts/radial.tsx",
+    "charts/bars.tsx",
+    "ui/primitives.tsx",
+    "shell/shell.tsx",
+    "ui/layout.tsx",
+    "charts/bi/interaction.ts",
+    "charts/export.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "glow",
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-tableaux-de-bord"
+  },
+  {
+   "slug": "dashboard-sentinel",
+   "name": "klar-dashboard-sentinel",
+   "title": "Santé des services",
+   "description": "Observabilité d'une plateforme de paiement : latence, budgets d'erreurs et incidents.",
+   "category": "tableaux",
+   "file": "dashboards/sentinel/LatencyHeat.tsx",
+   "files": [
+    "dashboards/sentinel/LatencyHeat.tsx",
+    "dashboards/sentinel/Panels.tsx",
+    "dashboards/sentinel/Topology.tsx",
+    "dashboards/sentinel/data.ts",
+    "dashboards/sentinel/index.tsx",
+    "charts/lines.tsx",
+    "charts/a11y.tsx",
+    "charts/basic/core.tsx",
+    "charts/basic/util-a.ts",
+    "charts/radial.tsx",
+    "ui/primitives.tsx",
+    "ui/layout.tsx",
+    "shell/shell.tsx",
+    "charts/bars.tsx",
+    "charts/bi/interaction.ts",
+    "charts/export.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-tableaux-de-bord"
+  },
+  {
+   "slug": "dashboard-cadence",
+   "name": "klar-dashboard-cadence",
+   "title": "Pipeline commercial",
+   "description": "Le pipeline du trimestre d'une équipe commerciale : flux d'étapes, rythme des objectifs et vitesse des affaires.",
+   "category": "tableaux",
+   "file": "dashboards/cadence/DealSwarm.tsx",
+   "files": [
+    "dashboards/cadence/DealSwarm.tsx",
+    "dashboards/cadence/ForecastWeeks.tsx",
+    "dashboards/cadence/Kpis.tsx",
+    "dashboards/cadence/QuotaPacing.tsx",
+    "dashboards/cadence/RiskAside.tsx",
+    "dashboards/cadence/StageFlow.tsx",
+    "dashboards/cadence/data.ts",
+    "dashboards/cadence/index.tsx",
+    "charts/bars.tsx",
+    "charts/basic/util-a.ts",
+    "charts/a11y.tsx",
+    "ui/primitives.tsx",
+    "charts/lines.tsx",
+    "charts/radial.tsx",
+    "shell/shell.tsx",
+    "charts/basic/core.tsx",
+    "ui/layout.tsx",
+    "charts/bi/interaction.ts",
+    "charts/export.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-tableaux-de-bord"
+  },
+  {
+   "slug": "dashboard-atrium",
+   "name": "klar-dashboard-atrium",
+   "title": "Vue d'ensemble des équipes",
+   "description": "Effectifs, recrutement et engagement d'une entreprise de 400 personnes.",
+   "category": "tableaux",
+   "file": "dashboards/atrium/Engagement.tsx",
+   "files": [
+    "dashboards/atrium/Engagement.tsx",
+    "dashboards/atrium/HeadcountFlow.tsx",
+    "dashboards/atrium/HiringPipeline.tsx",
+    "dashboards/atrium/Kpis.tsx",
+    "dashboards/atrium/OrgSunburst.tsx",
+    "dashboards/atrium/TenureRidgeline.tsx",
+    "dashboards/atrium/TodayAside.tsx",
+    "dashboards/atrium/data.ts",
+    "dashboards/atrium/index.tsx",
+    "ui/primitives.tsx",
+    "ui/layout.tsx",
+    "charts/radial.tsx",
+    "charts/bars.tsx",
+    "charts/a11y.tsx",
+    "charts/basic/util-a.ts",
+    "charts/lines.tsx",
+    "shell/shell.tsx",
+    "charts/basic/core.tsx",
+    "charts/bi/interaction.ts",
+    "charts/export.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-tableaux-de-bord"
+  },
+  {
+   "slug": "dashboard-fieldstone",
+   "name": "klar-dashboard-fieldstone",
+   "title": "Performance d'une boutique",
+   "description": "La boutique en ligne d'une marque d'objets pour la maison : commandes par heure, produits et régions.",
+   "category": "tableaux",
+   "file": "dashboards/fieldstone/FunnelStairs.tsx",
+   "files": [
+    "dashboards/fieldstone/FunnelStairs.tsx",
+    "dashboards/fieldstone/HexMap.tsx",
+    "dashboards/fieldstone/Kpis.tsx",
+    "dashboards/fieldstone/Orders.tsx",
+    "dashboards/fieldstone/ProductArt.tsx",
+    "dashboards/fieldstone/ProductGrid.tsx",
+    "dashboards/fieldstone/RadialClock.tsx",
+    "dashboards/fieldstone/data.ts",
+    "dashboards/fieldstone/index.tsx",
+    "ui/primitives.tsx",
+    "ui/layout.tsx",
+    "charts/a11y.tsx",
+    "charts/basic/util-a.ts",
+    "charts/lines.tsx",
+    "charts/radial.tsx",
+    "shell/shell.tsx",
+    "charts/export.ts",
+    "charts/basic/core.tsx",
+    "charts/bars.tsx",
+    "charts/bi/interaction.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-tableaux-de-bord"
+  },
+  {
+   "slug": "dashboard-halo",
+   "name": "klar-dashboard-halo",
+   "title": "Performance des campagnes",
+   "description": "Marketing payant et propre : dépenses vers revenus par canal, rendement et créations.",
+   "category": "tableaux",
+   "file": "dashboards/halo/BudgetPacing.tsx",
+   "files": [
+    "dashboards/halo/BudgetPacing.tsx",
+    "dashboards/halo/Creatives.tsx",
+    "dashboards/halo/FlightTimeline.tsx",
+    "dashboards/halo/Kpis.tsx",
+    "dashboards/halo/RevenueSpend.tsx",
+    "dashboards/halo/RoasBubbles.tsx",
+    "dashboards/halo/SpendSankey.tsx",
+    "dashboards/halo/Thumbs.tsx",
+    "dashboards/halo/context.ts",
+    "dashboards/halo/data.ts",
+    "dashboards/halo/index.tsx",
+    "dashboards/halo/ui.tsx",
+    "ui/primitives.tsx",
+    "charts/basic/util-a.ts",
+    "charts/a11y.tsx",
+    "ui/layout.tsx",
+    "charts/lines.tsx",
+    "charts/bars.tsx",
+    "charts/basic/core.tsx",
+    "shell/shell.tsx",
+    "charts/export.ts",
+    "charts/bi/interaction.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-tableaux-de-bord"
+  },
+  {
+   "slug": "dashboard-synapse",
+   "name": "klar-dashboard-synapse",
+   "title": "Exploitation des modèles",
+   "description": "L'usage de modèles de langage à travers les produits : jetons, coût, percentiles de latence et évaluations.",
+   "category": "tableaux",
+   "file": "dashboards/synapse/EvalRadar.tsx",
+   "files": [
+    "dashboards/synapse/EvalRadar.tsx",
+    "dashboards/synapse/LatencyFan.tsx",
+    "dashboards/synapse/LiveTraces.tsx",
+    "dashboards/synapse/Streamgraph.tsx",
+    "dashboards/synapse/TraceWaterfall.tsx",
+    "dashboards/synapse/data.ts",
+    "dashboards/synapse/index.tsx",
+    "dashboards/synapse/panels.tsx",
+    "charts/radial.tsx",
+    "charts/a11y.tsx",
+    "charts/lines.tsx",
+    "charts/basic/core.tsx",
+    "charts/basic/util-a.ts",
+    "shell/shell.tsx",
+    "ui/primitives.tsx",
+    "ui/layout.tsx",
+    "charts/bi/interaction.ts",
+    "charts/export.ts",
+    "charts/bars.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "theme"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-tableaux-de-bord"
+  }
+ ]
+}

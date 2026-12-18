@@ -1,0 +1,64 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dahomey",
+  "homepage": "https://design.dahomey.dev",
+  "items": [
+    {
+      "name": "shape-art",
+      "type": "registry:ui",
+      "title": "Shape art",
+      "description": "One silhouette drawn as artwork in three layers: a solid face (or an outline), a cast shadow in a deep tint of its colour, and a fine rear outline. 29 silhouettes of 96 cubic segments each (organic ones after Cojeev, MIT; geometric ones; Dahomey and Fa ones: the Dahomey rosette, the Fa tray, palm kernel, cowrie, single and double Fa marks, calabash). Colour from the theme (primary, brand-2, brand-3, foreground) or any CSS colour. Still, or breathing towards another silhouette (no dependency, pauses off screen and under reduced motion). Ships shapeArtSvg for a standalone SVG and shapeArtCode for React usage. Compose it on /outils/formes.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/shape-art/shapes.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/shape-art/shapes.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/shape-art/shape-art.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/shape-art/shape-art.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "category": "effets",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "tags": [
+          "shape",
+          "forme",
+          "silhouette",
+          "svg",
+          "illustration",
+          "morph",
+          "rosette",
+          "fa"
+        ]
+      }
+    }
+  ]
+}

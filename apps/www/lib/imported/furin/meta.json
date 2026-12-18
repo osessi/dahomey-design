@@ -1,0 +1,180 @@
+{
+ "id": "furin",
+ "name": "Furin",
+ "homepage": "https://furin.dev",
+ "licence": {
+  "spdx": "MIT",
+  "copyright": "Copyright (c) 2026 Marcelo Treviño Velázquez",
+  "url": "https://furin.dev/docs/licenses/"
+ },
+ "page": {
+  "route": "furin",
+  "title": "Furin",
+  "section": "composants",
+  "icon": "furin",
+  "lead": "composants animés en React et CSS simple, sans dépendance : texte emporté par le vent, mot sur tambour à ressort, infobulle suspendue au curseur, carillon de verre qui tinte, fiole qui se remplit, et deux pièces en vrai verre liquide. Les composants gratuits seulement."
+ },
+ "preview": {
+  "size": "md",
+  "interactive": true,
+  "categoryWidth": {
+   "texte": 560,
+   "interaction": 460,
+   "navigation": 420,
+   "chargements": 360,
+   "verre": 460
+  },
+  "categorySize": {
+   "texte": "lg",
+   "interaction": "lg",
+   "verre": "lg"
+  },
+  "perItem": {}
+ },
+ "count": 6,
+ "categories": [
+  {
+   "id": "texte",
+   "label": "Texte",
+   "count": 2
+  },
+  {
+   "id": "interaction",
+   "label": "Interaction",
+   "count": 1
+  },
+  {
+   "id": "navigation",
+   "label": "Navigation",
+   "count": 1
+  },
+  {
+   "id": "verre",
+   "label": "Verre liquide",
+   "count": 2
+  }
+ ],
+ "items": [
+  {
+   "slug": "chime-bell",
+   "name": "furin-chime-bell",
+   "title": "Carillon de verre qui tinte",
+   "description": "Un carillon à vent en verre se balance au souffle du curseur et tinte quand on le touche ; il sert aussi de cloche de notification.",
+   "category": "interaction",
+   "file": "chime-bell/ChimeBell.tsx",
+   "files": [
+    "chime-bell/ChimeBell.tsx",
+    "chime-bell/ChimeBell.css"
+   ],
+   "exportName": "ChimeBell",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": false,
+   "preview": true,
+   "usage": "an-objets"
+  },
+  {
+   "slug": "glass-button",
+   "name": "furin-glass-button",
+   "title": "Bouton en verre liquide",
+   "description": "Un bouton en verre liquide qui réfracte vraiment ce qui se trouve derrière lui.",
+   "category": "verre",
+   "file": "glass-button/GlassButton.tsx",
+   "files": [
+    "glass-button/GlassButton.tsx",
+    "glass-button/GlassButton.css"
+   ],
+   "exportName": "GlassButton",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "glass",
+    "canvas colours",
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-verre"
+  },
+  {
+   "slug": "gust",
+   "name": "furin-gust",
+   "title": "Titre emporté par le vent du curseur",
+   "description": "Les lettres d'un titre s'envolent comme des feuilles au passage du curseur, tournent, puis reviennent en place sur un ressort.",
+   "category": "texte",
+   "file": "gust/Gust.tsx",
+   "files": [
+    "gust/Gust.tsx",
+    "gust/Gust.css"
+   ],
+   "exportName": "Gust",
+   "dependencies": [],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "lens-cursor",
+   "name": "furin-lens-cursor",
+   "title": "Loupe en verre qui suit le curseur",
+   "description": "Une loupe de verre suit le curseur et grossit ce qu'elle survole, avec la réfraction de son bord.",
+   "category": "verre",
+   "file": "lens-cursor/LensCursor.tsx",
+   "files": [
+    "lens-cursor/LensCursor.tsx",
+    "lens-cursor/LensCursor.css"
+   ],
+   "exportName": "LensCursor",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "glass",
+    "canvas colours",
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-verre"
+  },
+  {
+   "slug": "spring-tooltip",
+   "name": "furin-spring-tooltip",
+   "title": "Infobulle suspendue au curseur",
+   "description": "Une infobulle suit le curseur sur un ressort et pend comme une étiquette : elle s'incline avec la vitesse.",
+   "category": "navigation",
+   "file": "spring-tooltip/SpringTooltip.tsx",
+   "files": [
+    "spring-tooltip/SpringTooltip.tsx",
+    "spring-tooltip/SpringTooltip.css"
+   ],
+   "exportName": "SpringTooltip",
+   "dependencies": [],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "r-infobulles"
+  },
+  {
+   "slug": "word-roller",
+   "name": "furin-word-roller",
+   "title": "Mot qui roule sur un tambour",
+   "description": "Un mot change en roulant verticalement sur un tambour à ressort ; sa pastille s'élargit ou se resserre avec lui.",
+   "category": "texte",
+   "file": "word-roller/WordRoller.tsx",
+   "files": [
+    "word-roller/WordRoller.tsx",
+    "word-roller/WordRoller.css"
+   ],
+   "exportName": "WordRoller",
+   "dependencies": [],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "an-texte"
+  }
+ ]
+}

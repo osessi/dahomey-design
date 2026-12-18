@@ -1,0 +1,48 @@
+/*
+ * Spring Tooltip, from Furin (https://furin.dev).
+ * Copyright (c) 2026 Marcelo Treviño Velázquez. MIT licence.
+ * Adapted for Dahomey Design: Dahomey tokens and paths. See THIRD_PARTY.md.
+ */
+.furin-spring-tooltip { display: inline-block; font-family: var(--font-sans); }
+
+.furin-spring-tooltip__ejemplo {
+  display: grid;
+  place-content: center;
+  gap: 8px;
+  width: min(330px, 80vw);
+  height: 150px;
+  appearance: none;
+  border-radius: 20px;
+  border: 1px solid color-mix(in srgb, var(--foreground) 10%, transparent);
+  background: var(--surface-2, var(--muted));
+  color: var(--foreground);
+  font: inherit;
+  text-align: center;
+  cursor: default;
+  transition: border-color 0.3s, background-color 0.3s;
+}
+.furin-spring-tooltip__ejemplo:hover { border-color: color-mix(in srgb, var(--foreground) 20%, transparent); }
+.furin-spring-tooltip__ejemplo:focus-visible { outline: 2px solid color-mix(in srgb, var(--foreground) 80%, transparent); outline-offset: 3px; }
+.furin-spring-tooltip__etq { font-size: 20px; font-weight: 600; letter-spacing: -0.025em; }
+.furin-spring-tooltip__sub { font-size: 13px; color: color-mix(in srgb, var(--foreground) 50%, transparent); }
+
+/* Globo: se coloca por JS con transform; aquí solo su apariencia. */
+.furin-spring-tooltip__globo {
+  position: fixed;
+  left: 0; top: 0;
+  z-index: 2147483600;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  max-width: 260px;
+  padding: 9px 13px 9px 11px;
+  border-radius: 11px;
+  background: var(--surface-3, var(--popover));
+  font: 500 13px/1.35 Geist, system-ui, -apple-system, sans-serif;
+  letter-spacing: -0.005em;
+  color: var(--foreground);
+  pointer-events: none;
+  opacity: 0;
+  will-change: transform, opacity;
+}
+.furin-spring-tooltip__punto { flex: none; width: 6px; height: 6px; border-radius: 50%; background: var(--primary); }

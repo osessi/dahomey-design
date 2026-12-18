@@ -1,0 +1,11 @@
+/*
+ * Writing caret, from Cojeev UI (https://cojeev.com/ui).
+ * Copyright (c) 2026 Sanjay Kumar. MIT licence.
+ * Adapted for Dahomey Design: Dahomey tokens and paths. See THIRD_PARTY.md.
+ */
+@layer cojeev-states {
+.v-writing-caret{display:inline-block;flex-shrink:0;inline-size:.12em;block-size:1em;border-radius:.08em;background:currentColor;vertical-align:-.12em;pointer-events:none;}
+.v-writing-caret[data-quiet="true"],:where([data-flow="off"],[data-no-glide]) .v-writing-caret{--writing-caret-resolved-opacity:1;}
+@media(prefers-reduced-motion:reduce){.v-writing-caret{--writing-caret-resolved-opacity:1;}}
+
+}

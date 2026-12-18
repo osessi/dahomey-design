@@ -1,0 +1,2461 @@
+{
+ "id": "avara",
+ "name": "Avara UI",
+ "homepage": "https://avaraui.com",
+ "licence": {
+  "spdx": "MIT",
+  "copyright": "Copyright (c) 2026 AlgorizeTech",
+  "url": "https://github.com/AlgorizeTech/Avara-UI/blob/14a6d63ca940a3ba6782cba986d1d9a4c5415823/LICENSE"
+ },
+ "page": {
+  "route": "avara",
+  "title": "Avara UI",
+  "section": "composants",
+  "icon": "avara",
+  "lead": "calendriers et agenda, agents IA, messagerie, formulaires, données, galeries, frises et sections de site, d'après la bibliothèque libre Avara UI. Chaque élément arrive avec sa scène d'exemple et s'installe avec elle."
+ },
+ "preview": {
+  "size": "md",
+  "interactive": true,
+  "categorySize": {
+   "calendriers": "lg",
+   "agents": "lg",
+   "messagerie": "lg",
+   "connexion": "lg",
+   "navigation": "lg",
+   "donnees": "lg",
+   "commerce": "lg",
+   "medias": "lg",
+   "carrousels": "lg",
+   "video": "lg",
+   "frises": "lg",
+   "defilement": "lg",
+   "heros": "lg",
+   "sections": "lg",
+   "pages-erreur": "lg",
+   "motion-surfaces": "lg"
+  },
+  "categoryWidth": {
+   "heros": 1280,
+   "sections": 1200,
+   "defilement": 1200,
+   "pages-erreur": 1200,
+   "carrousels": 1200,
+   "medias": 1200,
+   "frises": 1100,
+   "donnees": 1200,
+   "agents": 1100,
+   "messagerie": 1100,
+   "commerce": 1100,
+   "calendriers": 1000,
+   "connexion": 1100,
+   "navigation": 1100,
+   "video": 1000,
+   "motion-surfaces": 1000,
+   "objets": 640,
+   "affichage": 720,
+   "formulaires": 480,
+   "boutons": 560,
+   "fenetres": 720,
+   "motion-textes": 560,
+   "motion-curseurs": 560
+  },
+  "categoryFrame": {}
+ },
+ "count": 96,
+ "categories": [
+  {
+   "id": "calendriers",
+   "label": "Calendriers et agenda",
+   "count": 7
+  },
+  {
+   "id": "agents",
+   "label": "Agents IA",
+   "count": 6
+  },
+  {
+   "id": "messagerie",
+   "label": "Messagerie",
+   "count": 4
+  },
+  {
+   "id": "formulaires",
+   "label": "Boutons et formulaires",
+   "count": 4
+  },
+  {
+   "id": "navigation",
+   "label": "Navigation",
+   "count": 4
+  },
+  {
+   "id": "donnees",
+   "label": "Données et tableaux de bord",
+   "count": 5
+  },
+  {
+   "id": "commerce",
+   "label": "Commerce",
+   "count": 5
+  },
+  {
+   "id": "objets",
+   "label": "Objets interactifs",
+   "count": 13
+  },
+  {
+   "id": "medias",
+   "label": "Images et galeries",
+   "count": 7
+  },
+  {
+   "id": "carrousels",
+   "label": "Carrousels",
+   "count": 6
+  },
+  {
+   "id": "frises",
+   "label": "Frises chronologiques",
+   "count": 8
+  },
+  {
+   "id": "defilement",
+   "label": "Sections au défilement",
+   "count": 7
+  },
+  {
+   "id": "heros",
+   "label": "Héros",
+   "count": 8
+  },
+  {
+   "id": "sections",
+   "label": "Sections de site",
+   "count": 6
+  },
+  {
+   "id": "pages-erreur",
+   "label": "Pages d'erreur",
+   "count": 2
+  },
+  {
+   "id": "motion-textes",
+   "label": "Textes animés",
+   "count": 3
+  },
+  {
+   "id": "motion-surfaces",
+   "label": "Surfaces animées",
+   "count": 1
+  }
+ ],
+ "items": [
+  {
+   "slug": "account-menu",
+   "name": "avara-account-menu",
+   "title": "Menu de compte morphé",
+   "description": "Une pastille de compte qui s'ouvre en carte : statut en direct (en ligne, concentré, absent, masqué), tuiles d'action, changement d'espace de travail et déconnexion en deux temps.",
+   "category": "navigation",
+   "file": "blocks/AccountMenuBlock.tsx",
+   "files": [
+    "blocks/AccountMenuBlock.tsx"
+   ],
+   "exportName": "AccountMenu",
+   "dependencies": [],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "n-menus"
+  },
+  {
+   "slug": "action-buttons",
+   "name": "avara-action-buttons",
+   "title": "Boutons d'action animés",
+   "description": "Une famille de boutons qui réagissent : envoi asynchrone, maintien pour confirmer, glisser pour valider, étoile et vote, suivre, bouton scindé, ajout au panier et paiement.",
+   "category": "formulaires",
+   "file": "blocks/motion/ActionButtons.tsx",
+   "files": [
+    "blocks/motion/ActionButtons.tsx",
+    "demos/action-buttons-motion-demo.tsx",
+    "blocks/button-theme.ts"
+   ],
+   "exportName": "AsyncButton",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-boutons"
+  },
+  {
+   "slug": "advanced-table",
+   "name": "avara-advanced-table",
+   "title": "Tableau avancé",
+   "description": "Un tableau de données avec recherche, tri typé, pagination, sélection de lignes et actions groupées, rôles et statuts en pastilles.",
+   "category": "donnees",
+   "file": "blocks/AdvancedTableBlock.tsx",
+   "files": [
+    "blocks/AdvancedTableBlock.tsx",
+    "demos/advanced-table-demo.tsx",
+    "blocks/TableBlock.tsx",
+    "blocks/SelectBlock.tsx",
+    "lib/accent.ts",
+    "blocks/table-core.ts",
+    "blocks/ToggleGroupBlock.tsx",
+    "lib/animate.ts",
+    "blocks/select-theme.ts",
+    "blocks/toggle-group-theme.ts"
+   ],
+   "exportName": "DataTable",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-tableaux"
+  },
+  {
+   "slug": "agent-graph",
+   "name": "avara-agent-graph",
+   "title": "Graphe d'agents",
+   "description": "L'arbre d'une équipe d'agents : agent principal, agents et sous-agents, pastilles d'état en direct, budget de jetons, outils et passations de relais.",
+   "category": "agents",
+   "file": "blocks/AgentGraphBlock.tsx",
+   "files": [
+    "blocks/AgentGraphBlock.tsx",
+    "demos/agent-graph-demo.tsx",
+    "ui/animated-icons.tsx",
+    "lib/animate.ts"
+   ],
+   "exportName": "AgentGraph",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "g-flux"
+  },
+  {
+   "slug": "ai-chat",
+   "name": "avara-ai-chat",
+   "title": "Assistant de conversation IA",
+   "description": "Une interface d'assistant : historique des fils en colonne, réponses en flux, actions sur chaque message et zone de saisie avec choix du modèle et de l'effort.",
+   "category": "agents",
+   "file": "blocks/motion/Ai-chat.tsx",
+   "files": [
+    "blocks/motion/Ai-chat.tsx",
+    "blocks/glass-panel-context.ts",
+    "lib/animate.ts",
+    "demos/ai-chat-motion-demo.tsx",
+    "ui/animated-icons.tsx",
+    "ui/liquid-glass.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-conversation"
+  },
+  {
+   "slug": "ai-chat-workspace",
+   "name": "avara-ai-chat-workspace",
+   "title": "Espace de travail IA",
+   "description": "Un espace d'assistant complet : historique, bibliothèque, découverte et modèles en colonne, barre de saisie avec choix du modèle, recherche, web, image, raisonnement, effort, fichiers et voix. Il s'ouvre sur un écran vide et répond pas à pas, en flux.",
+   "category": "agents",
+   "file": "blocks/AiChatWorkspace.tsx",
+   "files": [
+    "blocks/AiChatWorkspace.tsx",
+    "blocks/glass-panel-context.ts",
+    "blocks/gsap-motion.ts",
+    "blocks/motion-curves.ts",
+    "lib/animate.ts",
+    "demos/ai-chat-workspace-demo.tsx",
+    "ui/animated-icons.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "gsap"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-conversation"
+  },
+  {
+   "slug": "animated-list",
+   "name": "avara-animated-list",
+   "title": "Liste animée de paiements à venir",
+   "description": "Une liste dont les lignes montent et se défloutent l'une après l'autre, puis apparaissent, disparaissent et glissent quand on paie ou filtre. Démo : échéances avec total animé, filtre et paiement.",
+   "category": "objets",
+   "file": "blocks/AnimatedListBlock.tsx",
+   "files": [
+    "blocks/AnimatedListBlock.tsx",
+    "blocks/gsap-motion.ts",
+    "blocks/in-view.ts",
+    "blocks/motion-curves.ts",
+    "demos/animated-list-demo.tsx",
+    "demos/animated-list-examples/default.tsx",
+    "blocks/AnimatedNumberBlock.tsx",
+    "ui/animated-icons.tsx",
+    "lib/animate.ts"
+   ],
+   "exportName": "AnimatedList",
+   "dependencies": [
+    "gsap"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "co-paiement"
+  },
+  {
+   "slug": "animated-timeline",
+   "name": "avara-animated-timeline",
+   "title": "Frise qui apparaît au défilement",
+   "description": "Une frise verticale dont les étapes entrent une à une quand on fait défiler, avec cinq styles d'entrée.",
+   "category": "frises",
+   "file": "blocks/AnimatedTimelineBlock.tsx",
+   "files": [
+    "blocks/AnimatedTimelineBlock.tsx",
+    "blocks/animated-timeline-theme.ts",
+    "demos/animated-timeline-demo.tsx"
+   ],
+   "exportName": "AnimatedTimelineBlock",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-chronologies"
+  },
+  {
+   "slug": "api-playground",
+   "name": "avara-api-playground",
+   "title": "Bac à sable d'API",
+   "description": "Un constructeur de requêtes : méthode, URL, paramètres, en-têtes et corps, puis la réponse à côté. Pour essayer une API depuis la documentation.",
+   "category": "agents",
+   "file": "blocks/ApiPlaygroundBlock.tsx",
+   "files": [
+    "blocks/ApiPlaygroundBlock.tsx",
+    "blocks/api-playground-theme.ts",
+    "lib/animate.ts",
+    "demos/api-playground-demo.tsx",
+    "blocks/SelectBlock.tsx",
+    "ui/animated-icons.tsx",
+    "blocks/select-theme.ts"
+   ],
+   "exportName": "ApiPlaygroundBlock",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-dev"
+  },
+  {
+   "slug": "apple-select",
+   "name": "avara-apple-select",
+   "title": "Sélection de texte à poignées",
+   "description": "Une plage de texte surlignée avec ses deux poignées en sucette, comme une sélection sur téléphone. Pour pointer une partie de phrase dans un tutoriel.",
+   "category": "motion-textes",
+   "file": "blocks/AppleSelectBlock.tsx",
+   "files": [
+    "blocks/AppleSelectBlock.tsx",
+    "demos/apple-select-demo.tsx"
+   ],
+   "exportName": "AppleSelect",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "arc-process",
+   "name": "avara-arc-process",
+   "title": "Processus en arc",
+   "description": "Une section où les étapes avancent sur un grand arc au fil du défilement, avec le trait de progression et le détail de l'étape active.",
+   "category": "defilement",
+   "file": "blocks/ArcProcessBlock.tsx",
+   "files": [
+    "blocks/ArcProcessBlock.tsx",
+    "demos/arc-process-demo.tsx",
+    "lib/accent.ts"
+   ],
+   "exportName": "ArcProcess",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-defilement"
+  },
+  {
+   "slug": "bento-cascade-hero",
+   "name": "avara-bento-cascade-hero",
+   "title": "Héros en bento qui défile",
+   "description": "Un héros dont les colonnes de cartes défilent sans fin, bords fondus, avec titre, boutons et preuves sociales à gauche.",
+   "category": "heros",
+   "file": "blocks/BentoCascadeHeroBlock.tsx",
+   "files": [
+    "blocks/BentoCascadeHeroBlock.tsx",
+    "lib/accent.ts",
+    "blocks/AvatarStackBlock.tsx",
+    "blocks/Button.tsx",
+    "ui/animated-icons.tsx",
+    "lib/animate.ts",
+    "blocks/TooltipBlock.tsx",
+    "ui/avatar.tsx",
+    "blocks/button-theme.ts"
+   ],
+   "exportName": "BentoCascadeHero",
+   "dependencies": [
+    "@radix-ui/react-avatar",
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": false,
+   "preview": true,
+   "usage": "blocs-heros"
+  },
+  {
+   "slug": "bento-showcase",
+   "name": "avara-bento-showcase",
+   "title": "Vitrine en bento",
+   "description": "Un bento marketing de six cartes : conversation en direct, études de cas, titre, chiffres qui montent, offres sur un téléphone et bandeau d'équipe.",
+   "category": "sections",
+   "file": "blocks/BentoShowcaseBlock.tsx",
+   "files": [
+    "blocks/BentoShowcaseBlock.tsx",
+    "demos/bento-showcase-demo.tsx",
+    "blocks/Button.tsx",
+    "blocks/ChatBubbleBlock.tsx",
+    "blocks/StarRatingBlock.tsx",
+    "blocks/MarqueeBlock.tsx",
+    "blocks/MobileMockupBlock.tsx",
+    "ui/animated-icons.tsx",
+    "blocks/button-theme.ts",
+    "lib/animate.ts"
+   ],
+   "exportName": "BentoShowcase",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-fonctionnalites"
+  },
+  {
+   "slug": "book-appointment",
+   "name": "avara-book-appointment",
+   "title": "Page de prise de rendez-vous",
+   "description": "La page d'un praticien qui se termine en rendez-vous : portrait et contact, notes en étoiles, deux petits graphiques et le panneau de réservation.",
+   "category": "calendriers",
+   "file": "blocks/BookAppointmentBlock.tsx",
+   "files": [
+    "blocks/BookAppointmentBlock.tsx",
+    "demos/book-appointment-demo.tsx",
+    "blocks/BookingCardBlock.tsx",
+    "blocks/ChartBlock.tsx",
+    "blocks/GlassPanelBlock.tsx",
+    "blocks/StarRatingBlock.tsx",
+    "lib/animate.ts",
+    "ui/animated-icons.tsx",
+    "blocks/glass-panel-context.ts",
+    "ui/liquid-glass.tsx"
+   ],
+   "exportName": "BookAppointment",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "c-reservation"
+  },
+  {
+   "slug": "book-flip",
+   "name": "avara-book-flip",
+   "title": "Livre qui se feuillette",
+   "description": "Un livre en 3D dont on tourne les pages : couverture, doubles pages, pli du dos et navigation par les feuillets.",
+   "category": "objets",
+   "file": "book-flip.tsx",
+   "files": [
+    "book-flip.tsx",
+    "demos/book-flip-demo.tsx",
+    "ui/animated-icons.tsx",
+    "lib/animate.ts"
+   ],
+   "exportName": "BookFlip",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-objets"
+  },
+  {
+   "slug": "booking-card",
+   "name": "avara-booking-card",
+   "title": "Carte de réservation",
+   "description": "Une ligne de jours et une ligne d'heures qui défilent, un bouton qui relit le choix et une confirmation qui se dessine.",
+   "category": "calendriers",
+   "file": "blocks/BookingCardBlock.tsx",
+   "files": [
+    "blocks/BookingCardBlock.tsx",
+    "blocks/glass-panel-context.ts",
+    "lib/animate.ts",
+    "demos/booking-card-demo.tsx",
+    "ui/animated-icons.tsx",
+    "blocks/GlassPanelBlock.tsx",
+    "ui/liquid-glass.tsx"
+   ],
+   "exportName": "BookingCard",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "c-reservation"
+  },
+  {
+   "slug": "breathe-hero",
+   "name": "avara-breathe-hero",
+   "title": "Héros en arche qui respire",
+   "description": "Un titre à empattements au-dessus d'une arche de cinq cartes ; au défilement, la carte centrale grandit pendant que les autres s'écartent.",
+   "category": "heros",
+   "file": "blocks/BreatheHeroBlock.tsx",
+   "files": [
+    "blocks/BreatheHeroBlock.tsx",
+    "lib/accent.ts",
+    "lib/animate.ts",
+    "blocks/Button.tsx",
+    "ui/animated-icons.tsx",
+    "blocks/button-theme.ts"
+   ],
+   "exportName": "BreatheHero",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": false,
+   "preview": true,
+   "usage": "blocs-heros"
+  },
+  {
+   "slug": "calendar",
+   "name": "avara-calendar",
+   "title": "Calendrier mensuel avec événements",
+   "description": "Un mois complet façon tableau de bord : vues jour, semaine et mois, événements par type, ajout d'événement, export et rendez-vous en visio.",
+   "category": "calendriers",
+   "file": "blocks/Calendar.tsx",
+   "files": [
+    "blocks/Calendar.tsx",
+    "ui/button-variants.ts",
+    "lib/accent.ts",
+    "lib/animate.ts",
+    "demos/calendar-demo.tsx",
+    "ui/animated-icons.tsx",
+    "ui/button.tsx",
+    "blocks/SelectBlock.tsx",
+    "blocks/select-theme.ts"
+   ],
+   "exportName": "Calendar",
+   "dependencies": [
+    "@radix-ui/react-slot",
+    "class-variance-authority",
+    "lucide-react",
+    "react-day-picker"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "c-selecteurs"
+  },
+  {
+   "slug": "carousel",
+   "name": "avara-carousel",
+   "title": "Carrousel d'images",
+   "description": "Le carrousel de la source en plusieurs formes : diaporama simple, héros avec file de vignettes, galerie à rail de miniatures et roue radiale.",
+   "category": "carrousels",
+   "file": "carousel.tsx",
+   "files": [
+    "carousel.tsx",
+    "lib/animate.ts",
+    "demos/carousel-demo.tsx",
+    "ui/animated-icons.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "m-carrousels"
+  },
+  {
+   "slug": "carousel-3d",
+   "name": "avara-carousel-3d",
+   "title": "Carrousel en profondeur",
+   "description": "Des cartes qui tournent en perspective, à glisser ou en lecture automatique, la carte active au premier plan.",
+   "category": "carrousels",
+   "file": "blocks/motion/ThreeDCarouselBlock.tsx",
+   "files": [
+    "blocks/motion/ThreeDCarouselBlock.tsx",
+    "lib/animate.ts",
+    "demos/carousel-3d-motion-demo.tsx",
+    "ui/animated-icons.tsx",
+    "lib/accent.ts"
+   ],
+   "exportName": "ThreeDCarousel",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "m-carrousels"
+  },
+  {
+   "slug": "cart",
+   "name": "avara-cart",
+   "title": "Panier",
+   "description": "Un panier avec quantités, variantes et totaux, en tiroir, fenêtre, popover ou page complète.",
+   "category": "commerce",
+   "file": "blocks/CartBlock.tsx",
+   "files": [
+    "blocks/CartBlock.tsx",
+    "blocks/cart-theme.ts",
+    "lib/animate.ts",
+    "demos/cart-demo.tsx",
+    "ui/animated-icons.tsx",
+    "blocks/button-theme.ts"
+   ],
+   "exportName": "CartBlock",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "co-produits"
+  },
+  {
+   "slug": "cascade-carousel",
+   "name": "avara-cascade-carousel",
+   "title": "Mur de photos en cascade",
+   "description": "Des colonnes de cartes photo de hauteurs variées qui défilent sans fin, chacune à contresens de sa voisine, avec un bouton pause.",
+   "category": "carrousels",
+   "file": "blocks/CascadeCarouselBlock.tsx",
+   "files": [
+    "blocks/CascadeCarouselBlock.tsx",
+    "lib/animate.ts",
+    "demos/cascade-carousel-demo.tsx",
+    "ui/animated-icons.tsx"
+   ],
+   "exportName": "CascadeCarousel",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "m-carrousels"
+  },
+  {
+   "slug": "cash-calendar",
+   "name": "avara-cash-calendar",
+   "title": "Calendrier des encaissements",
+   "description": "Un calendrier des ventes : total des ventes et des échéances chaque jour, visages des clients, totaux par semaine, détail du jour et formulaire d'ajout.",
+   "category": "calendriers",
+   "file": "blocks/CashCalendar.tsx",
+   "files": [
+    "blocks/CashCalendar.tsx",
+    "lib/accent.ts",
+    "lib/animate.ts",
+    "demos/cash-calendar-demo.tsx",
+    "ui/animated-icons.tsx",
+    "blocks/DatePickerBlock.tsx",
+    "blocks/internal/CalendarPanel.tsx",
+    "blocks/date-picker-theme.ts",
+    "blocks/motion-curves.ts",
+    "blocks/TimePickerBlock.tsx",
+    "blocks/time-picker-utils.ts"
+   ],
+   "exportName": "CashCalendar",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "c-selecteurs"
+  },
+  {
+   "slug": "chat",
+   "name": "avara-chat",
+   "title": "Messagerie complète",
+   "description": "Une messagerie avec liste de contacts, fil de conversation et zone de saisie.",
+   "category": "messagerie",
+   "file": "blocks/Chat.tsx",
+   "files": [
+    "blocks/Chat.tsx",
+    "lib/animate.ts",
+    "demos/chat-demo.tsx",
+    "ui/animated-icons.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "col-messagerie"
+  },
+  {
+   "slug": "chat-bubble",
+   "name": "avara-chat-bubble",
+   "title": "Bulles de conversation",
+   "description": "Des bulles envoyées et reçues aux coins qui suivent les groupes de messages, avec avatars et accusés de lecture.",
+   "category": "messagerie",
+   "file": "blocks/ChatBubbleBlock.tsx",
+   "files": [
+    "blocks/ChatBubbleBlock.tsx",
+    "demos/chat-bubble-demo.tsx",
+    "ui/animated-icons.tsx",
+    "lib/animate.ts"
+   ],
+   "exportName": "ChatBubble",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "col-messagerie"
+  },
+  {
+   "slug": "circular-text",
+   "name": "avara-circular-text",
+   "title": "Texte en cercle",
+   "description": "Des mots posés sur un cercle qui tourne lentement, sur un disque plein ou en creux, avec un repère, un bouton lecture ou un lien au centre.",
+   "category": "motion-textes",
+   "file": "blocks/CircularTextBlock.tsx",
+   "files": [
+    "blocks/CircularTextBlock.tsx",
+    "demos/circular-text-demo.tsx",
+    "ui/animated-icons.tsx",
+    "lib/animate.ts"
+   ],
+   "exportName": "CircularText",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "collage-hero",
+   "name": "avara-collage-hero",
+   "title": "Héros en collage",
+   "description": "Un héros enjoué : un badge dont le nom tourne, un titre à deux mots colorés, des pastilles et un collage de photos en cinq colonnes.",
+   "category": "heros",
+   "file": "blocks/CollageHeroBlock.tsx",
+   "files": [
+    "blocks/CollageHeroBlock.tsx",
+    "lib/accent.ts",
+    "demos/collage-hero-demo.tsx",
+    "blocks/AnimatedTypographyBlock.tsx",
+    "blocks/Button.tsx",
+    "blocks/CircularTextBlock.tsx",
+    "blocks/DialogBlock.tsx",
+    "blocks/animated-typography-theme.ts",
+    "ui/animated-icons.tsx",
+    "blocks/button-theme.ts",
+    "lib/animate.ts",
+    "blocks/dialog-context.ts"
+   ],
+   "exportName": "CollageHero",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-heros"
+  },
+  {
+   "slug": "conversation-timeline",
+   "name": "avara-conversation-timeline",
+   "title": "Minicarte de conversation",
+   "description": "Une fine réglette, un trait par message, qui s'ouvre en liste titrée au survol pour sauter dans une longue conversation.",
+   "category": "agents",
+   "file": "blocks/ConversationTimelineBlock.tsx",
+   "files": [
+    "blocks/ConversationTimelineBlock.tsx",
+    "lib/animate.ts",
+    "demos/conversation-timeline-demo.tsx"
+   ],
+   "exportName": "ConversationTimeline",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-conversation"
+  },
+  {
+   "slug": "counter-section",
+   "name": "avara-counter-section",
+   "title": "Section de chiffres clés",
+   "description": "Des statistiques en grand qui comptent jusqu'à leur valeur quand elles entrent à l'écran, en style télémétrie.",
+   "category": "sections",
+   "file": "blocks/CounterSectionBlock.tsx",
+   "files": [
+    "blocks/CounterSectionBlock.tsx",
+    "demos/counter-section-demo.tsx"
+   ],
+   "exportName": "CounterSection",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-chiffres"
+  },
+  {
+   "slug": "curved-carousel",
+   "name": "avara-curved-carousel",
+   "title": "Carrousel en courbe",
+   "description": "Un ruban de cartes qui défile en continu sur un arc concave.",
+   "category": "carrousels",
+   "file": "blocks/CurvedCarouselBlock.tsx",
+   "files": [
+    "blocks/CurvedCarouselBlock.tsx",
+    "lib/animate.ts",
+    "demos/curved-carousel-demo.tsx"
+   ],
+   "exportName": "CurvedCarousel",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "m-carrousels"
+  },
+  {
+   "slug": "dashboard",
+   "name": "avara-dashboard",
+   "title": "Tableau de bord d'administration",
+   "description": "Accueil d'administration : salutation et totaux, choix de période, graphique par indicateur, activité récente, sources de trafic, visiteurs par pays et meilleurs auteurs.",
+   "category": "donnees",
+   "file": "blocks/DashboardBlock.tsx",
+   "files": [
+    "blocks/DashboardBlock.tsx",
+    "demos/dashboard-demo.tsx",
+    "blocks/ChartBlock.tsx",
+    "blocks/PopoverBlock.tsx",
+    "blocks/ToggleGroupBlock.tsx",
+    "ui/liquid-glass.tsx",
+    "lib/animate.ts",
+    "ui/animated-icons.tsx",
+    "blocks/toggle-group-theme.ts"
+   ],
+   "exportName": "Dashboard",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-tableaux-de-bord"
+  },
+  {
+   "slug": "data-grid",
+   "name": "avara-data-grid",
+   "title": "Grille de données modifiable",
+   "description": "Une grille façon tableur : double-clic ou Entrée pour modifier une cellule, navigation au clavier et export.",
+   "category": "donnees",
+   "file": "blocks/DataGridBlock.tsx",
+   "files": [
+    "blocks/DataGridBlock.tsx",
+    "blocks/data-grid-theme.ts",
+    "demos/data-grid-demo.tsx"
+   ],
+   "exportName": "DataGridBlock",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-tableaux"
+  },
+  {
+   "slug": "date-picker",
+   "name": "avara-date-picker",
+   "title": "Champ de date",
+   "description": "Un champ de date avec calendrier en popover, saisie au clavier et états de validation.",
+   "category": "calendriers",
+   "file": "blocks/DatePickerBlock.tsx",
+   "files": [
+    "blocks/DatePickerBlock.tsx",
+    "blocks/date-picker-theme.ts",
+    "blocks/internal/CalendarPanel.tsx",
+    "blocks/motion-curves.ts",
+    "blocks/time-picker-utils.ts",
+    "demos/date-picker-demo.tsx",
+    "ui/animated-icons.tsx",
+    "blocks/TimePickerBlock.tsx",
+    "lib/animate.ts"
+   ],
+   "exportName": "DatePickerBlock",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "c-selecteurs"
+  },
+  {
+   "slug": "date-range-picker",
+   "name": "avara-date-range-picker",
+   "title": "Sélecteur de période à tarifs",
+   "description": "Un sélecteur de période sur un ou deux mois, avec une variante qui affiche un prix sous chaque jour, comme une réservation de vol ou de chambre.",
+   "category": "calendriers",
+   "file": "date-range-picker.tsx",
+   "files": [
+    "date-range-picker.tsx",
+    "blocks/motion-curves.ts",
+    "blocks/time-picker-utils.ts",
+    "demos/date-range-picker-demo.tsx",
+    "blocks/TimePickerBlock.tsx",
+    "blocks/date-picker-theme.ts"
+   ],
+   "exportName": "DateRangePicker",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "c-selecteurs"
+  },
+  {
+   "slug": "design-components-folder",
+   "name": "avara-design-components-folder",
+   "title": "Dossier de composants",
+   "description": "Un dossier qui s'ouvre et déploie en éventail des cartes d'aperçu.",
+   "category": "objets",
+   "file": "blocks/DesignComponentsFolder.tsx",
+   "files": [
+    "blocks/DesignComponentsFolder.tsx",
+    "demos/design-components-folder-demo.tsx",
+    "blocks/DesignFolderScene.tsx",
+    "blocks/rounded-polygon.ts",
+    "blocks/motion-curves.ts"
+   ],
+   "exportName": "DesignComponentsFolder",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-objets"
+  },
+  {
+   "slug": "design-folder-cards",
+   "name": "avara-design-folder-cards",
+   "title": "Dossier aux huit cartes",
+   "description": "Un dossier dont les huit cartes photo jaillissent, se rangent une à une et se soulèvent au survol.",
+   "category": "objets",
+   "file": "blocks/DesignFolderCards.tsx",
+   "files": [
+    "blocks/DesignFolderCards.tsx",
+    "demos/design-folder-cards-demo.tsx",
+    "blocks/DesignFolderScene.tsx",
+    "blocks/rounded-polygon.ts",
+    "blocks/motion-curves.ts"
+   ],
+   "exportName": "DesignFolderCards",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-cartes"
+  },
+  {
+   "slug": "draggable-card-list",
+   "name": "avara-draggable-card-list",
+   "title": "Liste à réordonner",
+   "description": "Une liste qu'on réordonne en glissant, avec ressort et poignée utilisable au clavier, en lignes ou en cartes.",
+   "category": "objets",
+   "file": "motion/draggable-card-list.tsx",
+   "files": [
+    "motion/draggable-card-list.tsx",
+    "draggable-card/parts.tsx",
+    "lib/animate.ts",
+    "demos/draggable-card-list-motion-demo.tsx",
+    "ui/animated-icons.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-cartes"
+  },
+  {
+   "slug": "email",
+   "name": "avara-email",
+   "title": "Client de messagerie",
+   "description": "Une boîte de réception complète : dossiers, libellés, liste des messages, lecture et pièces jointes.",
+   "category": "messagerie",
+   "file": "blocks/Email.tsx",
+   "files": [
+    "blocks/Email.tsx",
+    "demos/email-demo.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "col-messagerie"
+  },
+  {
+   "slug": "error",
+   "name": "avara-error",
+   "title": "Page d'erreur diagnostic",
+   "description": "Une page d'erreur en terminal de diagnostic : moniteurs, trace de pile à inspecter et boutons de reprise.",
+   "category": "pages-erreur",
+   "file": "blocks/ErrorBlock.tsx",
+   "files": [
+    "blocks/ErrorBlock.tsx",
+    "demos/error-demo.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-erreurs"
+  },
+  {
+   "slug": "falling-tags",
+   "name": "avara-falling-tags",
+   "title": "Étiquettes qui tombent",
+   "description": "Des étiquettes soumises à la gravité qui tombent, se heurtent et qu'on attrape pour les lancer.",
+   "category": "motion-surfaces",
+   "file": "blocks/FallingTagsBlock.tsx",
+   "files": [
+    "blocks/FallingTagsBlock.tsx",
+    "lib/animate.ts",
+    "demos/falling-tags-demo.tsx",
+    "ui/animated-icons.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-effets"
+  },
+  {
+   "slug": "fashion-hero",
+   "name": "avara-fashion-hero",
+   "title": "Héros mode",
+   "description": "Un titre fort, une pile de visages et cinq colonnes de tenues qui s'inclinent sous le pointeur, avec l'appel à l'action sur la tenue centrale.",
+   "category": "heros",
+   "file": "blocks/FashionHeroBlock.tsx",
+   "files": [
+    "blocks/FashionHeroBlock.tsx",
+    "lib/accent.ts",
+    "demos/fashion-hero-demo.tsx",
+    "blocks/AvatarStackBlock.tsx",
+    "blocks/CircularTextBlock.tsx",
+    "blocks/DialogBlock.tsx",
+    "blocks/TextAnimationBlock.tsx",
+    "blocks/TiltedCardBlock.tsx",
+    "ui/animated-icons.tsx",
+    "lib/animate.ts",
+    "blocks/TooltipBlock.tsx",
+    "ui/avatar.tsx",
+    "blocks/dialog-context.ts",
+    "blocks/motion-curves.ts"
+   ],
+   "exportName": "FashionHero",
+   "dependencies": [
+    "@radix-ui/react-avatar",
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-heros"
+  },
+  {
+   "slug": "floating-contact-button",
+   "name": "avara-floating-contact-button",
+   "title": "Bouton de contact flottant",
+   "description": "Un lanceur flottant qui ouvre une fenêtre de discussion avec réponses rapides, ou un menu des canaux de contact.",
+   "category": "messagerie",
+   "file": "blocks/FloatingContactButtonBlock.tsx",
+   "files": [
+    "blocks/FloatingContactButtonBlock.tsx",
+    "lib/animate.ts",
+    "demos/floating-contact-button-demo.tsx",
+    "ui/animated-icons.tsx"
+   ],
+   "exportName": "FloatingContactButtonBlock",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "col-messagerie"
+  },
+  {
+   "slug": "flow-gallery",
+   "name": "avara-flow-gallery",
+   "title": "Galerie en flux isométrique",
+   "description": "Un flot de cartes en perspective isométrique qui descend en continu, à faire glisser avec inertie.",
+   "category": "medias",
+   "file": "flow-gallery.tsx",
+   "files": [
+    "flow-gallery.tsx",
+    "demos/flow-gallery-demo.tsx"
+   ],
+   "exportName": "FlowGallery",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "m-images"
+  },
+  {
+   "slug": "flowchart",
+   "name": "avara-flowchart",
+   "title": "Diagramme de flux",
+   "description": "Des nœuds reliés par des connecteurs, avec des chemins qui s'allument pour expliquer un traitement ou une décision.",
+   "category": "donnees",
+   "file": "blocks/FlowchartBlock.tsx",
+   "files": [
+    "blocks/FlowchartBlock.tsx",
+    "blocks/flowchart-context.ts",
+    "demos/flowchart-demo.tsx"
+   ],
+   "exportName": "Flowchart",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-flux"
+  },
+  {
+   "slug": "folder",
+   "name": "avara-folder",
+   "title": "Dossier à photos",
+   "description": "Des cartes ou vos photos rangées dans la poche d'un dossier, qui s'ouvrent en éventail au survol.",
+   "category": "objets",
+   "file": "blocks/motion/FolderBlock.tsx",
+   "files": [
+    "blocks/motion/FolderBlock.tsx",
+    "blocks/rounded-polygon.ts",
+    "demos/folder-motion-demo.tsx",
+    "blocks/TooltipBlock.tsx"
+   ],
+   "exportName": "FOLDER_THEME_TINT",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "m-images"
+  },
+  {
+   "slug": "gallery",
+   "name": "avara-gallery",
+   "title": "Galerie en orbite",
+   "description": "Une galerie en anneaux 3D qui tournent, avec d'autres formes : bento, bobine verticale, carrousel de pastilles et arc.",
+   "category": "medias",
+   "file": "blocks/motion/GalleryBlock.tsx",
+   "files": [
+    "blocks/motion/GalleryBlock.tsx",
+    "demos/gallery-motion-demo.tsx",
+    "lib/accent.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "m-images"
+  },
+  {
+   "slug": "guest-morph",
+   "name": "avara-guest-morph",
+   "title": "Liste d'invités morphée",
+   "description": "Une pastille de visages qui se transforme en liste d'invités : présents, peut-être, en attente, et un formulaire d'invitation.",
+   "category": "objets",
+   "file": "blocks/motion/GuestMorphBlock.tsx",
+   "files": [
+    "blocks/motion/GuestMorphBlock.tsx",
+    "demos/guest-morph-motion-demo.tsx",
+    "demos/guest-morph-examples/default.tsx"
+   ],
+   "exportName": "GuestMorph",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-listes"
+  },
+  {
+   "slug": "heart-signal",
+   "name": "avara-heart-signal",
+   "title": "Rythme cardiaque",
+   "description": "Une carte de fréquence cardiaque avec tracé ECG en direct, minimum, moyenne et maximum.",
+   "category": "donnees",
+   "file": "blocks/HeartSignalBlock.tsx",
+   "files": [
+    "blocks/HeartSignalBlock.tsx",
+    "lib/animate.ts",
+    "demos/heart-signal-demo.tsx",
+    "ui/animated-icons.tsx"
+   ],
+   "exportName": "HeartSignal",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-mini"
+  },
+  {
+   "slug": "hero-carousel",
+   "name": "avara-hero-carousel",
+   "title": "Héros en carrousel de cartes",
+   "description": "Un héros plein cadre avec une file de cartes : la première est la diapositive affichée, les suivantes attendent leur tour.",
+   "category": "heros",
+   "file": "blocks/HeroCarouselBlock.tsx",
+   "files": [
+    "blocks/HeroCarouselBlock.tsx",
+    "lib/accent.ts",
+    "demos/hero-carousel-demo.tsx",
+    "blocks/AnimatedTypographyBlock.tsx",
+    "blocks/AvatarStackBlock.tsx",
+    "blocks/animated-typography-theme.ts",
+    "ui/animated-icons.tsx",
+    "lib/animate.ts",
+    "blocks/TooltipBlock.tsx",
+    "ui/avatar.tsx"
+   ],
+   "exportName": "HeroCarousel",
+   "dependencies": [
+    "@radix-ui/react-avatar",
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-heros"
+  },
+  {
+   "slug": "honeycomb-carousel",
+   "name": "avara-honeycomb-carousel",
+   "title": "Carrousel en nid d'abeilles",
+   "description": "Des photos dans des hexagones, une grande au centre et six autour, qui tournent d'une place à chaque pas.",
+   "category": "carrousels",
+   "file": "blocks/HoneycombCarouselBlock.tsx",
+   "files": [
+    "blocks/HoneycombCarouselBlock.tsx",
+    "lib/animate.ts",
+    "demos/honeycomb-carousel-demo.tsx",
+    "ui/animated-icons.tsx"
+   ],
+   "exportName": "HoneycombCarousel",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "m-carrousels"
+  },
+  {
+   "slug": "honeycomb-hero",
+   "name": "avara-honeycomb-hero",
+   "title": "Héros en nid d'abeilles",
+   "description": "Un héros de voyage : un mot géant dont les lettres changent de couleur sur les photos, et un nid d'hexagones avec l'appel à l'action.",
+   "category": "heros",
+   "file": "blocks/HoneycombHeroBlock.tsx",
+   "files": [
+    "blocks/HoneycombHeroBlock.tsx",
+    "lib/accent.ts",
+    "demos/honeycomb-hero-demo.tsx"
+   ],
+   "exportName": "HoneycombHero",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-heros"
+  },
+  {
+   "slug": "horizontal-scroll-stack",
+   "name": "avara-horizontal-scroll-stack",
+   "title": "Étapes en défilement horizontal",
+   "description": "Une section qui transforme le défilement vertical en mouvement horizontal des cartes, avec barre de progression.",
+   "category": "defilement",
+   "file": "blocks/HorizontalScrollStackBlock.tsx",
+   "files": [
+    "blocks/HorizontalScrollStackBlock.tsx",
+    "blocks/motion-curves.ts",
+    "demos/horizontal-scroll-stack-demo.tsx",
+    "blocks/HorizontalRailBlock.tsx"
+   ],
+   "exportName": "HorizontalScrollStack",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-defilement"
+  },
+  {
+   "slug": "hover-peek",
+   "name": "avara-hover-peek",
+   "title": "Manifeste à survoler",
+   "description": "Un texte éditorial dont certains mots, au survol, font apparaître une pile d'images qui zooment lentement.",
+   "category": "sections",
+   "file": "blocks/HoverPeekBlock.tsx",
+   "files": [
+    "blocks/HoverPeekBlock.tsx",
+    "lib/accent.ts",
+    "demos/hover-peek-demo.tsx"
+   ],
+   "exportName": "HoverPeek",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-survol"
+  },
+  {
+   "slug": "image-viewer",
+   "name": "avara-image-viewer",
+   "title": "Visionneuse produit",
+   "description": "Une visionneuse de boutique : loupe sur l'image, zoom latéral, diaporama et bande de miniatures.",
+   "category": "medias",
+   "file": "blocks/ImageViewerBlock.tsx",
+   "files": [
+    "blocks/ImageViewerBlock.tsx",
+    "demos/image-viewer-demo.tsx"
+   ],
+   "exportName": "ImageViewer",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "m-images"
+  },
+  {
+   "slug": "image-wall",
+   "name": "avara-image-wall",
+   "title": "Mur d'images avec caméra",
+   "description": "Un mur d'images sans fin survolé par une caméra qui zoome sur une carte, recule, glisse vers la suivante et s'y pose.",
+   "category": "medias",
+   "file": "blocks/ImageWallBlock.tsx",
+   "files": [
+    "blocks/ImageWallBlock.tsx",
+    "demos/image-wall-demo.tsx"
+   ],
+   "exportName": "ImageWall",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "m-images"
+  },
+  {
+   "slug": "infrastructure-topology",
+   "name": "avara-infrastructure-topology",
+   "title": "Topologie d'infrastructure",
+   "description": "Un graphe d'infrastructure en direct : services, flux animés vers un nœud central et indicateurs.",
+   "category": "agents",
+   "file": "infrastructure-topology.tsx",
+   "files": [
+    "infrastructure-topology.tsx",
+    "demos/infrastructure-topology-demo.tsx"
+   ],
+   "exportName": "InfrastructureTopology",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "g-flux"
+  },
+  {
+   "slug": "invoice",
+   "name": "avara-invoice",
+   "title": "Facture",
+   "description": "Une facture imprimable avec lignes, taxes et totaux, et des actions pour la modifier, l'imprimer ou l'exporter.",
+   "category": "commerce",
+   "file": "blocks/Invoice.tsx",
+   "files": [
+    "blocks/Invoice.tsx",
+    "blocks/invoice-theme.ts",
+    "demos/invoice-demo.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "co-factures"
+  },
+  {
+   "slug": "live-pulse-pill",
+   "name": "avara-live-pulse-pill",
+   "title": "Pastille d'appel en direct",
+   "description": "Une pastille de présence avec onde sonore animée, qui ouvre la liste des participants d'un appel ou d'un salon.",
+   "category": "objets",
+   "file": "blocks/LivePulsePillBlock.tsx",
+   "files": [
+    "blocks/LivePulsePillBlock.tsx",
+    "lib/accent.ts",
+    "demos/live-pulse-pill-demo.tsx",
+    "blocks/Button.tsx",
+    "blocks/ModalBlock.tsx",
+    "ui/animated-icons.tsx",
+    "blocks/button-theme.ts",
+    "lib/animate.ts"
+   ],
+   "exportName": "LivePulsePill",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-badges"
+  },
+  {
+   "slug": "masonry-grid",
+   "name": "avara-masonry-grid",
+   "title": "Grille en maçonnerie",
+   "description": "Une grille de cartes de hauteurs inégales qui entrent en décalé.",
+   "category": "medias",
+   "file": "blocks/motion/MasonryGridBlock.tsx",
+   "files": [
+    "blocks/motion/MasonryGridBlock.tsx",
+    "demos/masonry-grid-motion-demo.tsx"
+   ],
+   "exportName": "MasonryGrid",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "m-images"
+  },
+  {
+   "slug": "memories-card",
+   "name": "avara-memories-card",
+   "title": "Pile de souvenirs",
+   "description": "Une pile de cartes photo à balayer, avec lieu, date et étiquette.",
+   "category": "objets",
+   "file": "blocks/motion/MemoriesCardBlock.tsx",
+   "files": [
+    "blocks/motion/MemoriesCardBlock.tsx",
+    "demos/memories-card-motion-demo.tsx",
+    "lib/accent.ts"
+   ],
+   "exportName": "MemoriesCard",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "m-images"
+  },
+  {
+   "slug": "navbar",
+   "name": "avara-navbar",
+   "title": "Barre de navigation",
+   "description": "La barre du haut d'une page d'accueil : logo, menus déroulants, liens et appel à l'action.",
+   "category": "navigation",
+   "file": "blocks/NavbarBlock.tsx",
+   "files": [
+    "blocks/NavbarBlock.tsx",
+    "blocks/navbar-theme.ts",
+    "demos/navbar-demo.tsx",
+    "blocks/Button.tsx",
+    "ui/animated-icons.tsx",
+    "blocks/button-theme.ts",
+    "lib/animate.ts"
+   ],
+   "exportName": "NavbarBlock",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-en-tetes"
+  },
+  {
+   "slug": "network-graph",
+   "name": "avara-network-graph",
+   "title": "Réseau en anneaux",
+   "description": "Des anneaux concentriques d'avatars autour d'un nœud central, qui entrent en décalé.",
+   "category": "sections",
+   "file": "blocks/NetworkGraphBlock.tsx",
+   "files": [
+    "blocks/NetworkGraphBlock.tsx",
+    "blocks/motion-curves.ts",
+    "demos/network-graph-demo.tsx"
+   ],
+   "exportName": "NetworkGraph",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-flux"
+  },
+  {
+   "slug": "newsletter",
+   "name": "avara-newsletter",
+   "title": "Inscription à la lettre",
+   "description": "Une section d'inscription : le formulaire au centre, des visages de lecteurs autour, et un merci une fois inscrit.",
+   "category": "sections",
+   "file": "blocks/motion/NewsletterBlock.tsx",
+   "files": [
+    "blocks/motion/NewsletterBlock.tsx",
+    "demos/newsletter-motion-demo.tsx",
+    "blocks/Button.tsx",
+    "blocks/InputBlock.tsx",
+    "blocks/MarqueeBlock.tsx",
+    "blocks/TiltedCardBlock.tsx",
+    "ui/animated-icons.tsx",
+    "blocks/button-theme.ts",
+    "lib/animate.ts",
+    "blocks/input-theme.ts",
+    "blocks/motion-curves.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-newsletter"
+  },
+  {
+   "slug": "not-found",
+   "name": "avara-not-found",
+   "title": "Page 404 hyperespace",
+   "description": "Une page 404 plein écran : grille en fond, boussole animée et raccourcis vers les pages utiles.",
+   "category": "pages-erreur",
+   "file": "blocks/NotFoundBlock.tsx",
+   "files": [
+    "blocks/NotFoundBlock.tsx",
+    "lib/accent.ts",
+    "demos/not-found-demo.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-erreurs"
+  },
+  {
+   "slug": "orbit-carousel",
+   "name": "avara-orbit-carousel",
+   "title": "Carrousel en anneau 3D",
+   "description": "Un cercle de photos debout en 3D qui tourne d'une carte à chaque pas, avec flèches, lecture automatique et clic pour amener au premier plan.",
+   "category": "carrousels",
+   "file": "blocks/OrbitCarouselBlock.tsx",
+   "files": [
+    "blocks/OrbitCarouselBlock.tsx",
+    "lib/animate.ts",
+    "demos/orbit-carousel-demo.tsx",
+    "ui/animated-icons.tsx"
+   ],
+   "exportName": "OrbitCarousel",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "m-carrousels"
+  },
+  {
+   "slug": "piano",
+   "name": "avara-piano",
+   "title": "Piano jouable",
+   "description": "Un piano qui sonne vraiment (synthèse Web Audio), jouable à la souris ou au clavier, avec volume et repères des touches.",
+   "category": "objets",
+   "file": "piano.tsx",
+   "files": [
+    "piano.tsx",
+    "demos/piano-demo.tsx"
+   ],
+   "exportName": "Piano",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "m-lecteurs"
+  },
+  {
+   "slug": "portfolio-showcase",
+   "name": "avara-portfolio-showcase",
+   "title": "Toile de portfolio infinie",
+   "description": "Une toile de projets en maçonnerie qu'on fait glisser dans tous les sens avec inertie, et une fenêtre de détail par projet.",
+   "category": "medias",
+   "file": "blocks/PortfolioShowcaseBlock.tsx",
+   "files": [
+    "blocks/PortfolioShowcaseBlock.tsx",
+    "demos/portfolio-showcase-demo.tsx",
+    "blocks/Button.tsx",
+    "blocks/ModalBlock.tsx",
+    "ui/animated-icons.tsx",
+    "blocks/button-theme.ts",
+    "lib/animate.ts"
+   ],
+   "exportName": "PortfolioShowcase",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "m-images"
+  },
+  {
+   "slug": "pricing",
+   "name": "avara-pricing",
+   "title": "Grille tarifaire",
+   "description": "Des cartes d'offres avec bascule mensuel ou annuel et l'offre recommandée mise en avant.",
+   "category": "commerce",
+   "file": "blocks/Pricing.tsx",
+   "files": [
+    "blocks/Pricing.tsx",
+    "blocks/pricing-theme.ts",
+    "demos/pricing-demo.tsx",
+    "blocks/ToggleGroupBlock.tsx",
+    "blocks/Button.tsx",
+    "blocks/TiltedCardBlock.tsx",
+    "blocks/toggle-group-theme.ts",
+    "ui/animated-icons.tsx",
+    "blocks/button-theme.ts",
+    "lib/animate.ts",
+    "blocks/motion-curves.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-tarifs"
+  },
+  {
+   "slug": "product-details",
+   "name": "avara-product-details",
+   "title": "Fiche produit",
+   "description": "Une fiche produit complète : galerie, prix et remise, couleurs, tailles, moyen de paiement, quantité et caractéristiques.",
+   "category": "commerce",
+   "file": "blocks/ProductDetailsBlock.tsx",
+   "files": [
+    "blocks/ProductDetailsBlock.tsx",
+    "demos/product-details-demo.tsx"
+   ],
+   "exportName": "ProductDetails",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "co-produits"
+  },
+  {
+   "slug": "profile-card",
+   "name": "avara-profile-card",
+   "title": "Carte de profil",
+   "description": "Une carte de créateur : statut, sceau vérifié, compétences, chiffres qui comptent et bouton suivre animé.",
+   "category": "objets",
+   "file": "blocks/ProfileCardBlock.tsx",
+   "files": [
+    "blocks/ProfileCardBlock.tsx",
+    "demos/profile-card-demo.tsx",
+    "blocks/Button.tsx",
+    "blocks/AccountMenuBlock.tsx",
+    "ui/animated-icons.tsx",
+    "blocks/button-theme.ts",
+    "lib/animate.ts"
+   ],
+   "exportName": "ProfileCard",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-cartes"
+  },
+  {
+   "slug": "quantity-stepper",
+   "name": "avara-quantity-stepper",
+   "title": "Sélecteur de quantité",
+   "description": "Un contrôle plus et moins pour une quantité, des places ou un nombre d'invités.",
+   "category": "formulaires",
+   "file": "blocks/QuantityStepperBlock.tsx",
+   "files": [
+    "blocks/QuantityStepperBlock.tsx",
+    "blocks/counter-roll.ts",
+    "blocks/counter-theme.ts",
+    "demos/quantity-stepper-demo.tsx",
+    "ui/animated-icons.tsx",
+    "lib/animate.ts"
+   ],
+   "exportName": "QuantityStepper",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-nombres"
+  },
+  {
+   "slug": "radial-orbital-timeline",
+   "name": "avara-radial-orbital-timeline",
+   "title": "Frise en orbite",
+   "description": "Des étapes posées en cercle autour d'un centre ; un clic sur l'une la détaille avec son statut et ses liens.",
+   "category": "frises",
+   "file": "blocks/RadialOrbitalTimeline.tsx",
+   "files": [
+    "blocks/RadialOrbitalTimeline.tsx",
+    "demos/radial-orbital-timeline-demo.tsx",
+    "components/ui/card.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-chronologies"
+  },
+  {
+   "slug": "scale-picker",
+   "name": "avara-scale-picker",
+   "title": "Sélecteur sur règle",
+   "description": "Un grand chiffre au-dessus d'une règle qu'on fait défiler, glisser ou régler aux flèches : âge, taille, poids.",
+   "category": "formulaires",
+   "file": "blocks/ScalePickerBlock.tsx",
+   "files": [
+    "blocks/ScalePickerBlock.tsx",
+    "blocks/counter-roll.ts",
+    "blocks/counter-theme.ts",
+    "demos/scale-picker-demo.tsx"
+   ],
+   "exportName": "ScalePicker",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-listes"
+  },
+  {
+   "slug": "scroll-split-cards",
+   "name": "avara-scroll-split-cards",
+   "title": "Panorama en trois cartes",
+   "description": "Une image panoramique qui se sépare en trois cartes au défilement, qui se retournent en 3D sur leur texte.",
+   "category": "defilement",
+   "file": "blocks/ScrollSplitCardsBlock.tsx",
+   "files": [
+    "blocks/ScrollSplitCardsBlock.tsx",
+    "blocks/motion-curves.ts",
+    "demos/scroll-split-cards-demo.tsx"
+   ],
+   "exportName": "ScrollSplitCards",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-defilement"
+  },
+  {
+   "slug": "scroll-stack",
+   "name": "avara-scroll-stack",
+   "title": "Cartes empilées au défilement",
+   "description": "Des cartes qui s'empilent et rétrécissent au fil du défilement, chacune révélant la suivante.",
+   "category": "defilement",
+   "file": "blocks/ScrollStackBlock.tsx",
+   "files": [
+    "blocks/ScrollStackBlock.tsx",
+    "demos/scroll-stack-demo.tsx"
+   ],
+   "exportName": "ScrollStack",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-defilement"
+  },
+  {
+   "slug": "secure-envelope",
+   "name": "avara-secure-envelope",
+   "title": "Enveloppe confidentielle",
+   "description": "Une pochette dont la carte secrète glisse au survol et se retourne en 3D au clic : dossier confidentiel, carte, bon ou billet.",
+   "category": "objets",
+   "file": "blocks/SecureEnvelopeBlock.tsx",
+   "files": [
+    "blocks/SecureEnvelopeBlock.tsx",
+    "lib/accent.ts",
+    "demos/secure-envelope-demo.tsx"
+   ],
+   "exportName": "SecureEnvelope",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-objets"
+  },
+  {
+   "slug": "selection-frame",
+   "name": "avara-selection-frame",
+   "title": "Cadre de sélection",
+   "description": "Le cadre d'un calque sélectionné dans un outil de design, poignées aux coins, autour d'un mot, d'une carte ou d'une capture.",
+   "category": "motion-textes",
+   "file": "blocks/SelectionFrameBlock.tsx",
+   "files": [
+    "blocks/SelectionFrameBlock.tsx",
+    "blocks/motion-curves.ts",
+    "demos/selection-frame-demo.tsx"
+   ],
+   "exportName": "SelectionFrame",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "solar-snapshot-hero",
+   "name": "avara-solar-snapshot-hero",
+   "title": "Héros au soleil",
+   "description": "Un héros avec un soleil qui suit le pointeur et, au clic, des instantanés en polaroïd qui s'empilent dans le coin.",
+   "category": "heros",
+   "file": "blocks/SolarSnapshotHeroBlock.tsx",
+   "files": [
+    "blocks/SolarSnapshotHeroBlock.tsx",
+    "lib/accent.ts",
+    "blocks/Button.tsx",
+    "blocks/AvatarStackBlock.tsx",
+    "ui/animated-icons.tsx",
+    "blocks/button-theme.ts",
+    "lib/animate.ts",
+    "blocks/TooltipBlock.tsx",
+    "ui/avatar.tsx"
+   ],
+   "exportName": "SolarSnapshotHero",
+   "dependencies": [
+    "@radix-ui/react-avatar",
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": false,
+   "preview": true,
+   "usage": "blocs-heros"
+  },
+  {
+   "slug": "split-flap",
+   "name": "avara-split-flap",
+   "title": "Afficheur à palettes",
+   "description": "Un tableau à palettes mécaniques façon gare, avec retournements en 3D et clics synthétisés.",
+   "category": "objets",
+   "file": "motion/split-flap.tsx",
+   "files": [
+    "motion/split-flap.tsx",
+    "demos/split-flap-motion-demo.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-objets"
+  },
+  {
+   "slug": "split-scroll-stack",
+   "name": "avara-split-scroll-stack",
+   "title": "Défilement en deux colonnes",
+   "description": "Un panneau latéral épinglé et des cartes qui avancent à côté, pour une visite des fonctions.",
+   "category": "defilement",
+   "file": "blocks/SplitScrollStackBlock.tsx",
+   "files": [
+    "blocks/SplitScrollStackBlock.tsx",
+    "demos/split-scroll-stack-demo.tsx"
+   ],
+   "exportName": "SplitScrollStack",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-defilement"
+  },
+  {
+   "slug": "split-stepper",
+   "name": "avara-split-stepper",
+   "title": "Étapes en deux colonnes",
+   "description": "Un panneau collant et des cartes empilées qui avancent au défilement, pour un parcours d'accueil.",
+   "category": "navigation",
+   "file": "blocks/SplitStepperBlock.tsx",
+   "files": [
+    "blocks/SplitStepperBlock.tsx",
+    "lib/accent.ts",
+    "lib/animate.ts",
+    "demos/split-stepper-demo.tsx",
+    "ui/animated-icons.tsx"
+   ],
+   "exportName": "SplitStepper",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-etapes"
+  },
+  {
+   "slug": "sticky-scroll-stack",
+   "name": "avara-sticky-scroll-stack",
+   "title": "Section collante à panneaux",
+   "description": "Une section collante dont les panneaux changent au défilement : liste, image ou mise en page partagée.",
+   "category": "defilement",
+   "file": "blocks/motion/StickyScrollStackBlock.tsx",
+   "files": [
+    "blocks/motion/StickyScrollStackBlock.tsx",
+    "demos/sticky-scroll-stack-motion-demo.tsx"
+   ],
+   "exportName": "StickyScrollStack",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-defilement"
+  },
+  {
+   "slug": "support-hero",
+   "name": "avara-support-hero",
+   "title": "Héros d'assistance",
+   "description": "Un titre qui monte mot à mot, un appel à l'action, puis un bento : intégrations, chiffres qui comptent, portraits et équipe.",
+   "category": "heros",
+   "file": "blocks/SupportHeroBlock.tsx",
+   "files": [
+    "blocks/SupportHeroBlock.tsx",
+    "lib/accent.ts",
+    "demos/support-hero-demo.tsx",
+    "blocks/Button.tsx",
+    "blocks/GlassPanelBlock.tsx",
+    "blocks/TextAnimationBlock.tsx",
+    "ui/animated-icons.tsx",
+    "blocks/button-theme.ts",
+    "lib/animate.ts",
+    "ui/liquid-glass.tsx",
+    "blocks/glass-panel-context.ts",
+    "blocks/motion-curves.ts"
+   ],
+   "exportName": "SupportHero",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-heros"
+  },
+  {
+   "slug": "table-of-contents",
+   "name": "avara-table-of-contents",
+   "title": "Sommaire qui suit la lecture",
+   "description": "Un sommaire collant qui suit la lecture, avec barre de progression et filtre des sections.",
+   "category": "navigation",
+   "file": "blocks/TableOfContentsBlock.tsx",
+   "files": [
+    "blocks/TableOfContentsBlock.tsx",
+    "blocks/motion-curves.ts",
+    "demos/table-of-contents-demo.tsx",
+    "ui/codeblocks.tsx",
+    "lib/accent.ts",
+    "ui/code-renderer.tsx",
+    "ui/code-renderer-core.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react",
+    "shiki"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-sommaires"
+  },
+  {
+   "slug": "time-picker",
+   "name": "avara-time-picker",
+   "title": "Sélecteur d'heure à colonnes",
+   "description": "Des colonnes d'heures, de minutes et AM/PM qui défilent pour choisir une heure, avec plages désactivées.",
+   "category": "calendriers",
+   "file": "blocks/TimePickerBlock.tsx",
+   "files": [
+    "blocks/TimePickerBlock.tsx",
+    "blocks/date-picker-theme.ts",
+    "blocks/time-picker-utils.ts"
+   ],
+   "exportName": "TimePicker",
+   "dependencies": [],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "c-selecteurs"
+  },
+  {
+   "slug": "timeline",
+   "name": "avara-timeline",
+   "title": "Suivi de commande",
+   "description": "Une frise verticale d'étapes avec statut, icône et détails, pour suivre une commande ou un processus.",
+   "category": "frises",
+   "file": "blocks/TimelineBlock.tsx",
+   "files": [
+    "blocks/TimelineBlock.tsx",
+    "blocks/timeline-theme.ts",
+    "demos/timeline-demo.tsx"
+   ],
+   "exportName": "TimelineBlock",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-chronologies"
+  },
+  {
+   "slug": "timeline-cable",
+   "name": "avara-timeline-cable",
+   "title": "Frise à câbles",
+   "description": "Une frise horizontale de cartes autour d'une tête de lecture, reliées par des câbles, avec années et graduations ; à faire glisser.",
+   "category": "frises",
+   "file": "blocks/TimelineCableBlock.tsx",
+   "files": [
+    "blocks/TimelineCableBlock.tsx",
+    "blocks/timeline-scroll.ts",
+    "demos/timeline-cable-demo.tsx"
+   ],
+   "exportName": "TimelineCableBlock",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-chronologies"
+  },
+  {
+   "slug": "timeline-dial",
+   "name": "avara-timeline-dial",
+   "title": "Frise en cadran",
+   "description": "Les étapes défilent sur un arc à côté d'une règle graduée, l'étape au centre détaillée à côté.",
+   "category": "frises",
+   "file": "blocks/TimelineDialBlock.tsx",
+   "files": [
+    "blocks/TimelineDialBlock.tsx",
+    "blocks/timeline-kit-theme.ts",
+    "blocks/timeline-scroll.ts",
+    "demos/timeline-dial-demo.tsx"
+   ],
+   "exportName": "TimelineDialBlock",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-chronologies"
+  },
+  {
+   "slug": "timeline-path",
+   "name": "avara-timeline-path",
+   "title": "Frise sur un chemin",
+   "description": "Un chemin sinueux qui se dessine d'étape en étape au défilement, les cartes s'allumant à son passage.",
+   "category": "frises",
+   "file": "blocks/TimelinePathBlock.tsx",
+   "files": [
+    "blocks/TimelinePathBlock.tsx",
+    "blocks/timeline-kit-theme.ts",
+    "blocks/timeline-scroll.ts",
+    "demos/timeline-path-demo.tsx"
+   ],
+   "exportName": "TimelinePathBlock",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-chronologies"
+  },
+  {
+   "slug": "timeline-ruler",
+   "name": "avara-timeline-ruler",
+   "title": "Frise sur une règle",
+   "description": "Des dates qui glissent le long d'un rail ondulé ; celle au sommet de la vague est détaillée, avec un chiffre phare.",
+   "category": "frises",
+   "file": "blocks/TimelineRulerBlock.tsx",
+   "files": [
+    "blocks/TimelineRulerBlock.tsx",
+    "blocks/timeline-kit-theme.ts",
+    "blocks/timeline-scroll.ts",
+    "demos/timeline-ruler-demo.tsx"
+   ],
+   "exportName": "TimelineRulerBlock",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-chronologies"
+  },
+  {
+   "slug": "timeline-steps",
+   "name": "avara-timeline-steps",
+   "title": "Frise d'étapes numérotées",
+   "description": "Des étapes numérotées sur un rail qui se remplit de la couleur d'accent au défilement.",
+   "category": "frises",
+   "file": "blocks/TimelineStepsBlock.tsx",
+   "files": [
+    "blocks/TimelineStepsBlock.tsx",
+    "blocks/timeline-kit-theme.ts",
+    "blocks/timeline-scroll.ts",
+    "demos/timeline-steps-demo.tsx"
+   ],
+   "exportName": "TimelineStepsBlock",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-chronologies"
+  },
+  {
+   "slug": "top-destinations",
+   "name": "avara-top-destinations",
+   "title": "Destinations en parallaxe",
+   "description": "Deux rangées de destinations qui défilent en sens contraire au fil de la page, avec détails au survol.",
+   "category": "defilement",
+   "file": "blocks/motion/TopDestinationsBlock.tsx",
+   "files": [
+    "blocks/motion/TopDestinationsBlock.tsx",
+    "demos/top-destinations-motion-demo.tsx"
+   ],
+   "exportName": "DEFAULT_DESTINATIONS",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-defilement"
+  },
+  {
+   "slug": "verify-badge",
+   "name": "avara-verify-badge",
+   "title": "Badge vérifié",
+   "description": "Un badge de compte vérifié dont la coche se dessine, à côté d'un nom ou d'un identifiant.",
+   "category": "formulaires",
+   "file": "blocks/VerifyBadgeBlock.tsx",
+   "files": [
+    "blocks/VerifyBadgeBlock.tsx",
+    "demos/verify-badge-demo.tsx"
+   ],
+   "exportName": "VerifyBadge",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "r-badges"
+  },
+  {
+   "slug": "video-accordion",
+   "name": "avara-video-accordion",
+   "title": "Accordéon d'images",
+   "description": "Des panneaux horizontaux qui s'élargissent à la sélection, avec titre et légende.",
+   "category": "medias",
+   "file": "blocks/VideoAccordionBlock.tsx",
+   "files": [
+    "blocks/VideoAccordionBlock.tsx",
+    "demos/video-accordion-demo.tsx"
+   ],
+   "exportName": "VideoAccordion",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "m-images"
+  },
+  {
+   "slug": "waitlist",
+   "name": "avara-waitlist",
+   "title": "Liste d'attente",
+   "description": "Une inscription avant lancement : e-mail, visages déjà inscrits et compteur ; le formulaire devient votre place dans la file.",
+   "category": "sections",
+   "file": "blocks/WaitlistBlock.tsx",
+   "files": [
+    "blocks/WaitlistBlock.tsx",
+    "blocks/progress-hooks.ts",
+    "demos/waitlist-demo.tsx",
+    "blocks/Button.tsx",
+    "blocks/InputBlock.tsx",
+    "blocks/AvatarStackBlock.tsx",
+    "blocks/CopyButtonBlock.tsx",
+    "blocks/CountdownBlock.tsx",
+    "blocks/ProgressBlock.tsx",
+    "ui/animated-icons.tsx",
+    "blocks/button-theme.ts",
+    "lib/animate.ts",
+    "blocks/input-theme.ts",
+    "blocks/TooltipBlock.tsx",
+    "ui/avatar.tsx",
+    "blocks/copy-button-hooks.ts",
+    "blocks/counter-theme.ts",
+    "blocks/counter-roll.ts",
+    "blocks/progress-theme.ts"
+   ],
+   "exportName": "Waitlist",
+   "dependencies": [
+    "@radix-ui/react-avatar",
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-newsletter"
+  },
+  {
+   "slug": "wallet",
+   "name": "avara-wallet",
+   "title": "Portefeuille de cartes",
+   "description": "Un porte-cartes dont trois cartes sortent en décalé, avec solde à révéler.",
+   "category": "commerce",
+   "file": "blocks/WalletBlock.tsx",
+   "files": [
+    "blocks/WalletBlock.tsx",
+    "blocks/motion-curves.ts",
+    "blocks/wallet-data.ts",
+    "demos/wallet-demo.tsx"
+   ],
+   "exportName": "Wallet",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "co-portefeuille"
+  }
+ ]
+}

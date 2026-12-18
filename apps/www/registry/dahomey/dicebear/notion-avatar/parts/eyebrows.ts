@@ -1,0 +1,26 @@
+/**
+ * Sourcils of Notion Avatar Maker, the original files cleaned (ids prefixed, editor data removed).
+ * Notion Avatar Maker by Mayandev (Phillip Zou), illustrations by Felix Wong (Noto avatar pack), CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). The app's own code (MIT) is not reused.
+ * Source: https://github.com/Mayandev/notion-avatar at 7c31240.
+ * Adapted for Dahomey Design: paths. See THIRD_PARTY.md.
+ */
+
+/** Sourcils: 16 pieces. Inner markup of the 1080 × 1080 canvas. */
+export const EYEBROWS: readonly string[] = [
+ "<path fill=\"none\" stroke=\"#000\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"16\" d=\"M525 508q19.333-16 45-16t45 16m48 0q19.333-16 45-16t45 16\"/>",
+ "<path fill=\"none\" stroke=\"#000\" stroke-linecap=\"square\" stroke-linejoin=\"round\" stroke-width=\"20\" d=\"M521 506q19.333-16 45-16t45 16m56 0q19.333-16 45-16t45 16\"/>",
+ "<path fill-rule=\"evenodd\" stroke=\"#000\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"16\" d=\"M570 485.718q30.861 4.617 45 18.508-22.5-8.412-45-8.412t-55 8.412l10-13.46q14.139-9.663 45-5.048m138 0q30.861-4.615 45 5.048l10 13.46q-32.5-8.412-55-8.412t-45 8.412q14.139-13.891 45-18.508\"/>",
+ "<path fill=\"none\" stroke=\"#000\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"24\" d=\"M768 498.025q-23.569-15.11-43.911-13.941c-10.248.589-23.965 6.66-41.6 13.941Q676.787 500.38 664 504m-152-5.975q23.569-15.11 43.911-13.941c10.248.589 23.965 6.66 41.6 13.941Q603.213 500.38 616 504\"/>",
+ "<path fill=\"none\" stroke=\"#000\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"12\" d=\"M525 516q19.333-12 45-12t45 12m48 0q19.333-12 45-12t45 12\"/>",
+ "<path fill=\"none\" stroke=\"#000\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"24\" d=\"m517.477 496.734 76.901-22.05m165 22.05-76.901-22.05\"/>",
+ "<path fill-rule=\"evenodd\" stroke=\"#000\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"8\" d=\"M620 495.14q-45.225-4.975-73.846 0T500 516q25.887-27.767 46.154-31.29T620 495.14m38 0q53.58-13.953 73.846-10.43Q752.114 488.234 778 516q-17.532-15.885-46.154-20.86-28.62-4.975-73.846 0\"/>",
+ "<path fill=\"none\" stroke=\"#000\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"16\" d=\"M528.204 509.085q19.54-7.94 33.542-10.046 14.001-2.107 34.05-.124m154 10.17q-19.54-7.94-33.542-10.046-14.001-2.107-34.05-.124\"/>",
+ "<path fill=\"none\" stroke=\"#000\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"16\" d=\"M594 500q-7.207-10-24-10t-40 10m154 0q7.207-10 24-10t40 10\"/>",
+ "<path fill=\"none\" stroke=\"#000\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"24\" d=\"M502 462s23.223 2.613 76 22q5.944 2.183 22 14m176-36s-23.223 2.613-76 22q-5.943 2.183-22 14\"/>",
+ "<path fill-rule=\"evenodd\" stroke=\"#000\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"16\" d=\"M757 487.2c0 7.2-21.333 7.2-40 7.2s-56 3.6-56 0 33.986-14.4 56-14.4h3.27c20.498.018 36.73.36 36.73 7.2M561 480c22.014 0 56 10.8 56 14.4s-37.333 0-56 0-40 0-40-7.2c0-6.84 16.232-7.182 36.73-7.2Z\"/>",
+ "<path fill-rule=\"evenodd\" stroke=\"#000\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"8\" d=\"M682.541 491.005s46.103-1.789 59.272 4.144 11.397 16.335 11.397 16.335-6.791-7.492-15.87-12.136c-9.08-4.645-54.799-8.343-54.799-8.343m-87.082 0s-46.103-1.789-59.272 4.144-11.397 16.335-11.397 16.335 6.791-7.492 15.87-12.136c9.08-4.645 54.799-8.343 54.799-8.343\" clip-rule=\"evenodd\"/>",
+ "<path fill-rule=\"evenodd\" stroke=\"#000\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"8\" d=\"M681 505.316s17.641-12.453 25.392-14.738c7.752-2.284 31.608-1.262 31.608-1.262l17 5.597s-24.75-.016-38.451 2.167S681 505.316 681 505.316m-84 0s-17.641-12.453-25.392-14.738c-7.752-2.284-31.608-1.262-31.608-1.262l-17 5.597s24.75-.016 38.451 2.167S597 505.316 597 505.316\" clip-rule=\"evenodd\"/>",
+ "<path fill-rule=\"evenodd\" stroke=\"#000\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\" d=\"M662.391 482.335c3-5 60-23 80-20s49 29 49 29-27-11-52-11-60 18-60 18-20-11-17-16m-47.391 0c-3-5-60-23-80-20s-49 29-49 29 27-11 52-11 60 18 60 18 20-11 17-16\" clip-rule=\"evenodd\"/>",
+ "<path fill-rule=\"evenodd\" stroke=\"#000\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\" d=\"M662.91 475.625c3.506-4.659 21.04-8.849 40.617-3.775s86.736 26.21 86.736 26.21-30.517-6.224-55.38-8.837-65.304-.2-65.304-.2-10.175-8.739-6.669-13.398m-48.429 0c-3.507-4.659-21.041-8.849-40.617-3.775-19.577 5.074-86.736 26.21-86.736 26.21s30.517-6.224 55.38-8.837 65.304-.2 65.304-.2 10.175-8.739 6.669-13.398\" clip-rule=\"evenodd\"/>",
+ "<path fill-rule=\"evenodd\" stroke=\"#000\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\" d=\"M622.289 506.124s.661-12.607-2.913-14.426c-3.574-1.818-60.693-14.599-77.258-13.564-16.566 1.035-39.366 16.016-39.366 16.016s23.508-9.081 44.427-6.983 75.11 18.957 75.11 18.957m32.422 0s-.661-12.607 2.913-14.426c3.574-1.818 60.693-14.599 77.258-13.564 16.566 1.035 39.366 16.016 39.366 16.016s-23.508-9.081-44.427-6.983-75.11 18.957-75.11 18.957\" clip-rule=\"evenodd\"/>"
+];

@@ -1,0 +1,130 @@
+/*
+ * Slider, from Caliper UI (https://caliperui.site).
+ * Copyright (c) 2026 Caliper UI. MIT licence.
+ * Adapted for Dahomey Design: Dahomey tokens and paths. See THIRD_PARTY.md.
+ */
+/* slider.tsx's styles; it imports this file. Edit freely. */
+@layer theme, base, components, utilities;
+
+@layer components {
+  [data-slot="slider"] {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    height: var(--cl-control-height);
+    margin: 0;
+    appearance: none;
+    background: transparent;
+    border-radius: var(--cl-radius-control);
+    outline: none;
+    cursor: pointer;
+    touch-action: manipulation;
+  }
+
+  [data-slot="slider"]:disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+  }
+
+  /* A 6px rail filled in the accent up to the value, and a slim ink handle cut out of it: precise, and calm
+     next to fields. Hover and a press grow the handle; focus rings it. The input's 40px height is the hit area. */
+  [data-slot="slider"]::-webkit-slider-runnable-track {
+    height: 6px;
+    border-radius: 3px;
+    background: linear-gradient(
+      to right,
+      var(--cl-accent) 0 calc(var(--slider-ratio) * 100%),
+      color-mix(in srgb, var(--cl-border-strong) 40%, var(--cl-sunken)) calc(var(--slider-ratio) * 100%) 100%
+    );
+  }
+  [data-slot="slider"]::-moz-range-track {
+    height: 6px;
+    border-radius: 3px;
+    background: color-mix(in srgb, var(--cl-border-strong) 40%, var(--cl-sunken));
+  }
+  [data-slot="slider"]::-moz-range-progress {
+    height: 6px;
+    border-radius: 3px;
+    background: var(--cl-accent);
+  }
+  [data-slot="slider"]::-webkit-slider-thumb {
+    box-sizing: border-box;
+    width: 6px;
+    height: 22px;
+    margin-top: -8px;
+    appearance: none;
+    border: 0;
+    border-radius: 3px;
+    background: var(--foreground);
+    /* A ring in the page colour cuts the handle out of the rail. */
+    box-shadow: 0 0 0 3px var(--background);
+    /* Shifted back by the distance --slider-ratio has yet to travel, so a jump glides (see Slider). */
+    translate: calc((var(--slider-ratio) - var(--slider-to, var(--slider-ratio))) * (var(--slider-track, 0px) - 6px)) 0;
+    transition: transform 200ms var(--cl-ease-settle);
+  }
+  [data-slot="slider"]::-moz-range-thumb {
+    box-sizing: border-box;
+    width: 6px;
+    height: 22px;
+    border: 0;
+    border-radius: 3px;
+    background: var(--foreground);
+    box-shadow: 0 0 0 3px var(--background);
+    translate: calc((var(--slider-ratio) - var(--slider-to, var(--slider-ratio))) * (var(--slider-track, 0px) - 6px)) 0;
+    transition: transform 200ms var(--cl-ease-settle);
+  }
+  /* A press on the track or an arrow key glides; a drag removes data-glide and follows the pointer exactly. */
+  [data-slot="slider"][data-glide] { transition: --slider-ratio var(--cl-duration-normal) var(--cl-ease-out); }
+  @media (hover: hover) {
+    [data-slot="slider"]:hover:not(:disabled)::-webkit-slider-thumb { transform: scale(1.2, 1.1); }
+    [data-slot="slider"]:hover:not(:disabled)::-moz-range-thumb { transform: scale(1.2, 1.1); }
+  }
+  [data-slot="slider"]:active:not(:disabled)::-webkit-slider-thumb { transform: scale(1.35, 1.2); }
+  [data-slot="slider"]:active:not(:disabled)::-moz-range-thumb { transform: scale(1.35, 1.2); }
+  [data-slot="slider"]:focus-visible {
+    outline: none;
+  }
+  [data-slot="slider"]:focus-visible::-webkit-slider-thumb {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+  [data-slot="slider"]:focus-visible::-moz-range-thumb {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+
+  @media (forced-colors: active) {
+    [data-slot="slider"]:focus-visible {
+      outline-color: Highlight;
+    }
+    [data-slot="slider"] {
+      forced-color-adjust: none;
+    }
+    [data-slot="slider"]::-webkit-slider-runnable-track {
+      background: CanvasText;
+    }
+    [data-slot="slider"]::-moz-range-track {
+      background: CanvasText;
+    }
+    [data-slot="slider"]::-webkit-slider-thumb {
+      background: CanvasText;
+      border-color: Canvas;
+    }
+    [data-slot="slider"]::-moz-range-thumb {
+      background: CanvasText;
+      border-color: Canvas;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    [data-slot="slider"]::-webkit-slider-thumb {
+      transition: none;
+    }
+    [data-slot="slider"]:active::-webkit-slider-thumb {
+      transform: none;
+    }
+  }
+}
+
+/* The slider's position as a number, registered so a jump can transition. */
+@property --slider-ratio { syntax: "<number>"; inherits: true; initial-value: 0.5; }

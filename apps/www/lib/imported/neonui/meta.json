@@ -1,0 +1,443 @@
+{
+ "id": "neonui",
+ "name": "Lagune Ops",
+ "homepage": "https://ui.neon.com",
+ "licence": {
+  "spdx": "MIT",
+  "copyright": "Copyright 2026 Databricks, Inc.",
+  "url": "https://github.com/neondatabase/ui/blob/1fa07747ee02f0540cdcc626f0d1dfdd92a548b9/LICENSE"
+ },
+ "page": {
+  "route": "lagune-ops",
+  "title": "Lagune Ops",
+  "section": "composants",
+  "icon": "neonui",
+  "lead": "composants d'exploitation et d'agent IA d'un registre ouvert de plateforme de données : choix du niveau de réflexion, puces d'appel d'outil, journal d'activité, clés d'API, coûts et consommation, arbres de branches, création de projet. Toute marque retirée."
+ },
+ "preview": {
+  "size": "md",
+  "interactive": true,
+  "categoryWidth": {
+   "applications": 560,
+   "bases": 520,
+   "consommation": 560
+  },
+  "categorySize": {}
+ },
+ "count": 16,
+ "categories": [
+  {
+   "id": "applications",
+   "label": "Applications et espaces",
+   "count": 4
+  },
+  {
+   "id": "bases",
+   "label": "Bases de données",
+   "count": 5
+  },
+  {
+   "id": "consommation",
+   "label": "Consommation et coûts",
+   "count": 7
+  }
+ ],
+ "items": [
+  {
+   "slug": "health-card",
+   "name": "neonui-health-card",
+   "title": "Carte de santé d'un projet",
+   "description": "Statut global en pastille et grille des indicateurs qui le composent.",
+   "category": "consommation",
+   "file": "health-card/health-card.tsx",
+   "files": [
+    "health-card/health-card.tsx",
+    "health-card/fixtures.ts",
+    "kit/lucide-icon.tsx",
+    "kit/status-loader.tsx",
+    "styles/neonui.css"
+   ],
+   "exportName": "HealthCard",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "utils",
+    "skeleton"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-indicateurs"
+  },
+  {
+   "slug": "app-card",
+   "name": "neonui-app-card",
+   "title": "Carte d'application",
+   "description": "Carte d'une application d'un espace : nom, offre, statut, mise à jour, survol qui mène à sa page.",
+   "category": "applications",
+   "file": "app-card/app-card.tsx",
+   "files": [
+    "app-card/app-card.tsx",
+    "app-card/fixtures.ts",
+    "kit/lucide-icon.tsx",
+    "styles/neonui.css"
+   ],
+   "exportName": "AppCard",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "utils",
+    "status-badge"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "col-projets"
+  },
+  {
+   "slug": "app-creator",
+   "name": "neonui-app-creator",
+   "title": "Barre « décrire une application »",
+   "description": "Champ qui grandit avec le texte, choix gratuit ou payant et bouton de création avec son état en cours.",
+   "category": "applications",
+   "file": "app-creator/app-creator.tsx",
+   "files": [
+    "app-creator/app-creator.tsx",
+    "app-creator/fixtures.ts",
+    "styles/neonui.css"
+   ],
+   "exportName": "AppCreator",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "utils",
+    "button",
+    "status-badge"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-saisie"
+  },
+  {
+   "slug": "workspace-tabs",
+   "name": "neonui-workspace-tabs",
+   "title": "Onglets d'espace de travail",
+   "description": "Barre d'onglets au soulignement qui glisse, action par onglet et fondu entre les panneaux.",
+   "category": "applications",
+   "file": "workspace-tabs/workspace-tabs.tsx",
+   "files": [
+    "workspace-tabs/workspace-tabs.tsx",
+    "workspace-tabs/fixtures.ts",
+    "styles/neonui.css"
+   ],
+   "exportName": "WorkspaceTabs",
+   "dependencies": [],
+   "needs": [
+    "utils",
+    "tabs"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-onglets"
+  },
+  {
+   "slug": "branch-picker",
+   "name": "neonui-branch-picker",
+   "title": "Sélecteur de branche de base",
+   "description": "Choix d'une branche avec recherche, statut par défaut ou protégé et création en ligne.",
+   "category": "bases",
+   "file": "branch-picker/branch-picker.tsx",
+   "files": [
+    "branch-picker/branch-picker.tsx",
+    "branch-picker/fixtures.ts",
+    "kit/rosette.tsx",
+    "kit/lucide-icon.tsx",
+    "styles/neonui.css"
+   ],
+   "exportName": "BranchPicker",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "utils",
+    "button",
+    "input",
+    "popover",
+    "tooltip"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "d-dev"
+  },
+  {
+   "slug": "autoscale-chart",
+   "name": "neonui-autoscale-chart",
+   "title": "Graphique d'autoscaling",
+   "description": "Unités de calcul dans le temps entre leurs bornes minimale et maximale, avec lecture au survol.",
+   "category": "consommation",
+   "file": "autoscale-chart/autoscale-chart.tsx",
+   "files": [
+    "autoscale-chart/autoscale-chart.tsx",
+    "autoscale-chart/fixtures.ts",
+    "styles/neonui.css"
+   ],
+   "exportName": "AutoscaleChart",
+   "dependencies": [
+    "recharts"
+   ],
+   "needs": [
+    "utils",
+    "skeleton",
+    "chart"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-aires"
+  },
+  {
+   "slug": "schema-explorer",
+   "name": "neonui-schema-explorer",
+   "title": "Explorateur de schéma de base",
+   "description": "Arbre repliable des tables, colonnes, index et relations, avec types et recherche.",
+   "category": "bases",
+   "file": "schema-explorer/schema-explorer.tsx",
+   "files": [
+    "schema-explorer/schema-explorer.tsx",
+    "schema-explorer/fixtures.ts",
+    "kit/lucide-icon.tsx",
+    "styles/neonui.css"
+   ],
+   "exportName": "SchemaExplorer",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "utils",
+    "input"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "d-dev"
+  },
+  {
+   "slug": "db-connection-card",
+   "name": "neonui-db-connection-card",
+   "title": "Carte de connexion à la base",
+   "description": "Connexion directe ou mutualisée, choix du rôle et de la base, chaîne d'URI, psql ou paramètres.",
+   "category": "bases",
+   "file": "db-connection-card/db-connection-card.tsx",
+   "files": [
+    "db-connection-card/db-connection-card.tsx",
+    "db-connection-card/fixtures.ts",
+    "kit/rosette.tsx",
+    "kit/lucide-icon.tsx",
+    "styles/neonui.css"
+   ],
+   "exportName": "DBConnectionCard",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "utils",
+    "button",
+    "select",
+    "tabs",
+    "skeleton",
+    "tooltip"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "d-dev"
+  },
+  {
+   "slug": "compute-status",
+   "name": "neonui-compute-status",
+   "title": "État du calcul",
+   "description": "Lecture compacte : actif, inactif, en montée ou suspendu, taille d'autoscaling et mise en veille.",
+   "category": "bases",
+   "file": "compute-status/compute-status.tsx",
+   "files": [
+    "compute-status/compute-status.tsx",
+    "compute-status/fixtures.ts",
+    "styles/neonui.css"
+   ],
+   "exportName": "ComputeStatus",
+   "dependencies": [],
+   "needs": [
+    "utils",
+    "skeleton"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-statuts"
+  },
+  {
+   "slug": "usage-card",
+   "name": "neonui-usage-card",
+   "title": "Carte d'une mesure de consommation",
+   "description": "Une mesure : libellé, unité, total, mini-courbe et écart.",
+   "category": "consommation",
+   "file": "usage-card/usage-card.tsx",
+   "files": [
+    "usage-card/usage-card.tsx",
+    "usage-card/fixtures.ts",
+    "styles/neonui.css"
+   ],
+   "exportName": "UsageCard",
+   "dependencies": [],
+   "needs": [
+    "utils",
+    "metric-card"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-blocs"
+  },
+  {
+   "slug": "usage-panel",
+   "name": "neonui-usage-panel",
+   "title": "Panneau de consommation d'un projet",
+   "description": "Grille des mesures de consommation, mesures réservées à l'offre et avis de décalage.",
+   "category": "consommation",
+   "file": "usage-panel/usage-panel.tsx",
+   "files": [
+    "usage-panel/usage-panel.tsx",
+    "usage-panel/fixtures.ts",
+    "styles/neonui.css"
+   ],
+   "exportName": "UsagePanel",
+   "dependencies": [],
+   "needs": [
+    "utils",
+    "button",
+    "metric-card"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-blocs"
+  },
+  {
+   "slug": "upgrade-dialog",
+   "name": "neonui-upgrade-dialog",
+   "title": "Fenêtre de passage à l'offre supérieure",
+   "description": "Fenêtre de prix avec liste d'avantages cochés et action de mise à niveau en cours.",
+   "category": "applications",
+   "file": "upgrade-dialog/upgrade-dialog.tsx",
+   "files": [
+    "upgrade-dialog/upgrade-dialog.tsx",
+    "upgrade-dialog/fixtures.ts",
+    "styles/neonui.css"
+   ],
+   "exportName": "UpgradeDialog",
+   "dependencies": [],
+   "needs": [
+    "utils",
+    "button",
+    "dialog"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "co-abonnements"
+  },
+  {
+   "slug": "consumption-chart",
+   "name": "neonui-consumption-chart",
+   "title": "Courbe de consommation",
+   "description": "Série temporelle de consommation : axes nommés, totaux selon l'unité, lecture au survol et légende.",
+   "category": "consommation",
+   "file": "consumption-chart/consumption-chart.tsx",
+   "files": [
+    "consumption-chart/consumption-chart.tsx",
+    "hooks/use-controllable-state.tsx",
+    "consumption-chart/fixtures.ts",
+    "styles/neonui.css"
+   ],
+   "exportName": "ConsumptionChart",
+   "dependencies": [
+    "recharts"
+   ],
+   "needs": [
+    "utils",
+    "skeleton",
+    "chart",
+    "consumption"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "storage-breakdown",
+   "name": "neonui-storage-breakdown",
+   "title": "Répartition du stockage",
+   "description": "Une barre qui répartit le stockage par volume ou par coût, avec le détail de chaque segment.",
+   "category": "consommation",
+   "file": "storage-breakdown/storage-breakdown.tsx",
+   "files": [
+    "storage-breakdown/storage-breakdown.tsx",
+    "hooks/use-controllable-state.tsx",
+    "storage-breakdown/fixtures.ts",
+    "styles/neonui.css"
+   ],
+   "exportName": "StorageBreakdown",
+   "dependencies": [],
+   "needs": [
+    "utils",
+    "skeleton",
+    "consumption"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "cost-estimate-card",
+   "name": "neonui-cost-estimate-card",
+   "title": "Estimation de coût",
+   "description": "Estimation en forme de facture : quantité par tarif, franchises et limite de dépense.",
+   "category": "consommation",
+   "file": "cost-estimate-card/cost-estimate-card.tsx",
+   "files": [
+    "cost-estimate-card/cost-estimate-card.tsx",
+    "cost-estimate-card/fixtures.ts",
+    "styles/neonui.css"
+   ],
+   "exportName": "CostEstimateCard",
+   "dependencies": [],
+   "needs": [
+    "utils",
+    "skeleton",
+    "consumption"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "co-factures"
+  },
+  {
+   "slug": "branch-usage-table",
+   "name": "neonui-branch-usage-table",
+   "title": "Consommation par branche",
+   "description": "Tableau triable de la consommation par branche, règles de magnitude et queue repliable.",
+   "category": "bases",
+   "file": "branch-usage-table/branch-usage-table.tsx",
+   "files": [
+    "branch-usage-table/branch-usage-table.tsx",
+    "branch-usage-table/fixtures.ts",
+    "styles/neonui.css"
+   ],
+   "exportName": "BranchUsageTable",
+   "dependencies": [],
+   "needs": [
+    "utils",
+    "skeleton"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "d-tableaux"
+  }
+ ]
+}

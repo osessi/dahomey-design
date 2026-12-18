@@ -1,0 +1,408 @@
+{
+ "soon": [
+  "allergy-list",
+  "fhir",
+  "lab-results",
+  "news2-chart",
+  "patient-banner",
+  "problem-list",
+  "vital-signs",
+  "growth-chart"
+ ],
+ "categories": {
+  "clinique": "Composants cliniques",
+  "imagerie": "Imagerie et ADN",
+  "aides": "Aides de calcul cliniques",
+  "ia": "IA clinique",
+  "aires": "Graphiques en aires",
+  "barres": "Graphiques en barres",
+  "courbes": "Courbes et survie",
+  "secteurs": "Secteurs et anneaux",
+  "radar": "Radars",
+  "radiaux": "Graphiques radiaux"
+ },
+ "category": {
+  "ecg-trace": "clinique",
+  "body-map": "clinique",
+  "medication-schedule": "clinique",
+  "dermatome-map": "clinique",
+  "anatomy-tree": "clinique",
+  "scan-viewer": "imagerie",
+  "dna-helix": "imagerie",
+  "age": "aides",
+  "z-scores": "aides",
+  "reference-ranges": "aides",
+  "clinical-units": "aides",
+  "body-measurements": "aides",
+  "ai-disclaimer": "ia",
+  "clinical-citation": "ia",
+  "clinical-sources": "ia",
+  "differential-list": "ia",
+  "clinician-review": "ia",
+  "ai-note": "ia",
+  "chart-area-ed-arrivals": "aires",
+  "chart-area-admissions": "aires",
+  "chart-area-glucose-profile": "aires",
+  "chart-bar-turnaround": "barres",
+  "chart-bar-appointments": "barres",
+  "chart-bar-diagnoses": "barres",
+  "chart-bar-ed-visits": "barres",
+  "chart-bar-blood-pressure": "barres",
+  "chart-bar-time-in-range": "barres",
+  "chart-bar-lab-panel": "barres",
+  "chart-line-rehab": "courbes",
+  "chart-line-survival": "courbes",
+  "chart-line-forest-plot": "courbes",
+  "chart-pie-pdc": "secteurs",
+  "chart-pie-blood-types": "secteurs",
+  "chart-pie-adherence": "secteurs",
+  "chart-radar-news2": "radar",
+  "chart-radial-coverage": "radiaux"
+ },
+ "demos": {
+  "ecg-trace": "ecg-trace-demo.tsx",
+  "body-map": "body-map-demo.tsx",
+  "medication-schedule": "medication-schedule-demo.tsx",
+  "dermatome-map": "dermatome-map-demo.tsx",
+  "anatomy-tree": "anatomy-tree-demo.tsx",
+  "scan-viewer": "scan-viewer-demo.tsx",
+  "dna-helix": "dna-helix-demo.tsx",
+  "age": "age-demo.tsx",
+  "z-scores": "z-scores-demo.tsx",
+  "reference-ranges": "reference-ranges-demo.tsx",
+  "clinical-units": "clinical-units-demo.tsx",
+  "body-measurements": "body-measurements-demo.tsx",
+  "ai-disclaimer": "ai-disclaimer-demo.tsx",
+  "clinical-citation": "clinical-citation-demo.tsx",
+  "clinical-sources": "clinical-sources-demo.tsx",
+  "differential-list": "differential-list-demo.tsx",
+  "clinician-review": "clinician-review-demo.tsx",
+  "ai-note": "ai-note-demo.tsx"
+ },
+ "excludePatterns": [],
+ "exclude": {
+  "organ-viewer": "the viewer of the organ models: without the models (own licences, not imported) it has nothing to show",
+  "molecule-viewer": "loads its structures (PDB / mmCIF datasets) from the RCSB Protein Data Bank at runtime: datasets are not imported",
+  "adrenals": "a 3D model viewer whose GLB model (own licence: CC BY, CC BY-SA or BodyParts3D) is hosted by OrganUI: models are not imported, so it has nothing to show",
+  "appendix": "a 3D model viewer whose GLB model (own licence: CC BY, CC BY-SA or BodyParts3D) is hosted by OrganUI: models are not imported, so it has nothing to show",
+  "bladder": "a 3D model viewer whose GLB model (own licence: CC BY, CC BY-SA or BodyParts3D) is hosted by OrganUI: models are not imported, so it has nothing to show",
+  "brain": "a 3D model viewer whose GLB model (own licence: CC BY, CC BY-SA or BodyParts3D) is hosted by OrganUI: models are not imported, so it has nothing to show",
+  "breast": "a 3D model viewer whose GLB model (own licence: CC BY, CC BY-SA or BodyParts3D) is hosted by OrganUI: models are not imported, so it has nothing to show",
+  "cell": "a 3D model viewer whose GLB model (own licence: CC BY, CC BY-SA or BodyParts3D) is hosted by OrganUI: models are not imported, so it has nothing to show",
+  "diaphragm": "a 3D model viewer whose GLB model (own licence: CC BY, CC BY-SA or BodyParts3D) is hosted by OrganUI: models are not imported, so it has nothing to show",
+  "ear": "a 3D model viewer whose GLB model (own licence: CC BY, CC BY-SA or BodyParts3D) is hosted by OrganUI: models are not imported, so it has nothing to show",
+  "esophagus": "a 3D model viewer whose GLB model (own licence: CC BY, CC BY-SA or BodyParts3D) is hosted by OrganUI: models are not imported, so it has nothing to show",
+  "eye": "a 3D model viewer whose GLB model (own licence: CC BY, CC BY-SA or BodyParts3D) is hosted by OrganUI: models are not imported, so it has nothing to show",
+  "gallbladder": "a 3D model viewer whose GLB model (own licence: CC BY, CC BY-SA or BodyParts3D) is hosted by OrganUI: models are not imported, so it has nothing to show",
+  "hair": "a 3D model viewer whose GLB model (own licence: CC BY, CC BY-SA or BodyParts3D) is hosted by OrganUI: models are not imported, so it has nothing to show",
+  "heart": "a 3D model viewer whose GLB model (own licence: CC BY, CC BY-SA or BodyParts3D) is hosted by OrganUI: models are not imported, so it has nothing to show",
+  "intestines": "a 3D model viewer whose GLB model (own licence: CC BY, CC BY-SA or BodyParts3D) is hosted by OrganUI: models are not imported, so it has nothing to show",
+  "joints": "a 3D model viewer whose GLB model (own licence: CC BY, CC BY-SA or BodyParts3D) is hosted by OrganUI: models are not imported, so it has nothing to show",
+  "kidneys": "a 3D model viewer whose GLB model (own licence: CC BY, CC BY-SA or BodyParts3D) is hosted by OrganUI: models are not imported, so it has nothing to show",
+  "larynx": "a 3D model viewer whose GLB model (own licence: CC BY, CC BY-SA or BodyParts3D) is hosted by OrganUI: models are not imported, so it has nothing to show",
+  "liver": "a 3D model viewer whose GLB model (own licence: CC BY, CC BY-SA or BodyParts3D) is hosted by OrganUI: models are not imported, so it has nothing to show",
+  "liver-lobule": "a 3D model viewer whose GLB model (own licence: CC BY, CC BY-SA or BodyParts3D) is hosted by OrganUI: models are not imported, so it has nothing to show",
+  "lungs": "a 3D model viewer whose GLB model (own licence: CC BY, CC BY-SA or BodyParts3D) is hosted by OrganUI: models are not imported, so it has nothing to show",
+  "lymph": "a 3D model viewer whose GLB model (own licence: CC BY, CC BY-SA or BodyParts3D) is hosted by OrganUI: models are not imported, so it has nothing to show",
+  "muscles": "a 3D model viewer whose GLB model (own licence: CC BY, CC BY-SA or BodyParts3D) is hosted by OrganUI: models are not imported, so it has nothing to show",
+  "nails": "a 3D model viewer whose GLB model (own licence: CC BY, CC BY-SA or BodyParts3D) is hosted by OrganUI: models are not imported, so it has nothing to show",
+  "nerves": "a 3D model viewer whose GLB model (own licence: CC BY, CC BY-SA or BodyParts3D) is hosted by OrganUI: models are not imported, so it has nothing to show",
+  "nose": "a 3D model viewer whose GLB model (own licence: CC BY, CC BY-SA or BodyParts3D) is hosted by OrganUI: models are not imported, so it has nothing to show",
+  "pancreas": "a 3D model viewer whose GLB model (own licence: CC BY, CC BY-SA or BodyParts3D) is hosted by OrganUI: models are not imported, so it has nothing to show",
+  "parathyroid": "a 3D model viewer whose GLB model (own licence: CC BY, CC BY-SA or BodyParts3D) is hosted by OrganUI: models are not imported, so it has nothing to show",
+  "pharynx": "a 3D model viewer whose GLB model (own licence: CC BY, CC BY-SA or BodyParts3D) is hosted by OrganUI: models are not imported, so it has nothing to show",
+  "pineal": "a 3D model viewer whose GLB model (own licence: CC BY, CC BY-SA or BodyParts3D) is hosted by OrganUI: models are not imported, so it has nothing to show",
+  "pituitary": "a 3D model viewer whose GLB model (own licence: CC BY, CC BY-SA or BodyParts3D) is hosted by OrganUI: models are not imported, so it has nothing to show",
+  "prostate": "a 3D model viewer whose GLB model (own licence: CC BY, CC BY-SA or BodyParts3D) is hosted by OrganUI: models are not imported, so it has nothing to show",
+  "salivary-glands": "a 3D model viewer whose GLB model (own licence: CC BY, CC BY-SA or BodyParts3D) is hosted by OrganUI: models are not imported, so it has nothing to show",
+  "skeleton": "a 3D model viewer whose GLB model (own licence: CC BY, CC BY-SA or BodyParts3D) is hosted by OrganUI: models are not imported, so it has nothing to show",
+  "skin": "a 3D model viewer whose GLB model (own licence: CC BY, CC BY-SA or BodyParts3D) is hosted by OrganUI: models are not imported, so it has nothing to show",
+  "spinal-cord": "a 3D model viewer whose GLB model (own licence: CC BY, CC BY-SA or BodyParts3D) is hosted by OrganUI: models are not imported, so it has nothing to show",
+  "spleen": "a 3D model viewer whose GLB model (own licence: CC BY, CC BY-SA or BodyParts3D) is hosted by OrganUI: models are not imported, so it has nothing to show",
+  "stomach": "a 3D model viewer whose GLB model (own licence: CC BY, CC BY-SA or BodyParts3D) is hosted by OrganUI: models are not imported, so it has nothing to show",
+  "teeth": "a 3D model viewer whose GLB model (own licence: CC BY, CC BY-SA or BodyParts3D) is hosted by OrganUI: models are not imported, so it has nothing to show",
+  "thymus": "a 3D model viewer whose GLB model (own licence: CC BY, CC BY-SA or BodyParts3D) is hosted by OrganUI: models are not imported, so it has nothing to show",
+  "thyroid": "a 3D model viewer whose GLB model (own licence: CC BY, CC BY-SA or BodyParts3D) is hosted by OrganUI: models are not imported, so it has nothing to show",
+  "tongue": "a 3D model viewer whose GLB model (own licence: CC BY, CC BY-SA or BodyParts3D) is hosted by OrganUI: models are not imported, so it has nothing to show",
+  "uterus": "a 3D model viewer whose GLB model (own licence: CC BY, CC BY-SA or BodyParts3D) is hosted by OrganUI: models are not imported, so it has nothing to show",
+  "vessels": "a 3D model viewer whose GLB model (own licence: CC BY, CC BY-SA or BodyParts3D) is hosted by OrganUI: models are not imported, so it has nothing to show",
+  "vestibular": "a 3D model viewer whose GLB model (own licence: CC BY, CC BY-SA or BodyParts3D) is hosted by OrganUI: models are not imported, so it has nothing to show",
+  "condition-viewer": "the viewer of the conditions, on OrganUI's 3D organ models (not imported)",
+  "abdominal-aortic-aneurysm": "a condition shown on OrganUI's 3D organ models (GLB, own licences): models are not imported, so it has nothing to show",
+  "acl-rupture": "a condition shown on OrganUI's 3D organ models (GLB, own licences): models are not imported, so it has nothing to show",
+  "acute-angle-closure-glaucoma": "a condition shown on OrganUI's 3D organ models (GLB, own licences): models are not imported, so it has nothing to show",
+  "acute-appendicitis": "a condition shown on OrganUI's 3D organ models (GLB, own licences): models are not imported, so it has nothing to show",
+  "acute-otitis-media": "a condition shown on OrganUI's 3D organ models (GLB, own licences): models are not imported, so it has nothing to show",
+  "addisons-disease": "a condition shown on OrganUI's 3D organ models (GLB, own licences): models are not imported, so it has nothing to show",
+  "autoimmune-hepatitis": "a condition shown on OrganUI's 3D organ models (GLB, own licences): models are not imported, so it has nothing to show",
+  "benign-prostatic-hyperplasia": "a condition shown on OrganUI's 3D organ models (GLB, own licences): models are not imported, so it has nothing to show",
+  "breast-cancer": "a condition shown on OrganUI's 3D organ models (GLB, own licences): models are not imported, so it has nothing to show",
+  "crohns-disease": "a condition shown on OrganUI's 3D organ models (GLB, own licences): models are not imported, so it has nothing to show",
+  "ectopic-pregnancy": "a condition shown on OrganUI's 3D organ models (GLB, own licences): models are not imported, so it has nothing to show",
+  "gallstone-disease": "a condition shown on OrganUI's 3D organ models (GLB, own licences): models are not imported, so it has nothing to show",
+  "graves-disease": "a condition shown on OrganUI's 3D organ models (GLB, own licences): models are not imported, so it has nothing to show",
+  "hodgkin-lymphoma": "a condition shown on OrganUI's 3D organ models (GLB, own licences): models are not imported, so it has nothing to show",
+  "ischaemic-stroke": "a condition shown on OrganUI's 3D organ models (GLB, own licences): models are not imported, so it has nothing to show",
+  "kidney-stones": "a condition shown on OrganUI's 3D organ models (GLB, own licences): models are not imported, so it has nothing to show",
+  "laryngeal-cancer": "a condition shown on OrganUI's 3D organ models (GLB, own licences): models are not imported, so it has nothing to show",
+  "lobar-pneumonia": "a condition shown on OrganUI's 3D organ models (GLB, own licences): models are not imported, so it has nothing to show",
+  "lumbar-disc-herniation": "a condition shown on OrganUI's 3D organ models (GLB, own licences): models are not imported, so it has nothing to show",
+  "melanoma": "a condition shown on OrganUI's 3D organ models (GLB, own licences): models are not imported, so it has nothing to show",
+  "myasthenia-gravis": "a condition shown on OrganUI's 3D organ models (GLB, own licences): models are not imported, so it has nothing to show",
+  "myocardial-infarction": "a condition shown on OrganUI's 3D organ models (GLB, own licences): models are not imported, so it has nothing to show",
+  "oesophageal-cancer": "a condition shown on OrganUI's 3D organ models (GLB, own licences): models are not imported, so it has nothing to show",
+  "pancreatic-cancer": "a condition shown on OrganUI's 3D organ models (GLB, own licences): models are not imported, so it has nothing to show",
+  "peptic-ulcer-disease": "a condition shown on OrganUI's 3D organ models (GLB, own licences): models are not imported, so it has nothing to show",
+  "pituitary-adenoma": "a condition shown on OrganUI's 3D organ models (GLB, own licences): models are not imported, so it has nothing to show",
+  "primary-hyperparathyroidism": "a condition shown on OrganUI's 3D organ models (GLB, own licences): models are not imported, so it has nothing to show",
+  "rheumatoid-arthritis": "a condition shown on OrganUI's 3D organ models (GLB, own licences): models are not imported, so it has nothing to show",
+  "utilities": "a stylesheet only (heartbeat animation, ECG paper, severity colours): no component to preview, and it would add CSS variables to the project's globals",
+  "explorer-01": "organ explorer pages on OrganUI's 3D models (not imported)",
+  "explorer-02": "organ explorer pages on OrganUI's 3D models (not imported)",
+  "explorer-03": "organ explorer pages on OrganUI's 3D models (not imported)",
+  "dashboard-01": "built from items marked « coming soon » (vital signs, lab results, patient banner, NEWS2 chart, allergy and problem lists)",
+  "dashboard-02": "built from items marked « coming soon » (vital signs, lab results, patient banner, NEWS2 chart, allergy and problem lists)"
+ },
+ "duplicates": {
+  "chart-tooltip-insulin": "the same insulin bar chart with another tooltip style that only shows on hover: nothing distinct at rest (all 9 tooltip variants left out)",
+  "chart-tooltip-insulin-line": "the same insulin bar chart with another tooltip style that only shows on hover: nothing distinct at rest (all 9 tooltip variants left out)",
+  "chart-tooltip-insulin-no-indicator": "the same insulin bar chart with another tooltip style that only shows on hover: nothing distinct at rest (all 9 tooltip variants left out)",
+  "chart-tooltip-insulin-custom-label": "the same insulin bar chart with another tooltip style that only shows on hover: nothing distinct at rest (all 9 tooltip variants left out)",
+  "chart-tooltip-insulin-label-formatter": "the same insulin bar chart with another tooltip style that only shows on hover: nothing distinct at rest (all 9 tooltip variants left out)",
+  "chart-tooltip-insulin-no-label": "the same insulin bar chart with another tooltip style that only shows on hover: nothing distinct at rest (all 9 tooltip variants left out)",
+  "chart-tooltip-insulin-formatter": "the same insulin bar chart with another tooltip style that only shows on hover: nothing distinct at rest (all 9 tooltip variants left out)",
+  "chart-tooltip-insulin-icons": "the same insulin bar chart with another tooltip style that only shows on hover: nothing distinct at rest (all 9 tooltip variants left out)",
+  "chart-area-census": "a standard stacked area chart (shadcn/ui's chart pattern) already listed (Evil Charts, vip/ui charts, Dahomey charts); only the sample data differs",
+  "chart-area-oxygen": "a standard step area chart (shadcn/ui's chart pattern) already listed (Evil Charts, vip/ui charts, Dahomey charts); only the sample data differs",
+  "chart-area-heart-rate": "a standard gradient area chart (shadcn/ui's chart pattern) already listed (Evil Charts, vip/ui charts, Dahomey charts); only the sample data differs",
+  "chart-bar-vaccinations": "a standard multiple bars chart (shadcn/ui's chart pattern) already listed (Evil Charts, vip/ui charts, Dahomey charts); only the sample data differs",
+  "chart-line-glucose": "a standard line with dots chart (shadcn/ui's chart pattern) already listed (Evil Charts, vip/ui charts, Dahomey charts); only the sample data differs",
+  "chart-line-hba1c": "a standard line with labels chart (shadcn/ui's chart pattern) already listed (Evil Charts, vip/ui charts, Dahomey charts); only the sample data differs",
+  "chart-line-insulin": "a standard step line chart (shadcn/ui's chart pattern) already listed (Evil Charts, vip/ui charts, Dahomey charts); only the sample data differs",
+  "chart-line-blood-pressure": "a standard multiple lines chart (shadcn/ui's chart pattern) already listed (Evil Charts, vip/ui charts, Dahomey charts); only the sample data differs",
+  "chart-pie-occupancy": "a standard donut with a total chart (shadcn/ui's chart pattern) already listed (Evil Charts, vip/ui charts, Dahomey charts); only the sample data differs",
+  "chart-radar-outcomes": "a standard two-series radar chart (shadcn/ui's chart pattern) already listed (Evil Charts, vip/ui charts, Dahomey charts); only the sample data differs",
+  "chart-radar-sleep": "a standard radar with a circular grid chart (shadcn/ui's chart pattern) already listed (Evil Charts, vip/ui charts, Dahomey charts); only the sample data differs",
+  "chart-radar-symptoms": "a standard radar chart (shadcn/ui's chart pattern) already listed (Evil Charts, vip/ui charts, Dahomey charts); only the sample data differs",
+  "chart-radial-steps": "a standard radial with text chart (shadcn/ui's chart pattern) already listed (Evil Charts, vip/ui charts, Dahomey charts); only the sample data differs",
+  "chart-radial-fluids": "a standard stacked radial chart (shadcn/ui's chart pattern) already listed (Evil Charts, vip/ui charts, Dahomey charts); only the sample data differs",
+  "chart-tooltip-insulin-advanced": "the same insulin bar chart with a tooltip that only shows on hover: nothing distinct at rest (all 9 tooltip variants left out)"
+ },
+ "categorySize": {
+  "aires": "md",
+  "barres": "md",
+  "courbes": "md",
+  "secteurs": "md",
+  "radar": "md",
+  "radiaux": "md",
+  "infobulles": "md"
+ },
+ "categoryWidth": {
+  "clinique": 720,
+  "imagerie": 720,
+  "ia": 640,
+  "aides": 640,
+  "aires": 800,
+  "barres": 800,
+  "courbes": 800
+ },
+ "categoryFrame": {},
+ "neutral": {
+  "Dr A. Rivera": "Dr A. Bello"
+ },
+ "fr": {
+  "anatomy-tree": [
+   "Arbre anatomique",
+   "Arborescence de structures anatomiques avec recherche, sélection et bascule de visibilité par élément, au clavier comme à la souris."
+  ],
+  "ecg-trace": [
+   "Tracé ECG en direct",
+   "Bande de rythme ECG sur papier millimétré standard, avec ondes P, QRS et T légendées, fréquence et pause ; ici un rythme sinusal synthétique généré dans le navigateur."
+  ],
+  "body-map": [
+   "Carte du corps face et dos",
+   "Silhouettes de face et de dos dont on sélectionne les régions pour noter où se situent la douleur ou les symptômes."
+  ],
+  "dna-helix": [
+   "Hélice d'ADN en 3D",
+   "Double hélice d'ADN B construite à partir d'une séquence, en 3D procédurale : paires de bases sélectionnables, rotation et zoom."
+  ],
+  "medication-schedule": [
+   "Plan de prise des médicaments",
+   "Frise quotidienne des prises avec suivi des doses (prise, oubliée) et alertes d'interactions issues des données fournies."
+  ],
+  "dermatome-map": [
+   "Carte des dermatomes",
+   "Carte du corps de face et de dos montrant la zone de peau de chaque nerf spinal, de C2 à S4-5, avec points sensitifs clés et sélection par niveau."
+  ],
+  "scan-viewer": [
+   "Visionneuse de coupes scanner et IRM",
+   "Défilement des coupes avec fenêtre et niveau, zoom et déplacement, lecture de fichiers DICOM ; démo sur un fantôme de tête généré."
+  ],
+  "ai-disclaimer": [
+   "Mention de contenu généré par IA",
+   "Bandeau qui signale un contenu rédigé par IA : le modèle, l'heure de génération et si un clinicien l'a relu."
+  ],
+  "clinical-citation": [
+   "Citation d'un élément du dossier",
+   "Pastille insérée dans une phrase qui cite l'élément du dossier sur lequel elle s'appuie (résultat, note, image, recommandation), avec aperçu au survol."
+  ],
+  "clinical-sources": [
+   "Sources d'une réponse clinique",
+   "Une ligne « 4 éléments utilisés » qui s'ouvre sur la liste des éléments du dossier qu'une réponse d'IA a consultés."
+  ],
+  "differential-list": [
+   "Diagnostics différentiels classés",
+   "Diagnostics proposés classés par confiance du modèle, chacun avec son code, sa barre de confiance et les éléments qui l'appuient."
+  ],
+  "clinician-review": [
+   "Validation par un clinicien",
+   "Validation d'un contenu rédigé par IA : approuver, refuser ou demander des changements, avec commentaire et statut."
+  ],
+  "ai-note": [
+   "Note clinique rédigée par IA",
+   "Note structurée (subjectif, objectif, évaluation, plan) dont chaque affirmation cite l'élément du dossier qui l'appuie ; le texte non sourcé est souligné en pointillé."
+  ],
+  "age": [
+   "Calcul de l'âge et de l'âge corrigé",
+   "Âge en mois et en années, âge corrigé de la prématurité et âge formaté pour les courbes, avec un petit calculateur de démonstration."
+  ],
+  "z-scores": [
+   "Z-scores et percentiles",
+   "Z-score et percentile à partir de paramètres LMS de référence ; la démo utilise des paramètres d'illustration réglés au curseur."
+  ],
+  "reference-ranges": [
+   "Valeurs de référence",
+   "Signale une valeur basse, haute ou critique par rapport à sa plage de référence et affiche la plage ; démo au curseur sur le potassium."
+  ],
+  "clinical-units": [
+   "Conversion d'unités de laboratoire",
+   "Convertit les valeurs de laboratoire entre unités conventionnelles et SI, ainsi que température, poids et taille."
+  ],
+  "body-measurements": [
+   "IMC et surface corporelle",
+   "Indice de masse corporelle avec sa catégorie OMS et surface corporelle selon Mosteller, Du Bois ou Haycock."
+  ],
+  "chart-area-ed-arrivals": [
+   "Arrivées aux urgences sur six mois",
+   "Arrivées quotidiennes aux urgences avec moyenne sur 7 jours, seuil d'afflux et évènements annotés."
+  ],
+  "chart-area-admissions": [
+   "Admissions face aux trois années passées",
+   "Admissions mensuelles tracées sur la plage des trois dernières années, comme dans les rapports de surveillance."
+  ],
+  "chart-area-glucose-profile": [
+   "Profil glycémique ambulatoire",
+   "Quatorze jours ramenés sur une journée : médiane et bandes de percentiles, avec la plage cible."
+  ],
+  "chart-bar-turnaround": [
+   "Délai des analyses urgentes",
+   "Délai quotidien des analyses de sang urgentes face à l'objectif, les jours hors objectif mis en avant."
+  ],
+  "chart-bar-appointments": [
+   "Rendez-vous manqués par mois",
+   "Taux de rendez-vous non honorés en consultation, mois par mois, face à l'objectif."
+  ],
+  "chart-bar-diagnoses": [
+   "Durée de séjour par diagnostic",
+   "Durée médiane de séjour des principaux diagnostics face à la durée attendue, en haltères."
+  ],
+  "chart-bar-ed-visits": [
+   "Prise en charge aux urgences en moins de 4 h",
+   "Part des passages aux urgences traités en moins de quatre heures, par jour de la semaine, face à l'objectif."
+  ],
+  "chart-bar-blood-pressure": [
+   "Tension artérielle sur 24 heures",
+   "Mesures ambulatoires en barres de la diastolique à la systolique, avec la baisse nocturne."
+  ],
+  "chart-bar-time-in-range": [
+   "Temps dans la cible glycémique",
+   "Temps passé dans chaque plage du capteur de glucose, semaine par semaine, en barres empilées."
+  ],
+  "chart-bar-lab-panel": [
+   "Bilan biologique sur ses plages",
+   "Chaque résultat d'un bilan placé sur sa propre plage de référence, avec signalement haut et bas."
+  ],
+  "chart-line-rehab": [
+   "Réadaptation cardiaque",
+   "Fréquence cardiaque au repos pendant la réadaptation : relevés quotidiens, moyenne sur 7 jours et étapes."
+  ],
+  "chart-line-survival": [
+   "Courbes de survie de Kaplan-Meier",
+   "Survie sans évènement de deux bras d'essai, avec censures et nombre de patients à risque."
+  ],
+  "chart-line-forest-plot": [
+   "Forest plot par sous-groupe",
+   "Rapports de risque avec intervalles de confiance à 95 % par sous-groupe, sur échelle logarithmique."
+  ],
+  "chart-pie-pdc": [
+   "Observance d'un traitement sur un an",
+   "Proportion de jours couverts par un médicament sur l'année, avec le seuil d'observance de 80 %."
+  ],
+  "chart-pie-blood-types": [
+   "Dons de sang par groupe",
+   "Dons par groupe ABO face à la population, en deux anneaux."
+  ],
+  "chart-pie-adherence": [
+   "Prises du mois en anneau",
+   "Un mois de prises biquotidiennes en anneau, chaque prise à l'heure, en retard ou oubliée."
+  ],
+  "chart-radar-news2": [
+   "Score d'alerte précoce NEWS2",
+   "Score NEWS2 calculé à partir des observations, en radar de la contribution de chaque paramètre."
+  ],
+  "chart-radial-coverage": [
+   "Couverture vaccinale",
+   "Couverture par vaccin en anneaux concentriques, face à l'objectif de 95 %."
+  ]
+ },
+ "demoPatches": {
+  "anatomy-tree": [
+   [
+    "      defaultExpandedIds=",
+    "      className=\"w-[420px] max-w-full\"\n      defaultExpandedIds="
+   ]
+  ],
+  "age": [
+   [
+    "    <div className=\"flex flex-col gap-6\">",
+    "    <div className=\"flex w-full flex-col gap-6\">"
+   ]
+  ],
+  "body-measurements": [
+   [
+    "    <div className=\"flex flex-col gap-6\">",
+    "    <div className=\"flex w-full flex-col gap-6\">"
+   ]
+  ],
+  "clinical-units": [
+   [
+    "    <div className=\"flex flex-col gap-6\">",
+    "    <div className=\"flex w-full flex-col gap-6\">"
+   ]
+  ],
+  "reference-ranges": [
+   [
+    "    <div className=\"flex flex-col gap-6\">",
+    "    <div className=\"flex w-full flex-col gap-6\">"
+   ]
+  ],
+  "z-scores": [
+   [
+    "    <div className=\"flex flex-col gap-6\">",
+    "    <div className=\"flex w-full flex-col gap-6\">"
+   ]
+  ],
+  "dermatome-map": [
+   [
+    "    <div className=\"flex flex-col gap-3\">",
+    "    <div className=\"flex w-full flex-col gap-3\">"
+   ]
+  ]
+ },
+ "chartWidth": {
+  "chart-area-ed-arrivals": 760,
+  "chart-bar-turnaround": 760,
+  "chart-line-rehab": 760
+ }
+}

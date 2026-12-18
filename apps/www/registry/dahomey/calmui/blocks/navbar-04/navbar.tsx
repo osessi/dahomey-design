@@ -1,0 +1,40 @@
+/**
+ * Navbar 04, from Calm UI (https://calmui.dev).
+ * Copyright 2025 Calm UI. MIT licence.
+ * Adapted for Dahomey Design: Dahomey tokens and paths. See THIRD_PARTY.md.
+ */
+
+import { Button } from "@/components/dahomey/button";
+import { Logo } from "./logo";
+import { NavMenu } from "./nav-menu";
+import { NavigationSheet } from "./navigation-sheet";
+
+const Navbar = () => {
+  return (
+    <nav className="fixed inset-x-4 top-6 mx-auto h-16 max-w-(--breakpoint-xl) rounded-full bg-background">
+      <div className="mx-auto flex h-full items-center justify-between px-4">
+        <Logo />
+
+        {/* Desktop Menu */}
+        <NavMenu className="hidden md:block" />
+
+        <div className="flex items-center gap-3">
+          <Button
+            className="hidden rounded-full sm:inline-flex"
+            variant="outline"
+          >
+            Sign In
+          </Button>
+          <Button className="rounded-full">Get Started</Button>
+
+          {/* Mobile Menu */}
+          <div className="md:hidden">
+            <NavigationSheet />
+          </div>
+        </div>
+      </div>
+    </nav>
+  );
+};
+
+export default Navbar;

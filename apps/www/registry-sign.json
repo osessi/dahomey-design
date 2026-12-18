@@ -1,0 +1,461 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dahomey",
+  "homepage": "https://design.dahomey.dev",
+  "items": [
+    {
+      "name": "sign-core",
+      "type": "registry:ui",
+      "title": "Signature core",
+      "description": "Shared model of the signature family: field, recipient and signature types; mapping between displayed page fractions and PDF user space (crop box offsets and /Rotate 0/90/180/270 included); signing progress (reading order, next required field, completion); recipient colours from the theme; inline icons; the Dahomey rosette; and MorphDialog, a focus-trapped modal that grows out of the element that opened it.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/sign/sign-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/sign/sign-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/sign/sign-icons.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/sign/sign-icons.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/sign/field-face.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/sign/field-face.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/sign/morph-dialog.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/sign/morph-dialog.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Signature core",
+        "description": "Shared model of the signature family: field, recipient and signature types; mapping between displayed page fractions and PDF user space (crop box offsets and /Rotate 0/90/180/270 included); signing progress (reading order, next required field, completion); recipient colours from the theme; inline icons; the Dahomey rosette; and MorphDialog, a focus-trapped modal that grows out of the element that opened it.",
+        "category": "applications",
+        "family": null,
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "signature",
+          "pdf",
+          "coordinates",
+          "model",
+          "dialog",
+          "morph"
+        ]
+      }
+    },
+    {
+      "name": "signature-pad",
+      "type": "registry:ui",
+      "title": "Signature pad",
+      "description": "Signature pad with three modes: draw (perfect-freehand strokes with real pen pressure or simulated pressure, tapered ends, undo with Ctrl+Z, clear, black or blue ink, minimum ink length), type (the name in a choice of handwriting fonts) and upload (PNG, JPG, WebP or SVG, white background removed, cropped to the ink). Produces a SignatureValue with a cropped PNG, a standalone SVG and, for drawn signatures, vector outlines. SignatureButton is a pill that morphs into the pad's dialog and back; SignatureDialog opens from any element.",
+      "dependencies": [
+        "perfect-freehand",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/sign-core.json",
+        "https://design.dahomey.dev/r/button.json",
+        "https://design.dahomey.dev/r/input.json",
+        "https://design.dahomey.dev/r/switch.json",
+        "https://design.dahomey.dev/r/tabs.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/sign/signature-export.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/sign/signature-export.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/sign/signature-pad.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/sign/signature-pad.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Signature pad",
+        "description": "Signature pad with three modes: draw (perfect-freehand strokes with real pen pressure or simulated pressure, tapered ends, undo with Ctrl+Z, clear, black or blue ink, minimum ink length), type (the name in a choice of handwriting fonts) and upload (PNG, JPG, WebP or SVG, white background removed, cropped to the ink). Produces a SignatureValue with a cropped PNG, a standalone SVG and, for drawn signatures, vector outlines. SignatureButton is a pill that morphs into the pad's dialog and back; SignatureDialog opens from any element.",
+        "category": "applications",
+        "family": "signature",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "signature",
+          "pad",
+          "draw",
+          "handwriting",
+          "canvas",
+          "freehand",
+          "upload",
+          "svg",
+          "png",
+          "morph"
+        ]
+      }
+    },
+    {
+      "name": "signing-flow",
+      "type": "registry:ui",
+      "title": "Signing flow",
+      "description": "Recipient-side signing: the PDF with the recipient's fields highlighted in their colour, other recipients' fields shown read-only, a « next field » guide that scrolls to and flags the next required field, a progress bar and remaining count, and a Finish button enabled only when every required field is filled. Signature and initials open the pad from the field itself, then reuse the adopted signature in one click; dates fill with today's date; text fields type inline; checkboxes toggle.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/sign-core.json",
+        "https://design.dahomey.dev/r/pdf-viewer.json",
+        "https://design.dahomey.dev/r/signature-pad.json",
+        "https://design.dahomey.dev/r/button.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/sign/signing-flow.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/sign/signing-flow.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Signing flow",
+        "description": "Recipient-side signing: the PDF with the recipient's fields highlighted in their colour, other recipients' fields shown read-only, a « next field » guide that scrolls to and flags the next required field, a progress bar and remaining count, and a Finish button enabled only when every required field is filled. Signature and initials open the pad from the field itself, then reuse the adopted signature in one click; dates fill with today's date; text fields type inline; checkboxes toggle.",
+        "category": "applications",
+        "family": "signature",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "signature",
+          "signing",
+          "flow",
+          "guided",
+          "pdf",
+          "fields",
+          "recipient",
+          "e-signature"
+        ]
+      }
+    },
+    {
+      "name": "pdf-viewer",
+      "type": "registry:ui",
+      "title": "PDF viewer",
+      "description": "PDF viewer on pdf.js: the library and its worker load lazily, pages render only near the viewport (sharp at any zoom and device pixel ratio, swapped in without a blank frame), a thumbnail rail, zoom steps and fit-to-width, a current-page indicator, and a per-page overlay render prop in CSS pixels. usePdfDocument loads a URL or bytes and reads every page's displayed size and PDF box.",
+      "dependencies": [
+        "pdfjs-dist"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/sign-core.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/sign/pdf-viewer.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/sign/pdf-viewer.tsx"
+        }
+      ],
+      "meta": {
+        "title": "PDF viewer",
+        "description": "PDF viewer on pdf.js: the library and its worker load lazily, pages render only near the viewport (sharp at any zoom and device pixel ratio, swapped in without a blank frame), a thumbnail rail, zoom steps and fit-to-width, a current-page indicator, and a per-page overlay render prop in CSS pixels. usePdfDocument loads a URL or bytes and reads every page's displayed size and PDF box.",
+        "category": "applications",
+        "family": "documents",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "pdf",
+          "viewer",
+          "pdfjs",
+          "thumbnails",
+          "zoom",
+          "lazy",
+          "document"
+        ]
+      }
+    },
+    {
+      "name": "pdf-field-editor",
+      "type": "registry:ui",
+      "title": "PDF field editor",
+      "description": "Place fields on a PDF: pick a recipient (each with a theme colour), then drag a field type (signature, initials, date, text, checkbox) onto a page, or pick it and click (tap on touch). Fields move and resize with corner handles, stay inside their page, and have a toolbar to reassign, toggle required, duplicate or remove. Keyboard: arrows move, Alt+arrows resize, Shift for bigger steps, Delete removes, Ctrl/Cmd+D duplicates. Positions are stored as page fractions.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/sign-core.json",
+        "https://design.dahomey.dev/r/pdf-viewer.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/sign/pdf-field-editor.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/sign/pdf-field-editor.tsx"
+        }
+      ],
+      "meta": {
+        "title": "PDF field editor",
+        "description": "Place fields on a PDF: pick a recipient (each with a theme colour), then drag a field type (signature, initials, date, text, checkbox) onto a page, or pick it and click (tap on touch). Fields move and resize with corner handles, stay inside their page, and have a toolbar to reassign, toggle required, duplicate or remove. Keyboard: arrows move, Alt+arrows resize, Shift for bigger steps, Delete removes, Ctrl/Cmd+D duplicates. Positions are stored as page fractions.",
+        "category": "applications",
+        "family": "documents",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "pdf",
+          "fields",
+          "drag",
+          "resize",
+          "editor",
+          "signature",
+          "form",
+          "placement"
+        ]
+      }
+    },
+    {
+      "name": "recipients-editor",
+      "type": "registry:ui",
+      "title": "Recipients editor",
+      "description": "Recipients editor: name, e-mail and role (signer, approver, viewer, cc) per row, a colour avatar with the signing position, drag to reorder by the handle (Motion Reorder) or move up/down with buttons, add and remove, a sequential signing-order switch, and validation (missing name, invalid or repeated e-mail) shown after each row is first left.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/sign-core.json",
+        "https://design.dahomey.dev/r/button.json",
+        "https://design.dahomey.dev/r/switch.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/sign/recipients-editor.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/sign/recipients-editor.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Recipients editor",
+        "description": "Recipients editor: name, e-mail and role (signer, approver, viewer, cc) per row, a colour avatar with the signing position, drag to reorder by the handle (Motion Reorder) or move up/down with buttons, add and remove, a sequential signing-order switch, and validation (missing name, invalid or repeated e-mail) shown after each row is first left.",
+        "category": "applications",
+        "family": "documents",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "recipients",
+          "signers",
+          "order",
+          "roles",
+          "reorder",
+          "drag",
+          "form"
+        ]
+      }
+    },
+    {
+      "name": "envelope-status",
+      "type": "registry:ui",
+      "title": "Envelope status",
+      "description": "Envelope tracking: a pure state machine (draft → pending → completed, or declined / voided) with per-recipient states (waiting → sent → viewed → signed), sequential or parallel release, viewers who only need to open the document and people in copy who receive it on completion; invalid events throw. EnvelopeStatus shows the state badge, four milestones (sent, viewed, signed, completed) filling in, each recipient with state and time, an optional remind action and the full history.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/sign-core.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/sign/envelope-machine.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/sign/envelope-machine.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/sign/envelope-status.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/sign/envelope-status.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Envelope status",
+        "description": "Envelope tracking: a pure state machine (draft → pending → completed, or declined / voided) with per-recipient states (waiting → sent → viewed → signed), sequential or parallel release, viewers who only need to open the document and people in copy who receive it on completion; invalid events throw. EnvelopeStatus shows the state badge, four milestones (sent, viewed, signed, completed) filling in, each recipient with state and time, an optional remind action and the full history.",
+        "category": "applications",
+        "family": "documents",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "envelope",
+          "status",
+          "timeline",
+          "state machine",
+          "tracking",
+          "history",
+          "signature"
+        ]
+      }
+    },
+    {
+      "name": "pdf-stamp",
+      "type": "registry:ui",
+      "title": "PDF stamp",
+      "description": "Client-side PDF stamping with pdf-lib: drawn signatures as vector paths, typed and imported ones as PNG images, dates and text in Helvetica fitted to the field, ticks as vector marks, all upright on rotated pages and offset crop boxes. Optionally appends a certificate page (envelope id, completion time, SHA-256 of the original, each recipient's sent, viewed and signed times) and sets document metadata.",
+      "dependencies": [
+        "pdf-lib"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/sign-core.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/sign/stamp-pdf.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/sign/stamp-pdf.ts"
+        }
+      ],
+      "meta": {
+        "title": "PDF stamp",
+        "description": "Client-side PDF stamping with pdf-lib: drawn signatures as vector paths, typed and imported ones as PNG images, dates and text in Helvetica fitted to the field, ticks as vector marks, all upright on rotated pages and offset crop boxes. Optionally appends a certificate page (envelope id, completion time, SHA-256 of the original, each recipient's sent, viewed and signed times) and sets document metadata.",
+        "category": "applications",
+        "family": "documents",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "pdf",
+          "stamp",
+          "pdf-lib",
+          "certificate",
+          "sha-256",
+          "signature",
+          "export"
+        ]
+      }
+    },
+    {
+      "name": "attendance-sheet",
+      "type": "registry:ui",
+      "title": "Attendance sheet",
+      "description": "Attendance sheet: participants by time slots (morning, afternoon or any), sign per cell through the signature dialog that grows out of the cell, mark absent and undo, per-slot totals with a present/absent bar, optional slot opening rule, a table on wide screens and cards on narrow ones, and a PDF export (pdf-lib, A4 landscape, signatures embedded, totals, paging).",
+      "dependencies": [
+        "pdf-lib",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/sign-core.json",
+        "https://design.dahomey.dev/r/signature-pad.json",
+        "https://design.dahomey.dev/r/button.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/sign/attendance-pdf.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/sign/attendance-pdf.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/sign/attendance-sheet.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/sign/attendance-sheet.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Attendance sheet",
+        "description": "Attendance sheet: participants by time slots (morning, afternoon or any), sign per cell through the signature dialog that grows out of the cell, mark absent and undo, per-slot totals with a present/absent bar, optional slot opening rule, a table on wide screens and cards on narrow ones, and a PDF export (pdf-lib, A4 landscape, signatures embedded, totals, paging).",
+        "category": "applications",
+        "family": "emargement",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "attendance",
+          "emargement",
+          "training",
+          "sessions",
+          "slots",
+          "signature",
+          "pdf",
+          "export"
+        ]
+      }
+    },
+    {
+      "name": "qr-card",
+      "type": "registry:ui",
+      "title": "QR card",
+      "description": "QR code card: an SVG QR code (rounded modules, rounded finder eyes, quiet zone, dark ink on paper for reliable scanning) from the MIT qrcode encoder, a short code in mono, and actions: show large in a dialog that grows from the code, download SVG or PNG (1024 px), print on its own page, copy the link. qrSvg and qrMatrix are exported.",
+      "dependencies": [
+        "qrcode"
+      ],
+      "devDependencies": [
+        "@types/qrcode"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/sign-core.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/sign/qr-card.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/sign/qr-card.tsx"
+        }
+      ],
+      "meta": {
+        "title": "QR card",
+        "description": "QR code card: an SVG QR code (rounded modules, rounded finder eyes, quiet zone, dark ink on paper for reliable scanning) from the MIT qrcode encoder, a short code in mono, and actions: show large in a dialog that grows from the code, download SVG or PNG (1024 px), print on its own page, copy the link. qrSvg and qrMatrix are exported.",
+        "category": "applications",
+        "family": "emargement",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "qr",
+          "qr code",
+          "attendance",
+          "verification",
+          "print",
+          "svg",
+          "png"
+        ]
+      }
+    },
+    {
+      "name": "document-verify",
+      "type": "registry:ui",
+      "title": "Document verify",
+      "description": "Public document check: enter a code (normalised to capitals) or scan the QR code with the camera where BarcodeDetector exists; the verify callback returns valid, pending, revoked or unknown. Valid lands the rosette like a stamp with a spreading ink ring; refused shakes once. Then the registry extract: kind, reference, issue date and one block per field (capitals, or fixed-width figures), grouped by holder and subject.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/sign-core.json",
+        "https://design.dahomey.dev/r/button.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/sign/document-verify.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/sign/document-verify.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Document verify",
+        "description": "Public document check: enter a code (normalised to capitals) or scan the QR code with the camera where BarcodeDetector exists; the verify callback returns valid, pending, revoked or unknown. Valid lands the rosette like a stamp with a spreading ink ring; refused shakes once. Then the registry extract: kind, reference, issue date and one block per field (capitals, or fixed-width figures), grouped by holder and subject.",
+        "category": "applications",
+        "family": "verification",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "verification",
+          "document",
+          "qr",
+          "authenticity",
+          "certificate",
+          "registry",
+          "public"
+        ]
+      }
+    }
+  ]
+}

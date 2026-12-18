@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Demo package of Dahomey Design (fictional content): three SCOs, SCORM 2004 4th edition. -->
+<manifest identifier="dahomey-demo-hameconnage" version="1"
+  xmlns="http://www.imsglobal.org/xsd/imscp_v1p1"
+  xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_v1p3"
+  xmlns:adlseq="http://www.adlnet.org/xsd/adlseq_v1p3"
+  xmlns:adlnav="http://www.adlnet.org/xsd/adlnav_v1p3"
+  xmlns:imsss="http://www.imsglobal.org/xsd/imsss">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>2004 4th Edition</schemaversion>
+  </metadata>
+  <organizations default="org">
+    <organization identifier="org">
+      <title>Hameçonnage : les bons réflexes</title>
+      <item identifier="reperer" identifierref="res-reperer"><title>Repérer un message piégé</title></item>
+      <item identifier="verifier" identifierref="res-verifier"><title>Vérifier un lien</title></item>
+      <item identifier="evaluation" identifierref="res-evaluation"><title>Évaluation</title></item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="res-reperer" type="webcontent" adlcp:scormType="sco" href="sco-1.html"><file href="sco-1.html"/><file href="course.css"/><file href="course.js"/></resource>
+    <resource identifier="res-verifier" type="webcontent" adlcp:scormType="sco" href="sco-2.html"><file href="sco-2.html"/><file href="course.css"/><file href="course.js"/></resource>
+    <resource identifier="res-evaluation" type="webcontent" adlcp:scormType="sco" href="sco-3.html"><file href="sco-3.html"/><file href="course.css"/><file href="course.js"/></resource>
+  </resources>
+</manifest>

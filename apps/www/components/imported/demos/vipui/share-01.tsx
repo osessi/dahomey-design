@@ -1,0 +1,17 @@
+"use client";
+
+/**
+ * Partage d'un document demo, from vip/ui (https://vip-ui.dev).
+ * Copyright (c) 2026 vip/ui contributors. MIT licence.
+ * Adapted for Dahomey Design: Dahomey tokens and paths. See THIRD_PARTY.md.
+ */
+
+import { SharePage } from "@/registry/dahomey/vipui/blocks/share-01/share-page";
+
+export default function Demo() {
+  return (
+    <div className="h-[820px] w-[1280px] overflow-hidden bg-background">
+      <SharePage />
+    </div>
+  );
+}

@@ -1,0 +1,2644 @@
+{
+ "id": "onlytype",
+ "name": "0nlyType",
+ "homepage": "https://thedirectors.agency/ui",
+ "licence": {
+  "spdx": "MIT",
+  "copyright": "Copyright (c) 2026 Sanjay Kumar",
+  "url": "https://github.com/luv-jeri/0nlyType"
+ },
+ "page": {
+  "route": "0nlytype",
+  "title": "0nlyType",
+  "section": "composants",
+  "icon": "onlytype",
+  "lead": "Un système où la typographie fait tout : une voix grotesque et une expression en italique, des filets, des crochets, des gestes qui se dessinent. Ses couleurs suivent ton thème ; ses deux polices (Archivo et Bodoni Moda, OFL) viennent avec."
+ },
+ "preview": {
+  "size": "md",
+  "interactive": true,
+  "width": 520
+ },
+ "count": 112,
+ "categories": [
+  {
+   "id": "actions",
+   "label": "Actions",
+   "count": 12
+  },
+  {
+   "id": "formulaires",
+   "label": "Formulaires",
+   "count": 18
+  },
+  {
+   "id": "navigation",
+   "label": "Navigation",
+   "count": 9
+  },
+  {
+   "id": "mise-en-page",
+   "label": "Mise en page",
+   "count": 20
+  },
+  {
+   "id": "donnees",
+   "label": "Données",
+   "count": 16
+  },
+  {
+   "id": "conversation",
+   "label": "Conversation",
+   "count": 6
+  },
+  {
+   "id": "retours",
+   "label": "Retours",
+   "count": 9
+  },
+  {
+   "id": "typographie",
+   "label": "Typographie",
+   "count": 12
+  },
+  {
+   "id": "signes",
+   "label": "Signes",
+   "count": 9
+  },
+  {
+   "id": "fondations",
+   "label": "Fondations",
+   "count": 1
+  }
+ ],
+ "items": [
+  {
+   "slug": "core",
+   "name": "ot-core",
+   "title": "0nlyType core",
+   "description": "0nlyType tokens, the default font pair, the reset and the base pieces, with a Tailwind v4 theme bridge.",
+   "category": "fondations",
+   "file": "lib/utils.ts",
+   "files": [
+    "lib/utils.ts",
+    "lib/chart-index.ts",
+    "lib/menu-room.ts",
+    "lib/number.ts",
+    "lib/refs.ts",
+    "lib/roll.ts",
+    "lib/rove.ts",
+    "lib/use-digit-roll.ts",
+    "lib/use-form-presentation.ts",
+    "styles/tokens.css",
+    "styles/fonts.css",
+    "styles/base.css",
+    "styles/FONT-NOTICES.md",
+    "styles/LICENCE-0nlytype.md"
+   ],
+   "exportName": null,
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": false,
+   "preview": false,
+   "usage": "out-motion"
+  },
+  {
+   "slug": "link",
+   "name": "ot-link",
+   "title": "Link",
+   "description": "One link: a hairline underline at rest, and pointing at it, focusing it or holding its card open draws a highlighter stroke through the whole word, on from the left and off to the right.",
+   "category": "actions",
+   "file": "ui/link.tsx",
+   "files": [
+    "ui/link.tsx"
+   ],
+   "exportName": "Link",
+   "dependencies": [
+    "@radix-ui/react-slot"
+   ],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-sommaires"
+  },
+  {
+   "slug": "meta",
+   "name": "ot-meta",
+   "title": "Meta",
+   "description": "A frame row: small words held apart by hairlines that stretch to fill the row.",
+   "category": "typographie",
+   "file": "ui/meta.tsx",
+   "files": [
+    "ui/meta.tsx"
+   ],
+   "exportName": "Meta",
+   "dependencies": [],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-typographie"
+  },
+  {
+   "slug": "kbd",
+   "name": "ot-kbd",
+   "title": "Kbd",
+   "description": "A key, drawn as the corners of its cap. Pressed, the corners close into the whole cap and it goes down a little.",
+   "category": "actions",
+   "file": "ui/kbd.tsx",
+   "files": [
+    "ui/kbd.tsx"
+   ],
+   "exportName": "Kbd",
+   "dependencies": [],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-clavier"
+  },
+  {
+   "slug": "corners",
+   "name": "ot-corners",
+   "title": "Corners",
+   "description": "Four corner marks: a frame that doesn't close.",
+   "category": "mise-en-page",
+   "file": "ui/corners.tsx",
+   "files": [
+    "ui/corners.tsx"
+   ],
+   "exportName": "Corners",
+   "dependencies": [
+    "@radix-ui/react-slot"
+   ],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-bento"
+  },
+  {
+   "slug": "button",
+   "name": "ot-button",
+   "title": "Button",
+   "description": "One family of three (a statement in an ink block, a bracket that steps apart, a quiet line that redraws), four heroes for the big call to action (overture, crescendo, stave and ink), and two measures: space and repeat. Nothing moves its neighbours.",
+   "category": "actions",
+   "file": "ui/button.tsx",
+   "files": [
+    "ui/button.tsx",
+    "styles/button.css"
+   ],
+   "exportName": "Button",
+   "dependencies": [
+    "@radix-ui/react-slot"
+   ],
+   "needs": [
+    "core",
+    "spinner"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-boutons"
+  },
+  {
+   "slug": "spinner",
+   "name": "ot-spinner",
+   "title": "Spinner",
+   "description": "The wait, written the way a score writes it: periods, a round, a metronome, a fermata, a breath, a rising chord, or the word itself being inked.",
+   "category": "retours",
+   "file": "ui/spinner.tsx",
+   "files": [
+    "ui/spinner.tsx",
+    "styles/spinner.css"
+   ],
+   "exportName": "Spinner",
+   "dependencies": [],
+   "needs": [
+    "core"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ch-interface"
+  },
+  {
+   "slug": "checkbox",
+   "name": "ot-checkbox",
+   "title": "Checkbox",
+   "description": "No box. The words are the control, and checking strikes them through in the accent.",
+   "category": "formulaires",
+   "file": "ui/checkbox.tsx",
+   "files": [
+    "ui/checkbox.tsx",
+    "styles/checkbox.css"
+   ],
+   "exportName": "Checkbox",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "fraction"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-cases"
+  },
+  {
+   "slug": "fraction",
+   "name": "ot-fraction",
+   "title": "Fraction",
+   "description": "A count set as a display fraction: yours large in italic, the total small beside it, a pen stroke between. A changed number turns over.",
+   "category": "donnees",
+   "file": "ui/fraction.tsx",
+   "files": [
+    "ui/fraction.tsx"
+   ],
+   "exportName": "Fraction",
+   "dependencies": [],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-nombres"
+  },
+  {
+   "slug": "radio-group",
+   "name": "ot-radio-group",
+   "title": "Radio group",
+   "description": "Words in a row. The one you choose turns italic, because it's yours now. One dot glides beneath it along a slur, or the italic itself slides through the words to it and sets a full stop after it. A ballot cross can be written after it, or, in a heavy column, its italic swells.",
+   "category": "formulaires",
+   "file": "ui/radio-group.tsx",
+   "files": [
+    "ui/radio-group.tsx",
+    "styles/radio-group.css"
+   ],
+   "exportName": "RadioGroup",
+   "dependencies": [],
+   "needs": [
+    "core"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-cases"
+  },
+  {
+   "slug": "dial",
+   "name": "ot-dial",
+   "title": "Dial",
+   "description": "A number you turn to. The arc sets a few on a half circle and rolls to your choice; the tuner is a long scale on the rim of a wheel you turn by hand, by scroll or by key, and your number reads above it in italic. Dynamics sets the number at the size of its loudness, from niente to fff; the tumbler sets a whole number figure by figure, like the wheels of a lock.",
+   "category": "formulaires",
+   "file": "ui/dial.tsx",
+   "files": [
+    "ui/dial.tsx",
+    "styles/dial.css"
+   ],
+   "exportName": "Dial",
+   "dependencies": [],
+   "needs": [
+    "core"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-nombres"
+  },
+  {
+   "slug": "picks",
+   "name": "ot-picks",
+   "title": "Picks",
+   "description": "A list of choices that carry their own content. The one you took turns italic, and either a dot slides to it along a plucked string its initial hangs in the margin like a rubricated capital, its name lies faint behind the list, or two registration crosses mark its corners.",
+   "category": "formulaires",
+   "file": "ui/picks.tsx",
+   "files": [
+    "ui/picks.tsx",
+    "styles/picks.css"
+   ],
+   "exportName": "Picks",
+   "dependencies": [],
+   "needs": [
+    "core"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-listes"
+  },
+  {
+   "slug": "switch",
+   "name": "ot-switch",
+   "title": "Switch",
+   "description": "A sentence whose last word you can change. The state rolls between on and off in italic, and the full stop answers: a dot when on, a ring when off.",
+   "category": "formulaires",
+   "file": "ui/switch.tsx",
+   "files": [
+    "ui/switch.tsx",
+    "styles/switch.css"
+   ],
+   "exportName": "Switch",
+   "dependencies": [],
+   "needs": [
+    "core"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-interrupteurs"
+  },
+  {
+   "slug": "slider",
+   "name": "ot-slider",
+   "title": "Slider",
+   "description": "A ruler with a hand. The value is drawn as a dimension from zero with your number in italic in the gap, or runs through the label's spread letters, or makes the label as loud as the value.",
+   "category": "formulaires",
+   "file": "ui/slider.tsx",
+   "files": [
+    "ui/slider.tsx",
+    "styles/slider.css"
+   ],
+   "exportName": "Slider",
+   "dependencies": [],
+   "needs": [
+    "core"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-curseurs"
+  },
+  {
+   "slug": "field",
+   "name": "ot-field",
+   "title": "Field",
+   "description": "No box, only a baseline. Your words arrive in italic, focus draws the accent from where you touched, and an error hangs from the line as a callout. Or your words are overprinted on a heavy label, or signed on a form's line.",
+   "category": "formulaires",
+   "file": "ui/field.tsx",
+   "files": [
+    "ui/field.tsx",
+    "styles/field.css"
+   ],
+   "exportName": "Field",
+   "dependencies": [],
+   "needs": [
+    "core"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-champs"
+  },
+  {
+   "slug": "select",
+   "name": "ot-select",
+   "title": "Select",
+   "description": "A choice set inside a sentence: the chosen word is yours, italic over a hairline. It can be reset from the last word's letters, or wear the other choices above it as ruby.",
+   "category": "formulaires",
+   "file": "ui/select.tsx",
+   "files": [
+    "ui/select.tsx",
+    "styles/select.css"
+   ],
+   "exportName": "Select",
+   "dependencies": [],
+   "needs": [
+    "core"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-listes"
+  },
+  {
+   "slug": "tabs",
+   "name": "ot-tabs",
+   "title": "Tabs",
+   "description": "Words with their counts raised. A line inches to the one in view and the count of what's showing sinks into the rule; or the chosen word takes its width from the others; or the rule beside a stack of words opens onto the panel.",
+   "category": "navigation",
+   "file": "ui/tabs.tsx",
+   "files": [
+    "ui/tabs.tsx",
+    "styles/tabs.css"
+   ],
+   "exportName": "Tabs",
+   "dependencies": [
+    "@radix-ui/react-tabs"
+   ],
+   "needs": [
+    "core"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-onglets"
+  },
+  {
+   "slug": "pagination",
+   "name": "ot-pagination",
+   "title": "Pagination",
+   "description": "Numbers with a dot beneath each, weight falling away from the current page and its accent dot; or a folio, the page over its total; the neighbours, by name; every page as a barcode's line; or an alphabet set as one word.",
+   "category": "navigation",
+   "file": "ui/pagination.tsx",
+   "files": [
+    "ui/pagination.tsx",
+    "ui/pagination-barcode.tsx",
+    "styles/pagination.css"
+   ],
+   "exportName": "Pagination",
+   "dependencies": [
+    "@radix-ui/react-slot"
+   ],
+   "needs": [
+    "core"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-pagination"
+  },
+  {
+   "slug": "breadcrumb",
+   "name": "ot-breadcrumb",
+   "title": "Breadcrumb",
+   "description": "The path, divided by drawn hairlines leaning like slashes; or a stair that ends in the large italic of where you are; or a long path with a full stop for each step left out.",
+   "category": "navigation",
+   "file": "ui/breadcrumb.tsx",
+   "files": [
+    "ui/breadcrumb.tsx",
+    "styles/breadcrumb.css"
+   ],
+   "exportName": "Breadcrumb",
+   "dependencies": [
+    "@radix-ui/react-slot"
+   ],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-fil"
+  },
+  {
+   "slug": "accordion",
+   "name": "ot-accordion",
+   "title": "Accordion",
+   "description": "Questions you open. Ruled off, with a plus that winds into a cross as the question swells into a heading; or run in with their answers like a book's paragraphs; glossed in the outer column; or stood side by side as columns that widen.",
+   "category": "mise-en-page",
+   "file": "ui/accordion.tsx",
+   "files": [
+    "ui/accordion.tsx",
+    "styles/accordion.css"
+   ],
+   "exportName": "Accordion",
+   "dependencies": [],
+   "needs": [
+    "core"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-accordeons"
+  },
+  {
+   "slug": "rows",
+   "name": "ot-rows",
+   "title": "Rows",
+   "description": "An index of hairline-separated rows. The one you point at reverses out of ink and steps forward with an arrow; or repeats are set as ditto marks; or a ring before each row fills once you have been there.",
+   "category": "mise-en-page",
+   "file": "ui/rows.tsx",
+   "files": [
+    "ui/rows.tsx",
+    "styles/rows.css"
+   ],
+   "exportName": "Rows",
+   "dependencies": [
+    "@radix-ui/react-slot"
+   ],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-bento"
+  },
+  {
+   "slug": "calendar",
+   "name": "ot-calendar",
+   "title": "Calendar",
+   "description": "A month drawn as time, after the \"28 December\" poster: a huge numeral, then a large disc for every day, ink for the days gone, the accent for today, rings for the days to come, and half-moons for the wait. The ruler draws the same month as one measured line; the ghost sets the days against the date huge and faint behind them; the parenthesis runs the month as a line of figures with the wait in parentheses.",
+   "category": "formulaires",
+   "file": "ui/calendar.tsx",
+   "files": [
+    "ui/calendar.tsx",
+    "styles/calendar.css"
+   ],
+   "exportName": "Calendar",
+   "dependencies": [],
+   "needs": [
+    "core"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "c-selecteurs"
+  },
+  {
+   "slug": "badge",
+   "name": "ot-badge",
+   "title": "Badge",
+   "description": "The one rounded shape: a hairline pill for a tag or a status; or tags written as one list in the italic; or a seal with its legend set round a ring.",
+   "category": "retours",
+   "file": "ui/badge.tsx",
+   "files": [
+    "ui/badge.tsx",
+    "styles/badge.css"
+   ],
+   "exportName": "Badge",
+   "dependencies": [],
+   "needs": [
+    "core"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-badges"
+  },
+  {
+   "slug": "note",
+   "name": "ot-note",
+   "title": "Note",
+   "description": "Marginalia: a dotted term, and a leader line that draws out to its note; or a gloss set over the word; an abbreviation that opens into its words; or a word struck through and rewritten.",
+   "category": "retours",
+   "file": "ui/note.tsx",
+   "files": [
+    "ui/note.tsx",
+    "styles/note.css"
+   ],
+   "exportName": "Note",
+   "dependencies": [],
+   "needs": [
+    "core"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-typographie"
+  },
+  {
+   "slug": "progress",
+   "name": "ot-progress",
+   "title": "Progress",
+   "description": "How far something you started has got: a hairline and an italic percentage, the words themselves inking in, one ring per item, a pair of parentheses closing on the words, or a tally. Done, a full stop lands.",
+   "category": "donnees",
+   "file": "ui/progress.tsx",
+   "files": [
+    "ui/progress.tsx",
+    "styles/progress.css"
+   ],
+   "exportName": "Progress",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "fraction"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-progression"
+  },
+  {
+   "slug": "toast",
+   "name": "ot-toast",
+   "title": "Toast",
+   "description": "One line rises from the bottom-left; a fermata held over its last word empties while it stays.",
+   "category": "retours",
+   "file": "ui/toast.tsx",
+   "files": [
+    "ui/toast.tsx",
+    "styles/toast.css"
+   ],
+   "exportName": "Toast",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "button"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-notifications"
+  },
+  {
+   "slug": "dialog",
+   "name": "ot-dialog",
+   "title": "Dialog",
+   "description": "The question, set large, with two plain answers. The page holds still behind it.",
+   "category": "mise-en-page",
+   "file": "ui/dialog.tsx",
+   "files": [
+    "ui/dialog.tsx",
+    "styles/dialog.css"
+   ],
+   "exportName": "Dialog",
+   "dependencies": [
+    "@radix-ui/react-slot"
+   ],
+   "needs": [
+    "core",
+    "scrollbar"
+   ],
+   "review": [
+    "gradient",
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-fenetres"
+  },
+  {
+   "slug": "empty",
+   "name": "ot-empty",
+   "title": "Empty",
+   "description": "An invitation to act, not an apology: what is missing, and the one thing to do about it. Under half a zero, under the score's tacet, or on a page left blank on purpose.",
+   "category": "retours",
+   "file": "ui/empty.tsx",
+   "files": [
+    "ui/empty.tsx",
+    "styles/empty.css"
+   ],
+   "exportName": "Empty",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "button"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-vides"
+  },
+  {
+   "slug": "toggle",
+   "name": "ot-toggle",
+   "title": "Toggle",
+   "description": "A word you can hold down. Held, it's yours and turns italic: under a fermata's arc and dot, behind a pen that inks the tenuto's line, with a small note hung beside it, or set on its drawn guides.",
+   "category": "actions",
+   "file": "ui/toggle.tsx",
+   "files": [
+    "ui/toggle.tsx",
+    "styles/toggle.css"
+   ],
+   "exportName": "Toggle",
+   "dependencies": [
+    "@radix-ui/react-toggle"
+   ],
+   "needs": [
+    "core"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-interrupteurs"
+  },
+  {
+   "slug": "toggle-group",
+   "name": "ot-toggle-group",
+   "title": "Toggle group",
+   "description": "Words in a row you can hold down, one or many; held neighbours are tied under one slur or share one pair of parentheses, held words are numbered in the order you held them, or cross into the margin.",
+   "category": "actions",
+   "file": "ui/toggle-group.tsx",
+   "files": [
+    "ui/toggle-group.tsx",
+    "styles/toggle-group.css"
+   ],
+   "exportName": "ToggleGroup",
+   "dependencies": [
+    "@radix-ui/react-toggle-group"
+   ],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-segmentes"
+  },
+  {
+   "slug": "button-group",
+   "name": "ot-button-group",
+   "title": "Button group",
+   "description": "A set of actions, drawn three ways: one pair of parentheses with hairlines between, a narrow column with a dash hung in the margin, or a list written into the sentence around it.",
+   "category": "actions",
+   "file": "ui/button-group.tsx",
+   "files": [
+    "ui/button-group.tsx",
+    "styles/button-group.css"
+   ],
+   "exportName": "ButtonGroup",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "button"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-boutons"
+  },
+  {
+   "slug": "input-group",
+   "name": "ot-input-group",
+   "title": "Input group",
+   "description": "Ours in roman, yours in italic, on one line. The accent draws only under the part you type. Or your figure stands large with our words stacked beside it, or an arrow leads from your words to the action.",
+   "category": "formulaires",
+   "file": "ui/input-group.tsx",
+   "files": [
+    "ui/input-group.tsx",
+    "styles/input-group.css"
+   ],
+   "exportName": "InputGroup",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "button",
+    "field"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-champs"
+  },
+  {
+   "slug": "input-otp",
+   "name": "ot-input-otp",
+   "title": "Input OTP",
+   "description": "A one-time code on short baselines, three and three. Digits drop in as you type; whole, the lines ink in turn. Or the code closes up into one figure, or is read back in words under its digits.",
+   "category": "formulaires",
+   "file": "ui/input-otp.tsx",
+   "files": [
+    "ui/input-otp.tsx",
+    "styles/input-otp.css"
+   ],
+   "exportName": "InputOTP",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "field"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-code"
+  },
+  {
+   "slug": "combobox",
+   "name": "ot-combobox",
+   "title": "Combobox",
+   "description": "A field that suggests. Type and the letters you typed are marked in each match, the suggestions arrive in turn, and what you chose sits on the line in italic; with multiple, your choices are written there as one sentence.",
+   "category": "formulaires",
+   "file": "ui/combobox.tsx",
+   "files": [
+    "ui/combobox.tsx",
+    "styles/combobox.css"
+   ],
+   "exportName": "Combobox",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "badge",
+    "command",
+    "field",
+    "popover"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-listes"
+  },
+  {
+   "slug": "popover",
+   "name": "ot-popover",
+   "title": "Popover",
+   "description": "A panel hung from what opened it, on a leader line. Escape or a click elsewhere puts it away.",
+   "category": "mise-en-page",
+   "file": "ui/popover.tsx",
+   "files": [
+    "ui/popover.tsx",
+    "styles/popover.css"
+   ],
+   "exportName": "Popover",
+   "dependencies": [
+    "@radix-ui/react-popover"
+   ],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-menus"
+  },
+  {
+   "slug": "context-menu",
+   "name": "ot-context-menu",
+   "title": "Context menu",
+   "description": "The same list of words, opened where you pressed and spreading from that point like ink.",
+   "category": "actions",
+   "file": "ui/context-menu.tsx",
+   "files": [
+    "ui/context-menu.tsx",
+    "styles/context-menu.css"
+   ],
+   "exportName": "ContextMenu",
+   "dependencies": [
+    "@radix-ui/react-context-menu"
+   ],
+   "needs": [
+    "core",
+    "dropdown-menu",
+    "popover"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-menus"
+  },
+  {
+   "slug": "dropdown-menu",
+   "name": "ot-dropdown-menu",
+   "title": "Dropdown menu",
+   "description": "A list of words on the popover panel; the one you point at is marked with the highlighter.",
+   "category": "actions",
+   "file": "ui/dropdown-menu.tsx",
+   "files": [
+    "ui/dropdown-menu.tsx",
+    "styles/dropdown-menu.css"
+   ],
+   "exportName": "DropdownMenu",
+   "dependencies": [
+    "@radix-ui/react-dropdown-menu"
+   ],
+   "needs": [
+    "core",
+    "kbd",
+    "popover"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-menus"
+  },
+  {
+   "slug": "menubar",
+   "name": "ot-menubar",
+   "title": "Menubar",
+   "description": "A frame row of words on a hairline; opening a word folds the line down into a pocket that holds its menu.",
+   "category": "actions",
+   "file": "ui/menubar.tsx",
+   "files": [
+    "ui/menubar.tsx",
+    "styles/menubar.css"
+   ],
+   "exportName": "Menubar",
+   "dependencies": [
+    "@radix-ui/react-menubar"
+   ],
+   "needs": [
+    "core",
+    "dropdown-menu",
+    "popover"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-docks"
+  },
+  {
+   "slug": "navigation-menu",
+   "name": "ot-navigation-menu",
+   "title": "Navigation menu",
+   "description": "Small words open a panel of large names, the scale contrast of a poster; or a contents page with one name set as the headline; or the names opened into the line itself.",
+   "category": "navigation",
+   "file": "ui/navigation-menu.tsx",
+   "files": [
+    "ui/navigation-menu.tsx",
+    "styles/navigation-menu.css"
+   ],
+   "exportName": "NavigationMenu",
+   "dependencies": [
+    "@radix-ui/react-navigation-menu"
+   ],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-menus"
+  },
+  {
+   "slug": "command",
+   "name": "ot-command",
+   "title": "Command",
+   "description": "What you type is set as large as a headline, in italic. Matches are marked; the chosen row steps forward. Or every row set on one axis at its match, as a mesostic; or the groups run on, as a book's index.",
+   "category": "actions",
+   "file": "ui/command.tsx",
+   "files": [
+    "ui/command.tsx",
+    "styles/command.css"
+   ],
+   "exportName": "Command",
+   "dependencies": [
+    "@radix-ui/react-dialog",
+    "cmdk"
+   ],
+   "needs": [
+    "core",
+    "scrollbar"
+   ],
+   "review": [
+    "gradient",
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-commandes"
+  },
+  {
+   "slug": "sidebar",
+   "name": "ot-sidebar",
+   "title": "Sidebar",
+   "description": "A column of words beside the work. Folded, it becomes a ruler: a numeral for each group, a tick for each link, and the name comes out into the margin when you point at it.",
+   "category": "navigation",
+   "file": "ui/sidebar.tsx",
+   "files": [
+    "ui/sidebar.tsx",
+    "styles/sidebar.css"
+   ],
+   "exportName": "Sidebar",
+   "dependencies": [
+    "@radix-ui/react-slot"
+   ],
+   "needs": [
+    "core",
+    "button",
+    "scrollbar",
+    "sheet"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-laterales"
+  },
+  {
+   "slug": "card",
+   "name": "ot-card",
+   "title": "Card",
+   "description": "A column under a rule, not a box. Point at it and an ink stroke passes along the rule.",
+   "category": "mise-en-page",
+   "file": "ui/card.tsx",
+   "files": [
+    "ui/card.tsx",
+    "styles/card.css"
+   ],
+   "exportName": "Card",
+   "dependencies": [
+    "@radix-ui/react-slot"
+   ],
+   "needs": [
+    "core",
+    "meta"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-cartes"
+  },
+  {
+   "slug": "hover-card",
+   "name": "ot-hover-card",
+   "title": "Hover card",
+   "description": "Point at a name and wait a moment: a card opens with the name set large and cropped by its edge.",
+   "category": "mise-en-page",
+   "file": "ui/hover-card.tsx",
+   "files": [
+    "ui/hover-card.tsx",
+    "styles/hover-card.css"
+   ],
+   "exportName": "HoverCard",
+   "dependencies": [
+    "@radix-ui/react-hover-card"
+   ],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-infobulles"
+  },
+  {
+   "slug": "tooltip",
+   "name": "ot-tooltip",
+   "title": "Tooltip",
+   "description": "A whisper in parentheses above the thing it names.",
+   "category": "mise-en-page",
+   "file": "ui/tooltip.tsx",
+   "files": [
+    "ui/tooltip.tsx",
+    "styles/tooltip.css"
+   ],
+   "exportName": "Tooltip",
+   "dependencies": [
+    "@radix-ui/react-tooltip"
+   ],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-infobulles"
+  },
+  {
+   "slug": "sheet",
+   "name": "ot-sheet",
+   "title": "Sheet",
+   "description": "A page slid in from the edge, its title running up the spine like a book's; or a row that unfolds into its page.",
+   "category": "mise-en-page",
+   "file": "ui/sheet.tsx",
+   "files": [
+    "ui/sheet.tsx",
+    "styles/sheet.css"
+   ],
+   "exportName": "Sheet",
+   "dependencies": [
+    "@radix-ui/react-slot"
+   ],
+   "needs": [
+    "core",
+    "dialog"
+   ],
+   "review": [
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-fenetres"
+  },
+  {
+   "slug": "drawer",
+   "name": "ot-drawer",
+   "title": "Drawer",
+   "description": "A sheet from below, lifted by the fermata's arc. Drag the arc down to put it away.",
+   "category": "mise-en-page",
+   "file": "ui/drawer.tsx",
+   "files": [
+    "ui/drawer.tsx",
+    "styles/drawer.css"
+   ],
+   "exportName": "Drawer",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "dialog",
+    "fraction"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-fenetres"
+  },
+  {
+   "slug": "collapsible",
+   "name": "ot-collapsible",
+   "title": "Collapsible",
+   "description": "A list that ends in the rest of itself: the words \"and 4 more\" are the control.",
+   "category": "mise-en-page",
+   "file": "ui/collapsible.tsx",
+   "files": [
+    "ui/collapsible.tsx",
+    "styles/collapsible.css"
+   ],
+   "exportName": "Collapsible",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "button"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-accordeons"
+  },
+  {
+   "slug": "resizable",
+   "name": "ot-resizable",
+   "title": "Resizable",
+   "description": "Panes and the rule between them. Take the rule and it inks; while you hold it, each pane's share is drawn as a dimension.",
+   "category": "mise-en-page",
+   "file": "ui/resizable.tsx",
+   "files": [
+    "ui/resizable.tsx",
+    "styles/resizable.css"
+   ],
+   "exportName": "ResizablePanelGroup",
+   "dependencies": [
+    "@chenglou/pretext"
+   ],
+   "needs": [
+    "core"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-bento"
+  },
+  {
+   "slug": "scroll-area",
+   "name": "ot-scroll-area",
+   "title": "Scroll area",
+   "description": "A rule appears at an edge only while there's more beyond it, and leaves when you reach the end.",
+   "category": "mise-en-page",
+   "file": "ui/scroll-area.tsx",
+   "files": [
+    "ui/scroll-area.tsx",
+    "styles/scroll-area.css"
+   ],
+   "exportName": "ScrollArea",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "scrollbar"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-bento"
+  },
+  {
+   "slug": "scrollbar",
+   "name": "ot-scrollbar",
+   "title": "Scrollbar",
+   "description": "A scrollbar as a ruler: a hairline, a mark where each section begins, and an ink thumb as long as the view.",
+   "category": "mise-en-page",
+   "file": "ui/scrollbar.tsx",
+   "files": [
+    "ui/scrollbar.tsx",
+    "styles/scrollbar.css"
+   ],
+   "exportName": "Scrollbar",
+   "dependencies": [],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-bento"
+  },
+  {
+   "slug": "aspect-ratio",
+   "name": "ot-aspect-ratio",
+   "title": "Aspect ratio",
+   "description": "A frame kept to a ratio and marked the way a printer marks a crop: short lines outside each corner, never a border.",
+   "category": "mise-en-page",
+   "file": "ui/aspect-ratio.tsx",
+   "files": [
+    "ui/aspect-ratio.tsx",
+    "styles/aspect-ratio.css"
+   ],
+   "exportName": "AspectRatio",
+   "dependencies": [],
+   "needs": [
+    "core"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-bento"
+  },
+  {
+   "slug": "carousel",
+   "name": "ot-carousel",
+   "title": "Carousel",
+   "description": "One poster at a time, each name set so large the frame crops it. The count between the arrows rolls the way you travel.",
+   "category": "mise-en-page",
+   "file": "ui/carousel.tsx",
+   "files": [
+    "ui/carousel.tsx",
+    "styles/carousel.css"
+   ],
+   "exportName": "Carousel",
+   "dependencies": [],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "m-carrousels"
+  },
+  {
+   "slug": "table",
+   "name": "ot-table",
+   "title": "Table",
+   "description": "Hairline rows in tabular figures; the column you sort by is set in ink, or set loud; or the row and column you point at cross in ink.",
+   "category": "donnees",
+   "file": "ui/table.tsx",
+   "files": [
+    "ui/table.tsx",
+    "styles/table.css"
+   ],
+   "exportName": "Table",
+   "dependencies": [],
+   "needs": [
+    "core"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "d-tableaux"
+  },
+  {
+   "slug": "chart",
+   "name": "ot-chart",
+   "title": "Chart",
+   "description": "Hairlines and dots against one very large number that rolls to the bar you point at.",
+   "category": "donnees",
+   "file": "ui/chart.tsx",
+   "files": [
+    "ui/chart.tsx",
+    "styles/chart.css"
+   ],
+   "exportName": "Chart",
+   "dependencies": [],
+   "needs": [
+    "core"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "avatar",
+   "name": "ot-avatar",
+   "title": "Avatar",
+   "description": "A person is a ring and their initial, in italic, since a name is theirs; or a monogram of both initials; or the given name set to fill one width.",
+   "category": "retours",
+   "file": "ui/avatar.tsx",
+   "files": [
+    "ui/avatar.tsx",
+    "styles/avatar.css"
+   ],
+   "exportName": "Avatar",
+   "dependencies": [],
+   "needs": [
+    "core"
+   ],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "av-composants"
+  },
+  {
+   "slug": "item",
+   "name": "ot-item",
+   "title": "Item",
+   "description": "A ledger line: what it is, a dotted leader, what you can do. Point at it and the leader inks across. Or every fifth line numbered in the margin; or the description running along the leader.",
+   "category": "retours",
+   "file": "ui/item.tsx",
+   "files": [
+    "ui/item.tsx",
+    "styles/item.css"
+   ],
+   "exportName": "Item",
+   "dependencies": [],
+   "needs": [
+    "core"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-listes"
+  },
+  {
+   "slug": "typography",
+   "name": "ot-typography",
+   "title": "Typography",
+   "description": "Long text, set to be read: it styles plain HTML by element, and punctuation hangs in the margin.",
+   "category": "typographie",
+   "file": "ui/typography.tsx",
+   "files": [
+    "ui/typography.tsx",
+    "styles/typography.css"
+   ],
+   "exportName": "Prose",
+   "dependencies": [
+    "@radix-ui/react-slot"
+   ],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-typographie"
+  },
+  {
+   "slug": "message",
+   "name": "ot-message",
+   "title": "Message",
+   "description": "No balloons. Of the speech bubble only its tail is left, a leaning hairline. What they wrote is roman; what you wrote sits on the other side, in italic.",
+   "category": "conversation",
+   "file": "ui/message.tsx",
+   "files": [
+    "ui/message.tsx",
+    "styles/message.css"
+   ],
+   "exportName": "Message",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "avatar",
+    "badge",
+    "spinner"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-conversation"
+  },
+  {
+   "slug": "marker",
+   "name": "ot-marker",
+   "title": "Marker",
+   "description": "A quiet line in a conversation: a status, where a day begins, where you left off, or how long it went quiet.",
+   "category": "conversation",
+   "file": "ui/marker.tsx",
+   "files": [
+    "ui/marker.tsx",
+    "styles/marker.css"
+   ],
+   "exportName": "Marker",
+   "dependencies": [],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-conversation"
+  },
+  {
+   "slug": "attachment",
+   "name": "ot-attachment",
+   "title": "Attachment",
+   "description": "A file's extension is its picture; a ring counts it in and fills to a dot when it's safe.",
+   "category": "conversation",
+   "file": "ui/attachment.tsx",
+   "files": [
+    "ui/attachment.tsx",
+    "styles/attachment.css"
+   ],
+   "exportName": "Attachment",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "button"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-fichiers"
+  },
+  {
+   "slug": "thread",
+   "name": "ot-thread",
+   "title": "Thread",
+   "description": "A message scroller that keeps to the latest while you are at the end. Scrolled back, it stays put and counts what is new in an ink pill.",
+   "category": "conversation",
+   "file": "ui/thread.tsx",
+   "files": [
+    "ui/thread.tsx",
+    "styles/thread.css"
+   ],
+   "exportName": "Thread",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "marker",
+    "scroll-area",
+    "scrollbar"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-conversation"
+  },
+  {
+   "slug": "questionnaire",
+   "name": "ot-questionnaire",
+   "title": "Questionnaire",
+   "description": "Questions one at a time, set large. The count rolls and a hairline fills; each question turns in from the side you're heading. At the end your answers are written into one sentence, in italic, arriving word by word.",
+   "category": "formulaires",
+   "file": "ui/questionnaire.tsx",
+   "files": [
+    "ui/questionnaire.tsx",
+    "styles/questionnaire.css"
+   ],
+   "exportName": "Questionnaire",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "button",
+    "field",
+    "fraction",
+    "radio-group"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-formulaires"
+  },
+  {
+   "slug": "alert",
+   "name": "ot-alert",
+   "title": "Alert",
+   "description": "A double bar: in a score, the sign that something changes here.",
+   "category": "retours",
+   "file": "ui/alert.tsx",
+   "files": [
+    "ui/alert.tsx",
+    "styles/alert.css"
+   ],
+   "exportName": "Alert",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "button"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-alertes"
+  },
+  {
+   "slug": "skeleton",
+   "name": "ot-skeleton",
+   "title": "Skeleton",
+   "description": "Where the words will be: their baselines, the guides a letterer rules for them, or their rhythm. Still until something is loading, and still when motion is off.",
+   "category": "retours",
+   "file": "ui/skeleton.tsx",
+   "files": [
+    "ui/skeleton.tsx",
+    "styles/skeleton.css"
+   ],
+   "exportName": "Skeleton",
+   "dependencies": [],
+   "needs": [
+    "core"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ch-squelettes"
+  },
+  {
+   "slug": "date-picker",
+   "name": "ot-date-picker",
+   "title": "Date picker",
+   "description": "A date inside a sentence, like the select. It opens the month on a leader line; choose a day and it is written into the sentence in italic.",
+   "category": "formulaires",
+   "file": "ui/date-picker.tsx",
+   "files": [
+    "ui/date-picker.tsx",
+    "styles/date-picker.css"
+   ],
+   "exportName": "DatePicker",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "calendar",
+    "field",
+    "popover"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "c-selecteurs"
+  },
+  {
+   "slug": "activity-feed",
+   "name": "ot-activity-feed",
+   "title": "Activity feed",
+   "description": "A history of what happened, grouped by day: who, what, and a dotted leader to when, on one hairline down the margin. The newest carries the accent; the rest waits behind \"and 4 more\".",
+   "category": "donnees",
+   "file": "ui/activity-feed.tsx",
+   "files": [
+    "ui/activity-feed.tsx",
+    "styles/activity-feed.css"
+   ],
+   "exportName": "ActivityFeed",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "avatar",
+    "collapsible",
+    "item",
+    "marker"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-listes"
+  },
+  {
+   "slug": "agent-chat",
+   "name": "ot-agent-chat",
+   "title": "Agent chat",
+   "description": "Talk to an agent. Its words are roman and yours arrive in italic; it asks before it acts, in a question you must answer, and it tells you what it is doing as a sentence that inks in.",
+   "category": "conversation",
+   "file": "ui/agent-chat.tsx",
+   "files": [
+    "ui/agent-chat.tsx",
+    "styles/agent-chat.css"
+   ],
+   "exportName": "AgentChat",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "agent-state",
+    "attachment",
+    "button",
+    "dialog",
+    "field",
+    "kbd",
+    "marker",
+    "progress",
+    "radio-group",
+    "thread"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-agents"
+  },
+  {
+   "slug": "agent-state",
+   "name": "ot-agent-state",
+   "title": "Agent state",
+   "description": "Where an agent is, in one quiet line: a ring, a breath, a round, the accent disc or an ink disc, and the word for it.",
+   "category": "conversation",
+   "file": "ui/agent-state.tsx",
+   "files": [
+    "ui/agent-state.tsx",
+    "styles/agent-state.css"
+   ],
+   "exportName": "AgentState",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "marker",
+    "spinner"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-agents"
+  },
+  {
+   "slug": "area-chart",
+   "name": "ot-area-chart",
+   "title": "Area chart",
+   "description": "Volume as a barcode: no fill, only hairlines dropped from the line to the baseline at a close, even rhythm.",
+   "category": "donnees",
+   "file": "ui/area-chart.tsx",
+   "files": [
+    "ui/area-chart.tsx",
+    "styles/area-chart.css"
+   ],
+   "exportName": "AreaChart",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "line-chart"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-aires"
+  },
+  {
+   "slug": "calligram",
+   "name": "ot-calligram",
+   "title": "Calligram",
+   "description": "A paragraph that fills a shape, as Apollinaire's calligrams did: each line is as wide as the shape is at that height, so the outline is only implied. Or it falls as rain, or runs round a frame about one word.",
+   "category": "typographie",
+   "file": "ui/calligram.tsx",
+   "files": [
+    "ui/calligram.tsx",
+    "styles/calligram.css"
+   ],
+   "exportName": "Calligram",
+   "dependencies": [
+    "@chenglou/pretext"
+   ],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-typographie"
+  },
+  {
+   "slug": "command-line",
+   "name": "ot-command-line",
+   "title": "Command line",
+   "description": "One line to type, on a baseline like a field already filled in. The address recedes, the part that's yours is italic, and copying draws the line in the accent.",
+   "category": "actions",
+   "file": "ui/command-line.tsx",
+   "files": [
+    "ui/command-line.tsx",
+    "styles/command-line.css"
+   ],
+   "exportName": "CommandLine",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "radio-group",
+    "source"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-commandes"
+  },
+  {
+   "slug": "contour",
+   "name": "ot-contour",
+   "title": "Contour",
+   "description": "A paragraph set to a contour, the way a score draws a swell: each line laid to its own width, so the words taper, open or swell and close.",
+   "category": "typographie",
+   "file": "ui/contour.tsx",
+   "files": [
+    "ui/contour.tsx",
+    "styles/contour.css"
+   ],
+   "exportName": "Contour",
+   "dependencies": [
+    "@chenglou/pretext"
+   ],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "data-table",
+   "name": "ot-data-table",
+   "title": "Data table",
+   "description": "Records you narrow with a sentence, sort by pressing a heading (the column turns ink and the rows glide), and page at a folio, or read on as the table ends in the rest of itself.",
+   "category": "donnees",
+   "file": "ui/data-table.tsx",
+   "files": [
+    "ui/data-table.tsx",
+    "styles/data-table.css"
+   ],
+   "exportName": "DataTable",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "button",
+    "pagination",
+    "select",
+    "table"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "d-tableaux"
+  },
+  {
+   "slug": "dropzone",
+   "name": "ot-dropzone",
+   "title": "Dropzone",
+   "description": "Files, dropped or chosen. The area is only its corner marks, and files carried over it close them in; the sentence is a real file input, and what you hold is listed as attachments.",
+   "category": "formulaires",
+   "file": "ui/dropzone.tsx",
+   "files": [
+    "ui/dropzone.tsx",
+    "styles/dropzone.css"
+   ],
+   "exportName": "Dropzone",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "attachment"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-fichiers"
+  },
+  {
+   "slug": "figure",
+   "name": "ot-figure",
+   "title": "Figure",
+   "description": "A picture cropped to a ratio and marked like a printer's proof, its number, caption and credit set in type underneath or in the margin beside it.",
+   "category": "mise-en-page",
+   "file": "ui/figure.tsx",
+   "files": [
+    "ui/figure.tsx",
+    "styles/figure.css"
+   ],
+   "exportName": "Figure",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "aspect-ratio",
+    "meta"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-typographie"
+  },
+  {
+   "slug": "form",
+   "name": "ot-form",
+   "title": "Form",
+   "description": "Fields on the grid and one statement button. A failed send gives each field its callout and focuses the first; while sending, the button says so. Or write it as a letter with a postscript, or have it postmarked when it's sent.",
+   "category": "formulaires",
+   "file": "ui/form.tsx",
+   "files": [
+    "ui/form.tsx",
+    "styles/form.css"
+   ],
+   "exportName": "Form",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "button",
+    "field"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-formulaires"
+  },
+  {
+   "slug": "gather",
+   "name": "ot-gather",
+   "title": "Gather",
+   "description": "A line whose letters, words or rows start as dust, as the mirrored forme or wound in a coil, and settle into place as it scrolls into view, or step by step with the scroll, then give way to the real text.",
+   "category": "typographie",
+   "file": "ui/gather.tsx",
+   "files": [
+    "ui/gather.tsx",
+    "styles/gather.css"
+   ],
+   "exportName": "Gather",
+   "dependencies": [
+    "@chenglou/pretext"
+   ],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "grid",
+   "name": "ot-grid",
+   "title": "Grid",
+   "description": "A quiet structure behind a section: a faint square grid, or a fine point at each crossing, with a registration cross on each corner and the columns numbered and the rows lettered along the border, like a drafting sheet. It never moves.",
+   "category": "mise-en-page",
+   "file": "ui/grid.tsx",
+   "files": [
+    "ui/grid.tsx",
+    "styles/grid.css"
+   ],
+   "exportName": "Grid",
+   "dependencies": [],
+   "needs": [
+    "core"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-bento"
+  },
+  {
+   "slug": "line-chart",
+   "name": "ot-line-chart",
+   "title": "Line chart",
+   "description": "One hairline through the points, a ring on each, against one very large number that rolls to the point you're on.",
+   "category": "donnees",
+   "file": "ui/line-chart.tsx",
+   "files": [
+    "ui/line-chart.tsx",
+    "styles/line-chart.css"
+   ],
+   "exportName": "LineChart",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "marquee",
+   "name": "ot-marquee",
+   "title": "Marquee",
+   "description": "A band of words that drifts through a clipped frame. Scroll takes over; a small pause word lets it rest.",
+   "category": "typographie",
+   "file": "ui/marquee.tsx",
+   "files": [
+    "ui/marquee.tsx",
+    "styles/marquee.css"
+   ],
+   "exportName": "Marquee",
+   "dependencies": [],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-defilement"
+  },
+  {
+   "slug": "measure",
+   "name": "ot-measure",
+   "title": "Measure",
+   "description": "A paragraph whose measure you set by dragging its right edge, with the number of characters a line and a verdict on it.",
+   "category": "donnees",
+   "file": "ui/measure.tsx",
+   "files": [
+    "ui/measure.tsx",
+    "styles/measure.css"
+   ],
+   "exportName": "Measure",
+   "dependencies": [
+    "@chenglou/pretext"
+   ],
+   "needs": [
+    "core"
+   ],
+   "review": [
+    "canvas colours",
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-nombres"
+  },
+  {
+   "slug": "melody",
+   "name": "ot-melody",
+   "title": "Melody",
+   "description": "A sentence set on a stave, each word a note. Point at one and the phrase plays from it; or sing along discs on the staff; or draw the staff only where there are words.",
+   "category": "typographie",
+   "file": "ui/melody.tsx",
+   "files": [
+    "ui/melody.tsx",
+    "styles/melody.css"
+   ],
+   "exportName": "Melody",
+   "dependencies": [
+    "@chenglou/pretext"
+   ],
+   "needs": [
+    "core"
+   ],
+   "review": [
+    "canvas colours",
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "meter",
+   "name": "ot-meter",
+   "title": "Meter",
+   "description": "A bounded reading: your figure in large italic above a dimension line, one accent index locating it between its limits. Space remains space; nothing fills it in.",
+   "category": "donnees",
+   "file": "ui/meter.tsx",
+   "files": [
+    "ui/meter.tsx",
+    "styles/meter.css"
+   ],
+   "exportName": "Meter",
+   "dependencies": [],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-progression"
+  },
+  {
+   "slug": "number-input",
+   "name": "ot-number-input",
+   "title": "Number input",
+   "description": "A number on a baseline, yours in italic and formatted; less and more step it, and each step turns the changed figures over like a counter. Or it stands over a small ruler you can drag.",
+   "category": "formulaires",
+   "file": "ui/number-input.tsx",
+   "files": [
+    "ui/number-input.tsx",
+    "styles/number-input.css"
+   ],
+   "exportName": "NumberInput",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "button",
+    "field"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-nombres"
+  },
+  {
+   "slug": "pie-chart",
+   "name": "ot-pie-chart",
+   "title": "Pie chart",
+   "description": "Shares of a whole: one hairline ring cut into arcs with paper between them, numbered round the rim, and the total as one very large number inside that rolls to the share of the arc you point at.",
+   "category": "donnees",
+   "file": "ui/pie-chart.tsx",
+   "files": [
+    "ui/pie-chart.tsx",
+    "styles/pie-chart.css"
+   ],
+   "exportName": "PieChart",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "radial-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-secteurs"
+  },
+  {
+   "slug": "radar-chart",
+   "name": "ot-radar-chart",
+   "title": "Radar chart",
+   "description": "Several measures on one shape: a hairline polygon on a dotted construction sheet, each axis named in small caps at its end, and the axis you point at measured off as a dimension line with its figure on it.",
+   "category": "donnees",
+   "file": "ui/radar-chart.tsx",
+   "files": [
+    "ui/radar-chart.tsx",
+    "styles/radar-chart.css"
+   ],
+   "exportName": "RadarChart",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "grid"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-radar"
+  },
+  {
+   "slug": "radial-chart",
+   "name": "ot-radial-chart",
+   "title": "Radial chart",
+   "description": "Progress against one maximum: a hairline ring per series with its arc inked as far as it has got, and one very large number inside that rolls to the ring you point at.",
+   "category": "donnees",
+   "file": "ui/radial-chart.tsx",
+   "files": [
+    "ui/radial-chart.tsx",
+    "styles/radial-chart.css"
+   ],
+   "exportName": "RadialChart",
+   "dependencies": [],
+   "needs": [
+    "core"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-radial"
+  },
+  {
+   "slug": "reading-trail",
+   "name": "ot-reading-trail",
+   "title": "Reading trail",
+   "description": "Keep your place on a long page: its sections by number and name, set as a contents page, the one you are in carrying the accent while its dotted leader inks as you read. Or the page's own rail, with that section running down it like the title on a spine.",
+   "category": "navigation",
+   "file": "ui/reading-trail.tsx",
+   "files": [
+    "ui/reading-trail.tsx",
+    "styles/reading-trail.css"
+   ],
+   "exportName": "ReadingTrail",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "item",
+    "scrollbar"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-sommaires"
+  },
+  {
+   "slug": "reverb",
+   "name": "ot-reverb",
+   "title": "Reverb",
+   "description": "A phrase that echoes into silence: each line quieter, more open and a dynamic smaller, drifting right like a canon, answering from either wall, or losing its consonants first; it ends on a rest.",
+   "category": "typographie",
+   "file": "ui/reverb.tsx",
+   "files": [
+    "ui/reverb.tsx",
+    "styles/reverb.css"
+   ],
+   "exportName": "Reverb",
+   "dependencies": [
+    "@chenglou/pretext"
+   ],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "scroll-expand",
+   "name": "ot-scroll-expand",
+   "title": "Scroll expand",
+   "description": "A plate cropped by four corner marks that open with the scroll, from a small mark to the full measure, and stop when you stop.",
+   "category": "typographie",
+   "file": "ui/scroll-expand.tsx",
+   "files": [
+    "ui/scroll-expand.tsx",
+    "styles/scroll-expand.css"
+   ],
+   "exportName": "ScrollExpand",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "corners",
+    "meta"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-defilement"
+  },
+  {
+   "slug": "segue",
+   "name": "ot-segue",
+   "title": "Segue",
+   "description": "One scene at a time. When you change it, one hairline crosses the frame carrying the next scene's number and name, and the next scene is already behind it.",
+   "category": "navigation",
+   "file": "ui/segue.tsx",
+   "files": [
+    "ui/segue.tsx",
+    "styles/segue.css"
+   ],
+   "exportName": "Segue",
+   "dependencies": [],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-onglets"
+  },
+  {
+   "slug": "sign",
+   "name": "ot-sign",
+   "title": "Sign",
+   "description": "An icon made of its own word with Pretext: ruled in middle-dot leaders, laid along its strokes, or filling its silhouette row by row. Pointed at, it says itself.",
+   "category": "signes",
+   "file": "ui/sign.tsx",
+   "files": [
+    "ui/sign.tsx",
+    "styles/sign.css",
+    "signs/ICON-NOTICES.md"
+   ],
+   "exportName": "Sign",
+   "dependencies": [
+    "@chenglou/pretext"
+   ],
+   "needs": [
+    "core"
+   ],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-icones"
+  },
+  {
+   "slug": "source",
+   "name": "ot-source",
+   "title": "Source",
+   "description": "Code, set as type. Weight is the only highlighting, what someone wrote is italic, and a bracket joins the lines like a system in a score.",
+   "category": "actions",
+   "file": "ui/source.tsx",
+   "files": [
+    "ui/source.tsx",
+    "styles/source.css"
+   ],
+   "exportName": "Source",
+   "dependencies": [
+    "sugar-high"
+   ],
+   "needs": [
+    "core",
+    "button"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-citations"
+  },
+  {
+   "slug": "stat",
+   "name": "ot-stat",
+   "title": "Stat",
+   "description": "A named value: a giant thin figure whose feet sink under one hairline, the name small beneath; a changed figure turns over like a counter's wheels.",
+   "category": "donnees",
+   "file": "ui/stat.tsx",
+   "files": [
+    "ui/stat.tsx",
+    "styles/stat.css"
+   ],
+   "exportName": "Stat",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "fraction"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-chiffres"
+  },
+  {
+   "slug": "steps",
+   "name": "ot-steps",
+   "title": "Steps",
+   "description": "A real sequence. Numbered in large thin figures in the margin; or the figures stand on one line and rise out of it as you reach them; or the titles step across the page like a broken headline; or, compact, the whole sequence folded into one fraction beside the step you're on.",
+   "category": "navigation",
+   "file": "ui/steps.tsx",
+   "files": [
+    "ui/steps.tsx",
+    "styles/steps.css"
+   ],
+   "exportName": "Steps",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "fraction"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-etapes"
+  },
+  {
+   "slug": "swapy",
+   "name": "ot-swapy",
+   "title": "Swapy",
+   "description": "Rows you put in order by hand. A move word is the handle; the row you hold reverses out of ink and travels with you, or a proofreader's loop marks where it went.",
+   "category": "mise-en-page",
+   "file": "ui/swapy.tsx",
+   "files": [
+    "ui/swapy.tsx",
+    "styles/swapy.css"
+   ],
+   "exportName": "Swapy",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "rows"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-bento"
+  },
+  {
+   "slug": "text-ribbon",
+   "name": "ot-text-ribbon",
+   "title": "Text ribbon",
+   "description": "A phrase travelling along an arch or a wave, measured by pretext. Drag, keys and scroll take over; pause holds it in place.",
+   "category": "typographie",
+   "file": "ui/text-ribbon.tsx",
+   "files": [
+    "ui/text-ribbon.tsx",
+    "styles/text-ribbon.css"
+   ],
+   "exportName": "TextRibbon",
+   "dependencies": [
+    "@chenglou/pretext"
+   ],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "tiling",
+   "name": "ot-tiling",
+   "title": "Tiling",
+   "description": "Tiles on the 12-column grid, held apart by space and one hairline, never boxed. Leave the sheet still, or drag a tile and pull its corner: the grid makes room for your arrangement.",
+   "category": "mise-en-page",
+   "file": "ui/tiling.tsx",
+   "files": [
+    "ui/tiling.tsx",
+    "styles/tiling.css"
+   ],
+   "exportName": "Tiling",
+   "dependencies": [],
+   "needs": [
+    "core"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-bento"
+  },
+  {
+   "slug": "timer",
+   "name": "ot-timer",
+   "title": "Timer",
+   "description": "A countdown the person starts: the time set large inside a hairline ring that empties clockwise behind the accent dot, the figures turning over like a counter's wheels. Done, a full stop lands.",
+   "category": "formulaires",
+   "file": "ui/timer.tsx",
+   "files": [
+    "ui/timer.tsx",
+    "styles/timer.css"
+   ],
+   "exportName": "Timer",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "button",
+    "radial-chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "c-evenements"
+  },
+  {
+   "slug": "tour",
+   "name": "ot-tour",
+   "title": "Tour",
+   "description": "A tour of callouts: each step an ink callout hung on a leader line that ends in a dot on the thing it is about, one step at a time, only when you press on.",
+   "category": "navigation",
+   "file": "ui/tour.tsx",
+   "files": [
+    "ui/tour.tsx",
+    "styles/tour.css"
+   ],
+   "exportName": "Tour",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "dialog"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-etapes"
+  },
+  {
+   "slug": "tree",
+   "name": "ot-tree",
+   "title": "Tree",
+   "description": "A hierarchy set as a contents page: names on hairline branches, each hanging from under its folder's first letter, a folder opened at a time.",
+   "category": "donnees",
+   "file": "ui/tree.tsx",
+   "files": [
+    "ui/tree.tsx",
+    "styles/tree.css"
+   ],
+   "exportName": "Tree",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "collapsible",
+    "item"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-arbres"
+  },
+  {
+   "slug": "wake",
+   "name": "ot-wake",
+   "title": "Wake",
+   "description": "A paragraph that parts around your pointer like water around a hand: the lines it crosses split in two and the words move on.",
+   "category": "typographie",
+   "file": "ui/wake.tsx",
+   "files": [
+    "ui/wake.tsx",
+    "styles/wake.css"
+   ],
+   "exportName": "Wake",
+   "dependencies": [
+    "@chenglou/pretext"
+   ],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "waterfall",
+   "name": "ot-waterfall",
+   "title": "Waterfall",
+   "description": "A type specimen waterfall: one sentence at every dynamic, loudest first, each line filled to the measure with as many whole words as the size holds.",
+   "category": "donnees",
+   "file": "ui/waterfall.tsx",
+   "files": [
+    "ui/waterfall.tsx",
+    "styles/waterfall.css"
+   ],
+   "exportName": "Waterfall",
+   "dependencies": [
+    "@chenglou/pretext"
+   ],
+   "needs": [
+    "core"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "word-relay",
+   "name": "ot-word-relay",
+   "title": "Word relay",
+   "description": "A sentence whose last word rolls on every 2.4 seconds, in the italic. Press or use the keys to take over, or pause to hold a word.",
+   "category": "typographie",
+   "file": "ui/word-relay.tsx",
+   "files": [
+    "ui/word-relay.tsx",
+    "styles/word-relay.css"
+   ],
+   "exportName": "WordRelay",
+   "dependencies": [],
+   "needs": [
+    "core"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "sign-search-dots",
+   "name": "ot-sign-search-dots",
+   "title": "Sign: search (dots)",
+   "description": "The sign for \"search\": its strokes ruled in middle-dot leaders. Says the word when pointed at.",
+   "category": "signes",
+   "file": "signs/sign-search-dots.tsx",
+   "files": [
+    "signs/sign-search-dots.tsx"
+   ],
+   "exportName": "SignSearchDots",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "sign"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-icones"
+  },
+  {
+   "slug": "sign-search-words",
+   "name": "ot-sign-search-words",
+   "title": "Sign: search (words)",
+   "description": "The sign for \"search\": the word set along its strokes. Says the word when pointed at.",
+   "category": "signes",
+   "file": "signs/sign-search-words.tsx",
+   "files": [
+    "signs/sign-search-words.tsx"
+   ],
+   "exportName": "SignSearchWords",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "sign"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-icones"
+  },
+  {
+   "slug": "sign-search-fill",
+   "name": "ot-sign-search-fill",
+   "title": "Sign: search (fill)",
+   "description": "The sign for \"search\": the word filling its silhouette row by row. Says the word when pointed at.",
+   "category": "signes",
+   "file": "signs/sign-search-fill.tsx",
+   "files": [
+    "signs/sign-search-fill.tsx"
+   ],
+   "exportName": "SignSearchFill",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "sign"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-icones"
+  },
+  {
+   "slug": "sign-arrow-right-dots",
+   "name": "ot-sign-arrow-right-dots",
+   "title": "Sign: arrow-right (dots)",
+   "description": "The sign for \"next\": its strokes ruled in middle-dot leaders. Says the word when pointed at.",
+   "category": "signes",
+   "file": "signs/sign-arrow-right-dots.tsx",
+   "files": [
+    "signs/sign-arrow-right-dots.tsx"
+   ],
+   "exportName": "SignArrowRightDots",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "sign"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-icones"
+  },
+  {
+   "slug": "sign-close-dots",
+   "name": "ot-sign-close-dots",
+   "title": "Sign: close (dots)",
+   "description": "The sign for \"close\": its strokes ruled in middle-dot leaders. Says the word when pointed at.",
+   "category": "signes",
+   "file": "signs/sign-close-dots.tsx",
+   "files": [
+    "signs/sign-close-dots.tsx"
+   ],
+   "exportName": "SignCloseDots",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "sign"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-icones"
+  },
+  {
+   "slug": "sign-mail-dots",
+   "name": "ot-sign-mail-dots",
+   "title": "Sign: mail (dots)",
+   "description": "The sign for \"mail\": its strokes ruled in middle-dot leaders. Says the word when pointed at.",
+   "category": "signes",
+   "file": "signs/sign-mail-dots.tsx",
+   "files": [
+    "signs/sign-mail-dots.tsx"
+   ],
+   "exportName": "SignMailDots",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "sign"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-icones"
+  },
+  {
+   "slug": "sign-mail-fill",
+   "name": "ot-sign-mail-fill",
+   "title": "Sign: mail (fill)",
+   "description": "The sign for \"mail\": the word filling its silhouette row by row. Says the word when pointed at.",
+   "category": "signes",
+   "file": "signs/sign-mail-fill.tsx",
+   "files": [
+    "signs/sign-mail-fill.tsx"
+   ],
+   "exportName": "SignMailFill",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "sign"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-icones"
+  },
+  {
+   "slug": "sign-home-dots",
+   "name": "ot-sign-home-dots",
+   "title": "Sign: home (dots)",
+   "description": "The sign for \"home\": its strokes ruled in middle-dot leaders. Says the word when pointed at.",
+   "category": "signes",
+   "file": "signs/sign-home-dots.tsx",
+   "files": [
+    "signs/sign-home-dots.tsx"
+   ],
+   "exportName": "SignHomeDots",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "sign"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-icones"
+  }
+ ]
+}

@@ -1,0 +1,300 @@
+{
+  "categories": {
+    "effets": "Boutons à effets",
+    "gardes": "Garde-fous et confirmations",
+    "raccourcis": "Raccourcis et minuteries",
+    "secrets": "Valeurs secrètes"
+  },
+  "listed": {
+    "click-powerup": "effets",
+    "thruster-button": "effets",
+    "movie-pass": "effets",
+    "dither-button": "effets",
+    "ash-burst-button": "effets",
+    "doubt-button": "gardes",
+    "slide-to-detonate": "gardes",
+    "command-button": "raccourcis",
+    "cooldown-button": "raccourcis",
+    "reveal-button": "secrets"
+  },
+  "fr": {
+    "click-powerup": [
+      "Bouton qui se charge entre crochets",
+      "Des crochets s'arment au survol ; chaque clic déclenche un éclair de la couleur du thème et fait sauter les crochets."
+    ],
+    "thruster-button": [
+      "Bouton propulsé jusqu'au curseur",
+      "Posé au sol de son cadre, il décolle sur des jets d'air comprimé jusqu'au curseur, laisse une traînée de fumée et se repose quand on s'en va."
+    ],
+    "movie-pass": [
+      "Bouton billet de cinéma",
+      "Un billet à souche qui se déchire le long de sa perforation au clic, en pivotant ou en se séparant."
+    ],
+    "dither-button": [
+      "Bouton à trame tramée animée",
+      "Une vague de tramage ordonné 4 × 4 parcourt le fond ; le libellé se détache en réserve."
+    ],
+    "ash-burst-button": [
+      "Bouton qui part en cendres",
+      "Au clic, le bouton projette des cendres qui retombent et s'entassent sur lui grâce à un moteur physique."
+    ],
+    "doubt-button": [
+      "Bouton qui fait douter",
+      "Une confirmation en escalade : il faut traverser des questions de plus en plus insistantes avant que l'action parte vraiment."
+    ],
+    "slide-to-detonate": [
+      "Glisser pour déclencher",
+      "Une sécurité à faire glisser : on tire la poignée le long d'une mèche jusqu'au bout pour lancer l'action."
+    ],
+    "command-button": [
+      "Bouton à raccourci clavier",
+      "Un bouton relié à un raccourci global ; ses touches s'enfoncent à mesure qu'on les maintient."
+    ],
+    "cooldown-button": [
+      "Bouton à temps de recharge",
+      "Après chaque clic, il se verrouille derrière une minuterie circulaire pour éviter les doubles envois, avec un petit mot pour patienter."
+    ],
+    "reveal-button": [
+      "Bouton qui révèle un secret",
+      "Maintenir ou basculer pour afficher une valeur masquée (clé, jeton), avec une apparition floutée et un œil comme témoin."
+    ]
+  },
+  "parts": [],
+  "excludeReasons": {
+    "duplicate": "duplicate",
+    "effects": "forbidden effect",
+    "brand": "brand"
+  },
+  "exclude": {
+    "sticky": [
+      "duplicate",
+      "magnetic button: Motion « Magnetic »"
+    ],
+    "troll-button": [
+      "duplicate",
+      "button that dodges the cursor until tired: Glint « Shy Button »"
+    ],
+    "hold-button": [
+      "duplicate",
+      "hold to confirm: knowns « Bouton à maintenir », Kavyn UI « Bouton à maintenir pour confirmer »"
+    ],
+    "copy-button": [
+      "duplicate",
+      "copy button that shows what was copied: Helpmarq « Copy Button Travel »"
+    ],
+    "morph-status-button": [
+      "duplicate",
+      "idle / loading / success / error in place: beUI « Bouton à états », Hairline « Status button »"
+    ],
+    "brutal-button": [
+      "duplicate",
+      "neo-brutalist button: neobrutal-ui « Button »"
+    ],
+    "3d-button": [
+      "duplicate",
+      "raised button pressed onto its edge: Caliper UI « Bouton à enfoncer en relief »"
+    ],
+    "frame-button": [
+      "duplicate",
+      "corner markers that close in: Chamaac « Bouton à cadre de mise au point », Dahomey « Focus frame button »"
+    ],
+    "confetti-button": [
+      "duplicate",
+      "confetti burst from a button: devl « Explosion de confettis » (and canvas-confetti would be a new dependency)"
+    ],
+    "chrome-button": [
+      "duplicate",
+      "chrome rim around a neutral face: beUI « Bouton à liseré chromé »"
+    ],
+    "minimal": [
+      "duplicate",
+      "quiet dark button with a hairline ring: Dahomey's Button"
+    ],
+    "shiny-button": [
+      "effects",
+      "glossy gradient face with an inner glow"
+    ],
+    "aqua-button": [
+      "brand",
+      "imitates Apple's Aqua interface (glossy gradients, inner glow)"
+    ],
+    "minecraft-button": [
+      "brand",
+      "Minecraft stone menu button (trademark and trade dress)"
+    ],
+    "highlight-button": [
+      "effects",
+      "cursor spotlight and a border that lights up near the pointer"
+    ],
+    "glitch-button": [
+      "effects",
+      "red and cyan RGB-split shadows (coloured shadows)"
+    ],
+    "evil-eye-button": [
+      "effects",
+      "the burning eye is a glow: coloured halo, glowing text shadow"
+    ],
+    "demonic-button": [
+      "effects",
+      "ember glow and canvas fire halo rising behind the button"
+    ],
+    "realistic-switch": [
+      "effects",
+      "skeuomorphic plastic cap (gradients) with a lamp that glows when on"
+    ]
+  },
+  "filePatches": {
+    "doubt-button.tsx": [
+      [
+        "\"Are you sure?\",",
+        "\"Vous êtes sûr ?\","
+      ],
+      [
+        "\"Really, truly sure?\",",
+        "\"Vraiment, vraiment sûr ?\","
+      ],
+      [
+        "\"There is no undo. Still?\",",
+        "\"Impossible d'annuler. Toujours partant ?\","
+      ],
+      [
+        "\"Think of the consequences.\",",
+        "\"Pensez aux conséquences.\","
+      ],
+      [
+        "\"I am obligated to ask again.\",",
+        "\"Je suis obligé de redemander.\","
+      ],
+      [
+        "\"Last chance. Absolutely certain?\",",
+        "\"Dernière chance. Absolument certain ?\","
+      ],
+      [
+        "label = \"Delete everything\",",
+        "label = \"Tout supprimer\","
+      ],
+      [
+        "successLabel = \"Too late.\",",
+        "successLabel = \"Trop tard.\","
+      ]
+    ],
+    "cooldown-button.tsx": [
+      [
+        "\"Again? Wait.\",",
+        "\"Encore ? Attendez.\","
+      ],
+      [
+        "\"Not so fast.\",",
+        "\"Pas si vite.\","
+      ],
+      [
+        "\"Cool it.\",",
+        "\"On se calme.\","
+      ],
+      [
+        "\"Hold your horses.\",",
+        "\"Doucement.\","
+      ],
+      [
+        "label = \"Send it\",",
+        "label = \"Envoyer\","
+      ]
+    ],
+    "slide-to-detonate.tsx": [
+      [
+        "label = \"Slide to detonate\",",
+        "label = \"Glisser pour déclencher\","
+      ],
+      [
+        "\"Slide to confirm\"",
+        "\"Glisser pour confirmer\""
+      ],
+      [
+        "isSuccess ? \"Confirmed\" :",
+        "isSuccess ? \"Confirmé\" :"
+      ],
+      [
+        ",0_0_16px_-2px_rgb(255_255_255/0.35)",
+        ""
+      ],
+      [
+        "shimmer: \"250 250 250\",",
+        "shimmer: \"var(--background)\","
+      ],
+      [
+        "shimmer: \"23 23 23\",",
+        "shimmer: \"var(--foreground)\","
+      ],
+      [
+        "backgroundImage: `linear-gradient(90deg, rgb(${styles.shimmer} / 0.4) 0%, rgb(${styles.shimmer} / 0.4) 40%, rgb(${styles.shimmer} / 0.95) 50%, rgb(${styles.shimmer} / 0.4) 60%, rgb(${styles.shimmer} / 0.4) 100%)`",
+        "backgroundImage: `linear-gradient(90deg, color-mix(in oklab, ${styles.shimmer} 40%, transparent) 0%, color-mix(in oklab, ${styles.shimmer} 40%, transparent) 40%, color-mix(in oklab, ${styles.shimmer} 95%, transparent) 50%, color-mix(in oklab, ${styles.shimmer} 40%, transparent) 60%, color-mix(in oklab, ${styles.shimmer} 40%, transparent) 100%)`"
+      ],
+      [
+        "\"from-surface-1/0 to-surface-1/12 group-data-armed/slide:to-surface-1/20 group-data-[state=success]/slide:to-surface-1/20\"",
+        "\"from-background/0 to-background/12 group-data-armed/slide:to-background/20 group-data-[state=success]/slide:to-background/20\""
+      ]
+    ],
+    "reveal-button.tsx": [
+      [
+        "label = \"Reveal\",",
+        "label = \"Afficher\","
+      ],
+      [
+        "hiddenLabel = \"Hidden\",",
+        "hiddenLabel = \"Masqué\","
+      ],
+      [
+        "0_4px_12px_-4px_rgb(16_185_129/0.35)",
+        "0_4px_12px_-4px_rgb(0_0_0/0.4)"
+      ],
+      [
+        "0_4px_12px_-4px_rgb(16_185_129/0.3)",
+        "0_4px_12px_-4px_rgb(0_0_0/0.14)"
+      ],
+      [
+        "rgb(52_211_153/0.35)",
+        "color-mix(in_oklab,var(--brand-3)_35%,transparent)"
+      ],
+      [
+        "rgb(52_211_153/0.3)",
+        "color-mix(in_oklab,var(--brand-3)_30%,transparent)"
+      ],
+      [
+        "rgb(16_185_129/0.45)",
+        "color-mix(in_oklab,var(--brand-3)_45%,transparent)"
+      ],
+      [
+        "rgb(16_185_129/0.35)",
+        "color-mix(in_oklab,var(--brand-3)_35%,transparent)"
+      ],
+      [
+        "text-foreground bg-linear-to-b from-surface-1 to-surface-2 shadow-[",
+        "text-foreground bg-surface-1 shadow-["
+      ]
+    ],
+    "command-button.tsx": [
+      [
+        "children = \"Save\",",
+        "children = \"Enregistrer\","
+      ]
+    ],
+    "ash-burst-button.tsx": [
+      [
+        "label = \"Delete\",",
+        "label = \"Supprimer\","
+      ],
+      [
+        "\"bg-linear-to-b from-[#353535] to-[#272727] shadow-[",
+        "\"bg-foreground shadow-["
+      ],
+      [
+        "            // A burst leaves a faint ember glow on the face that cools back to the idle surface.\n            \"data-firing:shadow-[0_0_0_1px_rgb(0_0_0/0.9),inset_0_0_0_1px_rgb(249_115_22/0.18),inset_0_1px_0_rgb(255_255_255/0.14),inset_0_-8px_16px_-8px_rgb(239_68_68/0.35),0_1px_2px_rgb(0_0_0/0.25),0_4px_16px_-4px_rgb(239_68_68/0.35)]\",\n",
+        "            // A burst settles the face briefly (no ember glow: Dahomey draws no glows).\n            \"data-firing:brightness-95\",\n"
+      ],
+      [
+        "    if (info.glow) {\n      ctx.globalAlpha = fade * 0.22;\n      ctx.fillStyle = info.color;\n      ctx.beginPath();\n      ctx.arc(0, 0, info.size * 2, 0, Math.PI * 2);\n      ctx.fill();\n      ctx.globalAlpha = 0.4 + fade * 0.6;\n    }\n\n",
+        ""
+      ]
+    ]
+  }
+}

@@ -1,0 +1,660 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dahomey",
+  "homepage": "https://design.dahomey.dev",
+  "items": [
+    {
+      "name": "uiception-hero-section-v3",
+      "type": "registry:block",
+      "title": "Héros avec assistant qui répond en direct",
+      "description": "Un titre centré, un badge et un bouton, au-dessus d'une conversation simulée avec un assistant qui tape ses réponses.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/badge.json",
+        "https://design.dahomey.dev/r/uiception-chat-bot.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uiception/hero-section-v3/components/hero-section-v3.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/uiception/hero-section-v3/components/hero-section-v3.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Héros avec assistant qui répond en direct",
+        "description": "Un titre centré, un badge et un bouton, au-dessus d'une conversation simulée avec un assistant qui tape ses réponses.",
+        "category": "blocs",
+        "source": "uiception",
+        "family": "heros",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Jeffery Pippitt"
+      }
+    },
+    {
+      "name": "uiception-chat-bot",
+      "type": "registry:block",
+      "title": "Chat Bot",
+      "description": "Simulated AI chatbot with animated typing, message bubbles, a three-dot thinking indicator, and a looping Q&A exchange. No avatars â€” pure bubble UI.",
+      "files": [
+        {
+          "path": "registry/dahomey/uiception/chat-bot/components/chat-bot.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/uiception/chat-bot/components/chat-bot.tsx"
+        },
+        {
+          "path": "registry/dahomey/uiception/chat-bot/components/message-bubble.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/uiception/chat-bot/components/message-bubble.tsx"
+        },
+        {
+          "path": "registry/dahomey/uiception/chat-bot/components/typing-indicator.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/uiception/chat-bot/components/typing-indicator.tsx"
+        },
+        {
+          "path": "registry/dahomey/uiception/chat-bot/components/chat-input.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/uiception/chat-bot/components/chat-input.tsx"
+        },
+        {
+          "path": "registry/dahomey/uiception/chat-bot/hooks/use-chat-animation.ts",
+          "type": "registry:hook",
+          "target": "@components/dahomey/uiception/chat-bot/hooks/use-chat-animation.ts"
+        },
+        {
+          "path": "registry/dahomey/uiception/chat-bot/lib/config.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/uiception/chat-bot/lib/config.ts"
+        },
+        {
+          "path": "registry/dahomey/uiception/chat-bot/styles/chat-bot.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/uiception/chat-bot/styles/chat-bot.css"
+        }
+      ],
+      "meta": {
+        "title": "Chat Bot",
+        "description": "Simulated AI chatbot with animated typing, message bubbles, a three-dot thinking indicator, and a looping Q&A exchange. No avatars â€” pure bubble UI.",
+        "category": "blocs",
+        "source": "uiception",
+        "family": "heros",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Jeffery Pippitt"
+      }
+    },
+    {
+      "name": "uiception-how-it-works-section-v1",
+      "type": "registry:block",
+      "title": "Fonctionnement en trois étapes",
+      "description": "Trois étapes numérotées sous un titre au préfixe coloré, chacune avec son filet supérieur et sa description.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/card.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uiception/how-it-works-section-v1/components/how-it-works-section-v1.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/uiception/how-it-works-section-v1/components/how-it-works-section-v1.tsx"
+        },
+        {
+          "path": "registry/dahomey/uiception/how-it-works-section-v1/components/steps-grid.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/uiception/how-it-works-section-v1/components/steps-grid.tsx"
+        },
+        {
+          "path": "registry/dahomey/uiception/how-it-works-section-v1/components/step-card.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/uiception/how-it-works-section-v1/components/step-card.tsx"
+        },
+        {
+          "path": "registry/dahomey/uiception/how-it-works-section-v1/lib/steps.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/uiception/how-it-works-section-v1/lib/steps.ts"
+        },
+        {
+          "path": "registry/dahomey/uiception/how-it-works-section-v1/styles/how-it-works-section-v1.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/uiception/how-it-works-section-v1/styles/how-it-works-section-v1.css"
+        }
+      ],
+      "meta": {
+        "title": "Fonctionnement en trois étapes",
+        "description": "Trois étapes numérotées sous un titre au préfixe coloré, chacune avec son filet supérieur et sa description.",
+        "category": "blocs",
+        "source": "uiception",
+        "family": "fonctionnalites",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Jeffery Pippitt",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "uiception-feature-section-v1",
+      "type": "registry:block",
+      "title": "Grille de fonctionnalités numérotées",
+      "description": "Six cases à icônes au trait, titres en chasse fixe et numéros « NO. », sur une grille à filets.",
+      "files": [
+        {
+          "path": "registry/dahomey/uiception/feature-section-v1/components/feature-section-v1.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/uiception/feature-section-v1/components/feature-section-v1.tsx"
+        },
+        {
+          "path": "registry/dahomey/uiception/feature-section-v1/components/feature-grid.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/uiception/feature-section-v1/components/feature-grid.tsx"
+        },
+        {
+          "path": "registry/dahomey/uiception/feature-section-v1/styles/feature-grid.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/uiception/feature-section-v1/styles/feature-grid.css"
+        },
+        {
+          "path": "registry/dahomey/uiception/feature-section-v1/components/feature-icons.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/uiception/feature-section-v1/components/feature-icons.tsx"
+        },
+        {
+          "path": "registry/dahomey/uiception/feature-section-v1/lib/features.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/uiception/feature-section-v1/lib/features.ts"
+        }
+      ],
+      "meta": {
+        "title": "Grille de fonctionnalités numérotées",
+        "description": "Six cases à icônes au trait, titres en chasse fixe et numéros « NO. », sur une grille à filets.",
+        "category": "blocs",
+        "source": "uiception",
+        "family": "fonctionnalites",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Jeffery Pippitt"
+      }
+    },
+    {
+      "name": "uiception-feature-section-v2",
+      "type": "registry:block",
+      "title": "Fonctionnalités illustrées en cartes",
+      "description": "Quatre cartes avec titre en capitales, description et illustration animée propre à chaque fonctionnalité.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/card.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uiception/feature-section-v2/components/feature-section-v2.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/uiception/feature-section-v2/components/feature-section-v2.tsx"
+        },
+        {
+          "path": "registry/dahomey/uiception/feature-section-v2/components/feature-showcase.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/uiception/feature-section-v2/components/feature-showcase.tsx"
+        },
+        {
+          "path": "registry/dahomey/uiception/feature-section-v2/components/feature-card-media.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/uiception/feature-section-v2/components/feature-card-media.tsx"
+        },
+        {
+          "path": "registry/dahomey/uiception/feature-section-v2/components/feature-illustration.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/uiception/feature-section-v2/components/feature-illustration.tsx"
+        },
+        {
+          "path": "registry/dahomey/uiception/feature-section-v2/components/workflow-automation-illustration.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/uiception/feature-section-v2/components/workflow-automation-illustration.tsx"
+        },
+        {
+          "path": "registry/dahomey/uiception/feature-section-v2/components/real-time-analytics-illustration.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/uiception/feature-section-v2/components/real-time-analytics-illustration.tsx"
+        },
+        {
+          "path": "registry/dahomey/uiception/feature-section-v2/components/access-control-illustration.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/uiception/feature-section-v2/components/access-control-illustration.tsx"
+        },
+        {
+          "path": "registry/dahomey/uiception/feature-section-v2/components/integrations-illustration.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/uiception/feature-section-v2/components/integrations-illustration.tsx"
+        },
+        {
+          "path": "registry/dahomey/uiception/feature-section-v2/lib/use-in-view-once.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/uiception/feature-section-v2/lib/use-in-view-once.ts"
+        },
+        {
+          "path": "registry/dahomey/uiception/feature-section-v2/lib/features.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/uiception/feature-section-v2/lib/features.ts"
+        },
+        {
+          "path": "registry/dahomey/uiception/feature-section-v2/styles/feature-section-v2.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/uiception/feature-section-v2/styles/feature-section-v2.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Fonctionnalités illustrées en cartes",
+        "description": "Quatre cartes avec titre en capitales, description et illustration animée propre à chaque fonctionnalité.",
+        "category": "blocs",
+        "source": "uiception",
+        "family": "fonctionnalites",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Jeffery Pippitt",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "uiception-hero-section-v9",
+      "type": "registry:block",
+      "title": "Héros avec tableau de bord vivant",
+      "description": "Un titre et deux appels à l'action au-dessus d'un aperçu de produit dont les indicateurs, l'activité et les tâches évoluent en direct.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/button.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uiception/hero-section-v9/components/hero-section-v9.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/uiception/hero-section-v9/components/hero-section-v9.tsx"
+        },
+        {
+          "path": "registry/dahomey/uiception/hero-section-v9/components/hero-content.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/uiception/hero-section-v9/components/hero-content.tsx"
+        },
+        {
+          "path": "registry/dahomey/uiception/hero-section-v9/components/cta-buttons.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/uiception/hero-section-v9/components/cta-buttons.tsx"
+        },
+        {
+          "path": "registry/dahomey/uiception/hero-section-v9/components/product-preview-shell.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/uiception/hero-section-v9/components/product-preview-shell.tsx"
+        },
+        {
+          "path": "registry/dahomey/uiception/hero-section-v9/components/metrics-row.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/uiception/hero-section-v9/components/metrics-row.tsx"
+        },
+        {
+          "path": "registry/dahomey/uiception/hero-section-v9/components/metric-card.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/uiception/hero-section-v9/components/metric-card.tsx"
+        },
+        {
+          "path": "registry/dahomey/uiception/hero-section-v9/components/activity-panel.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/uiception/hero-section-v9/components/activity-panel.tsx"
+        },
+        {
+          "path": "registry/dahomey/uiception/hero-section-v9/components/tasks-panel.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/uiception/hero-section-v9/components/tasks-panel.tsx"
+        },
+        {
+          "path": "registry/dahomey/uiception/hero-section-v9/components/status-chip.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/uiception/hero-section-v9/components/status-chip.tsx"
+        },
+        {
+          "path": "registry/dahomey/uiception/hero-section-v9/hooks/use-live-dashboard-preview.ts",
+          "type": "registry:hook",
+          "target": "@components/dahomey/uiception/hero-section-v9/hooks/use-live-dashboard-preview.ts"
+        },
+        {
+          "path": "registry/dahomey/uiception/hero-section-v9/lib/config.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/uiception/hero-section-v9/lib/config.ts"
+        },
+        {
+          "path": "registry/dahomey/uiception/hero-section-v9/styles/hero-section-v9.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/uiception/hero-section-v9/styles/hero-section-v9.css"
+        }
+      ],
+      "meta": {
+        "title": "Héros avec tableau de bord vivant",
+        "description": "Un titre et deux appels à l'action au-dessus d'un aperçu de produit dont les indicateurs, l'activité et les tâches évoluent en direct.",
+        "category": "blocs",
+        "source": "uiception",
+        "family": "heros",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Jeffery Pippitt"
+      }
+    },
+    {
+      "name": "uiception-stats-section-v3",
+      "type": "registry:block",
+      "title": "Chiffres en lignes pleine largeur",
+      "description": "Une étiquette, un grand titre, puis des lignes de chiffres clés sur toute la largeur.",
+      "files": [
+        {
+          "path": "registry/dahomey/uiception/stats-section-v3/components/stats-section-v3.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/uiception/stats-section-v3/components/stats-section-v3.tsx"
+        },
+        {
+          "path": "registry/dahomey/uiception/stats-section-v3/lib/config.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/uiception/stats-section-v3/lib/config.ts"
+        }
+      ],
+      "meta": {
+        "title": "Chiffres en lignes pleine largeur",
+        "description": "Une étiquette, un grand titre, puis des lignes de chiffres clés sur toute la largeur.",
+        "category": "blocs",
+        "source": "uiception",
+        "family": "chiffres",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Jeffery Pippitt"
+      }
+    },
+    {
+      "name": "uiception-stats-section-v6",
+      "type": "registry:block",
+      "title": "Chiffres d'assistance en gaufres",
+      "description": "Une grille bento de graphiques en gaufre qui montrent la part des demandes traitées à chaque niveau d'assistance.",
+      "files": [
+        {
+          "path": "registry/dahomey/uiception/stats-section-v6/components/stats-section-v6.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/uiception/stats-section-v6/components/stats-section-v6.tsx"
+        },
+        {
+          "path": "registry/dahomey/uiception/stats-section-v6/components/tier-tile.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/uiception/stats-section-v6/components/tier-tile.tsx"
+        },
+        {
+          "path": "registry/dahomey/uiception/stats-section-v6/components/mini-waffle.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/uiception/stats-section-v6/components/mini-waffle.tsx"
+        },
+        {
+          "path": "registry/dahomey/uiception/stats-section-v6/lib/config.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/uiception/stats-section-v6/lib/config.ts"
+        },
+        {
+          "path": "registry/dahomey/uiception/stats-section-v6/styles/stats-section-v6.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/uiception/stats-section-v6/styles/stats-section-v6.css"
+        }
+      ],
+      "meta": {
+        "title": "Chiffres d'assistance en gaufres",
+        "description": "Une grille bento de graphiques en gaufre qui montrent la part des demandes traitées à chaque niveau d'assistance.",
+        "category": "blocs",
+        "source": "uiception",
+        "family": "chiffres",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Jeffery Pippitt"
+      }
+    },
+    {
+      "name": "uiception-changelog-section-v1",
+      "type": "registry:block",
+      "title": "Nouveautés en trois colonnes",
+      "description": "Trois entrées datées en chasse fixe, chacune avec un titre et un extrait, et un lien vers toutes les nouveautés.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/button.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uiception/changelog-section-v1/components/changelog-section-v1.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/uiception/changelog-section-v1/components/changelog-section-v1.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Nouveautés en trois colonnes",
+        "description": "Trois entrées datées en chasse fixe, chacune avec un titre et un extrait, et un lien vers toutes les nouveautés.",
+        "category": "blocs",
+        "source": "uiception",
+        "family": "nouveautes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Jeffery Pippitt"
+      }
+    },
+    {
+      "name": "uiception-faq-section-v6",
+      "type": "registry:block",
+      "title": "Questions fréquentes à filets pointillés",
+      "description": "Deux colonnes : un grand titre à gauche, un accordéon à filets pointillés à droite.",
+      "dependencies": [
+        "@radix-ui/react-accordion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uiception/faq-section-v6/components/faq-section-v6.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/uiception/faq-section-v6/components/faq-section-v6.tsx"
+        },
+        {
+          "path": "registry/dahomey/uiception/faq-section-v6/components/faq-accordion.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/uiception/faq-section-v6/components/faq-accordion.tsx"
+        },
+        {
+          "path": "registry/dahomey/uiception/faq-section-v6/lib/faq-content.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/uiception/faq-section-v6/lib/faq-content.ts"
+        }
+      ],
+      "meta": {
+        "title": "Questions fréquentes à filets pointillés",
+        "description": "Deux colonnes : un grand titre à gauche, un accordéon à filets pointillés à droite.",
+        "category": "blocs",
+        "source": "uiception",
+        "family": "faq",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Jeffery Pippitt"
+      }
+    },
+    {
+      "name": "uiception-feature-section-v3",
+      "type": "registry:block",
+      "title": "Fonctionnalités à repères numérotés",
+      "description": "Un grand titre dont les mots clés portent un numéro, puis trois illustrations de produit (entonnoir, abandons, expériences).",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/card.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uiception/feature-section-v3/components/feature-section-v3.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/uiception/feature-section-v3/components/feature-section-v3.tsx"
+        },
+        {
+          "path": "registry/dahomey/uiception/feature-section-v3/components/feature-showcase.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/uiception/feature-section-v3/components/feature-showcase.tsx"
+        },
+        {
+          "path": "registry/dahomey/uiception/feature-section-v3/components/feature-illustration.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/uiception/feature-section-v3/components/feature-illustration.tsx"
+        },
+        {
+          "path": "registry/dahomey/uiception/feature-section-v3/components/feature-card-media.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/uiception/feature-section-v3/components/feature-card-media.tsx"
+        },
+        {
+          "path": "registry/dahomey/uiception/feature-section-v3/components/funnel-illustration.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/uiception/feature-section-v3/components/funnel-illustration.tsx"
+        },
+        {
+          "path": "registry/dahomey/uiception/feature-section-v3/components/dropoff-illustration.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/uiception/feature-section-v3/components/dropoff-illustration.tsx"
+        },
+        {
+          "path": "registry/dahomey/uiception/feature-section-v3/components/experiment-illustration.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/uiception/feature-section-v3/components/experiment-illustration.tsx"
+        },
+        {
+          "path": "registry/dahomey/uiception/feature-section-v3/components/mock-screen.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/uiception/feature-section-v3/components/mock-screen.tsx"
+        },
+        {
+          "path": "registry/dahomey/uiception/feature-section-v3/lib/use-in-view-once.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/uiception/feature-section-v3/lib/use-in-view-once.ts"
+        },
+        {
+          "path": "registry/dahomey/uiception/feature-section-v3/lib/features.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/uiception/feature-section-v3/lib/features.ts"
+        },
+        {
+          "path": "registry/dahomey/uiception/feature-section-v3/styles/feature-section-v3.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/uiception/feature-section-v3/styles/feature-section-v3.css"
+        }
+      ],
+      "meta": {
+        "title": "Fonctionnalités à repères numérotés",
+        "description": "Un grand titre dont les mots clés portent un numéro, puis trois illustrations de produit (entonnoir, abandons, expériences).",
+        "category": "blocs",
+        "source": "uiception",
+        "family": "fonctionnalites",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Jeffery Pippitt"
+      }
+    },
+    {
+      "name": "uiception-pricing-section-v6",
+      "type": "registry:block",
+      "title": "Tarifs avec tableau comparatif rayé",
+      "description": "Trois offres pleine largeur dont une en couleurs inversées, au-dessus d'un tableau de comparaison à rayures.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/button.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/uiception/pricing-section-v6/components/pricing-section-v6.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/uiception/pricing-section-v6/components/pricing-section-v6.tsx"
+        },
+        {
+          "path": "registry/dahomey/uiception/pricing-section-v6/components/pricing-card.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/uiception/pricing-section-v6/components/pricing-card.tsx"
+        },
+        {
+          "path": "registry/dahomey/uiception/pricing-section-v6/components/pricing-table.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/uiception/pricing-section-v6/components/pricing-table.tsx"
+        },
+        {
+          "path": "registry/dahomey/uiception/pricing-section-v6/components/feature-value.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/uiception/pricing-section-v6/components/feature-value.tsx"
+        },
+        {
+          "path": "registry/dahomey/uiception/pricing-section-v6/lib/pricing-plans.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/uiception/pricing-section-v6/lib/pricing-plans.ts"
+        },
+        {
+          "path": "registry/dahomey/uiception/pricing-section-v6/lib/layout.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/uiception/pricing-section-v6/lib/layout.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Tarifs avec tableau comparatif rayé",
+        "description": "Trois offres pleine largeur dont une en couleurs inversées, au-dessus d'un tableau de comparaison à rayures.",
+        "category": "blocs",
+        "source": "uiception",
+        "family": "tarifs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Jeffery Pippitt"
+      }
+    }
+  ]
+}

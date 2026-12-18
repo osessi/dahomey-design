@@ -1,0 +1,675 @@
+{
+ "id": "karaui",
+ "name": "karaUI",
+ "homepage": "https://karaui.kamisama-v0.my.id",
+ "licence": {
+  "spdx": "MIT",
+  "copyright": "Copyright (c) 2026 Saurabh Chauhan (beUI, original work), Copyright (c) 2026 kara (karaUI)",
+  "url": "https://github.com/kamisama-v0/Karaui/blob/226dd47fd9bda448c344da708137f83c423d5a6b/LICENSE"
+ },
+ "page": {
+  "route": "karaui",
+  "title": "karaUI",
+  "section": "composants",
+  "icon": "karaui",
+  "lead": "les blocs d'application, les pièces d'agents IA et les champs que karaUI ajoute à beUI. Chaque élément arrive avec la scène d'exemple de karaUI et s'installe avec elle."
+ },
+ "preview": {
+  "size": "md",
+  "interactive": true,
+  "categorySize": {
+   "blocs-app": "lg",
+   "blocs-pilotage": "lg",
+   "blocs-marketing": "lg",
+   "agents": "lg",
+   "dates": "md",
+   "saisie": "lg"
+  },
+  "categoryWidth": {
+   "blocs-app": 720,
+   "blocs-pilotage": 720,
+   "blocs-marketing": 760,
+   "agents": 720,
+   "saisie": 640,
+   "dates": 560
+  },
+  "categoryFrame": {}
+ },
+ "count": 18,
+ "categories": [
+  {
+   "id": "blocs-app",
+   "label": "Blocs d'application",
+   "count": 6
+  },
+  {
+   "id": "blocs-pilotage",
+   "label": "Suivi et pilotage",
+   "count": 5
+  },
+  {
+   "id": "blocs-marketing",
+   "label": "Sections de site",
+   "count": 1
+  },
+  {
+   "id": "agents",
+   "label": "Agents IA",
+   "count": 3
+  },
+  {
+   "id": "saisie",
+   "label": "Saisie",
+   "count": 1
+  },
+  {
+   "id": "dates",
+   "label": "Dates et réservations",
+   "count": 2
+  }
+ ],
+ "items": [
+  {
+   "slug": "markdown-editor",
+   "name": "karaui-markdown-editor",
+   "title": "Éditeur Markdown",
+   "description": "Écriture, aperçu ou vue partagée, barre de mise en forme et raccourcis, listes qui se continuent, et compte de mots.",
+   "category": "saisie",
+   "file": "motion/markdown-editor.tsx",
+   "files": [
+    "motion/markdown-editor.tsx",
+    "lib/ease.ts",
+    "previews/motion/markdown-editor.preview.tsx"
+   ],
+   "exportName": "MarkdownEditor",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-zones"
+  },
+  {
+   "slug": "booking-calendar",
+   "name": "karaui-booking-calendar",
+   "title": "Calendrier de séjour avec prix",
+   "description": "Deux mois côte à côte, prix de chaque nuit sous le jour et jours les moins chers teintés, séjour minimum et réservation.",
+   "category": "dates",
+   "file": "motion/booking-calendar.tsx",
+   "files": [
+    "motion/booking-calendar.tsx",
+    "motion/button/index.tsx",
+    "motion/calendar.tsx",
+    "lib/ease.ts",
+    "motion/button/base.tsx",
+    "motion/button/magnetic.tsx",
+    "motion/button/stateful.tsx",
+    "lib/hooks/use-hover-capable.ts",
+    "lib/touch.ts",
+    "motion/magnetic.tsx",
+    "previews/motion/booking-calendar.preview.tsx"
+   ],
+   "exportName": "BookingCalendar",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "c-reservation"
+  },
+  {
+   "slug": "month-picker",
+   "name": "karaui-month-picker",
+   "title": "Sélecteur de mois",
+   "description": "Grille de douze mois avec pastille qui glisse, changement d'année et vue des années ; aussi en champ d'expiration MM / AA.",
+   "category": "dates",
+   "file": "motion/month-picker.tsx",
+   "files": [
+    "motion/month-picker.tsx",
+    "motion/popover-morph.tsx",
+    "lib/ease.ts",
+    "motion/popover-position.ts",
+    "previews/motion/month-picker.preview.tsx"
+   ],
+   "exportName": "MonthPicker",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "c-selecteurs"
+  },
+  {
+   "slug": "branch-navigator",
+   "name": "karaui-branch-navigator",
+   "title": "Versions d'une réponse",
+   "description": "Parcourir les réponses régénérées d'un message (1 / 3), avec copie, régénération et avis sous la réponse.",
+   "category": "agents",
+   "file": "agents/branch-navigator.tsx",
+   "files": [
+    "agents/branch-navigator.tsx",
+    "lib/ease.ts",
+    "previews/agents/branch-navigator.preview.tsx",
+    "agents/message.tsx",
+    "agents/message-actions.tsx",
+    "agents/message-bubble.tsx",
+    "agents/streaming-response.tsx",
+    "agents/message-context.tsx",
+    "agents/message-scroller.tsx",
+    "motion/button/index.tsx",
+    "motion/dropdown-menu.tsx",
+    "motion/popover-morph.tsx",
+    "motion/textarea.tsx",
+    "motion/toggle-group.tsx",
+    "agents/citations.tsx",
+    "agents/agent-disclosure.tsx",
+    "motion/preview-rail.tsx",
+    "motion/button/base.tsx",
+    "motion/button/magnetic.tsx",
+    "motion/button/stateful.tsx",
+    "motion/anchored-placement.ts",
+    "motion/popover-position.ts",
+    "lib/hooks/use-dismiss.ts",
+    "lib/touch.ts",
+    "lib/hooks/use-favicon.ts",
+    "lib/hooks/use-hover-gesture.ts",
+    "lib/hooks/use-tap-gesture.ts",
+    "lib/hooks/use-hover-capable.ts",
+    "motion/magnetic.tsx",
+    "lib/favicon.ts"
+   ],
+   "exportName": "BranchNavigator",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-conversation"
+  },
+  {
+   "slug": "conversation-history",
+   "name": "karaui-conversation-history",
+   "title": "Historique des conversations",
+   "description": "Conversations groupées en Épinglées, Aujourd'hui, Hier, 7 derniers jours ; recherche, et titre d'une nouvelle conversation qui s'écrit.",
+   "category": "agents",
+   "file": "agents/conversation-history.tsx",
+   "files": [
+    "agents/conversation-history.tsx",
+    "motion/empty-state.tsx",
+    "motion/inline-edit.tsx",
+    "motion/scroll-area.tsx",
+    "motion/skeleton.tsx",
+    "lib/ease.ts",
+    "motion/loader.tsx",
+    "previews/agents/conversation-history.preview.tsx"
+   ],
+   "exportName": "ConversationHistory",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "col-historique"
+  },
+  {
+   "slug": "artifact-panel",
+   "name": "karaui-artifact-panel",
+   "title": "Panneau d'artefact",
+   "description": "Un panneau qui s'ouvre à côté de la conversation : aperçu ou code, versions à parcourir, copie, téléchargement et plein écran.",
+   "category": "agents",
+   "file": "agents/artifact-panel.tsx",
+   "files": [
+    "agents/artifact-panel.tsx",
+    "agents/agent-code.tsx",
+    "agents/code-block.tsx",
+    "motion/copy-button.tsx",
+    "motion/skeleton.tsx",
+    "motion/tabs.tsx",
+    "motion/text-shimmer.tsx",
+    "lib/ease.ts",
+    "lib/touch.ts",
+    "lib/text-shimmer.ts",
+    "previews/agents/artifact-panel.preview.tsx"
+   ],
+   "exportName": "ArtifactPanel",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "motion",
+    "shiki",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-artefacts"
+  },
+  {
+   "slug": "inbox-app",
+   "name": "karaui-inbox-app",
+   "title": "Messagerie avec balayage",
+   "description": "Dossiers et non-lus, liste filtrable avec étoiles et cases, volet de lecture en fondu, et lignes qu'on balaie pour archiver ou supprimer, avec annulation.",
+   "category": "blocs-app",
+   "file": "motion/inbox-app.tsx",
+   "files": [
+    "motion/inbox-app.tsx",
+    "motion/checkbox.tsx",
+    "lib/ease.ts",
+    "lib/touch.ts",
+    "previews/blocks/inbox-app.preview.tsx"
+   ],
+   "exportName": "InboxApp",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "col-messagerie"
+  },
+  {
+   "slug": "music-player",
+   "name": "karaui-music-player",
+   "title": "Lecteur en cours d'écoute",
+   "description": "Titre et artiste qui changent dans le sens du saut, barre de lecture avec mémoire tampon, aléatoire, répétition, volume et file d'attente.",
+   "category": "blocs-app",
+   "file": "motion/music-player.tsx",
+   "files": [
+    "motion/music-player.tsx",
+    "motion/toggle-group.tsx",
+    "lib/ease.ts",
+    "lib/hooks/use-slider.ts",
+    "lib/touch.ts",
+    "previews/blocks/music-player.preview.tsx"
+   ],
+   "exportName": "MusicPlayer",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "m-lecteurs"
+  },
+  {
+   "slug": "file-manager",
+   "name": "karaui-file-manager",
+   "title": "Gestionnaire de fichiers",
+   "description": "Fil d'Ariane, dossiers qui glissent dans le sens du parcours, grille ou liste, tri par nom, taille ou date, et jauge de stockage.",
+   "category": "blocs-app",
+   "file": "motion/file-manager.tsx",
+   "files": [
+    "motion/file-manager.tsx",
+    "motion/breadcrumb.tsx",
+    "motion/dropdown-menu.tsx",
+    "motion/progress.tsx",
+    "motion/toggle-group.tsx",
+    "lib/ease.ts",
+    "motion/anchored-placement.ts",
+    "motion/popover-position.ts",
+    "lib/hooks/use-dismiss.ts",
+    "motion/number-ticker.tsx",
+    "lib/touch.ts",
+    "previews/blocks/file-manager.preview.tsx"
+   ],
+   "exportName": "FileManager",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "col-fichiers"
+  },
+  {
+   "slug": "dashboard-shell",
+   "name": "karaui-dashboard-shell",
+   "title": "Coquille de tableau de bord",
+   "description": "Barre latérale qui se replie en icônes avec infobulles, repère actif qui glisse, recherche et indicateurs ; la mise en page suit la largeur du cadre.",
+   "category": "blocs-app",
+   "file": "motion/dashboard-shell.tsx",
+   "files": [
+    "motion/dashboard-shell.tsx",
+    "motion/breadcrumb.tsx",
+    "motion/drawer.tsx",
+    "motion/dropdown-menu.tsx",
+    "motion/kbd.tsx",
+    "motion/tooltip.tsx",
+    "lib/ease.ts",
+    "lib/touch.ts",
+    "motion/anchored-placement.ts",
+    "motion/popover-position.ts",
+    "lib/hooks/use-dismiss.ts",
+    "lib/hooks/use-hover-gesture.ts",
+    "lib/hooks/use-tap-gesture.ts",
+    "previews/blocks/dashboard-shell.preview.tsx",
+    "motion/button/index.tsx",
+    "motion/segmented-control.tsx",
+    "motion/button/base.tsx",
+    "motion/button/magnetic.tsx",
+    "motion/button/stateful.tsx",
+    "lib/hooks/use-hover-capable.ts",
+    "motion/magnetic.tsx"
+   ],
+   "exportName": "DashboardShell",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-coques"
+  },
+  {
+   "slug": "roadmap",
+   "name": "karaui-roadmap",
+   "title": "Feuille de route publique",
+   "description": "Colonnes Prévu, En cours et Livré ou frise par trimestre, avec étiquettes et votes qui comptent vraiment.",
+   "category": "blocs-pilotage",
+   "file": "motion/roadmap.tsx",
+   "files": [
+    "motion/roadmap.tsx",
+    "motion/badge.tsx",
+    "motion/empty-state.tsx",
+    "motion/segmented-control.tsx",
+    "motion/toggle-group.tsx",
+    "lib/ease.ts",
+    "lib/touch.ts",
+    "previews/blocks/roadmap.preview.tsx",
+    "motion/scroll-area.tsx"
+   ],
+   "exportName": "Roadmap",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-changelog"
+  },
+  {
+   "slug": "checkout",
+   "name": "karaui-checkout",
+   "title": "Paiement en trois étapes",
+   "description": "Livraison avec choix de vitesse qui glisse, paiement et récapitulatif ; quantités, code promo et total qui se recalculent.",
+   "category": "blocs-app",
+   "file": "motion/checkout.tsx",
+   "files": [
+    "motion/checkout.tsx",
+    "motion/badge.tsx",
+    "motion/button/index.tsx",
+    "motion/input.tsx",
+    "motion/number-ticker.tsx",
+    "motion/stepper.tsx",
+    "lib/ease.ts",
+    "motion/button/base.tsx",
+    "motion/button/magnetic.tsx",
+    "motion/button/stateful.tsx",
+    "lib/hooks/use-hover-capable.ts",
+    "lib/touch.ts",
+    "motion/magnetic.tsx",
+    "previews/blocks/checkout.preview.tsx"
+   ],
+   "exportName": "Checkout",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "co-paiement"
+  },
+  {
+   "slug": "invoice",
+   "name": "karaui-invoice",
+   "title": "Facture imprimable",
+   "description": "Numéro, dates, statut Payée / À payer / En retard animé, lignes, taxe et total, avec envoi, téléchargement et marquage payé.",
+   "category": "blocs-app",
+   "file": "motion/invoice.tsx",
+   "files": [
+    "motion/invoice.tsx",
+    "motion/badge.tsx",
+    "motion/button/index.tsx",
+    "motion/number-ticker.tsx",
+    "lib/ease.ts",
+    "motion/button/base.tsx",
+    "motion/button/magnetic.tsx",
+    "motion/button/stateful.tsx",
+    "lib/hooks/use-hover-capable.ts",
+    "lib/touch.ts",
+    "motion/magnetic.tsx",
+    "previews/blocks/invoice.preview.tsx"
+   ],
+   "exportName": "Invoice",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "co-factures"
+  },
+  {
+   "slug": "integrations-section",
+   "name": "karaui-integrations-section",
+   "title": "Section des intégrations",
+   "description": "Orbite d'icônes autour de votre logo à côté d'une liste filtrable par catégorie, avec recherche et pastilles Nouveau ou Bêta.",
+   "category": "blocs-marketing",
+   "file": "motion/integrations-section.tsx",
+   "files": [
+    "motion/integrations-section.tsx",
+    "lib/ease.ts",
+    "previews/blocks/integrations-section.preview.tsx"
+   ],
+   "exportName": "IntegrationsSection",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-logos"
+  },
+  {
+   "slug": "audit-trail",
+   "name": "karaui-audit-trail",
+   "title": "Journal d'audit",
+   "description": "Activité groupée par jour avec avatars, gravité, filtres par type et par personne, recherche, et détail des champs modifiés à déplier.",
+   "category": "blocs-pilotage",
+   "file": "motion/audit-trail.tsx",
+   "files": [
+    "motion/audit-trail.tsx",
+    "motion/button/index.tsx",
+    "motion/chart/shared.tsx",
+    "motion/empty-state.tsx",
+    "motion/multi-select.tsx",
+    "motion/segmented-control.tsx",
+    "motion/skeleton.tsx",
+    "lib/ease.ts",
+    "motion/button/base.tsx",
+    "motion/button/magnetic.tsx",
+    "motion/button/stateful.tsx",
+    "lib/hooks/use-dismiss.ts",
+    "lib/hooks/use-hover-capable.ts",
+    "lib/touch.ts",
+    "motion/magnetic.tsx",
+    "previews/blocks/audit-trail.preview.tsx"
+   ],
+   "exportName": "AuditTrail",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "d-journaux"
+  },
+  {
+   "slug": "approval-queue",
+   "name": "karaui-approval-queue",
+   "title": "File d'approbations",
+   "description": "Dépenses, accès, déploiements et congés en attente : approuver ou refuser une ligne ou une sélection, raccourcis clavier et annulation.",
+   "category": "blocs-pilotage",
+   "file": "motion/approval-queue.tsx",
+   "files": [
+    "motion/approval-queue.tsx",
+    "motion/animated-toast-stack.tsx",
+    "motion/button/index.tsx",
+    "motion/checkbox.tsx",
+    "motion/dialog.tsx",
+    "motion/empty-state.tsx",
+    "motion/kbd.tsx",
+    "motion/number-ticker.tsx",
+    "motion/tabs.tsx",
+    "lib/ease.ts",
+    "motion/button/base.tsx",
+    "motion/button/magnetic.tsx",
+    "motion/button/stateful.tsx",
+    "lib/touch.ts",
+    "motion/input.tsx",
+    "lib/hooks/use-hover-capable.ts",
+    "motion/magnetic.tsx",
+    "previews/blocks/approval-queue.preview.tsx"
+   ],
+   "exportName": "ApprovalQueue",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-validation"
+  },
+  {
+   "slug": "log-explorer",
+   "name": "karaui-log-explorer",
+   "title": "Explorateur de journaux",
+   "description": "Histogramme du volume à cliquer ou balayer pour cibler une période, filtres par niveau, recherche et flux en direct des lignes.",
+   "category": "blocs-pilotage",
+   "file": "motion/log-explorer.tsx",
+   "files": [
+    "motion/log-explorer.tsx",
+    "motion/segmented-control.tsx",
+    "lib/ease.ts",
+    "previews/blocks/log-explorer.preview.tsx"
+   ],
+   "exportName": "LogExplorer",
+   "dependencies": [
+    "@tanstack/react-virtual",
+    "clsx",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-journaux"
+  },
+  {
+   "slug": "performance-report",
+   "name": "karaui-performance-report",
+   "title": "Rapport de performance",
+   "description": "Période et comparaison à la précédente, indicateurs qui roulent, courbe des sessions, répartition par canal et faits marquants.",
+   "category": "blocs-pilotage",
+   "file": "motion/performance-report.tsx",
+   "files": [
+    "motion/performance-report.tsx",
+    "motion/calendar.tsx",
+    "motion/chart/area-chart.tsx",
+    "motion/chart/shared.tsx",
+    "motion/date-range-picker.tsx",
+    "motion/skeleton.tsx",
+    "motion/stat-card.tsx",
+    "motion/switch.tsx",
+    "lib/ease.ts",
+    "motion/chart/cartesian.tsx",
+    "motion/popover-morph.tsx",
+    "motion/chart/sparkline.tsx",
+    "motion/number-ticker.tsx",
+    "lib/touch.ts",
+    "motion/popover-position.ts",
+    "previews/blocks/performance-report.preview.tsx"
+   ],
+   "exportName": "PerformanceReport",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-tableaux-de-bord"
+  }
+ ]
+}

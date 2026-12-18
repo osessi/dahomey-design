@@ -1,0 +1,3312 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dahomey",
+  "homepage": "https://design.dahomey.dev",
+  "items": [
+    {
+      "name": "assistantui-reasoning-effort",
+      "type": "registry:ui",
+      "title": "Effort de réflexion et budget consommé",
+      "description": "Choisir combien le modèle doit réfléchir, de faible à maximal, et voir la part du budget de jetons que la réponse a réellement dépensée.",
+      "dependencies": [
+        "lucide-react",
+        "tw-shimmer"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/assistantui/previews/reasoning-effort.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/reasoning-effort.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/reasoning-effort.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/reasoning-effort.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/previews/hooks/use-demo.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/hooks/use-demo.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/surfaces.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/surfaces.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/range.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/range.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/previews/demo-stage.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/demo-stage.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/range.shared.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/range.shared.ts"
+        }
+      ],
+      "css": {
+        "@import \"tw-shimmer\"": {}
+      },
+      "meta": {
+        "title": "Effort de réflexion et budget consommé",
+        "description": "Choisir combien le modèle doit réfléchir, de faible à maximal, et voir la part du budget de jetons que la réponse a réellement dépensée.",
+        "category": "composants",
+        "source": "assistantui",
+        "family": "raisonnement",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AgentbaseAI Inc."
+      }
+    },
+    {
+      "name": "assistantui-guardrail-notice",
+      "type": "registry:ui",
+      "title": "Refus avec alternatives proposées",
+      "description": "Un refus du modèle présenté à part, avec la règle en cause et les demandes voisines qu'il peut traiter à la place.",
+      "dependencies": [
+        "lucide-react",
+        "tw-shimmer"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/assistantui/previews/guardrail-notice.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/guardrail-notice.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/guardrail-notice.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/guardrail-notice.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/surfaces.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/surfaces.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts"
+        }
+      ],
+      "css": {
+        "@import \"tw-shimmer\"": {}
+      },
+      "meta": {
+        "title": "Refus avec alternatives proposées",
+        "description": "Un refus du modèle présenté à part, avec la règle en cause et les demandes voisines qu'il peut traiter à la place.",
+        "category": "composants",
+        "source": "assistantui",
+        "family": "raisonnement",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AgentbaseAI Inc."
+      }
+    },
+    {
+      "name": "assistantui-error-state",
+      "type": "registry:ui",
+      "title": "Erreur de génération avec nouvel essai",
+      "description": "Un bandeau discret quand une réponse échoue, avec la raison et un bouton pour réessayer, sans fenêtre modale.",
+      "dependencies": [
+        "lucide-react",
+        "tw-shimmer"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/assistantui/previews/error-state.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/error-state.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/error-state.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/error-state.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/surfaces.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/surfaces.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts"
+        }
+      ],
+      "css": {
+        "@import \"tw-shimmer\"": {}
+      },
+      "meta": {
+        "title": "Erreur de génération avec nouvel essai",
+        "description": "Un bandeau discret quand une réponse échoue, avec la raison et un bouton pour réessayer, sans fenêtre modale.",
+        "category": "composants",
+        "source": "assistantui",
+        "family": "messages",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AgentbaseAI Inc."
+      }
+    },
+    {
+      "name": "assistantui-message-queue",
+      "type": "registry:ui",
+      "title": "File des messages en attente",
+      "description": "Les messages tapés pendant qu'une réponse est en cours, empilés, réordonnables et annulables jusqu'à leur envoi.",
+      "dependencies": [
+        "lucide-react",
+        "tw-shimmer"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/assistantui/previews/message-queue.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/message-queue.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/message-queue.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/message-queue.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/surfaces.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/surfaces.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts"
+        }
+      ],
+      "css": {
+        "@import \"tw-shimmer\"": {}
+      },
+      "meta": {
+        "title": "File des messages en attente",
+        "description": "Les messages tapés pendant qu'une réponse est en cours, empilés, réordonnables et annulables jusqu'à leur envoi.",
+        "category": "composants",
+        "source": "assistantui",
+        "family": "messages",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AgentbaseAI Inc."
+      }
+    },
+    {
+      "name": "assistantui-edit-message",
+      "type": "registry:ui",
+      "title": "Modifier un message déjà envoyé",
+      "description": "Réécrire un message sur place comme une nouvelle branche, en indiquant combien de réponses restent sur l'ancienne.",
+      "dependencies": [
+        "lucide-react",
+        "tw-shimmer"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/assistantui/previews/edit-message.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/edit-message.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/edit-message.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/edit-message.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/surfaces.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/surfaces.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts"
+        }
+      ],
+      "css": {
+        "@import \"tw-shimmer\"": {}
+      },
+      "meta": {
+        "title": "Modifier un message déjà envoyé",
+        "description": "Réécrire un message sur place comme une nouvelle branche, en indiquant combien de réponses restent sur l'ancienne.",
+        "category": "composants",
+        "source": "assistantui",
+        "family": "messages",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AgentbaseAI Inc."
+      }
+    },
+    {
+      "name": "assistantui-stopped-run",
+      "type": "registry:ui",
+      "title": "Réponse arrêtée en cours de route",
+      "description": "Après un arrêt, le début de réponse reste affiché, avec de quoi la poursuivre ou l'écarter d'un geste.",
+      "dependencies": [
+        "lucide-react",
+        "tw-shimmer"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/assistantui/previews/stopped-run.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/stopped-run.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/stopped-run.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/stopped-run.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/previews/hooks/use-demo.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/hooks/use-demo.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/surfaces.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/surfaces.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/previews/demo-stage.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/demo-stage.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts"
+        }
+      ],
+      "css": {
+        "@import \"tw-shimmer\"": {}
+      },
+      "meta": {
+        "title": "Réponse arrêtée en cours de route",
+        "description": "Après un arrêt, le début de réponse reste affiché, avec de quoi la poursuivre ou l'écarter d'un geste.",
+        "category": "composants",
+        "source": "assistantui",
+        "family": "messages",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AgentbaseAI Inc."
+      }
+    },
+    {
+      "name": "assistantui-speaker-identity",
+      "type": "registry:ui",
+      "title": "Qui parle dans un fil à plusieurs agents",
+      "description": "Chaque intervenant d'une conversation, personne, agent, sous-agent ou outil, identifié par son nom, son rôle et une pastille.",
+      "dependencies": [
+        "lucide-react",
+        "tw-shimmer"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/assistantui/previews/speaker-identity.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/speaker-identity.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/speaker-identity.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/speaker-identity.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/surfaces.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/surfaces.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts"
+        }
+      ],
+      "css": {
+        "@import \"tw-shimmer\"": {}
+      },
+      "meta": {
+        "title": "Qui parle dans un fil à plusieurs agents",
+        "description": "Chaque intervenant d'une conversation, personne, agent, sous-agent ou outil, identifié par son nom, son rôle et une pastille.",
+        "category": "composants",
+        "source": "assistantui",
+        "family": "messages",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AgentbaseAI Inc."
+      }
+    },
+    {
+      "name": "assistantui-regenerate-menu",
+      "type": "registry:ui",
+      "title": "Régénérer avec un autre modèle",
+      "description": "Relancer la même réponse avec un autre modèle, plus lent ou plus rapide, au lieu de retenter le même.",
+      "dependencies": [
+        "lucide-react",
+        "tw-shimmer"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/assistantui/previews/regenerate-menu.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/regenerate-menu.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/regenerate-menu.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/regenerate-menu.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/surfaces.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/surfaces.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts"
+        }
+      ],
+      "css": {
+        "@import \"tw-shimmer\"": {}
+      },
+      "meta": {
+        "title": "Régénérer avec un autre modèle",
+        "description": "Relancer la même réponse avec un autre modèle, plus lent ou plus rapide, au lieu de retenter le même.",
+        "category": "composants",
+        "source": "assistantui",
+        "family": "messages",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AgentbaseAI Inc."
+      }
+    },
+    {
+      "name": "assistantui-confidence-marker",
+      "type": "registry:ui",
+      "title": "Degré de confiance par affirmation",
+      "description": "Chaque phrase de la réponse soulignée selon son origine : tirée d'une source, déduite ou non vérifiée, avec le détail au survol.",
+      "dependencies": [
+        "tw-shimmer"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/assistantui/previews/confidence-marker.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/confidence-marker.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/confidence-marker.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/confidence-marker.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/surfaces.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/surfaces.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "css": {
+        "@import \"tw-shimmer\"": {}
+      },
+      "meta": {
+        "title": "Degré de confiance par affirmation",
+        "description": "Chaque phrase de la réponse soulignée selon son origine : tirée d'une source, déduite ou non vérifiée, avec le détail au survol.",
+        "category": "composants",
+        "source": "assistantui",
+        "family": "messages",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AgentbaseAI Inc."
+      }
+    },
+    {
+      "name": "assistantui-message-timing",
+      "type": "registry:ui",
+      "title": "Temps et coût d'une réponse",
+      "description": "Une ligne de mesures sous un message : délai du premier jeton, durée, débit, jetons et coût, en direct pendant la réponse.",
+      "dependencies": [
+        "lucide-react",
+        "tw-shimmer"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/assistantui/previews/message-timing.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/message-timing.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/message-timing.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/message-timing.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/previews/hooks/use-demo.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/hooks/use-demo.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/surfaces.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/surfaces.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/previews/demo-stage.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/demo-stage.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts"
+        }
+      ],
+      "css": {
+        "@import \"tw-shimmer\"": {}
+      },
+      "meta": {
+        "title": "Temps et coût d'une réponse",
+        "description": "Une ligne de mesures sous un message : délai du premier jeton, durée, débit, jetons et coût, en direct pendant la réponse.",
+        "category": "composants",
+        "source": "assistantui",
+        "family": "messages",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AgentbaseAI Inc."
+      }
+    },
+    {
+      "name": "assistantui-quote-reply",
+      "type": "registry:ui",
+      "title": "Citer un passage de la réponse",
+      "description": "Sélectionner un extrait du message ouvre une petite barre pour le citer, le faire expliquer ou le reformuler.",
+      "dependencies": [
+        "lucide-react",
+        "tw-shimmer"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/assistantui/previews/quote-reply.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/quote-reply.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/quote-reply.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/quote-reply.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/previews/hooks/use-demo.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/hooks/use-demo.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/surfaces.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/surfaces.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/previews/demo-stage.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/demo-stage.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts"
+        }
+      ],
+      "css": {
+        "@import \"tw-shimmer\"": {}
+      },
+      "meta": {
+        "title": "Citer un passage de la réponse",
+        "description": "Sélectionner un extrait du message ouvre une petite barre pour le citer, le faire expliquer ou le reformuler.",
+        "category": "composants",
+        "source": "assistantui",
+        "family": "messages",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AgentbaseAI Inc."
+      }
+    },
+    {
+      "name": "assistantui-tool-timeline",
+      "type": "registry:ui",
+      "title": "Résumé d'une séance de travail de l'agent",
+      "description": "Toute une séance résumée en verbes, cibles et fichiers modifiés, qui se replie en une ligne une fois terminée.",
+      "dependencies": [
+        "@base-ui/react",
+        "lucide-react",
+        "tw-shimmer"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/assistantui/previews/tool-timeline.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/tool-timeline.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/tool-timeline.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/tool-timeline.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/previews/hooks/use-demo.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/hooks/use-demo.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/collapsible-root.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/collapsible-root.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/surfaces.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/surfaces.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/range.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/range.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/previews/demo-stage.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/demo-stage.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/range.shared.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/range.shared.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "css": {
+        "@import \"tw-shimmer\"": {}
+      },
+      "meta": {
+        "title": "Résumé d'une séance de travail de l'agent",
+        "description": "Toute une séance résumée en verbes, cibles et fichiers modifiés, qui se replie en une ligne une fois terminée.",
+        "category": "composants",
+        "source": "assistantui",
+        "family": "outils",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AgentbaseAI Inc."
+      }
+    },
+    {
+      "name": "assistantui-terminal-block",
+      "type": "registry:ui",
+      "title": "Sortie de terminal en direct",
+      "description": "La sortie d'une commande qui défile ligne à ligne, en couleurs ANSI, puis se termine par son code de sortie.",
+      "dependencies": [
+        "lucide-react",
+        "tw-shimmer"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/assistantui/previews/terminal-block.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/terminal-block.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/terminal-block.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/terminal-block.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/previews/hooks/use-demo.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/hooks/use-demo.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/hooks/use-copy-to-clipboard.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/hooks/use-copy-to-clipboard.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/surfaces.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/surfaces.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/range.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/range.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/previews/demo-stage.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/demo-stage.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/range.shared.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/range.shared.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/kit/rosette.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/assistantui/kit/rosette.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "css": {
+        "@import \"tw-shimmer\"": {}
+      },
+      "meta": {
+        "title": "Sortie de terminal en direct",
+        "description": "La sortie d'une commande qui défile ligne à ligne, en couleurs ANSI, puis se termine par son code de sortie.",
+        "category": "composants",
+        "source": "assistantui",
+        "family": "outils",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AgentbaseAI Inc."
+      }
+    },
+    {
+      "name": "assistantui-reviewable-diff",
+      "type": "registry:ui",
+      "title": "Modifications à valider bloc par bloc",
+      "description": "Chaque bloc de modifications devient une décision : le garder ou l'écarter, puis appliquer ce qui reste.",
+      "dependencies": [
+        "lucide-react",
+        "tw-shimmer"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/assistantui/previews/reviewable-diff.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/reviewable-diff.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/reviewable-diff.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/reviewable-diff.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/surfaces.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/surfaces.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/code-diff.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/code-diff.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/kit/rosette.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/assistantui/kit/rosette.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "css": {
+        "@import \"tw-shimmer\"": {}
+      },
+      "meta": {
+        "title": "Modifications à valider bloc par bloc",
+        "description": "Chaque bloc de modifications devient une décision : le garder ou l'écarter, puis appliquer ce qui reste.",
+        "category": "composants",
+        "source": "assistantui",
+        "family": "outils",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AgentbaseAI Inc."
+      }
+    },
+    {
+      "name": "assistantui-elicitation-form",
+      "type": "registry:ui",
+      "title": "Formulaire demandé par un outil en cours",
+      "description": "Un serveur d'outils s'interrompt pour demander les champs qui lui manquent avant de continuer.",
+      "dependencies": [
+        "lucide-react",
+        "tw-shimmer"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/assistantui/previews/elicitation-form.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/elicitation-form.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/elicitation-form.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/elicitation-form.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/surfaces.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/surfaces.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/receipt-focus.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/receipt-focus.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/kit/rosette.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/assistantui/kit/rosette.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "css": {
+        "@import \"tw-shimmer\"": {}
+      },
+      "meta": {
+        "title": "Formulaire demandé par un outil en cours",
+        "description": "Un serveur d'outils s'interrompt pour demander les champs qui lui manquent avant de continuer.",
+        "category": "composants",
+        "source": "assistantui",
+        "family": "outils",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AgentbaseAI Inc."
+      }
+    },
+    {
+      "name": "assistantui-mcp-server-panel",
+      "type": "registry:ui",
+      "title": "Serveurs d'outils connectés",
+      "description": "Les serveurs MCP branchés, leur transport, leurs outils et celui qui attend encore une autorisation.",
+      "dependencies": [
+        "lucide-react",
+        "tw-shimmer"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/assistantui/previews/mcp-server-panel.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/mcp-server-panel.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/mcp-server-panel.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/mcp-server-panel.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/surfaces.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/surfaces.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "css": {
+        "@import \"tw-shimmer\"": {}
+      },
+      "meta": {
+        "title": "Serveurs d'outils connectés",
+        "description": "Les serveurs MCP branchés, leur transport, leurs outils et celui qui attend encore une autorisation.",
+        "category": "composants",
+        "source": "assistantui",
+        "family": "outils",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AgentbaseAI Inc."
+      }
+    },
+    {
+      "name": "assistantui-tool-error",
+      "type": "registry:ui",
+      "title": "Échec d'un appel d'outil",
+      "description": "Un appel qui a échoué, avec l'erreur, le nombre d'essais et de quoi le relancer sans recommencer toute la réponse.",
+      "dependencies": [
+        "lucide-react",
+        "tw-shimmer"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/assistantui/previews/tool-error.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/tool-error.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/tool-error.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/tool-error.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/surfaces.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/surfaces.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts"
+        }
+      ],
+      "css": {
+        "@import \"tw-shimmer\"": {}
+      },
+      "meta": {
+        "title": "Échec d'un appel d'outil",
+        "description": "Un appel qui a échoué, avec l'erreur, le nombre d'essais et de quoi le relancer sans recommencer toute la réponse.",
+        "category": "composants",
+        "source": "assistantui",
+        "family": "outils",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AgentbaseAI Inc."
+      }
+    },
+    {
+      "name": "assistantui-permission-grant",
+      "type": "registry:ui",
+      "title": "Accorder une permission à un agent",
+      "description": "Donner une capacité plutôt qu'approuver une action : sa portée détaillée, pour cette session ou pour toujours.",
+      "dependencies": [
+        "lucide-react",
+        "tw-shimmer"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/assistantui/previews/permission-grant.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/permission-grant.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/permission-grant.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/permission-grant.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/surfaces.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/surfaces.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/receipt-focus.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/receipt-focus.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts"
+        }
+      ],
+      "css": {
+        "@import \"tw-shimmer\"": {}
+      },
+      "meta": {
+        "title": "Accorder une permission à un agent",
+        "description": "Donner une capacité plutôt qu'approuver une action : sa portée détaillée, pour cette session ou pour toujours.",
+        "category": "composants",
+        "source": "assistantui",
+        "family": "outils",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AgentbaseAI Inc."
+      }
+    },
+    {
+      "name": "assistantui-computer-use",
+      "type": "registry:ui",
+      "title": "Agent qui pilote un écran",
+      "description": "L'écran que l'agent manipule, avec la trace de son curseur et l'action qu'il mène à cet instant.",
+      "dependencies": [
+        "lucide-react",
+        "tw-shimmer"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/assistantui/previews/computer-use.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/computer-use.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/computer-use.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/computer-use.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/previews/hooks/use-demo.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/hooks/use-demo.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/surfaces.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/surfaces.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/range.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/range.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/previews/demo-stage.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/demo-stage.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/range.shared.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/range.shared.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "css": {
+        "@import \"tw-shimmer\"": {}
+      },
+      "meta": {
+        "title": "Agent qui pilote un écran",
+        "description": "L'écran que l'agent manipule, avec la trace de son curseur et l'action qu'il mène à cet instant.",
+        "category": "composants",
+        "source": "assistantui",
+        "family": "outils",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AgentbaseAI Inc."
+      }
+    },
+    {
+      "name": "assistantui-code-runner",
+      "type": "registry:ui",
+      "title": "Extrait de code exécutable",
+      "description": "Un extrait de code avec un bouton pour l'exécuter, et la sortie obtenue affichée juste dessous.",
+      "dependencies": [
+        "lucide-react",
+        "tw-shimmer"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/assistantui/previews/code-runner.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/code-runner.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/code-runner.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/code-runner.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/surfaces.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/surfaces.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts"
+        }
+      ],
+      "css": {
+        "@import \"tw-shimmer\"": {}
+      },
+      "meta": {
+        "title": "Extrait de code exécutable",
+        "description": "Un extrait de code avec un bouton pour l'exécuter, et la sortie obtenue affichée juste dessous.",
+        "category": "composants",
+        "source": "assistantui",
+        "family": "outils",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AgentbaseAI Inc."
+      }
+    },
+    {
+      "name": "assistantui-web-search",
+      "type": "registry:ui",
+      "title": "Recherche web en direct",
+      "description": "La requête de l'agent et les résultats qui arrivent un à un à mesure qu'il les lit.",
+      "dependencies": [
+        "lucide-react",
+        "tw-shimmer"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/assistantui/previews/web-search.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/web-search.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/web-search.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/web-search.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/previews/hooks/use-demo.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/hooks/use-demo.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/surfaces.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/surfaces.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/range.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/range.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/previews/demo-stage.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/demo-stage.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/range.shared.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/range.shared.ts"
+        }
+      ],
+      "css": {
+        "@import \"tw-shimmer\"": {}
+      },
+      "meta": {
+        "title": "Recherche web en direct",
+        "description": "La requête de l'agent et les résultats qui arrivent un à un à mesure qu'il les lit.",
+        "category": "composants",
+        "source": "assistantui",
+        "family": "recherche",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AgentbaseAI Inc."
+      }
+    },
+    {
+      "name": "assistantui-link-preview",
+      "type": "registry:ui",
+      "title": "Aperçu d'un lien renvoyé",
+      "description": "Une adresse renvoyée par le modèle dépliée en carte, grande ou compacte, pour décider s'il faut l'ouvrir.",
+      "dependencies": [
+        "tw-shimmer"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/assistantui/previews/link-preview.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/link-preview.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/link-preview.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/link-preview.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/href.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/href.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/surfaces.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/surfaces.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts"
+        }
+      ],
+      "css": {
+        "@import \"tw-shimmer\"": {}
+      },
+      "meta": {
+        "title": "Aperçu d'un lien renvoyé",
+        "description": "Une adresse renvoyée par le modèle dépliée en carte, grande ou compacte, pour décider s'il faut l'ouvrir.",
+        "category": "composants",
+        "source": "assistantui",
+        "family": "recherche",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AgentbaseAI Inc."
+      }
+    },
+    {
+      "name": "assistantui-document-reference",
+      "type": "registry:ui",
+      "title": "Document cité avec ses passages",
+      "description": "Un document sur lequel la réponse s'appuie, avec les passages cités et la page où se rendre.",
+      "dependencies": [
+        "lucide-react",
+        "tw-shimmer"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/assistantui/previews/document-reference.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/document-reference.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/document-reference.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/document-reference.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/surfaces.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/surfaces.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts"
+        }
+      ],
+      "css": {
+        "@import \"tw-shimmer\"": {}
+      },
+      "meta": {
+        "title": "Document cité avec ses passages",
+        "description": "Un document sur lequel la réponse s'appuie, avec les passages cités et la page où se rendre.",
+        "category": "composants",
+        "source": "assistantui",
+        "family": "recherche",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AgentbaseAI Inc."
+      }
+    },
+    {
+      "name": "assistantui-research-report",
+      "type": "registry:ui",
+      "title": "Rapport de recherche rédigé section par section",
+      "description": "Un plan qui se remplit section après section, chacune avec les sources qui la soutiennent.",
+      "dependencies": [
+        "lucide-react",
+        "tw-shimmer"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/assistantui/previews/research-report.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/research-report.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/research-report.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/research-report.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/previews/hooks/use-demo.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/hooks/use-demo.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/surfaces.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/surfaces.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/previews/demo-stage.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/demo-stage.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/kit/rosette.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/assistantui/kit/rosette.tsx"
+        }
+      ],
+      "css": {
+        "@import \"tw-shimmer\"": {}
+      },
+      "meta": {
+        "title": "Rapport de recherche rédigé section par section",
+        "description": "Un plan qui se remplit section après section, chacune avec les sources qui la soutiennent.",
+        "category": "composants",
+        "source": "assistantui",
+        "family": "recherche",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AgentbaseAI Inc."
+      }
+    },
+    {
+      "name": "assistantui-map-answer",
+      "type": "registry:ui",
+      "title": "Réponse sous forme de carte",
+      "description": "Une réponse de lieux : des repères, l'itinéraire qui les relie et la liste dont ils viennent.",
+      "dependencies": [
+        "tw-shimmer"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/assistantui/previews/map-answer.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/map-answer.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/map-answer.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/map-answer.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/surfaces.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/surfaces.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts"
+        }
+      ],
+      "css": {
+        "@import \"tw-shimmer\"": {}
+      },
+      "meta": {
+        "title": "Réponse sous forme de carte",
+        "description": "Une réponse de lieux : des repères, l'itinéraire qui les relie et la liste dont ils viennent.",
+        "category": "composants",
+        "source": "assistantui",
+        "family": "recherche",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AgentbaseAI Inc."
+      }
+    },
+    {
+      "name": "assistantui-web-preview",
+      "type": "registry:ui",
+      "title": "Aperçu d'une page générée",
+      "description": "Le cadre d'un aperçu isolé : barre d'adresse, rechargement et ouverture dans un nouvel onglet.",
+      "dependencies": [
+        "lucide-react",
+        "tw-shimmer"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/assistantui/previews/web-preview.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/web-preview.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/web-preview.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/web-preview.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/previews/hooks/use-demo.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/hooks/use-demo.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/surfaces.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/surfaces.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/previews/demo-stage.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/demo-stage.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts"
+        }
+      ],
+      "css": {
+        "@import \"tw-shimmer\"": {}
+      },
+      "meta": {
+        "title": "Aperçu d'une page générée",
+        "description": "Le cadre d'un aperçu isolé : barre d'adresse, rechargement et ouverture dans un nouvel onglet.",
+        "category": "composants",
+        "source": "assistantui",
+        "family": "sorties",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AgentbaseAI Inc."
+      }
+    },
+    {
+      "name": "assistantui-diagram",
+      "type": "registry:ui",
+      "title": "Schéma avec zoom",
+      "description": "Une réponse dessinée qu'on peut agrandir, réduire, recentrer ou ouvrir en plein écran.",
+      "dependencies": [
+        "lucide-react",
+        "tw-shimmer"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/assistantui/previews/diagram.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/diagram.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/diagram.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/diagram.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/surfaces.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/surfaces.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts"
+        }
+      ],
+      "css": {
+        "@import \"tw-shimmer\"": {}
+      },
+      "meta": {
+        "title": "Schéma avec zoom",
+        "description": "Une réponse dessinée qu'on peut agrandir, réduire, recentrer ou ouvrir en plein écran.",
+        "category": "composants",
+        "source": "assistantui",
+        "family": "sorties",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AgentbaseAI Inc."
+      }
+    },
+    {
+      "name": "assistantui-flow-graph",
+      "type": "registry:ui",
+      "title": "Graphe d'étapes d'un agent",
+      "description": "Le travail présenté en graphe plutôt qu'en liste : des branches qui se séparent puis se rejoignent.",
+      "dependencies": [
+        "lucide-react",
+        "tw-shimmer"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/assistantui/previews/flow-graph.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/flow-graph.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/flow-graph.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/flow-graph.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/previews/hooks/use-demo.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/hooks/use-demo.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/surfaces.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/surfaces.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/range.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/range.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/previews/demo-stage.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/demo-stage.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/range.shared.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/range.shared.ts"
+        }
+      ],
+      "css": {
+        "@import \"tw-shimmer\"": {}
+      },
+      "meta": {
+        "title": "Graphe d'étapes d'un agent",
+        "description": "Le travail présenté en graphe plutôt qu'en liste : des branches qui se séparent puis se rejoignent.",
+        "category": "composants",
+        "source": "assistantui",
+        "family": "sorties",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AgentbaseAI Inc."
+      }
+    },
+    {
+      "name": "assistantui-math-block",
+      "type": "registry:ui",
+      "title": "Calcul mathématique pas à pas",
+      "description": "Des expressions mises en forme, avec le raisonnement révélé une étape après l'autre.",
+      "dependencies": [
+        "lucide-react",
+        "tw-shimmer"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/assistantui/previews/math-block.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/math-block.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/math-block.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/math-block.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/previews/hooks/use-demo.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/hooks/use-demo.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/surfaces.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/surfaces.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/range.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/range.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/previews/demo-stage.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/demo-stage.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/range.shared.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/range.shared.ts"
+        }
+      ],
+      "css": {
+        "@import \"tw-shimmer\"": {}
+      },
+      "meta": {
+        "title": "Calcul mathématique pas à pas",
+        "description": "Des expressions mises en forme, avec le raisonnement révélé une étape après l'autre.",
+        "category": "composants",
+        "source": "assistantui",
+        "family": "sorties",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AgentbaseAI Inc."
+      }
+    },
+    {
+      "name": "assistantui-comparison-card",
+      "type": "registry:ui",
+      "title": "Comparaison de deux options",
+      "description": "Deux options mises côte à côte sur les mêmes critères, avec le choix recommandé et sa justification.",
+      "dependencies": [
+        "lucide-react",
+        "tw-shimmer"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/assistantui/previews/comparison-card.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/comparison-card.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/comparison-card.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/comparison-card.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/surfaces.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/surfaces.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/kit/rosette.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/assistantui/kit/rosette.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "css": {
+        "@import \"tw-shimmer\"": {}
+      },
+      "meta": {
+        "title": "Comparaison de deux options",
+        "description": "Deux options mises côte à côte sur les mêmes critères, avec le choix recommandé et sa justification.",
+        "category": "composants",
+        "source": "assistantui",
+        "family": "sorties",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AgentbaseAI Inc."
+      }
+    },
+    {
+      "name": "assistantui-job-progress",
+      "type": "registry:ui",
+      "title": "Progression d'une tâche longue",
+      "description": "Un travail qui se compte en minutes : étapes pondérées, temps restant et bouton pour annuler.",
+      "dependencies": [
+        "lucide-react",
+        "tw-shimmer"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/assistantui/previews/job-progress.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/job-progress.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/job-progress.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/job-progress.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/previews/hooks/use-demo.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/hooks/use-demo.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/surfaces.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/surfaces.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/range.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/range.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/previews/demo-stage.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/demo-stage.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/range.shared.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/range.shared.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/kit/rosette.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/assistantui/kit/rosette.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "css": {
+        "@import \"tw-shimmer\"": {}
+      },
+      "meta": {
+        "title": "Progression d'une tâche longue",
+        "description": "Un travail qui se compte en minutes : étapes pondérées, temps restant et bouton pour annuler.",
+        "category": "composants",
+        "source": "assistantui",
+        "family": "sorties",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AgentbaseAI Inc."
+      }
+    },
+    {
+      "name": "assistantui-score-breakdown",
+      "type": "registry:ui",
+      "title": "Note détaillée par critère",
+      "description": "Un verdict avec son calcul : critères, poids, et ce qui a fait baisser la note.",
+      "dependencies": [
+        "lucide-react",
+        "tw-shimmer"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/assistantui/previews/score-breakdown.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/score-breakdown.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/score-breakdown.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/score-breakdown.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/previews/hooks/use-demo.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/hooks/use-demo.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/surfaces.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/surfaces.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/range.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/range.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/previews/demo-stage.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/demo-stage.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/range.shared.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/range.shared.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "css": {
+        "@import \"tw-shimmer\"": {}
+      },
+      "meta": {
+        "title": "Note détaillée par critère",
+        "description": "Un verdict avec son calcul : critères, poids, et ce qui a fait baisser la note.",
+        "category": "composants",
+        "source": "assistantui",
+        "family": "sorties",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AgentbaseAI Inc."
+      }
+    },
+    {
+      "name": "assistantui-task-card",
+      "type": "registry:ui",
+      "title": "Tâche confiée à un sous-agent",
+      "description": "Une tâche déléguée avec son état, sa durée, son résultat et le détail de ce qui a été fait, dans une carte.",
+      "dependencies": [
+        "lucide-react",
+        "tw-shimmer"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/assistantui/previews/task-card.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/task-card.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/task-card.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/task-card.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/previews/hooks/use-demo.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/hooks/use-demo.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/surfaces.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/surfaces.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/previews/demo-stage.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/demo-stage.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/kit/rosette.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/assistantui/kit/rosette.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "css": {
+        "@import \"tw-shimmer\"": {}
+      },
+      "meta": {
+        "title": "Tâche confiée à un sous-agent",
+        "description": "Une tâche déléguée avec son état, sa durée, son résultat et le détail de ce qui a été fait, dans une carte.",
+        "category": "composants",
+        "source": "assistantui",
+        "family": "agents",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AgentbaseAI Inc."
+      }
+    },
+    {
+      "name": "assistantui-question-flow",
+      "type": "registry:ui",
+      "title": "Questions posées une à une",
+      "description": "Quelques questions courtes posées l'une après l'autre, répondues ensemble et gardées en récapitulatif.",
+      "dependencies": [
+        "lucide-react",
+        "tw-shimmer"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/assistantui/previews/question-flow.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/question-flow.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/question-flow.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/question-flow.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/option-list.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/option-list.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/surfaces.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/surfaces.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/receipt-focus.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/receipt-focus.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/range.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/range.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/range.shared.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/range.shared.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/kit/rosette.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/assistantui/kit/rosette.tsx"
+        }
+      ],
+      "css": {
+        "@import \"tw-shimmer\"": {}
+      },
+      "meta": {
+        "title": "Questions posées une à une",
+        "description": "Quelques questions courtes posées l'une après l'autre, répondues ensemble et gardées en récapitulatif.",
+        "category": "composants",
+        "source": "assistantui",
+        "family": "agents",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AgentbaseAI Inc."
+      }
+    },
+    {
+      "name": "assistantui-recommendation-card",
+      "type": "registry:ui",
+      "title": "Recommandation à accepter",
+      "description": "L'agent propose un changement avec son degré de confiance et attend un oui avant d'agir.",
+      "dependencies": [
+        "lucide-react",
+        "tw-shimmer"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/assistantui/previews/recommendation-card.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/recommendation-card.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/recommendation-card.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/recommendation-card.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/surfaces.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/surfaces.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/receipt-focus.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/receipt-focus.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/kit/rosette.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/assistantui/kit/rosette.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "css": {
+        "@import \"tw-shimmer\"": {}
+      },
+      "meta": {
+        "title": "Recommandation à accepter",
+        "description": "L'agent propose un changement avec son degré de confiance et attend un oui avant d'agir.",
+        "category": "composants",
+        "source": "assistantui",
+        "family": "agents",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AgentbaseAI Inc."
+      }
+    },
+    {
+      "name": "assistantui-checkpoint-history",
+      "type": "registry:ui",
+      "title": "Points de restauration",
+      "description": "Les états vers lesquels revenir, avec l'heure et le nombre de fichiers que chacun rétablirait.",
+      "dependencies": [
+        "lucide-react",
+        "tw-shimmer"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/assistantui/previews/checkpoint-history.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/checkpoint-history.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/checkpoint-history.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/checkpoint-history.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/surfaces.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/surfaces.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts"
+        }
+      ],
+      "css": {
+        "@import \"tw-shimmer\"": {}
+      },
+      "meta": {
+        "title": "Points de restauration",
+        "description": "Les états vers lesquels revenir, avec l'heure et le nombre de fichiers que chacun rétablirait.",
+        "category": "composants",
+        "source": "assistantui",
+        "family": "agents",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AgentbaseAI Inc."
+      }
+    },
+    {
+      "name": "assistantui-schedule-card",
+      "type": "registry:ui",
+      "title": "Tâche planifiée de l'agent",
+      "description": "Une exécution qui se répète seule, avec sa fréquence, la prochaine échéance et l'historique des passages.",
+      "dependencies": [
+        "lucide-react",
+        "tw-shimmer"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/assistantui/previews/schedule-card.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/schedule-card.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/schedule-card.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/schedule-card.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/surfaces.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/surfaces.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/kit/rosette.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/assistantui/kit/rosette.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "css": {
+        "@import \"tw-shimmer\"": {}
+      },
+      "meta": {
+        "title": "Tâche planifiée de l'agent",
+        "description": "Une exécution qui se répète seule, avec sa fréquence, la prochaine échéance et l'historique des passages.",
+        "category": "composants",
+        "source": "assistantui",
+        "family": "agents",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AgentbaseAI Inc."
+      }
+    },
+    {
+      "name": "assistantui-quota-banner",
+      "type": "registry:ui",
+      "title": "Quota d'utilisation restant",
+      "description": "Ce qu'il reste à consommer, quand le compteur repart, et comment obtenir davantage.",
+      "dependencies": [
+        "lucide-react",
+        "tw-shimmer"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/assistantui/previews/quota-banner.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/quota-banner.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/quota-banner.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/quota-banner.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/previews/hooks/use-demo.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/hooks/use-demo.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/surfaces.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/surfaces.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/range.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/range.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/previews/demo-stage.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/demo-stage.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/range.shared.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/range.shared.ts"
+        }
+      ],
+      "css": {
+        "@import \"tw-shimmer\"": {}
+      },
+      "meta": {
+        "title": "Quota d'utilisation restant",
+        "description": "Ce qu'il reste à consommer, quand le compteur repart, et comment obtenir davantage.",
+        "category": "composants",
+        "source": "assistantui",
+        "family": "agents",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AgentbaseAI Inc."
+      }
+    },
+    {
+      "name": "assistantui-composer-slash",
+      "type": "registry:ui",
+      "title": "Commandes par barre oblique",
+      "description": "Taper « / » ouvre au-dessus de la zone de saisie un menu de commandes qui se filtre à mesure.",
+      "dependencies": [
+        "lucide-react",
+        "tw-shimmer"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/assistantui/previews/composer-slash.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/composer-slash.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/composer.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/composer.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/surfaces.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/surfaces.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/range.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/range.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/range.shared.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/range.shared.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/kit/rosette.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/assistantui/kit/rosette.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "css": {
+        "@import \"tw-shimmer\"": {}
+      },
+      "meta": {
+        "title": "Commandes par barre oblique",
+        "description": "Taper « / » ouvre au-dessus de la zone de saisie un menu de commandes qui se filtre à mesure.",
+        "category": "composants",
+        "source": "assistantui",
+        "family": "saisie",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AgentbaseAI Inc."
+      }
+    },
+    {
+      "name": "assistantui-composer-mentions",
+      "type": "registry:ui",
+      "title": "Mentions de personnes et d'agents",
+      "description": "Taper « @ » propose les personnes et les agents à inviter dans la conversation, filtrés à la frappe.",
+      "dependencies": [
+        "lucide-react",
+        "tw-shimmer"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/assistantui/previews/composer-mentions.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/composer-mentions.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/composer.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/composer.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/surfaces.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/surfaces.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/range.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/range.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/range.shared.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/range.shared.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/kit/rosette.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/assistantui/kit/rosette.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "css": {
+        "@import \"tw-shimmer\"": {}
+      },
+      "meta": {
+        "title": "Mentions de personnes et d'agents",
+        "description": "Taper « @ » propose les personnes et les agents à inviter dans la conversation, filtrés à la frappe.",
+        "category": "composants",
+        "source": "assistantui",
+        "family": "saisie",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AgentbaseAI Inc."
+      }
+    },
+    {
+      "name": "assistantui-composer-attachments",
+      "type": "registry:ui",
+      "title": "Pièces jointes dans la zone de saisie",
+      "description": "Les fichiers se rangent dans la zone de saisie avec leur progression d'envoi avant le départ du message.",
+      "dependencies": [
+        "lucide-react",
+        "tw-shimmer"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/assistantui/previews/composer-attachments.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/composer-attachments.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/composer.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/composer.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/previews/hooks/use-demo.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/hooks/use-demo.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/surfaces.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/surfaces.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/range.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/range.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/previews/demo-stage.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/demo-stage.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/range.shared.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/range.shared.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/kit/rosette.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/assistantui/kit/rosette.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "css": {
+        "@import \"tw-shimmer\"": {}
+      },
+      "meta": {
+        "title": "Pièces jointes dans la zone de saisie",
+        "description": "Les fichiers se rangent dans la zone de saisie avec leur progression d'envoi avant le départ du message.",
+        "category": "composants",
+        "source": "assistantui",
+        "family": "saisie",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AgentbaseAI Inc."
+      }
+    },
+    {
+      "name": "assistantui-draft-restore",
+      "type": "registry:ui",
+      "title": "Brouillon retrouvé",
+      "description": "En revenant sur un fil, la phrase jamais envoyée attend toujours, prête à être restaurée ou supprimée.",
+      "dependencies": [
+        "lucide-react",
+        "tw-shimmer"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/assistantui/previews/draft-restore.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/draft-restore.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/draft-restore.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/draft-restore.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/surfaces.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/surfaces.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts"
+        }
+      ],
+      "css": {
+        "@import \"tw-shimmer\"": {}
+      },
+      "meta": {
+        "title": "Brouillon retrouvé",
+        "description": "En revenant sur un fil, la phrase jamais envoyée attend toujours, prête à être restaurée ou supprimée.",
+        "category": "composants",
+        "source": "assistantui",
+        "family": "saisie",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AgentbaseAI Inc."
+      }
+    },
+    {
+      "name": "assistantui-prompt-library",
+      "type": "registry:ui",
+      "title": "Bibliothèque de consignes",
+      "description": "Les consignes enregistrées, avec recherche et leurs variables affichées avant de les insérer.",
+      "dependencies": [
+        "lucide-react",
+        "tw-shimmer"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/assistantui/previews/prompt-library.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/prompt-library.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/prompt-library.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/prompt-library.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/surfaces.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/surfaces.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts"
+        }
+      ],
+      "css": {
+        "@import \"tw-shimmer\"": {}
+      },
+      "meta": {
+        "title": "Bibliothèque de consignes",
+        "description": "Les consignes enregistrées, avec recherche et leurs variables affichées avant de les insérer.",
+        "category": "composants",
+        "source": "assistantui",
+        "family": "saisie",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AgentbaseAI Inc."
+      }
+    },
+    {
+      "name": "assistantui-mobile-composer",
+      "type": "registry:ui",
+      "title": "Zone de saisie mobile",
+      "description": "La saisie en bas d'écran sur téléphone : actions rapides au-dessus, cibles larges, attentive au clavier.",
+      "dependencies": [
+        "lucide-react",
+        "tw-shimmer"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/assistantui/previews/mobile-composer.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/mobile-composer.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/mobile-composer.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/mobile-composer.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/surfaces.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/surfaces.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts"
+        }
+      ],
+      "css": {
+        "@import \"tw-shimmer\"": {}
+      },
+      "meta": {
+        "title": "Zone de saisie mobile",
+        "description": "La saisie en bas d'écran sur téléphone : actions rapides au-dessus, cibles larges, attentive au clavier.",
+        "category": "composants",
+        "source": "assistantui",
+        "family": "saisie",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AgentbaseAI Inc."
+      }
+    },
+    {
+      "name": "assistantui-read-aloud",
+      "type": "registry:ui",
+      "title": "Lecture à voix haute",
+      "description": "Une réponse relue à voix haute, le mot prononcé mis en évidence, avec la vitesse au bout du pouce.",
+      "dependencies": [
+        "lucide-react",
+        "tw-shimmer"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/assistantui/previews/read-aloud.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/read-aloud.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/read-aloud.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/read-aloud.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/surfaces.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/surfaces.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/range.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/range.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/range.shared.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/range.shared.ts"
+        }
+      ],
+      "css": {
+        "@import \"tw-shimmer\"": {}
+      },
+      "meta": {
+        "title": "Lecture à voix haute",
+        "description": "Une réponse relue à voix haute, le mot prononcé mis en évidence, avec la vitesse au bout du pouce.",
+        "category": "composants",
+        "source": "assistantui",
+        "family": "voix",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AgentbaseAI Inc."
+      }
+    },
+    {
+      "name": "assistantui-scroll-anchor",
+      "type": "registry:ui",
+      "title": "Défilement qui suit la réponse",
+      "description": "Pendant la réponse, la vue ne vous arrache jamais votre position ; une pastille ramène en bas.",
+      "dependencies": [
+        "lucide-react",
+        "tw-shimmer"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/assistantui/previews/scroll-anchor.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/scroll-anchor.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/scroll-anchor.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/scroll-anchor.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/previews/demo-stage.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/demo-stage.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/surfaces.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/surfaces.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts"
+        }
+      ],
+      "css": {
+        "@import \"tw-shimmer\"": {}
+      },
+      "meta": {
+        "title": "Défilement qui suit la réponse",
+        "description": "Pendant la réponse, la vue ne vous arrache jamais votre position ; une pastille ramène en bas.",
+        "category": "composants",
+        "source": "assistantui",
+        "family": "fil",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AgentbaseAI Inc."
+      }
+    },
+    {
+      "name": "assistantui-canvas-split",
+      "type": "registry:ui",
+      "title": "Canevas à côté de la conversation",
+      "description": "Le fil s'écarte et le document prend la place, toujours en cours d'écriture pendant que vous lisez.",
+      "dependencies": [
+        "lucide-react",
+        "tw-shimmer"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/assistantui/previews/canvas-split.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/canvas-split.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/canvas-split.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/canvas-split.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/previews/hooks/use-demo.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/hooks/use-demo.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/surfaces.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/surfaces.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/previews/demo-stage.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/demo-stage.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/kit/rosette.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/assistantui/kit/rosette.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "css": {
+        "@import \"tw-shimmer\"": {}
+      },
+      "meta": {
+        "title": "Canevas à côté de la conversation",
+        "description": "Le fil s'écarte et le document prend la place, toujours en cours d'écriture pendant que vous lisez.",
+        "category": "composants",
+        "source": "assistantui",
+        "family": "fil",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AgentbaseAI Inc."
+      }
+    },
+    {
+      "name": "assistantui-shared-conversation",
+      "type": "registry:ui",
+      "title": "Conversation partagée en lecture seule",
+      "description": "Une transcription reçue d'un collègue, en lecture seule, avec de quoi la poursuivre chez soi.",
+      "dependencies": [
+        "lucide-react",
+        "tw-shimmer"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/assistantui/previews/shared-conversation.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/shared-conversation.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/shared-conversation.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/shared-conversation.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/surfaces.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/surfaces.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts"
+        }
+      ],
+      "css": {
+        "@import \"tw-shimmer\"": {}
+      },
+      "meta": {
+        "title": "Conversation partagée en lecture seule",
+        "description": "Une transcription reçue d'un collègue, en lecture seule, avec de quoi la poursuivre chez soi.",
+        "category": "composants",
+        "source": "assistantui",
+        "family": "fil",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AgentbaseAI Inc."
+      }
+    },
+    {
+      "name": "assistantui-conversation-search",
+      "type": "registry:ui",
+      "title": "Recherche dans une conversation",
+      "description": "Chercher dans un long fil, chaque occurrence repérée le long de la barre de défilement.",
+      "dependencies": [
+        "lucide-react",
+        "tw-shimmer"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/assistantui/previews/conversation-search.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/conversation-search.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/conversation-search.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/conversation-search.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/surfaces.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/surfaces.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts"
+        }
+      ],
+      "css": {
+        "@import \"tw-shimmer\"": {}
+      },
+      "meta": {
+        "title": "Recherche dans une conversation",
+        "description": "Chercher dans un long fil, chaque occurrence repérée le long de la barre de défilement.",
+        "category": "composants",
+        "source": "assistantui",
+        "family": "fil",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AgentbaseAI Inc."
+      }
+    },
+    {
+      "name": "assistantui-thread-search",
+      "type": "registry:ui",
+      "title": "Recherche dans l'historique des fils",
+      "description": "Retrouver une ancienne conversation : épinglées d'abord, puis groupées par date.",
+      "dependencies": [
+        "lucide-react",
+        "tw-shimmer"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/assistantui/previews/thread-search.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/thread-search.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/thread-search.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/thread-search.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/surfaces.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/surfaces.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts"
+        }
+      ],
+      "css": {
+        "@import \"tw-shimmer\"": {}
+      },
+      "meta": {
+        "title": "Recherche dans l'historique des fils",
+        "description": "Retrouver une ancienne conversation : épinglées d'abord, puis groupées par date.",
+        "category": "composants",
+        "source": "assistantui",
+        "family": "fil",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AgentbaseAI Inc."
+      }
+    },
+    {
+      "name": "assistantui-launcher-bubble",
+      "type": "registry:ui",
+      "title": "Bulle d'assistant flottante",
+      "description": "Le bouton flottant d'un assistant intégré et le panneau qu'il ouvre, avec des questions pour démarrer.",
+      "dependencies": [
+        "lucide-react",
+        "tw-shimmer"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/assistantui/previews/launcher-bubble.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/launcher-bubble.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/launcher-bubble.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/launcher-bubble.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/previews/hooks/use-demo.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/hooks/use-demo.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/surfaces.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/surfaces.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/previews/demo-stage.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/demo-stage.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts"
+        }
+      ],
+      "css": {
+        "@import \"tw-shimmer\"": {}
+      },
+      "meta": {
+        "title": "Bulle d'assistant flottante",
+        "description": "Le bouton flottant d'un assistant intégré et le panneau qu'il ouvre, avec des questions pour démarrer.",
+        "category": "composants",
+        "source": "assistantui",
+        "family": "fil",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AgentbaseAI Inc."
+      }
+    },
+    {
+      "name": "assistantui-settings-panel",
+      "type": "registry:ui",
+      "title": "Réglages de l'assistant",
+      "description": "Modèle, consigne système, température et ce que l'assistant a le droit de faire, dans un panneau.",
+      "dependencies": [
+        "tw-shimmer"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/assistantui/previews/settings-panel.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/settings-panel.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/settings-panel.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/settings-panel.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/surfaces.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/surfaces.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/range.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/range.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/range.shared.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/range.shared.ts"
+        }
+      ],
+      "css": {
+        "@import \"tw-shimmer\"": {}
+      },
+      "meta": {
+        "title": "Réglages de l'assistant",
+        "description": "Modèle, consigne système, température et ce que l'assistant a le droit de faire, dans un panneau.",
+        "category": "composants",
+        "source": "assistantui",
+        "family": "fil",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AgentbaseAI Inc."
+      }
+    },
+    {
+      "name": "assistantui-onboarding",
+      "type": "registry:ui",
+      "title": "Découverte d'un assistant en trois étapes",
+      "description": "La première visite : trois écrans qui montrent à quoi sert l'assistant, avec un exemple chacun.",
+      "dependencies": [
+        "tw-shimmer"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/assistantui/previews/onboarding.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/previews/onboarding.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/onboarding.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/onboarding.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/elements/surfaces.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/elements/surfaces.tsx"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/range.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/range.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/useIsomorphicLayoutEffect.ts"
+        },
+        {
+          "path": "registry/dahomey/assistantui/utils/range.shared.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/assistantui/utils/range.shared.ts"
+        }
+      ],
+      "css": {
+        "@import \"tw-shimmer\"": {}
+      },
+      "meta": {
+        "title": "Découverte d'un assistant en trois étapes",
+        "description": "La première visite : trois écrans qui montrent à quoi sert l'assistant, avec un exemple chacun.",
+        "category": "composants",
+        "source": "assistantui",
+        "family": "fil",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 AgentbaseAI Inc."
+      }
+    }
+  ]
+}

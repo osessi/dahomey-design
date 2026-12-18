@@ -1,0 +1,197 @@
+/* Landing page styles that Tailwind utilities cannot express neatly. */
+
+.home {
+  /* Floating bar and footer: between the page and the first surface. */
+  --panel: color-mix(in srgb, var(--background) 45%, var(--surface-1));
+  /* Brand colour as small text: lifted toward the text colour so it reads on every surface. */
+  --ink: color-mix(in srgb, var(--primary) 78%, var(--foreground));
+  --ink-2: color-mix(in srgb, var(--brand-2) 72%, var(--foreground));
+  --ink-3: color-mix(in srgb, var(--brand-3) 72%, var(--foreground));
+}
+
+/* The silver hairline on a filled primary control: tones follow the text on the fill. */
+.home-cta-silver {
+  --dahomey-silver-hi: color-mix(in srgb, var(--primary-foreground) 92%, transparent);
+  --dahomey-silver-mid: color-mix(in srgb, var(--primary-foreground) 42%, transparent);
+  --dahomey-silver-lo: color-mix(in srgb, var(--primary-foreground) 12%, transparent);
+}
+
+/* Paused silver (the "Figer le reflet" control). */
+.home-silver-paused .dahomey-silver::after,
+.home-silver-paused.dahomey-silver::after {
+  animation-play-state: paused;
+}
+
+/* Typed text: one steps() frame per monospace character. */
+.home-type {
+  display: inline-block;
+  overflow: hidden;
+  white-space: pre;
+  vertical-align: bottom;
+  width: calc(var(--n) * 1ch);
+  animation: home-type var(--t) steps(var(--n)) var(--delay, 0s) both;
+}
+@keyframes home-type {
+  from {
+    width: 0;
+  }
+}
+@media (max-width: 639px) {
+  /* The command wraps on phones: plain text, no typing. */
+  .home-type {
+    display: inline;
+    width: auto;
+    white-space: normal;
+    word-break: break-all;
+    animation: none;
+  }
+  .home-typed .home-caret {
+    display: none;
+  }
+}
+
+/* Typing caret; in the hero command it disappears once the command is typed. */
+.home-caret {
+  display: inline-block;
+  width: 7px;
+  height: 1.05em;
+  margin-left: 2px;
+  vertical-align: -0.18em;
+  background: var(--foreground);
+  animation: home-blink 1s steps(1) infinite;
+}
+.home-typed .home-caret {
+  animation:
+    home-blink 1s steps(1) infinite,
+    home-gone 0s linear var(--end) forwards;
+}
+@keyframes home-blink {
+  50% {
+    opacity: 0;
+  }
+}
+@keyframes home-gone {
+  to {
+    visibility: hidden;
+  }
+}
+
+/* Ifa stage ring. */
+.home-ring circle {
+  fill: none;
+  stroke: var(--surface-3);
+  stroke-width: 1;
+}
+.home-ring .tick {
+  stroke: var(--muted-foreground);
+  stroke-width: 1;
+}
+.home-ring .arc {
+  stroke: var(--primary);
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  transition: stroke-dasharray 0.8s cubic-bezier(0.6, 0, 0.2, 1), stroke 0.4s;
+}
+.home-dot {
+  animation: home-pulse 1.2s infinite;
+}
+@keyframes home-pulse {
+  0%,
+  100% {
+    opacity: 0.22;
+  }
+  40% {
+    opacity: 1;
+  }
+}
+.home-fade {
+  animation: home-fade 0.4s cubic-bezier(0.6, 0, 0.2, 1) both;
+}
+@keyframes home-fade {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+}
+
+/* The orb fades in once its WebGL canvas is ready. */
+.home-orb {
+  animation: home-orb-in 0.7s cubic-bezier(0.2, 0, 0, 1) both;
+}
+@keyframes home-orb-in {
+  from {
+    opacity: 0;
+    transform: scale(0.94);
+  }
+}
+
+/* Live theme demo: the progress bar breathes. */
+.home-fill {
+  animation: home-fill 3.2s cubic-bezier(0.6, 0, 0.2, 1) infinite alternate;
+}
+@keyframes home-fill {
+  from {
+    width: 18%;
+  }
+  to {
+    width: 82%;
+  }
+}
+
+/* Theme cards: the active one gets a 2px outline in its own colour. */
+.home-theme {
+  outline: 2px solid transparent;
+  outline-offset: 2px;
+  transition: background-color 0.3s, outline-color 0.25s;
+}
+.home-theme[aria-pressed="true"] {
+  outline-color: var(--card-primary);
+}
+.home-theme .home-choose {
+  opacity: 0;
+  transform: translateY(2px);
+  transition: opacity 0.2s, transform 0.2s;
+}
+.home-theme:hover .home-choose,
+.home-theme:focus-visible .home-choose {
+  opacity: 1;
+  transform: none;
+}
+/* The rosette inside the « Actif » label is drawn in reverse: light lobes, coloured check. */
+.home-active .dh-vb-lobes {
+  fill: var(--primary-foreground);
+}
+.home-active .dh-vb-check {
+  stroke: var(--primary);
+}
+
+/* Circular reveal on theme change: the new snapshot is clipped by script. */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-type {
+    animation: none;
+  }
+  .home-typed .home-caret {
+    display: none;
+  }
+  .home-caret,
+  .home-dot,
+  .home-fade,
+  .home-orb,
+  .home-fill {
+    animation: none;
+  }
+  .home-fill {
+    width: 62%;
+  }
+  .home-ring .arc,
+  .home-theme,
+  .home-theme .home-choose {
+    transition: none;
+  }
+}

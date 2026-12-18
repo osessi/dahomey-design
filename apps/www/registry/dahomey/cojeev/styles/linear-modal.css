@@ -1,0 +1,270 @@
+/*
+ * Linear Modal, from Cojeev UI (https://cojeev.com/ui).
+ * Copyright (c) 2026 Sanjay Kumar. MIT licence.
+ * Adapted for Dahomey Design: Dahomey tokens and paths. See THIRD_PARTY.md.
+ */
+@layer cojeev-states {
+.v-linear-modal {
+  width: min(100%, 440px);
+  min-width: 0;
+}
+.v-linear-modal__card {
+  display: grid;
+  width: 100%;
+  padding: 0;
+  border: 1px solid var(--v-border);
+  overflow: hidden;
+  text-align: left;
+  background: var(--v-paper);
+  color: var(--v-text);
+  cursor: pointer;
+}
+.v-linear-modal__image {
+  display: block;
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+}
+.v-linear-modal__summary {
+  display: grid;
+  gap: var(--s-3);
+  padding: var(--s-6);
+}
+.v-linear-modal__summary strong {
+  font: var(--fs-section)/1.1 var(--font-display);
+  max-width: 15ch;
+}
+.v-linear-modal__summary > span {
+  font: var(--fs-control)/1.5 var(--font-text);
+  color: var(--v-text-2);
+}
+.v-linear-modal__summary .v-linear-modal__edition {
+  font-size: var(--fs-caps);
+  letter-spacing: 0.08em;
+}
+.v-linear-modal__summary .v-linear-modal__read {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: var(--v-text);
+  font-weight: var(--fw-semibold);
+  border-top: 1px solid var(--v-border);
+  padding-top: var(--s-4);
+  margin-top: var(--s-1);
+}
+.v-linear-modal__read > .v-icon {
+  width: 32px;
+  height: 32px;
+  padding: var(--s-2);
+  border-radius: 50%;
+  background: var(--v-pink);
+  color: var(--ink-fixed);
+}
+.v-linear-modal__card:focus-visible {
+  outline: 3px solid var(--v-brand);
+  outline-offset: 4px;
+}
+.v-linear-modal__overlay {
+  position: fixed;
+  inset: 0;
+  background: var(--v-scrim);
+  z-index: var(--z-dialog);
+}
+.v-linear-modal__detail {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  width: min(760px, calc(100% - 40px));
+  height: fit-content;
+  max-height: calc(100dvh - 40px);
+  overflow: hidden;
+  border: 1px solid var(--v-border);
+  background: var(--v-paper);
+  color: var(--v-text);
+  z-index: calc(var(--z-dialog) + 1);
+  box-shadow: var(--shadow-float);
+}
+.v-linear-modal__scroll[data-slot="scroll-area"] {
+  --h: calc(100dvh - 42px);
+  height: auto;
+  max-height: var(--h);
+  background: transparent;
+  border-radius: 0;
+  box-shadow: none;
+}
+.v-linear-modal__scroll[data-slot="scroll-area"].v-scroll.-plain
+  > [data-slot="scroll-area-viewport"] {
+  height: auto;
+  max-height: var(--h);
+  padding: 0;
+}
+.v-linear-modal__hero {
+  display: block;
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+}
+.v-linear-modal__content {
+  display: grid;
+  gap: var(--s-5);
+  padding: var(--s-8);
+}
+.v-linear-modal__content h2 {
+  font: 36px/1.05 var(--font-display);
+  margin: 0;
+  max-width: 18ch;
+}
+.v-linear-modal__content [data-slot="dialog-description"] {
+  margin: 0;
+  line-height: 1.6;
+}
+.v-linear-modal__story {
+  font: var(--fs-body)/1.7 var(--font-text);
+  margin-top: var(--s-4);
+}
+.v-linear-modal__story > p + p {
+  margin-top: var(--s-3);
+}
+.v-linear-modal__detail .v-linear-modal__close {
+  width: 44px;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0;
+  position: absolute;
+  top: 16px;
+  right: 16px;
+}
+.v-linear-modal[data-variant="compact"] .v-linear-modal__card {
+  grid-template-columns: 110px 1fr;
+}
+.v-linear-modal[data-variant="compact"] .v-linear-modal__image {
+  height: 100%;
+  min-height: 190px;
+}
+.v-linear-modal[data-variant="compact"] .v-linear-modal__summary {
+  padding: var(--s-5);
+}
+.v-linear-modal[data-variant="compact"] .v-linear-modal__summary strong {
+  font-size: var(--fs-title);
+}
+.v-linear-modal__detail[data-variant="centered"] {
+  width: min(880px, calc(100% - 40px));
+}
+.v-linear-modal__detail[data-variant="centered"] .v-linear-modal__hero {
+  width: calc(100% - 64px);
+  margin: var(--s-8) auto 0;
+  height: 280px;
+  border-radius: var(--r-card-sm);
+  object-fit: contain;
+  background: var(--v-blue-soft);
+}
+.v-linear-modal__detail[data-variant="centered"] .v-linear-modal__content {
+  max-width: 640px;
+  margin: auto;
+  text-align: center;
+}
+.v-linear-modal__detail[data-variant="centered"] .v-linear-modal__content h2 {
+  margin: auto;
+}
+.v-linear-modal__detail[data-variant="centered"] .v-linear-modal__story > div {
+  justify-content: center;
+}
+.v-linear-example {
+  display: grid;
+  gap: var(--s-7);
+  width: 100%;
+  min-width: 0;
+  padding: var(--s-5);
+  justify-items: center;
+}
+.v-linear-example > header {
+  width: 100%;
+  display: grid;
+  gap: var(--s-3);
+}
+.v-linear-example h3 {
+  font: var(--fs-section)/1.15 var(--font-display);
+  max-width: 22ch;
+  margin: 0;
+}
+.v-linear-example p {
+  margin: 0;
+  line-height: 1.6;
+  color: var(--v-text-2);
+  font-size: var(--fs-control);
+}
+.v-linear-example__index {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--s-3);
+  padding: var(--s-3);
+}
+.v-linear-example__index .v-btn {
+  height: auto;
+  min-height: 72px;
+  white-space: normal;
+  text-align: left;
+  justify-content: start;
+  gap: var(--s-3);
+}
+.v-linear-example__gallery {
+  width: 100%;
+  min-width: 0;
+}
+.v-linear-example__gallery [data-slot="carousel-item"] {
+  width: min(310px, 100%);
+  padding: var(--s-1);
+}
+.v-linear-example__gallery .v-linear-modal__summary {
+  padding: var(--s-5);
+}
+.v-linear-example__gallery .v-linear-modal__image {
+  height: 190px;
+}
+.v-linear-example__gallery .v-linear-modal__summary strong {
+  font-size: var(--fs-section);
+  min-height: 2.2em;
+}
+.v-linear-example__gallery [data-slot="carousel-navigation"] {
+  flex-wrap: wrap;
+  padding: var(--s-3);
+}
+.v-linear-example__gallery [data-slot="carousel-navigation"] > span {
+  margin-right: auto;
+  font-size: var(--fs-meta);
+  color: var(--v-text-2);
+}
+@media (max-width: 540px) {
+  .v-linear-modal__image {
+    height: 190px;
+  }
+  .v-linear-modal__summary {
+    padding: var(--s-5);
+  }
+  .v-linear-modal__hero {
+    height: 220px;
+  }
+  .v-linear-modal__content {
+    padding: var(--s-6);
+  }
+  .v-linear-modal__content h2 {
+    font-size: 29px;
+  }
+  .v-linear-modal[data-variant="compact"] .v-linear-modal__card {
+    grid-template-columns: 80px 1fr;
+  }
+  .v-linear-example__index {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .v-linear-example__index .v-btn {
+    min-height: 44px;
+  }
+  .v-linear-modal__detail[data-variant="centered"] .v-linear-modal__hero {
+    width: calc(100% - 32px);
+    margin-top: var(--s-4);
+    height: 190px;
+  }
+}
+
+}

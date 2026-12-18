@@ -1,0 +1,317 @@
+{
+ "id": "fancy",
+ "name": "Fancy Components",
+ "homepage": "https://www.fancycomponents.dev",
+ "licence": {
+  "spdx": "MIT",
+  "copyright": "Copyright (c) 2024 Daniel Petho",
+  "url": "https://github.com/danielpetho/fancy/blob/adde0decb77b0e7e12886f9bbdab9eee1660fae5/LICENSE"
+ },
+ "page": {
+  "route": "fancy",
+  "title": "Fancy Components",
+  "section": "animations",
+  "icon": "fancy",
+  "lead": "des composants animés pour sites créatifs : textes qui se découpent, respirent ou suivent un tracé, effets au survol, traînée de pixels, ligne élastique, photos à déplacer et cube en CSS. Chaque élément s'installe avec la démo de fancycomponents.dev."
+ },
+ "preview": {
+  "size": "lg",
+  "interactive": true,
+  "frame": [
+   720,
+   480
+  ]
+ },
+ "count": 13,
+ "categories": [
+  {
+   "id": "texte",
+   "label": "Texte",
+   "count": 4
+  },
+  {
+   "id": "survol",
+   "label": "Effets au survol",
+   "count": 2
+  },
+  {
+   "id": "curseur",
+   "label": "Curseur et filtres",
+   "count": 3
+  },
+  {
+   "id": "blocs",
+   "label": "Blocs interactifs",
+   "count": 4
+  }
+ ],
+ "items": [
+  {
+   "slug": "pixel-trail",
+   "name": "fancy-pixel-trail",
+   "title": "Traînée de pixels",
+   "description": "Une grille invisible dont les cases s'allument sous le curseur puis s'éteignent, en fond d'un titre.",
+   "category": "curseur",
+   "file": "background/pixel-trail.tsx",
+   "files": [
+    "background/pixel-trail.tsx",
+    "examples/background/pixel-trail-demo.tsx",
+    "hooks/use-dimensions.ts",
+    "hooks/use-screen-size.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-curseurs"
+  },
+  {
+   "slug": "css-box",
+   "name": "fancy-css-box",
+   "title": "Boîte 3D en CSS à faire tourner",
+   "description": "Un cube en CSS pur, une phrase sur chaque face, qu'on fait tourner à la main et qui revient avec un ressort.",
+   "category": "blocs",
+   "file": "blocks/css-box.tsx",
+   "files": [
+    "blocks/css-box.tsx",
+    "examples/blocks/css-box-demo.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-objets"
+  },
+  {
+   "slug": "drag-elements",
+   "name": "fancy-drag-elements",
+   "title": "Photos à déplacer à la main",
+   "description": "Des tirages photo éparpillés qu'on attrape et déplace librement dans leur cadre ; le dernier saisi passe devant.",
+   "category": "blocs",
+   "file": "blocks/drag-elements.tsx",
+   "files": [
+    "blocks/drag-elements.tsx",
+    "examples/blocks/drag-elements-demo.tsx",
+    "hooks/use-screen-size.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "m-images"
+  },
+  {
+   "slug": "media-between-text",
+   "name": "fancy-media-between-text",
+   "title": "Image qui s'ouvre entre deux mots",
+   "description": "Au survol, une image s'ouvre au milieu d'une phrase, entre ses deux parenthèses.",
+   "category": "blocs",
+   "file": "blocks/media-between-text.tsx",
+   "files": [
+    "blocks/media-between-text.tsx",
+    "examples/blocks/media-between-text-demo.tsx",
+    "hooks/use-screen-size.ts"
+   ],
+   "exportName": "MediaBetweenText",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-survol"
+  },
+  {
+   "slug": "screensaver",
+   "name": "fancy-screensaver",
+   "title": "Images qui rebondissent comme un économiseur d'écran",
+   "description": "Des images glissent en diagonale et rebondissent sur les bords de leur cadre, derrière un message de page introuvable.",
+   "category": "blocs",
+   "file": "blocks/screensaver.tsx",
+   "files": [
+    "blocks/screensaver.tsx",
+    "examples/blocks/screensaver-demo.tsx",
+    "hooks/use-dimensions.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-objets"
+  },
+  {
+   "slug": "pixelate-svg-filter",
+   "name": "fancy-pixelate-svg-filter",
+   "title": "Filtre de pixellisation",
+   "description": "Un filtre SVG qui pixellise une vidéo ; la taille des pixels suit la position horizontale du curseur.",
+   "category": "curseur",
+   "file": "filter/pixelate-svg-filter.tsx",
+   "files": [
+    "filter/pixelate-svg-filter.tsx",
+    "examples/filter/pixelate-svg-filter-demo.tsx",
+    "hooks/use-mouse-position.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-effets"
+  },
+  {
+   "slug": "elastic-line",
+   "name": "fancy-elastic-line",
+   "title": "Ligne élastique",
+   "description": "Une ligne de séparation que le curseur tend comme un élastique ; relâchée, elle vibre puis se remet en place.",
+   "category": "curseur",
+   "file": "physics/elastic-line.tsx",
+   "files": [
+    "physics/elastic-line.tsx",
+    "examples/physics/elastic-line-demo.tsx",
+    "hooks/use-dimensions.ts",
+    "hooks/use-elastic-line-events.ts",
+    "hooks/use-mouse-position.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-micro"
+  },
+  {
+   "slug": "breathing-text",
+   "name": "fancy-breathing-text",
+   "title": "Texte qui respire",
+   "description": "Les lettres prennent et perdent du gras l'une après l'autre, comme une respiration lente (police variable).",
+   "category": "texte",
+   "file": "text/breathing-text.tsx",
+   "files": [
+    "text/breathing-text.tsx",
+    "examples/text/breathing-text-demo.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "letter-3d-swap",
+   "name": "fancy-letter-3d-swap",
+   "title": "Lettres qui pivotent en 3D au survol",
+   "description": "Au survol, chaque lettre tourne comme la face d'un cube et laisse place à la suivante, en cascade.",
+   "category": "survol",
+   "file": "text/letter-3d-swap.tsx",
+   "files": [
+    "text/letter-3d-swap.tsx",
+    "examples/text/letter-3d-swap-demo.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-survol"
+  },
+  {
+   "slug": "scroll-and-swap-text",
+   "name": "fancy-scroll-and-swap-text",
+   "title": "Texte qui roule au défilement",
+   "description": "Chaque ligne glisse vers le haut et laisse monter sa copie à mesure qu'elle traverse la zone qui défile.",
+   "category": "texte",
+   "file": "text/scroll-and-swap-text.tsx",
+   "files": [
+    "text/scroll-and-swap-text.tsx",
+    "examples/text/scroll-and-swap-text-demo.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-defilement"
+  },
+  {
+   "slug": "text-along-path",
+   "name": "fancy-text-along-path",
+   "title": "Texte qui défile le long d'un tracé",
+   "description": "Un texte qui court sans fin le long d'un tracé SVG (ici un rectangle arrondi autour d'un formulaire d'inscription).",
+   "category": "texte",
+   "file": "text/text-along-path.tsx",
+   "files": [
+    "text/text-along-path.tsx",
+    "examples/text/text-along-path-demo.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "underline-to-background",
+   "name": "fancy-underline-to-background",
+   "title": "Soulignement qui devient fond",
+   "description": "Au survol, le soulignement d'un lien grandit jusqu'à remplir le fond du mot, et le texte change de couleur.",
+   "category": "survol",
+   "file": "text/underline-to-background.tsx",
+   "files": [
+    "text/underline-to-background.tsx",
+    "examples/text/underline-to-background-demo.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-survol"
+  },
+  {
+   "slug": "vertical-cut-reveal",
+   "name": "fancy-vertical-cut-reveal",
+   "title": "Texte révélé par découpe verticale",
+   "description": "Chaque lettre, mot ou ligne surgit de sous une ligne de coupe, en cascade depuis le début, la fin, le centre ou au hasard.",
+   "category": "texte",
+   "file": "text/vertical-cut-reveal.tsx",
+   "files": [
+    "text/vertical-cut-reveal.tsx",
+    "examples/text/vertical-cut-reveal-demo.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  }
+ ]
+}

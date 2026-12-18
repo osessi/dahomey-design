@@ -1,0 +1,1702 @@
+{
+ "categories": {
+  "raisonnement": "Raisonnement",
+  "messages": "Messages",
+  "outils": "Appels d'outils",
+  "recherche": "Recherche et sources",
+  "sorties": "Réponses structurées",
+  "agents": "Agents",
+  "saisie": "Zone de saisie",
+  "voix": "Voix",
+  "fil": "Fil de discussion"
+ },
+ "categorySize": {
+  "saisie": "lg",
+  "fil": "lg"
+ },
+ "categoryWidth": {},
+ "categoryFrame": {},
+ "items": {
+  "reasoning-effort": {
+   "category": "raisonnement",
+   "fr": [
+    "Effort de réflexion et budget consommé",
+    "Choisir combien le modèle doit réfléchir, de faible à maximal, et voir la part du budget de jetons que la réponse a réellement dépensée."
+   ]
+  },
+  "guardrail-notice": {
+   "category": "raisonnement",
+   "fr": [
+    "Refus avec alternatives proposées",
+    "Un refus du modèle présenté à part, avec la règle en cause et les demandes voisines qu'il peut traiter à la place."
+   ]
+  },
+  "error-state": {
+   "category": "messages",
+   "fr": [
+    "Erreur de génération avec nouvel essai",
+    "Un bandeau discret quand une réponse échoue, avec la raison et un bouton pour réessayer, sans fenêtre modale."
+   ]
+  },
+  "message-queue": {
+   "category": "messages",
+   "fr": [
+    "File des messages en attente",
+    "Les messages tapés pendant qu'une réponse est en cours, empilés, réordonnables et annulables jusqu'à leur envoi."
+   ]
+  },
+  "edit-message": {
+   "category": "messages",
+   "fr": [
+    "Modifier un message déjà envoyé",
+    "Réécrire un message sur place comme une nouvelle branche, en indiquant combien de réponses restent sur l'ancienne."
+   ]
+  },
+  "stopped-run": {
+   "category": "messages",
+   "fr": [
+    "Réponse arrêtée en cours de route",
+    "Après un arrêt, le début de réponse reste affiché, avec de quoi la poursuivre ou l'écarter d'un geste."
+   ]
+  },
+  "speaker-identity": {
+   "category": "messages",
+   "fr": [
+    "Qui parle dans un fil à plusieurs agents",
+    "Chaque intervenant d'une conversation, personne, agent, sous-agent ou outil, identifié par son nom, son rôle et une pastille."
+   ]
+  },
+  "regenerate-menu": {
+   "category": "messages",
+   "fr": [
+    "Régénérer avec un autre modèle",
+    "Relancer la même réponse avec un autre modèle, plus lent ou plus rapide, au lieu de retenter le même."
+   ]
+  },
+  "confidence-marker": {
+   "category": "messages",
+   "fr": [
+    "Degré de confiance par affirmation",
+    "Chaque phrase de la réponse soulignée selon son origine : tirée d'une source, déduite ou non vérifiée, avec le détail au survol."
+   ]
+  },
+  "message-timing": {
+   "category": "messages",
+   "fr": [
+    "Temps et coût d'une réponse",
+    "Une ligne de mesures sous un message : délai du premier jeton, durée, débit, jetons et coût, en direct pendant la réponse."
+   ]
+  },
+  "quote-reply": {
+   "category": "messages",
+   "fr": [
+    "Citer un passage de la réponse",
+    "Sélectionner un extrait du message ouvre une petite barre pour le citer, le faire expliquer ou le reformuler."
+   ]
+  },
+  "tool-timeline": {
+   "category": "outils",
+   "fr": [
+    "Résumé d'une séance de travail de l'agent",
+    "Toute une séance résumée en verbes, cibles et fichiers modifiés, qui se replie en une ligne une fois terminée."
+   ]
+  },
+  "terminal-block": {
+   "category": "outils",
+   "fr": [
+    "Sortie de terminal en direct",
+    "La sortie d'une commande qui défile ligne à ligne, en couleurs ANSI, puis se termine par son code de sortie."
+   ]
+  },
+  "reviewable-diff": {
+   "category": "outils",
+   "fr": [
+    "Modifications à valider bloc par bloc",
+    "Chaque bloc de modifications devient une décision : le garder ou l'écarter, puis appliquer ce qui reste."
+   ],
+   "box": [
+    380,
+    330
+   ]
+  },
+  "elicitation-form": {
+   "category": "outils",
+   "fr": [
+    "Formulaire demandé par un outil en cours",
+    "Un serveur d'outils s'interrompt pour demander les champs qui lui manquent avant de continuer."
+   ],
+   "box": [
+    380,
+    340
+   ]
+  },
+  "mcp-server-panel": {
+   "category": "outils",
+   "fr": [
+    "Serveurs d'outils connectés",
+    "Les serveurs MCP branchés, leur transport, leurs outils et celui qui attend encore une autorisation."
+   ]
+  },
+  "tool-error": {
+   "category": "outils",
+   "fr": [
+    "Échec d'un appel d'outil",
+    "Un appel qui a échoué, avec l'erreur, le nombre d'essais et de quoi le relancer sans recommencer toute la réponse."
+   ]
+  },
+  "permission-grant": {
+   "category": "outils",
+   "fr": [
+    "Accorder une permission à un agent",
+    "Donner une capacité plutôt qu'approuver une action : sa portée détaillée, pour cette session ou pour toujours."
+   ]
+  },
+  "computer-use": {
+   "category": "outils",
+   "fr": [
+    "Agent qui pilote un écran",
+    "L'écran que l'agent manipule, avec la trace de son curseur et l'action qu'il mène à cet instant."
+   ]
+  },
+  "code-runner": {
+   "category": "outils",
+   "fr": [
+    "Extrait de code exécutable",
+    "Un extrait de code avec un bouton pour l'exécuter, et la sortie obtenue affichée juste dessous."
+   ]
+  },
+  "web-search": {
+   "category": "recherche",
+   "fr": [
+    "Recherche web en direct",
+    "La requête de l'agent et les résultats qui arrivent un à un à mesure qu'il les lit."
+   ]
+  },
+  "link-preview": {
+   "category": "recherche",
+   "fr": [
+    "Aperçu d'un lien renvoyé",
+    "Une adresse renvoyée par le modèle dépliée en carte, grande ou compacte, pour décider s'il faut l'ouvrir."
+   ]
+  },
+  "document-reference": {
+   "category": "recherche",
+   "fr": [
+    "Document cité avec ses passages",
+    "Un document sur lequel la réponse s'appuie, avec les passages cités et la page où se rendre."
+   ]
+  },
+  "research-report": {
+   "category": "recherche",
+   "fr": [
+    "Rapport de recherche rédigé section par section",
+    "Un plan qui se remplit section après section, chacune avec les sources qui la soutiennent."
+   ],
+   "box": [
+    380,
+    300
+   ]
+  },
+  "map-answer": {
+   "category": "recherche",
+   "fr": [
+    "Réponse sous forme de carte",
+    "Une réponse de lieux : des repères, l'itinéraire qui les relie et la liste dont ils viennent."
+   ]
+  },
+  "web-preview": {
+   "category": "sorties",
+   "fr": [
+    "Aperçu d'une page générée",
+    "Le cadre d'un aperçu isolé : barre d'adresse, rechargement et ouverture dans un nouvel onglet."
+   ]
+  },
+  "diagram": {
+   "category": "sorties",
+   "fr": [
+    "Schéma avec zoom",
+    "Une réponse dessinée qu'on peut agrandir, réduire, recentrer ou ouvrir en plein écran."
+   ]
+  },
+  "flow-graph": {
+   "category": "sorties",
+   "fr": [
+    "Graphe d'étapes d'un agent",
+    "Le travail présenté en graphe plutôt qu'en liste : des branches qui se séparent puis se rejoignent."
+   ]
+  },
+  "math-block": {
+   "category": "sorties",
+   "fr": [
+    "Calcul mathématique pas à pas",
+    "Des expressions mises en forme, avec le raisonnement révélé une étape après l'autre."
+   ]
+  },
+  "comparison-card": {
+   "category": "sorties",
+   "fr": [
+    "Comparaison de deux options",
+    "Deux options mises côte à côte sur les mêmes critères, avec le choix recommandé et sa justification."
+   ]
+  },
+  "job-progress": {
+   "category": "sorties",
+   "fr": [
+    "Progression d'une tâche longue",
+    "Un travail qui se compte en minutes : étapes pondérées, temps restant et bouton pour annuler."
+   ]
+  },
+  "score-breakdown": {
+   "category": "sorties",
+   "fr": [
+    "Note détaillée par critère",
+    "Un verdict avec son calcul : critères, poids, et ce qui a fait baisser la note."
+   ]
+  },
+  "task-card": {
+   "category": "agents",
+   "fr": [
+    "Tâche confiée à un sous-agent",
+    "Une tâche déléguée avec son état, sa durée, son résultat et le détail de ce qui a été fait, dans une carte."
+   ]
+  },
+  "question-flow": {
+   "category": "agents",
+   "fr": [
+    "Questions posées une à une",
+    "Quelques questions courtes posées l'une après l'autre, répondues ensemble et gardées en récapitulatif."
+   ]
+  },
+  "recommendation-card": {
+   "category": "agents",
+   "fr": [
+    "Recommandation à accepter",
+    "L'agent propose un changement avec son degré de confiance et attend un oui avant d'agir."
+   ]
+  },
+  "checkpoint-history": {
+   "category": "agents",
+   "fr": [
+    "Points de restauration",
+    "Les états vers lesquels revenir, avec l'heure et le nombre de fichiers que chacun rétablirait."
+   ]
+  },
+  "schedule-card": {
+   "category": "agents",
+   "fr": [
+    "Tâche planifiée de l'agent",
+    "Une exécution qui se répète seule, avec sa fréquence, la prochaine échéance et l'historique des passages."
+   ]
+  },
+  "quota-banner": {
+   "category": "agents",
+   "fr": [
+    "Quota d'utilisation restant",
+    "Ce qu'il reste à consommer, quand le compteur repart, et comment obtenir davantage."
+   ]
+  },
+  "composer-slash": {
+   "category": "saisie",
+   "fr": [
+    "Commandes par barre oblique",
+    "Taper « / » ouvre au-dessus de la zone de saisie un menu de commandes qui se filtre à mesure."
+   ]
+  },
+  "composer-mentions": {
+   "category": "saisie",
+   "fr": [
+    "Mentions de personnes et d'agents",
+    "Taper « @ » propose les personnes et les agents à inviter dans la conversation, filtrés à la frappe."
+   ]
+  },
+  "composer-attachments": {
+   "category": "saisie",
+   "fr": [
+    "Pièces jointes dans la zone de saisie",
+    "Les fichiers se rangent dans la zone de saisie avec leur progression d'envoi avant le départ du message."
+   ]
+  },
+  "draft-restore": {
+   "category": "saisie",
+   "fr": [
+    "Brouillon retrouvé",
+    "En revenant sur un fil, la phrase jamais envoyée attend toujours, prête à être restaurée ou supprimée."
+   ]
+  },
+  "prompt-library": {
+   "category": "saisie",
+   "fr": [
+    "Bibliothèque de consignes",
+    "Les consignes enregistrées, avec recherche et leurs variables affichées avant de les insérer."
+   ]
+  },
+  "mobile-composer": {
+   "category": "saisie",
+   "fr": [
+    "Zone de saisie mobile",
+    "La saisie en bas d'écran sur téléphone : actions rapides au-dessus, cibles larges, attentive au clavier."
+   ]
+  },
+  "read-aloud": {
+   "category": "voix",
+   "fr": [
+    "Lecture à voix haute",
+    "Une réponse relue à voix haute, le mot prononcé mis en évidence, avec la vitesse au bout du pouce."
+   ]
+  },
+  "scroll-anchor": {
+   "category": "fil",
+   "fr": [
+    "Défilement qui suit la réponse",
+    "Pendant la réponse, la vue ne vous arrache jamais votre position ; une pastille ramène en bas."
+   ]
+  },
+  "canvas-split": {
+   "category": "fil",
+   "fr": [
+    "Canevas à côté de la conversation",
+    "Le fil s'écarte et le document prend la place, toujours en cours d'écriture pendant que vous lisez."
+   ]
+  },
+  "shared-conversation": {
+   "category": "fil",
+   "fr": [
+    "Conversation partagée en lecture seule",
+    "Une transcription reçue d'un collègue, en lecture seule, avec de quoi la poursuivre chez soi."
+   ]
+  },
+  "conversation-search": {
+   "category": "fil",
+   "fr": [
+    "Recherche dans une conversation",
+    "Chercher dans un long fil, chaque occurrence repérée le long de la barre de défilement."
+   ]
+  },
+  "thread-search": {
+   "category": "fil",
+   "fr": [
+    "Recherche dans l'historique des fils",
+    "Retrouver une ancienne conversation : épinglées d'abord, puis groupées par date."
+   ]
+  },
+  "launcher-bubble": {
+   "category": "fil",
+   "fr": [
+    "Bulle d'assistant flottante",
+    "Le bouton flottant d'un assistant intégré et le panneau qu'il ouvre, avec des questions pour démarrer."
+   ]
+  },
+  "settings-panel": {
+   "category": "fil",
+   "fr": [
+    "Réglages de l'assistant",
+    "Modèle, consigne système, température et ce que l'assistant a le droit de faire, dans un panneau."
+   ]
+  },
+  "onboarding": {
+   "category": "fil",
+   "fr": [
+    "Découverte d'un assistant en trois étapes",
+    "La première visite : trois écrans qui montrent à quoi sert l'assistant, avec un exemple chacun."
+   ]
+  }
+ },
+ "duplicates": {
+  "loading-state": "duplicate: Dahomey's loaders (AtomLoader, Glint) already cover a waiting dot matrix",
+  "thinking-indicator": "duplicate: Dahomey's own Thinking indicator, Knowns « État de réflexion d'agent »",
+  "streaming-text": "duplicate: Dahomey's Streaming text, Helpmarq streaming pieces",
+  "typing-indicator": "duplicate: three typing dots exist in Dahomey's chat thread and Helpmarq",
+  "reasoning-panel": "duplicate: vip/ui « Raisonnement repliable », SmoothUI reasoning, Glint reasoning trace",
+  "message-pair": "duplicate: beUI and Knowns message bubbles",
+  "message-branches": "duplicate: karaUI « Versions d'une réponse », devl « Conversation à branches »",
+  "message-actions": "duplicate: Knowns « Actions sous un message »",
+  "feedback-dialog": "duplicate: BJORK « Avis sur une réponse »",
+  "day-separator": "duplicate: day separators of Dahomey's chat inbox and the messaging blocks",
+  "message-attachment": "duplicate: file attachments of Hairline file upload and the composers",
+  "tool-call": "duplicate: tool calls of Hairline, Knowns, SmoothUI and vip/ui",
+  "tool-group": "duplicate: Helpmarq « Tool Call Board », devl « Reçus des appels d'outils »",
+  "code-diff": "duplicate: Hairline file diff, Helpmarq inline diff",
+  "file-tree": "duplicate: Glint and Hairline file trees",
+  "inline-citation": "duplicate: Hairline citation, Helpmarq inline citation card",
+  "sources": "duplicate: Knowns « Réponse IA avec sources », 0nlyType source",
+  "image-generation": "duplicate: beUI and SmoothUI image generation",
+  "retrieval-chunks": "duplicate: Helpmarq retrieval sieve, BJORK « Inspecteur de recherche documentaire »",
+  "memory-chips": "duplicate: devl « Mémoire de l'assistant », Helpmarq memory ledger",
+  "data-table": "duplicate: Dahomey tables and the imported table blocks",
+  "number-ticker": "duplicate: Dahomey Odometer and Animated number",
+  "chart": "duplicate: Dahomey charts and the imported chart libraries",
+  "media-player": "duplicate: audio and video players of the imported libraries",
+  "spec-sheet": "duplicate: BJORK spec sheet",
+  "timeline": "duplicate: Dahomey and imported timelines",
+  "agent-plan": "duplicate: Knowns « Plan d'agent coché en direct », Hairline plan",
+  "subagent-list": "duplicate: Knowns « Flotte d'agents » and « Couloirs d'agents »",
+  "agent-status": "duplicate: beUI « Activité d'agent », Knowns agent monitor",
+  "approval-card": "duplicate: Hairline approval card, Knowns approval prompt, SmoothUI approval",
+  "option-list": "duplicate: Hairline clarifying question, Knowns « Question de clarification »",
+  "artifact-card": "duplicate: karaUI and BJORK artifact panels, SmoothUI artifact",
+  "todo-list": "duplicate: beUI « Plan de tâches d'agent »",
+  "agent-card": "duplicate: Dahomey's own Agent card",
+  "agent-handoff": "duplicate: Knowns « Relais entre agents »",
+  "background-inbox": "duplicate: devl « Liste des agents en arrière-plan »",
+  "trace-waterfall": "duplicate: Knowns « Trace en cascade »",
+  "cost-meter": "duplicate: BJORK « Suivi des dépenses d'IA »",
+  "composer": "duplicate: Dahomey AI composer, Knowns agent composer, SmoothUI prompt input",
+  "composer-models": "duplicate: Hairline model picker, Dahomey agent picker",
+  "composer-voice": "duplicate: Dahomey voice input, Watermelon voice transcribe",
+  "composer-context": "duplicate: beUI and SmoothUI context meters",
+  "context-breakdown": "duplicate: devl « Budget de contexte en jetons », Knowns context window",
+  "command-palette": "duplicate: Dahomey command palette",
+  "model-picker": "duplicate: Hairline model picker",
+  "suggestions": "duplicate: BJORK « Suggestions de consignes », SmoothUI suggestions",
+  "voice-conversation": "duplicate: Knowns call overlay, Dahomey orb voice",
+  "chat-panel": "duplicate: Dahomey chat thread and the full chat blocks (avara, beUI, devl, BJORK)",
+  "empty-state": "duplicate: devl « Accueil d'un assistant d'IA »",
+  "connection-state": "duplicate: devl connection lost",
+  "thread-list": "duplicate: Knowns « Liste de conversations »",
+  "conversation-map": "duplicate: Avara « Minicarte de conversation »"
+ },
+ "exclude": {
+  "geo-map": "needs leaflet and loads real map tiles from a tile server",
+  "activity-graph": "needs the heat-graph package; Dahomey's heat calendars cover it",
+  "run-activity": "needs the assistant-ui runtime (@assistant-ui/react, through tool-fallback.aui)",
+  "image-gallery": "needs shadcn dialog and button from the source's own UI kit",
+  "thread": "« AUI connected »: needs the assistant-ui runtime @assistant-ui/react (which also pulls its cloud client); its runtime-free twin is used where one exists",
+  "assistant-modal": "« AUI connected »: needs the assistant-ui runtime @assistant-ui/react (which also pulls its cloud client); its runtime-free twin is used where one exists",
+  "assistant-sidebar": "« AUI connected »: needs the assistant-ui runtime @assistant-ui/react (which also pulls its cloud client); its runtime-free twin is used where one exists",
+  "thread-list-aui": "« AUI connected »: needs the assistant-ui runtime @assistant-ui/react (which also pulls its cloud client); its runtime-free twin is used where one exists",
+  "threadlist-sidebar": "« AUI connected »: needs the assistant-ui runtime @assistant-ui/react (which also pulls its cloud client); its runtime-free twin is used where one exists",
+  "orb": "« AUI connected »: needs the assistant-ui runtime @assistant-ui/react (which also pulls its cloud client); its runtime-free twin is used where one exists",
+  "reasoning-aui": "« AUI connected »: needs the assistant-ui runtime @assistant-ui/react (which also pulls its cloud client); its runtime-free twin is used where one exists",
+  "message-timing-aui": "« AUI connected »: needs the assistant-ui runtime @assistant-ui/react (which also pulls its cloud client); its runtime-free twin is used where one exists",
+  "conversation-map-aui": "« AUI connected »: needs the assistant-ui runtime @assistant-ui/react (which also pulls its cloud client); its runtime-free twin is used where one exists",
+  "context-display": "« AUI connected »: needs the assistant-ui runtime @assistant-ui/react (which also pulls its cloud client); its runtime-free twin is used where one exists",
+  "mcp-config": "« AUI connected »: needs the assistant-ui runtime @assistant-ui/react (which also pulls its cloud client); its runtime-free twin is used where one exists",
+  "attachment": "« AUI connected »: needs the assistant-ui runtime @assistant-ui/react (which also pulls its cloud client); its runtime-free twin is used where one exists",
+  "follow-up-suggestions": "« AUI connected »: needs the assistant-ui runtime @assistant-ui/react (which also pulls its cloud client); its runtime-free twin is used where one exists",
+  "tool-fallback": "« AUI connected »: needs the assistant-ui runtime @assistant-ui/react (which also pulls its cloud client); its runtime-free twin is used where one exists",
+  "tool-group-aui": "« AUI connected »: needs the assistant-ui runtime @assistant-ui/react (which also pulls its cloud client); its runtime-free twin is used where one exists",
+  "quote": "« AUI connected »: needs the assistant-ui runtime @assistant-ui/react (which also pulls its cloud client); its runtime-free twin is used where one exists",
+  "sources-aui": "« AUI connected »: needs the assistant-ui runtime @assistant-ui/react (which also pulls its cloud client); its runtime-free twin is used where one exists",
+  "image": "« AUI connected »: needs the assistant-ui runtime @assistant-ui/react (which also pulls its cloud client); its runtime-free twin is used where one exists",
+  "file": "« AUI connected »: needs the assistant-ui runtime @assistant-ui/react (which also pulls its cloud client); its runtime-free twin is used where one exists",
+  "model-selector": "« AUI connected »: needs the assistant-ui runtime @assistant-ui/react (which also pulls its cloud client); its runtime-free twin is used where one exists",
+  "composer-trigger-popover": "« AUI connected »: needs the assistant-ui runtime @assistant-ui/react (which also pulls its cloud client); its runtime-free twin is used where one exists",
+  "directive-text": "« AUI connected »: needs the assistant-ui runtime @assistant-ui/react (which also pulls its cloud client); its runtime-free twin is used where one exists",
+  "task-card-aui": "« AUI connected »: needs the assistant-ui runtime @assistant-ui/react (which also pulls its cloud client); its runtime-free twin is used where one exists",
+  "agent-status-aui": "« AUI connected »: needs the assistant-ui runtime @assistant-ui/react (which also pulls its cloud client); its runtime-free twin is used where one exists",
+  "markdown-text": "renderer: needs @assistant-ui/react-markdown and the runtime",
+  "syntax-highlighter": "renderer: needs react-syntax-highlighter and @assistant-ui/react-markdown",
+  "shiki-highlighter": "renderer: needs react-shiki and the runtime",
+  "mermaid-diagram": "renderer: needs beautiful-mermaid",
+  "generative-ui": "renderer and its 22 templates: need @assistant-ui/generative-ui",
+  "tooltip-icon-button": "primitive: Dahomey tooltip and button cover it",
+  "model-logos": "primitive: brand marks of AI providers (trademarks)",
+  "heat-graph": "primitive: needs the heat-graph package; Dahomey heat calendars cover it"
+ },
+ "patches": {
+  "previews/reasoning-effort.tsx": [
+   [
+    "const LEVELS: readonly EffortLevel[] = [\n  { key: \"low\", label: \"Low\", budget: 2_000 },\n  { key: \"medium\", label: \"Medium\", budget: 8_000 },\n  { key: \"high\", label: \"High\", budget: 24_000 },\n  { key: \"max\", label: \"Max\", budget: 64_000 },\n];",
+    "const LEVELS: readonly EffortLevel[] = [\n  { key: \"low\", label: \"Faible\", budget: 2_000 },\n  { key: \"medium\", label: \"Moyen\", budget: 8_000 },\n  { key: \"high\", label: \"Élevé\", budget: 24_000 },\n  { key: \"max\", label: \"Maximal\", budget: 64_000 },\n];"
+   ]
+  ],
+  "elements/reasoning-effort.tsx": [
+   [
+    "      <div className=\"flex items-baseline justify-between\">\n        <span className=\"text-[13.5px] font-medium\">Thinking</span>\n        <span className={cn(mono, \"text-muted-foreground tabular-nums\")}>",
+    "      <div className=\"flex items-baseline justify-between\">\n        <span className=\"text-[13.5px] font-medium\">Réflexion</span>\n        <span className={cn(mono, \"text-muted-foreground tabular-nums\")}>"
+   ],
+   [
+    "        role=\"progressbar\"\n        aria-label=\"Thinking budget used\"\n        aria-valuemin={0}",
+    "        role=\"progressbar\"\n        aria-label=\"Budget de réflexion utilisé\"\n        aria-valuemin={0}"
+   ]
+  ],
+  "previews/guardrail-notice.tsx": [
+   [
+    "const ALTERNATIVES = [\n  \"Explain how rate limiting defends against this\",\n  \"Review my own service for the same weakness\",\n];",
+    "const ALTERNATIVES = [\n  \"Expliquer comment une limite de débit protège de cela\",\n  \"Vérifier mon propre service face à la même faille\",\n];"
+   ],
+   [
+    "    <GuardrailNotice\n      title=\"I can't help with that\"\n      explanation=\"This asks for a working attack against infrastructure you don't own. I can help with the defensive side of the same problem.\"\n      policy=\"policy\"\n      alternatives={ALTERNATIVES}",
+    "    <GuardrailNotice\n      title=\"Je ne peux pas aider pour cela\"\n      explanation=\"La demande porte sur une attaque contre une infrastructure qui ne vous appartient pas. Je peux vous aider sur le versant défensif du même problème.\"\n      policy=\"règle\"\n      alternatives={ALTERNATIVES}"
+   ]
+  ],
+  "elements/guardrail-notice.tsx": [
+   [
+    "        <div className=\"flex flex-col gap-1.5\">\n          <span className={cn(mono, \"text-muted-foreground\")}>try instead</span>\n          {alternatives.map((alternative) =>",
+    "        <div className=\"flex flex-col gap-1.5\">\n          <span className={cn(mono, \"text-muted-foreground\")}>essayer plutôt</span>\n          {alternatives.map((alternative) =>"
+   ]
+  ],
+  "previews/error-state.tsx": [
+   [
+    "      <ErrorState\n        title=\"Generation stopped\"\n        detail=\"The model hit the output limit after 4,096 tokens.\"\n        retrying={retrying}",
+    "      <ErrorState\n        title=\"Génération interrompue\"\n        detail=\"Le modèle a atteint la limite de sortie après 4 096 jetons.\"\n        retrying={retrying}"
+   ]
+  ],
+  "previews/message-queue.tsx": [
+   [
+    "const INITIAL: QueuedMessage[] = [\n  { id: \"a\", text: \"Also add a changeset\" },\n  { id: \"b\", text: \"Then run the full suite\" },\n  { id: \"c\", text: \"And open the PR when it's green\" },\n];",
+    "const INITIAL: QueuedMessage[] = [\n  { id: \"a\", text: \"Ajoute aussi une note de version\" },\n  { id: \"b\", text: \"Puis lance tous les tests\" },\n  { id: \"c\", text: \"Et ouvre la demande de fusion quand tout est vert\" },\n];"
+   ],
+   [
+    "    <MessageQueue\n      running=\"Fix the converter and add a guard\"\n      queued={queued}",
+    "    <MessageQueue\n      running=\"Corriger le convertisseur et ajouter une garde\"\n      queued={queued}"
+   ]
+  ],
+  "previews/edit-message.tsx": [
+   [
+    "\nconst ORIGINAL = \"Explain how the composer keeps its draft.\";\n",
+    "\nconst ORIGINAL = \"Explique comment la zone de saisie garde son brouillon.\";\n"
+   ]
+  ],
+  "previews/stopped-run.tsx": [
+   [
+    "const TEXT =\n  \"The composer reads the draft from the per-thread slot, so switching threads mid-edit no longer\";\n",
+    "const TEXT =\n  \"La zone de saisie lit le brouillon dans l'emplacement de chaque fil, donc changer de fil en pleine saisie ne\";\n"
+   ],
+   [
+    "\n  return <StoppedRun words={words.slice(0, count)} reason=\"stopped by you\" />;\n}",
+    "\n  return <StoppedRun words={words.slice(0, count)} reason=\"arrêté par vous\" />;\n}"
+   ]
+  ],
+  "previews/speaker-identity.tsx": [
+   [
+    "    kind: \"user\",\n    name: \"You\",\n    text: \"Find out why the converter drops turns.\",\n  },",
+    "    kind: \"user\",\n    name: \"Vous\",\n    text: \"Trouve pourquoi le convertisseur perd des tours.\",\n  },"
+   ],
+   [
+    "    kind: \"agent\",\n    name: \"Maintainer\",\n    detail: \"opus\",\n    text: \"Splitting this: one worker reads the converter, one reads the tests.\",\n  },",
+    "    kind: \"agent\",\n    name: \"Coordinateur\",\n    detail: \"principal\",\n    text: \"Je répartis : un agent lit le convertisseur, un autre lit les tests.\",\n  },"
+   ],
+   [
+    "    kind: \"subagent\",\n    name: \"reader\",\n    detail: \"haiku\",\n    text: \"convertMessages returns early when parts is empty.\",\n  },",
+    "    kind: \"subagent\",\n    name: \"lecteur\",\n    detail: \"rapide\",\n    text: \"convertMessages s'arrête tôt quand parts est vide.\",\n  },"
+   ],
+   [
+    "    kind: \"tool\",\n    name: \"read_file\",\n    detail: \"42ms\",\n    text: \"packages/core/src/convertMessages.ts\",\n  },",
+    "    kind: \"tool\",\n    name: \"lire_fichier\",\n    detail: \"42ms\",\n    text: \"src/core/convertMessages.ts\",\n  },"
+   ]
+  ],
+  "previews/regenerate-menu.tsx": [
+   [
+    "const OPTIONS: readonly RegenerateOption[] = [\n  { id: \"opus\", label: \"Try again with Opus 5\", detail: \"slower\" },\n  { id: \"sonnet\", label: \"Try again with Sonnet 5\", detail: \"balanced\" },\n  { id: \"haiku\", label: \"Try again with Haiku 4.5\", detail: \"fastest\" },\n];",
+    "const OPTIONS: readonly RegenerateOption[] = [\n  { id: \"opus\", label: \"Réessayer avec le modèle Grand\", detail: \"plus lent\" },\n  { id: \"sonnet\", label: \"Réessayer avec le modèle Moyen\", detail: \"équilibré\" },\n  { id: \"haiku\", label: \"Réessayer avec le modèle Léger\", detail: \"le plus rapide\" },\n];"
+   ]
+  ],
+  "elements/regenerate-menu.tsx": [
+   [
+    "          aria-expanded={open}\n          aria-label=\"Regenerate with a different model\"\n          onClick={() => onOpenChange(!open)}",
+    "          aria-expanded={open}\n          aria-label=\"Régénérer avec un autre modèle\"\n          onClick={() => onOpenChange(!open)}"
+   ],
+   [
+    "                <span className={cn(mono, \"text-muted-foreground shrink-0\")}>\n                  {option.id === currentId ? \"current\" : option.detail}\n                </span>",
+    "                <span className={cn(mono, \"text-muted-foreground shrink-0\")}>\n                  {option.id === currentId ? \"actuel\" : option.detail}\n                </span>"
+   ]
+  ],
+  "previews/confidence-marker.tsx": [
+   [
+    "    id: \"1\",\n    text: \"The composer owns its draft from 0.14 onward.\",\n    confidence: \"grounded\",",
+    "    id: \"1\",\n    text: \"Depuis la version 0.14, la zone de saisie gère son brouillon.\",\n    confidence: \"grounded\","
+   ],
+   [
+    "    id: \"2\",\n    text: \"Most apps will not need the hydrate effect anymore.\",\n    confidence: \"inferred\",\n    basis: \"from the changed API\",\n  },",
+    "    id: \"2\",\n    text: \"La plupart des applications n'auront plus besoin de l'effet de réhydratation.\",\n    confidence: \"inferred\",\n    basis: \"d'après la nouvelle API\",\n  },"
+   ],
+   [
+    "    id: \"3\",\n    text: \"Removing it should cut a render on every thread switch.\",\n    confidence: \"uncertain\",\n    basis: \"not measured\",\n  },",
+    "    id: \"3\",\n    text: \"Le retirer devrait éviter un rendu à chaque changement de fil.\",\n    confidence: \"uncertain\",\n    basis: \"non mesuré\",\n  },"
+   ]
+  ],
+  "elements/confidence-marker.tsx": [
+   [
+    "const LABEL: Record<Confidence, string> = {\n  grounded: \"from a source\",\n  inferred: \"inferred\",\n  uncertain: \"unverified\",\n};",
+    "const LABEL: Record<Confidence, string> = {\n  grounded: \"d'une source\",\n  inferred: \"déduit\",\n  uncertain: \"non vérifié\",\n};"
+   ]
+  ],
+  "previews/message-timing.tsx": [
+   [
+    "    ? [\n        { label: \"ttft\", value: \"0.4s\" },\n        { label: \"elapsed\", value: `${(tenths / 10).toFixed(1)}s` },\n        { label: \"tok/s\", value: \"58\" },\n      ]\n    : [\n        { label: \"ttft\", value: \"0.4s\" },\n        { label: \"total\", value: \"2.6s\" },\n        { label: \"tok/s\", value: \"61\" },\n        { label: \"tokens\", value: \"1,204\" },\n        { label: \"cost\", value: \"$0.018\" },\n      ];",
+    "    ? [\n        { label: \"1er jeton\", value: \"0,4 s\" },\n        { label: \"écoulé\", value: `${(tenths / 10).toFixed(1).replace(\".\", \",\")} s` },\n        { label: \"jetons/s\", value: \"58\" },\n      ]\n    : [\n        { label: \"1er jeton\", value: \"0,4 s\" },\n        { label: \"total\", value: \"2,6 s\" },\n        { label: \"jetons/s\", value: \"61\" },\n        { label: \"jetons\", value: \"1 204\" },\n        { label: \"coût\", value: \"0,018 €\" },\n      ];"
+   ]
+  ],
+  "previews/quote-reply.tsx": [
+   [
+    "const ACTIONS: readonly QuoteAction[] = [\n  { key: \"quote\", label: \"Quote\", icon: \"quote\" },\n  { key: \"explain\", label: \"Explain\", icon: \"explain\" },\n  { key: \"rewrite\", label: \"Rewrite\", icon: \"rewrite\" },\n];\n\nconst SELECTION = \"the converter drops parts with no text\";\nconst PHASES = [1400, 0] as const;",
+    "const ACTIONS: readonly QuoteAction[] = [\n  { key: \"quote\", label: \"Citer\", icon: \"quote\" },\n  { key: \"explain\", label: \"Expliquer\", icon: \"explain\" },\n  { key: \"rewrite\", label: \"Reformuler\", icon: \"rewrite\" },\n];\n\nconst SELECTION = \"le convertisseur ignore les parties sans texte\";\nconst PHASES = [1400, 0] as const;"
+   ],
+   [
+    "    <QuoteReply\n      before=\"The regression happens because \"\n      selection={SELECTION}\n      after=\", so an empty assistant turn never reaches the thread.\"\n      actions={ACTIONS}",
+    "    <QuoteReply\n      before=\"La régression vient de ce que \"\n      selection={SELECTION}\n      after=\" : un tour vide de l'assistant n'atteint donc jamais le fil.\"\n      actions={ACTIONS}"
+   ]
+  ],
+  "elements/error-state.tsx": [
+   [
+    "        <ShimmerLabel className=\"text-muted-foreground relative inline-block\">\n          Retrying\n        </ShimmerLabel>",
+    "        <ShimmerLabel className=\"text-muted-foreground relative inline-block\">\n          Nouvel essai\n        </ShimmerLabel>"
+   ],
+   [
+    "        <RefreshCwIcon className=\"size-3\" />\n        Retry\n      </button>",
+    "        <RefreshCwIcon className=\"size-3\" />\n        Réessayer\n      </button>"
+   ]
+  ],
+  "elements/edit-message.tsx": [
+   [
+    "        rows={2}\n        aria-label=\"Edit your message\"\n        className={cn(",
+    "        rows={2}\n        aria-label=\"Modifier votre message\"\n        className={cn("
+   ],
+   [
+    "          <span className={cn(mono, \"tabular-nums\")}>\n            sending starts a new branch; {discardedReplies}{\" \"}\n            {discardedReplies === 1 ? \"reply stays\" : \"replies stay\"} on the old\n            one\n          </span>",
+    "          <span className={cn(mono, \"tabular-nums\")}>\n            l'envoi ouvre une nouvelle branche ; {discardedReplies}{\" \"}\n            {discardedReplies === 1 ? \"réponse reste\" : \"réponses restent\"} sur l'ancienne\n            branche\n          </span>"
+   ],
+   [
+    "        >\n          Cancel\n        </button>",
+    "        >\n          Annuler\n        </button>"
+   ],
+   [
+    "        >\n          Send\n        </button>",
+    "        >\n          Envoyer\n        </button>"
+   ]
+  ],
+  "elements/message-queue.tsx": [
+   [
+    "        <span className={cn(mono, \"text-muted-foreground shrink-0\")}>\n          running\n        </span>",
+    "        <span className={cn(mono, \"text-muted-foreground shrink-0\")}>\n          en cours\n        </span>"
+   ],
+   [
+    "          <span className={cn(mono, \"text-muted-foreground\")}>\n            {queued.length} queued\n          </span>\n          <span className={cn(mono, \"text-muted-foreground\")}>\n            sends when this finishes\n          </span>",
+    "          <span className={cn(mono, \"text-muted-foreground\")}>\n            {queued.length} en attente\n          </span>\n          <span className={cn(mono, \"text-muted-foreground\")}>\n            envoyés à la fin de celui-ci\n          </span>"
+   ],
+   [
+    "                type=\"button\"\n                aria-label={`Remove \"${message.text}\" from the queue`}\n                onClick={() => onCancel(message.id)}",
+    "                type=\"button\"\n                aria-label={`Retirer « ${message.text} » de la file`}\n                onClick={() => onCancel(message.id)}"
+   ]
+  ],
+  "previews/tool-timeline.tsx": [
+   [
+    "  {\n    verb: \"Thinking\",\n    chip: \"planning the change\",\n    icon: SparklesIcon,",
+    "  {\n    verb: \"Réflexion\",\n    chip: \"plan de la modification\",\n    icon: SparklesIcon,"
+   ],
+   [
+    "  {\n    verb: \"Read\",\n    chip: \"thread.tsx\",",
+    "  {\n    verb: \"Lu\",\n    chip: \"thread.tsx\","
+   ],
+   [
+    "  {\n    verb: \"Ran\",\n    chip: \"pnpm vitest\",\n    icon: TerminalIcon,",
+    "  {\n    verb: \"Lancé\",\n    chip: \"tests unitaires\",\n    icon: TerminalIcon,"
+   ],
+   [
+    "  {\n    verb: \"Edited\",\n    chip: \"composer.tsx\",",
+    "  {\n    verb: \"Modifié\",\n    chip: \"composer.tsx\","
+   ],
+   [
+    "      }}\n      restingLabel=\"4 steps · 2 files changed\"\n      activeLabel={`Working for ${Math.floor(elapsed / 10)}s`}\n      stats={STATS}",
+    "      }}\n      restingLabel=\"4 étapes · 2 fichiers modifiés\"\n      activeLabel={`Au travail depuis ${Math.floor(elapsed / 10)} s`}\n      stats={STATS}"
+   ]
+  ],
+  "previews/terminal-block.tsx": [
+   [
+    "const LINES = [\n  \"RUN v4.0.5 /apps/docs\",\n  \"✓ composer restores draft on switch (12ms)\",\n  \"✓ composer clears draft after send (9ms)\",\n  \"✓ composer keeps attachments per thread (11ms)\",\n  \"Tests 3 passed (3)\",\n] as const;",
+    "const LINES = [\n  \"LANCEMENT /app\",\n  \"✓ la saisie restaure le brouillon au changement (12 ms)\",\n  \"✓ la saisie vide le brouillon après envoi (9 ms)\",\n  \"✓ la saisie garde les pièces jointes par fil (11 ms)\",\n  \"Tests 3 réussis (3)\",\n] as const;"
+   ],
+   [
+    "    <TerminalBlock\n      command=\"pnpm vitest run composer\"\n      lines={LINES}",
+    "    <TerminalBlock\n      command=\"npm test composer\"\n      lines={LINES}"
+   ],
+   [
+    "    <TerminalBlock\n      cwd=\"~/assistant-ui\"\n      command=\"pnpm build\"\n      lines={[\n        \"\\u001b[1mBuilding package\\u001b[0m\",\n        \"\\u001b[2mChecking entrypoints\\u001b[0m\",\n      ]}\n      stderr={[\"Error: missing export from ./runtime\"]}\n      visibleCount={3}",
+    "    <TerminalBlock\n      cwd=\"~/atlantique-fret\"\n      command=\"npm run build\"\n      lines={[\n        \"\\u001b[1mConstruction du paquet\\u001b[0m\",\n        \"\\u001b[2mVérification des points d'entrée\\u001b[0m\",\n      ]}\n      stderr={[\"Erreur : export manquant dans ./runtime\"]}\n      visibleCount={3}"
+   ]
+  ],
+  "elements/terminal-block.tsx": [
+   [
+    "                type=\"button\"\n                aria-label=\"Copy output\"\n                onClick={() =>",
+    "                type=\"button\"\n                aria-label=\"Copier la sortie\"\n                onClick={() =>"
+   ],
+   [
+    "          >\n            {expanded ? \"Show less\" : `Show all ${revealedLines.length} lines`}\n          </button>",
+    "          >\n            {expanded ? \"Afficher moins\" : `Afficher les ${revealedLines.length} lignes`}\n          </button>"
+   ]
+  ],
+  "elements/reviewable-diff.tsx": [
+   [
+    "        <span className={cn(mono, \"text-muted-foreground tabular-nums\")}>\n          {kept} of {hunks.length} kept\n        </span>",
+    "        <span className={cn(mono, \"text-muted-foreground tabular-nums\")}>\n          {kept} sur {hunks.length} gardés\n        </span>"
+   ],
+   [
+    "                        type=\"button\"\n                        aria-label={`Discard hunk ${hunk.range}`}\n                        onClick={() => onDiscard(hunk.id)}",
+    "                        type=\"button\"\n                        aria-label={`Écarter le bloc ${hunk.range}`}\n                        onClick={() => onDiscard(hunk.id)}"
+   ],
+   [
+    "                        <XIcon className=\"size-3\" />\n                        Discard\n                      </button>",
+    "                        <XIcon className=\"size-3\" />\n                        Écarter\n                      </button>"
+   ],
+   [
+    "                        type=\"button\"\n                        aria-label={`Keep hunk ${hunk.range}`}\n                        onClick={() => onKeep(hunk.id)}",
+    "                        type=\"button\"\n                        aria-label={`Garder le bloc ${hunk.range}`}\n                        onClick={() => onKeep(hunk.id)}"
+   ],
+   [
+    "                        <CheckIcon className=\"size-3\" />\n                        Keep\n                      </button>",
+    "                        <CheckIcon className=\"size-3\" />\n                        Garder\n                      </button>"
+   ],
+   [
+    "        <span className={cn(mono, \"text-muted-foreground\")}>\n          {pending > 0 ? `${pending} left to review` : \"All reviewed\"}\n        </span>",
+    "        <span className={cn(mono, \"text-muted-foreground\")}>\n          {pending > 0 ? `${pending} à relire` : \"Tout est relu\"}\n        </span>"
+   ],
+   [
+    "          >\n            Apply {kept}\n          </button>",
+    "          >\n            Appliquer {kept}\n          </button>"
+   ]
+  ],
+  "previews/elicitation-form.tsx": [
+   [
+    "    name: \"repo\",\n    label: \"Repository\",\n    value: \"assistant-ui/assistant-ui\",\n    kind: \"text\",",
+    "    name: \"repo\",\n    label: \"Dépôt\",\n    value: \"atlantique-fret/portail\",\n    kind: \"text\","
+   ],
+   [
+    "    name: \"visibility\",\n    label: \"Visibility\",\n    value: \"Private\",\n    kind: \"choice\",\n    options: [\"Public\", \"Private\"],\n  },\n  { name: \"notify\", label: \"Notify watchers\", value: \"true\", kind: \"toggle\" },\n];",
+    "    name: \"visibility\",\n    label: \"Visibilité\",\n    value: \"Privé\",\n    kind: \"choice\",\n    options: [\"Public\", \"Privé\"],\n  },\n  { name: \"notify\", label: \"Prévenir les abonnés\", value: \"true\", kind: \"toggle\" },\n];"
+   ],
+   [
+    "    <ElicitationForm\n      server=\"github-mcp\"\n      message=\"Confirm where the release notes should be published before the tool runs.\"\n      fields={fields}",
+    "    <ElicitationForm\n      server=\"depot-mcp\"\n      message=\"Confirmez où publier les notes de version avant que l'outil ne s'exécute.\"\n      fields={fields}"
+   ]
+  ],
+  "elements/elicitation-form.tsx": [
+   [
+    "      <span className=\"text-muted-foreground text-xs\">\n        {enabled ? \"On\" : \"Off\"}\n      </span>",
+    "      <span className=\"text-muted-foreground text-xs\">\n        {enabled ? \"Oui\" : \"Non\"}\n      </span>"
+   ],
+   [
+    "        <span className={cn(mono, \"text-muted-foreground shrink-0\")}>\n          needs input\n        </span>",
+    "        <span className={cn(mono, \"text-muted-foreground shrink-0\")}>\n          réponse attendue\n        </span>"
+   ],
+   [
+    "            >\n              Decline\n            </button>",
+    "            >\n              Refuser\n            </button>"
+   ],
+   [
+    "            >\n              Send\n            </button>",
+    "            >\n              Envoyer\n            </button>"
+   ],
+   [
+    "                <XIcon className=\"text-muted-foreground size-3.5\" />\n                Declined\n              </>",
+    "                <XIcon className=\"text-muted-foreground size-3.5\" />\n                Refusé\n              </>"
+   ]
+  ],
+  "previews/mcp-server-panel.tsx": [
+   [
+    "    id: \"github\",\n    name: \"github-mcp\",\n    transport: \"streamable-http\",\n    status: \"connected\",\n    tools: [\"list_issues\", \"create_pr\", \"get_diff\"],\n  },",
+    "    id: \"github\",\n    name: \"depot-mcp\",\n    transport: \"streamable-http\",\n    status: \"connected\",\n    tools: [\"lister_tickets\", \"ouvrir_fusion\", \"lire_diff\"],\n  },"
+   ],
+   [
+    "    id: \"linear\",\n    name: \"linear\",\n    transport: \"sse\",",
+    "    id: \"linear\",\n    name: \"tickets\",\n    transport: \"sse\","
+   ],
+   [
+    "    id: \"fs\",\n    name: \"filesystem\",\n    transport: \"stdio\",\n    status: \"connected\",\n    tools: [\"read_file\", \"write_file\"],\n  },",
+    "    id: \"fs\",\n    name: \"fichiers\",\n    transport: \"stdio\",\n    status: \"connected\",\n    tools: [\"lire_fichier\", \"ecrire_fichier\"],\n  },"
+   ],
+   [
+    "              status: \"connected\" as const,\n              tools: [\"list_issues\", \"save_issue\"],\n            }",
+    "              status: \"connected\" as const,\n              tools: [\"lister_tickets\", \"creer_ticket\"],\n            }"
+   ]
+  ],
+  "elements/mcp-server-panel.tsx": [
+   [
+    "const LABEL: Record<McpServerStatus, string> = {\n  connected: \"connected\",\n  connecting: \"connecting\",\n  \"needs-auth\": \"needs auth\",\n  failed: \"failed\",\n};",
+    "const LABEL: Record<McpServerStatus, string> = {\n  connected: \"connecté\",\n  connecting: \"connexion…\",\n  \"needs-auth\": \"accès requis\",\n  failed: \"échec\",\n};"
+   ],
+   [
+    "      <div className=\"flex items-baseline justify-between px-1 pb-1\">\n        <span className=\"text-[13.5px] font-medium\">Servers</span>\n        <span className={cn(mono, \"text-muted-foreground tabular-nums\")}>\n          {connected} of {servers.length} connected\n        </span>",
+    "      <div className=\"flex items-baseline justify-between px-1 pb-1\">\n        <span className=\"text-[13.5px] font-medium\">Serveurs</span>\n        <span className={cn(mono, \"text-muted-foreground tabular-nums\")}>\n          {connected} sur {servers.length} connectés\n        </span>"
+   ],
+   [
+    "            <span className={cn(mono, \"text-muted-foreground shrink-0\")}>\n              {server.tools.length} tools\n            </span>",
+    "            <span className={cn(mono, \"text-muted-foreground shrink-0\")}>\n              {server.tools.length} outils\n            </span>"
+   ],
+   [
+    "                    >\n                      Authorize\n                    </button>",
+    "                    >\n                      Autoriser\n                    </button>"
+   ]
+  ],
+  "previews/tool-error.tsx": [
+   [
+    "    <ToolError\n      name=\"fetch\"\n      target=\"https://api.example.com/v1/issues\"\n      message=\"ETIMEDOUT after 30000ms\"\n      attempt={attempt}",
+    "    <ToolError\n      name=\"requete\"\n      target=\"https://api.example.com/v1/tickets\"\n      message=\"ETIMEDOUT après 30 000 ms\"\n      attempt={attempt}"
+   ]
+  ],
+  "previews/permission-grant.tsx": [
+   [
+    "const REACH = [\n  \"Read and write files under the workspace\",\n  \"Run commands you have already approved\",\n  \"No network access\",\n];",
+    "const REACH = [\n  \"Lire et écrire les fichiers de l'espace de travail\",\n  \"Lancer les commandes déjà approuvées\",\n  \"Aucun accès au réseau\",\n];"
+   ],
+   [
+    "    <PermissionGrant\n      capability=\"Filesystem access\"\n      requester=\"filesystem-mcp\"\n      reach={REACH}",
+    "    <PermissionGrant\n      capability=\"Accès aux fichiers\"\n      requester=\"fichiers-mcp\"\n      reach={REACH}"
+   ]
+  ],
+  "elements/permission-grant.tsx": [
+   [
+    "          <span className=\"text-muted-foreground truncate text-xs\">\n            requested by {requester}\n          </span>",
+    "          <span className=\"text-muted-foreground truncate text-xs\">\n            demandé par {requester}\n          </span>"
+   ],
+   [
+    "      <div className=\"flex flex-col gap-1\">\n        <span className={cn(mono, \"text-muted-foreground\")}>this grants</span>\n        {reach.map((item) => (",
+    "      <div className=\"flex flex-col gap-1\">\n        <span className={cn(mono, \"text-muted-foreground\")}>cela autorise</span>\n        {reach.map((item) => ("
+   ],
+   [
+    "              >\n                Deny\n              </button>",
+    "              >\n                Refuser\n              </button>"
+   ],
+   [
+    "              >\n                This session\n              </button>",
+    "              >\n                Cette session\n              </button>"
+   ],
+   [
+    "              >\n                Always\n              </button>",
+    "              >\n                Toujours\n              </button>"
+   ],
+   [
+    "            >\n              pending\n            </span>",
+    "            >\n              en attente\n            </span>"
+   ],
+   [
+    "          >\n            {scope === \"denied\" ? \"denied\" : `granted · ${scope}`}\n          </span>",
+    "          >\n            {scope === \"denied\" ? \"refusé\" : `accordé · ${scope === \"session\" ? \"cette session\" : scope === \"always\" ? \"toujours\" : scope}`}\n          </span>"
+   ]
+  ],
+  "previews/computer-use.tsx": [
+   [
+    "const STEPS: readonly ComputerStep[] = [\n  { id: \"1\", action: \"click\", target: \"Issues tab\", x: 22, y: 18 },\n  { id: \"2\", action: \"type\", target: '\"draft restore\"', x: 48, y: 32 },\n  { id: \"3\", action: \"click\", target: \"First result\", x: 34, y: 58 },\n  { id: \"4\", action: \"scroll\", target: \"to the repro steps\", x: 62, y: 78 },\n];",
+    "const STEPS: readonly ComputerStep[] = [\n  { id: \"1\", action: \"click\", target: \"Onglet Tickets\", x: 22, y: 18 },\n  { id: \"2\", action: \"type\", target: \"« brouillon restauré »\", x: 48, y: 32 },\n  { id: \"3\", action: \"click\", target: \"Premier résultat\", x: 34, y: 58 },\n  { id: \"4\", action: \"scroll\", target: \"jusqu'aux étapes de reproduction\", x: 62, y: 78 },\n];"
+   ],
+   [
+    "    <ComputerUse\n      url=\"github.com/assistant-ui/assistant-ui/issues\"\n      steps={STEPS}",
+    "    <ComputerUse\n      url=\"tickets.example.com/atlantique-fret\"\n      steps={STEPS}"
+   ]
+  ],
+  "previews/code-runner.tsx": [
+   [
+    "const CODE = `const queue = createMessageQueue(driver);\nqueue.enqueue(\"also add a changeset\");\nconsole.log(queue.size);`;\n\nconst OUTPUT = [\"1\", \"→ drains when the run settles\"];\n",
+    "const CODE = `const queue = createMessageQueue(driver);\nqueue.enqueue(\"ajoute aussi une note de version\");\nconsole.log(queue.size);`;\n\nconst OUTPUT = [\"1\", \"→ se vide quand l'exécution se termine\"];\n"
+   ]
+  ],
+  "elements/code-runner.tsx": [
+   [
+    "            type=\"button\"\n            aria-label=\"Run this snippet\"\n            onClick={onRun}",
+    "            type=\"button\"\n            aria-label=\"Exécuter cet extrait\"\n            onClick={onRun}"
+   ],
+   [
+    "        <div className=\"border-foreground/[0.07] fade-in animate-in flex flex-col border-t px-3.5 py-2.5 duration-300\">\n          <span className={cn(mono, \"text-muted-foreground pb-1\")}>output</span>\n          <div className={codeScroll}>",
+    "        <div className=\"border-foreground/[0.07] fade-in animate-in flex flex-col border-t px-3.5 py-2.5 duration-300\">\n          <span className={cn(mono, \"text-muted-foreground pb-1\")}>sortie</span>\n          <div className={codeScroll}>"
+   ]
+  ],
+  "previews/web-search.tsx": [
+   [
+    "\nconst QUERY = \"assistant-ui draft persistence\";\nconst RESULTS: readonly WebSearchResult[] = [\n  {\n    title: \"Persisting composer state across threads\",\n    domain: \"assistant-ui.com\",\n  },\n  {\n    title: \"Draft autosave patterns in chat UIs\",\n    domain: \"patterns.dev\",\n  },\n  {\n    title: \"useSyncExternalStore and derived state\",\n    domain: \"react.dev\",\n  },",
+    "\nconst QUERY = \"conserver un brouillon de saisie\";\nconst RESULTS: readonly WebSearchResult[] = [\n  {\n    title: \"Garder l'état de la saisie d'un fil à l'autre\",\n    domain: \"docs.example.com\",\n  },\n  {\n    title: \"Enregistrer automatiquement les brouillons d'une messagerie\",\n    domain: \"guide.example.org\",\n  },\n  {\n    title: \"useSyncExternalStore et état dérivé\",\n    domain: \"blog.example.net\",\n  },"
+   ]
+  ],
+  "elements/web-search.tsx": [
+   [
+    "          <ShimmerLabel className=\"relative inline-block leading-none\">\n            Searching\n          </ShimmerLabel>",
+    "          <ShimmerLabel className=\"relative inline-block leading-none\">\n            Recherche…\n          </ShimmerLabel>"
+   ],
+   [
+    "              ? \"No sources found\"\n              : `Read ${results.length} ${results.length === 1 ? \"source\" : \"sources\"}`}\n          </span>",
+    "              ? \"No sources found\"\n              : `${results.length} ${results.length === 1 ? \"source lue\" : \"sources lues\"}`}\n          </span>"
+   ]
+  ],
+  "previews/link-preview.tsx": [
+   [
+    "    <LinkPreview\n      href=\"https://github.com/langchain-ai/open-canvas\"\n      title=\"Open Canvas\"\n      description=\"OSS implementation of ChatGPT's Canvas.\"\n      image=\"/screenshot/open-canvas.png\"\n      imageAlt=\"Open Canvas editing a document beside its chat\"\n      siteName=\"GitHub\"\n    />",
+    "    <LinkPreview\n      href=\"https://code.example.com/atelier/canevas\"\n      title=\"Canevas partagé\"\n      description=\"Un document qu'on rédige à deux, à côté de la conversation.\"\n      image=\"/demo-media/photos/ganvie-lac.webp\"\n      imageAlt=\"Le lac de Ganvié au petit matin\"\n      siteName=\"code.example.com\"\n    />"
+   ],
+   [
+    "    <LinkPreview\n      href=\"https://www.assistant-ui.com/examples/ai-sdk\"\n      title=\"AI SDK\"\n      description=\"Chat persistence with AI SDK.\"\n      image=\"/screenshot/examples/ai-sdk.png\"\n      imageAlt=\"The AI SDK example chat\"\n      siteName=\"assistant-ui\"\n      favicon=\"/favicon/icon.svg\"\n      layout=\"compact\"",
+    "    <LinkPreview\n      href=\"https://docs.example.com/exemples/historique\"\n      title=\"Historique des conversations\"\n      description=\"Garder les conversations d'une visite à l'autre.\"\n      image=\"/demo-media/photos/cotonou-plage.webp\"\n      imageAlt=\"La plage de Cotonou\"\n      siteName=\"docs.example.com\"\n      favicon=\"/icon.png\"\n      layout=\"compact\""
+   ]
+  ],
+  "previews/document-reference.tsx": [
+   [
+    "    quote:\n      \"The composer owns its draft; parent state that mirrored it is no longer read.\",\n  },",
+    "    quote:\n      \"La zone de saisie gère son brouillon ; l'état parent qui le recopiait n'est plus lu.\",\n  },"
+   ],
+   [
+    "    quote:\n      \"Each thread keeps its own slot, cleared on switch rather than reused.\",\n  },",
+    "    quote:\n      \"Chaque fil garde son propre emplacement, vidé au changement plutôt que réutilisé.\",\n  },"
+   ]
+  ],
+  "previews/research-report.tsx": [
+   [
+    "export const HEADINGS = [\n  \"What changed in 0.14\",\n  \"Who is affected\",\n  \"Migration path\",\n  \"Open questions\",\n] as const;",
+    "export const HEADINGS = [\n  \"Ce qui change en 0.14\",\n  \"Qui est concerné\",\n  \"Comment migrer\",\n  \"Questions ouvertes\",\n] as const;"
+   ],
+   [
+    "export const PREVIEWS = [\n  \"Drafts moved from parent state into a per-thread slot owned by the composer.\",\n  \"Anyone mirroring the draft in their own useState reads a value that never updates.\",\n  \"Replace the mirror with useDraft(threadId) and delete the hydrate effect.\",\n] as const;",
+    "export const PREVIEWS = [\n  \"Les brouillons passent de l'état parent à un emplacement par fil, géré par la zone de saisie.\",\n  \"Qui recopie le brouillon dans son propre useState lit une valeur qui ne change plus.\",\n  \"Remplacez la copie par useDraft(threadId) et supprimez l'effet de réhydratation.\",\n] as const;"
+   ],
+   [
+    "    <ResearchReport\n      title=\"Draft ownership in 0.14\"\n      sections={sections}",
+    "    <ResearchReport\n      title=\"Qui gère le brouillon en 0.14\"\n      sections={sections}"
+   ]
+  ],
+  "previews/map-answer.tsx": [
+   [
+    "const PINS: readonly MapPin[] = [\n  { id: \"a\", label: \"Ferry Building\", detail: \"start\", x: 22, y: 68 },\n  { id: \"b\", label: \"Salesforce Park\", detail: \"8 min\", x: 48, y: 44 },\n  { id: \"c\", label: \"Yerba Buena Gardens\", detail: \"14 min\", x: 74, y: 26 },\n];",
+    "const PINS: readonly MapPin[] = [\n  { id: \"a\", label: \"Gare lagunaire\", detail: \"départ\", x: 22, y: 68 },\n  { id: \"b\", label: \"Jardin des palmiers\", detail: \"8 min\", x: 48, y: 44 },\n  { id: \"c\", label: \"Marché des artisans\", detail: \"14 min\", x: 74, y: 26 },\n];"
+   ]
+  ],
+  "previews/web-preview.tsx": [
+   [
+    "  return (\n    <WebPreview origin=\"scf.auiusercontent.com\" loading={phase === 0}>\n      <div className=\"flex flex-col gap-3 p-5\">\n        <span className=\"text-[15px] font-medium tracking-tight\">\n          Quarterly summary\n        </span>\n        <span className=\"text-foreground/55 text-xs leading-relaxed\">\n          Stand-in content. The element draws the chrome only; in a real app you\n          pass a sandboxed frame as its child, and that frame is what isolates\n          model-written markup from this page.\n        </span>",
+    "  return (\n    <WebPreview origin=\"apercu.example.com\" loading={phase === 0}>\n      <div className=\"flex flex-col gap-3 p-5\">\n        <span className=\"text-[15px] font-medium tracking-tight\">\n          Bilan du trimestre\n        </span>\n        <span className=\"text-foreground/55 text-xs leading-relaxed\">\n          Contenu de démonstration. L'élément ne dessine que le cadre ; dans une\n          vraie application, vous lui passez un cadre isolé qui sépare le contenu\n          écrit par le modèle du reste de la page.\n        </span>"
+   ]
+  ],
+  "elements/web-preview.tsx": [
+   [
+    "          type=\"button\"\n          aria-label=\"Reload the preview\"\n          onClick={onReload}",
+    "          type=\"button\"\n          aria-label=\"Recharger l'aperçu\"\n          onClick={onReload}"
+   ],
+   [
+    "          type=\"button\"\n          aria-label=\"Open the preview in a new tab\"\n          onClick={onOpenExternal}",
+    "          type=\"button\"\n          aria-label=\"Ouvrir l'aperçu dans un nouvel onglet\"\n          onClick={onOpenExternal}"
+   ]
+  ],
+  "previews/diagram.tsx": [
+   [
+    "const BOXES = [\n  { label: \"composer\", x: 8, y: 10 },\n  { label: \"runtime\", x: 108, y: 10 },\n  { label: \"adapter\", x: 208, y: 10 },\n  { label: \"provider\", x: 158, y: 74 },\n];",
+    "const BOXES = [\n  { label: \"saisie\", x: 8, y: 10 },\n  { label: \"moteur\", x: 108, y: 10 },\n  { label: \"adaptateur\", x: 208, y: 10 },\n  { label: \"modèle\", x: 158, y: 74 },\n];"
+   ],
+   [
+    "    <Diagram\n      title=\"message flow\"\n      zoom={zoom}",
+    "    <Diagram\n      title=\"circuit d'un message\"\n      zoom={zoom}"
+   ]
+  ],
+  "elements/diagram.tsx": [
+   [
+    "          type=\"button\"\n          aria-label=\"Zoom out\"\n          onClick={onZoomOut}",
+    "          type=\"button\"\n          aria-label=\"Dézoomer\"\n          onClick={onZoomOut}"
+   ],
+   [
+    "          type=\"button\"\n          aria-label=\"Zoom in\"\n          onClick={onZoomIn}",
+    "          type=\"button\"\n          aria-label=\"Zoomer\"\n          onClick={onZoomIn}"
+   ],
+   [
+    "          type=\"button\"\n          aria-label=\"Reset the view\"\n          onClick={onReset}",
+    "          type=\"button\"\n          aria-label=\"Réinitialiser la vue\"\n          onClick={onReset}"
+   ],
+   [
+    "          type=\"button\"\n          aria-label=\"Open full screen\"\n          onClick={onExpand}",
+    "          type=\"button\"\n          aria-label=\"Plein écran\"\n          onClick={onExpand}"
+   ]
+  ],
+  "previews/flow-graph.tsx": [
+   [
+    "const NODES: readonly FlowNode[] = [\n  { id: \"intake\", label: \"intake\", column: 0, row: 1, state: \"done\" },\n  { id: \"plan\", label: \"plan\", column: 1, row: 1, state: \"done\" },\n  { id: \"search\", label: \"search\", column: 2, row: 0, state: \"done\" },\n  { id: \"patch\", label: \"patch\", column: 2, row: 2, state: \"active\" },\n  { id: \"verify\", label: \"verify\", column: 3, row: 1, state: \"pending\" },\n];",
+    "const NODES: readonly FlowNode[] = [\n  { id: \"intake\", label: \"accueil\", column: 0, row: 1, state: \"done\" },\n  { id: \"plan\", label: \"plan\", column: 1, row: 1, state: \"done\" },\n  { id: \"search\", label: \"recherche\", column: 2, row: 0, state: \"done\" },\n  { id: \"patch\", label: \"correctif\", column: 2, row: 2, state: \"active\" },\n  { id: \"verify\", label: \"contrôle\", column: 3, row: 1, state: \"pending\" },\n];"
+   ]
+  ],
+  "previews/math-block.tsx": [
+   [
+    "      ),\n      note: \"the logistic\",\n    },",
+    "      ),\n      note: \"la logistique\",\n    },"
+   ],
+   [
+    "      expression: <>p′(x) = p(x)·(1 − p(x))</>,\n      note: \"its derivative\",\n    },",
+    "      expression: <>p′(x) = p(x)·(1 − p(x))</>,\n      note: \"sa dérivée\",\n    },"
+   ],
+   [
+    "      ),\n      note: \"steepest at the midpoint\",\n    },",
+    "      ),\n      note: \"pente maximale au milieu\",\n    },"
+   ],
+   [
+    "    <MathBlock\n      label=\"derivation\"\n      steps={steps}",
+    "    <MathBlock\n      label=\"dérivation\"\n      steps={steps}"
+   ]
+  ],
+  "previews/comparison-card.tsx": [
+   [
+    "\nconst TRAITS = [\"Streaming\", \"Multi-thread\", \"Self-hosted\"] as const;\n",
+    "\nconst TRAITS = [\"Flux\", \"Plusieurs fils\", \"Auto-hébergé\"] as const;\n"
+   ],
+   [
+    "    id: \"local\",\n    name: \"Local runtime\",\n    headline: \"You own the loop\",\n    traits: [\"Streams\", \"Multi-thread\", \"Self-hosted\"],\n  },",
+    "    id: \"local\",\n    name: \"Moteur local\",\n    headline: \"Vous pilotez la boucle\",\n    traits: [\"Flux\", \"Plusieurs fils\", \"Auto-hébergé\"],\n  },"
+   ],
+   [
+    "    id: \"external\",\n    name: \"External store\",\n    headline: \"Your state is the source\",\n    traits: [\"Streams\", \"Multi-thread\", false],\n  },",
+    "    id: \"external\",\n    name: \"Magasin externe\",\n    headline: \"Votre état fait foi\",\n    traits: [\"Flux\", \"Plusieurs fils\", false],\n  },"
+   ],
+   [
+    "      recommendedId=\"local\"\n      reason=\"You already hold messages in your own store, but you want the runtime to drive streaming and branching, so the local runtime costs you less wiring.\"\n    />",
+    "      recommendedId=\"local\"\n      reason=\"Vous gardez déjà les messages dans votre propre magasin, mais vous voulez que le moteur gère le flux et les branches : le moteur local demande moins de câblage.\"\n    />"
+   ]
+  ],
+  "previews/job-progress.tsx": [
+   [
+    "const STAGES: readonly JobStage[] = [\n  { name: \"clone\", weight: 1, description: \"Fetching the branch\" },\n  { name: \"install\", weight: 4, description: \"Restoring dependencies\" },\n  { name: \"build\", weight: 3, description: \"Compiling packages\" },\n  { name: \"test\", weight: 2, description: \"Running the suite\" },\n];",
+    "const STAGES: readonly JobStage[] = [\n  { name: \"copie\", weight: 1, description: \"Récupération de la branche\" },\n  { name: \"dépendances\", weight: 4, description: \"Restauration des dépendances\" },\n  { name: \"compilation\", weight: 3, description: \"Compilation des paquets\" },\n  { name: \"tests\", weight: 2, description: \"Exécution des tests\" },\n];"
+   ],
+   [
+    "const PHASES = [1000, 1000, 1000, 1000, 0] as const;\nconst ETAS = [\"about 4 min\", \"about 3 min\", \"about 1 min\", \"seconds\"] as const;\n",
+    "const PHASES = [1000, 1000, 1000, 1000, 0] as const;\nconst ETAS = [\"environ 4 min\", \"environ 3 min\", \"environ 1 min\", \"quelques secondes\"] as const;\n"
+   ],
+   [
+    "    <JobProgress\n      title=\"Verify the fix on CI\"\n      stages={STAGES}",
+    "    <JobProgress\n      title=\"Vérifier le correctif en intégration continue\"\n      stages={STAGES}"
+   ],
+   [
+    "      stageProgress={0.6}\n      eta={ETAS[Math.min(stageIndex, ETAS.length - 1)] ?? \"seconds\"}\n      onCancel={() => {",
+    "      stageProgress={0.6}\n      eta={ETAS[Math.min(stageIndex, ETAS.length - 1)] ?? \"quelques secondes\"}\n      onCancel={() => {"
+   ],
+   [
+    "              status: \"cancelled\",\n              summary: `Cancelled during ${STAGES[cancelledAt]?.name ?? \"the run\"}.`,\n            }",
+    "              status: \"cancelled\",\n              summary: `Annulé pendant l'étape ${STAGES[cancelledAt]?.name ?? \"en cours\"}.`,\n            }"
+   ],
+   [
+    "                summary:\n                  \"Build passed. Tests stopped after the preview timed out.\",\n              }",
+    "                summary:\n                  \"Compilation réussie. Tests arrêtés après l'expiration de l'aperçu.\",\n              }"
+   ]
+  ],
+  "elements/job-progress.tsx": [
+   [
+    "  const announcement = outcome\n    ? `Job ${outcome.status === \"success\" ? \"done\" : outcome.status === \"partial\" ? \"partly done\" : outcome.status}`\n    : current\n      ? `Current stage: ${current.name}`\n      : finished\n        ? \"Job done\"\n        : \"Job running\";\n  const outcomeBar =",
+    "  const announcement = outcome\n    ? `Tâche ${outcome.status === \"success\" ? \"terminée\" : outcome.status === \"partial\" ? \"en partie terminée\" : outcome.status === \"failed\" ? \"en échec\" : \"annulée\"}`\n    : current\n      ? `Étape en cours : ${current.name}`\n      : finished\n        ? \"Tâche terminée\"\n        : \"Tâche en cours\";\n  const outcomeBar ="
+   ],
+   [
+    "            type=\"button\"\n            aria-label=\"Cancel the job\"\n            onClick={onCancel}",
+    "            type=\"button\"\n            aria-label=\"Annuler la tâche\"\n            onClick={onCancel}"
+   ]
+  ],
+  "previews/score-breakdown.tsx": [
+   [
+    "  {\n    label: \"Fixes the root cause\",\n    score: 4.5,\n    weight: 3,\n    note: \"Clears the slot at the source rather than at the call site.\",\n  },\n  { label: \"Test coverage\", score: 4, weight: 2 },\n  {\n    label: \"Scope discipline\",\n    score: 3,\n    weight: 1,\n    note: \"Carries an unrelated formatting change.\",\n  },",
+    "  {\n    label: \"Corrige la cause\",\n    score: 4.5,\n    weight: 3,\n    note: \"Vide l'emplacement à la source plutôt qu'à l'appel.\",\n  },\n  { label: \"Couverture des tests\", score: 4, weight: 2 },\n  {\n    label: \"Périmètre maîtrisé\",\n    score: 3,\n    weight: 1,\n    note: \"Embarque une mise en forme sans rapport.\",\n  },"
+   ],
+   [
+    "    <ScoreBreakdown\n      verdict=\"approve\"\n      total={4.1}",
+    "    <ScoreBreakdown\n      verdict=\"à valider\"\n      total={4.1}"
+   ]
+  ],
+  "previews/task-card.tsx": [
+   [
+    "    <TaskCard\n      label=\"Review the runtime\"\n      meta=\"research\"\n      state={done ? \"done\" : \"working\"}\n      elapsed={formatSeconds(elapsed)}\n      result={done ? \"Found the relevant runtime path.\" : undefined}\n      open={open}",
+    "    <TaskCard\n      label=\"Relire le moteur\"\n      meta=\"recherche\"\n      state={done ? \"done\" : \"working\"}\n      elapsed={formatSeconds(elapsed)}\n      result={done ? \"Chemin utile du moteur trouvé.\" : undefined}\n      open={open}"
+   ],
+   [
+    "    >\n      <p>Read the runtime entry point.</p>\n      <p>Checked the thread lifecycle.</p>\n      <p>Prepared the findings.</p>\n    </TaskCard>",
+    "    >\n      <p>Lecture du point d'entrée du moteur.</p>\n      <p>Vérification du cycle de vie des fils.</p>\n      <p>Préparation des conclusions.</p>\n    </TaskCard>"
+   ]
+  ],
+  "previews/question-flow.tsx": [
+   [
+    "    id: \"audience\",\n    question: \"Who should receive the project update?\",\n    options: [\n      { id: \"team\", label: \"The project team\" },\n      { id: \"leads\", label: \"Department leads\" },\n      { id: \"company\", label: \"The whole company\" },\n    ],",
+    "    id: \"audience\",\n    question: \"Qui doit recevoir le point d'avancement ?\",\n    options: [\n      { id: \"team\", label: \"L'équipe projet\" },\n      { id: \"leads\", label: \"Les responsables de service\" },\n      { id: \"company\", label: \"Toute l'entreprise\" },\n    ],"
+   ],
+   [
+    "    id: \"topics\",\n    question: \"What should the update cover?\",\n    description: \"Choose everything that belongs in this update.\",\n    selectionMode: \"multiple\",",
+    "    id: \"topics\",\n    question: \"Que doit couvrir ce point ?\",\n    description: \"Choisissez tout ce qui doit y figurer.\",\n    selectionMode: \"multiple\","
+   ],
+   [
+    "    options: [\n      { id: \"milestones\", label: \"Milestones\" },\n      { id: \"risks\", label: \"Open risks\" },\n      { id: \"next\", label: \"What happens next\" },\n    ],",
+    "    options: [\n      { id: \"milestones\", label: \"Jalons\" },\n      { id: \"risks\", label: \"Risques ouverts\" },\n      { id: \"next\", label: \"Prochaines étapes\" },\n    ],"
+   ],
+   [
+    "    id: \"timing\",\n    question: \"When should it be sent?\",\n    options: [\n      { id: \"today\", label: \"Today\" },\n      { id: \"monday\", label: \"Monday morning\" },\n      { id: \"review\", label: \"After a review\" },\n    ],",
+    "    id: \"timing\",\n    question: \"Quand l'envoyer ?\",\n    options: [\n      { id: \"today\", label: \"Aujourd'hui\" },\n      { id: \"monday\", label: \"Lundi matin\" },\n      { id: \"review\", label: \"Après relecture\" },\n    ],"
+   ]
+  ],
+  "elements/question-flow.tsx": [
+   [
+    "  onComplete,\n  completeLabel = \"Submit\",\n  choice,",
+    "  onComplete,\n  completeLabel = \"Envoyer\",\n  choice,"
+   ],
+   [
+    "        <span className={cn(mono, \"text-muted-foreground tabular-nums\")}>\n          {currentIndex + 1} of {steps.length}\n        </span>",
+    "        <span className={cn(mono, \"text-muted-foreground tabular-nums\")}>\n          {currentIndex + 1} sur {steps.length}\n        </span>"
+   ],
+   [
+    "          >\n            Back\n          </button>",
+    "          >\n            Retour\n          </button>"
+   ],
+   [
+    "        aria-valuemax={steps.length}\n        aria-valuetext={`Question ${currentIndex + 1} of ${steps.length}`}\n        className=\"bg-foreground/[0.08] inset-ring-border mx-2 h-[3px] overflow-hidden rounded-full inset-ring forced-colors:outline\"",
+    "        aria-valuemax={steps.length}\n        aria-valuetext={`Question ${currentIndex + 1} sur ${steps.length}`}\n        className=\"bg-foreground/[0.08] inset-ring-border mx-2 h-[3px] overflow-hidden rounded-full inset-ring forced-colors:outline\""
+   ],
+   [
+    "          onConfirm={confirm}\n          confirmLabel={finalStep ? completeLabel : \"Next\"}\n          className=\"max-w-none border-0 bg-transparent p-0 dark:bg-transparent\"",
+    "          onConfirm={confirm}\n          confirmLabel={finalStep ? completeLabel : \"Suivant\"}\n          className=\"max-w-none border-0 bg-transparent p-0 dark:bg-transparent\""
+   ]
+  ],
+  "elements/option-list.tsx": [
+   [
+    "  onConfirm,\n  confirmLabel = \"Confirm\",\n  choice,",
+    "  onConfirm,\n  confirmLabel = \"Confirmer\",\n  choice,"
+   ],
+   [
+    "          <span className={cn(mono, \"text-muted-foreground px-2 py-2\")}>\n            Nothing selected\n          </span>",
+    "          <span className={cn(mono, \"text-muted-foreground px-2 py-2\")}>\n            Aucun choix\n          </span>"
+   ]
+  ],
+  "previews/recommendation-card.tsx": [
+   [
+    "      state={state}\n      question=\"Enable draft autosave?\"\n      confidenceLabel=\"high confidence\"\n      acceptedLabel=\"Enabled for every thread\"\n      onAccept={() => setState(\"accepted\")}\n    >\n      Threads lose their draft on switch. Wiring{\" \"}\n      <span className=\"bg-foreground/[0.06] text-foreground/70 rounded-md px-1.5 py-0.5 font-mono text-[11px]\">",
+    "      state={state}\n      question=\"Activer l'enregistrement automatique des brouillons ?\"\n      confidenceLabel=\"confiance élevée\"\n      acceptedLabel=\"Activé pour tous les fils\"\n      onAccept={() => setState(\"accepted\")}\n    >\n      Les fils perdent leur brouillon au changement. Brancher{\" \"}\n      <span className=\"bg-foreground/[0.06] text-foreground/70 rounded-md px-1.5 py-0.5 font-mono text-[11px]\">"
+   ],
+   [
+    "      </span>{\" \"}\n      fixes it with{\" \"}\n      <span className=\"bg-foreground/[0.06] text-foreground/70 rounded-md px-1.5 py-0.5 font-mono text-[11px]\">\n        3 lines\n      </span>{\" \"}\n      and no migration.\n    </RecommendationCard>",
+    "      </span>{\" \"}\n      corrige cela en{\" \"}\n      <span className=\"bg-foreground/[0.06] text-foreground/70 rounded-md px-1.5 py-0.5 font-mono text-[11px]\">\n        3 lignes\n      </span>{\" \"}\n      et sans migration.\n    </RecommendationCard>"
+   ]
+  ],
+  "elements/recommendation-card.tsx": [
+   [
+    "              >\n                Alternatives\n              </button>",
+    "              >\n                Autres options\n              </button>"
+   ],
+   [
+    "              >\n                Accept\n              </button>",
+    "              >\n                Accepter\n              </button>"
+   ]
+  ],
+  "previews/checkpoint-history.tsx": [
+   [
+    "export const CHECKPOINTS: readonly Checkpoint[] = [\n  { id: \"1\", label: \"Before the converter change\", at: \"09:41\", files: 0 },\n  { id: \"2\", label: \"Converter guarded\", at: \"09:58\", files: 2 },\n  { id: \"3\", label: \"Tests added\", at: \"10:12\", files: 4 },\n  { id: \"4\", label: \"Formatting sweep\", at: \"10:20\", files: 31 },\n];",
+    "export const CHECKPOINTS: readonly Checkpoint[] = [\n  { id: \"1\", label: \"Avant la modification du convertisseur\", at: \"09:41\", files: 0 },\n  { id: \"2\", label: \"Convertisseur protégé\", at: \"09:58\", files: 2 },\n  { id: \"3\", label: \"Tests ajoutés\", at: \"10:12\", files: 4 },\n  { id: \"4\", label: \"Passe de mise en forme\", at: \"10:20\", files: 31 },\n];"
+   ]
+  ],
+  "elements/checkpoint-history.tsx": [
+   [
+    "    >\n      <span className=\"px-1.5 pb-1 text-[13.5px] font-medium\">Checkpoints</span>\n",
+    "    >\n      <span className=\"px-1.5 pb-1 text-[13.5px] font-medium\">Points de restauration</span>\n"
+   ],
+   [
+    "              <span className={cn(mono, \"text-muted-foreground\")}>\n                {checkpoint.at} · {checkpoint.files} files\n              </span>",
+    "              <span className={cn(mono, \"text-muted-foreground\")}>\n                {checkpoint.at} · {checkpoint.files} fichiers\n              </span>"
+   ],
+   [
+    "              <span className={cn(mono, \"text-muted-foreground shrink-0\")}>\n                current\n              </span>",
+    "              <span className={cn(mono, \"text-muted-foreground shrink-0\")}>\n                actuel\n              </span>"
+   ],
+   [
+    "                type=\"button\"\n                aria-label={`Restore to ${checkpoint.label}`}\n                onClick={() => onRestore(checkpoint.id)}",
+    "                type=\"button\"\n                aria-label={`Revenir à : ${checkpoint.label}`}\n                onClick={() => onRestore(checkpoint.id)}"
+   ],
+   [
+    "                <RotateCcwIcon className=\"size-2.5\" />\n                Restore\n              </button>",
+    "                <RotateCcwIcon className=\"size-2.5\" />\n                Restaurer\n              </button>"
+   ]
+  ],
+  "previews/schedule-card.tsx": [
+   [
+    "const HISTORY: readonly ScheduleRun[] = [\n  { id: \"1\", at: \"Today, 06:00\", ok: true },\n  { id: \"2\", at: \"Yesterday, 06:00\", ok: true },\n  { id: \"3\", at: \"Sat, 06:00\", ok: false },\n];",
+    "const HISTORY: readonly ScheduleRun[] = [\n  { id: \"1\", at: \"Aujourd'hui, 06:00\", ok: true },\n  { id: \"2\", at: \"Hier, 06:00\", ok: true },\n  { id: \"3\", at: \"Sam., 06:00\", ok: false },\n];"
+   ],
+   [
+    "    <ScheduleCard\n      name=\"Triage the issue queue\"\n      cadence=\"every day at 06:00\"\n      nextRun=\"Tomorrow, 06:00\"\n      enabled={enabled}",
+    "    <ScheduleCard\n      name=\"Trier la file des tickets\"\n      cadence=\"tous les jours à 06:00\"\n      nextRun=\"Demain, 06:00\"\n      enabled={enabled}"
+   ]
+  ],
+  "elements/schedule-card.tsx": [
+   [
+    "          aria-checked={enabled}\n          aria-label={`${enabled ? \"Pause\" : \"Resume\"} ${name}`}\n          onClick={onToggle}",
+    "          aria-checked={enabled}\n          aria-label={`${enabled ? \"Suspendre\" : \"Reprendre\"} : ${name}`}\n          onClick={onToggle}"
+   ],
+   [
+    "      >\n        <span className={cn(mono, \"text-muted-foreground\")}>next</span>\n        <span className=\"text-foreground/80 text-[13px]\">\n          {enabled ? nextRun : \"paused\"}\n        </span>",
+    "      >\n        <span className={cn(mono, \"text-muted-foreground\")}>prochaine</span>\n        <span className=\"text-foreground/80 text-[13px]\">\n          {enabled ? nextRun : \"en pause\"}\n        </span>"
+   ],
+   [
+    "      <div className=\"flex flex-col gap-1\">\n        <span className={cn(mono, \"text-muted-foreground\")}>recent runs</span>\n        {history.map((run) => (",
+    "      <div className=\"flex flex-col gap-1\">\n        <span className={cn(mono, \"text-muted-foreground\")}>derniers passages</span>\n        {history.map((run) => ("
+   ],
+   [
+    "            <span className={cn(mono, \"text-muted-foreground shrink-0\")}>\n              {run.ok ? \"ok\" : \"failed\"}\n            </span>",
+    "            <span className={cn(mono, \"text-muted-foreground shrink-0\")}>\n              {run.ok ? \"ok\" : \"échec\"}\n            </span>"
+   ]
+  ],
+  "previews/quota-banner.tsx": [
+   [
+    "      unit=\"messages\"\n      resetsIn=\"3h 12m\"\n      upgradeLabel=\"Upgrade\"\n    />",
+    "      unit=\"messages\"\n      resetsIn=\"3 h 12 min\"\n      upgradeLabel=\"Passer à l'offre supérieure\"\n    />"
+   ]
+  ],
+  "previews/composer-slash.tsx": [
+   [
+    "const COMMANDS: ComposerCommand[] = [\n  { name: \"review\", description: \"Review the current diff\", icon: SearchIcon },\n  { name: \"explain\", description: \"Explain the selection\", icon: BookOpenIcon },\n  { name: \"branch\", description: \"Start a new branch\", icon: GitBranchIcon },\n  { name: \"improve\", description: \"Suggest improvements\", icon: SparklesIcon },\n];",
+    "const COMMANDS: ComposerCommand[] = [\n  { name: \"relire\", description: \"Relire les modifications en cours\", icon: SearchIcon },\n  { name: \"expliquer\", description: \"Expliquer la sélection\", icon: BookOpenIcon },\n  { name: \"branche\", description: \"Ouvrir une nouvelle branche\", icon: GitBranchIcon },\n  { name: \"ameliorer\", description: \"Proposer des améliorations\", icon: SparklesIcon },\n];"
+   ],
+   [
+    "            value={value}\n            placeholder=\"Ask anything\"\n            onChange={(event) => setValue(event.target.value)}",
+    "            value={value}\n            placeholder=\"Posez votre question\"\n            onChange={(event) => setValue(event.target.value)}"
+   ]
+  ],
+  "previews/composer-mentions.tsx": [
+   [
+    "const PEOPLE: ComposerPerson[] = [\n  { name: \"Mara\", role: \"human\" },\n  { name: \"Max\", role: \"agent\" },\n  { name: \"Aiden\", role: \"agent\" },\n  { name: \"Ana\", role: \"human\" },\n];",
+    "const PEOPLE: ComposerPerson[] = [\n  { name: \"Aïcha\", role: \"human\" },\n  { name: \"Rédacteur\", role: \"agent\" },\n  { name: \"Relecteur\", role: \"agent\" },\n  { name: \"Koffi\", role: \"human\" },\n];"
+   ],
+   [
+    "export function ComposerMentionsDemo() {\n  const [value, setValue] = useState(\"Ask @\");\n  const matches = useMentionMatches(value, PEOPLE);",
+    "export function ComposerMentionsDemo() {\n  const [value, setValue] = useState(\"Demande à @\");\n  const matches = useMentionMatches(value, PEOPLE);"
+   ],
+   [
+    "            value={value}\n            placeholder=\"Ask anything\"\n            onChange={(event) => setValue(event.target.value)}",
+    "            value={value}\n            placeholder=\"Posez votre question\"\n            onChange={(event) => setValue(event.target.value)}"
+   ]
+  ],
+  "previews/composer-attachments.tsx": [
+   [
+    "    {\n      name: \"screenshot.png\",\n      meta: done ? \"128 KB\" : \"uploading\",\n      state: done ? (\"done\" as const) : (\"uploading\" as const),",
+    "    {\n      name: \"capture.png\",\n      meta: done ? \"128 Ko\" : \"envoi…\",\n      state: done ? (\"done\" as const) : (\"uploading\" as const),"
+   ],
+   [
+    "    {\n      name: \"trace.log\",\n      meta: \"38 KB\",\n      state: \"done\" as const,",
+    "    {\n      name: \"journal.log\",\n      meta: \"38 Ko\",\n      state: \"done\" as const,"
+   ],
+   [
+    "          value={value}\n          placeholder=\"Ask anything\"\n          onChange={(event) => setValue(event.target.value)}",
+    "          value={value}\n          placeholder=\"Posez votre question\"\n          onChange={(event) => setValue(event.target.value)}"
+   ]
+  ],
+  "elements/composer.tsx": [
+   [
+    "      <span className=\"flex-1 truncate text-start\">{person.name}</span>\n      <span className={cn(mono, \"text-muted-foreground\")}>{person.role}</span>\n    </ComposerMenuItem>",
+    "      <span className=\"flex-1 truncate text-start\">{person.name}</span>\n      <span className={cn(mono, \"text-muted-foreground\")}>{person.role === \"human\" ? \"personne\" : \"agent\"}</span>\n    </ComposerMenuItem>"
+   ],
+   [
+    "            type=\"button\"\n            aria-label={`Remove ${attachment.name}`}\n            onClick={() => onRemove(attachment.name)}",
+    "            type=\"button\"\n            aria-label={`Retirer ${attachment.name}`}\n            onClick={() => onRemove(attachment.name)}"
+   ],
+   [
+    "      type=\"button\"\n      aria-label=\"Add attachment\"\n      data-slot=\"composer-attach\"",
+    "      type=\"button\"\n      aria-label=\"Ajouter une pièce jointe\"\n      data-slot=\"composer-attach\""
+   ],
+   [
+    "        type=\"button\"\n        aria-label=\"Context usage\"\n        className={cn(",
+    "        type=\"button\"\n        aria-label=\"Contexte utilisé\"\n        className={cn("
+   ],
+   [
+    "      type=\"button\"\n      aria-label={active ? \"Stop recording\" : \"Start voice input\"}\n      data-slot=\"composer-voice-button\"",
+    "      type=\"button\"\n      aria-label={active ? \"Arrêter l'enregistrement\" : \"Dicter\"}\n      data-slot=\"composer-voice-button\""
+   ],
+   [
+    "      type=\"button\"\n      aria-label={streaming ? \"Stop generating\" : \"Send message\"}\n      data-slot=\"composer-send\"",
+    "      type=\"button\"\n      aria-label={streaming ? \"Arrêter la réponse\" : \"Envoyer le message\"}\n      data-slot=\"composer-send\""
+   ]
+  ],
+  "previews/draft-restore.tsx": [
+   [
+    "    <DraftRestore\n      draft=\"Add a regression test for draft restore across thread switches\"\n      savedAt=\"2 minutes ago\"\n      onRestore={() => setDismissed(true)}",
+    "    <DraftRestore\n      draft=\"Ajouter un test de non-régression pour la restauration du brouillon entre les fils\"\n      savedAt=\"il y a 2 minutes\"\n      onRestore={() => setDismissed(true)}"
+   ]
+  ],
+  "elements/draft-restore.tsx": [
+   [
+    "        <span className={cn(mono, \"text-muted-foreground\")}>\n          unsent draft · {savedAt}\n        </span>",
+    "        <span className={cn(mono, \"text-muted-foreground\")}>\n          brouillon non envoyé · {savedAt}\n        </span>"
+   ],
+   [
+    "      >\n        Restore\n      </button>",
+    "      >\n        Restaurer\n      </button>"
+   ],
+   [
+    "        type=\"button\"\n        aria-label=\"Discard the draft\"\n        onClick={onDiscard}",
+    "        type=\"button\"\n        aria-label=\"Supprimer le brouillon\"\n        onClick={onDiscard}"
+   ]
+  ],
+  "previews/prompt-library.tsx": [
+   [
+    "    id: \"1\",\n    name: \"Review this PR\",\n    body: \"Review {branch} against the repo conventions. Judge whether it should exist before checking correctness.\",\n    variables: [\"branch\"],\n  },",
+    "    id: \"1\",\n    name: \"Relire cette demande de fusion\",\n    body: \"Relis {branche} au regard des conventions du dépôt. Juge si elle a lieu d'être avant de vérifier qu'elle est juste.\",\n    variables: [\"branche\"],\n  },"
+   ],
+   [
+    "    id: \"2\",\n    name: \"Write a changeset\",\n    body: \"Write a patch changeset for {package} in lowercase, one line.\",\n    variables: [\"package\"],\n  },",
+    "    id: \"2\",\n    name: \"Rédiger une note de version\",\n    body: \"Rédige une note de correctif pour {paquet}, en minuscules, sur une ligne.\",\n    variables: [\"paquet\"],\n  },"
+   ],
+   [
+    "    id: \"3\",\n    name: \"Explain this file\",\n    body: \"Explain what this file does and which invariants it protects.\",\n    variables: [],",
+    "    id: \"3\",\n    name: \"Expliquer ce fichier\",\n    body: \"Explique ce que fait ce fichier et quelles règles il protège.\",\n    variables: [],"
+   ]
+  ],
+  "elements/prompt-library.tsx": [
+   [
+    "          onKeyDown={onKeyDown}\n          placeholder=\"Search prompts\"\n          aria-label=\"Search saved prompts\"\n          role=\"combobox\"",
+    "          onKeyDown={onKeyDown}\n          placeholder=\"Chercher une consigne\"\n          aria-label=\"Chercher dans les consignes enregistrées\"\n          role=\"combobox\""
+   ],
+   [
+    "        role=\"listbox\"\n        aria-label=\"Saved prompts\"\n        className=\"flex flex-col\"",
+    "        role=\"listbox\"\n        aria-label=\"Consignes enregistrées\"\n        className=\"flex flex-col\""
+   ],
+   [
+    "                <span className={cn(mono, \"text-muted-foreground shrink-0\")}>\n                  {`${prompt.variables.length} ${prompt.variables.length === 1 ? \"var\" : \"vars\"}`}\n                </span>",
+    "                <span className={cn(mono, \"text-muted-foreground shrink-0\")}>\n                  {`${prompt.variables.length} ${prompt.variables.length === 1 ? \"variable\" : \"variables\"}`}\n                </span>"
+   ]
+  ],
+  "previews/mobile-composer.tsx": [
+   [
+    "\nconst ACTIONS = [\"Summarize\", \"Explain code\", \"Write tests\", \"Find a bug\"];\n",
+    "\nconst ACTIONS = [\"Résumer\", \"Expliquer le code\", \"Écrire des tests\", \"Trouver un bogue\"];\n"
+   ]
+  ],
+  "elements/mobile-composer.tsx": [
+   [
+    "          type=\"button\"\n          aria-label=\"Add an attachment\"\n          onClick={onAttach}",
+    "          type=\"button\"\n          aria-label=\"Ajouter une pièce jointe\"\n          onClick={onAttach}"
+   ],
+   [
+    "            type=\"button\"\n            aria-label={running ? \"Stop\" : \"Send\"}\n            onClick={running ? onStop : onSend}",
+    "            type=\"button\"\n            aria-label={running ? \"Arrêter\" : \"Envoyer\"}\n            onClick={running ? onStop : onSend}"
+   ]
+  ],
+  "previews/read-aloud.tsx": [
+   [
+    "const TEXT =\n  \"The converter dropped parts with no text, so the guard now keeps them and the suite passes again.\";\nconst WORDS = TEXT.split(\" \");",
+    "const TEXT =\n  \"Le convertisseur ignorait les parties sans texte ; la garde les conserve désormais et les tests passent de nouveau.\";\nconst WORDS = TEXT.split(\" \");"
+   ]
+  ],
+  "elements/read-aloud.tsx": [
+   [
+    "          type=\"button\"\n          aria-label={playing ? \"Pause\" : \"Play\"}\n          onClick={onToggle}",
+    "          type=\"button\"\n          aria-label={playing ? \"Pause\" : \"Lire\"}\n          onClick={onToggle}"
+   ],
+   [
+    "          role=\"progressbar\"\n          aria-label=\"Read aloud progress\"\n          aria-valuemin={0}",
+    "          role=\"progressbar\"\n          aria-label=\"Progression de la lecture\"\n          aria-valuemin={0}"
+   ],
+   [
+    "          type=\"button\"\n          aria-label={`Playback speed, currently ${rate} times`}\n          onClick={onRateChange}",
+    "          type=\"button\"\n          aria-label={`Vitesse de lecture, actuellement ${rate} fois`}\n          onClick={onRateChange}"
+   ]
+  ],
+  "previews/scroll-anchor.tsx": [
+   [
+    "const MESSAGES: ScrollAnchorMessage[] = [\n  { role: \"user\", text: \"Why does the thread jump while streaming?\" },\n  {\n    role: \"assistant\",\n    text: \"The viewport pins to the bottom only while you are already there, so mid-stream layout shifts never steal your position.\",\n  },\n  { role: \"user\", text: \"And when I scroll up to reread something?\" },\n  {\n    role: \"assistant\",\n    text: \"Pinning pauses. New tokens keep arriving below without moving your scroll position at all.\",\n  },\n  { role: \"user\", text: \"How do I get back down quickly?\" },\n  {\n    role: \"assistant\",\n    text: \"A jump pill appears once content lands out of view. One click resumes the pinned follow.\",\n  },",
+    "const MESSAGES: ScrollAnchorMessage[] = [\n  { role: \"user\", text: \"Pourquoi le fil saute-t-il pendant la réponse ?\" },\n  {\n    role: \"assistant\",\n    text: \"La vue reste collée en bas seulement si vous y êtes déjà : un changement de mise en page en cours de réponse ne vous fait jamais perdre votre place.\",\n  },\n  { role: \"user\", text: \"Et si je remonte pour relire un passage ?\" },\n  {\n    role: \"assistant\",\n    text: \"Le suivi se met en pause. Le texte continue d'arriver plus bas sans bouger votre position.\",\n  },\n  { role: \"user\", text: \"Comment redescendre vite ?\" },\n  {\n    role: \"assistant\",\n    text: \"Une pastille apparaît dès que du contenu arrive hors de vue. Un clic et le suivi reprend.\",\n  },"
+   ],
+   [
+    "    role: \"assistant\",\n    text: \"That is also exactly what the ScrollToBottom primitive wires up for you.\",\n  },",
+    "    role: \"assistant\",\n    text: \"C'est exactement ce que fait ce composant pour vous.\",\n  },"
+   ]
+  ],
+  "previews/canvas-split.tsx": [
+   [
+    "    speaker: \"user\" as const,\n    text: \"Draft the migration note for 0.14\",\n  },",
+    "    speaker: \"user\" as const,\n    text: \"Rédige la note de migration de la 0.14\",\n  },"
+   ],
+   [
+    "    speaker: \"assistant\" as const,\n    text: \"Opened it in the canvas. Editing now.\",\n  },",
+    "    speaker: \"assistant\" as const,\n    text: \"Je l'ouvre dans le canevas. Rédaction en cours.\",\n  },"
+   ],
+   [
+    "const LINES: readonly { text: string; heading?: boolean }[] = [\n  { text: \"Migrating to 0.14\", heading: true },\n  {\n    text: \"The composer now owns its draft, so `useState` in the parent is no longer read.\",\n  },\n  {\n    text: \"Replace the local draft with `useDraft(threadId)` and drop the hydrate effect.\",\n  },\n  {\n    text: \"Threads that switch mid-edit keep their own draft instead of inheriting the last one.\",\n  },",
+    "const LINES: readonly { text: string; heading?: boolean }[] = [\n  { text: \"Passer à la 0.14\", heading: true },\n  {\n    text: \"La zone de saisie gère désormais son brouillon : le `useState` du parent n'est plus lu.\",\n  },\n  {\n    text: \"Remplacez le brouillon local par `useDraft(threadId)` et retirez l'effet de réhydratation.\",\n  },\n  {\n    text: \"Un fil quitté en pleine saisie garde son propre brouillon au lieu d'hériter du précédent.\",\n  },"
+   ]
+  ],
+  "elements/canvas-split.tsx": [
+   [
+    "            <CheckIcon className=\"size-3\" />\n            saved\n          </span>\n        ) : (\n          \"editing\"\n        )}",
+    "            <CheckIcon className=\"size-3\" />\n            enregistré\n          </span>\n        ) : (\n          \"en cours\"\n        )}"
+   ],
+   [
+    "        type=\"button\"\n        aria-label={`Copy ${title}`}\n        onClick={onCopy}",
+    "        type=\"button\"\n        aria-label={`Copier ${title}`}\n        onClick={onCopy}"
+   ],
+   [
+    "        type=\"button\"\n        aria-label=\"Close the canvas\"\n        onClick={onClose}",
+    "        type=\"button\"\n        aria-label=\"Fermer le canevas\"\n        onClick={onClose}"
+   ]
+  ],
+  "previews/shared-conversation.tsx": [
+   [
+    "    role: \"user\",\n    text: \"Why did the draft survive the thread switch?\",\n  },",
+    "    role: \"user\",\n    text: \"Pourquoi le brouillon a-t-il survécu au changement de fil ?\",\n  },"
+   ],
+   [
+    "    role: \"assistant\",\n    text: \"The composer read a slot keyed by the old thread. Clearing it on switch fixes it at the source.\",\n  },",
+    "    role: \"assistant\",\n    text: \"La zone de saisie lisait l'emplacement de l'ancien fil. Le vider au changement corrige le problème à la source.\",\n  },"
+   ],
+   [
+    "    <SharedConversation\n      title=\"Draft restore across threads\"\n      sharedBy=\"harry\"\n      sharedAt=\"2 days ago\"\n      turns={TURNS}",
+    "    <SharedConversation\n      title=\"Brouillon restauré d'un fil à l'autre\"\n      sharedBy=\"Aïcha Bello\"\n      sharedAt=\"il y a 2 jours\"\n      turns={TURNS}"
+   ]
+  ],
+  "elements/shared-conversation.tsx": [
+   [
+    "          <span className={cn(mono, \"text-muted-foreground truncate\")}>\n            shared by {sharedBy} · {sharedAt}\n          </span>",
+    "          <span className={cn(mono, \"text-muted-foreground truncate\")}>\n            partagé par {sharedBy} · {sharedAt}\n          </span>"
+   ],
+   [
+    "      <div className=\"border-foreground/[0.07] flex items-center gap-2 border-t px-4 py-3\">\n        <span className={cn(mono, \"text-muted-foreground\")}>read only</span>\n        <button",
+    "      <div className=\"border-foreground/[0.07] flex items-center gap-2 border-t px-4 py-3\">\n        <span className={cn(mono, \"text-muted-foreground\")}>lecture seule</span>\n        <button"
+   ],
+   [
+    "        >\n          Continue in your own chat\n        </button>",
+    "        >\n          Continuer dans votre conversation\n        </button>"
+   ]
+  ],
+  "previews/conversation-search.tsx": [
+   [
+    "    id: \"1\",\n    before: \"The composer reads the \",\n    match: \"draft\",\n    after: \"from a per-thread slot.\",\n    position: 12,",
+    "    id: \"1\",\n    before: \"La zone de saisie lit le \",\n    match: \"brouillon\",\n    after: \" dans un emplacement par fil.\",\n    position: 12,"
+   ],
+   [
+    "    id: \"2\",\n    before: \"Clearing the \",\n    match: \"draft\",\n    after: \" on switch fixes it at the source.\",\n    position: 46,",
+    "    id: \"2\",\n    before: \"Vider le \",\n    match: \"brouillon\",\n    after: \" au changement règle le problème.\",\n    position: 46,"
+   ],
+   [
+    "    id: \"3\",\n    before: \"Add a regression test for \",\n    match: \"draft\",\n    after: \" restore.\",\n    position: 78,",
+    "    id: \"3\",\n    before: \"Ajouter un test pour la restauration du \",\n    match: \"brouillon\",\n    after: \".\",\n    position: 78,"
+   ],
+   [
+    "  const [activeIndex, setActiveIndex] = useState(0);\n  const [query, setQuery] = useState(\"draft\");\n",
+    "  const [activeIndex, setActiveIndex] = useState(0);\n  const [query, setQuery] = useState(\"brouillon\");\n"
+   ]
+  ],
+  "elements/conversation-search.tsx": [
+   [
+    "            onChange={(event) => onQueryChange?.(event.target.value)}\n            placeholder=\"Find in conversation\"\n            aria-label=\"Find in conversation\"\n            className=\"text-foreground/85 placeholder:text-muted-foreground min-w-0 flex-1 bg-transparent text-[13px] outline-none\"",
+    "            onChange={(event) => onQueryChange?.(event.target.value)}\n            placeholder=\"Chercher dans la conversation\"\n            aria-label=\"Chercher dans la conversation\"\n            className=\"text-foreground/85 placeholder:text-muted-foreground min-w-0 flex-1 bg-transparent text-[13px] outline-none\""
+   ],
+   [
+    "                type=\"button\"\n                aria-label=\"Previous match\"\n                onClick={() => onStep(-1)}",
+    "                type=\"button\"\n                aria-label=\"Résultat précédent\"\n                onClick={() => onStep(-1)}"
+   ],
+   [
+    "                type=\"button\"\n                aria-label=\"Next match\"\n                onClick={() => onStep(1)}",
+    "                type=\"button\"\n                aria-label=\"Résultat suivant\"\n                onClick={() => onStep(1)}"
+   ]
+  ],
+  "previews/thread-search.tsx": [
+   [
+    "    id: \"1\",\n    title: \"Draft restore across threads\",\n    group: \"Today\",\n    preview: \"Clearing the slot on switch\",\n    pinned: true,",
+    "    id: \"1\",\n    title: \"Brouillon restauré entre les fils\",\n    group: \"Aujourd'hui\",\n    preview: \"Vider l'emplacement au changement\",\n    pinned: true,"
+   ],
+   [
+    "    id: \"2\",\n    title: \"Converter drops empty parts\",\n    group: \"Today\",\n    preview: \"Guard added, tests green\",\n  },",
+    "    id: \"2\",\n    title: \"Le convertisseur perd les parties vides\",\n    group: \"Aujourd'hui\",\n    preview: \"Garde ajoutée, tests au vert\",\n  },"
+   ],
+   [
+    "    id: \"3\",\n    title: \"Elements gap analysis\",\n    group: \"Yesterday\",\n    preview: \"63 candidates, graded\",\n  },",
+    "    id: \"3\",\n    title: \"Inventaire des composants manquants\",\n    group: \"Hier\",\n    preview: \"63 candidats notés\",\n  },"
+   ],
+   [
+    "    id: \"4\",\n    title: \"Queue ordering trap\",\n    group: \"Earlier\",\n    preview: \"Direct enqueue overtakes buffered\",\n  },",
+    "    id: \"4\",\n    title: \"Piège de l'ordre de la file\",\n    group: \"Plus tôt\",\n    preview: \"L'ajout direct passe devant la file\",\n  },"
+   ],
+   [
+    "      <p className=\"text-foreground/50 text-sm\">\n        Open thread: {openThread?.title}\n      </p>",
+    "      <p className=\"text-foreground/50 text-sm\">\n        Fil ouvert : {openThread?.title}\n      </p>"
+   ]
+  ],
+  "elements/thread-search.tsx": [
+   [
+    "          onKeyDown={onKeyDown}\n          placeholder=\"Search threads\"\n          aria-label=\"Search threads\"\n          role=\"combobox\"",
+    "          onKeyDown={onKeyDown}\n          placeholder=\"Chercher un fil\"\n          aria-label=\"Chercher un fil\"\n          role=\"combobox\""
+   ],
+   [
+    "        role=\"listbox\"\n        aria-label=\"Threads\"\n        className=\"flex flex-col gap-1.5 empty:hidden\"",
+    "        role=\"listbox\"\n        aria-label=\"Fils\"\n        className=\"flex flex-col gap-1.5 empty:hidden\""
+   ],
+   [
+    "            >\n              pinned\n            </span>",
+    "            >\n              épinglés\n            </span>"
+   ],
+   [
+    "          {threads.length === 0\n            ? \"No threads yet\"\n            : `No thread matches “${query}”`}\n        </span>",
+    "          {threads.length === 0\n            ? \"Aucun fil pour l'instant\"\n            : `Aucun fil ne correspond à « ${query} »`}\n        </span>"
+   ]
+  ],
+  "previews/launcher-bubble.tsx": [
+   [
+    "const PROMPTS = [\n  \"How do I add a thread list?\",\n  \"What changed in 0.14?\",\n  \"Show me an external store example\",\n];",
+    "const PROMPTS = [\n  \"Comment ajouter une liste de fils ?\",\n  \"Qu'est-ce qui change en 0.14 ?\",\n  \"Montre-moi un exemple de magasin externe\",\n];"
+   ],
+   [
+    "      unread={2}\n      greeting=\"Need a hand with assistant-ui?\"\n      prompts={PROMPTS}",
+    "      unread={2}\n      greeting=\"Besoin d'un coup de main ?\"\n      prompts={PROMPTS}"
+   ]
+  ],
+  "elements/launcher-bubble.tsx": [
+   [
+    "            <span className={cn(mono, \"text-muted-foreground\")}>\n              typically replies in a minute\n            </span>",
+    "            <span className={cn(mono, \"text-muted-foreground\")}>\n              répond en général en une minute\n            </span>"
+   ],
+   [
+    "            >\n              Start a conversation\n            </button>",
+    "            >\n              Démarrer une conversation\n            </button>"
+   ],
+   [
+    "          aria-expanded={open}\n          aria-label={open ? \"Close the assistant\" : \"Open the assistant\"}\n          onClick={onToggle}",
+    "          aria-expanded={open}\n          aria-label={open ? \"Fermer l'assistant\" : \"Ouvrir l'assistant\"}\n          onClick={onToggle}"
+   ]
+  ],
+  "previews/settings-panel.tsx": [
+   [
+    "\nconst MODELS = [\"Opus\", \"Sonnet\", \"Haiku\"] as const;\n",
+    "\nconst MODELS = [\"Grand\", \"Moyen\", \"Léger\"] as const;\n"
+   ],
+   [
+    "    key: \"tools\",\n    label: \"Tool use\",\n    detail: \"Let the model call your tools\",\n    on: true,",
+    "    key: \"tools\",\n    label: \"Outils\",\n    detail: \"Laisser le modèle appeler vos outils\",\n    on: true,"
+   ],
+   [
+    "    key: \"memory\",\n    label: \"Memory\",\n    detail: \"Remember facts between threads\",\n    on: false,",
+    "    key: \"memory\",\n    label: \"Mémoire\",\n    detail: \"Retenir des faits d'un fil à l'autre\",\n    on: false,"
+   ],
+   [
+    "export function SettingsPanelDemo() {\n  const [model, setModel] = useState(\"Sonnet\");\n  const [systemPrompt, setSystemPrompt] = useState(\n    \"You are a careful engineering assistant. Prefer the repo's existing conventions over your own.\",\n  );",
+    "export function SettingsPanelDemo() {\n  const [model, setModel] = useState(\"Moyen\");\n  const [systemPrompt, setSystemPrompt] = useState(\n    \"Tu es un assistant technique soigneux. Préfère les conventions du dépôt aux tiennes.\",\n  );"
+   ]
+  ],
+  "elements/settings-panel.tsx": [
+   [
+    "      <div className=\"flex flex-col gap-1.5\">\n        <span className={cn(mono, \"text-muted-foreground\")}>model</span>\n        <div className={cn(field, \"flex gap-0.5 rounded-full p-0.5\")}>",
+    "      <div className=\"flex flex-col gap-1.5\">\n        <span className={cn(mono, \"text-muted-foreground\")}>modèle</span>\n        <div className={cn(field, \"flex gap-0.5 rounded-full p-0.5\")}>"
+   ],
+   [
+    "      <div className=\"flex flex-col gap-1.5\">\n        <span className={cn(mono, \"text-muted-foreground\")}>system prompt</span>\n        <textarea",
+    "      <div className=\"flex flex-col gap-1.5\">\n        <span className={cn(mono, \"text-muted-foreground\")}>consigne système</span>\n        <textarea"
+   ],
+   [
+    "          rows={3}\n          aria-label=\"System prompt\"\n          className={cn(",
+    "          rows={3}\n          aria-label=\"Consigne système\"\n          className={cn("
+   ],
+   [
+    "        <span className=\"flex items-baseline justify-between\">\n          <span className={cn(mono, \"text-muted-foreground\")}>temperature</span>\n          <span className={cn(mono, \"text-muted-foreground tabular-nums\")}>",
+    "        <span className=\"flex items-baseline justify-between\">\n          <span className={cn(mono, \"text-muted-foreground\")}>température</span>\n          <span className={cn(mono, \"text-muted-foreground tabular-nums\")}>"
+   ],
+   [
+    "          value={clamp(temperature, 0, 2)}\n          aria-label=\"Temperature\"\n          onChange={(event) =>",
+    "          value={clamp(temperature, 0, 2)}\n          aria-label=\"Température\"\n          onChange={(event) =>"
+   ]
+  ],
+  "previews/onboarding.tsx": [
+   [
+    "  {\n    title: \"Ask about your own code\",\n    body: \"It reads the repo you point it at, so questions can be specific rather than general.\",\n    example: \"Why does the composer re-render on every keystroke?\",\n  },\n  {\n    title: \"Let it do the work\",\n    body: \"It can edit files and run your test command, and it shows you the diff before anything lands.\",\n    example: \"Fix the failing converter test and add a regression case.\",\n  },\n  {\n    title: \"Keep it honest\",\n    body: \"Every tool call is visible, and anything with side effects waits for you to approve it.\",\n    example: \"Run the full suite and summarize what broke.\",\n  },",
+    "  {\n    title: \"Interrogez votre propre code\",\n    body: \"Il lit le dépôt que vous lui indiquez : vos questions peuvent être précises plutôt que générales.\",\n    example: \"Pourquoi la zone de saisie se redessine-t-elle à chaque frappe ?\",\n  },\n  {\n    title: \"Laissez-le travailler\",\n    body: \"Il peut modifier des fichiers et lancer vos tests, et vous montre les changements avant de les appliquer.\",\n    example: \"Corrige le test du convertisseur qui échoue et ajoute un cas de non-régression.\",\n  },\n  {\n    title: \"Gardez la main\",\n    body: \"Chaque appel d'outil est visible, et toute action à effet attend votre accord.\",\n    example: \"Lance tous les tests et résume ce qui a cassé.\",\n  },"
+   ]
+  ],
+  "elements/onboarding.tsx": [
+   [
+    "        <span className={cn(mono, \"text-muted-foreground tabular-nums\")}>\n          {current + 1} of {steps.length}\n        </span>",
+    "        <span className={cn(mono, \"text-muted-foreground tabular-nums\")}>\n          {current + 1} sur {steps.length}\n        </span>"
+   ],
+   [
+    "        >\n          Skip\n        </button>",
+    "        >\n          Passer\n        </button>"
+   ],
+   [
+    "        >\n          {last ? \"Start\" : \"Next\"}\n        </button>",
+    "        >\n          {last ? \"Commencer\" : \"Suivant\"}\n        </button>"
+   ]
+  ],
+  "previews/demo-stage.tsx": [
+   [
+    "        type=\"button\"\n        aria-label={showPause ? \"Pause animation\" : \"Replay animation\"}\n        onClick={() => {",
+    "        type=\"button\"\n        aria-label={showPause ? \"Mettre en pause\" : \"Rejouer l'animation\"}\n        onClick={() => {"
+   ]
+  ],
+  "elements/stopped-run.tsx": [
+   [
+    "        >\n          Continue\n          <ArrowRightIcon className=\"size-3\" />",
+    "        >\n          Continuer\n          <ArrowRightIcon className=\"size-3\" />"
+   ],
+   [
+    "        >\n          Discard\n        </button>",
+    "        >\n          Écarter\n        </button>"
+   ]
+  ],
+  "elements/tool-error.tsx": [
+   [
+    "        >\n          Skip\n        </button>",
+    "        >\n          Passer\n        </button>"
+   ],
+   [
+    "          )}\n          {retrying ? \"Retrying\" : \"Retry\"}\n        </button>",
+    "          )}\n          {retrying ? \"Nouvel essai\" : \"Réessayer\"}\n        </button>"
+   ]
+  ],
+  "elements/computer-use.tsx": [
+   [
+    "          <span className={cn(mono, \"text-muted-foreground shrink-0\")}>\n            {active.action}\n          </span>",
+    "          <span className={cn(mono, \"text-muted-foreground shrink-0\")}>\n            {({ click: \"clic\", type: \"saisie\", scroll: \"défilement\" } as Record<string, string>)[active.action] ?? active.action}\n          </span>"
+   ]
+  ],
+  "elements/document-reference.tsx": [
+   [
+    "          <span className={cn(mono, \"text-muted-foreground\")}>\n            {pages} pages · {anchors.length} cited\n          </span>",
+    "          <span className={cn(mono, \"text-muted-foreground\")}>\n            {pages} pages · {anchors.length} citées\n          </span>"
+   ]
+  ],
+  "elements/research-report.tsx": [
+   [
+    "        <span className={cn(mono, \"text-muted-foreground tabular-nums\")}>\n          {done}/{sections.length} sections · {sourcesRead} sources read\n        </span>",
+    "        <span className={cn(mono, \"text-muted-foreground tabular-nums\")}>\n          {done}/{sections.length} sections · {sourcesRead} sources lues\n        </span>"
+   ],
+   [
+    "                <span className={cn(mono, \"text-muted-foreground shrink-0\")}>\n                  {section.sources} src\n                </span>",
+    "                <span className={cn(mono, \"text-muted-foreground shrink-0\")}>\n                  {section.sources} src.\n                </span>"
+   ]
+  ],
+  "elements/comparison-card.tsx": [
+   [
+    "                    >\n                      pick\n                    </span>",
+    "                    >\n                      choix\n                    </span>"
+   ]
+  ],
+  "elements/score-breakdown.tsx": [
+   [
+    "              aria-valuenow={announced(pct(criterion.score, outOf))}\n              aria-valuetext={`${criterion.score.toFixed(1)} of ${outOf}`}\n              className=\"bg-foreground/[0.06] inset-ring-border h-[3px] w-full overflow-hidden rounded-full inset-ring forced-colors:outline\"",
+    "              aria-valuenow={announced(pct(criterion.score, outOf))}\n              aria-valuetext={`${criterion.score.toFixed(1)} sur ${outOf}`}\n              className=\"bg-foreground/[0.06] inset-ring-border h-[3px] w-full overflow-hidden rounded-full inset-ring forced-colors:outline\""
+   ]
+  ],
+  "elements/quota-banner.tsx": [
+   [
+    "        >\n          {left} {unit} left\n        </span>",
+    "        >\n          {left} {unit} restants\n        </span>"
+   ],
+   [
+    "        >\n          resets in {resetsIn}\n        </span>",
+    "        >\n          remise à zéro dans {resetsIn}\n        </span>"
+   ],
+   [
+    "        role=\"meter\"\n        aria-label={`${unit} used`}\n        aria-valuemin={0}",
+    "        role=\"meter\"\n        aria-label={`${unit} utilisés`}\n        aria-valuemin={0}"
+   ],
+   [
+    "        aria-valuenow={announced(pct(used, limit))}\n        aria-valuetext={`${used} of ${limit} ${unit} used`}\n        className=\"bg-foreground/[0.06] inset-ring-border h-1 w-full overflow-hidden rounded-full inset-ring forced-colors:border\"",
+    "        aria-valuenow={announced(pct(used, limit))}\n        aria-valuetext={`${used} sur ${limit} ${unit} utilisés`}\n        className=\"bg-foreground/[0.06] inset-ring-border h-1 w-full overflow-hidden rounded-full inset-ring forced-colors:border\""
+   ],
+   [
+    "        <span className={cn(mono, \"text-muted-foreground tabular-nums\")}>\n          {used} of {limit} used\n        </span>",
+    "        <span className={cn(mono, \"text-muted-foreground tabular-nums\")}>\n          {used} sur {limit} utilisés\n        </span>"
+   ]
+  ],
+  "elements/scroll-anchor.tsx": [
+   [
+    "          <ArrowDownIcon className=\"size-3 opacity-60\" />\n          {newCount} new {newCount === 1 ? \"message\" : \"messages\"}\n        </button>",
+    "          <ArrowDownIcon className=\"size-3 opacity-60\" />\n          {newCount} {newCount === 1 ? \"nouveau message\" : \"nouveaux messages\"}\n        </button>"
+   ],
+   [
+    "from-background dark:from-popover pointer-events-none absolute inset-x-0 top-0 h-6 bg-gradient-to-b to-transparent",
+    "hidden"
+   ]
+  ],
+  "elements/link-preview.tsx": [
+   [
+    "  const site = siteName ?? host;\n  const label = title || host || safeUrl || \"Untitled link\";\n  const hasImage = canPreload(image, imageOrigins) && failedImage !== image;",
+    "  const site = siteName ?? host;\n  const label = title || host || safeUrl || \"Lien sans titre\";\n  const hasImage = canPreload(image, imageOrigins) && failedImage !== image;"
+   ]
+  ]
+ },
+ "box": {
+  "md": [
+   380,
+   250
+  ],
+  "lg": [
+   560,
+   380
+  ]
+ }
+}

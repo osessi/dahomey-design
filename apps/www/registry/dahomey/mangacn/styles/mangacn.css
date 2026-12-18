@@ -1,0 +1,745 @@
+/*
+ * Manga base, from mangacn (https://mangacn.romain-sonnet.fr).
+ * Copyright (c) 2026 Romcharted. MIT licence.
+ * Adapted for Dahomey Design: Dahomey tokens and paths. See THIRD_PARTY.md.
+ */
+/*
+ * mangacn's grammar (screentones, ink frames, speed lines, stepped motion), drawn with Dahomey's tokens:
+ * ink = --foreground, paper = --background, accent = the theme's --primary. Import it once after tailwindcss.
+ */
+:root {
+  --mg-accent: var(--primary);
+}
+/* Manga reading order (right-to-left panels) without touching the writing direction. */
+/* The nearest data-reading wins: a block set to "ltr" inside an RTL page stays left to right. */
+@custom-variant reading-rtl (&:where([data-reading="rtl"], [data-reading="rtl"] *):not(:where([data-reading="ltr"], [data-reading="rtl"] [data-reading="ltr"] *)));
+
+@theme inline {
+  --font-letter: var(--font-manga-letter, var(--font-sans));
+  --font-sfx: var(--font-manga-sfx, var(--font-sans));
+  --color-paper: var(--background);
+  --color-ink: var(--foreground);
+  --color-accent-ink: var(--mg-accent);
+  --animate-impact: mg-impact 166ms linear;
+  --animate-shake: mg-shake 240ms step-end;
+  --animate-pop: mg-pop 249ms step-end;
+  --animate-spin-steps: mg-spin 666ms steps(8) infinite;
+  --animate-blink: mg-blink 1000ms step-end infinite;
+  --animate-draw: mg-draw 240ms steps(3) both;
+  --animate-enter: mg-enter 166ms step-end;
+  --animate-sfx: mg-sfx 166ms step-end;
+  --animate-wiggle: mg-wiggle 500ms step-end infinite;
+  --animate-tone-flicker: mg-tone-flicker 500ms step-end infinite;
+  --animate-slide-in: mg-slide-in 249ms step-end both;
+  --animate-hit: mg-hit 249ms step-end;
+  --animate-hit-lines: mg-hit-lines 249ms step-end both;
+  --animate-jitter: mg-jitter 249ms step-end infinite;
+  --animate-trail: mg-trail 249ms step-end both;
+  --animate-spark: mg-spark 333ms step-end both;
+  --animate-burst-lines: mg-burst-lines 583ms step-end both;
+  --animate-halo: mg-halo 499ms step-end both;
+  --animate-toast-in: mg-toast-in 249ms step-end both;
+  --animate-trail-v: mg-trail-v 249ms step-end both;
+  --animate-page-hit: mg-page-hit 333ms step-end;
+  --animate-bar-in: mg-bar-in 249ms step-end backwards;
+  --animate-chevron: mg-chevron 166ms step-end backwards;
+  --animate-drop-in: mg-drop-in 249ms step-end backwards;
+  --animate-sheet-in: mg-sheet-in 249ms step-end backwards;
+  --animate-dots: mg-dots 833ms step-end infinite;
+  --animate-wipe: mg-wipe 333ms step-end both;
+  --animate-wipe-out: mg-wipe-out 333ms step-end both;
+}
+
+/* Registered so the hover gesture (G3) can move the tone shadow in steps. */
+@property --shadow-x {
+  syntax: "<length>";
+  inherits: true;
+  initial-value: 6px;
+}
+
+@property --shadow-y {
+  syntax: "<length>";
+  inherits: true;
+  initial-value: 6px;
+}
+
+@layer base {
+  :root {
+    --mg-bw: 2px;
+    --mg-bw-panel: 3px;
+    --mg-bw-fine: 1px;
+    --frame: 83ms;
+    --tone-size: 6px;
+    --tone-ink: currentColor;
+    --speed-angle: 0deg;
+    --focus-x: 50%;
+    --focus-y: 50%;
+    --focus-hole: 26% 30%;
+    --shadow-x: 6px;
+    --shadow-y: 6px;
+    --jag: 4px;
+    --stamp: var(--mg-accent);
+  }
+
+  /* The kit's stepped motion stops under reduced motion (its own elements only). */
+  @media (prefers-reduced-motion: reduce) {
+    [data-manga],
+    [data-manga] *,
+    [data-manga]::before,
+    [data-manga]::after,
+    [data-manga] *::before,
+    [data-manga] *::after {
+      animation: none !important;
+      transition: none !important;
+    }
+  }
+
+  /*
+   * .touch-hit — touch screens (pointer: coarse): the hit area of a small control grows to at least 44px
+   * around its centre, through an invisible ::after; the drawing does not change. Controls that draw with
+   * ::after while pressed (Button shout / destructive) or during an effect (Switch spark, data-fx) get it
+   * back for that moment. The element must be positioned (relative). A plain class in the base layer, not
+   * an @utility: the shadcn CLI garbles a selector nested in @media inside @utility.
+   */
+  @media (pointer: coarse) {
+    .touch-hit:not(:active, [data-fx])::after {
+      content: "" !important;
+      position: absolute !important;
+      inset: min(0px, calc(50% - 22px)) !important;
+    }
+  }
+}
+
+/* ---------- Screentone: dots at 45°, coloured by the ink. Never under a label. ---------- */
+
+@utility tone-10 {
+  --_tr: calc(var(--tone-size) * 0.126);
+  background-image: radial-gradient(circle, var(--tone-ink) var(--_tr), #0000 calc(var(--_tr) + 0.5px)), radial-gradient(circle, var(--tone-ink) var(--_tr), #0000 calc(var(--_tr) + 0.5px));
+  background-size: var(--tone-size) var(--tone-size);
+  background-position: 0 0, calc(var(--tone-size) / 2) calc(var(--tone-size) / 2);
+}
+
+@utility tone-20 {
+  --_tr: calc(var(--tone-size) * 0.178);
+  background-image: radial-gradient(circle, var(--tone-ink) var(--_tr), #0000 calc(var(--_tr) + 0.5px)), radial-gradient(circle, var(--tone-ink) var(--_tr), #0000 calc(var(--_tr) + 0.5px));
+  background-size: var(--tone-size) var(--tone-size);
+  background-position: 0 0, calc(var(--tone-size) / 2) calc(var(--tone-size) / 2);
+}
+
+@utility tone-35 {
+  --_tr: calc(var(--tone-size) * 0.236);
+  background-image: radial-gradient(circle, var(--tone-ink) var(--_tr), #0000 calc(var(--_tr) + 0.5px)), radial-gradient(circle, var(--tone-ink) var(--_tr), #0000 calc(var(--_tr) + 0.5px));
+  background-size: var(--tone-size) var(--tone-size);
+  background-position: 0 0, calc(var(--tone-size) / 2) calc(var(--tone-size) / 2);
+}
+
+@utility tone-50 {
+  --_tr: calc(var(--tone-size) * 0.282);
+  background-image: radial-gradient(circle, var(--tone-ink) var(--_tr), #0000 calc(var(--_tr) + 0.5px)), radial-gradient(circle, var(--tone-ink) var(--_tr), #0000 calc(var(--_tr) + 0.5px));
+  background-size: var(--tone-size) var(--tone-size);
+  background-position: 0 0, calc(var(--tone-size) / 2) calc(var(--tone-size) / 2);
+}
+
+@utility tone-lines {
+  background-image: repeating-linear-gradient(var(--tone-angle, 45deg), var(--tone-ink) 0 1px, #0000 1px var(--tone-size));
+}
+
+@utility tone-cross {
+  background-image: repeating-linear-gradient(45deg, var(--tone-ink) 0 1px, #0000 1px var(--tone-size)), repeating-linear-gradient(-45deg, var(--tone-ink) 0 1px, #0000 1px var(--tone-size));
+}
+
+/*
+ * Fading tone: stacked density bands with hard edges (50 -> 35 -> 20 -> 10 -> none).
+ * Smaller dots share the centres of bigger ones, so each band shows its own density.
+ * The paper bands use --tone-paper; set it when the tone sits on a non-paper surface.
+ */
+@utility tone-fade-r {
+  --_d: to right;
+  --_s: var(--tone-size);
+  --_c: var(--tone-ink);
+  --_p: var(--tone-paper, var(--background));
+  --_r1: calc(var(--_s) * 0.126);
+  --_r2: calc(var(--_s) * 0.178);
+  --_r3: calc(var(--_s) * 0.236);
+  --_r4: calc(var(--_s) * 0.282);
+  background-image:
+    linear-gradient(var(--_d), #0000 80%, var(--_p) 80%),
+    radial-gradient(circle, var(--_c) var(--_r1), #0000 calc(var(--_r1) + 0.5px)), radial-gradient(circle, var(--_c) var(--_r1), #0000 calc(var(--_r1) + 0.5px)),
+    linear-gradient(var(--_d), #0000 60%, var(--_p) 60%),
+    radial-gradient(circle, var(--_c) var(--_r2), #0000 calc(var(--_r2) + 0.5px)), radial-gradient(circle, var(--_c) var(--_r2), #0000 calc(var(--_r2) + 0.5px)),
+    linear-gradient(var(--_d), #0000 40%, var(--_p) 40%),
+    radial-gradient(circle, var(--_c) var(--_r3), #0000 calc(var(--_r3) + 0.5px)), radial-gradient(circle, var(--_c) var(--_r3), #0000 calc(var(--_r3) + 0.5px)),
+    linear-gradient(var(--_d), #0000 20%, var(--_p) 20%),
+    radial-gradient(circle, var(--_c) var(--_r4), #0000 calc(var(--_r4) + 0.5px)), radial-gradient(circle, var(--_c) var(--_r4), #0000 calc(var(--_r4) + 0.5px));
+  background-size: 100% 100%, var(--_s) var(--_s), var(--_s) var(--_s), 100% 100%, var(--_s) var(--_s), var(--_s) var(--_s), 100% 100%, var(--_s) var(--_s), var(--_s) var(--_s), 100% 100%, var(--_s) var(--_s), var(--_s) var(--_s);
+  background-position: 0 0, 0 0, calc(var(--_s) / 2) calc(var(--_s) / 2), 0 0, 0 0, calc(var(--_s) / 2) calc(var(--_s) / 2), 0 0, 0 0, calc(var(--_s) / 2) calc(var(--_s) / 2), 0 0, 0 0, calc(var(--_s) / 2) calc(var(--_s) / 2);
+  background-repeat: no-repeat, repeat, repeat, no-repeat, repeat, repeat, no-repeat, repeat, repeat, no-repeat, repeat, repeat;
+}
+
+@utility tone-fade-l {
+  @apply tone-fade-r;
+  --_d: to left;
+}
+
+@utility tone-fade-t {
+  @apply tone-fade-r;
+  --_d: to top;
+}
+
+@utility tone-fade-b {
+  @apply tone-fade-r;
+  --_d: to bottom;
+}
+
+/*
+ * Tone as an inner frame: light screentone in a band along the inside of the border,
+ * paper in the middle, so the label stays on paper. Used for the disabled state.
+ */
+@utility tone-frame {
+  --_fw: var(--frame-w, 5px);
+  --_p: var(--tone-paper, var(--background));
+  --_tr: calc(var(--tone-size) * 0.16);
+  background-image: linear-gradient(var(--_p), var(--_p)), radial-gradient(circle, var(--tone-ink) var(--_tr), #0000 calc(var(--_tr) + 0.5px)), radial-gradient(circle, var(--tone-ink) var(--_tr), #0000 calc(var(--_tr) + 0.5px));
+  background-size: calc(100% - 2 * var(--_fw)) calc(100% - 2 * var(--_fw)), var(--tone-size) var(--tone-size), var(--tone-size) var(--tone-size);
+  background-position: center, 0 0, calc(var(--tone-size) / 2) calc(var(--tone-size) / 2);
+  background-repeat: no-repeat, repeat, repeat;
+}
+
+/* A paper plate behind a label placed over a tone or lines (2px / 6px). */
+@utility on-tone {
+  background-color: var(--tone-paper, var(--background));
+  padding: 2px 6px;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  text-shadow: none;
+}
+
+/* ---------- Energy: speed lines (parallel) and focus lines (radial). Never under a label. ---------- */
+
+@utility speed-lines {
+  --_lc: var(--lines-ink, var(--tone-ink));
+  background-image:
+    repeating-linear-gradient(var(--speed-angle), var(--_lc) 0 1px, #0000 1px 9px),
+    repeating-linear-gradient(var(--speed-angle), #0000 0 4px, var(--_lc) 4px 6px, #0000 6px 19px),
+    repeating-linear-gradient(var(--speed-angle), #0000 0 13px, var(--_lc) 13px 16px, #0000 16px 37px);
+}
+
+@utility focus-lines {
+  --_lc: var(--lines-ink, var(--tone-ink));
+  background-image:
+    radial-gradient(var(--focus-hole) at var(--focus-x) var(--focus-y), var(--tone-paper, var(--background)) calc(100% - 1px), #0000 100%),
+    repeating-conic-gradient(from 0deg at var(--focus-x) var(--focus-y), var(--_lc) 0 0.8deg, #0000 0.8deg 4deg),
+    repeating-conic-gradient(from 1.7deg at var(--focus-x) var(--focus-y), var(--_lc) 0 0.5deg, #0000 0.5deg 7deg);
+}
+
+/*
+ * Paper knockout around glyphs, scaled with the font size. Only for very heavy SFX
+ * lettering placed over art; reading text goes on a plate (on-tone) instead.
+ */
+@utility knockout {
+  --_ko: var(--tone-paper, var(--background));
+  --_k: max(2px, 0.06em);
+  --_kd: calc(var(--_k) * 0.7);
+  text-shadow: var(--_k) 0 var(--_ko), calc(var(--_k) * -1) 0 var(--_ko), 0 var(--_k) var(--_ko), 0 calc(var(--_k) * -1) var(--_ko), var(--_kd) var(--_kd) var(--_ko), calc(var(--_kd) * -1) calc(var(--_kd) * -1) var(--_ko), var(--_kd) calc(var(--_kd) * -1) var(--_ko), calc(var(--_kd) * -1) var(--_kd) var(--_ko), calc(var(--_k) / 2) 0 var(--_ko), calc(var(--_k) / -2) 0 var(--_ko), 0 calc(var(--_k) / 2) var(--_ko), 0 calc(var(--_k) / -2) var(--_ko);
+}
+
+/* ---------- Ink: borders, solid fill, focus ring ---------- */
+
+@utility border-ink {
+  border: var(--mg-bw) solid var(--foreground);
+}
+
+@utility border-ink-panel {
+  --mg-bw: var(--mg-bw-panel);
+  border: var(--mg-bw-panel) solid var(--foreground);
+}
+
+@utility border-ink-fine {
+  border: var(--mg-bw-fine) solid var(--foreground);
+}
+
+/* Selected / active state: a flat of ink with paper text. */
+@utility ink-fill {
+  background-color: var(--foreground);
+  color: var(--background);
+  --tone-ink: var(--background);
+  --tone-paper: var(--foreground);
+}
+
+/* Visible focus: ink, paper, ink — in light and dark alike. */
+@utility focus-ink {
+  &:focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 4px;
+    box-shadow: 0 0 0 2px var(--ring), 0 0 0 4px var(--background);
+  }
+}
+
+/* ---------- Tone shadow: an offset block of screentone, never a blur ---------- */
+/* Needs a positioned element (relative, absolute, fixed or sticky). Uses ::after. */
+
+@utility tone-shadow {
+  isolation: isolate;
+  &::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    pointer-events: none;
+    inset: calc(var(--mg-bw) * -1);
+    border-radius: inherit;
+    translate: var(--shadow-x) var(--shadow-y);
+    --_tr: calc(var(--tone-size) * 0.236);
+    background-image: radial-gradient(circle, var(--foreground) var(--_tr), #0000 calc(var(--_tr) + 0.5px)), radial-gradient(circle, var(--foreground) var(--_tr), #0000 calc(var(--_tr) + 0.5px));
+    background-size: var(--tone-size) var(--tone-size);
+    background-position: 0 0, calc(var(--tone-size) / 2) calc(var(--tone-size) / 2);
+    clip-path: polygon(calc(100% - var(--shadow-x)) 0, 100% 0, 100% 100%, 0 100%, 0 calc(100% - var(--shadow-y)), calc(100% - var(--shadow-x)) calc(100% - var(--shadow-y)));
+  }
+  &:where([dir="rtl"], [dir="rtl"] *)::after {
+    translate: calc(var(--shadow-x) * -1) var(--shadow-y);
+    clip-path: polygon(0 0, var(--shadow-x) 0, var(--shadow-x) calc(100% - var(--shadow-y)), 100% calc(100% - var(--shadow-y)), 100% 100%, 0 100%);
+  }
+}
+
+/*
+ * Error mark for fields: an accent "!" at the inline end and a serrated bottom edge,
+ * drawn with gradients so it works on <input> and <textarea>.
+ */
+@utility mark-error {
+  --_e: var(--mg-accent);
+  padding-inline-end: 2rem;
+  background-image: linear-gradient(var(--_e), var(--_e)), linear-gradient(var(--_e), var(--_e)), conic-gradient(from -45deg at 50% 100%, var(--_e) 90deg, #0000 0);
+  background-size: 3px 0.7rem, 3px 3px, 8px 5px;
+  background-position: right 0.85rem top calc(50% - 0.25rem), right 0.85rem top calc(50% + 0.55rem), left bottom;
+  background-repeat: no-repeat, no-repeat, repeat-x;
+  &:where([dir="rtl"], [dir="rtl"] *) {
+    background-position: left 0.85rem top calc(50% - 0.25rem), left 0.85rem top calc(50% + 0.55rem), right bottom;
+  }
+}
+
+/* ---------- Shapes ---------- */
+
+/* Burst for calls to action. Irregular 12-point star. */
+@utility shape-burst {
+  clip-path: polygon(47% 0.1%, 59.6% 14.3%, 72% 11.9%, 74.7% 25.3%, 94.7% 27.6%, 86.7% 40.2%, 96.9% 47.2%, 82.8% 58.8%, 93.3% 75%, 76.2% 76.2%, 69.2% 88.5%, 59.3% 84.8%, 53% 99.9%, 40.9% 83.8%, 27% 89.8%, 23.1% 76.9%, 5.3% 72.4%, 15.2% 59.3%, 6.1% 52.6%, 17.2% 41.2%, 7.6% 25.5%, 23.8% 23.8%, 29% 8%, 40.9% 16.2%);
+}
+
+/* Serrated edge for errors and destructive fills, 32px tall and up. Masks all four sides. */
+@utility edge-jagged {
+  --_j: var(--jag);
+  mask:
+    conic-gradient(from 135deg at 50% 0, #000 90deg, #0000 0) 0 0 / calc(var(--_j) * 2) 100% repeat-x,
+    conic-gradient(from -45deg at 50% 100%, #000 90deg, #0000 0) 0 0 / calc(var(--_j) * 2) 100% repeat-x,
+    conic-gradient(from 45deg at 0 50%, #000 90deg, #0000 0) 0 0 / 100% calc(var(--_j) * 2) repeat-y,
+    conic-gradient(from -135deg at 100% 50%, #000 90deg, #0000 0) 0 0 / 100% calc(var(--_j) * 2) repeat-y;
+  mask-composite: intersect;
+}
+
+/* ---------- Motion: stepped, ~12 frames per second, 80-240 ms ---------- */
+
+/* Impact frame for art and panels: two frames in negative, hue kept. Controls use explicit negatives. */
+@keyframes mg-impact {
+  from { filter: invert(1) hue-rotate(180deg); }
+  to { filter: invert(1) hue-rotate(180deg); }
+}
+
+@keyframes mg-shake {
+  0% { translate: 0 0; }
+  25% { translate: -3px 0; }
+  50% { translate: 3px 0; }
+  75% { translate: -2px 0; }
+  100% { translate: 0 0; }
+}
+
+@keyframes mg-pop {
+  0% { scale: 0.9; }
+  33% { scale: 1.05; }
+  66% { scale: 1; }
+  100% { scale: 1; }
+}
+
+@keyframes mg-spin {
+  to { rotate: 360deg; }
+}
+
+@keyframes mg-draw {
+  from { stroke-dashoffset: var(--draw-length, 24); }
+  to { stroke-dashoffset: 0; }
+}
+
+@keyframes mg-enter {
+  0% { translate: 0 10px; }
+  50% { translate: 0 3px; }
+  100% { translate: 0 0; }
+}
+
+@keyframes mg-sfx {
+  0% { scale: 1.5; rotate: -8deg; }
+  50% { scale: 1; rotate: 0deg; }
+  100% { scale: 1; rotate: 0deg; }
+}
+
+@keyframes mg-wiggle {
+  0% { rotate: -6deg; }
+  50% { rotate: 6deg; }
+  100% { rotate: -6deg; }
+}
+
+@keyframes mg-tone-flicker {
+  0% { background-position: 0 0, calc(var(--tone-size) / 2) calc(var(--tone-size) / 2); }
+  50% { background-position: calc(var(--tone-size) / 2) 0, var(--tone-size) calc(var(--tone-size) / 2); }
+  100% { background-position: 0 0, calc(var(--tone-size) / 2) calc(var(--tone-size) / 2); }
+}
+
+/* A panel sliding in like a frame of a page (tabs). --slide-dir: -1 in RTL / manga reading order. */
+@keyframes mg-slide-in {
+  0% { translate: calc(2.5rem * var(--slide-dir, 1)) 0; }
+  33% { translate: calc(1rem * var(--slide-dir, 1)) 0; }
+  66% { translate: calc(0.3rem * var(--slide-dir, 1)) 0; }
+  100% { translate: 0 0; }
+}
+
+/*
+ * Wipe (scene change): the element is uncovered from its start edge in four frames (333ms), or covered
+ * again with -out. In manga reading order it comes from the right. Reduced motion: no wipe, the end state.
+ */
+@keyframes mg-wipe {
+  0% { clip-path: inset(0 100% 0 0); }
+  25% { clip-path: inset(0 75% 0 0); }
+  50% { clip-path: inset(0 50% 0 0); }
+  75% { clip-path: inset(0 25% 0 0); }
+  100% { clip-path: inset(0 0 0 0); }
+}
+
+@keyframes mg-wipe-out {
+  0% { clip-path: inset(0 0 0 0); }
+  25% { clip-path: inset(0 0 0 25%); }
+  50% { clip-path: inset(0 0 0 50%); }
+  75% { clip-path: inset(0 0 0 75%); }
+  100% { clip-path: inset(0 0 0 100%); }
+}
+
+/*
+ * Page unit: the Page model (panel item) sets --pu to 1/100 of a page width in container units. Registered
+ * as a length, it is computed where the page sets it, so a container nested inside a panel keeps the
+ * page's unit.
+ */
+@property --pu {
+  syntax: "<length>";
+  inherits: true;
+  initial-value: 0px;
+}
+
+/* Click impact, three frames: negative + pop, recoil, settle. */
+@keyframes mg-hit {
+  0% { filter: invert(1) hue-rotate(180deg); scale: 1.06; rotate: -1.5deg; }
+  33% { filter: none; scale: 0.97; rotate: 1deg; }
+  66% { filter: none; scale: 1.02; rotate: 0deg; }
+  100% { filter: none; scale: 1; rotate: 0deg; }
+}
+
+/* Short speed lines on both sides of a hit (hidden by default, so reduced motion shows nothing). */
+@keyframes mg-hit-lines {
+  0% { visibility: visible; scale: 1 1; }
+  33% { visibility: visible; scale: 1.4 1; }
+  66% { visibility: hidden; }
+  100% { visibility: hidden; }
+}
+
+/* The burst of a shout button, fidgeting while hovered. */
+@keyframes mg-jitter {
+  0% { scale: 1.1; rotate: 4deg; }
+  33% { scale: 1.05; rotate: -3deg; }
+  66% { scale: 1.12; rotate: 7deg; }
+  100% { scale: 1.1; rotate: 4deg; }
+}
+
+/* Switch: a trail of speed lines that shrinks behind the thumb. */
+@keyframes mg-trail {
+  0% { visibility: visible; scale: 1 1; }
+  33% { visibility: visible; scale: 0.66 1; }
+  66% { visibility: visible; scale: 0.33 1; }
+  100% { visibility: hidden; scale: 0 1; }
+}
+
+/* Switch: a small spark when it turns on. */
+@keyframes mg-spark {
+  0% { visibility: visible; scale: 0.4; rotate: 0deg; }
+  33% { visibility: visible; scale: 1.25; rotate: 20deg; }
+  66% { visibility: visible; scale: 0.8; rotate: 45deg; }
+  100% { visibility: hidden; scale: 0.8; rotate: 45deg; }
+}
+
+/* Dialog: concentration lines behind the window when it opens, then gone. */
+@keyframes mg-burst-lines {
+  0% { visibility: visible; scale: 1.2; }
+  28% { visibility: visible; scale: 1.08; }
+  57% { visibility: visible; scale: 1; }
+  100% { visibility: hidden; scale: 1; }
+}
+
+/* Optional halo of lines around a window (FocusFlash): stays within its band, three frames then gone. */
+@keyframes mg-halo {
+  0% { visibility: visible; scale: 1.03; }
+  33% { visibility: visible; scale: 1.015; }
+  66% { visibility: visible; scale: 1; }
+  100% { visibility: hidden; scale: 1; }
+}
+
+/* Toast: enters from below in three steps, with motion lines trailing under it. */
+@keyframes mg-toast-in {
+  0% { translate: 0 32px; scale: 0.9; }
+  33% { translate: 0 10px; scale: 1.05; }
+  66% { translate: 0 2px; scale: 1; }
+  100% { translate: 0 0; scale: 1; }
+}
+
+@keyframes mg-trail-v {
+  0% { visibility: visible; scale: 1 1; }
+  33% { visibility: visible; scale: 1 0.6; }
+  66% { visibility: visible; scale: 1 0.3; }
+  100% { visibility: hidden; scale: 1 0; }
+}
+
+/* A whole page taking a hit: shake with two frames in negative. */
+@keyframes mg-page-hit {
+  0% { filter: invert(1) hue-rotate(180deg); translate: -6px 2px; }
+  25% { filter: invert(1) hue-rotate(180deg); translate: 6px -2px; }
+  50% { filter: none; translate: -4px 0; }
+  75% { filter: none; translate: 3px 0; }
+  100% { filter: none; translate: 0 0; }
+}
+
+/*
+ * ============================================================================
+ * GRAMMAR — eight gestures every component applies (see AGENTS.md).
+ * Cadence: 12 frames per second (83 ms a frame); a gesture lasts 2 to 4 frames,
+ * always in steps(). prefers-reduced-motion removes the motion, never the state.
+ * ============================================================================
+ */
+
+/* G1 Case — any container: paper, 3px ink line, tone shadow. Needs a positioned element. */
+@utility ink-case {
+  --mg-bw: var(--mg-bw-panel);
+  background-color: var(--tone-paper, var(--card));
+  color: var(--card-foreground);
+  border: var(--mg-bw-panel) solid var(--foreground);
+  @apply tone-shadow;
+}
+
+/* G1 Case inside a case: 2px, no shadow. */
+@utility ink-case-inner {
+  background-color: var(--tone-paper, var(--card));
+  border: var(--mg-bw) solid var(--foreground);
+}
+
+/* G2 Flat — arrival of a selection: the ink flat sweeps in three steps in the reading direction.
+   Use with the static flat: `aria-selected:ink-fill aria-selected:fill-in`. */
+@utility fill-in {
+  --_from: 0%;
+  animation: mg-fill-in 249ms step-end backwards;
+  &:where([dir="rtl"], [dir="rtl"] *, [data-reading="rtl"] *) {
+    --_from: 100%;
+  }
+}
+
+/* Painted with background layers and text-fill-color, so it also works over !important colours.
+   (Paper is var(--background), not --tone-paper: ink-fill points --tone-paper at the ink.) */
+@keyframes mg-fill-in {
+  0% { background-image: linear-gradient(var(--foreground), var(--foreground)), linear-gradient(var(--background), var(--background)); background-repeat: no-repeat; background-position: var(--_from) 0, 0 0; background-size: 34% 100%, 100% 100%; -webkit-text-fill-color: var(--foreground); }
+  33% { background-image: linear-gradient(var(--foreground), var(--foreground)), linear-gradient(var(--background), var(--background)); background-repeat: no-repeat; background-position: var(--_from) 0, 0 0; background-size: 67% 100%, 100% 100%; -webkit-text-fill-color: var(--foreground); }
+  66% { background-image: none; -webkit-text-fill-color: var(--background); }
+  100% { background-image: none; -webkit-text-fill-color: var(--background); }
+}
+
+/* G2 for bars and underlines (a thick bar under the active tab): it grows from the start in three steps. */
+/* Horizontal by default; a vertical bar sets --bar-from: 1 0.34 and --bar-mid: 1 0.67. */
+@keyframes mg-bar-in {
+  0% { scale: var(--bar-from, 0.34 1); }
+  33% { scale: var(--bar-mid, 0.67 1); }
+  66% { scale: 1 1; }
+  100% { scale: 1 1; }
+}
+
+/* G3 Hover, framed element: the tone shadow appears at 2px, then moves to 4px (two frames). */
+@utility hover-lift {
+  --shadow-x: 2px;
+  --shadow-y: 2px;
+  transition: --shadow-x 166ms steps(2, jump-none), --shadow-y 166ms steps(2, jump-none) !important;
+  &:hover {
+    --shadow-x: 4px;
+    --shadow-y: 4px;
+    @apply tone-shadow;
+  }
+  &:active {
+    --shadow-x: 2px;
+    --shadow-y: 2px;
+  }
+}
+
+/* G3 Hover, frameless element (ghost, menu row): ink / paper inversion. Never a tone. */
+@utility hover-invert {
+  &:hover {
+    background-color: var(--foreground);
+    color: var(--background);
+    --tone-ink: var(--background);
+  }
+}
+
+/* G3 Hover, third case: elements of 24px or less, fields and cells of a group — the line thickens
+   by 1px, drawn inside (no layout shift). */
+@utility hover-thicken {
+  &:hover {
+    box-shadow: inset 0 0 0 1px var(--thicken-ink, var(--foreground));
+  }
+}
+
+/* G3 Hover, link: the underline thickens. */
+@utility hover-underline {
+  text-decoration-line: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+  &:hover {
+    text-decoration-thickness: 4px;
+  }
+}
+
+/* G4 Impact without JavaScript: while pressed, a 2px offset and the impact lines (see <ImpactLines>).
+   Pair with an explicit pressed negative on the component. */
+@utility press {
+  &:active {
+    translate: 2px 2px;
+  }
+  &:where([dir="rtl"], [dir="rtl"] *):active {
+    translate: -2px 2px;
+  }
+}
+
+/* G4 Impact — on click or validation: `data-[impact]:animate-hit` (negative, 2px recoil, settle)
+   plus short speed lines outside the element (`animate-hit-lines`, see the <ImpactLines> primitive).
+   G5 Pop — anything that appears: `animate-pop` (0.9 → 1.05 → 1). Important windows add a flash of
+   concentration lines behind them (`animate-burst-lines`). */
+
+/* G6 Bubble — lists and menus are a case with a small notch toward the trigger (data-side from Radix / Base UI). */
+@utility case-notch {
+  &::before {
+    content: "";
+    display: none;
+    position: absolute;
+    z-index: 1;
+    inset-inline-start: 1.25rem;
+    width: 12px;
+    height: 12px;
+    background: var(--tone-paper, var(--popover));
+    border-top: var(--mg-bw) solid var(--foreground);
+    border-left: var(--mg-bw) solid var(--foreground);
+  }
+  &:where([data-side="bottom"])::before {
+    display: block;
+    top: calc(var(--mg-bw) * -1 - 7px);
+    rotate: 45deg;
+  }
+  &:where([data-side="top"])::before {
+    display: block;
+    bottom: calc(var(--mg-bw) * -1 - 7px);
+    rotate: 225deg;
+  }
+}
+
+/* G7 Running line — progress and values fill with speed lines; waiting uses turning concentration lines (Spinner). */
+@utility fill-lines {
+  background-color: var(--foreground);
+  background-image: repeating-linear-gradient(to bottom, #0000 0 3px, var(--background) 3px 4px, #0000 4px 7px, var(--background) 7px 7.6px, #0000 7.6px 11px);
+  background-size: 100% 11px;
+}
+
+/* G8 Marks — status and emotion. A brush check (validated), drawn in three steps. */
+@utility mark-check {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  background-color: currentColor;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M3.5 13.2c1.6.9 3.4 2.6 5 4.8.3.4.9.4 1.1-.1C12 12 15.4 7.4 20.6 3.6c.5-.4 0-1.1-.6-.8C14.4 5.6 10.8 9.8 8.6 14.4c-1.2-1.4-2.6-2.4-4.2-3-1-.4-1.8 1.2-.9 1.8z'/%3E%3C/svg%3E") center / contain no-repeat;
+  animation: mg-check-in 249ms step-end backwards;
+}
+
+@keyframes mg-check-in {
+  0% { clip-path: inset(0 66% 0 0); }
+  33% { clip-path: inset(0 33% 0 0); }
+  66% { clip-path: inset(0 0 0 0); }
+  100% { clip-path: inset(0 0 0 0); }
+}
+
+/* G8 A chevron drawn with the brush, turning in two steps when it opens. */
+@keyframes mg-chevron {
+  0% { rotate: 0deg; }
+  50% { rotate: 90deg; }
+  100% { rotate: 180deg; }
+}
+
+/* G8 A chevron drawn with the brush (points down; rotate it to open). */
+@utility mark-chevron {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  background-color: currentColor;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M2.3 8.6c-.9-.9-.2-2.6 1.1-2.2 3.1 1 5.7 3.1 8.6 5.9 2.6-2.9 5.4-5.2 8.7-6.5 1.3-.5 2.2 1.1 1.2 2-3.3 3-6 6.2-8.5 9.9-.6.9-1.9.9-2.5 0-2.7-3.5-5.4-6.5-8.6-9.1z'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+/* G8 A brush arrow for sorting (points up). */
+@utility mark-arrow {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  background-color: currentColor;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M11.2 2.6c.4-.5 1.2-.5 1.6 0 2 2.6 3.8 4.6 6 6.6.6.6-.1 1.6-.9 1.2-1.4-.7-2.7-1.6-3.9-2.7.1 4.3.3 8.6.7 12.9.1.9-1.3 1.1-1.5.2-.6-4.3-.9-8.6-1-13-1.4 1.2-2.9 2.2-4.5 3-.8.4-1.5-.6-.9-1.2 1.6-2.2 3-4.6 4.4-7z'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+/* G8 A calendar page (date fields): a framed page, a filled header band, two rings and one marked day. */
+@utility mark-calendar {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  background-color: currentColor;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill-rule='evenodd' d='M3 5h18v16H3zM5.5 10.5v8h13v-8z'/%3E%3Cpath d='M7 2h2.4v5H7zM14.6 2H17v5h-2.4zM8 13h3v3H8z'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+/* G7 A caret that blinks in two hard steps (shown half the time, hidden the other half); reduced motion
+   leaves it shown. Visibility, never opacity. */
+@keyframes mg-blink {
+  0% { visibility: visible; }
+  50% { visibility: hidden; }
+  100% { visibility: visible; }
+}
+
+/* G7 Waiting dots (TypingBubble): each dot rises for two frames, then rests; a cycle is ten frames at 12 fps.
+   Three dots share it with delays of 0, 2 and 4 frames ([animation-delay:166ms], 333ms). Reduced motion: still. */
+@keyframes mg-dots {
+  0% { translate: 0 -0.35em; }
+  10% { translate: 0 -0.15em; }
+  20% { translate: 0 0; }
+  100% { translate: 0 0; }
+}
+
+/* G5 for content that unfolds downward (accordion): three steps from above. */
+@keyframes mg-drop-in {
+  0% { translate: 0 -0.75rem; clip-path: inset(0 0 66% 0); }
+  33% { translate: 0 -0.35rem; clip-path: inset(0 0 33% 0); }
+  66% { translate: 0 0; clip-path: inset(0 0 0 0); }
+  100% { translate: 0 0; clip-path: inset(0 0 0 0); }
+}
+
+/* G5 for a sheet: it slides in from its edge in three steps (--sheet-x / --sheet-y set per side). */
+@keyframes mg-sheet-in {
+  0% { translate: calc(var(--sheet-x, 0%) * 0.66) calc(var(--sheet-y, 0%) * 0.66); }
+  33% { translate: calc(var(--sheet-x, 0%) * 0.25) calc(var(--sheet-y, 0%) * 0.25); }
+  66% { translate: 0 0; }
+  100% { translate: 0 0; }
+}
+
+/* G5 for a stamp: it lands with a thump. */
+@keyframes mg-stamp {
+  0% { scale: 1.5; }
+  33% { scale: 0.92; }
+  66% { scale: 1.03; }
+  100% { scale: 1; }
+}

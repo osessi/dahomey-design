@@ -1,0 +1,66 @@
+"use client";
+
+/**
+ * ex-year-range-heatmap-chart, from EvilCharts (https://evilcharts.com).
+ * Copyright (c) 2026 Gurbinder. MIT licence.
+ * Adapted for Dahomey Design: Dahomey tokens and paths. See THIRD_PARTY.md.
+ */
+
+import {
+  EvilHeatmapChart,
+  type ChartConfig,
+  type HeatmapDatum,
+} from "../../charts/recharts-heatmap-chart";
+
+// Deploys per day across a calendar year, busier in the second half.
+function buildDeploys(seed: number): HeatmapDatum[] {
+  let state = seed;
+  const random = () => {
+    state = (state * 1664525 + 1013904223) % 4294967296;
+    return state / 4294967296;
+  };
+  const data: HeatmapDatum[] = [];
+  for (let month = 0; month < 12; month++) {
+    const days = new Date(Date.UTC(2025, month + 1, 0)).getUTCDate();
+    for (let day = 1; day <= days; day++) {
+      const date = new Date(Date.UTC(2025, month, day));
+      if (date.getUTCDay() === 0 || date.getUTCDay() === 6) continue;
+      if (random() >= 0.4 + month * 0.04) continue;
+      data.push({
+        date: date.toISOString().slice(0, 10),
+        value: Math.ceil(random() * (2 + month)),
+      });
+    }
+  }
+  return data;
+}
+
+const data = buildDeploys(41);
+
+const chartConfig = {
+  deploys: {
+    label: "Deploys",
+    colors: {
+      light: ["var(--brand-2)", "var(--brand-2)", "var(--brand-2)", "var(--brand-2)"],
+      dark: ["var(--brand-2)", "var(--brand-2)", "var(--brand-2)", "var(--brand-2)"],
+    },
+  },
+} satisfies ChartConfig;
+
+export function EvilExampleHeatmapChart() {
+  return (
+    <EvilHeatmapChart
+      className="h-full w-full p-4"
+      data={data}
+      config={chartConfig}
+      range={2025} // [!code highlight]
+      scale="linear" // [!code highlight]
+    >
+      <EvilHeatmapChart.Cell dataKey="deploys" />
+      <EvilHeatmapChart.MonthLabel />
+      <EvilHeatmapChart.DayLabel />
+      <EvilHeatmapChart.Tooltip />
+      <EvilHeatmapChart.Legend align="left" />
+    </EvilHeatmapChart>
+  );
+}

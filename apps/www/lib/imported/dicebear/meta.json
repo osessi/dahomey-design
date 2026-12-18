@@ -1,0 +1,602 @@
+{
+ "id": "dicebear",
+ "name": "DiceBear",
+ "homepage": "https://www.dicebear.com",
+ "licence": {
+  "spdx": "MIT (code) et CC0 1.0 (illustrations)",
+  "copyright": "Copyright (c) 2024 Florian Körner ; illustrations versées au domaine public par leurs auteurs",
+  "url": "https://www.dicebear.com/licenses/"
+ },
+ "credits": [
+  {
+   "name": "DiceBear",
+   "homepage": "https://www.dicebear.com",
+   "licence": {
+    "spdx": "MIT (code) et CC0 1.0 (illustrations)",
+    "copyright": "Copyright (c) 2024 Florian Körner ; illustrations versées au domaine public par leurs auteurs",
+    "url": "https://www.dicebear.com/licenses/"
+   }
+  },
+  {
+   "name": "Notion Avatar Maker",
+   "homepage": "https://github.com/Mayandev/notion-avatar",
+   "licence": {
+    "spdx": "CC0 1.0",
+    "copyright": "Illustrations de Felix Wong, versées au domaine public ; le code de l'application (MIT) n'est pas repris",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+   }
+  }
+ ],
+ "page": {
+  "route": "avatars-illustres",
+  "title": "Avatars illustrés",
+  "section": "avatars",
+  "icon": "avatarIllus",
+  "lead": "avatars illustrés : des styles tirés d'un nom (toujours le même personnage pour la même personne) et les pièces originales de Notion Avatar Maker à composer, en SVG, avec le fond et, selon le style, les vêtements aux couleurs du thème."
+ },
+ "preview": {
+  "size": "sm",
+  "interactive": true,
+  "props": {
+   "size": 112
+  },
+  "detailProps": {
+   "size": 240
+  },
+  "perItem": {
+   "notion-avatar": {
+    "seed": "Afi"
+   },
+   "notion-avatar-maker": {
+    "seed": "Afi"
+   },
+   "notion-avatar-face": {
+    "seed": "Afi"
+   },
+   "notion-avatar-hair": {
+    "seed": "Afi"
+   },
+   "notion-avatar-eyes": {
+    "seed": "Afi"
+   },
+   "notion-avatar-eyebrows": {
+    "seed": "Afi"
+   },
+   "notion-avatar-nose": {
+    "seed": "Afi"
+   },
+   "notion-avatar-mouth": {
+    "seed": "Afi"
+   },
+   "notion-avatar-glasses": {
+    "seed": "Afi"
+   },
+   "notion-avatar-beard": {
+    "seed": "Afi"
+   },
+   "notion-avatar-accessories": {
+    "seed": "Afi"
+   },
+   "notion-avatar-details": {
+    "seed": "Afi"
+   },
+   "notion-avatar-festival": {
+    "seed": "Afi"
+   },
+   "lorelei": {
+    "seed": "Mawu"
+   },
+   "notionists": {
+    "seed": "Afi"
+   },
+   "notionists-neutral": {
+    "seed": "Kossi"
+   },
+   "open-peeps": {
+    "seed": "Sêssi"
+   },
+   "pixel-art": {
+    "seed": "Hounsa"
+   },
+   "voxel-art": {
+    "seed": "Ayaba",
+    "animated": true
+   },
+   "voxel-bot": {
+    "seed": "Dossou",
+    "animated": true
+   }
+  }
+ },
+ "count": 20,
+ "categories": [
+  {
+   "id": "notion",
+   "label": "Style Notion",
+   "count": 15
+  },
+  {
+   "id": "dessines",
+   "label": "Dessinés",
+   "count": 2
+  },
+  {
+   "id": "voxels",
+   "label": "Voxels",
+   "count": 2
+  },
+  {
+   "id": "pixel",
+   "label": "Pixel",
+   "count": 1
+  }
+ ],
+ "items": [
+  {
+   "slug": "notion-avatar",
+   "title": "Notion Avatar",
+   "description": "Avatars au trait noir composés des pièces originales de Notion Avatar Maker : le même nom donne toujours le même avatar, ou chaque pièce se choisit. Illustrations de Felix Wong pour Notion Avatar Maker, CC0 1.0.",
+   "category": "notion",
+   "props": {
+    "seed": "Afi"
+   },
+   "name": "notion-avatar",
+   "file": "notion-avatar/notion-avatar.tsx",
+   "files": [
+    "notion-avatar/notion-avatar.tsx",
+    "notion-avatar/notion-avatar-gallery.tsx",
+    "notion-avatar/parts/face.ts",
+    "notion-avatar/parts/hair.ts",
+    "notion-avatar/parts/eyes.ts",
+    "notion-avatar/parts/eyebrows.ts",
+    "notion-avatar/parts/nose.ts",
+    "notion-avatar/parts/mouth.ts",
+    "notion-avatar/parts/glasses.ts",
+    "notion-avatar/parts/beard.ts",
+    "notion-avatar/parts/accessories.ts",
+    "notion-avatar/parts/details.ts",
+    "notion-avatar/parts/festival.ts"
+   ],
+   "exportName": "NotionAvatar",
+   "dependencies": [],
+   "needs": [],
+   "credit": "Notion Avatar Maker",
+   "preview": true,
+   "usage": "av-notion"
+  },
+  {
+   "slug": "notion-avatar-maker",
+   "title": "Notion Avatar, atelier",
+   "description": "L'atelier de Notion Avatar Maker : choisis chaque pièce, tire au hasard, retourne, télécharge le SVG. Illustrations de Felix Wong pour Notion Avatar Maker, CC0 1.0.",
+   "category": "notion",
+   "props": {
+    "seed": "Afi"
+   },
+   "name": "notion-avatar-maker",
+   "file": "notion-avatar/notion-avatar-maker.tsx",
+   "files": [
+    "notion-avatar/notion-avatar-maker.tsx"
+   ],
+   "exportName": "NotionAvatarMaker",
+   "dependencies": [],
+   "needs": [
+    "notion-avatar"
+   ],
+   "credit": "Notion Avatar Maker",
+   "preview": true,
+   "usage": "av-notion"
+  },
+  {
+   "slug": "notion-avatar-face",
+   "title": "Notion Avatar : visages",
+   "description": "Toutes les pièces « visages » de Notion Avatar Maker, sur le même avatar. Illustrations de Felix Wong pour Notion Avatar Maker, CC0 1.0.",
+   "category": "notion",
+   "props": {
+    "seed": "Afi"
+   },
+   "name": "notion-avatar-face",
+   "file": "notion-avatar/notion-avatar-face.tsx",
+   "files": [
+    "notion-avatar/notion-avatar-face.tsx"
+   ],
+   "exportName": "NotionAvatarFace",
+   "dependencies": [],
+   "needs": [
+    "notion-avatar"
+   ],
+   "credit": "Notion Avatar Maker",
+   "preview": true,
+   "usage": "av-notion"
+  },
+  {
+   "slug": "notion-avatar-hair",
+   "title": "Notion Avatar : coiffures",
+   "description": "Toutes les pièces « coiffures » de Notion Avatar Maker, sur le même avatar. Illustrations de Felix Wong pour Notion Avatar Maker, CC0 1.0.",
+   "category": "notion",
+   "props": {
+    "seed": "Afi"
+   },
+   "name": "notion-avatar-hair",
+   "file": "notion-avatar/notion-avatar-hair.tsx",
+   "files": [
+    "notion-avatar/notion-avatar-hair.tsx"
+   ],
+   "exportName": "NotionAvatarHair",
+   "dependencies": [],
+   "needs": [
+    "notion-avatar"
+   ],
+   "credit": "Notion Avatar Maker",
+   "preview": true,
+   "usage": "av-notion"
+  },
+  {
+   "slug": "notion-avatar-eyes",
+   "title": "Notion Avatar : yeux",
+   "description": "Toutes les pièces « yeux » de Notion Avatar Maker, sur le même avatar. Illustrations de Felix Wong pour Notion Avatar Maker, CC0 1.0.",
+   "category": "notion",
+   "props": {
+    "seed": "Afi"
+   },
+   "name": "notion-avatar-eyes",
+   "file": "notion-avatar/notion-avatar-eyes.tsx",
+   "files": [
+    "notion-avatar/notion-avatar-eyes.tsx"
+   ],
+   "exportName": "NotionAvatarEyes",
+   "dependencies": [],
+   "needs": [
+    "notion-avatar"
+   ],
+   "credit": "Notion Avatar Maker",
+   "preview": true,
+   "usage": "av-notion"
+  },
+  {
+   "slug": "notion-avatar-eyebrows",
+   "title": "Notion Avatar : sourcils",
+   "description": "Toutes les pièces « sourcils » de Notion Avatar Maker, sur le même avatar. Illustrations de Felix Wong pour Notion Avatar Maker, CC0 1.0.",
+   "category": "notion",
+   "props": {
+    "seed": "Afi"
+   },
+   "name": "notion-avatar-eyebrows",
+   "file": "notion-avatar/notion-avatar-eyebrows.tsx",
+   "files": [
+    "notion-avatar/notion-avatar-eyebrows.tsx"
+   ],
+   "exportName": "NotionAvatarEyebrows",
+   "dependencies": [],
+   "needs": [
+    "notion-avatar"
+   ],
+   "credit": "Notion Avatar Maker",
+   "preview": true,
+   "usage": "av-notion"
+  },
+  {
+   "slug": "notion-avatar-nose",
+   "title": "Notion Avatar : nez",
+   "description": "Toutes les pièces « nez » de Notion Avatar Maker, sur le même avatar. Illustrations de Felix Wong pour Notion Avatar Maker, CC0 1.0.",
+   "category": "notion",
+   "props": {
+    "seed": "Afi"
+   },
+   "name": "notion-avatar-nose",
+   "file": "notion-avatar/notion-avatar-nose.tsx",
+   "files": [
+    "notion-avatar/notion-avatar-nose.tsx"
+   ],
+   "exportName": "NotionAvatarNose",
+   "dependencies": [],
+   "needs": [
+    "notion-avatar"
+   ],
+   "credit": "Notion Avatar Maker",
+   "preview": true,
+   "usage": "av-notion"
+  },
+  {
+   "slug": "notion-avatar-mouth",
+   "title": "Notion Avatar : bouches",
+   "description": "Toutes les pièces « bouches » de Notion Avatar Maker, sur le même avatar. Illustrations de Felix Wong pour Notion Avatar Maker, CC0 1.0.",
+   "category": "notion",
+   "props": {
+    "seed": "Afi"
+   },
+   "name": "notion-avatar-mouth",
+   "file": "notion-avatar/notion-avatar-mouth.tsx",
+   "files": [
+    "notion-avatar/notion-avatar-mouth.tsx"
+   ],
+   "exportName": "NotionAvatarMouth",
+   "dependencies": [],
+   "needs": [
+    "notion-avatar"
+   ],
+   "credit": "Notion Avatar Maker",
+   "preview": true,
+   "usage": "av-notion"
+  },
+  {
+   "slug": "notion-avatar-glasses",
+   "title": "Notion Avatar : lunettes",
+   "description": "Toutes les pièces « lunettes » de Notion Avatar Maker, sur le même avatar. Illustrations de Felix Wong pour Notion Avatar Maker, CC0 1.0.",
+   "category": "notion",
+   "props": {
+    "seed": "Afi"
+   },
+   "name": "notion-avatar-glasses",
+   "file": "notion-avatar/notion-avatar-glasses.tsx",
+   "files": [
+    "notion-avatar/notion-avatar-glasses.tsx"
+   ],
+   "exportName": "NotionAvatarGlasses",
+   "dependencies": [],
+   "needs": [
+    "notion-avatar"
+   ],
+   "credit": "Notion Avatar Maker",
+   "preview": true,
+   "usage": "av-notion"
+  },
+  {
+   "slug": "notion-avatar-beard",
+   "title": "Notion Avatar : barbes",
+   "description": "Toutes les pièces « barbes » de Notion Avatar Maker, sur le même avatar. Illustrations de Felix Wong pour Notion Avatar Maker, CC0 1.0.",
+   "category": "notion",
+   "props": {
+    "seed": "Afi"
+   },
+   "name": "notion-avatar-beard",
+   "file": "notion-avatar/notion-avatar-beard.tsx",
+   "files": [
+    "notion-avatar/notion-avatar-beard.tsx"
+   ],
+   "exportName": "NotionAvatarBeard",
+   "dependencies": [],
+   "needs": [
+    "notion-avatar"
+   ],
+   "credit": "Notion Avatar Maker",
+   "preview": true,
+   "usage": "av-notion"
+  },
+  {
+   "slug": "notion-avatar-accessories",
+   "title": "Notion Avatar : accessoires",
+   "description": "Toutes les pièces « accessoires » de Notion Avatar Maker, sur le même avatar. Illustrations de Felix Wong pour Notion Avatar Maker, CC0 1.0.",
+   "category": "notion",
+   "props": {
+    "seed": "Afi"
+   },
+   "name": "notion-avatar-accessories",
+   "file": "notion-avatar/notion-avatar-accessories.tsx",
+   "files": [
+    "notion-avatar/notion-avatar-accessories.tsx"
+   ],
+   "exportName": "NotionAvatarAccessories",
+   "dependencies": [],
+   "needs": [
+    "notion-avatar"
+   ],
+   "credit": "Notion Avatar Maker",
+   "preview": true,
+   "usage": "av-notion"
+  },
+  {
+   "slug": "notion-avatar-details",
+   "title": "Notion Avatar : détails",
+   "description": "Toutes les pièces « détails » de Notion Avatar Maker, sur le même avatar. Illustrations de Felix Wong pour Notion Avatar Maker, CC0 1.0.",
+   "category": "notion",
+   "props": {
+    "seed": "Afi"
+   },
+   "name": "notion-avatar-details",
+   "file": "notion-avatar/notion-avatar-details.tsx",
+   "files": [
+    "notion-avatar/notion-avatar-details.tsx"
+   ],
+   "exportName": "NotionAvatarDetails",
+   "dependencies": [],
+   "needs": [
+    "notion-avatar"
+   ],
+   "credit": "Notion Avatar Maker",
+   "preview": true,
+   "usage": "av-notion"
+  },
+  {
+   "slug": "notion-avatar-festival",
+   "title": "Notion Avatar : fêtes",
+   "description": "Toutes les pièces « fêtes » de Notion Avatar Maker, sur le même avatar. Illustrations de Felix Wong pour Notion Avatar Maker, CC0 1.0.",
+   "category": "notion",
+   "props": {
+    "seed": "Afi"
+   },
+   "name": "notion-avatar-festival",
+   "file": "notion-avatar/notion-avatar-festival.tsx",
+   "files": [
+    "notion-avatar/notion-avatar-festival.tsx"
+   ],
+   "exportName": "NotionAvatarFestival",
+   "dependencies": [],
+   "needs": [
+    "notion-avatar"
+   ],
+   "credit": "Notion Avatar Maker",
+   "preview": true,
+   "usage": "av-notion"
+  },
+  {
+   "slug": "lorelei",
+   "title": "Lorelei",
+   "description": "Portraits au trait noir, coiffures et expressions variées. Illustrations de Lisa Wischofsky, CC0 1.0.",
+   "category": "dessines",
+   "props": {
+    "seed": "Mawu"
+   },
+   "name": "dicebear-lorelei",
+   "file": "lorelei.tsx",
+   "files": [
+    "lorelei.tsx",
+    "avatar.tsx",
+    "styles/lorelei.ts"
+   ],
+   "exportName": "LoreleiAvatar",
+   "dependencies": [
+    "@dicebear/core@^10.7.0"
+   ],
+   "needs": [],
+   "credit": "DiceBear",
+   "preview": true,
+   "usage": "av-dessines"
+  },
+  {
+   "slug": "notionists",
+   "title": "Notionists",
+   "description": "Personnages en buste au trait noir, coiffures, lunettes et gestes variés. Illustrations de Zoish, CC0 1.0.",
+   "category": "notion",
+   "props": {
+    "seed": "Afi"
+   },
+   "name": "dicebear-notionists",
+   "file": "notionists.tsx",
+   "files": [
+    "notionists.tsx",
+    "avatar.tsx",
+    "styles/notionists.ts"
+   ],
+   "exportName": "NotionistsAvatar",
+   "dependencies": [
+    "@dicebear/core@^10.7.0"
+   ],
+   "needs": [],
+   "credit": "DiceBear",
+   "preview": true,
+   "usage": "av-notion"
+  },
+  {
+   "slug": "notionists-neutral",
+   "title": "Notionists visage",
+   "description": "Le visage seul des Notionists : yeux, sourcils, nez et bouche au trait. Illustrations de Zoish, CC0 1.0.",
+   "category": "notion",
+   "props": {
+    "seed": "Kossi"
+   },
+   "name": "dicebear-notionists-neutral",
+   "file": "notionists-neutral.tsx",
+   "files": [
+    "notionists-neutral.tsx",
+    "avatar.tsx",
+    "styles/notionists-neutral.ts"
+   ],
+   "exportName": "NotionistsNeutralAvatar",
+   "dependencies": [
+    "@dicebear/core@^10.7.0"
+   ],
+   "needs": [],
+   "credit": "DiceBear",
+   "preview": true,
+   "usage": "av-notion"
+  },
+  {
+   "slug": "open-peeps",
+   "title": "Open Peeps",
+   "description": "Personnages dessinés à la main, coiffures, expressions, barbes et accessoires variés ; les vêtements prennent les couleurs du thème. Illustrations de Pablo Stanley, CC0 1.0.",
+   "category": "dessines",
+   "props": {
+    "seed": "Sêssi"
+   },
+   "name": "dicebear-open-peeps",
+   "file": "open-peeps.tsx",
+   "files": [
+    "open-peeps.tsx",
+    "avatar.tsx",
+    "styles/open-peeps.ts"
+   ],
+   "exportName": "OpenPeepsAvatar",
+   "dependencies": [
+    "@dicebear/core@^10.7.0"
+   ],
+   "needs": [],
+   "credit": "DiceBear",
+   "preview": true,
+   "usage": "av-dessines"
+  },
+  {
+   "slug": "pixel-art",
+   "title": "Pixel Art",
+   "description": "Portraits en 16 × 16 pixels, coiffures, lunettes et chapeaux ; les vêtements prennent les couleurs du thème. Illustrations de DiceBear, CC0 1.0.",
+   "category": "pixel",
+   "props": {
+    "seed": "Hounsa"
+   },
+   "name": "dicebear-pixel-art",
+   "file": "pixel-art.tsx",
+   "files": [
+    "pixel-art.tsx",
+    "avatar.tsx",
+    "styles/pixel-art.ts"
+   ],
+   "exportName": "PixelArtAvatar",
+   "dependencies": [
+    "@dicebear/core@^10.7.0"
+   ],
+   "needs": [],
+   "credit": "DiceBear",
+   "preview": true,
+   "usage": "av-dessines"
+  },
+  {
+   "slug": "voxel-art",
+   "title": "Voxel Art",
+   "description": "Personnages en cubes, en trois quarts ; le haut prend les couleurs du thème. Avec l'option animated, ils clignent des yeux (sauf si le mouvement est réduit). Illustrations de DiceBear, CC0 1.0.",
+   "category": "voxels",
+   "props": {
+    "seed": "Ayaba",
+    "animated": true
+   },
+   "name": "dicebear-voxel-art",
+   "file": "voxel-art.tsx",
+   "files": [
+    "voxel-art.tsx",
+    "avatar.tsx",
+    "styles/voxel-art.ts"
+   ],
+   "exportName": "VoxelArtAvatar",
+   "dependencies": [
+    "@dicebear/core@^10.7.0"
+   ],
+   "needs": [],
+   "credit": "DiceBear",
+   "preview": true,
+   "usage": "av-dessines"
+  },
+  {
+   "slug": "voxel-bot",
+   "title": "Voxel Bot",
+   "description": "Robots en cubes, écrans et antennes variés. Avec l'option animated, ils clignent et s'étirent (sauf si le mouvement est réduit). Illustrations de DiceBear, CC0 1.0.",
+   "category": "voxels",
+   "props": {
+    "seed": "Dossou",
+    "animated": true
+   },
+   "name": "dicebear-voxel-bot",
+   "file": "voxel-bot.tsx",
+   "files": [
+    "voxel-bot.tsx",
+    "avatar.tsx",
+    "styles/voxel-bot.ts"
+   ],
+   "exportName": "VoxelBotAvatar",
+   "dependencies": [
+    "@dicebear/core@^10.7.0"
+   ],
+   "needs": [],
+   "credit": "DiceBear",
+   "preview": true,
+   "usage": "av-dessines"
+  }
+ ]
+}

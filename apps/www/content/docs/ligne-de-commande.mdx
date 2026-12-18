@@ -1,0 +1,46 @@
+---
+title: Ligne de commande
+description: Chercher, lire et ajouter des éléments @dahomey depuis le terminal.
+icon: term
+---
+
+Dahomey Design n'a pas de CLI à lui : il se branche sur celle de shadcn. Une fois le registre déclaré (voir [Installation](/docs/installation)), toutes les commandes acceptent le préfixe `@dahomey/`.
+
+## Chercher
+
+```bash
+pnpm dlx shadcn@latest search @dahomey -q orb
+```
+
+Sans `-q`, la commande liste tout le registre.
+
+## Lire avant d'installer
+
+```bash
+pnpm dlx shadcn@latest view @dahomey/avatar-du
+```
+
+Affiche les fichiers, les dépendances et les variables CSS de l'élément, sans rien écrire.
+
+## Ajouter
+
+```bash
+pnpm dlx shadcn@latest add @dahomey/avatar-du @dahomey/fa-loader
+```
+
+Les fichiers arrivent dans `components/dahomey/` (le code partagé dans `lib/`), à côté de tes composants shadcn, sans jamais les remplacer.
+
+Options utiles :
+
+- `--dry-run` montre ce qui serait écrit, sans l'écrire ;
+- `--diff` compare un fichier déjà installé avec la version du registre ;
+- `--overwrite` remplace les fichiers existants sans demander.
+
+## Avec npm, yarn ou bun
+
+| Gestionnaire | Commande |
+| --- | --- |
+| pnpm | `pnpm dlx shadcn@latest add @dahomey/fa-loader` |
+| npm | `npx shadcn@latest add @dahomey/fa-loader` |
+| yarn | `yarn dlx shadcn@latest add @dahomey/fa-loader` |
+| bun | `bunx --bun shadcn@latest add @dahomey/fa-loader` |

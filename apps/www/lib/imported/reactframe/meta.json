@@ -1,0 +1,3219 @@
+{
+ "id": "reactframe",
+ "name": "ReactFrame",
+ "homepage": "https://reactframe.com",
+ "licence": {
+  "spdx": "MIT",
+  "copyright": "Copyright (c) 2026 ReactFrame",
+  "url": "https://github.com/AhmetLoca/reactframe-public/blob/6c64ef60fe035543ef53d64aa580c790dc2e5f26/LICENSE"
+ },
+ "page": {
+  "route": "reactframe",
+  "title": "ReactFrame",
+  "section": "composants",
+  "icon": "reactframe",
+  "lead": "composants et blocs animés : écrans d'application, boutique en ligne, pilotage d'agents IA, graphiques et effets. Chaque élément garde son contenu d'exemple et suit le mode clair ou sombre du site."
+ },
+ "preview": {
+  "size": "md",
+  "interactive": true,
+  "width": 560,
+  "categorySize": {
+   "ia-ecrans": "lg",
+   "agents": "lg",
+   "ecrans": "lg",
+   "connexion": "lg",
+   "commerce": "lg",
+   "donnees": "lg",
+   "tarifs": "lg",
+   "heros": "lg",
+   "sections": "lg",
+   "tableaux": "lg"
+  },
+  "categoryWidth": {
+   "ia": 720,
+   "ia-ecrans": 1100,
+   "agents": 900,
+   "ecrans": 1200,
+   "connexion": 1000,
+   "commerce": 1200,
+   "donnees": 1100,
+   "graphiques": 760,
+   "tarifs": 1100,
+   "heros": 1280,
+   "sections": 1280,
+   "tableaux": 1100,
+   "images": 760,
+   "elements": 900
+  },
+  "categoryFrame": {}
+ },
+ "count": 144,
+ "categories": [
+  {
+   "id": "ia",
+   "label": "Assistants IA",
+   "count": 3
+  },
+  {
+   "id": "ia-ecrans",
+   "label": "Écrans d'assistant IA",
+   "count": 6
+  },
+  {
+   "id": "agents",
+   "label": "Pilotage d'agents",
+   "count": 24
+  },
+  {
+   "id": "ecrans",
+   "label": "Écrans d'application",
+   "count": 18
+  },
+  {
+   "id": "connexion",
+   "label": "Connexion",
+   "count": 3
+  },
+  {
+   "id": "commerce",
+   "label": "Boutique en ligne",
+   "count": 39
+  },
+  {
+   "id": "donnees",
+   "label": "Tableaux de données",
+   "count": 6
+  },
+  {
+   "id": "graphiques",
+   "label": "Graphiques",
+   "count": 11
+  },
+  {
+   "id": "tarifs",
+   "label": "Tarifs",
+   "count": 6
+  },
+  {
+   "id": "heros",
+   "label": "Héros",
+   "count": 3
+  },
+  {
+   "id": "sections",
+   "label": "Sections de site",
+   "count": 3
+  },
+  {
+   "id": "tableaux",
+   "label": "Collaboration",
+   "count": 7
+  },
+  {
+   "id": "images",
+   "label": "Images et effets photo",
+   "count": 7
+  },
+  {
+   "id": "elements",
+   "label": "Éléments d'interface",
+   "count": 8
+  }
+ ],
+ "items": [
+  {
+   "slug": "knowledge-source-map",
+   "name": "reactframe-knowledge-source-map",
+   "title": "Carte des sources d'une réponse",
+   "description": "Documents, pages et bases reliés à la réponse qu'ils nourrissent : on cherche une source, on la sélectionne et on lit l'extrait utilisé.",
+   "category": "ia",
+   "file": "knowledge-source-map/knowledge-source-map.tsx",
+   "files": [
+    "knowledge-source-map/knowledge-source-map.tsx",
+    "kit/use-mode.ts",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "KnowledgeSourceMap",
+   "dependencies": [
+    "motion",
+    "lucide-react",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": false,
+   "preview": true,
+   "usage": "ia-citations"
+  },
+  {
+   "slug": "next-best-action-card",
+   "name": "reactframe-next-best-action-card",
+   "title": "Carte de prochaine action suggérée",
+   "description": "Une suggestion à la fois, avec la raison qui la motive, une action asynchrone, « plus tard », écarter et annuler.",
+   "category": "ia",
+   "file": "next-best-action-card/next-best-action-card.tsx",
+   "files": [
+    "next-best-action-card/next-best-action-card.tsx",
+    "kit/use-mode.ts",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "NextBestActionCard",
+   "dependencies": [
+    "motion",
+    "lucide-react",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": false,
+   "preview": true,
+   "usage": "ia-agents"
+  },
+  {
+   "slug": "ai-mail-composer",
+   "name": "reactframe-ai-mail-composer",
+   "title": "Rédacteur d'e-mail assisté",
+   "description": "On décrit le message, on choisit le ton, l'assistant rédige un brouillon dont l'objet et le corps restent modifiables.",
+   "category": "ia",
+   "file": "ai-mail-composer/ai-mail-composer.tsx",
+   "files": [
+    "ai-mail-composer/ai-mail-composer.tsx",
+    "kit/use-mode.ts",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion",
+    "lucide-react",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": false,
+   "preview": true,
+   "usage": "ia-saisie"
+  },
+  {
+   "slug": "branching-logic-explorer",
+   "name": "reactframe-branching-logic-explorer",
+   "title": "Explorateur de règles en arbre",
+   "description": "On suit une demande dans un arbre de règles : chaque étape éclaire le chemin, la part des cas de chaque branche et l'issue.",
+   "category": "agents",
+   "file": "branching-logic-explorer/branching-logic-explorer.tsx",
+   "files": [
+    "branching-logic-explorer/branching-logic-explorer.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "BranchingLogicExplorer",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-filtres"
+  },
+  {
+   "slug": "incident-cause-tracer",
+   "name": "reactframe-incident-cause-tracer",
+   "title": "Remontée à la cause d'un incident",
+   "description": "De ce que les gens ont vu jusqu'au changement qui l'a causé, avec un indice de confiance, les pistes écartées et le retour arrière.",
+   "category": "agents",
+   "file": "incident-cause-tracer/incident-cause-tracer.tsx",
+   "files": [
+    "incident-cause-tracer/incident-cause-tracer.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "IncidentCauseTracer",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "d-journaux"
+  },
+  {
+   "slug": "ab-test-result-card",
+   "name": "reactframe-ab-test-result-card",
+   "title": "Résultat d'un test A/B",
+   "description": "Taux, écart, confiance et intervalle à 95 % calculés depuis les comptes bruts, par mesure, avec la courbe jour par jour.",
+   "category": "agents",
+   "file": "ab-test-result-card/ab-test-result-card.tsx",
+   "files": [
+    "ab-test-result-card/ab-test-result-card.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "AbTestResultCard",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "g-blocs"
+  },
+  {
+   "slug": "pending-choices-tray",
+   "name": "reactframe-pending-choices-tray",
+   "title": "Pile de décisions en attente",
+   "description": "De petites décisions à prendre une par une, au clic ou au chiffre du clavier, à repousser ou annuler.",
+   "category": "agents",
+   "file": "pending-choices-tray/pending-choices-tray.tsx",
+   "files": [
+    "pending-choices-tray/pending-choices-tray.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "PendingChoicesTray",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-validation"
+  },
+  {
+   "slug": "live-bot-pointers",
+   "name": "reactframe-live-bot-pointers",
+   "title": "Curseurs de bots sur un document",
+   "description": "Des curseurs nommés montrent où chaque bot travaille sur une surface partagée, avec la zone modifiée et le fil de leurs actions.",
+   "category": "agents",
+   "file": "live-bot-pointers/live-bot-pointers.tsx",
+   "files": [
+    "live-bot-pointers/live-bot-pointers.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "LiveBotPointers",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "col-commentaires"
+  },
+  {
+   "slug": "insight-digest-card",
+   "name": "reactframe-insight-digest-card",
+   "title": "Synthèse rédigée par un agent",
+   "description": "Une phrase à retenir, les constats classés par impact, la preuve derrière chacun et la suite à donner.",
+   "category": "agents",
+   "file": "insight-digest-card/insight-digest-card.tsx",
+   "files": [
+    "insight-digest-card/insight-digest-card.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "InsightDigestCard",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-agents"
+  },
+  {
+   "slug": "bot-roster-overview",
+   "name": "reactframe-bot-roster-overview",
+   "title": "Effectif des bots",
+   "description": "Tous les bots sur un écran : ce que fait chacun, sa fiabilité sur sept jours, sa dépense du jour et une action en un clic.",
+   "category": "agents",
+   "file": "bot-roster-overview/bot-roster-overview.tsx",
+   "files": [
+    "bot-roster-overview/bot-roster-overview.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "BotRosterOverview",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-agents"
+  },
+  {
+   "slug": "agent-network-map",
+   "name": "reactframe-agent-network-map",
+   "title": "Réseau d'agents en direct",
+   "description": "Qui parle à qui entre agents, outils et données : des messages circulent sur chaque lien, avec le détail de l'agent choisi.",
+   "category": "agents",
+   "file": "agent-network-map/agent-network-map.tsx",
+   "files": [
+    "agent-network-map/agent-network-map.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "AgentNetworkMap",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "g-flux"
+  },
+  {
+   "slug": "task-relay-card",
+   "name": "reactframe-task-relay-card",
+   "title": "Relais d'une tâche entre bots et humains",
+   "description": "Qui tient la tâche, ce que chacun a fait et la note laissée au suivant, sur une frise de passages de main.",
+   "category": "agents",
+   "file": "task-relay-card/task-relay-card.tsx",
+   "files": [
+    "task-relay-card/task-relay-card.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "TaskRelayCard",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-agents"
+  },
+  {
+   "slug": "bot-message-tray",
+   "name": "reactframe-bot-message-tray",
+   "title": "Boîte des messages de bots",
+   "description": "Une seule boîte pour tout ce que disent les bots : questions à trancher, réponses en un geste et nouvelles à lire.",
+   "category": "agents",
+   "file": "bot-message-tray/bot-message-tray.tsx",
+   "files": [
+    "bot-message-tray/bot-message-tray.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "BotMessageTray",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-conversation"
+  },
+  {
+   "slug": "swimlane-run-view",
+   "name": "reactframe-swimlane-run-view",
+   "title": "Exécution à plusieurs bots en couloirs",
+   "description": "Chaque bot dans son couloir sur une même frise : qui attend qui, chemin critique et relecture au curseur.",
+   "category": "agents",
+   "file": "swimlane-run-view/swimlane-run-view.tsx",
+   "files": [
+    "swimlane-run-view/swimlane-run-view.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "SwimlaneRunView",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-raisonnement"
+  },
+  {
+   "slug": "action-history-log",
+   "name": "reactframe-action-history-log",
+   "title": "Historique des actions des bots",
+   "description": "L'activité par heure, chaque action avec sa raison et ses valeurs avant et après, filtrable par type.",
+   "category": "agents",
+   "file": "action-history-log/action-history-log.tsx",
+   "files": [
+    "action-history-log/action-history-log.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "ActionHistoryLog",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-journaux"
+  },
+  {
+   "slug": "pending-jobs-stack",
+   "name": "reactframe-pending-jobs-stack",
+   "title": "File de tâches réordonnable",
+   "description": "On glisse les tâches dans un nouvel ordre et on voit quand chacune commencera vraiment, avec annulation possible.",
+   "category": "agents",
+   "file": "pending-jobs-stack/pending-jobs-stack.tsx",
+   "files": [
+    "pending-jobs-stack/pending-jobs-stack.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "PendingJobsStack",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "col-projets"
+  },
+  {
+   "slug": "end-of-run-summary",
+   "name": "reactframe-end-of-run-summary",
+   "title": "Bilan de fin d'exécution",
+   "description": "Ce qu'a donné l'exécution, son coût par bot, la comparaison avec la précédente et ce qui reste à vérifier.",
+   "category": "agents",
+   "file": "end-of-run-summary/end-of-run-summary.tsx",
+   "files": [
+    "end-of-run-summary/end-of-run-summary.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "EndOfRunSummary",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-agents"
+  },
+  {
+   "slug": "mid-run-nudge-bar",
+   "name": "reactframe-mid-run-nudge-bar",
+   "title": "Barre pour guider un agent en cours",
+   "description": "Les étapes arrivent une à une ; on envoie une consigne rapide ou une note, on met en pause ou on arrête.",
+   "category": "agents",
+   "file": "mid-run-nudge-bar/mid-run-nudge-bar.tsx",
+   "files": [
+    "mid-run-nudge-bar/mid-run-nudge-bar.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "MidRunNudgeBar",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-saisie"
+  },
+  {
+   "slug": "sub-task-hierarchy",
+   "name": "reactframe-sub-task-hierarchy",
+   "title": "Sous-tâches imbriquées",
+   "description": "Une grande tâche découpée sur plusieurs niveaux : l'avancement remonte, les blocages ressortent, chaque branche se replie.",
+   "category": "agents",
+   "file": "sub-task-hierarchy/sub-task-hierarchy.tsx",
+   "files": [
+    "sub-task-hierarchy/sub-task-hierarchy.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "SubTaskHierarchy",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "col-projets"
+  },
+  {
+   "slug": "trust-level-slider",
+   "name": "reactframe-trust-level-slider",
+   "title": "Curseur d'autonomie d'un bot",
+   "description": "On glisse sur une courbe pour choisir ce que le bot fait seul et ce pour quoi il demande encore.",
+   "category": "agents",
+   "file": "trust-level-slider/trust-level-slider.tsx",
+   "files": [
+    "trust-level-slider/trust-level-slider.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "TrustLevelSlider",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-validation"
+  },
+  {
+   "slug": "assign-to-bot-board",
+   "name": "reactframe-assign-to-bot-board",
+   "title": "Répartition des tâches entre bots",
+   "description": "On glisse une tâche vers un bot selon ses compétences et sa charge, ou on laisse répartir le reste.",
+   "category": "agents",
+   "file": "assign-to-bot-board/assign-to-bot-board.tsx",
+   "files": [
+    "assign-to-bot-board/assign-to-bot-board.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "AssignToBotBoard",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "col-projets"
+  },
+  {
+   "slug": "batch-job-matrix",
+   "name": "reactframe-batch-job-matrix",
+   "title": "Matrice d'un traitement par lot",
+   "description": "Un carré par tâche coloré selon son statut, des filtres pour isoler les échecs et une relance en un clic.",
+   "category": "agents",
+   "file": "batch-job-matrix/batch-job-matrix.tsx",
+   "files": [
+    "batch-job-matrix/batch-job-matrix.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "BatchJobMatrix",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "r-statuts"
+  },
+  {
+   "slug": "side-by-side-runs",
+   "name": "reactframe-side-by-side-runs",
+   "title": "Comparaison de tentatives",
+   "description": "Plusieurs essais d'une même tâche côte à côte : score, durée, coût et résultat, puis on choisit le bon.",
+   "category": "agents",
+   "file": "side-by-side-runs/side-by-side-runs.tsx",
+   "files": [
+    "side-by-side-runs/side-by-side-runs.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "SideBySideRuns",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-validation"
+  },
+  {
+   "slug": "model-failover-path",
+   "name": "reactframe-model-failover-path",
+   "title": "Chaîne de modèles de secours",
+   "description": "Quel modèle répond et ce qui se passe quand il échoue : les requêtes descendent une chaîne de secours.",
+   "category": "agents",
+   "file": "model-failover-path/model-failover-path.tsx",
+   "files": [
+    "model-failover-path/model-failover-path.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "ModelFailoverPath",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-raisonnement"
+  },
+  {
+   "slug": "goal-vs-outcome-card",
+   "name": "reactframe-goal-vs-outcome-card",
+   "title": "Objectifs face aux résultats",
+   "description": "Chaque objectif avec sa cible, atteint ou manqué, comparé à l'exécution précédente.",
+   "category": "agents",
+   "file": "goal-vs-outcome-card/goal-vs-outcome-card.tsx",
+   "files": [
+    "goal-vs-outcome-card/goal-vs-outcome-card.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "GoalVsOutcomeCard",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-indicateurs"
+  },
+  {
+   "slug": "recurring-jobs-calendar",
+   "name": "reactframe-recurring-jobs-calendar",
+   "title": "Calendrier des exécutions planifiées",
+   "description": "Un mois d'exécutions de bots : un point par exécution, en rouge si elle a échoué, et le détail du jour choisi.",
+   "category": "agents",
+   "file": "recurring-jobs-calendar/recurring-jobs-calendar.tsx",
+   "files": [
+    "recurring-jobs-calendar/recurring-jobs-calendar.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "RecurringJobsCalendar",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "c-vues"
+  },
+  {
+   "slug": "live-run-console",
+   "name": "reactframe-live-run-console",
+   "title": "Console d'exécution en direct",
+   "description": "Le journal d'un agent ligne à ligne, avec niveaux, filtre et défilement qui suit ou se fige.",
+   "category": "agents",
+   "file": "live-run-console/live-run-console.tsx",
+   "files": [
+    "live-run-console/live-run-console.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "LiveRunConsole",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-code"
+  },
+  {
+   "slug": "cylinder-gallery",
+   "name": "reactframe-cylinder-gallery",
+   "title": "Galerie en cylindre 3D",
+   "description": "Les images tournent sur un cylindre incliné, au glisser ou toutes seules.",
+   "category": "images",
+   "file": "cylinder-gallery/cylinder-gallery.tsx",
+   "files": [
+    "cylinder-gallery/cylinder-gallery.tsx"
+   ],
+   "exportName": "CylinderGallery",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": false,
+   "preview": true,
+   "usage": "m-images"
+  },
+  {
+   "slug": "photo-album",
+   "name": "reactframe-photo-album",
+   "title": "Album photo à pages tournantes",
+   "description": "Un album relié qui s'ouvre et dont les pages tournent en 3D.",
+   "category": "images",
+   "file": "photo-album/photo-album.tsx",
+   "files": [
+    "photo-album/photo-album.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "PhotoAlbum",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": false,
+   "preview": true,
+   "usage": "m-images"
+  },
+  {
+   "slug": "expandable-row-table",
+   "name": "reactframe-expandable-row-table",
+   "title": "Commandes à lignes dépliables",
+   "description": "Chaque ligne s'ouvre sur ses articles, son suivi de livraison et son adresse.",
+   "category": "donnees",
+   "file": "expandable-row-table/expandable-row-table.tsx",
+   "files": [
+    "expandable-row-table/expandable-row-table.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "ExpandableRowTable",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-tableaux"
+  },
+  {
+   "slug": "frozen-columns-table",
+   "name": "reactframe-frozen-columns-table",
+   "title": "Tableau à colonnes figées",
+   "description": "Le tableau défile de côté pendant que la première colonne, les colonnes épinglées et le total restent en place.",
+   "category": "donnees",
+   "file": "frozen-columns-table/frozen-columns-table.tsx",
+   "files": [
+    "frozen-columns-table/frozen-columns-table.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "FrozenColumnsTable",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-tableaux"
+  },
+  {
+   "slug": "grouped-rows-table",
+   "name": "reactframe-grouped-rows-table",
+   "title": "Affaires groupées par étape",
+   "description": "Groupes repliables par étape ou par responsable, avec nombre, total, valeur pondérée et part.",
+   "category": "donnees",
+   "file": "grouped-rows-table/grouped-rows-table.tsx",
+   "files": [
+    "grouped-rows-table/grouped-rows-table.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "GroupedRowsTable",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-tableaux"
+  },
+  {
+   "slug": "virtualized-table",
+   "name": "reactframe-virtualized-table",
+   "title": "Tableau virtualisé de dix mille lignes",
+   "description": "Seules les lignes visibles sont rendues : recherche, tri et défilement restent fluides.",
+   "category": "donnees",
+   "file": "virtualized-table/virtualized-table.tsx",
+   "files": [
+    "virtualized-table/virtualized-table.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "VirtualizedTable",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-tableaux"
+  },
+  {
+   "slug": "marching-ants-line-chart",
+   "name": "reactframe-marching-ants-line-chart",
+   "title": "Courbe à mesurer au glisser",
+   "description": "On sélectionne une plage : contour en pointillés animés et statistiques de la plage.",
+   "category": "graphiques",
+   "file": "marching-ants-line-chart/marching-ants-line-chart.tsx",
+   "files": [
+    "marching-ants-line-chart/marching-ants-line-chart.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "MarchingAntsLineChart",
+   "dependencies": [],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "ghost-trail-line-chart",
+   "name": "reactframe-ghost-trail-line-chart",
+   "title": "Courbe à traces des périodes passées",
+   "description": "On feuillette les mois ; la courbe change de forme et laisse les précédentes en traces.",
+   "category": "graphiques",
+   "file": "ghost-trail-line-chart/ghost-trail-line-chart.tsx",
+   "files": [
+    "ghost-trail-line-chart/ghost-trail-line-chart.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "GhostTrailLineChart",
+   "dependencies": [],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "barcode-bar-chart",
+   "name": "reactframe-barcode-bar-chart",
+   "title": "Activité en code-barres",
+   "description": "Une ligne fine par heure sur une semaine, plus claire quand c'est chargé, avec une loupe au survol.",
+   "category": "graphiques",
+   "file": "barcode-bar-chart/barcode-bar-chart.tsx",
+   "files": [
+    "barcode-bar-chart/barcode-bar-chart.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "BarcodeBarChart",
+   "dependencies": [],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "liquid-fill-bar-chart",
+   "name": "reactframe-liquid-fill-bar-chart",
+   "title": "Quotas en barres liquides",
+   "description": "Chaque limite est un niveau de liquide qui ondule et rejoint sa nouvelle valeur.",
+   "category": "graphiques",
+   "file": "liquid-fill-bar-chart/liquid-fill-bar-chart.tsx",
+   "files": [
+    "liquid-fill-bar-chart/liquid-fill-bar-chart.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "LiquidFillBarChart",
+   "dependencies": [],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "orbit-radial-chart",
+   "name": "reactframe-orbit-radial-chart",
+   "title": "Objectifs en orbites",
+   "description": "Chaque anneau se ferme quand son objectif est atteint, avec un satellite qui tourne sur chaque piste.",
+   "category": "graphiques",
+   "file": "orbit-radial-chart/orbit-radial-chart.tsx",
+   "files": [
+    "orbit-radial-chart/orbit-radial-chart.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "OrbitRadialChart",
+   "dependencies": [],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "g-radial"
+  },
+  {
+   "slug": "petal-radar-chart",
+   "name": "reactframe-petal-radar-chart",
+   "title": "Radar en pétales",
+   "description": "Chaque score est un pétale, la référence en pointillés, et les pétales changent avec l'équipe choisie.",
+   "category": "graphiques",
+   "file": "petal-radar-chart/petal-radar-chart.tsx",
+   "files": [
+    "petal-radar-chart/petal-radar-chart.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "PetalRadarChart",
+   "dependencies": [],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "g-radar"
+  },
+  {
+   "slug": "constellation-scatter-plot",
+   "name": "reactframe-constellation-scatter-plot",
+   "title": "Nuage de points en constellations",
+   "description": "Les points de chaque segment sont reliés en constellation, avec filtres par segment.",
+   "category": "graphiques",
+   "file": "constellation-scatter-plot/constellation-scatter-plot.tsx",
+   "files": [
+    "constellation-scatter-plot/constellation-scatter-plot.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "ConstellationScatterPlot",
+   "dependencies": [],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "g-chaleur"
+  },
+  {
+   "slug": "gravity-bubble-chart",
+   "name": "reactframe-gravity-bubble-chart",
+   "title": "Bulles attirées par le pointeur",
+   "description": "Des bulles qui s'écartent et se regroupent, ensemble ou par équipe, accessibles au clavier.",
+   "category": "graphiques",
+   "file": "gravity-bubble-chart/gravity-bubble-chart.tsx",
+   "files": [
+    "gravity-bubble-chart/gravity-bubble-chart.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "GravityBubbleChart",
+   "dependencies": [],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "g-distributions"
+  },
+  {
+   "slug": "mini-segment-bar",
+   "name": "reactframe-mini-segment-bar",
+   "title": "Avancement en petits segments",
+   "description": "Une ligne de blocs par équipe, remplis selon le statut, avec un filtre pour en isoler un.",
+   "category": "graphiques",
+   "file": "mini-segment-bar/mini-segment-bar.tsx",
+   "files": [
+    "mini-segment-bar/mini-segment-bar.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "MiniSegmentBar",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "g-mini"
+  },
+  {
+   "slug": "image-box",
+   "name": "reactframe-image-box",
+   "title": "Carte image pour récit ou projet",
+   "description": "Trois mises en page, image qui s'anime au survol et lien souligné.",
+   "category": "images",
+   "file": "image-box/image-box.tsx",
+   "files": [
+    "image-box/image-box.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "ImageBox",
+   "dependencies": [
+    "lucide-react",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": false,
+   "preview": true,
+   "usage": "a-cartes"
+  },
+  {
+   "slug": "pixelate-hover-card",
+   "name": "reactframe-pixelate-hover-card",
+   "title": "Photo qui se pixellise au survol",
+   "description": "La photo se brise en mosaïque de pixels puis se recompose en une seconde image.",
+   "category": "images",
+   "file": "pixelate-hover-card/pixelate-hover-card.tsx",
+   "files": [
+    "pixelate-hover-card/pixelate-hover-card.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "PixelateHoverCard",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": false,
+   "preview": true,
+   "usage": "an-survol"
+  },
+  {
+   "slug": "distorted-photo-card",
+   "name": "reactframe-distorted-photo-card",
+   "title": "Photo à loupe liquide",
+   "description": "Une loupe WebGL suit le pointeur : l'image gonfle, ondule et se décale en couleurs.",
+   "category": "images",
+   "file": "distorted-photo-card/distorted-photo-card.tsx",
+   "files": [
+    "distorted-photo-card/distorted-photo-card.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "DistortedPhotoCard",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": false,
+   "preview": true,
+   "usage": "an-survol"
+  },
+  {
+   "slug": "color-reveal-grid",
+   "name": "reactframe-color-reveal-grid",
+   "title": "Grille noir et blanc qui se colore",
+   "description": "La couleur se répand depuis le point d'entrée du pointeur dans chaque tuile.",
+   "category": "images",
+   "file": "color-reveal-grid/color-reveal-grid.tsx",
+   "files": [
+    "color-reveal-grid/color-reveal-grid.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "ColorRevealGrid",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": false,
+   "preview": true,
+   "usage": "an-survol"
+  },
+  {
+   "slug": "project-status-tile",
+   "name": "reactframe-project-status-tile",
+   "title": "Tuile d'état de projet",
+   "description": "Santé modifiable, avancement par jalons, prochaine étape et équipe.",
+   "category": "tableaux",
+   "file": "project-status-tile/project-status-tile.tsx",
+   "files": [
+    "project-status-tile/project-status-tile.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "ProjectStatusTile",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "col-projets"
+  },
+  {
+   "slug": "contextual-hints-panel",
+   "name": "reactframe-contextual-hints-panel",
+   "title": "Panneau d'astuces contextuelles",
+   "description": "Les conseils suivent l'étape en cours ; on les marque comme appris et le panneau compte ce qui reste.",
+   "category": "ecrans",
+   "file": "contextual-hints-panel/contextual-hints-panel.tsx",
+   "files": [
+    "contextual-hints-panel/contextual-hints-panel.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "ContextualHintsPanel",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "r-infobulles"
+  },
+  {
+   "slug": "organization-chart",
+   "name": "reactframe-organization-chart",
+   "title": "Organigramme",
+   "description": "Des cartes de personnes reliées par des lignes ; les équipes s'ouvrent et se ferment.",
+   "category": "elements",
+   "file": "organization-chart/organization-chart.tsx",
+   "files": [
+    "organization-chart/organization-chart.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "OrganizationChart",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "n-arbres"
+  },
+  {
+   "slug": "transfer-list",
+   "name": "reactframe-transfer-list",
+   "title": "Liste de transfert",
+   "description": "Deux listes côte à côte pour passer des éléments de l'une à l'autre, avec recherche.",
+   "category": "elements",
+   "file": "transfer-list/transfer-list.tsx",
+   "files": [
+    "transfer-list/transfer-list.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "TransferList",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "f-listes"
+  },
+  {
+   "slug": "tree-table",
+   "name": "reactframe-tree-table",
+   "title": "Tableau en arborescence",
+   "description": "Des lignes imbriquées comme des fichiers dans des dossiers, avec totaux remontés.",
+   "category": "elements",
+   "file": "tree-table/tree-table.tsx",
+   "files": [
+    "tree-table/tree-table.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "TreeTable",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "n-arbres"
+  },
+  {
+   "slug": "list-group",
+   "name": "reactframe-list-group",
+   "title": "Groupe de lignes de réglages",
+   "description": "Icônes, descriptions, compteurs et ligne de suppression dans un cadre.",
+   "category": "elements",
+   "file": "list-group/list-group.tsx",
+   "files": [
+    "list-group/list-group.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "ListGroup",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "a-listes"
+  },
+  {
+   "slug": "image-shape-mask",
+   "name": "reactframe-image-shape-mask",
+   "title": "Image dans une forme",
+   "description": "L'image apparaît dans un cercle, une arche, un hexagone, une fleur ou une forme libre.",
+   "category": "images",
+   "file": "image-shape-mask/image-shape-mask.tsx",
+   "files": [
+    "image-shape-mask/image-shape-mask.tsx"
+   ],
+   "exportName": "ImageShapeMask",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "m-masques"
+  },
+  {
+   "slug": "typography-prose",
+   "name": "reactframe-typography-prose",
+   "title": "Styles de texte riche",
+   "description": "Titres, listes, citations, code, tableaux et touches pour un texte issu de Markdown.",
+   "category": "elements",
+   "file": "typography-prose/typography-prose.tsx",
+   "files": [
+    "typography-prose/typography-prose.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "TypographyProse",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "a-typographie"
+  },
+  {
+   "slug": "knob",
+   "name": "reactframe-knob",
+   "title": "Bouton rotatif",
+   "description": "Un cadran pour choisir une valeur, au glisser, à la molette ou au clavier.",
+   "category": "elements",
+   "file": "knob/knob.tsx",
+   "files": [
+    "knob/knob.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "Knob",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "f-curseurs"
+  },
+  {
+   "slug": "dual-range-slider",
+   "name": "reactframe-dual-range-slider",
+   "title": "Curseur de plage avec histogramme",
+   "description": "Deux poignées sur un histogramme : les barres de la plage s'allument et le nombre de résultats défile.",
+   "category": "elements",
+   "file": "dual-range-slider/dual-range-slider.tsx",
+   "files": [
+    "dual-range-slider/dual-range-slider.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "DualRangeSlider",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "f-curseurs"
+  },
+  {
+   "slug": "repeatable-field-group",
+   "name": "reactframe-repeatable-field-group",
+   "title": "Groupe de champs répétable",
+   "description": "On ajoute, retire et réordonne des lignes de champs.",
+   "category": "elements",
+   "file": "repeatable-field-group/repeatable-field-group.tsx",
+   "files": [
+    "repeatable-field-group/repeatable-field-group.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "RepeatableFieldGroup",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "f-formulaires"
+  },
+  {
+   "slug": "a-la-carte-plan-builder",
+   "name": "reactframe-a-la-carte-plan-builder",
+   "title": "Forfait à composer soi-même",
+   "description": "On coche des modules, on règle le nombre de sièges et le total suit, avec remises de lot.",
+   "category": "tarifs",
+   "file": "a-la-carte-plan-builder/a-la-carte-plan-builder.tsx",
+   "files": [
+    "a-la-carte-plan-builder/a-la-carte-plan-builder.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "ALaCartePlanBuilder",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-tarifs"
+  },
+  {
+   "slug": "credit-pack-picker",
+   "name": "reactframe-credit-pack-picker",
+   "title": "Choix d'un pack de crédits",
+   "description": "Des packs moins chers à l'unité, le solde après achat et ce que le pack permet de faire.",
+   "category": "tarifs",
+   "file": "credit-pack-picker/credit-pack-picker.tsx",
+   "files": [
+    "credit-pack-picker/credit-pack-picker.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "CreditPackPicker",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-tarifs"
+  },
+  {
+   "slug": "lifetime-deal-card",
+   "name": "reactframe-lifetime-deal-card",
+   "title": "Offre à vie",
+   "description": "Paliers de licence, prix barré, compte à rebours et places restantes.",
+   "category": "tarifs",
+   "file": "lifetime-deal-card/lifetime-deal-card.tsx",
+   "files": [
+    "lifetime-deal-card/lifetime-deal-card.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "LifetimeDealCard",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-tarifs"
+  },
+  {
+   "slug": "volume-tier-graph",
+   "name": "reactframe-volume-tier-graph",
+   "title": "Tarif par paliers en graphique",
+   "description": "Une courbe de prix en escalier avec un repère à glisser, en mode progressif ou par volume.",
+   "category": "tarifs",
+   "file": "volume-tier-graph/volume-tier-graph.tsx",
+   "files": [
+    "volume-tier-graph/volume-tier-graph.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "VolumeTierGraph",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-tarifs"
+  },
+  {
+   "slug": "flip-price-cards",
+   "name": "reactframe-flip-price-cards",
+   "title": "Cartes de prix qui se retournent",
+   "description": "Le prix au recto, le contenu de la formule au verso, révélé au survol ou au toucher.",
+   "category": "tarifs",
+   "file": "flip-price-cards/flip-price-cards.tsx",
+   "files": [
+    "flip-price-cards/flip-price-cards.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "FlipPriceCards",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-tarifs"
+  },
+  {
+   "slug": "hanging-price-tags",
+   "name": "reactframe-hanging-price-tags",
+   "title": "Étiquettes de prix suspendues",
+   "description": "Des formules suspendues à un fil qui se balancent au passage du pointeur.",
+   "category": "tarifs",
+   "file": "hanging-price-tags/hanging-price-tags.tsx",
+   "files": [
+    "hanging-price-tags/hanging-price-tags.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "HangingPriceTags",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-tarifs"
+  },
+  {
+   "slug": "split-screen-hero",
+   "name": "reactframe-split-screen-hero",
+   "title": "Héros en deux photos",
+   "description": "Deux photos pleine largeur se rejoignent ; la moitié sous le pointeur s'agrandit.",
+   "category": "heros",
+   "file": "split-screen-hero/split-screen-hero.tsx",
+   "files": [
+    "split-screen-hero/split-screen-hero.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "SplitScreenHero",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-heros"
+  },
+  {
+   "slug": "typewriter-search-hero",
+   "name": "reactframe-typewriter-search-hero",
+   "title": "Héros avec recherche qui s'écrit seule",
+   "description": "La barre tape des exemples de recherche, puis passe la main à une vraie recherche.",
+   "category": "heros",
+   "file": "typewriter-search-hero/typewriter-search-hero.tsx",
+   "files": [
+    "typewriter-search-hero/typewriter-search-hero.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "TypewriterSearchHero",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-heros"
+  },
+  {
+   "slug": "tile-flip-hero",
+   "name": "reactframe-tile-flip-hero",
+   "title": "Héros à tuiles qui se retournent",
+   "description": "La photo, découpée en tuiles, se retourne en vague pour révéler la suivante.",
+   "category": "heros",
+   "file": "tile-flip-hero/tile-flip-hero.tsx",
+   "files": [
+    "tile-flip-hero/tile-flip-hero.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "TileFlipHero",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-heros"
+  },
+  {
+   "slug": "portfolio-grid-block",
+   "name": "reactframe-portfolio-grid-block",
+   "title": "Grille de portfolio filtrable",
+   "description": "Tuiles larges et hautes, filtre à pilule glissante qui réorganise la grille, et détail du projet.",
+   "category": "sections",
+   "file": "portfolio-grid-block/portfolio-grid-block.tsx",
+   "files": [
+    "portfolio-grid-block/portfolio-grid-block.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "PortfolioGridBlock",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-fonctionnalites"
+  },
+  {
+   "slug": "content-section",
+   "name": "reactframe-content-section",
+   "title": "Article long avec sommaire collant",
+   "description": "Colonne latérale collante avec titre, temps de lecture et progression, chiffres clés et listes.",
+   "category": "sections",
+   "file": "content-section/content-section.tsx",
+   "files": [
+    "content-section/content-section.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "ContentSection",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-blog"
+  },
+  {
+   "slug": "open-roles-board",
+   "name": "reactframe-open-roles-board",
+   "title": "Offres d'emploi",
+   "description": "Recherche, services avec compteurs, télétravail ou sur site, postes groupés par équipe.",
+   "category": "sections",
+   "file": "open-roles-board/open-roles-board.tsx",
+   "files": [
+    "open-roles-board/open-roles-board.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "OpenRolesBoard",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-equipe"
+  },
+  {
+   "slug": "invoice-list",
+   "name": "reactframe-invoice-list",
+   "title": "Liste de factures avec ancienneté",
+   "description": "Onglets par statut avec totaux, barre d'ancienneté des impayés, sélection et relances.",
+   "category": "donnees",
+   "file": "invoice-list/invoice-list.tsx",
+   "files": [
+    "invoice-list/invoice-list.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "InvoiceList",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "co-factures"
+  },
+  {
+   "slug": "customer-snapshot-panel",
+   "name": "reactframe-customer-snapshot-panel",
+   "title": "Vue d'ensemble d'un compte client",
+   "description": "Revenu, santé, sièges et renouvellement, usage hebdomadaire, contacts, activité et notes.",
+   "category": "donnees",
+   "file": "customer-snapshot-panel/customer-snapshot-panel.tsx",
+   "files": [
+    "customer-snapshot-panel/customer-snapshot-panel.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "CustomerSnapshotPanel",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "col-crm"
+  },
+  {
+   "slug": "prompt-library",
+   "name": "reactframe-prompt-library",
+   "title": "Bibliothèque de consignes",
+   "description": "Consignes réutilisables par catégorie, avec recherche, tri populaires, récentes et favorites, et des champs à compléter surlignés.",
+   "category": "ia-ecrans",
+   "file": "prompt-library/prompt-library.tsx",
+   "files": [
+    "prompt-library/prompt-library.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "PromptLibrary",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-pages"
+  },
+  {
+   "slug": "chat-history-sidebar",
+   "name": "reactframe-chat-history-sidebar",
+   "title": "Historique de conversations IA",
+   "description": "La barre latérale d'une application de discussion : conversations groupées par date, épinglées en tête, dossiers de projet et compte.",
+   "category": "ia-ecrans",
+   "file": "chat-history-sidebar/chat-history-sidebar.tsx",
+   "files": [
+    "chat-history-sidebar/chat-history-sidebar.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "ChatHistorySidebar",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-conversation"
+  },
+  {
+   "slug": "execution-detail-view",
+   "name": "reactframe-execution-detail-view",
+   "title": "Détail d'une exécution d'agent",
+   "description": "Statut et totaux d'une exécution, chaque étape sur une frise avec sa durée, et l'entrée, la sortie ou le journal de l'étape choisie.",
+   "category": "ia-ecrans",
+   "file": "execution-detail-view/execution-detail-view.tsx",
+   "files": [
+    "execution-detail-view/execution-detail-view.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "ExecutionDetailView",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-raisonnement"
+  },
+  {
+   "slug": "bot-template-showcase",
+   "name": "reactframe-bot-template-showcase",
+   "title": "Galerie de modèles de bots",
+   "description": "Des bots prêts à l'emploi filtrés par équipe : on en ouvre un pour voir ses étapes, les outils qu'il relie et le temps qu'il fait gagner.",
+   "category": "ia-ecrans",
+   "file": "bot-template-showcase/bot-template-showcase.tsx",
+   "files": [
+    "bot-template-showcase/bot-template-showcase.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "BotTemplateShowcase",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-agents"
+  },
+  {
+   "slug": "operations-command-deck",
+   "name": "reactframe-operations-command-deck",
+   "title": "Poste de pilotage d'une flotte de bots",
+   "description": "Totaux en direct, courbe d'exécutions, alertes à traiter, ce que fait chaque bot et le fil d'activité, sur un seul écran.",
+   "category": "ia-ecrans",
+   "file": "operations-command-deck/operations-command-deck.tsx",
+   "files": [
+    "operations-command-deck/operations-command-deck.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "OperationsCommandDeck",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-agents"
+  },
+  {
+   "slug": "launch-phase-timeline",
+   "name": "reactframe-launch-phase-timeline",
+   "title": "Déploiement progressif d'une fonction IA",
+   "description": "Une courbe en escalier de la part d'utilisateurs servis, les contrôles que chaque phase doit passer, et retour arrière ou passage à la suite.",
+   "category": "ia-ecrans",
+   "file": "launch-phase-timeline/launch-phase-timeline.tsx",
+   "files": [
+    "launch-phase-timeline/launch-phase-timeline.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "LaunchPhaseTimeline",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-validation"
+  },
+  {
+   "slug": "quick-actions-grid",
+   "name": "reactframe-quick-actions-grid",
+   "title": "Grille d'actions rapides",
+   "description": "Des tuiles de raccourcis numérotées pour l'accueil d'une application, filtrables, avec les dernières actions.",
+   "category": "ecrans",
+   "file": "quick-actions-grid/quick-actions-grid.tsx",
+   "files": [
+    "quick-actions-grid/quick-actions-grid.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "QuickActionsGrid",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-tableaux-de-bord"
+  },
+  {
+   "slug": "usage-chart",
+   "name": "reactframe-usage-chart",
+   "title": "Consommation d'un forfait au compteur",
+   "description": "Barres empilées par source avec le budget quotidien, la projection en fin de cycle et l'alerte de dépassement.",
+   "category": "ecrans",
+   "file": "usage-chart/usage-chart.tsx",
+   "files": [
+    "usage-chart/usage-chart.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "UsageChart",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "r-progression"
+  },
+  {
+   "slug": "detail-screen",
+   "name": "reactframe-detail-screen",
+   "title": "Fiche client complète",
+   "description": "En-tête avec statut et actions, chiffres clés, onglets, champs modifiables, propriétaire, étiquettes et affaires en cours.",
+   "category": "ecrans",
+   "file": "detail-screen/detail-screen.tsx",
+   "files": [
+    "detail-screen/detail-screen.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "DetailScreen",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "col-crm"
+  },
+  {
+   "slug": "page-heading",
+   "name": "reactframe-page-heading",
+   "title": "En-tête de page d'application",
+   "description": "Fil d'Ariane, titre modifiable, statut et métadonnées, avec copie du lien, aperçu et publication.",
+   "category": "ecrans",
+   "file": "page-heading/page-heading.tsx",
+   "files": [
+    "page-heading/page-heading.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "PageHeading",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-coques"
+  },
+  {
+   "slug": "section-heading",
+   "name": "reactframe-section-heading",
+   "title": "En-tête de section avec projets",
+   "description": "Titre et compteur, onglets de filtre, recherche qui s'ouvre, tri et bascule grille ou liste.",
+   "category": "ecrans",
+   "file": "section-heading/section-heading.tsx",
+   "files": [
+    "section-heading/section-heading.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "SectionHeading",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-coques"
+  },
+  {
+   "slug": "card-heading",
+   "name": "reactframe-card-heading",
+   "title": "En-têtes de cartes",
+   "description": "Trois en-têtes de carte qui fonctionnent : une personne avec « Suivre », un chiffre avec sa période, un réglage avec interrupteur.",
+   "category": "ecrans",
+   "file": "card-heading/card-heading.tsx",
+   "files": [
+    "card-heading/card-heading.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "CardHeading",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-cartes"
+  },
+  {
+   "slug": "stacked-list",
+   "name": "reactframe-stacked-list",
+   "title": "Liste de contacts alphabétique",
+   "description": "Titres de lettres collants qui s'allument au défilement, index alphabétique sur le côté et recherche.",
+   "category": "ecrans",
+   "file": "stacked-list/stacked-list.tsx",
+   "files": [
+    "stacked-list/stacked-list.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "StackedList",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-listes"
+  },
+  {
+   "slug": "action-panel",
+   "name": "reactframe-action-panel",
+   "title": "Panneaux d'actions d'un compte",
+   "description": "Exporter ses données, double authentification, e-mail de facturation, transfert de propriété et départ confirmé par saisie.",
+   "category": "ecrans",
+   "file": "action-panel/action-panel.tsx",
+   "files": [
+    "action-panel/action-panel.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "ActionPanel",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-reglages"
+  },
+  {
+   "slug": "otp-verification-block",
+   "name": "reactframe-otp-verification-block",
+   "title": "Vérification en deux étapes",
+   "description": "Code par SMS, application ou e-mail, six cases à avance automatique, collage, renvoi minuté et code de secours.",
+   "category": "connexion",
+   "file": "otp-verification-block/otp-verification-block.tsx",
+   "files": [
+    "otp-verification-block/otp-verification-block.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "OtpVerificationBlock",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-connexion"
+  },
+  {
+   "slug": "reset-password-card",
+   "name": "reactframe-reset-password-card",
+   "title": "Nouveau mot de passe",
+   "description": "L'écran derrière un lien de réinitialisation : règles qui se cochent, confirmation et déconnexion des autres appareils.",
+   "category": "connexion",
+   "file": "reset-password-card/reset-password-card.tsx",
+   "files": [
+    "reset-password-card/reset-password-card.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "ResetPasswordCard",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-connexion"
+  },
+  {
+   "slug": "split-sign-in-testimonial",
+   "name": "reactframe-split-sign-in-testimonial",
+   "title": "Connexion en deux colonnes avec témoignage",
+   "description": "Formulaire avec clé d'accès et authentification unique d'un côté, témoignages qui défilent de l'autre.",
+   "category": "connexion",
+   "file": "split-sign-in-testimonial/split-sign-in-testimonial.tsx",
+   "files": [
+    "split-sign-in-testimonial/split-sign-in-testimonial.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "SplitSignInTestimonial",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-connexion"
+  },
+  {
+   "slug": "record-detail-drawer",
+   "name": "reactframe-record-detail-drawer",
+   "title": "Tableau de comptes avec tiroir de fiche",
+   "description": "Une ligne s'ouvre dans un tiroir à droite ; J et K passent au suivant ou au précédent, avec onglets et note.",
+   "category": "ecrans",
+   "file": "record-detail-drawer/record-detail-drawer.tsx",
+   "files": [
+    "record-detail-drawer/record-detail-drawer.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "RecordDetailDrawer",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "col-crm"
+  },
+  {
+   "slug": "feedback-rating-card",
+   "name": "reactframe-feedback-rating-card",
+   "title": "Carte de satisfaction NPS",
+   "description": "Note de 0 à 10 ou cinq visages, couleurs selon le profil, puis une question de suivi.",
+   "category": "ecrans",
+   "file": "feedback-rating-card/feedback-rating-card.tsx",
+   "files": [
+    "feedback-rating-card/feedback-rating-card.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "FeedbackRatingCard",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-notation"
+  },
+  {
+   "slug": "usage-limit-slider-card",
+   "name": "reactframe-usage-limit-slider-card",
+   "title": "Plafond de dépenses mensuel",
+   "description": "Un curseur montre la dépense par service, la projection du mois et les seuils d'alerte par e-mail.",
+   "category": "ecrans",
+   "file": "usage-limit-slider-card/usage-limit-slider-card.tsx",
+   "files": [
+    "usage-limit-slider-card/usage-limit-slider-card.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "UsageLimitSliderCard",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "co-abonnements"
+  },
+  {
+   "slug": "contacts-quick-list",
+   "name": "reactframe-contacts-quick-list",
+   "title": "Répertoire de contacts en deux volets",
+   "description": "Recherche, filtres favoris et en ligne, bandeau de favoris, liste A à Z et fiche avec actions.",
+   "category": "ecrans",
+   "file": "contacts-quick-list/contacts-quick-list.tsx",
+   "files": [
+    "contacts-quick-list/contacts-quick-list.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "ContactsQuickList",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "col-crm"
+  },
+  {
+   "slug": "time-off-request-panel",
+   "name": "reactframe-time-off-request-panel",
+   "title": "Demande de congés",
+   "description": "Soldes par type de congé, calendrier du mois avec jours fériés et absences, historique des demandes.",
+   "category": "ecrans",
+   "file": "time-off-request-panel/time-off-request-panel.tsx",
+   "files": [
+    "time-off-request-panel/time-off-request-panel.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "TimeOffRequestPanel",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "c-reservation"
+  },
+  {
+   "slug": "payroll-run-summary",
+   "name": "reactframe-payroll-run-summary",
+   "title": "Récapitulatif d'une paie",
+   "description": "Étapes du brouillon à la planification, totaux brut, net et charges, détail par service et contrôles avant validation.",
+   "category": "ecrans",
+   "file": "payroll-run-summary/payroll-run-summary.tsx",
+   "files": [
+    "payroll-run-summary/payroll-run-summary.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "PayrollRunSummary",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "co-factures"
+  },
+  {
+   "slug": "hiring-pipeline-board",
+   "name": "reactframe-hiring-pipeline-board",
+   "title": "Pipeline de recrutement",
+   "description": "Entonnoir des étapes, colonnes de candidats avec notes et sources, et déplacement au glisser ou au clavier.",
+   "category": "ecrans",
+   "file": "hiring-pipeline-board/hiring-pipeline-board.tsx",
+   "files": [
+    "hiring-pipeline-board/hiring-pipeline-board.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "HiringPipelineBoard",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "col-projets"
+  },
+  {
+   "slug": "money-transfer-form",
+   "name": "reactframe-money-transfer-form",
+   "title": "Virement en trois étapes",
+   "description": "Compte source, bénéficiaire enregistré ou nouveau, montant, rapidité et référence, puis vérification.",
+   "category": "ecrans",
+   "file": "money-transfer-form/money-transfer-form.tsx",
+   "files": [
+    "money-transfer-form/money-transfer-form.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "MoneyTransferForm",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "co-paiement"
+  },
+  {
+   "slug": "savings-goal-tracker",
+   "name": "reactframe-savings-goal-tracker",
+   "title": "Suivi d'objectifs d'épargne",
+   "description": "Onglets d'objectifs, solde qui défile, anneau d'avancement, projection et épargne automatique.",
+   "category": "ecrans",
+   "file": "savings-goal-tracker/savings-goal-tracker.tsx",
+   "files": [
+    "savings-goal-tracker/savings-goal-tracker.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "SavingsGoalTracker",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "co-portefeuille"
+  },
+  {
+   "slug": "product-highlight-block",
+   "name": "reactframe-product-highlight-block",
+   "title": "Produit mis en avant à points repères",
+   "description": "Une grande photo à repères numérotés synchronisés avec les atouts, options et ajout au panier.",
+   "category": "commerce",
+   "file": "product-highlight-block/product-highlight-block.tsx",
+   "files": [
+    "product-highlight-block/product-highlight-block.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "ProductHighlightBlock",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "co-produits"
+  },
+  {
+   "slug": "category-grid-block",
+   "name": "reactframe-category-grid-block",
+   "title": "Grille de catégories en bento",
+   "description": "Une grande tuile vedette et des tuiles de catégories avec leurs produits.",
+   "category": "commerce",
+   "file": "category-grid-block/category-grid-block.tsx",
+   "files": [
+    "category-grid-block/category-grid-block.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "CategoryGridBlock",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "co-produits"
+  },
+  {
+   "slug": "promo-banner-block",
+   "name": "reactframe-promo-banner-block",
+   "title": "Bannière de soldes",
+   "description": "Un titre qui monte mot à mot, un code promo à copier, un bouton et des produits en vignettes.",
+   "category": "commerce",
+   "file": "promo-banner-block/promo-banner-block.tsx",
+   "files": [
+    "promo-banner-block/promo-banner-block.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "PromoBannerBlock",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-appels"
+  },
+  {
+   "slug": "trust-badges-block",
+   "name": "reactframe-trust-badges-block",
+   "title": "Bandeau de réassurance",
+   "description": "Livraison, retours, garantie et paiement sécurisé, chacun ouvrant ses trois points, avec la note globale.",
+   "category": "commerce",
+   "file": "trust-badges-block/trust-badges-block.tsx",
+   "files": [
+    "trust-badges-block/trust-badges-block.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "TrustBadgesBlock",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "co-produits"
+  },
+  {
+   "slug": "related-products-block",
+   "name": "reactframe-related-products-block",
+   "title": "Produits associés",
+   "description": "« Vous aimerez aussi » : onglets produits similaires et compléments, carrousel aimanté et favoris.",
+   "category": "commerce",
+   "file": "related-products-block/related-products-block.tsx",
+   "files": [
+    "related-products-block/related-products-block.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "RelatedProductsBlock",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "co-produits"
+  },
+  {
+   "slug": "product-quick-view-block",
+   "name": "reactframe-product-quick-view-block",
+   "title": "Grille avec aperçu rapide",
+   "description": "Au survol, un bouton « Aperçu » ouvre une fenêtre avec galerie, options et ajout au panier.",
+   "category": "commerce",
+   "file": "product-quick-view-block/product-quick-view-block.tsx",
+   "files": [
+    "product-quick-view-block/product-quick-view-block.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "ProductQuickViewBlock",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "co-produits"
+  },
+  {
+   "slug": "gift-card-block",
+   "name": "reactframe-gift-card-block",
+   "title": "Carte cadeau à personnaliser",
+   "description": "Aperçu de la carte qui suit les saisies, quatre motifs, montant, destinataire et date d'envoi.",
+   "category": "commerce",
+   "file": "gift-card-block/gift-card-block.tsx",
+   "files": [
+    "gift-card-block/gift-card-block.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "GiftCardBlock",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "co-paiement"
+  },
+  {
+   "slug": "product-carousel-block",
+   "name": "reactframe-product-carousel-block",
+   "title": "Carrousel de produits vedettes",
+   "description": "Un produit par diapositive avec titre, caractéristiques, prix et progression de lecture.",
+   "category": "commerce",
+   "file": "product-carousel-block/product-carousel-block.tsx",
+   "files": [
+    "product-carousel-block/product-carousel-block.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "ProductCarouselBlock",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "m-carrousels"
+  },
+  {
+   "slug": "product-filters-sidebar",
+   "name": "reactframe-product-filters-sidebar",
+   "title": "Collection avec filtres latéraux",
+   "description": "Catégories avec compteurs, prix à deux poignées et histogramme, couleurs, notes et stock.",
+   "category": "commerce",
+   "file": "product-filters-sidebar/product-filters-sidebar.tsx",
+   "files": [
+    "product-filters-sidebar/product-filters-sidebar.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "ProductFiltersSidebar",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-filtres"
+  },
+  {
+   "slug": "order-bump-block",
+   "name": "reactframe-order-bump-block",
+   "title": "Offres complémentaires à la commande",
+   "description": "L'article principal et des offres uniques à cocher, avec le total qui se met à jour.",
+   "category": "commerce",
+   "file": "order-bump-block/order-bump-block.tsx",
+   "files": [
+    "order-bump-block/order-bump-block.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "OrderBumpBlock",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "co-paiement"
+  },
+  {
+   "slug": "free-shipping-progress-bar",
+   "name": "reactframe-free-shipping-progress-bar",
+   "title": "Barre de paliers du panier",
+   "description": "Livraison offerte, cadeau puis express sur une même piste, et les articles qui comblent l'écart.",
+   "category": "commerce",
+   "file": "free-shipping-progress-bar/free-shipping-progress-bar.tsx",
+   "files": [
+    "free-shipping-progress-bar/free-shipping-progress-bar.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "FreeShippingProgressBar",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-progression"
+  },
+  {
+   "slug": "upsell-cross-sell-block",
+   "name": "reactframe-upsell-cross-sell-block",
+   "title": "Montée en gamme après ajout",
+   "description": "Votre choix face à la version supérieure avec comparatif, et des compléments en lot.",
+   "category": "commerce",
+   "file": "upsell-cross-sell-block/upsell-cross-sell-block.tsx",
+   "files": [
+    "upsell-cross-sell-block/upsell-cross-sell-block.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "UpsellCrossSellBlock",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "co-produits"
+  },
+  {
+   "slug": "incentives-block",
+   "name": "reactframe-incentives-block",
+   "title": "Pourquoi acheter chez nous",
+   "description": "Un bandeau défilant d'avantages et quatre cartes : livraison, retours, emballage et service client.",
+   "category": "commerce",
+   "file": "incentives-block/incentives-block.tsx",
+   "files": [
+    "incentives-block/incentives-block.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "IncentivesBlock",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-fonctionnalites"
+  },
+  {
+   "slug": "order-history-block",
+   "name": "reactframe-order-history-block",
+   "title": "Historique des commandes",
+   "description": "Onglets par statut, recherche, cartes de commande avec suivi de livraison et racheter.",
+   "category": "commerce",
+   "file": "order-history-block/order-history-block.tsx",
+   "files": [
+    "order-history-block/order-history-block.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "OrderHistoryBlock",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "co-produits"
+  },
+  {
+   "slug": "product-features-block",
+   "name": "reactframe-product-features-block",
+   "title": "Visite des atouts d'un produit",
+   "description": "Une liste d'atouts qui défile toute seule avec sa photo, puis la fiche technique.",
+   "category": "commerce",
+   "file": "product-features-block/product-features-block.tsx",
+   "files": [
+    "product-features-block/product-features-block.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "ProductFeaturesBlock",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-fonctionnalites"
+  },
+  {
+   "slug": "product-reviews-block",
+   "name": "reactframe-product-reviews-block",
+   "title": "Avis clients d'un produit",
+   "description": "Note moyenne, tri, filtres par étoiles, photos et sujets, avis avec réponse de la boutique.",
+   "category": "commerce",
+   "file": "product-reviews-block/product-reviews-block.tsx",
+   "files": [
+    "product-reviews-block/product-reviews-block.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "ProductReviewsBlock",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-temoignages"
+  },
+  {
+   "slug": "store-navigation",
+   "name": "reactframe-store-navigation",
+   "title": "En-tête de boutique",
+   "description": "Bandeau d'annonce, méga-menu avec produit vedette, recherche, compte, favoris et panier.",
+   "category": "commerce",
+   "file": "store-navigation/store-navigation.tsx",
+   "files": [
+    "store-navigation/store-navigation.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "StoreNavigation",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-en-tetes"
+  },
+  {
+   "slug": "welcome-offer-modal",
+   "name": "reactframe-welcome-offer-modal",
+   "title": "Offre de bienvenue en trois étapes",
+   "description": "Au premier passage : choisir un avantage, laisser son e-mail, recevoir son code.",
+   "category": "commerce",
+   "file": "welcome-offer-modal/welcome-offer-modal.tsx",
+   "files": [
+    "welcome-offer-modal/welcome-offer-modal.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "WelcomeOfferModal",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "r-fenetres"
+  },
+  {
+   "slug": "cart-offer-modal",
+   "name": "reactframe-cart-offer-modal",
+   "title": "Ajout au panier avec offre groupée",
+   "description": "La fenêtre confirme l'article et montre combien en ajouter pour la remise suivante.",
+   "category": "commerce",
+   "file": "cart-offer-modal/cart-offer-modal.tsx",
+   "files": [
+    "cart-offer-modal/cart-offer-modal.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "CartOfferModal",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "co-paiement"
+  },
+  {
+   "slug": "newsletter-discount-modal",
+   "name": "reactframe-newsletter-discount-modal",
+   "title": "Inscription à la lettre avec remise",
+   "description": "Un numéro d'exemple, la fréquence, les centres d'intérêt et le code de bienvenue.",
+   "category": "commerce",
+   "file": "newsletter-discount-modal/newsletter-discount-modal.tsx",
+   "files": [
+    "newsletter-discount-modal/newsletter-discount-modal.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "NewsletterDiscountModal",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-newsletter"
+  },
+  {
+   "slug": "category-carousel",
+   "name": "reactframe-category-carousel",
+   "title": "Catégories en bulles défilantes",
+   "description": "Bulles photo qui défilent et s'aimantent, flèches, barre de progression et produits de la catégorie.",
+   "category": "commerce",
+   "file": "category-carousel/category-carousel.tsx",
+   "files": [
+    "category-carousel/category-carousel.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "CategoryCarousel",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "m-carrousels"
+  },
+  {
+   "slug": "featured-categories-banner",
+   "name": "reactframe-featured-categories-banner",
+   "title": "Bannière de catégories dépliables",
+   "description": "Le panneau ouvert s'agrandit avec sa photo, son titre et son lien ; les autres restent en bandes.",
+   "category": "commerce",
+   "file": "featured-categories-banner/featured-categories-banner.tsx",
+   "files": [
+    "featured-categories-banner/featured-categories-banner.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "FeaturedCategoriesBanner",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "co-produits"
+  },
+  {
+   "slug": "icon-category-nav",
+   "name": "reactframe-icon-category-nav",
+   "title": "Barre de catégories à icônes",
+   "description": "Garde autant de catégories que la largeur le permet, range le reste dans « Plus », avec soulignement glissant.",
+   "category": "commerce",
+   "file": "icon-category-nav/icon-category-nav.tsx",
+   "files": [
+    "icon-category-nav/icon-category-nav.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "IconCategoryNav",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-onglets"
+  },
+  {
+   "slug": "tabbed-product-list",
+   "name": "reactframe-tabbed-product-list",
+   "title": "Produits en onglets",
+   "description": "Meilleures ventes, nouveautés, promotions et mieux notés, chaque onglet avec son propre tri.",
+   "category": "commerce",
+   "file": "tabbed-product-list/tabbed-product-list.tsx",
+   "files": [
+    "tabbed-product-list/tabbed-product-list.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "TabbedProductList",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "co-produits"
+  },
+  {
+   "slug": "masonry-product-grid",
+   "name": "reactframe-masonry-product-grid",
+   "title": "Mur de produits en maçonnerie",
+   "description": "Photos de hauteurs variées, une carte de collection, des citations clients et des filtres.",
+   "category": "commerce",
+   "file": "masonry-product-grid/masonry-product-grid.tsx",
+   "files": [
+    "masonry-product-grid/masonry-product-grid.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "MasonryProductGrid",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "co-produits"
+  },
+  {
+   "slug": "product-list-rows",
+   "name": "reactframe-product-list-rows",
+   "title": "Liste de produits en lignes",
+   "description": "Photo, résumé, caractéristiques, note, stock, prix barré, quantité et ajout au panier par ligne.",
+   "category": "commerce",
+   "file": "product-list-rows/product-list-rows.tsx",
+   "files": [
+    "product-list-rows/product-list-rows.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "ProductListRows",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "co-produits"
+  },
+  {
+   "slug": "express-checkout-buttons",
+   "name": "reactframe-express-checkout-buttons",
+   "title": "Paiement express",
+   "description": "Portefeuille, carte enregistrée, paiement en quatre fois ou virement, chacun ouvrant sa feuille de paiement.",
+   "category": "commerce",
+   "file": "express-checkout-buttons/express-checkout-buttons.tsx",
+   "files": [
+    "express-checkout-buttons/express-checkout-buttons.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "ExpressCheckoutButtons",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "co-paiement"
+  },
+  {
+   "slug": "horizontal-filter-bar",
+   "name": "reactframe-horizontal-filter-bar",
+   "title": "Barre de filtres au-dessus des produits",
+   "description": "Menus catégorie, prix, couleur et note, bascules promotions et stock, et tri.",
+   "category": "commerce",
+   "file": "horizontal-filter-bar/horizontal-filter-bar.tsx",
+   "files": [
+    "horizontal-filter-bar/horizontal-filter-bar.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "HorizontalFilterBar",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-filtres"
+  },
+  {
+   "slug": "mobile-filter-modal",
+   "name": "reactframe-mobile-filter-modal",
+   "title": "Filtres en feuille mobile",
+   "description": "Un bouton flottant ouvre une feuille de filtres et de tri, pensée pour le téléphone.",
+   "category": "commerce",
+   "file": "mobile-filter-modal/mobile-filter-modal.tsx",
+   "files": [
+    "mobile-filter-modal/mobile-filter-modal.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "MobileFilterModal",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-filtres"
+  },
+  {
+   "slug": "rating-summary-breakdown",
+   "name": "reactframe-rating-summary-breakdown",
+   "title": "Synthèse des notes",
+   "description": "Note moyenne, répartition cliquable, recommandation, critères notés et sujets les plus cités.",
+   "category": "commerce",
+   "file": "rating-summary-breakdown/rating-summary-breakdown.tsx",
+   "files": [
+    "rating-summary-breakdown/rating-summary-breakdown.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "RatingSummaryBreakdown",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-notation"
+  },
+  {
+   "slug": "photo-review-gallery",
+   "name": "reactframe-photo-review-gallery",
+   "title": "Mur de photos clients",
+   "description": "Une mosaïque avec photo vedette et citation, filtres et visionneuse.",
+   "category": "commerce",
+   "file": "photo-review-gallery/photo-review-gallery.tsx",
+   "files": [
+    "photo-review-gallery/photo-review-gallery.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "PhotoReviewGallery",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "m-images"
+  },
+  {
+   "slug": "write-a-review-form",
+   "name": "reactframe-write-a-review-form",
+   "title": "Formulaire d'avis produit",
+   "description": "Note au survol, échelle de taille, titre, avis avec compteur, étiquettes rapides et aperçu en direct.",
+   "category": "commerce",
+   "file": "write-a-review-form/write-a-review-form.tsx",
+   "files": [
+    "write-a-review-form/write-a-review-form.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "WriteAReviewForm",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-formulaires"
+  },
+  {
+   "slug": "sticky-add-to-cart-bar",
+   "name": "reactframe-sticky-add-to-cart-bar",
+   "title": "Fiche produit avec barre d'achat collante",
+   "description": "Quand le bouton principal sort de l'écran, une barre flottante prend le relais.",
+   "category": "commerce",
+   "file": "sticky-add-to-cart-bar/sticky-add-to-cart-bar.tsx",
+   "files": [
+    "sticky-add-to-cart-bar/sticky-add-to-cart-bar.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "StickyAddToCartBar",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "co-produits"
+  },
+  {
+   "slug": "frequently-bought-together",
+   "name": "reactframe-frequently-bought-together",
+   "title": "Souvent achetés ensemble",
+   "description": "Le produit et ses compléments à cocher, avec la remise par palier et le total du lot.",
+   "category": "commerce",
+   "file": "frequently-bought-together/frequently-bought-together.tsx",
+   "files": [
+    "frequently-bought-together/frequently-bought-together.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "FrequentlyBoughtTogether",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "co-produits"
+  },
+  {
+   "slug": "recently-viewed-products",
+   "name": "reactframe-recently-viewed-products",
+   "title": "Produits vus récemment",
+   "description": "Un historique groupé par jour, avec baisses de prix et retours en stock signalés.",
+   "category": "commerce",
+   "file": "recently-viewed-products/recently-viewed-products.tsx",
+   "files": [
+    "recently-viewed-products/recently-viewed-products.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "RecentlyViewedProducts",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "co-produits"
+  },
+  {
+   "slug": "wishlist-drawer",
+   "name": "reactframe-wishlist-drawer",
+   "title": "Liste d'envies",
+   "description": "Des cœurs qui éclatent à l'ajout, un compteur qui rebondit et la liste des envies.",
+   "category": "commerce",
+   "file": "wishlist-drawer/wishlist-drawer.tsx",
+   "files": [
+    "wishlist-drawer/wishlist-drawer.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "WishlistDrawer",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "co-produits"
+  },
+  {
+   "slug": "low-stock-urgency-badge",
+   "name": "reactframe-low-stock-urgency-badge",
+   "title": "Pastilles de stock honnêtes",
+   "description": "En stock, se vend vite, plus que quelques-uns : la pastille suit le stock réel de chaque variante.",
+   "category": "commerce",
+   "file": "low-stock-urgency-badge/low-stock-urgency-badge.tsx",
+   "files": [
+    "low-stock-urgency-badge/low-stock-urgency-badge.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "LowStockUrgencyBadge",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "r-badges"
+  },
+  {
+   "slug": "shipping-estimator",
+   "name": "reactframe-shipping-estimator",
+   "title": "Estimation de livraison",
+   "description": "Seuil de livraison offerte, pays et code postal, puis délais et prix par mode.",
+   "category": "commerce",
+   "file": "shipping-estimator/shipping-estimator.tsx",
+   "files": [
+    "shipping-estimator/shipping-estimator.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "ShippingEstimator",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "co-produits"
+  },
+  {
+   "slug": "product-comparison-table",
+   "name": "reactframe-product-comparison-table",
+   "title": "Comparatif de produits",
+   "description": "En-tête collant avec photos et prix, sections repliables et « différences seulement ».",
+   "category": "commerce",
+   "file": "product-comparison-table/product-comparison-table.tsx",
+   "files": [
+    "product-comparison-table/product-comparison-table.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "ProductComparisonTable",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "co-produits"
+  },
+  {
+   "slug": "aurora-area-chart",
+   "name": "reactframe-aurora-area-chart",
+   "title": "Aires par source avec bascules",
+   "description": "Plusieurs sources en aires adoucies, bascules qui montrent les valeurs, et lecture au survol.",
+   "category": "graphiques",
+   "file": "aurora-area-chart/aurora-area-chart.tsx",
+   "files": [
+    "aurora-area-chart/aurora-area-chart.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "AuroraAreaChart",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": false,
+   "preview": true,
+   "usage": "g-aires"
+  },
+  {
+   "slug": "race-replay-line-chart",
+   "name": "reactframe-race-replay-line-chart",
+   "title": "Course de courbes à rejouer",
+   "description": "On lance la lecture et les courbes avancent mois par mois ; le meneur ressort et la vitesse se règle.",
+   "category": "graphiques",
+   "file": "race-replay-line-chart/race-replay-line-chart.tsx",
+   "files": [
+    "race-replay-line-chart/race-replay-line-chart.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "RaceReplayLineChart",
+   "dependencies": [],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "sticky-notes-wall",
+   "name": "reactframe-sticky-notes-wall",
+   "title": "Mur de notes adhésives",
+   "description": "Notes modifiables, déplaçables au pointeur ou au clavier, filtrées par catégorie.",
+   "category": "tableaux",
+   "file": "sticky-notes-wall/sticky-notes-wall.tsx",
+   "files": [
+    "sticky-notes-wall/sticky-notes-wall.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "StickyNotesWall",
+   "dependencies": [
+    "lucide-react",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "col-projets"
+  },
+  {
+   "slug": "whiteboard-canvas",
+   "name": "reactframe-whiteboard-canvas",
+   "title": "Tableau blanc",
+   "description": "Dessin à main levée, rectangles, ellipses, sélection, annuler et export SVG.",
+   "category": "tableaux",
+   "file": "whiteboard-canvas/whiteboard-canvas.tsx",
+   "files": [
+    "whiteboard-canvas/whiteboard-canvas.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "WhiteboardCanvas",
+   "dependencies": [
+    "lucide-react",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "col-projets"
+  },
+  {
+   "slug": "mood-board-canvas",
+   "name": "reactframe-mood-board-canvas",
+   "title": "Planche d'ambiance",
+   "description": "Tuiles d'images, de couleurs et de typographie, réordonnables et filtrables.",
+   "category": "tableaux",
+   "file": "mood-board-canvas/mood-board-canvas.tsx",
+   "files": [
+    "mood-board-canvas/mood-board-canvas.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "MoodBoardCanvas",
+   "dependencies": [
+    "lucide-react",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "col-projets"
+  },
+  {
+   "slug": "retro-board",
+   "name": "reactframe-retro-board",
+   "title": "Rétrospective d'équipe",
+   "description": "Colonnes de réflexion, tour de vote limité et actions à suivre.",
+   "category": "tableaux",
+   "file": "retro-board/retro-board.tsx",
+   "files": [
+    "retro-board/retro-board.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "RetroBoard",
+   "dependencies": [
+    "lucide-react",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "col-projets"
+  },
+  {
+   "slug": "feature-voting-board",
+   "name": "reactframe-feature-voting-board",
+   "title": "Vote sur les fonctionnalités",
+   "description": "Idées classées par votes réversibles, propositions et statut de livraison.",
+   "category": "tableaux",
+   "file": "feature-voting-board/feature-voting-board.tsx",
+   "files": [
+    "feature-voting-board/feature-voting-board.tsx",
+    "kit/use-mode.ts"
+   ],
+   "exportName": "FeatureVotingBoard",
+   "dependencies": [
+    "lucide-react",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "col-projets"
+  },
+  {
+   "slug": "threaded-replies",
+   "name": "reactframe-threaded-replies",
+   "title": "Fil de discussion imbriqué",
+   "description": "Réponses imbriquées, réactions, branches repliables et discussion à résoudre ou rouvrir.",
+   "category": "tableaux",
+   "file": "threaded-replies/threaded-replies.tsx",
+   "files": [
+    "threaded-replies/threaded-replies.tsx",
+    "kit/use-mode.ts",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "ThreadedReplies",
+   "dependencies": [
+    "lucide-react",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "col-commentaires"
+  }
+ ]
+}

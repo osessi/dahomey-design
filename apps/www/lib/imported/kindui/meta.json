@@ -1,0 +1,254 @@
+{
+ "id": "kindui",
+ "name": "Kind UI charts",
+ "homepage": "https://kindui.dev/docs/charts",
+ "licence": {
+  "spdx": "MIT",
+  "copyright": "Copyright (c) 2026 Bhavesh Chowdhury",
+  "url": "https://github.com/kind-ui/charts"
+ },
+ "page": {
+  "route": "graphiques-kind",
+  "title": "Graphiques Kind",
+  "section": "graphiques",
+  "icon": "chartKind",
+  "lead": "graphiques prêts à adapter, sur le paquet @kind-ui/charts (Recharts) : aires, barres, combinés, secteurs, radar, radial, nuages, cartes de chaleur, cascades, Sankey, histogrammes et boîtes à moustaches."
+ },
+ "preview": {
+  "size": "md",
+  "frame": [
+   640,
+   400
+  ]
+ },
+ "count": 10,
+ "categories": [
+  {
+   "id": "courbes",
+   "label": "Courbes et aires",
+   "count": 3
+  },
+  {
+   "id": "barres",
+   "label": "Barres",
+   "count": 2
+  },
+  {
+   "id": "parts",
+   "label": "Parts",
+   "count": 1
+  },
+  {
+   "id": "distributions",
+   "label": "Distributions",
+   "count": 3
+  },
+  {
+   "id": "flux",
+   "label": "Flux",
+   "count": 1
+  }
+ ],
+ "items": [
+  {
+   "slug": "area-chart",
+   "name": "kind-area-chart",
+   "title": "Area Chart",
+   "description": "Monthly visitors as one filled area, with a tooltip and legend.",
+   "category": "courbes",
+   "file": "area-chart.tsx",
+   "files": [
+    "area-chart.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@kind-ui/charts@0.5.1",
+    "recharts",
+    "motion"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "bar-chart",
+   "name": "kind-bar-chart",
+   "title": "Bar Chart",
+   "description": "Weekly orders across five locations, dimming the other bars on hover.",
+   "category": "barres",
+   "file": "bar-chart.tsx",
+   "files": [
+    "bar-chart.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@kind-ui/charts@0.5.1",
+    "recharts",
+    "motion"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "box-plot-chart",
+   "name": "kind-box-plot-chart",
+   "title": "Box Plot",
+   "description": "Response times for three pages, with quartiles, whiskers and outliers.",
+   "category": "distributions",
+   "file": "box-plot-chart.tsx",
+   "files": [
+    "box-plot-chart.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@kind-ui/charts@0.5.1",
+    "recharts",
+    "motion"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "g-distributions"
+  },
+  {
+   "slug": "combo-chart",
+   "name": "kind-combo-chart",
+   "title": "Combo Chart",
+   "description": "Shipped units as bars, with capacity as an area and a dashed target line.",
+   "category": "courbes",
+   "file": "combo-chart.tsx",
+   "files": [
+    "combo-chart.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@kind-ui/charts@0.5.1",
+    "recharts",
+    "motion"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "histogram-chart",
+   "name": "kind-histogram-chart",
+   "title": "Histogram",
+   "description": "Response times counted into five 40 ms intervals.",
+   "category": "distributions",
+   "file": "histogram-chart.tsx",
+   "files": [
+    "histogram-chart.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@kind-ui/charts@0.5.1",
+    "recharts",
+    "motion"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "g-distributions"
+  },
+  {
+   "slug": "line-chart",
+   "name": "kind-line-chart",
+   "title": "Line Chart",
+   "description": "Monthly visitors as one smooth line, with a tooltip and legend.",
+   "category": "courbes",
+   "file": "line-chart.tsx",
+   "files": [
+    "line-chart.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@kind-ui/charts@0.5.1",
+    "recharts",
+    "motion"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "radar-chart",
+   "name": "kind-radar-chart",
+   "title": "Radar Chart",
+   "description": "Two products scored on six traits out of 100, with a tooltip and a legend.",
+   "category": "parts",
+   "file": "radar-chart.tsx",
+   "files": [
+    "radar-chart.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@kind-ui/charts@0.5.1",
+    "recharts",
+    "motion"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "g-secteurs"
+  },
+  {
+   "slug": "sankey-chart",
+   "name": "kind-sankey-chart",
+   "title": "Sankey Chart",
+   "description": "Energy flowing from two sources through two zones to two uses.",
+   "category": "flux",
+   "file": "sankey-chart.tsx",
+   "files": [
+    "sankey-chart.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@kind-ui/charts@0.5.1",
+    "recharts",
+    "motion"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "g-flux"
+  },
+  {
+   "slug": "scatter-chart",
+   "name": "kind-scatter-chart",
+   "title": "Scatter Chart",
+   "description": "Task latency against acceptance rate for two groups of points.",
+   "category": "distributions",
+   "file": "scatter-chart.tsx",
+   "files": [
+    "scatter-chart.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@kind-ui/charts@0.5.1",
+    "recharts",
+    "motion"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "g-distributions"
+  },
+  {
+   "slug": "waterfall-chart",
+   "name": "kind-waterfall-chart",
+   "title": "Waterfall Chart",
+   "description": "Cash moving from a $120k opening balance to a $95k close.",
+   "category": "barres",
+   "file": "waterfall-chart.tsx",
+   "files": [
+    "waterfall-chart.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@kind-ui/charts@0.5.1",
+    "recharts",
+    "motion"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "g-barres"
+  }
+ ]
+}

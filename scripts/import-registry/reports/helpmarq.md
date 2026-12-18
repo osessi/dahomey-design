@@ -1,0 +1,310 @@
+# Helpmarq (ns-ui) import
+
+Source: https://design.helpmarq.com (https://design.helpmarq.com/r/registry.json). Licence: MIT, Copyright (c) 2026 Nikolas Sapalidis.
+
+| | count |
+| --- | --- |
+| items in the source registry | 542 |
+| imported | 541 |
+| flagged for review | 276 |
+| excluded | 1 |
+
+## Categories
+
+- Effets ASCII: 64
+- Formulaires: 49
+- Navigation: 42
+- Retours et états: 30
+- Chargement: 18
+- Données: 28
+- IA: 19
+- Texte et surfaces: 37
+- Interface: 167
+- Expressifs: 52
+- Sections: 35
+
+## Flagged for review
+
+Effects the house style forbids, kept as the source draws them until reviewed.
+
+- ns-background-ascii-caustics: canvas colours
+- ns-background-ascii-dither: canvas colours
+- ns-background-ascii-domain-walls: canvas colours
+- ns-background-ascii-flow: canvas colours
+- ns-background-ascii-force-chains: canvas colours
+- ns-background-ascii-nodal-lines: canvas colours
+- ns-background-ascii-voronoi-walls: canvas colours
+- ns-background-ascii-wake: canvas colours
+- ns-background-lloyd-relax: canvas colours
+- ns-background-truchet-weave: canvas colours
+- ns-banner-tear-stub: gradient
+- ns-barograph-drum-week: canvas colours
+- ns-bias-hysteresis: canvas colours
+- ns-bobbin-lace-pricking: canvas colours
+- ns-boxplot-ascii-whisker: canvas colours
+- ns-braze-capillary-fill: gradient, canvas colours
+- ns-breadcrumb-fold: gradient
+- ns-button-cooldown-heat: gradient
+- ns-button-glass: glass
+- ns-caddisfly-case-assembly: canvas colours
+- ns-card-dot-gain-screen: canvas colours
+- ns-cathode-stack-glow: canvas colours
+- ns-chargen-rom-slice: canvas colours
+- ns-chart-bar-dither: canvas colours
+- ns-chart-funnel-stage-drop: canvas colours
+- ns-chart-line-dither: canvas colours
+- ns-chart-radar-dither: canvas colours
+- ns-chart-ridgeline-terrain: canvas colours
+- ns-chart-scatter-ascii-bin: canvas colours
+- ns-chart-waterfall-ascii-step: canvas colours
+- ns-citation-grounding-hatch: glass
+- ns-cmm-probe-touch: canvas colours
+- ns-cockle-swell: glass, canvas colours
+- ns-compare-crack-seam: glass, canvas colours
+- ns-confirm-hold-ink: canvas colours
+- ns-confirm-slide-shatter: glass, canvas colours
+- ns-countdown-vapor-digits: canvas colours
+- ns-crack-arrest-hole: canvas colours
+- ns-curd-cut-whey: canvas colours
+- ns-cylinder-hillndale: canvas colours
+- ns-damask-float: glass, canvas colours
+- ns-date-picker-moon: canvas colours
+- ns-date-range-tape: gradient
+- ns-decatron-step-ring: gradient
+- ns-delta-frame-macroblock: canvas colours
+- ns-device-mockup-ascii-screen: canvas colours
+- ns-dew-coalesce: glow
+- ns-dial-moire: canvas colours
+- ns-diff-unified-viewer: gradient
+- ns-divider-mosaic-split: canvas colours
+- ns-divider-petscii-vu: canvas colours
+- ns-divider-telephone-cord-delam: canvas colours
+- ns-divider-teletext-mosaic: canvas colours
+- ns-dropdown-drape: canvas colours
+- ns-edge-burnish-glaze: gradient, canvas colours
+- ns-eink-waveform-ghost: canvas colours
+- ns-empty-state-braille-orbit: canvas colours
+- ns-empty-state-dashed: glow
+- ns-empty-state-mezzotint: canvas colours
+- ns-empty-state-survey: glow
+- ns-extrusion-die-cut: canvas colours
+- ns-fax-line-slip: canvas colours
+- ns-feature-grid-ascii-rule: canvas colours
+- ns-file-upload-thermal: canvas colours
+- ns-float-ribbon-draw: gradient, canvas colours
+- ns-floret-pack: glass
+- ns-flying-splice: gradient, canvas colours
+- ns-frazil-dam: gradient, canvas colours
+- ns-gallery-ascii-gradient-orientation: canvas colours
+- ns-gallery-coverflow-caustic: gradient, glass, canvas colours
+- ns-gather-marver: gradient, canvas colours
+- ns-glaze-crawl-heal: canvas colours
+- ns-glory-hole-cycle: gradient, canvas colours
+- ns-gluten-windowpane: gradient, canvas colours
+- ns-gravure-cell-wipe: canvas colours
+- ns-grid-magnetic-lattice: canvas colours
+- ns-grinding-chatter-lobes: gradient, canvas colours
+- ns-groove-pitch: canvas colours
+- ns-guardrail-interlock-keys: gradient
+- ns-helicorder-line-wrap: canvas colours
+- ns-hero-ascii-wordmark: canvas colours
+- ns-hero-dipole-field: canvas colours
+- ns-hero-long-exposure: canvas colours
+- ns-honeycomb-draw: canvas colours
+- ns-honing-crosshatch: canvas colours
+- ns-indicator-rack: gradient
+- ns-input-focus-membrane: canvas colours
+- ns-jacquard-card-chain: canvas colours
+- ns-kelvin-wake: canvas colours
+- ns-knife-edge-rack-focus: gradient, canvas colours
+- ns-knit-ladder-run: canvas colours
+- ns-lcd-response-smear: canvas colours
+- ns-lens-ascii-magnify: canvas colours
+- ns-loader-ascii-diffuse-fill: canvas colours
+- ns-loader-ink-blob: canvas colours
+- ns-map-choropleth-ascii: canvas colours
+- ns-masonry-ascii-settle: gradient, canvas colours
+- ns-melt-pond-drain: canvas colours
+- ns-meter-context-window: gradient
+- ns-meter-matrix-scan: canvas colours
+- ns-millstone-furrow-flow: gradient, canvas colours
+- ns-mudflow-levee-build: canvas colours
+- ns-nav-blue-noise-scrim: canvas colours
+- ns-nav-condense-rail: glass
+- ns-nav-overstrike-typewriter: canvas colours
+- ns-nav-site-condense: glass
+- ns-neon-tube-striation: canvas colours
+- ns-otp-reel: canvas colours
+- ns-parison-inflate: gradient, canvas colours
+- ns-password-strength-tide: canvas colours
+- ns-peen-coverage: canvas colours
+- ns-post-list-ascii-index: canvas colours
+- ns-press-register: glass
+- ns-pricing-scale: canvas colours
+- ns-profilometer-trace: canvas colours
+- ns-progress-nlq-overstrike: canvas colours
+- ns-progress-telegraph-log: gradient
+- ns-quoin-lockup: gradient
+- ns-range-light-transit: glow
+- ns-return-aviso: gradient
+- ns-reveal-ripple-tiles: canvas colours
+- ns-riso-drum-pass: gradient, canvas colours
+- ns-roller-break-reduce: gradient, canvas colours
+- ns-roller-occlusion: canvas colours
+- ns-ropewalk-lay-twist: canvas colours
+- ns-routing-slip: gradient
+- ns-screen-flood-stroke: canvas colours
+- ns-scroll-particle-tunnel: gradient, canvas colours
+- ns-scrubber-film-strip: gradient
+- ns-select-caustic: gradient, glass, canvas colours
+- ns-serving-mallet-wind: gradient, canvas colours
+- ns-shortcuts-cheat-sheet: glass
+- ns-signature-consent: canvas colours
+- ns-sinkhole-ravel: canvas colours
+- ns-skeleton-develop: gradient
+- ns-slate-gauge: gradient
+- ns-slider-loupe: canvas colours
+- ns-slump-mould-drape: canvas colours
+- ns-spall-face: canvas colours
+- ns-sparkline-automaton: canvas colours
+- ns-spectrogram-ascii-bands: canvas colours
+- ns-stat-tile-ascii-arrive: canvas colours
+- ns-stats-radar-sweep: gradient, canvas colours
+- ns-status-metaball-merge: canvas colours
+- ns-stepper-needle: canvas colours
+- ns-storey-pole: gradient
+- ns-streaming-retraction: gradient
+- ns-surface-glass: glass
+- ns-switch-frost: gradient, glass, canvas colours
+- ns-table-heat-shimmer: gradient, canvas colours
+- ns-timeline-changelog-wave: canvas colours
+- ns-toast-gravity-stack: gradient
+- ns-toner-fuse-streak: gradient, canvas colours
+- ns-tour-spotlight: gradient
+- ns-truncation-taper-fade: gradient
+- ns-truncation-word-count: gradient
+- ns-tufting-gun-loop-pile: canvas colours
+- ns-turbidite-graded-bed: canvas colours
+- ns-typing-indicator-trace: gradient
+- ns-validation-inline-wick: gradient
+- ns-venturi-ejector-draw: canvas colours
+- ns-warp-knit-tricot-lapping: canvas colours
+- ns-waveform-ascii-scrub: canvas colours
+- ns-agar-starve: canvas colours
+- ns-arc-ladder-climb: canvas colours
+- ns-ascii-engraving-contour: canvas colours
+- ns-ascii-globe-spin: canvas colours
+- ns-ascii-knot-volumetric: canvas colours
+- ns-ascii-torus-donut: canvas colours
+- ns-aspheric-turn-spiral: canvas colours
+- ns-background-ascii-plasma: canvas colours
+- ns-background-capillary-wick: canvas colours
+- ns-background-engine-turn-guilloche: canvas colours
+- ns-background-gradient-shader: canvas colours
+- ns-background-halftone-rosette: gradient
+- ns-background-text-branch-canopy: gradient, canvas colours
+- ns-bed-fluidize: canvas colours
+- ns-bitplane-cascade: canvas colours
+- ns-blade-stop: gradient, canvas colours
+- ns-border-chrome-ring: canvas colours
+- ns-border-electric-arc: glow
+- ns-brinicle-descent: gradient, canvas colours
+- ns-chart-area-aurora: canvas colours
+- ns-command-palette-orbit: gradient, glass, canvas colours
+- ns-crease-fall: glass
+- ns-cursor-sixel-reveal: canvas colours
+- ns-cursor-subpixel-fringe: canvas colours
+- ns-curtain-austrian-gather: gradient
+- ns-curtain-leader-countdown: canvas colours
+- ns-curtain-tab-diagonal: gradient
+- ns-curtain-traveler-draw: gradient
+- ns-dye-whorl: canvas colours
+- ns-ebb-flat: glass, canvas colours
+- ns-edge-yield: canvas colours
+- ns-edm-crater-field: canvas colours
+- ns-event-stream-vapor: gradient, canvas colours
+- ns-film-gate-weave: canvas colours
+- ns-flyback-tear: canvas colours
+- ns-foam-drain-coarsen: canvas colours
+- ns-foil-block: canvas colours
+- ns-forage-vein: canvas colours
+- ns-gallery-gantry-track: gradient
+- ns-granule-churn: canvas colours
+- ns-hero-404-quadrant-occlusion: canvas colours
+- ns-hero-ascii-eclipse: canvas colours
+- ns-hero-ascii-lichtenberg: canvas colours
+- ns-hero-ascii-rainfall: canvas colours
+- ns-hero-ascii-reaction-front: canvas colours
+- ns-hero-ascii-schlieren: canvas colours
+- ns-hero-ascii-shock-diamonds: canvas colours
+- ns-hero-ascii-terrain: canvas colours
+- ns-hero-ascii-tunnel: canvas colours
+- ns-hero-beam-glyph: canvas colours
+- ns-hero-burin-hatch: canvas colours
+- ns-hero-chart-recorder: canvas colours
+- ns-hero-cloth-type: canvas colours
+- ns-hero-faraday-wave-cell: canvas colours
+- ns-hero-glyph-silhouette-pack: glass, canvas colours
+- ns-hero-gravity-well: canvas colours
+- ns-hero-oscilloscope: canvas colours
+- ns-hero-penrose-inflate: glass, canvas colours
+- ns-hero-recursive-type: canvas colours
+- ns-hero-slice-comb: glass, canvas colours
+- ns-hero-text-ring-funnel: canvas colours
+- ns-hero-vortex-street: canvas colours
+- ns-interlace-field-comb: canvas colours
+- ns-joint-iron: canvas colours
+- ns-jominy-quench: gradient, canvas colours
+- ns-kamacite-etch: canvas colours
+- ns-kymograph-smoke-trace: canvas colours
+- ns-lamina-dome: canvas colours
+- ns-loader-loom-weave: canvas colours
+- ns-magazine-drop: gradient, glass, canvas colours
+- ns-magnetron-racetrack-sweep: canvas colours
+- ns-mailbag-hook-exchange: canvas colours
+- ns-murmur-shear: canvas colours
+- ns-not-found-attribute-clash: canvas colours
+- ns-not-found-knockout: canvas colours
+- ns-offset-fountain-split: canvas colours
+- ns-orb-web-construction: canvas colours
+- ns-pancake-lap: canvas colours
+- ns-photostat-reverse: canvas colours
+- ns-ping-shadow: canvas colours
+- ns-plasma-filament-wander: canvas colours
+- ns-reveal-cloth-unfurl: gradient
+- ns-rime-creep: canvas colours
+- ns-ring-graze: canvas colours
+- ns-ripple-migrate-slip: canvas colours
+- ns-roast-first-crack: canvas colours
+- ns-rolling-shutter-skew: canvas colours
+- ns-rosensweig-crest: canvas colours
+- ns-rupert-snap: canvas colours
+- ns-sand-lock: canvas colours
+- ns-scroll-defrost: gradient, canvas colours
+- ns-scroll-story-strata: canvas colours
+- ns-shakeout-crumble: glass, canvas colours
+- ns-shear-billow: canvas colours
+- ns-sieve-throw: glass, canvas colours
+- ns-slider-chladni-tune: canvas colours
+- ns-spark-test-id: canvas colours
+- ns-spiral-chute-accrete: canvas colours
+- ns-stack-step-carousel: canvas colours
+- ns-sticker-peel: gradient
+- ns-success-iron-filings: canvas colours
+- ns-success-nucleation: gradient, canvas colours
+- ns-termite-ventilation-shafts: canvas colours
+- ns-terrain-erosion-carve: canvas colours
+- ns-text-prism-split: gradient, glass
+- ns-thallus-siege: canvas colours
+- ns-transition-ascii-dissolve: gradient, canvas colours
+- ns-transition-panel-crumble: canvas colours
+- ns-tray-weep: canvas colours
+- ns-tricone-bit-teeth: canvas colours
+- ns-weir-crest: glass, canvas colours
+- ns-weld-pool: canvas colours
+- ns-winnow-chaff-drift: gradient, canvas colours
+
+## Excluded
+
+- does not type-check: error TS2307: Cannot find module '@react-three/fiber' or its corresponding type declarations. (1): hero-particles-webgl
+

@@ -1,0 +1,208 @@
+{
+ "id": "fibo",
+ "name": "fibo",
+ "homepage": "https://fibo.toribryan.com",
+ "licence": {
+  "spdx": "MIT",
+  "copyright": "Copyright (c) 2026 Tori Bryan",
+  "url": "https://github.com/toribryan/fibo/blob/46cf883deff8a459b5ffe90c5043e38621b32f16/LICENSE"
+ },
+ "page": {
+  "route": "fibo",
+  "title": "fibo",
+  "section": "composants",
+  "icon": "fibo",
+  "lead": "les composants propres au système fibo : une réglette de chapitres qui gonfle sous le pointeur, un avatar découpé comme un autocollant, un escargot en pixels qui patiente, une barre pour sauter aux messages non lus, une navigation flottante de téléphone, un plan du site lisible. Ses primitives, que Dahomey a déjà, s'installent avec eux."
+ },
+ "preview": {
+  "size": "md",
+  "interactive": true,
+  "categoryWidth": {
+   "avatars": 420,
+   "chargement": 380,
+   "conversation": 420,
+   "navigation": 420,
+   "visuels": 560
+  },
+  "categoryFrame": {
+   "navigation": [
+    420,
+    520
+   ]
+  },
+  "categorySize": {}
+ },
+ "count": 6,
+ "categories": [
+  {
+   "id": "avatars",
+   "label": "Avatars",
+   "count": 1
+  },
+  {
+   "id": "chargement",
+   "label": "Chargement",
+   "count": 1
+  },
+  {
+   "id": "conversation",
+   "label": "Conversation",
+   "count": 1
+  },
+  {
+   "id": "navigation",
+   "label": "Navigation",
+   "count": 2
+  },
+  {
+   "id": "visuels",
+   "label": "Visuels",
+   "count": 1
+  }
+ ],
+ "items": [
+  {
+   "slug": "floating-nav",
+   "name": "fibo-floating-nav",
+   "title": "Navigation flottante de téléphone",
+   "description": "Une pastille de destinations au bas d'un écran de téléphone, qui s'écarte quand on fait défiler.",
+   "category": "navigation",
+   "file": "ui/floating-nav.tsx",
+   "files": [
+    "ui/floating-nav.tsx"
+   ],
+   "exportName": "FloatingNav",
+   "dependencies": [
+    "class-variance-authority",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient",
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-docks"
+  },
+  {
+   "slug": "integration-visual",
+   "name": "fibo-integration-visual",
+   "title": "Moyeu et outils connectés",
+   "description": "Un moyeu et les outils branchés dessus, avec des impulsions qui courent le long des liaisons.",
+   "category": "visuels",
+   "file": "ui/integration-visual.tsx",
+   "files": [
+    "ui/integration-visual.tsx",
+    "lib/merge-refs.ts"
+   ],
+   "exportName": "IntegrationVisual",
+   "dependencies": [
+    "@base-ui/react",
+    "motion",
+    "class-variance-authority",
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "il-interface"
+  },
+  {
+   "slug": "jump-bar",
+   "name": "fibo-jump-bar",
+   "title": "Barre de saut aux messages non lus",
+   "description": "Emmène aux messages non lus, aux nouveaux messages plus bas ou au présent d'une conversation, avec « Marquer comme lu ».",
+   "category": "conversation",
+   "file": "ui/jump-bar.tsx",
+   "files": [
+    "ui/jump-bar.tsx",
+    "lib/format-count.ts"
+   ],
+   "exportName": "JumpBar",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "button"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "col-messagerie"
+  },
+  {
+   "slug": "pixel-snail",
+   "name": "fibo-pixel-snail",
+   "title": "Escargot en pixels qui patiente",
+   "description": "Un escargot en pixels d'une seule couleur qui rampe en boucle pendant un chargement.",
+   "category": "chargement",
+   "file": "ui/pixel-snail.tsx",
+   "files": [
+    "ui/pixel-snail.tsx",
+    "lib/merge-refs.ts",
+    "lib/use-media-query.ts"
+   ],
+   "exportName": "PixelSnail",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ch-interface"
+  },
+  {
+   "slug": "sticker-avatar",
+   "name": "fibo-sticker-avatar",
+   "title": "Avatar découpé en autocollant",
+   "description": "Un avatar découpé comme un autocollant, bord de papier qui suit sa forme, inclinaison propre à chaque nom et statut dit par la forme.",
+   "category": "avatars",
+   "file": "ui/sticker-avatar.tsx",
+   "files": [
+    "ui/sticker-avatar.tsx"
+   ],
+   "exportName": "StickerAvatar",
+   "dependencies": [],
+   "needs": [
+    "status-dot",
+    "count"
+   ],
+   "review": [
+    "glow",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "av-composants"
+  },
+  {
+   "slug": "sitemap",
+   "name": "fibo-sitemap",
+   "title": "Plan du site lisible",
+   "description": "Un plan du site pour les gens : recherche d'une page, choix populaires et toutes les destinations par usage, en colonnes ou en cartes sur téléphone.",
+   "category": "navigation",
+   "file": "blocks/sitemap/parts.tsx",
+   "files": [
+    "blocks/sitemap/data.ts",
+    "blocks/sitemap/parts.tsx",
+    "blocks/sitemap/sitemap.tsx"
+   ],
+   "exportName": "SitemapLayout",
+   "dependencies": [
+    "@base-ui/react",
+    "lucide-react"
+   ],
+   "needs": [
+    "button",
+    "input-group"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-sommaires"
+  }
+ ]
+}

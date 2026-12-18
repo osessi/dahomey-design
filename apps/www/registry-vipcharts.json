@@ -1,0 +1,2365 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dahomey",
+  "homepage": "https://design.dahomey.dev",
+  "items": [
+    {
+      "name": "vipc-utils",
+      "type": "registry:lib",
+      "title": "Utils",
+      "description": "Merges class names with tailwind-variants.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/ui/utils.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/ui/utils.ts"
+        },
+        {
+          "path": "registry/dahomey/vipcharts/kit/tv.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/kit/tv.ts"
+        }
+      ],
+      "meta": {
+        "title": "Utils",
+        "description": "Merges class names with tailwind-variants.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "interactifs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-motion",
+      "type": "registry:lib",
+      "title": "Motion",
+      "description": "Sets the easing curves and springs of animations.",
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/ui/motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/ui/motion.ts"
+        }
+      ],
+      "meta": {
+        "title": "Motion",
+        "description": "Sets the easing curves and springs of animations.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "interactifs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-animated-number",
+      "type": "registry:ui",
+      "title": "Animated Number",
+      "description": "Counts to a new number or slides the digits that change.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-motion.json",
+        "https://design.dahomey.dev/r/vipc-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/ui/animated-number.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/ui/animated-number.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Animated Number",
+        "description": "Counts to a new number or slides the digits that change.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "interactifs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "vipc-button-styles",
+      "type": "registry:ui",
+      "title": "Button Styles",
+      "description": "Sets the variants and sizes of buttons and button links.",
+      "dependencies": [
+        "class-variance-authority",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/ui/button-styles.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/ui/button-styles.tsx"
+        },
+        {
+          "path": "registry/dahomey/vipcharts/kit/tv.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/kit/tv.ts"
+        }
+      ],
+      "meta": {
+        "title": "Button Styles",
+        "description": "Sets the variants and sizes of buttons and button links.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "interactifs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-button",
+      "type": "registry:ui",
+      "title": "Button",
+      "description": "Triggers an action with primary, secondary, or destructive emphasis.",
+      "dependencies": [
+        "react-aria-components",
+        "tailwindcss-react-aria-components"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-button-styles.json",
+        "https://design.dahomey.dev/r/vipc-size.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/ui/button.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/ui/button.tsx"
+        }
+      ],
+      "css": {
+        "@plugin tailwindcss-react-aria-components": {}
+      },
+      "meta": {
+        "title": "Button",
+        "description": "Triggers an action with primary, secondary, or destructive emphasis.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "interactifs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-chart",
+      "type": "registry:ui",
+      "title": "Chart",
+      "description": "Frames a TanStack chart with shadcn chart colors and tooltip styles.",
+      "dependencies": [
+        "@tanstack/charts"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-motion.json",
+        "https://design.dahomey.dev/r/vipc-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/ui/chart.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/ui/chart.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Chart puts a frame around a TanStack Charts chart. It does not use the shadcn/ui chart API.",
+      "meta": {
+        "title": "Chart",
+        "description": "Frames a TanStack chart with shadcn chart colors and tooltip styles.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "interactifs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-hooks",
+      "type": "registry:ui",
+      "title": "Hooks",
+      "description": "Tracks a media query and the first client render.",
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/ui/hooks.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/ui/hooks.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Hooks",
+        "description": "Tracks a media query and the first client render.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "interactifs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-item-highlight",
+      "type": "registry:ui",
+      "title": "Item Highlight",
+      "description": "Moves one highlight to the hovered or focused item.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-hooks.json",
+        "https://design.dahomey.dev/r/vipc-motion.json",
+        "https://design.dahomey.dev/r/vipc-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/ui/item-highlight.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/ui/item-highlight.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Item Highlight",
+        "description": "Moves one highlight to the hovered or focused item.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "interactifs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-list-box",
+      "type": "registry:ui",
+      "title": "List Box",
+      "description": "Selects options from a list that stays visible.",
+      "dependencies": [
+        "react-aria-components",
+        "tailwindcss-react-aria-components"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-item-highlight.json",
+        "https://design.dahomey.dev/r/vipc-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/ui/list-box.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/ui/list-box.tsx"
+        }
+      ],
+      "css": {
+        "@plugin tailwindcss-react-aria-components": {}
+      },
+      "meta": {
+        "title": "List Box",
+        "description": "Selects options from a list that stays visible.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "interactifs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-menu",
+      "type": "registry:ui",
+      "title": "Menu",
+      "description": "Opens a list of actions from a trigger.",
+      "dependencies": [
+        "react-aria-components",
+        "tailwindcss-react-aria-components",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-hooks.json",
+        "https://design.dahomey.dev/r/vipc-item-highlight.json",
+        "https://design.dahomey.dev/r/vipc-list-box.json",
+        "https://design.dahomey.dev/r/vipc-popover.json",
+        "https://design.dahomey.dev/r/vipc-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/ui/menu.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/ui/menu.tsx"
+        }
+      ],
+      "css": {
+        "@plugin tailwindcss-react-aria-components": {}
+      },
+      "meta": {
+        "title": "Menu",
+        "description": "Opens a list of actions from a trigger.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "interactifs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-popover",
+      "type": "registry:ui",
+      "title": "Popover",
+      "description": "Shows content in a panel anchored to its trigger.",
+      "dependencies": [
+        "react-aria-components",
+        "tailwindcss-react-aria-components"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-size.json",
+        "https://design.dahomey.dev/r/vipc-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/ui/popover.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/ui/popover.tsx"
+        }
+      ],
+      "css": {
+        "@plugin tailwindcss-react-aria-components": {}
+      },
+      "meta": {
+        "title": "Popover",
+        "description": "Shows content in a panel anchored to its trigger.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "interactifs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-size",
+      "type": "registry:ui",
+      "title": "Size",
+      "description": "Sets one size scale for buttons, toggles, and their groups.",
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/ui/size.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/ui/size.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Size",
+        "description": "Sets one size scale for buttons, toggles, and their groups.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "interactifs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-toggle-button-group",
+      "type": "registry:ui",
+      "title": "Toggle Button Group",
+      "description": "Groups toggle buttons for one or more choices.",
+      "dependencies": [
+        "motion",
+        "react-aria-components",
+        "tailwindcss-react-aria-components"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-item-highlight.json",
+        "https://design.dahomey.dev/r/vipc-size.json",
+        "https://design.dahomey.dev/r/vipc-toggle-button.json",
+        "https://design.dahomey.dev/r/vipc-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/ui/toggle-button-group.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/ui/toggle-button-group.tsx"
+        }
+      ],
+      "css": {
+        "@plugin tailwindcss-react-aria-components": {}
+      },
+      "meta": {
+        "title": "Toggle Button Group",
+        "description": "Groups toggle buttons for one or more choices.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "interactifs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-toggle-button",
+      "type": "registry:ui",
+      "title": "Toggle Button",
+      "description": "Switches a button between selected and unselected states.",
+      "dependencies": [
+        "motion",
+        "react-aria-components",
+        "tailwindcss-react-aria-components",
+        "class-variance-authority",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-button-styles.json",
+        "https://design.dahomey.dev/r/vipc-motion.json",
+        "https://design.dahomey.dev/r/vipc-size.json",
+        "https://design.dahomey.dev/r/vipc-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/ui/toggle-button.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/ui/toggle-button.tsx"
+        },
+        {
+          "path": "registry/dahomey/vipcharts/kit/tv.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/kit/tv.ts"
+        }
+      ],
+      "css": {
+        "@plugin tailwindcss-react-aria-components": {}
+      },
+      "meta": {
+        "title": "Toggle Button",
+        "description": "Switches a button between selected and unselected states.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "interactifs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-chart-area-stacked",
+      "type": "registry:block",
+      "title": "Aires empilées",
+      "description": "Plusieurs séries empilées, pour lire le total et la part de chacune au fil des mois.",
+      "dependencies": [
+        "@tanstack/charts"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-chart.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/charts/chart-area-stacked.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/charts/chart-area-stacked.tsx"
+        }
+      ],
+      "docs": "Render <ChartAreaStacked /> from components/dahomey/vipcharts/charts/chart-area-stacked.tsx.",
+      "meta": {
+        "title": "Aires empilées",
+        "description": "Plusieurs séries empilées, pour lire le total et la part de chacune au fil des mois.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "aires",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-chart-area-expanded",
+      "type": "registry:block",
+      "title": "Aires à 100 %",
+      "description": "Les parts de chaque série ramenées à 100 % à chaque date.",
+      "dependencies": [
+        "@tanstack/charts"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-chart.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/charts/chart-area-expanded.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/charts/chart-area-expanded.tsx"
+        }
+      ],
+      "docs": "Render <ChartAreaExpanded /> from components/dahomey/vipcharts/charts/chart-area-expanded.tsx.",
+      "meta": {
+        "title": "Aires à 100 %",
+        "description": "Les parts de chaque série ramenées à 100 % à chaque date.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "aires",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-chart-area-range",
+      "type": "registry:block",
+      "title": "Aire de prévision",
+      "description": "Une courbe réelle, sa prévision en pointillés et une bande d'incertitude.",
+      "dependencies": [
+        "@tanstack/charts"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-chart.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/charts/chart-area-range.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/charts/chart-area-range.tsx"
+        }
+      ],
+      "docs": "Render <ChartAreaRange /> from components/dahomey/vipcharts/charts/chart-area-range.tsx.",
+      "meta": {
+        "title": "Aire de prévision",
+        "description": "Une courbe réelle, sa prévision en pointillés et une bande d'incertitude.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "aires",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-chart-area-interactive",
+      "type": "registry:block",
+      "title": "Aire à période choisie",
+      "description": "Une aire avec un sélecteur 7, 30 ou 90 jours qui recalcule le total affiché.",
+      "dependencies": [
+        "@tanstack/charts"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-animated-number.json",
+        "https://design.dahomey.dev/r/vipc-chart.json",
+        "https://design.dahomey.dev/r/vipc-toggle-button.json",
+        "https://design.dahomey.dev/r/vipc-toggle-button-group.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/charts/chart-area-interactive.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/charts/chart-area-interactive.tsx"
+        }
+      ],
+      "docs": "Render <ChartAreaInteractive /> from components/dahomey/vipcharts/charts/chart-area-interactive.tsx.",
+      "meta": {
+        "title": "Aire à période choisie",
+        "description": "Une aire avec un sélecteur 7, 30 ou 90 jours qui recalcule le total affiché.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "aires",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-chart-area-horizontal",
+      "type": "registry:block",
+      "title": "Aire horizontale",
+      "description": "Une aire qui court de haut en bas, pour les valeurs classées par équipe.",
+      "dependencies": [
+        "@tanstack/charts"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-chart.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/charts/chart-area-horizontal.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/charts/chart-area-horizontal.tsx"
+        }
+      ],
+      "docs": "Render <ChartAreaHorizontal /> from components/dahomey/vipcharts/charts/chart-area-horizontal.tsx.",
+      "meta": {
+        "title": "Aire horizontale",
+        "description": "Une aire qui court de haut en bas, pour les valeurs classées par équipe.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "aires",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-chart-streamgraph",
+      "type": "registry:block",
+      "title": "Flux empilé",
+      "description": "Des aires centrées sur un axe, qui montrent comment les volumes se déplacent d'une série à l'autre.",
+      "dependencies": [
+        "@tanstack/charts",
+        "d3-shape"
+      ],
+      "devDependencies": [
+        "@types/d3-shape@^3.2.0"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-chart.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/charts/chart-streamgraph.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/charts/chart-streamgraph.tsx"
+        }
+      ],
+      "docs": "Render <ChartStreamgraph /> from components/dahomey/vipcharts/charts/chart-streamgraph.tsx.",
+      "meta": {
+        "title": "Flux empilé",
+        "description": "Des aires centrées sur un axe, qui montrent comment les volumes se déplacent d'une série à l'autre.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "aires",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-chart-bar-horizontal",
+      "type": "registry:block",
+      "title": "Barres horizontales",
+      "description": "Des barres couchées, pour les catégories à libellé long.",
+      "dependencies": [
+        "@tanstack/charts"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-chart.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/charts/chart-bar-horizontal.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/charts/chart-bar-horizontal.tsx"
+        }
+      ],
+      "docs": "Render <ChartBarHorizontal /> from components/dahomey/vipcharts/charts/chart-bar-horizontal.tsx.",
+      "meta": {
+        "title": "Barres horizontales",
+        "description": "Des barres couchées, pour les catégories à libellé long.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "barres",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-chart-bar-multiple",
+      "type": "registry:block",
+      "title": "Barres groupées",
+      "description": "Deux séries côte à côte pour chaque mois.",
+      "dependencies": [
+        "@tanstack/charts"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-chart.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/charts/chart-bar-multiple.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/charts/chart-bar-multiple.tsx"
+        }
+      ],
+      "docs": "Render <ChartBarMultiple /> from components/dahomey/vipcharts/charts/chart-bar-multiple.tsx.",
+      "meta": {
+        "title": "Barres groupées",
+        "description": "Deux séries côte à côte pour chaque mois.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "barres",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-chart-bar-stacked",
+      "type": "registry:block",
+      "title": "Barres empilées",
+      "description": "Une barre par mois, découpée par série.",
+      "dependencies": [
+        "@tanstack/charts"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-chart.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/charts/chart-bar-stacked.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/charts/chart-bar-stacked.tsx"
+        }
+      ],
+      "docs": "Render <ChartBarStacked /> from components/dahomey/vipcharts/charts/chart-bar-stacked.tsx.",
+      "meta": {
+        "title": "Barres empilées",
+        "description": "Une barre par mois, découpée par série.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "barres",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-chart-bar-negative",
+      "type": "registry:block",
+      "title": "Barres positives et négatives",
+      "description": "Des écarts au-dessus et au-dessous de zéro, colorés selon le signe.",
+      "dependencies": [
+        "@tanstack/charts"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-chart.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/charts/chart-bar-negative.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/charts/chart-bar-negative.tsx"
+        }
+      ],
+      "docs": "Render <ChartBarNegative /> from components/dahomey/vipcharts/charts/chart-bar-negative.tsx.",
+      "meta": {
+        "title": "Barres positives et négatives",
+        "description": "Des écarts au-dessus et au-dessous de zéro, colorés selon le signe.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "barres",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-chart-bar-interactive",
+      "type": "registry:block",
+      "title": "Barres à série choisie",
+      "description": "Des barres quotidiennes avec un choix de série qui met à jour le total.",
+      "dependencies": [
+        "@tanstack/charts"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-animated-number.json",
+        "https://design.dahomey.dev/r/vipc-chart.json",
+        "https://design.dahomey.dev/r/vipc-toggle-button.json",
+        "https://design.dahomey.dev/r/vipc-toggle-button-group.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/charts/chart-bar-interactive.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/charts/chart-bar-interactive.tsx"
+        }
+      ],
+      "docs": "Render <ChartBarInteractive /> from components/dahomey/vipcharts/charts/chart-bar-interactive.tsx.",
+      "meta": {
+        "title": "Barres à série choisie",
+        "description": "Des barres quotidiennes avec un choix de série qui met à jour le total.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "barres",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-chart-bar-rank",
+      "type": "registry:block",
+      "title": "Classement en barres",
+      "description": "Des catégories triées de la plus grande à la plus petite, avec leur valeur.",
+      "dependencies": [
+        "@tanstack/charts"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-chart.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/charts/chart-bar-rank.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/charts/chart-bar-rank.tsx"
+        }
+      ],
+      "docs": "Render <ChartBarRank /> from components/dahomey/vipcharts/charts/chart-bar-rank.tsx.",
+      "meta": {
+        "title": "Classement en barres",
+        "description": "Des catégories triées de la plus grande à la plus petite, avec leur valeur.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "barres",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-chart-line-multiple",
+      "type": "registry:block",
+      "title": "Courbes multiples",
+      "description": "Deux séries sur le même axe du temps.",
+      "dependencies": [
+        "@tanstack/charts"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-chart.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/charts/chart-line-multiple.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/charts/chart-line-multiple.tsx"
+        }
+      ],
+      "docs": "Render <ChartLineMultiple /> from components/dahomey/vipcharts/charts/chart-line-multiple.tsx.",
+      "meta": {
+        "title": "Courbes multiples",
+        "description": "Deux séries sur le même axe du temps.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "courbes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-chart-line-dots",
+      "type": "registry:block",
+      "title": "Courbe à points",
+      "description": "Une courbe dont chaque mesure est marquée d'un point.",
+      "dependencies": [
+        "@tanstack/charts"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-chart.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/charts/chart-line-dots.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/charts/chart-line-dots.tsx"
+        }
+      ],
+      "docs": "Render <ChartLineDots /> from components/dahomey/vipcharts/charts/chart-line-dots.tsx.",
+      "meta": {
+        "title": "Courbe à points",
+        "description": "Une courbe dont chaque mesure est marquée d'un point.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "courbes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-chart-line-step",
+      "type": "registry:block",
+      "title": "Courbe en escalier",
+      "description": "Une valeur qui change par paliers (prix, quotas, versions).",
+      "dependencies": [
+        "@tanstack/charts",
+        "d3-shape"
+      ],
+      "devDependencies": [
+        "@types/d3-shape@^3.2.0"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-chart.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/charts/chart-line-step.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/charts/chart-line-step.tsx"
+        }
+      ],
+      "docs": "Render <ChartLineStep /> from components/dahomey/vipcharts/charts/chart-line-step.tsx.",
+      "meta": {
+        "title": "Courbe en escalier",
+        "description": "Une valeur qui change par paliers (prix, quotas, versions).",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "courbes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-chart-line-interactive",
+      "type": "registry:block",
+      "title": "Courbe à série choisie",
+      "description": "Une courbe avec un choix de série et son total.",
+      "dependencies": [
+        "@tanstack/charts"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-chart.json",
+        "https://design.dahomey.dev/r/vipc-toggle-button.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/charts/chart-line-interactive.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/charts/chart-line-interactive.tsx"
+        }
+      ],
+      "docs": "Render <ChartLineInteractive /> from components/dahomey/vipcharts/charts/chart-line-interactive.tsx.",
+      "meta": {
+        "title": "Courbe à série choisie",
+        "description": "Une courbe avec un choix de série et son total.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "courbes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-chart-line-difference",
+      "type": "registry:block",
+      "title": "Écart entre deux courbes",
+      "description": "Deux courbes et l'aire qui les sépare, colorée selon celle qui passe devant.",
+      "dependencies": [
+        "@tanstack/charts"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-chart.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/charts/chart-line-difference.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/charts/chart-line-difference.tsx"
+        }
+      ],
+      "docs": "Render <ChartLineDifference /> from components/dahomey/vipcharts/charts/chart-line-difference.tsx.",
+      "meta": {
+        "title": "Écart entre deux courbes",
+        "description": "Deux courbes et l'aire qui les sépare, colorée selon celle qui passe devant.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "courbes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-chart-annotations",
+      "type": "registry:block",
+      "title": "Courbe annotée",
+      "description": "Une courbe avec des repères et des notes sur les dates qui comptent.",
+      "dependencies": [
+        "@tanstack/charts"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-chart.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/charts/chart-annotations.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/charts/chart-annotations.tsx"
+        }
+      ],
+      "docs": "Render <ChartAnnotations /> from components/dahomey/vipcharts/charts/chart-annotations.tsx.",
+      "meta": {
+        "title": "Courbe annotée",
+        "description": "Une courbe avec des repères et des notes sur les dates qui comptent.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "courbes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-chart-pie-default",
+      "type": "registry:block",
+      "title": "Secteurs",
+      "description": "Les parts d'un total en secteurs, avec leur légende.",
+      "dependencies": [
+        "@tanstack/charts"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-chart.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/charts/chart-pie-default.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/charts/chart-pie-default.tsx"
+        }
+      ],
+      "docs": "Render <ChartPieDefault /> from components/dahomey/vipcharts/charts/chart-pie-default.tsx.",
+      "meta": {
+        "title": "Secteurs",
+        "description": "Les parts d'un total en secteurs, avec leur légende.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "parts",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-chart-pie-rounded",
+      "type": "registry:block",
+      "title": "Anneau à bouts arrondis",
+      "description": "Un anneau dont les segments sont séparés et arrondis.",
+      "dependencies": [
+        "@tanstack/charts"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-chart.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/charts/chart-pie-rounded.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/charts/chart-pie-rounded.tsx"
+        }
+      ],
+      "docs": "Render <ChartPieRounded /> from components/dahomey/vipcharts/charts/chart-pie-rounded.tsx.",
+      "meta": {
+        "title": "Anneau à bouts arrondis",
+        "description": "Un anneau dont les segments sont séparés et arrondis.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "parts",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-chart-radar-multiple",
+      "type": "registry:block",
+      "title": "Radar comparatif",
+      "description": "Deux profils superposés sur les mêmes axes.",
+      "dependencies": [
+        "@tanstack/charts",
+        "d3-shape"
+      ],
+      "devDependencies": [
+        "@types/d3-shape@^3.2.0"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-chart.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/charts/chart-radar-multiple.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/charts/chart-radar-multiple.tsx"
+        }
+      ],
+      "docs": "Render <ChartRadarMultiple /> from components/dahomey/vipcharts/charts/chart-radar-multiple.tsx.",
+      "meta": {
+        "title": "Radar comparatif",
+        "description": "Deux profils superposés sur les mêmes axes.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "parts",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-chart-radar-dots",
+      "type": "registry:block",
+      "title": "Radar à points",
+      "description": "Un profil sur plusieurs axes, chaque valeur marquée d'un point.",
+      "dependencies": [
+        "@tanstack/charts"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-chart.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/charts/chart-radar-dots.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/charts/chart-radar-dots.tsx"
+        }
+      ],
+      "docs": "Render <ChartRadarDots /> from components/dahomey/vipcharts/charts/chart-radar-dots.tsx.",
+      "meta": {
+        "title": "Radar à points",
+        "description": "Un profil sur plusieurs axes, chaque valeur marquée d'un point.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "parts",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-chart-radial-rose",
+      "type": "registry:block",
+      "title": "Rose des valeurs",
+      "description": "Des secteurs dont le rayon suit la valeur (diagramme de Nightingale).",
+      "dependencies": [
+        "@tanstack/charts"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-chart.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/charts/chart-radial-rose.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/charts/chart-radial-rose.tsx"
+        }
+      ],
+      "docs": "Render <ChartRadialRose /> from components/dahomey/vipcharts/charts/chart-radial-rose.tsx.",
+      "meta": {
+        "title": "Rose des valeurs",
+        "description": "Des secteurs dont le rayon suit la valeur (diagramme de Nightingale).",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "parts",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-chart-radial-rings",
+      "type": "registry:block",
+      "title": "Anneaux concentriques",
+      "description": "Plusieurs objectifs, un anneau chacun, autour du même centre.",
+      "dependencies": [
+        "@tanstack/charts"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-chart.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/charts/chart-radial-rings.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/charts/chart-radial-rings.tsx"
+        }
+      ],
+      "docs": "Render <ChartRadialRings /> from components/dahomey/vipcharts/charts/chart-radial-rings.tsx.",
+      "meta": {
+        "title": "Anneaux concentriques",
+        "description": "Plusieurs objectifs, un anneau chacun, autour du même centre.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "parts",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-chart-scatter-bubble",
+      "type": "registry:block",
+      "title": "Bulles",
+      "description": "Un nuage de points dont la taille porte une troisième valeur.",
+      "dependencies": [
+        "@tanstack/charts"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-chart.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/charts/chart-scatter-bubble.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/charts/chart-scatter-bubble.tsx"
+        }
+      ],
+      "docs": "Render <ChartScatterBubble /> from components/dahomey/vipcharts/charts/chart-scatter-bubble.tsx.",
+      "meta": {
+        "title": "Bulles",
+        "description": "Un nuage de points dont la taille porte une troisième valeur.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "nuages",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-chart-scatter-trend",
+      "type": "registry:block",
+      "title": "Nuage et tendance",
+      "description": "Un nuage de points et sa droite de régression.",
+      "dependencies": [
+        "@tanstack/charts"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-chart.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/charts/chart-scatter-trend.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/charts/chart-scatter-trend.tsx"
+        }
+      ],
+      "docs": "Render <ChartScatterTrend /> from components/dahomey/vipcharts/charts/chart-scatter-trend.tsx.",
+      "meta": {
+        "title": "Nuage et tendance",
+        "description": "Un nuage de points et sa droite de régression.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "nuages",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-chart-scatter-canvas",
+      "type": "registry:block",
+      "title": "Nuage dense",
+      "description": "Des milliers de points dessinés sur canvas, sans ralentir.",
+      "dependencies": [
+        "@tanstack/charts"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-chart.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/charts/chart-scatter-canvas.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/charts/chart-scatter-canvas.tsx"
+        }
+      ],
+      "docs": "Render <ChartScatterCanvas /> from components/dahomey/vipcharts/charts/chart-scatter-canvas.tsx.",
+      "meta": {
+        "title": "Nuage dense",
+        "description": "Des milliers de points dessinés sur canvas, sans ralentir.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "nuages",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-chart-time-bins",
+      "type": "registry:block",
+      "title": "Barres par tranche horaire",
+      "description": "Des événements regroupés par tranche de temps.",
+      "dependencies": [
+        "@tanstack/charts"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-chart.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/charts/chart-time-bins.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/charts/chart-time-bins.tsx"
+        }
+      ],
+      "docs": "Render <ChartTimeBins /> from components/dahomey/vipcharts/charts/chart-time-bins.tsx.",
+      "meta": {
+        "title": "Barres par tranche horaire",
+        "description": "Des événements regroupés par tranche de temps.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "barres",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-chart-beeswarm",
+      "type": "registry:block",
+      "title": "Essaim",
+      "description": "Chaque valeur est un point, poussé de côté pour ne pas en cacher un autre.",
+      "dependencies": [
+        "@tanstack/charts"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-chart.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/charts/chart-beeswarm.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/charts/chart-beeswarm.tsx"
+        }
+      ],
+      "docs": "Render <ChartBeeswarm /> from components/dahomey/vipcharts/charts/chart-beeswarm.tsx.",
+      "meta": {
+        "title": "Essaim",
+        "description": "Chaque valeur est un point, poussé de côté pour ne pas en cacher un autre.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "nuages",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-chart-violin",
+      "type": "registry:block",
+      "title": "Violons",
+      "description": "La forme de chaque distribution, sa médiane et ses quartiles.",
+      "dependencies": [
+        "@tanstack/charts"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-chart.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/charts/chart-violin.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/charts/chart-violin.tsx"
+        }
+      ],
+      "docs": "Render <ChartViolin /> from components/dahomey/vipcharts/charts/chart-violin.tsx.",
+      "meta": {
+        "title": "Violons",
+        "description": "La forme de chaque distribution, sa médiane et ses quartiles.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "distributions",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-chart-ridgeline",
+      "type": "registry:block",
+      "title": "Crêtes",
+      "description": "Des distributions empilées comme des lignes de crête, pour les comparer d'un coup d'œil.",
+      "dependencies": [
+        "@tanstack/charts"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-chart.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/charts/chart-ridgeline.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/charts/chart-ridgeline.tsx"
+        }
+      ],
+      "docs": "Render <ChartRidgeline /> from components/dahomey/vipcharts/charts/chart-ridgeline.tsx.",
+      "meta": {
+        "title": "Crêtes",
+        "description": "Des distributions empilées comme des lignes de crête, pour les comparer d'un coup d'œil.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "distributions",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-chart-ecdf",
+      "type": "registry:block",
+      "title": "Fonction de répartition",
+      "description": "La part cumulée des valeurs sous chaque seuil.",
+      "dependencies": [
+        "@tanstack/charts",
+        "d3-shape"
+      ],
+      "devDependencies": [
+        "@types/d3-shape@^3.2.0"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-chart.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/charts/chart-ecdf.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/charts/chart-ecdf.tsx"
+        }
+      ],
+      "docs": "Render <ChartEcdf /> from components/dahomey/vipcharts/charts/chart-ecdf.tsx.",
+      "meta": {
+        "title": "Fonction de répartition",
+        "description": "La part cumulée des valeurs sous chaque seuil.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "courbes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-chart-error-bars",
+      "type": "registry:block",
+      "title": "Barres d'erreur",
+      "description": "Des moyennes et leur intervalle de confiance.",
+      "dependencies": [
+        "@tanstack/charts"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-chart.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/charts/chart-error-bars.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/charts/chart-error-bars.tsx"
+        }
+      ],
+      "docs": "Render <ChartErrorBars /> from components/dahomey/vipcharts/charts/chart-error-bars.tsx.",
+      "meta": {
+        "title": "Barres d'erreur",
+        "description": "Des moyennes et leur intervalle de confiance.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "distributions",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-chart-heatmap-matrix",
+      "type": "registry:block",
+      "title": "Matrice de chaleur",
+      "description": "Deux catégories croisées en cases teintées selon la valeur.",
+      "dependencies": [
+        "@tanstack/charts"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-chart.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/charts/chart-heatmap-matrix.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/charts/chart-heatmap-matrix.tsx"
+        }
+      ],
+      "docs": "Render <ChartHeatmapMatrix /> from components/dahomey/vipcharts/charts/chart-heatmap-matrix.tsx.",
+      "meta": {
+        "title": "Matrice de chaleur",
+        "description": "Deux catégories croisées en cases teintées selon la valeur.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "nuages",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-chart-heatmap-binxy",
+      "type": "registry:block",
+      "title": "Carte de chaleur à deux axes",
+      "description": "Deux mesures croisées en cases teintées selon le nombre.",
+      "dependencies": [
+        "@tanstack/charts",
+        "d3-scale"
+      ],
+      "devDependencies": [
+        "@types/d3-scale@^4.0.9"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-chart.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/charts/chart-heatmap-binxy.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/charts/chart-heatmap-binxy.tsx"
+        }
+      ],
+      "docs": "Render <ChartHeatmapBinxy /> from components/dahomey/vipcharts/charts/chart-heatmap-binxy.tsx.",
+      "meta": {
+        "title": "Carte de chaleur à deux axes",
+        "description": "Deux mesures croisées en cases teintées selon le nombre.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "nuages",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-chart-hexbin",
+      "type": "registry:block",
+      "title": "Hexagones de densité",
+      "description": "Les points regroupés en hexagones teintés selon leur nombre.",
+      "dependencies": [
+        "@tanstack/charts",
+        "d3-scale"
+      ],
+      "devDependencies": [
+        "@types/d3-scale@^4.0.9"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-chart.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/charts/chart-hexbin.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/charts/chart-hexbin.tsx"
+        }
+      ],
+      "docs": "Render <ChartHexbin /> from components/dahomey/vipcharts/charts/chart-hexbin.tsx.",
+      "meta": {
+        "title": "Hexagones de densité",
+        "description": "Les points regroupés en hexagones teintés selon leur nombre.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "nuages",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-chart-density",
+      "type": "registry:block",
+      "title": "Densité",
+      "description": "La forme d'une distribution, lissée.",
+      "dependencies": [
+        "@tanstack/charts"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-chart.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/charts/chart-density.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/charts/chart-density.tsx"
+        }
+      ],
+      "docs": "Render <ChartDensity /> from components/dahomey/vipcharts/charts/chart-density.tsx.",
+      "meta": {
+        "title": "Densité",
+        "description": "La forme d'une distribution, lissée.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "nuages",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-chart-voronoi",
+      "type": "registry:block",
+      "title": "Voronoï",
+      "description": "Les cellules de proximité autour de chaque point.",
+      "dependencies": [
+        "@tanstack/charts"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-chart.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/charts/chart-voronoi.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/charts/chart-voronoi.tsx"
+        }
+      ],
+      "docs": "Render <ChartVoronoi /> from components/dahomey/vipcharts/charts/chart-voronoi.tsx.",
+      "meta": {
+        "title": "Voronoï",
+        "description": "Les cellules de proximité autour de chaque point.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "nuages",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-chart-geo",
+      "type": "registry:block",
+      "title": "Plan d'occupation",
+      "description": "Des zones dessinées sur un plan, teintées selon leur occupation.",
+      "dependencies": [
+        "@tanstack/charts",
+        "d3-geo",
+        "d3-scale"
+      ],
+      "devDependencies": [
+        "@types/d3-geo@^3.1.1",
+        "@types/d3-scale@^4.0.9"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-chart.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/charts/chart-geo.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/charts/chart-geo.tsx"
+        }
+      ],
+      "docs": "Render <ChartGeo /> from components/dahomey/vipcharts/charts/chart-geo.tsx.",
+      "meta": {
+        "title": "Plan d'occupation",
+        "description": "Des zones dessinées sur un plan, teintées selon leur occupation.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "nuages",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-chart-contour",
+      "type": "registry:block",
+      "title": "Lignes de niveau",
+      "description": "La densité d'un nuage dessinée en courbes de niveau.",
+      "dependencies": [
+        "@tanstack/charts"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-chart.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/charts/chart-contour.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/charts/chart-contour.tsx"
+        }
+      ],
+      "docs": "Render <ChartContour /> from components/dahomey/vipcharts/charts/chart-contour.tsx.",
+      "meta": {
+        "title": "Lignes de niveau",
+        "description": "La densité d'un nuage dessinée en courbes de niveau.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "nuages",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-chart-treemap",
+      "type": "registry:block",
+      "title": "Carte proportionnelle",
+      "description": "Des rectangles imbriqués dont l'aire suit la valeur.",
+      "dependencies": [
+        "@tanstack/charts"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-chart.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/charts/chart-treemap.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/charts/chart-treemap.tsx"
+        }
+      ],
+      "docs": "Render <ChartTreemap /> from components/dahomey/vipcharts/charts/chart-treemap.tsx.",
+      "meta": {
+        "title": "Carte proportionnelle",
+        "description": "Des rectangles imbriqués dont l'aire suit la valeur.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "parts",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-chart-sunburst",
+      "type": "registry:block",
+      "title": "Soleil hiérarchique",
+      "description": "Une hiérarchie en anneaux, du centre vers les feuilles.",
+      "dependencies": [
+        "@tanstack/charts"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-chart.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/charts/chart-sunburst.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/charts/chart-sunburst.tsx"
+        }
+      ],
+      "docs": "Render <ChartSunburst /> from components/dahomey/vipcharts/charts/chart-sunburst.tsx.",
+      "meta": {
+        "title": "Soleil hiérarchique",
+        "description": "Une hiérarchie en anneaux, du centre vers les feuilles.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "parts",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-chart-waffle",
+      "type": "registry:block",
+      "title": "Gaufre",
+      "description": "Cent cases colorées selon la part de chaque catégorie.",
+      "dependencies": [
+        "@tanstack/charts"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-chart.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/charts/chart-waffle.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/charts/chart-waffle.tsx"
+        }
+      ],
+      "docs": "Render <ChartWaffle /> from components/dahomey/vipcharts/charts/chart-waffle.tsx.",
+      "meta": {
+        "title": "Gaufre",
+        "description": "Cent cases colorées selon la part de chaque catégorie.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "parts",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-chart-mosaic",
+      "type": "registry:block",
+      "title": "Mosaïque",
+      "description": "Deux répartitions croisées en rectangles proportionnels.",
+      "dependencies": [
+        "@tanstack/charts"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-chart.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/charts/chart-mosaic.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/charts/chart-mosaic.tsx"
+        }
+      ],
+      "docs": "Render <ChartMosaic /> from components/dahomey/vipcharts/charts/chart-mosaic.tsx.",
+      "meta": {
+        "title": "Mosaïque",
+        "description": "Deux répartitions croisées en rectangles proportionnels.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "parts",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-chart-facet",
+      "type": "registry:block",
+      "title": "Petits multiples",
+      "description": "Le même graphique répété par catégorie, sur des axes communs.",
+      "dependencies": [
+        "@tanstack/charts"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-chart.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/charts/chart-facet.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/charts/chart-facet.tsx"
+        }
+      ],
+      "docs": "Render <ChartFacet /> from components/dahomey/vipcharts/charts/chart-facet.tsx.",
+      "meta": {
+        "title": "Petits multiples",
+        "description": "Le même graphique répété par catégorie, sur des axes communs.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "flux",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-chart-funnel",
+      "type": "registry:block",
+      "title": "Entonnoir de conversion",
+      "description": "Les étapes d'un parcours et la part qui passe de l'une à l'autre.",
+      "dependencies": [
+        "@tanstack/charts"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-chart.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/charts/chart-funnel.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/charts/chart-funnel.tsx"
+        }
+      ],
+      "docs": "Render <ChartFunnel /> from components/dahomey/vipcharts/charts/chart-funnel.tsx.",
+      "meta": {
+        "title": "Entonnoir de conversion",
+        "description": "Les étapes d'un parcours et la part qui passe de l'une à l'autre.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "barres",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-chart-tree",
+      "type": "registry:block",
+      "title": "Arbre",
+      "description": "Une hiérarchie en arbre, de la racine aux feuilles.",
+      "dependencies": [
+        "@tanstack/charts"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-chart.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/charts/chart-tree.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/charts/chart-tree.tsx"
+        }
+      ],
+      "docs": "Render <ChartTree /> from components/dahomey/vipcharts/charts/chart-tree.tsx.",
+      "meta": {
+        "title": "Arbre",
+        "description": "Une hiérarchie en arbre, de la racine aux feuilles.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "flux",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-chart-force",
+      "type": "registry:block",
+      "title": "Réseau",
+      "description": "Des nœuds et leurs liens, placés par simulation de forces.",
+      "dependencies": [
+        "@tanstack/charts"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-chart.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/charts/chart-force.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/charts/chart-force.tsx"
+        }
+      ],
+      "docs": "Render <ChartForce /> from components/dahomey/vipcharts/charts/chart-force.tsx.",
+      "meta": {
+        "title": "Réseau",
+        "description": "Des nœuds et leurs liens, placés par simulation de forces.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "flux",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-chart-candlestick",
+      "type": "registry:block",
+      "title": "Chandeliers",
+      "description": "Ouverture, clôture, plus haut et plus bas de chaque séance.",
+      "dependencies": [
+        "@tanstack/charts"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-chart.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/charts/chart-candlestick.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/charts/chart-candlestick.tsx"
+        }
+      ],
+      "docs": "Render <ChartCandlestick /> from components/dahomey/vipcharts/charts/chart-candlestick.tsx.",
+      "meta": {
+        "title": "Chandeliers",
+        "description": "Ouverture, clôture, plus haut et plus bas de chaque séance.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "courbes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-chart-bollinger",
+      "type": "registry:block",
+      "title": "Bandes de Bollinger",
+      "description": "Un cours, sa moyenne mobile et ses bandes d'écart.",
+      "dependencies": [
+        "@tanstack/charts"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-chart.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/charts/chart-bollinger.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/charts/chart-bollinger.tsx"
+        }
+      ],
+      "docs": "Render <ChartBollinger /> from components/dahomey/vipcharts/charts/chart-bollinger.tsx.",
+      "meta": {
+        "title": "Bandes de Bollinger",
+        "description": "Un cours, sa moyenne mobile et ses bandes d'écart.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "courbes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-chart-crosshair",
+      "type": "registry:block",
+      "title": "Réticule",
+      "description": "Une croix qui suit le pointeur et lit les deux axes.",
+      "dependencies": [
+        "@tanstack/charts"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-chart.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/charts/chart-crosshair.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/charts/chart-crosshair.tsx"
+        }
+      ],
+      "docs": "Render <ChartCrosshair /> from components/dahomey/vipcharts/charts/chart-crosshair.tsx.",
+      "meta": {
+        "title": "Réticule",
+        "description": "Une croix qui suit le pointeur et lit les deux axes.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "interactifs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-chart-zoom",
+      "type": "registry:block",
+      "title": "Zoom",
+      "description": "Un graphique qu'on agrandit à la molette ou au geste, et qu'on déplace.",
+      "dependencies": [
+        "@tanstack/charts"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-button.json",
+        "https://design.dahomey.dev/r/vipc-chart.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/charts/chart-zoom.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/charts/chart-zoom.tsx"
+        }
+      ],
+      "docs": "Render <ChartZoom /> from components/dahomey/vipcharts/charts/chart-zoom.tsx.",
+      "meta": {
+        "title": "Zoom",
+        "description": "Un graphique qu'on agrandit à la molette ou au geste, et qu'on déplace.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "interactifs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-chart-brush",
+      "type": "registry:block",
+      "title": "Brosse de sélection",
+      "description": "Un aperçu complet où l'on choisit la période à afficher en grand.",
+      "dependencies": [
+        "@tanstack/charts"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-button.json",
+        "https://design.dahomey.dev/r/vipc-chart.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/charts/chart-brush.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/charts/chart-brush.tsx"
+        }
+      ],
+      "docs": "Render <ChartBrush /> from components/dahomey/vipcharts/charts/chart-brush.tsx.",
+      "meta": {
+        "title": "Brosse de sélection",
+        "description": "Un aperçu complet où l'on choisit la période à afficher en grand.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "interactifs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-chart-selection-table",
+      "type": "registry:block",
+      "title": "Sélection et tableau",
+      "description": "Les points sélectionnés à la souris s'affichent dans un tableau.",
+      "dependencies": [
+        "@tanstack/charts"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-button.json",
+        "https://design.dahomey.dev/r/vipc-chart.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/charts/chart-selection-table.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/charts/chart-selection-table.tsx"
+        }
+      ],
+      "docs": "Render <ChartSelectionTable /> from components/dahomey/vipcharts/charts/chart-selection-table.tsx.",
+      "meta": {
+        "title": "Sélection et tableau",
+        "description": "Les points sélectionnés à la souris s'affichent dans un tableau.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "interactifs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-chart-tooltip",
+      "type": "registry:block",
+      "title": "Infobulle riche",
+      "description": "Une infobulle avec icônes, valeurs et écart à la période précédente.",
+      "dependencies": [
+        "@tanstack/charts",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-chart.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/charts/chart-tooltip.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/charts/chart-tooltip.tsx"
+        }
+      ],
+      "docs": "Render <ChartTooltip /> from components/dahomey/vipcharts/charts/chart-tooltip.tsx.",
+      "meta": {
+        "title": "Infobulle riche",
+        "description": "Une infobulle avec icônes, valeurs et écart à la période précédente.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "interactifs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-chart-color-legend",
+      "type": "registry:block",
+      "title": "Légende des séries",
+      "description": "Plusieurs courbes et la légende qui nomme chacune par sa couleur.",
+      "dependencies": [
+        "@tanstack/charts"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-chart.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/charts/chart-color-legend.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/charts/chart-color-legend.tsx"
+        }
+      ],
+      "docs": "Render <ChartColorLegend /> from components/dahomey/vipcharts/charts/chart-color-legend.tsx.",
+      "meta": {
+        "title": "Légende des séries",
+        "description": "Plusieurs courbes et la légende qui nomme chacune par sa couleur.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "interactifs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-chart-scrubber",
+      "type": "registry:block",
+      "title": "Curseur de lecture",
+      "description": "Une ligne qu'on fait glisser pour lire la valeur à chaque date.",
+      "dependencies": [
+        "@tanstack/charts"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-chart.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/charts/chart-scrubber.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/charts/chart-scrubber.tsx"
+        }
+      ],
+      "docs": "Render <ChartScrubber /> from components/dahomey/vipcharts/charts/chart-scrubber.tsx.",
+      "meta": {
+        "title": "Curseur de lecture",
+        "description": "Une ligne qu'on fait glisser pour lire la valeur à chaque date.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "interactifs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-chart-linked",
+      "type": "registry:block",
+      "title": "Graphiques liés",
+      "description": "Deux graphiques qui suivent le même pointeur.",
+      "dependencies": [
+        "@tanstack/charts"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-chart.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/charts/chart-linked.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/charts/chart-linked.tsx"
+        }
+      ],
+      "docs": "Render <ChartLinked /> from components/dahomey/vipcharts/charts/chart-linked.tsx.",
+      "meta": {
+        "title": "Graphiques liés",
+        "description": "Deux graphiques qui suivent le même pointeur.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "interactifs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    },
+    {
+      "name": "vipc-chart-export",
+      "type": "registry:block",
+      "title": "Export en image",
+      "description": "Un graphique qu'on télécharge en PNG ou en SVG.",
+      "dependencies": [
+        "@tanstack/charts",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/vipc-button.json",
+        "https://design.dahomey.dev/r/vipc-chart.json",
+        "https://design.dahomey.dev/r/vipc-menu.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/vipcharts/charts/chart-export.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/vipcharts/charts/chart-export.tsx"
+        }
+      ],
+      "docs": "Render <ChartExport /> from components/dahomey/vipcharts/charts/chart-export.tsx.",
+      "meta": {
+        "title": "Export en image",
+        "description": "Un graphique qu'on télécharge en PNG ou en SVG.",
+        "category": "graphiques",
+        "source": "vipcharts",
+        "family": "interactifs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 vip/ui contributors"
+      }
+    }
+  ]
+}

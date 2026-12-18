@@ -1,0 +1,83 @@
+/*
+ * Keyframes of the vip/ui collection (imported): each item ships its own in its css,
+ * this copy serves the site's previews.
+ */
+@keyframes border-beam-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes caret-breathe {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.25;
+  }
+}
+@keyframes progress-sweep {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(300%);
+  }
+}
+@keyframes skeleton-sweep {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(100%);
+  }
+}
+@keyframes text-shimmer-sweep {
+  0% {
+    transform: translateX(var(--shimmer-from, -65%));
+  }
+  75% {
+    transform: translateX(var(--shimmer-to, 65%));
+  }
+  100% {
+    transform: translateX(var(--shimmer-to, 65%));
+  }
+}
+@keyframes vip-edge-end {
+  from {
+    border-bottom-color: var(--color-border);
+  }
+  to {
+    border-bottom-color: transparent;
+  }
+}
+@keyframes vip-edge-start {
+  from {
+    border-top-color: transparent;
+  }
+  to {
+    border-top-color: var(--color-border);
+  }
+}
+@keyframes vip-sheet-backdrop {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes vip-sheet-stack {
+  from {
+    transform: translate(0px, 0px) scale(1);
+  }
+  to {
+    transform: translate(var(--sheet-stack-x, 0px), var(--sheet-stack-y, 0px)) scale(var(--sheet-stack-scale, 0.94));
+  }
+}
+/* The sheet turns scroll snapping off while it is dragged between its snap points. */
+[data-sheet-scroll][data-sheet-unsnapped] {
+  scroll-snap-type: none !important;
+}

@@ -1,0 +1,1232 @@
+{
+ "id": "chartory",
+ "name": "Chartory",
+ "homepage": "https://usechartory.com",
+ "licence": {
+  "spdx": "MIT",
+  "copyright": "Copyright (c) 2026 BEY AGENCY LTD",
+  "url": "https://github.com/chartory/charts/blob/d164438c38f92abbf5139f6712e7b6871f739833/LICENSE.md"
+ },
+ "page": {
+  "route": "chartory",
+  "title": "Chartory",
+  "section": "graphiques",
+  "icon": "chartory",
+  "lead": "types de graphiques que les autres collections n'ont pas, dessinés en SVG par leur propre moteur, mis en page d'après les données et animés à l'entrée."
+ },
+ "preview": {
+  "size": "lg",
+  "interactive": true
+ },
+ "count": 53,
+ "categories": [
+  {
+   "id": "comparer",
+   "label": "Comparer",
+   "count": 4
+  },
+  {
+   "id": "parts",
+   "label": "Parts d'un tout",
+   "count": 5
+  },
+  {
+   "id": "distributions",
+   "label": "Distributions",
+   "count": 8
+  },
+  {
+   "id": "temps",
+   "label": "Évolution dans le temps",
+   "count": 5
+  },
+  {
+   "id": "espace",
+   "label": "Espace et lieux",
+   "count": 8
+  },
+  {
+   "id": "relations",
+   "label": "Relations",
+   "count": 7
+  },
+  {
+   "id": "flux",
+   "label": "Flux entre étapes",
+   "count": 6
+  },
+  {
+   "id": "planning",
+   "label": "Planning et statuts",
+   "count": 10
+  }
+ ],
+ "items": [
+  {
+   "slug": "floating-range-bars",
+   "name": "chartory-floating-range-bars",
+   "title": "Barres de plages flottantes",
+   "description": "Une plage par élément, du début à la fin : créneaux de livraison de huit tournées, dans ou hors délai.",
+   "category": "distributions",
+   "file": "floating-range-bars.tsx",
+   "files": [
+    "floating-range-bars.tsx",
+    "charts/types/005-floating-range-bars/data.ts",
+    "charts/types/005-floating-range-bars/layout.ts"
+   ],
+   "exportName": "FloatingRangeBars",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "plot-floating"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "lollipop",
+   "name": "chartory-lollipop",
+   "title": "Graphique en sucettes",
+   "description": "Une barre fine terminée par un repère à la valeur : dépôts par région.",
+   "category": "comparer",
+   "file": "lollipop.tsx",
+   "files": [
+    "lollipop.tsx",
+    "charts/types/009-lollipop/data.ts",
+    "charts/types/009-lollipop/layout.ts"
+   ],
+   "exportName": "Lollipop",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "plot-lollipop"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "vertical-profile",
+   "name": "chartory-vertical-profile",
+   "title": "Profil vertical",
+   "description": "Une valeur lue le long d'une échelle, comme un profil de profondeur : rappel de deux modèles selon la longueur du contexte.",
+   "category": "distributions",
+   "file": "vertical-profile.tsx",
+   "files": [
+    "vertical-profile.tsx",
+    "charts/types/016-vertical-profile/data.ts",
+    "charts/types/016-vertical-profile/layout.ts"
+   ],
+   "exportName": "VerticalProfile",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "plot-profile"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "cells-matrix",
+   "name": "chartory-cells-matrix",
+   "title": "Matrice de cellules par groupes",
+   "description": "Des grappes de cellules croisant deux familles de catégories : requêtes par sujet et par équipe.",
+   "category": "relations",
+   "file": "cells-matrix.tsx",
+   "files": [
+    "cells-matrix.tsx",
+    "charts/types/027-cells-matrix/data.ts",
+    "charts/types/027-cells-matrix/layout.ts"
+   ],
+   "exportName": "CellsMatrix",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "plot-matrix"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-chaleur"
+  },
+  {
+   "slug": "hex-grid",
+   "name": "chartory-hex-grid",
+   "title": "Carte de clics en hexagones",
+   "description": "Où les clics s'accumulent sur une page, en hexagones : accueil, produit et paiement.",
+   "category": "espace",
+   "file": "hex-grid.tsx",
+   "files": [
+    "hex-grid.tsx",
+    "charts/types/028-hex-grid/data.ts",
+    "charts/types/028-hex-grid/layout.ts"
+   ],
+   "exportName": "HexGrid",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "plot-hexbin"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-chaleur"
+  },
+  {
+   "slug": "tile-map",
+   "name": "chartory-tile-map",
+   "title": "Carte en tuiles",
+   "description": "Des pays en tuiles égales, teintées selon la valeur : colis livrés dans 16 pays européens.",
+   "category": "espace",
+   "file": "tile-map.tsx",
+   "files": [
+    "tile-map.tsx",
+    "charts/types/029-tile-map/data.ts",
+    "charts/types/029-tile-map/layout.ts"
+   ],
+   "exportName": "TileMap",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "plot-tile-map"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-chaleur"
+  },
+  {
+   "slug": "packed-bubbles",
+   "name": "chartory-packed-bubbles",
+   "title": "Bulles groupées",
+   "description": "Des éléments en bulles de taille proportionnelle, colorées par la variation : volume par actif sur 24 h.",
+   "category": "parts",
+   "file": "packed-bubbles.tsx",
+   "files": [
+    "packed-bubbles.tsx",
+    "charts/types/035-packed-bubbles/data.ts",
+    "charts/types/035-packed-bubbles/layout.ts"
+   ],
+   "exportName": "PackedBubbles",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "plot-bubbles"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-secteurs"
+  },
+  {
+   "slug": "gantt",
+   "name": "chartory-gantt",
+   "title": "Diagramme de Gantt",
+   "description": "Qui est occupé quand, ligne par ligne : camions à six quais de 6 h à 14 h, avec le repère « maintenant ».",
+   "category": "planning",
+   "file": "gantt.tsx",
+   "files": [
+    "gantt.tsx",
+    "charts/types/037-gantt/data.ts",
+    "charts/types/037-gantt/layout.ts"
+   ],
+   "exportName": "Gantt",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "plot-gantt"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "c-vues"
+  },
+  {
+   "slug": "block-timeline",
+   "name": "chartory-block-timeline",
+   "title": "Feuille de route en blocs",
+   "description": "Les sujets de chaque équipe et leur état : livré, en cours, bloqué, prévu.",
+   "category": "planning",
+   "file": "block-timeline.tsx",
+   "files": [
+    "block-timeline.tsx",
+    "charts/types/038-block-timeline/data.ts",
+    "charts/types/038-block-timeline/layout.ts"
+   ],
+   "exportName": "BlockTimeline",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "plot-blocks"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "col-projets"
+  },
+  {
+   "slug": "orbit",
+   "name": "chartory-orbit",
+   "title": "Orbites par niveau",
+   "description": "Des niveaux autour d'un centre, avec la part d'actifs de chacun.",
+   "category": "relations",
+   "file": "orbit.tsx",
+   "files": [
+    "orbit.tsx",
+    "charts/types/041-orbit/data.ts",
+    "charts/types/041-orbit/layout.ts"
+   ],
+   "exportName": "Orbit",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "plot-orbits2"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-radial"
+  },
+  {
+   "slug": "chord",
+   "name": "chartory-chord",
+   "title": "Diagramme en cordes",
+   "description": "Les flux entre pairs, autour d'un cercle : volumes échangés entre cinq régions, entrées et sorties nettes.",
+   "category": "flux",
+   "file": "chord.tsx",
+   "files": [
+    "chord.tsx",
+    "charts/types/048-chord/data.ts",
+    "charts/types/048-chord/layout.ts"
+   ],
+   "exportName": "Chord",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "plot-chord"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-flux"
+  },
+  {
+   "slug": "parallel-coordinates",
+   "name": "chartory-parallel-coordinates",
+   "title": "Coordonnées parallèles",
+   "description": "Plusieurs éléments sur plusieurs mesures : cinq modèles sur la précision, la vitesse, le coût, la sûreté et le contexte.",
+   "category": "relations",
+   "file": "parallel-coordinates.tsx",
+   "files": [
+    "parallel-coordinates.tsx",
+    "charts/types/049-parallel-coordinates/data.ts",
+    "charts/types/049-parallel-coordinates/layout.ts"
+   ],
+   "exportName": "ParallelCoordinates",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "plot-parallel"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-distributions"
+  },
+  {
+   "slug": "spiral-year",
+   "name": "chartory-spiral-year",
+   "title": "Spirale de l'année",
+   "description": "Une année de semaines enroulée en spirale : activité hebdomadaire, semaine la plus forte et série en cours.",
+   "category": "temps",
+   "file": "spiral-year.tsx",
+   "files": [
+    "spiral-year.tsx",
+    "charts/types/051-spiral-year/data.ts",
+    "charts/types/051-spiral-year/layout.ts"
+   ],
+   "exportName": "SpiralYear",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "plot-spiral"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-radial"
+  },
+  {
+   "slug": "radial-hour-heatmap",
+   "name": "chartory-radial-hour-heatmap",
+   "title": "Carte de chaleur horaire en cadran",
+   "description": "Une semaine d'heures autour d'une horloge : livraisons par jour et par heure, créneau de pointe.",
+   "category": "planning",
+   "file": "radial-hour-heatmap.tsx",
+   "files": [
+    "radial-hour-heatmap.tsx",
+    "charts/types/052-radial-hour-heatmap/data.ts",
+    "charts/types/052-radial-hour-heatmap/layout.ts"
+   ],
+   "exportName": "RadialHourHeatmap",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "plot-radial-heat"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-chaleur"
+  },
+  {
+   "slug": "horizon",
+   "name": "chartory-horizon",
+   "title": "Graphique en horizon",
+   "description": "Plusieurs séries repliées en bandes fines : volatilité de quatre paires de devises face à leur moyenne.",
+   "category": "temps",
+   "file": "horizon.tsx",
+   "files": [
+    "horizon.tsx",
+    "charts/types/054-horizon/data.ts",
+    "charts/types/054-horizon/layout.ts"
+   ],
+   "exportName": "Horizon",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "plot-horizon"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-aires"
+  },
+  {
+   "slug": "renko",
+   "name": "chartory-renko",
+   "title": "Graphique Renko",
+   "description": "Un prix compté en briques fixes, hausses et baisses de 50 $.",
+   "category": "temps",
+   "file": "renko.tsx",
+   "files": [
+    "renko.tsx",
+    "charts/types/056-renko/data.ts",
+    "charts/types/056-renko/layout.ts"
+   ],
+   "exportName": "Renko",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "plot-renko"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-finance"
+  },
+  {
+   "slug": "route-line",
+   "name": "chartory-route-line",
+   "title": "Ligne de tournée",
+   "description": "Une tournée arrêt par arrêt, faits et à venir, avec la position actuelle.",
+   "category": "espace",
+   "file": "route-line.tsx",
+   "files": [
+    "route-line.tsx",
+    "charts/types/057-route-line/data.ts",
+    "charts/types/057-route-line/layout.ts"
+   ],
+   "exportName": "RouteLine",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "plot-metro"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-chronologies"
+  },
+  {
+   "slug": "yard-map",
+   "name": "chartory-yard-map",
+   "title": "Plan de cour de quais",
+   "description": "Chaque porte de quai et ce qui s'y trouve : chargement, chargé, frigorifique, en attente.",
+   "category": "espace",
+   "file": "yard-map.tsx",
+   "files": [
+    "yard-map.tsx",
+    "charts/types/058-yard-map/data.ts",
+    "charts/types/058-yard-map/layout.ts"
+   ],
+   "exportName": "YardMap",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "plot-yard"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-statuts"
+  },
+  {
+   "slug": "shelf-planogram",
+   "name": "chartory-shelf-planogram",
+   "title": "Planogramme de rayon",
+   "description": "Des étagères, facing par facing, avec le niveau de stock de chaque produit.",
+   "category": "espace",
+   "file": "shelf-planogram.tsx",
+   "files": [
+    "shelf-planogram.tsx",
+    "charts/types/059-shelf-planogram/data.ts",
+    "charts/types/059-shelf-planogram/layout.ts"
+   ],
+   "exportName": "ShelfPlanogram",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "plot-shelf"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "co-produits"
+  },
+  {
+   "slug": "gains-curve",
+   "name": "chartory-gains-curve",
+   "title": "Courbe de gain",
+   "description": "Ce qu'un modèle trouve dans ses premiers choix face au hasard : 20 % des comptes portent 61 % des départs.",
+   "category": "distributions",
+   "file": "gains-curve.tsx",
+   "files": [
+    "gains-curve.tsx",
+    "charts/types/060-gains-curve/data.ts",
+    "charts/types/060-gains-curve/layout.ts"
+   ],
+   "exportName": "GainsCurve",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "plot-curve-ref"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "event-barcode",
+   "name": "chartory-event-barcode",
+   "title": "Code-barres d'évènements",
+   "description": "Chaque évènement en trait fin, par service, sur 24 heures : correct, lent, en erreur.",
+   "category": "planning",
+   "file": "event-barcode.tsx",
+   "files": [
+    "event-barcode.tsx",
+    "charts/types/061-event-barcode/data.ts",
+    "charts/types/061-event-barcode/layout.ts"
+   ],
+   "exportName": "EventBarcode",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "plot-barcode"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "d-journaux"
+  },
+  {
+   "slug": "rate-dot-plot",
+   "name": "chartory-rate-dot-plot",
+   "title": "Nuage de prévisions par année",
+   "description": "L'avis de chaque membre, année par année, avec la médiane.",
+   "category": "distributions",
+   "file": "rate-dot-plot.tsx",
+   "files": [
+    "rate-dot-plot.tsx",
+    "charts/types/062-rate-dot-plot/data.ts",
+    "charts/types/062-rate-dot-plot/layout.ts"
+   ],
+   "exportName": "RateDotPlot",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "plot-rate-dots"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-distributions"
+  },
+  {
+   "slug": "likert",
+   "name": "chartory-likert",
+   "title": "Échelle de Likert",
+   "description": "D'accord ou pas, affirmation par affirmation, centré sur l'avis neutre.",
+   "category": "distributions",
+   "file": "likert.tsx",
+   "files": [
+    "likert.tsx",
+    "charts/types/063-likert/data.ts",
+    "charts/types/063-likert/layout.ts"
+   ],
+   "exportName": "Likert",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "plot-likert"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "arc-diagram",
+   "name": "chartory-arc-diagram",
+   "title": "Diagramme en arcs",
+   "description": "Les flux entre groupes, en arcs au-dessus d'une ligne.",
+   "category": "relations",
+   "file": "arc-diagram.tsx",
+   "files": [
+    "arc-diagram.tsx",
+    "charts/types/064-arc-diagram/data.ts",
+    "charts/types/064-arc-diagram/layout.ts"
+   ],
+   "exportName": "ArcDiagram",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "plot-arc-diagram"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-flux"
+  },
+  {
+   "slug": "ring-grid",
+   "name": "chartory-ring-grid",
+   "title": "Grille d'anneaux par site",
+   "description": "Un petit anneau par site, en grille : taux d'expédition le jour même de huit sites.",
+   "category": "comparer",
+   "file": "ring-grid.tsx",
+   "files": [
+    "ring-grid.tsx",
+    "charts/types/065-ring-grid/data.ts",
+    "charts/types/065-ring-grid/layout.ts"
+   ],
+   "exportName": "RingGrid",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "plot-ring-grid"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-radial"
+  },
+  {
+   "slug": "marey-schedule",
+   "name": "chartory-marey-schedule",
+   "title": "Horaire de Marey",
+   "description": "Des véhicules qui avancent d'arrêt en arrêt, face au plan prévu.",
+   "category": "planning",
+   "file": "marey-schedule.tsx",
+   "files": [
+    "marey-schedule.tsx",
+    "charts/types/067-marey-schedule/data.ts",
+    "charts/types/067-marey-schedule/layout.ts"
+   ],
+   "exportName": "MareySchedule",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "plot-marey"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "icicle",
+   "name": "chartory-icicle",
+   "title": "Graphique en stalactites",
+   "description": "Une répartition en rangées empilées : dépenses par équipe puis par usage.",
+   "category": "parts",
+   "file": "icicle.tsx",
+   "files": [
+    "icicle.tsx",
+    "charts/types/068-icicle/data.ts",
+    "charts/types/068-icicle/layout.ts"
+   ],
+   "exportName": "Icicle",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "plot-icicle"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-secteurs"
+  },
+  {
+   "slug": "venn",
+   "name": "chartory-venn",
+   "title": "Diagramme de Venn",
+   "description": "Qui utilise une, deux ou les trois fonctions, avec les effectifs de chaque zone.",
+   "category": "parts",
+   "file": "venn.tsx",
+   "files": [
+    "venn.tsx",
+    "charts/types/069-venn/data.ts",
+    "charts/types/069-venn/layout.ts"
+   ],
+   "exportName": "Venn",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "plot-venn"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-secteurs"
+  },
+  {
+   "slug": "quadrant",
+   "name": "chartory-quadrant",
+   "title": "Graphique en quadrants",
+   "description": "Des éléments dans quatre zones qui disent quoi faire : croissance et marge des produits.",
+   "category": "relations",
+   "file": "quadrant.tsx",
+   "files": [
+    "quadrant.tsx",
+    "charts/types/072-quadrant/data.ts",
+    "charts/types/072-quadrant/layout.ts"
+   ],
+   "exportName": "Quadrant",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "plot-quadrant"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-chaleur"
+  },
+  {
+   "slug": "term-cloud",
+   "name": "chartory-term-cloud",
+   "title": "Nuage de termes",
+   "description": "Les mots employés, à la taille de leur poids et colorés par le ton : conversations du support.",
+   "category": "comparer",
+   "file": "term-cloud.tsx",
+   "files": [
+    "term-cloud.tsx",
+    "charts/types/073-term-cloud/data.ts",
+    "charts/types/073-term-cloud/layout.ts"
+   ],
+   "exportName": "TermCloud",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "plot-cloud"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-chaleur"
+  },
+  {
+   "slug": "reconciliation",
+   "name": "chartory-reconciliation",
+   "title": "Rapprochement bancaire",
+   "description": "Deux listes rapprochées ligne à ligne : relevé et grand livre, écarts et absences signalés.",
+   "category": "flux",
+   "file": "reconciliation.tsx",
+   "files": [
+    "reconciliation.tsx",
+    "charts/types/075-reconciliation/data.ts",
+    "charts/types/075-reconciliation/layout.ts"
+   ],
+   "exportName": "Reconciliation",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "plot-recon"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "co-factures"
+  },
+  {
+   "slug": "load-plan",
+   "name": "chartory-load-plan",
+   "title": "Plan de chargement",
+   "description": "Le remplissage de chaque camion et sa composition : ambiant, frais, fragile, retours.",
+   "category": "espace",
+   "file": "load-plan.tsx",
+   "files": [
+    "load-plan.tsx",
+    "charts/types/076-load-plan/data.ts",
+    "charts/types/076-load-plan/layout.ts"
+   ],
+   "exportName": "LoadPlan",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "plot-load-plan"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "lorenz-curve",
+   "name": "chartory-lorenz-curve",
+   "title": "Courbe de Lorenz",
+   "description": "La régularité d'une répartition face à l'égalité parfaite.",
+   "category": "distributions",
+   "file": "lorenz-curve.tsx",
+   "files": [
+    "lorenz-curve.tsx",
+    "charts/types/077-lorenz-curve/data.ts",
+    "charts/types/077-lorenz-curve/layout.ts"
+   ],
+   "exportName": "LorenzCurve",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "plot-curve-ref"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-distributions"
+  },
+  {
+   "slug": "battery-cells",
+   "name": "chartory-battery-cells",
+   "title": "Batteries par véhicule",
+   "description": "La charge de chaque unité, en rangée de batteries : huit fourgons, en charge ou non.",
+   "category": "comparer",
+   "file": "battery-cells.tsx",
+   "files": [
+    "battery-cells.tsx",
+    "charts/types/078-battery-cells/data.ts",
+    "charts/types/078-battery-cells/layout.ts"
+   ],
+   "exportName": "BatteryCells",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "plot-batteries"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-indicateurs"
+  },
+  {
+   "slug": "milestone-track",
+   "name": "chartory-milestone-track",
+   "title": "Parcours par étapes clés",
+   "description": "Combien atteignent chaque étape, et quand : de l'inscription au paiement.",
+   "category": "planning",
+   "file": "milestone-track.tsx",
+   "files": [
+    "milestone-track.tsx",
+    "charts/types/079-milestone-track/data.ts",
+    "charts/types/079-milestone-track/layout.ts"
+   ],
+   "exportName": "MilestoneTrack",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "plot-milestones"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-flux"
+  },
+  {
+   "slug": "context-ruler",
+   "name": "chartory-context-ruler",
+   "title": "Règle de fenêtre de contexte",
+   "description": "Ce qui remplit la fenêtre de contexte d'un modèle : système, historique, outils, documents, réponse.",
+   "category": "parts",
+   "file": "context-ruler.tsx",
+   "files": [
+    "context-ruler.tsx",
+    "charts/types/081-context-ruler/data.ts",
+    "charts/types/081-context-ruler/layout.ts"
+   ],
+   "exportName": "ContextRuler",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "plot-context-ruler"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-raisonnement"
+  },
+  {
+   "slug": "age-pyramid",
+   "name": "chartory-age-pyramid",
+   "title": "Pyramide des âges",
+   "description": "Deux groupes par tranche d'âge, dos à dos : nouveaux et fidèles.",
+   "category": "distributions",
+   "file": "age-pyramid.tsx",
+   "files": [
+    "age-pyramid.tsx",
+    "charts/types/082-age-pyramid/data.ts",
+    "charts/types/082-age-pyramid/layout.ts"
+   ],
+   "exportName": "AgePyramid",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "plot-pyramid"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "deal-pipeline",
+   "name": "chartory-deal-pipeline",
+   "title": "Pipeline commercial",
+   "description": "La valeur à chaque étape et son ancienneté : récente, vieillissante, bloquée.",
+   "category": "flux",
+   "file": "deal-pipeline.tsx",
+   "files": [
+    "deal-pipeline.tsx",
+    "charts/types/083-deal-pipeline/data.ts",
+    "charts/types/083-deal-pipeline/layout.ts"
+   ],
+   "exportName": "DealPipeline",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "plot-pipeline"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "col-crm"
+  },
+  {
+   "slug": "stock-sawtooth",
+   "name": "chartory-stock-sawtooth",
+   "title": "Stock en dents de scie",
+   "description": "Le stock disponible, consommé puis réapprovisionné, avec le seuil de commande et la rupture.",
+   "category": "temps",
+   "file": "stock-sawtooth.tsx",
+   "files": [
+    "stock-sawtooth.tsx",
+    "charts/types/084-stock-sawtooth/data.ts",
+    "charts/types/084-stock-sawtooth/layout.ts"
+   ],
+   "exportName": "StockSawtooth",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "plot-sawtooth"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "punch-card",
+   "name": "chartory-punch-card",
+   "title": "Carte de perforation",
+   "description": "L'activité par jour et par heure, en points de taille variable.",
+   "category": "planning",
+   "file": "punch-card.tsx",
+   "files": [
+    "punch-card.tsx",
+    "charts/types/086-punch-card/data.ts",
+    "charts/types/086-punch-card/layout.ts"
+   ],
+   "exportName": "PunchCard",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "plot-punch-card"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-chaleur"
+  },
+  {
+   "slug": "bowtie",
+   "name": "chartory-bowtie",
+   "title": "Nœud papillon client",
+   "description": "Gagner le client, puis faire croître le revenu : des visites aux contrats, puis l'expansion.",
+   "category": "flux",
+   "file": "bowtie.tsx",
+   "files": [
+    "bowtie.tsx",
+    "charts/types/087-bowtie/data.ts",
+    "charts/types/087-bowtie/layout.ts"
+   ],
+   "exportName": "Bowtie",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "plot-bowtie"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-flux"
+  },
+  {
+   "slug": "isochrone-rings",
+   "name": "chartory-isochrone-rings",
+   "title": "Anneaux isochrones",
+   "description": "Jusqu'où l'on va depuis un point en temps fixés : arrêts autour d'un dépôt par tranches de 15 minutes.",
+   "category": "espace",
+   "file": "isochrone-rings.tsx",
+   "files": [
+    "isochrone-rings.tsx",
+    "charts/types/088-isochrone-rings/data.ts",
+    "charts/types/088-isochrone-rings/layout.ts"
+   ],
+   "exportName": "IsochroneRings",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "plot-isochrone"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-radial"
+  },
+  {
+   "slug": "drift-arrows",
+   "name": "chartory-drift-arrows",
+   "title": "Flèches d'écart à la cible",
+   "description": "De combien chaque part s'écarte de sa cible : surpondérée ou sous-pondérée.",
+   "category": "espace",
+   "file": "drift-arrows.tsx",
+   "files": [
+    "drift-arrows.tsx",
+    "charts/types/089-drift-arrows/data.ts",
+    "charts/types/089-drift-arrows/layout.ts"
+   ],
+   "exportName": "DriftArrows",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "plot-drift-arrows"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-finance"
+  },
+  {
+   "slug": "funding-stripes",
+   "name": "chartory-funding-stripes",
+   "title": "Bandes de financement",
+   "description": "Qui paie qui, une bande par période, avec le prix en surimpression.",
+   "category": "temps",
+   "file": "funding-stripes.tsx",
+   "files": [
+    "funding-stripes.tsx",
+    "charts/types/090-funding-stripes/data.ts",
+    "charts/types/090-funding-stripes/layout.ts"
+   ],
+   "exportName": "FundingStripes",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "plot-stripes"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-finance"
+  },
+  {
+   "slug": "cluster-map",
+   "name": "chartory-cluster-map",
+   "title": "Carte de grappes",
+   "description": "Des éléments semblables groupés en grappes nommées : tickets du support.",
+   "category": "relations",
+   "file": "cluster-map.tsx",
+   "files": [
+    "cluster-map.tsx",
+    "charts/types/091-cluster-map/data.ts",
+    "charts/types/091-cluster-map/layout.ts"
+   ],
+   "exportName": "ClusterMap",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "plot-clusters"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-chaleur"
+  },
+  {
+   "slug": "tachograph",
+   "name": "chartory-tachograph",
+   "title": "Disque de chronotachygraphe",
+   "description": "La journée d'un conducteur : conduite, autre travail, repos et disponibilité.",
+   "category": "planning",
+   "file": "tachograph.tsx",
+   "files": [
+    "tachograph.tsx",
+    "charts/types/092-tachograph/data.ts",
+    "charts/types/092-tachograph/layout.ts"
+   ],
+   "exportName": "Tachograph",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "plot-tacho"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-radial"
+  },
+  {
+   "slug": "star-ratings",
+   "name": "chartory-star-ratings",
+   "title": "Répartition des notes",
+   "description": "La note moyenne et la répartition des étoiles.",
+   "category": "distributions",
+   "file": "star-ratings.tsx",
+   "files": [
+    "star-ratings.tsx",
+    "charts/types/093-star-ratings/data.ts",
+    "charts/types/093-star-ratings/layout.ts"
+   ],
+   "exportName": "StarRatings",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "plot-ratings"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "ternary",
+   "name": "chartory-ternary",
+   "title": "Diagramme ternaire",
+   "description": "Des éléments placés selon trois mesures qui s'opposent : qualité, vitesse, faible coût.",
+   "category": "relations",
+   "file": "ternary.tsx",
+   "files": [
+    "ternary.tsx",
+    "charts/types/095-ternary/data.ts",
+    "charts/types/095-ternary/layout.ts"
+   ],
+   "exportName": "Ternary",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "plot-ternary"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-chaleur"
+  },
+  {
+   "slug": "shipment-journey",
+   "name": "chartory-shipment-journey",
+   "title": "Parcours d'une expédition",
+   "description": "Une expédition étape par étape : enlèvement, mer, douane, route, livraison.",
+   "category": "flux",
+   "file": "shipment-journey.tsx",
+   "files": [
+    "shipment-journey.tsx",
+    "charts/types/096-shipment-journey/data.ts",
+    "charts/types/096-shipment-journey/layout.ts"
+   ],
+   "exportName": "ShipmentJourney",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "plot-journey"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-chronologies"
+  },
+  {
+   "slug": "isotype",
+   "name": "chartory-isotype",
+   "title": "Graphique Isotype",
+   "description": "Des quantités dessinées en rangées d'icônes : commandes par canal, une boîte pour 100.",
+   "category": "parts",
+   "file": "isotype.tsx",
+   "files": [
+    "isotype.tsx",
+    "charts/types/097-isotype/data.ts",
+    "charts/types/097-isotype/layout.ts"
+   ],
+   "exportName": "Isotype",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "plot-isotype"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "cash-cycle-ring",
+   "name": "chartory-cash-cycle-ring",
+   "title": "Anneau du cycle de trésorerie",
+   "description": "Combien de jours l'argent reste immobilisé : stock, créances et dettes.",
+   "category": "flux",
+   "file": "cash-cycle-ring.tsx",
+   "files": [
+    "cash-cycle-ring.tsx",
+    "charts/types/098-cash-cycle-ring/data.ts",
+    "charts/types/098-cash-cycle-ring/layout.ts"
+   ],
+   "exportName": "CashCycleRing",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "plot-cycle-ring"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-radial"
+  },
+  {
+   "slug": "pass-fail-grid",
+   "name": "chartory-pass-fail-grid",
+   "title": "Grille de réussite des tests",
+   "description": "Chaque modèle face à chaque suite de tests : réussi, instable, échoué.",
+   "category": "planning",
+   "file": "pass-fail-grid.tsx",
+   "files": [
+    "pass-fail-grid.tsx",
+    "charts/types/099-pass-fail-grid/data.ts",
+    "charts/types/099-pass-fail-grid/layout.ts"
+   ],
+   "exportName": "PassFailGrid",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "plot-pass-grid"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "d-dev"
+  },
+  {
+   "slug": "split-calendar",
+   "name": "chartory-split-calendar",
+   "title": "Calendrier des entrées et sorties",
+   "description": "L'argent entré et sorti jour par jour, chaque case coupée en deux.",
+   "category": "planning",
+   "file": "split-calendar.tsx",
+   "files": [
+    "split-calendar.tsx",
+    "charts/types/100-split-calendar/data.ts",
+    "charts/types/100-split-calendar/layout.ts"
+   ],
+   "exportName": "SplitCalendar",
+   "dependencies": [],
+   "needs": [
+    "core",
+    "plot-split-cal"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "c-vues"
+  }
+ ]
+}

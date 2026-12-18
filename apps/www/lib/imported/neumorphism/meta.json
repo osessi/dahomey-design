@@ -1,0 +1,1377 @@
+{
+ "id": "neumorphism",
+ "name": "Neumorphism UI",
+ "homepage": "https://neumorphism-ui.andongmin.com",
+ "licence": {
+  "spdx": "MIT",
+  "copyright": "Copyright (c) 2026 andongmin94",
+  "url": "https://github.com/andongmin94/neumorphism-ui/blob/ac542bdc6cd2b71a06018786fa63a313b784f91b/LICENSE"
+ },
+ "page": {
+  "route": "neumorphism",
+  "title": "Neumorphism UI",
+  "section": "composants",
+  "icon": "neumorphism",
+  "lead": "un système complet de style neumorphique : surfaces qui sortent du fond ou s'y enfoncent, ombres douces et neutres. Composants, graphiques et pages modèles, sur les couleurs des dix thèmes Dahomey."
+ },
+ "preview": {
+  "size": "md",
+  "interactive": true,
+  "categoryWidth": {
+   "actions": 460,
+   "formulaires": 420,
+   "navigation": 460,
+   "fenetres": 420,
+   "affichage": 460,
+   "graphiques": 640,
+   "pages": 1200
+  },
+  "categorySize": {
+   "graphiques": "lg",
+   "pages": "lg"
+  }
+ },
+ "count": 60,
+ "categories": [
+  {
+   "id": "actions",
+   "label": "Boutons et bascules",
+   "count": 5
+  },
+  {
+   "id": "formulaires",
+   "label": "Champs et contrôles",
+   "count": 14
+  },
+  {
+   "id": "navigation",
+   "label": "Navigation et menus",
+   "count": 10
+  },
+  {
+   "id": "fenetres",
+   "label": "Fenêtres et superpositions",
+   "count": 8
+  },
+  {
+   "id": "affichage",
+   "label": "Affichage et retours",
+   "count": 11
+  },
+  {
+   "id": "graphiques",
+   "label": "Graphiques",
+   "count": 5
+  },
+  {
+   "id": "pages",
+   "label": "Pages modèles",
+   "count": 7
+  }
+ ],
+ "items": [
+  {
+   "slug": "button",
+   "name": "neumorphism-button",
+   "title": "Bouton en relief doux",
+   "description": "Bouton qui sort de la surface par une ombre douce et s'enfonce au clic ; variantes et tailles.",
+   "category": "actions",
+   "file": "button.tsx",
+   "files": [
+    "button.tsx",
+    "styles/neumorphism.css"
+   ],
+   "exportName": "Button",
+   "dependencies": [],
+   "needs": [
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neumorphique"
+  },
+  {
+   "slug": "card",
+   "name": "neumorphism-card",
+   "title": "Carte en relief, à plat ou creusée",
+   "description": "Surface composable : en relief, à plat ou creusée dans le fond.",
+   "category": "affichage",
+   "file": "card.tsx",
+   "files": [
+    "card.tsx",
+    "styles/neumorphism.css"
+   ],
+   "exportName": "Card",
+   "dependencies": [],
+   "needs": [
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neumorphique"
+  },
+  {
+   "slug": "input",
+   "name": "neumorphism-input",
+   "title": "Champ de texte creusé",
+   "description": "Champ de saisie creusé dans la surface, avec états de focus et d'erreur.",
+   "category": "formulaires",
+   "file": "input.tsx",
+   "files": [
+    "input.tsx",
+    "styles/neumorphism.css"
+   ],
+   "exportName": "Input",
+   "dependencies": [],
+   "needs": [
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neumorphique"
+  },
+  {
+   "slug": "badge",
+   "name": "neumorphism-badge",
+   "title": "Badge en relief doux",
+   "description": "Petite étiquette de statut posée sur la surface, en relief léger.",
+   "category": "actions",
+   "file": "badge.tsx",
+   "files": [
+    "badge.tsx",
+    "styles/neumorphism.css"
+   ],
+   "exportName": "Badge",
+   "dependencies": [],
+   "needs": [
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neumorphique"
+  },
+  {
+   "slug": "skeleton",
+   "name": "neumorphism-skeleton",
+   "title": "Squelette de chargement creusé",
+   "description": "Blocs de remplacement légèrement creusés pendant le chargement.",
+   "category": "affichage",
+   "file": "skeleton.tsx",
+   "files": [
+    "skeleton.tsx",
+    "styles/neumorphism.css"
+   ],
+   "exportName": "Skeleton",
+   "dependencies": [],
+   "needs": [
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neumorphique"
+  },
+  {
+   "slug": "tooltip",
+   "name": "neumorphism-tooltip",
+   "title": "Infobulle",
+   "description": "Indication au survol, avec délai et fermeture par Échap.",
+   "category": "fenetres",
+   "file": "tooltip.tsx",
+   "files": [
+    "tooltip.tsx",
+    "styles/neumorphism.css"
+   ],
+   "exportName": "Tooltip",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neumorphique"
+  },
+  {
+   "slug": "accordion",
+   "name": "neumorphism-accordion",
+   "title": "Accordéon creusé",
+   "description": "Sections qui se déplient, la section ouverte creusée dans la surface.",
+   "category": "navigation",
+   "file": "accordion.tsx",
+   "files": [
+    "accordion.tsx",
+    "styles/neumorphism.css"
+   ],
+   "exportName": "Accordion",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neumorphique"
+  },
+  {
+   "slug": "alert",
+   "name": "neumorphism-alert",
+   "title": "Message d'alerte",
+   "description": "Message en relief : information, succès ou erreur.",
+   "category": "affichage",
+   "file": "alert.tsx",
+   "files": [
+    "alert.tsx",
+    "styles/neumorphism.css"
+   ],
+   "exportName": "Alert",
+   "dependencies": [],
+   "needs": [
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neumorphique"
+  },
+  {
+   "slug": "avatar",
+   "name": "neumorphism-avatar",
+   "title": "Avatar en relief",
+   "description": "Photo ou initiales avec pastille de statut et groupe d'avatars.",
+   "category": "affichage",
+   "file": "avatar.tsx",
+   "files": [
+    "avatar.tsx",
+    "styles/neumorphism.css"
+   ],
+   "exportName": "Avatar",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neumorphique"
+  },
+  {
+   "slug": "breadcrumb",
+   "name": "neumorphism-breadcrumb",
+   "title": "Fil d'Ariane",
+   "description": "Le chemin de la page, qui passe à la ligne sans séparer un lien de son séparateur.",
+   "category": "navigation",
+   "file": "breadcrumb.tsx",
+   "files": [
+    "breadcrumb.tsx",
+    "styles/neumorphism.css"
+   ],
+   "exportName": "Breadcrumb",
+   "dependencies": [],
+   "needs": [
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neumorphique"
+  },
+  {
+   "slug": "checkbox",
+   "name": "neumorphism-checkbox",
+   "title": "Case à cocher en relief doux",
+   "description": "Case qui s'enfonce une fois cochée, avec état intermédiaire.",
+   "category": "formulaires",
+   "file": "checkbox.tsx",
+   "files": [
+    "checkbox.tsx",
+    "styles/neumorphism.css"
+   ],
+   "exportName": "Checkbox",
+   "dependencies": [],
+   "needs": [
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neumorphique"
+  },
+  {
+   "slug": "dialog",
+   "name": "neumorphism-dialog",
+   "title": "Fenêtre modale en relief",
+   "description": "Panneau modal en relief doux, focus piégé et fermeture.",
+   "category": "fenetres",
+   "file": "dialog.tsx",
+   "files": [
+    "dialog.tsx",
+    "styles/neumorphism.css"
+   ],
+   "exportName": "Dialog",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neumorphique"
+  },
+  {
+   "slug": "dropdown-menu",
+   "name": "neumorphism-dropdown-menu",
+   "title": "Menu déroulant",
+   "description": "Actions, cases, choix radio et sous-menus dans un panneau flottant.",
+   "category": "navigation",
+   "file": "dropdown-menu.tsx",
+   "files": [
+    "dropdown-menu.tsx",
+    "styles/neumorphism.css"
+   ],
+   "exportName": "DropdownMenu",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neumorphique"
+  },
+  {
+   "slug": "input-group",
+   "name": "neumorphism-input-group",
+   "title": "Groupe de saisie creusé",
+   "description": "Un seul champ creusé avec icônes, textes et actions en ligne.",
+   "category": "formulaires",
+   "file": "input-group.tsx",
+   "files": [
+    "input-group.tsx",
+    "styles/neumorphism.css"
+   ],
+   "exportName": "InputGroup",
+   "dependencies": [],
+   "needs": [
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neumorphique"
+  },
+  {
+   "slug": "pagination",
+   "name": "neumorphism-pagination",
+   "title": "Pagination en relief doux",
+   "description": "Pages précédente, suivante et numérotées, libellés réduits quand la place manque.",
+   "category": "navigation",
+   "file": "pagination.tsx",
+   "files": [
+    "pagination.tsx",
+    "styles/neumorphism.css"
+   ],
+   "exportName": "Pagination",
+   "dependencies": [],
+   "needs": [
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neumorphique"
+  },
+  {
+   "slug": "progress",
+   "name": "neumorphism-progress",
+   "title": "Barre de progression creusée",
+   "description": "Piste creusée remplie de la couleur du thème.",
+   "category": "affichage",
+   "file": "progress.tsx",
+   "files": [
+    "progress.tsx",
+    "styles/neumorphism.css"
+   ],
+   "exportName": "Progress",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neumorphique"
+  },
+  {
+   "slug": "radio-group",
+   "name": "neumorphism-radio-group",
+   "title": "Boutons radio en relief doux",
+   "description": "Un choix parmi plusieurs, pastilles creusées, en ligne ou en colonne.",
+   "category": "formulaires",
+   "file": "radio-group.tsx",
+   "files": [
+    "radio-group.tsx",
+    "styles/neumorphism.css"
+   ],
+   "exportName": "RadioGroup",
+   "dependencies": [],
+   "needs": [
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neumorphique"
+  },
+  {
+   "slug": "select",
+   "name": "neumorphism-select",
+   "title": "Liste déroulante creusée",
+   "description": "Choix d'une valeur dans un champ natif creusé.",
+   "category": "formulaires",
+   "file": "select.tsx",
+   "files": [
+    "select.tsx",
+    "styles/neumorphism.css"
+   ],
+   "exportName": "Select",
+   "dependencies": [],
+   "needs": [
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neumorphique"
+  },
+  {
+   "slug": "slider",
+   "name": "neumorphism-slider",
+   "title": "Curseur à poignée en relief",
+   "description": "Choix d'une valeur sur une piste creusée, poignée qui sort de la surface.",
+   "category": "formulaires",
+   "file": "slider.tsx",
+   "files": [
+    "slider.tsx",
+    "styles/neumorphism.css"
+   ],
+   "exportName": "Slider",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neumorphique"
+  },
+  {
+   "slug": "switch",
+   "name": "neumorphism-switch",
+   "title": "Interrupteur à profondeur douce",
+   "description": "Réglage marche ou arrêt : le curseur en relief glisse dans une piste creusée.",
+   "category": "formulaires",
+   "file": "switch.tsx",
+   "files": [
+    "switch.tsx",
+    "styles/neumorphism.css"
+   ],
+   "exportName": "Switch",
+   "dependencies": [],
+   "needs": [
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neumorphique"
+  },
+  {
+   "slug": "table",
+   "name": "neumorphism-table",
+   "title": "Tableau à défilement",
+   "description": "Tableau sémantique qui défile horizontalement avec repères de bord.",
+   "category": "affichage",
+   "file": "table.tsx",
+   "files": [
+    "table.tsx",
+    "styles/neumorphism.css"
+   ],
+   "exportName": "Table",
+   "dependencies": [],
+   "needs": [
+    "utils"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neumorphique"
+  },
+  {
+   "slug": "tabs",
+   "name": "neumorphism-tabs",
+   "title": "Onglets en relief doux",
+   "description": "Onglet actif en relief dans une liste creusée, navigation au clavier.",
+   "category": "navigation",
+   "file": "tabs.tsx",
+   "files": [
+    "tabs.tsx",
+    "styles/neumorphism.css"
+   ],
+   "exportName": "Tabs",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neumorphique"
+  },
+  {
+   "slug": "textarea",
+   "name": "neumorphism-textarea",
+   "title": "Zone de texte creusée",
+   "description": "Champ multiligne creusé, redimensionnable, avec validation.",
+   "category": "formulaires",
+   "file": "textarea.tsx",
+   "files": [
+    "textarea.tsx",
+    "styles/neumorphism.css"
+   ],
+   "exportName": "Textarea",
+   "dependencies": [],
+   "needs": [
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neumorphique"
+  },
+  {
+   "slug": "alert-dialog",
+   "name": "neumorphism-alert-dialog",
+   "title": "Fenêtre de confirmation",
+   "description": "Confirmation explicite avant une action irréversible.",
+   "category": "fenetres",
+   "file": "alert-dialog.tsx",
+   "files": [
+    "alert-dialog.tsx",
+    "styles/neumorphism.css"
+   ],
+   "exportName": "AlertDialog",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [
+    "utils",
+    "button"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neumorphique"
+  },
+  {
+   "slug": "popover",
+   "name": "neumorphism-popover",
+   "title": "Bulle de réglages",
+   "description": "Panneau ancré pour quelques réglages contextuels.",
+   "category": "fenetres",
+   "file": "popover.tsx",
+   "files": [
+    "popover.tsx",
+    "styles/neumorphism.css"
+   ],
+   "exportName": "Popover",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neumorphique"
+  },
+  {
+   "slug": "hover-card",
+   "name": "neumorphism-hover-card",
+   "title": "Carte d'aperçu au survol",
+   "description": "Aperçu de la destination d'un lien au survol.",
+   "category": "fenetres",
+   "file": "hover-card.tsx",
+   "files": [
+    "hover-card.tsx",
+    "styles/neumorphism.css"
+   ],
+   "exportName": "HoverCard",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neumorphique"
+  },
+  {
+   "slug": "sheet",
+   "name": "neumorphism-sheet",
+   "title": "Panneau latéral",
+   "description": "Panneau de tâche qui défile, attaché à un bord de l'écran.",
+   "category": "fenetres",
+   "file": "sheet.tsx",
+   "files": [
+    "sheet.tsx",
+    "styles/neumorphism.css"
+   ],
+   "exportName": "Sheet",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [
+    "utils",
+    "button",
+    "dialog"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neumorphique"
+  },
+  {
+   "slug": "collapsible",
+   "name": "neumorphism-collapsible",
+   "title": "Section repliable",
+   "description": "Montre ou cache un groupe de réglages facultatifs.",
+   "category": "navigation",
+   "file": "collapsible.tsx",
+   "files": [
+    "collapsible.tsx",
+    "styles/neumorphism.css"
+   ],
+   "exportName": "Collapsible",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neumorphique"
+  },
+  {
+   "slug": "toggle",
+   "name": "neumorphism-toggle",
+   "title": "Bouton bascule enfoncé",
+   "description": "Un bouton qui reste enfoncé dans la surface tant qu'il est actif.",
+   "category": "actions",
+   "file": "toggle.tsx",
+   "files": [
+    "toggle.tsx",
+    "styles/neumorphism.css"
+   ],
+   "exportName": "Toggle",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neumorphique"
+  },
+  {
+   "slug": "toggle-group",
+   "name": "neumorphism-toggle-group",
+   "title": "Groupe de bascules",
+   "description": "Choix unique ou multiple dans une rangée de boutons qui s'enfoncent.",
+   "category": "actions",
+   "file": "toggle-group.tsx",
+   "files": [
+    "toggle-group.tsx",
+    "styles/neumorphism.css"
+   ],
+   "exportName": "ToggleGroup",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [
+    "utils",
+    "toggle"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neumorphique"
+  },
+  {
+   "slug": "toolbar",
+   "name": "neumorphism-toolbar",
+   "title": "Barre d'outils",
+   "description": "Actions d'un document dans une barre creusée, parcourue aux flèches du clavier.",
+   "category": "actions",
+   "file": "toolbar.tsx",
+   "files": [
+    "toolbar.tsx",
+    "styles/neumorphism.css"
+   ],
+   "exportName": "Toolbar",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neumorphique"
+  },
+  {
+   "slug": "field",
+   "name": "neumorphism-field",
+   "title": "Champ avec libellé et erreur",
+   "description": "Relie un contrôle à son libellé, son aide et ses messages de validation.",
+   "category": "formulaires",
+   "file": "field.tsx",
+   "files": [
+    "field.tsx",
+    "styles/neumorphism.css"
+   ],
+   "exportName": "Field",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neumorphique"
+  },
+  {
+   "slug": "fieldset",
+   "name": "neumorphism-fieldset",
+   "title": "Groupe de champs",
+   "description": "Rassemble des contrôles liés sous une légende commune.",
+   "category": "formulaires",
+   "file": "fieldset.tsx",
+   "files": [
+    "fieldset.tsx",
+    "styles/neumorphism.css"
+   ],
+   "exportName": "Fieldset",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neumorphique"
+  },
+  {
+   "slug": "form",
+   "name": "neumorphism-form",
+   "title": "Formulaire avec validation",
+   "description": "Formulaire natif qui coordonne la validation des champs et l'envoi.",
+   "category": "formulaires",
+   "file": "form.tsx",
+   "files": [
+    "form.tsx",
+    "styles/neumorphism.css"
+   ],
+   "exportName": "Form",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neumorphique"
+  },
+  {
+   "slug": "number-field",
+   "name": "neumorphism-number-field",
+   "title": "Champ numérique à boutons",
+   "description": "Saisie d'un nombre avec bornes, pas et boutons plus et moins.",
+   "category": "formulaires",
+   "file": "number-field.tsx",
+   "files": [
+    "number-field.tsx",
+    "styles/neumorphism.css"
+   ],
+   "exportName": "NumberField",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neumorphique"
+  },
+  {
+   "slug": "meter",
+   "name": "neumorphism-meter",
+   "title": "Jauge de mesure",
+   "description": "Une mesure dans un intervalle connu, piste creusée.",
+   "category": "affichage",
+   "file": "meter.tsx",
+   "files": [
+    "meter.tsx",
+    "styles/neumorphism.css"
+   ],
+   "exportName": "Meter",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neumorphique"
+  },
+  {
+   "slug": "combobox",
+   "name": "neumorphism-combobox",
+   "title": "Liste à recherche",
+   "description": "Choix filtré au clavier dans une liste flottante, avec état vide.",
+   "category": "formulaires",
+   "file": "combobox.tsx",
+   "files": [
+    "combobox.tsx",
+    "styles/neumorphism.css"
+   ],
+   "exportName": "Combobox",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neumorphique"
+  },
+  {
+   "slug": "toast",
+   "name": "neumorphism-toast",
+   "title": "Notifications avec annulation",
+   "description": "Messages qui se ferment seuls ou à la main, avec une action d'annulation.",
+   "category": "fenetres",
+   "file": "toast.tsx",
+   "files": [
+    "toast.tsx",
+    "styles/neumorphism.css"
+   ],
+   "exportName": "ToastProvider",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neumorphique"
+  },
+  {
+   "slug": "navigation-menu",
+   "name": "neumorphism-navigation-menu",
+   "title": "Menu de navigation de site",
+   "description": "Liens de premier niveau qui ouvrent des panneaux flottants.",
+   "category": "navigation",
+   "file": "navigation-menu.tsx",
+   "files": [
+    "navigation-menu.tsx",
+    "styles/neumorphism.css"
+   ],
+   "exportName": "NavigationMenu",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neumorphique"
+  },
+  {
+   "slug": "menubar",
+   "name": "neumorphism-menubar",
+   "title": "Barre de menus d'application",
+   "description": "Menus de commandes d'application, focus qui circule au clavier.",
+   "category": "navigation",
+   "file": "menubar.tsx",
+   "files": [
+    "menubar.tsx",
+    "styles/neumorphism.css"
+   ],
+   "exportName": "Menubar",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [
+    "utils",
+    "dropdown-menu"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neumorphique"
+  },
+  {
+   "slug": "template-settings",
+   "name": "neumorphism-template-settings",
+   "title": "Page de réglages du profil",
+   "description": "Édition du profil, validation, enregistrement avec reprise et annulation.",
+   "category": "pages",
+   "file": "blocks/settings-panel.tsx",
+   "files": [
+    "blocks/settings-panel.tsx",
+    "styles/neumorphism.css"
+   ],
+   "exportName": "SettingsExample",
+   "dependencies": [],
+   "needs": [
+    "button",
+    "field",
+    "form",
+    "input",
+    "textarea",
+    "switch",
+    "alert",
+    "toast"
+   ],
+   "demo": false,
+   "preview": true,
+   "usage": "a-neumorphique"
+  },
+  {
+   "slug": "template-analytics",
+   "name": "neumorphism-template-analytics",
+   "title": "Tableau de bord d'analyse",
+   "description": "Périodes, canaux, trois graphiques, indicateurs et export CSV.",
+   "category": "pages",
+   "file": "blocks/analytics-dashboard.tsx",
+   "files": [
+    "blocks/analytics-dashboard.tsx",
+    "blocks/analytics-demo.ts",
+    "styles/neumorphism.css"
+   ],
+   "exportName": "AnalyticsExample",
+   "dependencies": [],
+   "needs": [
+    "analytics-model",
+    "chart-revenue",
+    "chart-channel",
+    "chart-conversion",
+    "button",
+    "select",
+    "checkbox",
+    "alert",
+    "card"
+   ],
+   "demo": false,
+   "preview": true,
+   "usage": "a-neumorphique"
+  },
+  {
+   "slug": "command",
+   "name": "neumorphism-command",
+   "title": "Palette de commandes",
+   "description": "Recherche d'actions au clavier, groupes et état vide.",
+   "category": "navigation",
+   "file": "command.tsx",
+   "files": [
+    "command.tsx",
+    "styles/neumorphism.css"
+   ],
+   "exportName": "Command",
+   "dependencies": [
+    "cmdk"
+   ],
+   "needs": [
+    "utils",
+    "dialog"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neumorphique"
+  },
+  {
+   "slug": "context-menu",
+   "name": "neumorphism-context-menu",
+   "title": "Menu contextuel",
+   "description": "Menu au clic droit avec cases, choix radio, sous-menus et action destructive.",
+   "category": "navigation",
+   "file": "context-menu.tsx",
+   "files": [
+    "context-menu.tsx",
+    "styles/neumorphism.css"
+   ],
+   "exportName": "ContextMenu",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neumorphique"
+  },
+  {
+   "slug": "drawer",
+   "name": "neumorphism-drawer",
+   "title": "Tiroir glissant",
+   "description": "Panneau du bas ou du côté que l'on ferme d'un geste.",
+   "category": "fenetres",
+   "file": "drawer.tsx",
+   "files": [
+    "drawer.tsx",
+    "styles/neumorphism.css"
+   ],
+   "exportName": "Drawer",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neumorphique"
+  },
+  {
+   "slug": "input-otp",
+   "name": "neumorphism-input-otp",
+   "title": "Code à usage unique en alvéoles",
+   "description": "Saisie d'un code de vérification, un chiffre par alvéole creusée, collage accepté.",
+   "category": "formulaires",
+   "file": "input-otp.tsx",
+   "files": [
+    "input-otp.tsx",
+    "styles/neumorphism.css"
+   ],
+   "exportName": "InputOTP",
+   "dependencies": [
+    "input-otp"
+   ],
+   "needs": [
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neumorphique"
+  },
+  {
+   "slug": "carousel",
+   "name": "neumorphism-carousel",
+   "title": "Carrousel",
+   "description": "Diapositives parcourues au toucher, au clavier ou aux flèches.",
+   "category": "affichage",
+   "file": "carousel.tsx",
+   "files": [
+    "carousel.tsx",
+    "styles/neumorphism.css"
+   ],
+   "exportName": "Carousel",
+   "dependencies": [
+    "embla-carousel-react"
+   ],
+   "needs": [
+    "utils",
+    "button"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neumorphique"
+  },
+  {
+   "slug": "resizable",
+   "name": "neumorphism-resizable",
+   "title": "Panneaux redimensionnables",
+   "description": "Panneaux séparés par des poignées que l'on fait glisser.",
+   "category": "affichage",
+   "file": "resizable.tsx",
+   "files": [
+    "resizable.tsx",
+    "styles/neumorphism.css"
+   ],
+   "exportName": "ResizableHandle",
+   "dependencies": [
+    "react-resizable-panels"
+   ],
+   "needs": [
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neumorphique"
+  },
+  {
+   "slug": "image-card",
+   "name": "neumorphism-image-card",
+   "title": "Carte image avec légende",
+   "description": "Une image et sa légende sur une surface en relief.",
+   "category": "affichage",
+   "file": "image-card.tsx",
+   "files": [
+    "image-card.tsx",
+    "styles/neumorphism.css"
+   ],
+   "exportName": "ImageCard",
+   "dependencies": [],
+   "needs": [
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neumorphique"
+  },
+  {
+   "slug": "marquee",
+   "name": "neumorphism-marquee",
+   "title": "Bandeau défilant",
+   "description": "Contenu qui défile, avec un bouton pause ; tout s'affiche sous mouvement réduit.",
+   "category": "affichage",
+   "file": "marquee.tsx",
+   "files": [
+    "marquee.tsx",
+    "styles/neumorphism.css"
+   ],
+   "exportName": "Marquee",
+   "dependencies": [],
+   "needs": [
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neumorphique"
+  },
+  {
+   "slug": "template-link-hub",
+   "name": "neumorphism-template-link-hub",
+   "title": "Page de liens de profil",
+   "description": "Profil et destinations groupées, filtre et adresse à copier.",
+   "category": "pages",
+   "file": "blocks/link-hub.tsx",
+   "files": [
+    "blocks/link-hub.tsx",
+    "styles/neumorphism.css"
+   ],
+   "exportName": "LinkHubExample",
+   "dependencies": [],
+   "needs": [
+    "button",
+    "utils"
+   ],
+   "demo": false,
+   "preview": true,
+   "usage": "a-neumorphique"
+  },
+  {
+   "slug": "template-portfolio",
+   "name": "neumorphism-template-portfolio",
+   "title": "Page portfolio",
+   "description": "Études de cas de projets, résultats et liens de contact.",
+   "category": "pages",
+   "file": "blocks/portfolio.tsx",
+   "files": [
+    "blocks/portfolio.tsx",
+    "styles/neumorphism.css"
+   ],
+   "exportName": "PortfolioExample",
+   "dependencies": [],
+   "needs": [
+    "utils"
+   ],
+   "demo": false,
+   "preview": true,
+   "usage": "a-neumorphique"
+  },
+  {
+   "slug": "template-blog",
+   "name": "neumorphism-template-blog",
+   "title": "Page de blog avec filtres",
+   "description": "Archive d'articles : recherche, thèmes, tri et état vide.",
+   "category": "pages",
+   "file": "blocks/blog.tsx",
+   "files": [
+    "blocks/blog.tsx",
+    "styles/neumorphism.css"
+   ],
+   "exportName": "Blog",
+   "dependencies": [],
+   "needs": [
+    "button",
+    "input",
+    "select",
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neumorphique"
+  },
+  {
+   "slug": "template-cms",
+   "name": "neumorphism-template-cms",
+   "title": "Espace d'édition de contenu",
+   "description": "Éditeur local : recherche, filtres, modifications non enregistrées, aperçu.",
+   "category": "pages",
+   "file": "blocks/cms.tsx",
+   "files": [
+    "blocks/cms.tsx",
+    "styles/neumorphism.css"
+   ],
+   "exportName": "CmsExample",
+   "dependencies": [],
+   "needs": [
+    "alert",
+    "badge",
+    "button",
+    "input",
+    "switch",
+    "textarea",
+    "utils",
+    "card"
+   ],
+   "demo": false,
+   "preview": true,
+   "usage": "a-neumorphique"
+  },
+  {
+   "slug": "chart-build-duration",
+   "name": "neumorphism-chart-build-duration",
+   "title": "Durée des compilations",
+   "description": "Compilations à froid et en cache côte à côte, avec un budget de référence.",
+   "category": "graphiques",
+   "file": "blocks/build-duration-chart.tsx",
+   "files": [
+    "blocks/build-duration-chart.tsx",
+    "styles/neumorphism.css"
+   ],
+   "exportName": "BuildDurationExample",
+   "dependencies": [],
+   "needs": [
+    "chart",
+    "select"
+   ],
+   "demo": false,
+   "preview": true,
+   "usage": "a-neumorphique"
+  },
+  {
+   "slug": "chart-service-latency",
+   "name": "neumorphism-chart-service-latency",
+   "title": "Latence d'un service, p50 et p95",
+   "description": "Deux courbes de latence face à un budget p95 explicite.",
+   "category": "graphiques",
+   "file": "blocks/service-latency-chart.tsx",
+   "files": [
+    "blocks/service-latency-chart.tsx",
+    "styles/neumorphism.css"
+   ],
+   "exportName": "ServiceLatencyExample",
+   "dependencies": [],
+   "needs": [
+    "chart"
+   ],
+   "demo": false,
+   "preview": true,
+   "usage": "a-neumorphique"
+  },
+  {
+   "slug": "chart-release-activity",
+   "name": "neumorphism-chart-release-activity",
+   "title": "Installations et mises à jour",
+   "description": "Nouvelles installations et mises à jour par version, en nombre ou en part.",
+   "category": "graphiques",
+   "file": "blocks/release-activity-chart.tsx",
+   "files": [
+    "blocks/release-activity-chart.tsx",
+    "styles/neumorphism.css"
+   ],
+   "exportName": "ReleaseActivityExample",
+   "dependencies": [],
+   "needs": [
+    "chart",
+    "select"
+   ],
+   "demo": false,
+   "preview": true,
+   "usage": "a-neumorphique"
+  },
+  {
+   "slug": "chart-delivery-capacity",
+   "name": "neumorphism-chart-delivery-capacity",
+   "title": "Capacité prévue et livrée",
+   "description": "Travail prévu et livré, avec l'écart signé.",
+   "category": "graphiques",
+   "file": "blocks/delivery-capacity-chart.tsx",
+   "files": [
+    "blocks/delivery-capacity-chart.tsx",
+    "styles/neumorphism.css"
+   ],
+   "exportName": "DeliveryCapacityExample",
+   "dependencies": [],
+   "needs": [
+    "chart",
+    "select"
+   ],
+   "demo": false,
+   "preview": true,
+   "usage": "a-neumorphique"
+  },
+  {
+   "slug": "chart-install-diagnostics",
+   "name": "neumorphism-chart-install-diagnostics",
+   "title": "Étapes d'une installation",
+   "description": "Durée de chaque étape d'installation, unité au choix.",
+   "category": "graphiques",
+   "file": "blocks/install-diagnostics-chart.tsx",
+   "files": [
+    "blocks/install-diagnostics-chart.tsx",
+    "styles/neumorphism.css"
+   ],
+   "exportName": "InstallDiagnosticsExample",
+   "dependencies": [],
+   "needs": [
+    "chart",
+    "select"
+   ],
+   "demo": false,
+   "preview": true,
+   "usage": "a-neumorphique"
+  },
+  {
+   "slug": "template-blog-post",
+   "name": "neumorphism-template-blog-post",
+   "title": "Page d'article",
+   "description": "Un article avec sections, métadonnées, listes et lien retour.",
+   "category": "pages",
+   "file": "blocks/blog-post.tsx",
+   "files": [
+    "blocks/blog-post.tsx",
+    "styles/neumorphism.css"
+   ],
+   "exportName": "BlogPost",
+   "dependencies": [],
+   "needs": [
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neumorphique"
+  }
+ ]
+}

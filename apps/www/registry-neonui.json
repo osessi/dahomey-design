@@ -1,0 +1,1585 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dahomey",
+  "homepage": "https://design.dahomey.dev",
+  "items": [
+    {
+      "name": "neonui-utils",
+      "type": "registry:ui",
+      "title": "cn utility",
+      "description": "Tailwind class-name merge helper used across neon-ui components.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neonui/lib/utils.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neonui/lib/utils.ts"
+        },
+        {
+          "path": "registry/dahomey/neonui/styles/neonui.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/styles/neonui.css"
+        }
+      ],
+      "docs": "These parts use a few motion classes (nui-*) from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neonui/styles/neonui.css\";",
+      "meta": {
+        "title": "cn utility",
+        "description": "Tailwind class-name merge helper used across neon-ui components.",
+        "category": "composants",
+        "source": "neonui",
+        "family": "operations",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright 2026 Databricks, Inc."
+      }
+    },
+    {
+      "name": "neonui-button",
+      "type": "registry:ui",
+      "title": "Button",
+      "description": "Neon-themed button primitive with variants (Base UI).",
+      "dependencies": [
+        "@base-ui/react",
+        "class-variance-authority"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neonui-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neonui/ui/button.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neonui/ui/button.tsx"
+        },
+        {
+          "path": "registry/dahomey/neonui/styles/neonui.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/styles/neonui.css"
+        }
+      ],
+      "docs": "These parts use a few motion classes (nui-*) from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neonui/styles/neonui.css\";",
+      "meta": {
+        "title": "Button",
+        "description": "Neon-themed button primitive with variants (Base UI).",
+        "category": "composants",
+        "source": "neonui",
+        "family": "operations",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright 2026 Databricks, Inc."
+      }
+    },
+    {
+      "name": "neonui-card",
+      "type": "registry:ui",
+      "title": "Card",
+      "description": "Neon-themed card container primitive and its sub-parts.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neonui-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neonui/ui/card.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neonui/ui/card.tsx"
+        },
+        {
+          "path": "registry/dahomey/neonui/styles/neonui.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/styles/neonui.css"
+        }
+      ],
+      "docs": "These parts use a few motion classes (nui-*) from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neonui/styles/neonui.css\";",
+      "meta": {
+        "title": "Card",
+        "description": "Neon-themed card container primitive and its sub-parts.",
+        "category": "composants",
+        "source": "neonui",
+        "family": "operations",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright 2026 Databricks, Inc."
+      }
+    },
+    {
+      "name": "neonui-badge",
+      "type": "registry:ui",
+      "title": "Badge",
+      "description": "Status badge primitive (Base UI render pattern).",
+      "dependencies": [
+        "@base-ui/react",
+        "class-variance-authority"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neonui-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neonui/ui/badge.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neonui/ui/badge.tsx"
+        },
+        {
+          "path": "registry/dahomey/neonui/styles/neonui.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/styles/neonui.css"
+        }
+      ],
+      "docs": "These parts use a few motion classes (nui-*) from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neonui/styles/neonui.css\";",
+      "meta": {
+        "title": "Badge",
+        "description": "Status badge primitive (Base UI render pattern).",
+        "category": "composants",
+        "source": "neonui",
+        "family": "operations",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright 2026 Databricks, Inc."
+      }
+    },
+    {
+      "name": "neonui-chart",
+      "type": "registry:ui",
+      "title": "Chart",
+      "description": "shadcn chart primitives (Recharts container, tooltip, legend) themed to the Neon tokens.",
+      "dependencies": [
+        "recharts"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neonui-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neonui/ui/chart.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neonui/ui/chart.tsx"
+        },
+        {
+          "path": "registry/dahomey/neonui/styles/neonui.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/styles/neonui.css"
+        }
+      ],
+      "docs": "These parts use a few motion classes (nui-*) from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neonui/styles/neonui.css\";",
+      "meta": {
+        "title": "Chart",
+        "description": "shadcn chart primitives (Recharts container, tooltip, legend) themed to the Neon tokens.",
+        "category": "composants",
+        "source": "neonui",
+        "family": "operations",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright 2026 Databricks, Inc."
+      }
+    },
+    {
+      "name": "neonui-skeleton",
+      "type": "registry:ui",
+      "title": "Skeleton",
+      "description": "Loading placeholder primitive.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neonui-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neonui/ui/skeleton.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neonui/ui/skeleton.tsx"
+        },
+        {
+          "path": "registry/dahomey/neonui/styles/neonui.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/styles/neonui.css"
+        }
+      ],
+      "docs": "These parts use a few motion classes (nui-*) from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neonui/styles/neonui.css\";",
+      "meta": {
+        "title": "Skeleton",
+        "description": "Loading placeholder primitive.",
+        "category": "composants",
+        "source": "neonui",
+        "family": "operations",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright 2026 Databricks, Inc."
+      }
+    },
+    {
+      "name": "neonui-tabs",
+      "type": "registry:ui",
+      "title": "Tabs",
+      "description": "Accessible tab navigation primitive (Base UI).",
+      "dependencies": [
+        "@base-ui/react",
+        "class-variance-authority"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neonui-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neonui/ui/tabs.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neonui/ui/tabs.tsx"
+        },
+        {
+          "path": "registry/dahomey/neonui/styles/neonui.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/styles/neonui.css"
+        }
+      ],
+      "docs": "These parts use a few motion classes (nui-*) from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neonui/styles/neonui.css\";",
+      "meta": {
+        "title": "Tabs",
+        "description": "Accessible tab navigation primitive (Base UI).",
+        "category": "composants",
+        "source": "neonui",
+        "family": "operations",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright 2026 Databricks, Inc."
+      }
+    },
+    {
+      "name": "neonui-tooltip",
+      "type": "registry:ui",
+      "title": "Tooltip",
+      "description": "Base UI tooltip in the house chrome.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neonui-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neonui/ui/tooltip.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neonui/ui/tooltip.tsx"
+        },
+        {
+          "path": "registry/dahomey/neonui/styles/neonui.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/styles/neonui.css"
+        }
+      ],
+      "docs": "These parts use a few motion classes (nui-*) from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neonui/styles/neonui.css\";",
+      "meta": {
+        "title": "Tooltip",
+        "description": "Base UI tooltip in the house chrome.",
+        "category": "composants",
+        "source": "neonui",
+        "family": "operations",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright 2026 Databricks, Inc."
+      }
+    },
+    {
+      "name": "neonui-label",
+      "type": "registry:ui",
+      "title": "Label",
+      "description": "Form label primitive.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neonui-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neonui/ui/label.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neonui/ui/label.tsx"
+        },
+        {
+          "path": "registry/dahomey/neonui/styles/neonui.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/styles/neonui.css"
+        }
+      ],
+      "docs": "These parts use a few motion classes (nui-*) from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neonui/styles/neonui.css\";",
+      "meta": {
+        "title": "Label",
+        "description": "Form label primitive.",
+        "category": "composants",
+        "source": "neonui",
+        "family": "operations",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright 2026 Databricks, Inc."
+      }
+    },
+    {
+      "name": "neonui-input",
+      "type": "registry:ui",
+      "title": "Input",
+      "description": "Accessible text input primitive (Base UI).",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neonui-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neonui/ui/input.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neonui/ui/input.tsx"
+        },
+        {
+          "path": "registry/dahomey/neonui/styles/neonui.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/styles/neonui.css"
+        }
+      ],
+      "docs": "These parts use a few motion classes (nui-*) from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neonui/styles/neonui.css\";",
+      "meta": {
+        "title": "Input",
+        "description": "Accessible text input primitive (Base UI).",
+        "category": "composants",
+        "source": "neonui",
+        "family": "operations",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright 2026 Databricks, Inc."
+      }
+    },
+    {
+      "name": "neonui-select",
+      "type": "registry:ui",
+      "title": "Select",
+      "description": "Accessible select primitive (Base UI).",
+      "dependencies": [
+        "@base-ui/react",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neonui-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neonui/ui/select.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neonui/ui/select.tsx"
+        },
+        {
+          "path": "registry/dahomey/neonui/kit/rosette.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/kit/rosette.tsx"
+        },
+        {
+          "path": "registry/dahomey/neonui/kit/lucide-icon.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/kit/lucide-icon.tsx"
+        },
+        {
+          "path": "registry/dahomey/neonui/styles/neonui.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/styles/neonui.css"
+        }
+      ],
+      "docs": "These parts use a few motion classes (nui-*) from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neonui/styles/neonui.css\";",
+      "meta": {
+        "title": "Select",
+        "description": "Accessible select primitive (Base UI).",
+        "category": "composants",
+        "source": "neonui",
+        "family": "operations",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright 2026 Databricks, Inc."
+      }
+    },
+    {
+      "name": "neonui-switch",
+      "type": "registry:ui",
+      "title": "Switch",
+      "description": "Accessible switch primitive (Base UI).",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neonui-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neonui/ui/switch.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neonui/ui/switch.tsx"
+        },
+        {
+          "path": "registry/dahomey/neonui/styles/neonui.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/styles/neonui.css"
+        }
+      ],
+      "docs": "These parts use a few motion classes (nui-*) from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neonui/styles/neonui.css\";",
+      "meta": {
+        "title": "Switch",
+        "description": "Accessible switch primitive (Base UI).",
+        "category": "composants",
+        "source": "neonui",
+        "family": "operations",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright 2026 Databricks, Inc."
+      }
+    },
+    {
+      "name": "neonui-metric-card",
+      "type": "registry:ui",
+      "title": "MetricCard",
+      "description": "Analytics card with a formatted value, signed delta, and interactive Visx sparkline.",
+      "dependencies": [
+        "recharts",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neonui-utils.json",
+        "https://design.dahomey.dev/r/neonui-card.json",
+        "https://design.dahomey.dev/r/neonui-badge.json",
+        "https://design.dahomey.dev/r/neonui-skeleton.json",
+        "https://design.dahomey.dev/r/neonui-chart.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neonui/metric-card/metric-card.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neonui/metric-card/metric-card.tsx"
+        },
+        {
+          "path": "registry/dahomey/neonui/metric-card/fixtures.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/metric-card/fixtures.ts"
+        },
+        {
+          "path": "registry/dahomey/neonui/kit/lucide-icon.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/kit/lucide-icon.tsx"
+        },
+        {
+          "path": "registry/dahomey/neonui/kit/status-loader.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/kit/status-loader.tsx"
+        },
+        {
+          "path": "registry/dahomey/neonui/styles/neonui.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/styles/neonui.css"
+        }
+      ],
+      "docs": "These parts use a few motion classes (nui-*) from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neonui/styles/neonui.css\";",
+      "meta": {
+        "title": "MetricCard",
+        "description": "Analytics card with a formatted value, signed delta, and interactive Visx sparkline.",
+        "category": "composants",
+        "source": "neonui",
+        "family": "operations",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright 2026 Databricks, Inc.",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "neonui-health-card",
+      "type": "registry:ui",
+      "title": "Carte de santé d'un projet",
+      "description": "Statut global en pastille et grille des indicateurs qui le composent.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neonui-utils.json",
+        "https://design.dahomey.dev/r/neonui-skeleton.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neonui/health-card/health-card.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neonui/health-card/health-card.tsx"
+        },
+        {
+          "path": "registry/dahomey/neonui/health-card/fixtures.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/health-card/fixtures.ts"
+        },
+        {
+          "path": "registry/dahomey/neonui/kit/lucide-icon.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/kit/lucide-icon.tsx"
+        },
+        {
+          "path": "registry/dahomey/neonui/kit/status-loader.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/kit/status-loader.tsx"
+        },
+        {
+          "path": "registry/dahomey/neonui/styles/neonui.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/styles/neonui.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "These parts use a few motion classes (nui-*) from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neonui/styles/neonui.css\";",
+      "meta": {
+        "title": "Carte de santé d'un projet",
+        "description": "Statut global en pastille et grille des indicateurs qui le composent.",
+        "category": "composants",
+        "source": "neonui",
+        "family": "consommation",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright 2026 Databricks, Inc."
+      }
+    },
+    {
+      "name": "neonui-status-badge",
+      "type": "registry:ui",
+      "title": "StatusBadge",
+      "description": "Dot-and-label status vocabulary for apps and branches, with a billing PlanBadge companion.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neonui-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neonui/status-badge/status-badge.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neonui/status-badge/status-badge.tsx"
+        },
+        {
+          "path": "registry/dahomey/neonui/status-badge/fixtures.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/status-badge/fixtures.ts"
+        },
+        {
+          "path": "registry/dahomey/neonui/styles/neonui.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/styles/neonui.css"
+        }
+      ],
+      "docs": "These parts use a few motion classes (nui-*) from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neonui/styles/neonui.css\";",
+      "meta": {
+        "title": "StatusBadge",
+        "description": "Dot-and-label status vocabulary for apps and branches, with a billing PlanBadge companion.",
+        "category": "composants",
+        "source": "neonui",
+        "family": "operations",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright 2026 Databricks, Inc."
+      }
+    },
+    {
+      "name": "neonui-empty-state",
+      "type": "registry:ui",
+      "title": "EmptyState",
+      "description": "Intentional dashed-border placeholder with title, description, icon, and action slots.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neonui-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neonui/empty-state/empty-state.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neonui/empty-state/empty-state.tsx"
+        },
+        {
+          "path": "registry/dahomey/neonui/empty-state/fixtures.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/empty-state/fixtures.ts"
+        },
+        {
+          "path": "registry/dahomey/neonui/styles/neonui.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/styles/neonui.css"
+        }
+      ],
+      "docs": "These parts use a few motion classes (nui-*) from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neonui/styles/neonui.css\";",
+      "meta": {
+        "title": "EmptyState",
+        "description": "Intentional dashed-border placeholder with title, description, icon, and action slots.",
+        "category": "composants",
+        "source": "neonui",
+        "family": "operations",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright 2026 Databricks, Inc.",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "neonui-app-card",
+      "type": "registry:ui",
+      "title": "Carte d'application",
+      "description": "Carte d'une application d'un espace : nom, offre, statut, mise à jour, survol qui mène à sa page.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neonui-utils.json",
+        "https://design.dahomey.dev/r/neonui-status-badge.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neonui/app-card/app-card.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neonui/app-card/app-card.tsx"
+        },
+        {
+          "path": "registry/dahomey/neonui/app-card/fixtures.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/app-card/fixtures.ts"
+        },
+        {
+          "path": "registry/dahomey/neonui/kit/lucide-icon.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/kit/lucide-icon.tsx"
+        },
+        {
+          "path": "registry/dahomey/neonui/styles/neonui.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/styles/neonui.css"
+        }
+      ],
+      "docs": "These parts use a few motion classes (nui-*) from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neonui/styles/neonui.css\";",
+      "meta": {
+        "title": "Carte d'application",
+        "description": "Carte d'une application d'un espace : nom, offre, statut, mise à jour, survol qui mène à sa page.",
+        "category": "composants",
+        "source": "neonui",
+        "family": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright 2026 Databricks, Inc."
+      }
+    },
+    {
+      "name": "neonui-app-creator",
+      "type": "registry:ui",
+      "title": "Barre « décrire une application »",
+      "description": "Champ qui grandit avec le texte, choix gratuit ou payant et bouton de création avec son état en cours.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neonui-utils.json",
+        "https://design.dahomey.dev/r/neonui-button.json",
+        "https://design.dahomey.dev/r/neonui-status-badge.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neonui/app-creator/app-creator.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neonui/app-creator/app-creator.tsx"
+        },
+        {
+          "path": "registry/dahomey/neonui/app-creator/fixtures.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/app-creator/fixtures.ts"
+        },
+        {
+          "path": "registry/dahomey/neonui/styles/neonui.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/styles/neonui.css"
+        }
+      ],
+      "docs": "These parts use a few motion classes (nui-*) from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neonui/styles/neonui.css\";",
+      "meta": {
+        "title": "Barre « décrire une application »",
+        "description": "Champ qui grandit avec le texte, choix gratuit ou payant et bouton de création avec son état en cours.",
+        "category": "composants",
+        "source": "neonui",
+        "family": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright 2026 Databricks, Inc."
+      }
+    },
+    {
+      "name": "neonui-workspace-tabs",
+      "type": "registry:ui",
+      "title": "Onglets d'espace de travail",
+      "description": "Barre d'onglets au soulignement qui glisse, action par onglet et fondu entre les panneaux.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neonui-utils.json",
+        "https://design.dahomey.dev/r/neonui-tabs.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neonui/workspace-tabs/workspace-tabs.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neonui/workspace-tabs/workspace-tabs.tsx"
+        },
+        {
+          "path": "registry/dahomey/neonui/workspace-tabs/fixtures.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/workspace-tabs/fixtures.ts"
+        },
+        {
+          "path": "registry/dahomey/neonui/styles/neonui.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/styles/neonui.css"
+        }
+      ],
+      "docs": "These parts use a few motion classes (nui-*) from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neonui/styles/neonui.css\";",
+      "meta": {
+        "title": "Onglets d'espace de travail",
+        "description": "Barre d'onglets au soulignement qui glisse, action par onglet et fondu entre les panneaux.",
+        "category": "composants",
+        "source": "neonui",
+        "family": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright 2026 Databricks, Inc."
+      }
+    },
+    {
+      "name": "neonui-branch-picker",
+      "type": "registry:ui",
+      "title": "Sélecteur de branche de base",
+      "description": "Choix d'une branche avec recherche, statut par défaut ou protégé et création en ligne.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neonui-utils.json",
+        "https://design.dahomey.dev/r/neonui-button.json",
+        "https://design.dahomey.dev/r/neonui-input.json",
+        "https://design.dahomey.dev/r/neonui-popover.json",
+        "https://design.dahomey.dev/r/neonui-tooltip.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neonui/branch-picker/branch-picker.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neonui/branch-picker/branch-picker.tsx"
+        },
+        {
+          "path": "registry/dahomey/neonui/branch-picker/fixtures.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/branch-picker/fixtures.ts"
+        },
+        {
+          "path": "registry/dahomey/neonui/kit/rosette.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/kit/rosette.tsx"
+        },
+        {
+          "path": "registry/dahomey/neonui/kit/lucide-icon.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/kit/lucide-icon.tsx"
+        },
+        {
+          "path": "registry/dahomey/neonui/styles/neonui.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/styles/neonui.css"
+        }
+      ],
+      "docs": "These parts use a few motion classes (nui-*) from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neonui/styles/neonui.css\";",
+      "meta": {
+        "title": "Sélecteur de branche de base",
+        "description": "Choix d'une branche avec recherche, statut par défaut ou protégé et création en ligne.",
+        "category": "composants",
+        "source": "neonui",
+        "family": "bases",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright 2026 Databricks, Inc."
+      }
+    },
+    {
+      "name": "neonui-autoscale-chart",
+      "type": "registry:ui",
+      "title": "Graphique d'autoscaling",
+      "description": "Unités de calcul dans le temps entre leurs bornes minimale et maximale, avec lecture au survol.",
+      "dependencies": [
+        "recharts"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neonui-utils.json",
+        "https://design.dahomey.dev/r/neonui-skeleton.json",
+        "https://design.dahomey.dev/r/neonui-chart.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neonui/autoscale-chart/autoscale-chart.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neonui/autoscale-chart/autoscale-chart.tsx"
+        },
+        {
+          "path": "registry/dahomey/neonui/autoscale-chart/fixtures.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/autoscale-chart/fixtures.ts"
+        },
+        {
+          "path": "registry/dahomey/neonui/styles/neonui.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/styles/neonui.css"
+        }
+      ],
+      "docs": "These parts use a few motion classes (nui-*) from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neonui/styles/neonui.css\";",
+      "meta": {
+        "title": "Graphique d'autoscaling",
+        "description": "Unités de calcul dans le temps entre leurs bornes minimale et maximale, avec lecture au survol.",
+        "category": "composants",
+        "source": "neonui",
+        "family": "consommation",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright 2026 Databricks, Inc.",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "neonui-schema-explorer",
+      "type": "registry:ui",
+      "title": "Explorateur de schéma de base",
+      "description": "Arbre repliable des tables, colonnes, index et relations, avec types et recherche.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neonui-utils.json",
+        "https://design.dahomey.dev/r/neonui-input.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neonui/schema-explorer/schema-explorer.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neonui/schema-explorer/schema-explorer.tsx"
+        },
+        {
+          "path": "registry/dahomey/neonui/schema-explorer/fixtures.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/schema-explorer/fixtures.ts"
+        },
+        {
+          "path": "registry/dahomey/neonui/kit/lucide-icon.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/kit/lucide-icon.tsx"
+        },
+        {
+          "path": "registry/dahomey/neonui/styles/neonui.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/styles/neonui.css"
+        }
+      ],
+      "docs": "These parts use a few motion classes (nui-*) from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neonui/styles/neonui.css\";",
+      "meta": {
+        "title": "Explorateur de schéma de base",
+        "description": "Arbre repliable des tables, colonnes, index et relations, avec types et recherche.",
+        "category": "composants",
+        "source": "neonui",
+        "family": "bases",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright 2026 Databricks, Inc."
+      }
+    },
+    {
+      "name": "neonui-db-connection-card",
+      "type": "registry:ui",
+      "title": "Carte de connexion à la base",
+      "description": "Connexion directe ou mutualisée, choix du rôle et de la base, chaîne d'URI, psql ou paramètres.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neonui-utils.json",
+        "https://design.dahomey.dev/r/neonui-button.json",
+        "https://design.dahomey.dev/r/neonui-select.json",
+        "https://design.dahomey.dev/r/neonui-tabs.json",
+        "https://design.dahomey.dev/r/neonui-skeleton.json",
+        "https://design.dahomey.dev/r/neonui-tooltip.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neonui/db-connection-card/db-connection-card.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neonui/db-connection-card/db-connection-card.tsx"
+        },
+        {
+          "path": "registry/dahomey/neonui/db-connection-card/fixtures.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/db-connection-card/fixtures.ts"
+        },
+        {
+          "path": "registry/dahomey/neonui/kit/rosette.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/kit/rosette.tsx"
+        },
+        {
+          "path": "registry/dahomey/neonui/kit/lucide-icon.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/kit/lucide-icon.tsx"
+        },
+        {
+          "path": "registry/dahomey/neonui/styles/neonui.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/styles/neonui.css"
+        }
+      ],
+      "docs": "These parts use a few motion classes (nui-*) from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neonui/styles/neonui.css\";",
+      "meta": {
+        "title": "Carte de connexion à la base",
+        "description": "Connexion directe ou mutualisée, choix du rôle et de la base, chaîne d'URI, psql ou paramètres.",
+        "category": "composants",
+        "source": "neonui",
+        "family": "bases",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright 2026 Databricks, Inc."
+      }
+    },
+    {
+      "name": "neonui-compute-status",
+      "type": "registry:ui",
+      "title": "État du calcul",
+      "description": "Lecture compacte : actif, inactif, en montée ou suspendu, taille d'autoscaling et mise en veille.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neonui-utils.json",
+        "https://design.dahomey.dev/r/neonui-skeleton.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neonui/compute-status/compute-status.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neonui/compute-status/compute-status.tsx"
+        },
+        {
+          "path": "registry/dahomey/neonui/compute-status/fixtures.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/compute-status/fixtures.ts"
+        },
+        {
+          "path": "registry/dahomey/neonui/styles/neonui.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/styles/neonui.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "These parts use a few motion classes (nui-*) from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neonui/styles/neonui.css\";",
+      "meta": {
+        "title": "État du calcul",
+        "description": "Lecture compacte : actif, inactif, en montée ou suspendu, taille d'autoscaling et mise en veille.",
+        "category": "composants",
+        "source": "neonui",
+        "family": "bases",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright 2026 Databricks, Inc."
+      }
+    },
+    {
+      "name": "neonui-dialog",
+      "type": "registry:ui",
+      "title": "Dialog",
+      "description": "Base UI dialog in the house chrome: card panel, hairline border, quiet rise.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neonui-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neonui/ui/dialog.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neonui/ui/dialog.tsx"
+        },
+        {
+          "path": "registry/dahomey/neonui/styles/neonui.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/styles/neonui.css"
+        }
+      ],
+      "docs": "These parts use a few motion classes (nui-*) from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neonui/styles/neonui.css\";",
+      "meta": {
+        "title": "Dialog",
+        "description": "Base UI dialog in the house chrome: card panel, hairline border, quiet rise.",
+        "category": "composants",
+        "source": "neonui",
+        "family": "operations",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright 2026 Databricks, Inc."
+      }
+    },
+    {
+      "name": "neonui-usage-card",
+      "type": "registry:ui",
+      "title": "Carte d'une mesure de consommation",
+      "description": "Une mesure : libellé, unité, total, mini-courbe et écart.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neonui-utils.json",
+        "https://design.dahomey.dev/r/neonui-metric-card.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neonui/usage-card/usage-card.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neonui/usage-card/usage-card.tsx"
+        },
+        {
+          "path": "registry/dahomey/neonui/usage-card/fixtures.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/usage-card/fixtures.ts"
+        },
+        {
+          "path": "registry/dahomey/neonui/styles/neonui.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/styles/neonui.css"
+        }
+      ],
+      "docs": "These parts use a few motion classes (nui-*) from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neonui/styles/neonui.css\";",
+      "meta": {
+        "title": "Carte d'une mesure de consommation",
+        "description": "Une mesure : libellé, unité, total, mini-courbe et écart.",
+        "category": "composants",
+        "source": "neonui",
+        "family": "consommation",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright 2026 Databricks, Inc."
+      }
+    },
+    {
+      "name": "neonui-usage-panel",
+      "type": "registry:ui",
+      "title": "Panneau de consommation d'un projet",
+      "description": "Grille des mesures de consommation, mesures réservées à l'offre et avis de décalage.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neonui-utils.json",
+        "https://design.dahomey.dev/r/neonui-button.json",
+        "https://design.dahomey.dev/r/neonui-metric-card.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neonui/usage-panel/usage-panel.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neonui/usage-panel/usage-panel.tsx"
+        },
+        {
+          "path": "registry/dahomey/neonui/usage-panel/fixtures.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/usage-panel/fixtures.ts"
+        },
+        {
+          "path": "registry/dahomey/neonui/styles/neonui.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/styles/neonui.css"
+        }
+      ],
+      "docs": "These parts use a few motion classes (nui-*) from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neonui/styles/neonui.css\";",
+      "meta": {
+        "title": "Panneau de consommation d'un projet",
+        "description": "Grille des mesures de consommation, mesures réservées à l'offre et avis de décalage.",
+        "category": "composants",
+        "source": "neonui",
+        "family": "consommation",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright 2026 Databricks, Inc."
+      }
+    },
+    {
+      "name": "neonui-popover",
+      "type": "registry:ui",
+      "title": "Popover",
+      "description": "Base UI popover in the house chrome.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neonui-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neonui/ui/popover.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neonui/ui/popover.tsx"
+        },
+        {
+          "path": "registry/dahomey/neonui/styles/neonui.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/styles/neonui.css"
+        }
+      ],
+      "docs": "These parts use a few motion classes (nui-*) from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neonui/styles/neonui.css\";",
+      "meta": {
+        "title": "Popover",
+        "description": "Base UI popover in the house chrome.",
+        "category": "composants",
+        "source": "neonui",
+        "family": "operations",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright 2026 Databricks, Inc."
+      }
+    },
+    {
+      "name": "neonui-date-range-picker",
+      "type": "registry:ui",
+      "title": "DateRangePicker",
+      "description": "Custom date range picker: mono pill trigger, preset rail, hand-built month grid with range wash.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neonui-utils.json",
+        "https://design.dahomey.dev/r/neonui-popover.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neonui/date-range-picker/date-range-picker.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neonui/date-range-picker/date-range-picker.tsx"
+        },
+        {
+          "path": "registry/dahomey/neonui/date-range-picker/fixtures.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/date-range-picker/fixtures.ts"
+        },
+        {
+          "path": "registry/dahomey/neonui/styles/neonui.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/styles/neonui.css"
+        }
+      ],
+      "docs": "These parts use a few motion classes (nui-*) from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neonui/styles/neonui.css\";",
+      "meta": {
+        "title": "DateRangePicker",
+        "description": "Custom date range picker: mono pill trigger, preset rail, hand-built month grid with range wash.",
+        "category": "composants",
+        "source": "neonui",
+        "family": "operations",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright 2026 Databricks, Inc."
+      }
+    },
+    {
+      "name": "neonui-upgrade-dialog",
+      "type": "registry:ui",
+      "title": "Fenêtre de passage à l'offre supérieure",
+      "description": "Fenêtre de prix avec liste d'avantages cochés et action de mise à niveau en cours.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neonui-utils.json",
+        "https://design.dahomey.dev/r/neonui-button.json",
+        "https://design.dahomey.dev/r/neonui-dialog.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neonui/upgrade-dialog/upgrade-dialog.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neonui/upgrade-dialog/upgrade-dialog.tsx"
+        },
+        {
+          "path": "registry/dahomey/neonui/upgrade-dialog/fixtures.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/upgrade-dialog/fixtures.ts"
+        },
+        {
+          "path": "registry/dahomey/neonui/styles/neonui.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/styles/neonui.css"
+        }
+      ],
+      "docs": "These parts use a few motion classes (nui-*) from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neonui/styles/neonui.css\";",
+      "meta": {
+        "title": "Fenêtre de passage à l'offre supérieure",
+        "description": "Fenêtre de prix avec liste d'avantages cochés et action de mise à niveau en cours.",
+        "category": "composants",
+        "source": "neonui",
+        "family": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright 2026 Databricks, Inc."
+      }
+    },
+    {
+      "name": "neonui-consumption",
+      "type": "registry:ui",
+      "title": "Consumption metrics",
+      "description": "Types, unit conversion, allowances, and cost math for the Neon v2 consumption API.",
+      "files": [
+        {
+          "path": "registry/dahomey/neonui/lib/consumption.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neonui/lib/consumption.ts"
+        },
+        {
+          "path": "registry/dahomey/neonui/styles/neonui.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/styles/neonui.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "These parts use a few motion classes (nui-*) from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neonui/styles/neonui.css\";",
+      "meta": {
+        "title": "Consumption metrics",
+        "description": "Types, unit conversion, allowances, and cost math for the Neon v2 consumption API.",
+        "category": "composants",
+        "source": "neonui",
+        "family": "operations",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright 2026 Databricks, Inc."
+      }
+    },
+    {
+      "name": "neonui-use-consumption-history",
+      "type": "registry:ui",
+      "title": "useConsumptionHistory",
+      "description": "Fetches consumption history through your own proxy route and shapes it into buckets and totals.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neonui-consumption.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neonui/hooks/use-consumption-history.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neonui/hooks/use-consumption-history.ts"
+        },
+        {
+          "path": "registry/dahomey/neonui/styles/neonui.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/styles/neonui.css"
+        }
+      ],
+      "docs": "These parts use a few motion classes (nui-*) from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neonui/styles/neonui.css\";",
+      "meta": {
+        "title": "useConsumptionHistory",
+        "description": "Fetches consumption history through your own proxy route and shapes it into buckets and totals.",
+        "category": "composants",
+        "source": "neonui",
+        "family": "operations",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright 2026 Databricks, Inc."
+      }
+    },
+    {
+      "name": "neonui-consumption-chart",
+      "type": "registry:ui",
+      "title": "Courbe de consommation",
+      "description": "Série temporelle de consommation : axes nommés, totaux selon l'unité, lecture au survol et légende.",
+      "dependencies": [
+        "recharts"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neonui-utils.json",
+        "https://design.dahomey.dev/r/neonui-skeleton.json",
+        "https://design.dahomey.dev/r/neonui-chart.json",
+        "https://design.dahomey.dev/r/neonui-consumption.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neonui/consumption-chart/consumption-chart.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neonui/consumption-chart/consumption-chart.tsx"
+        },
+        {
+          "path": "registry/dahomey/neonui/hooks/use-controllable-state.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neonui/hooks/use-controllable-state.tsx"
+        },
+        {
+          "path": "registry/dahomey/neonui/consumption-chart/fixtures.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/consumption-chart/fixtures.ts"
+        },
+        {
+          "path": "registry/dahomey/neonui/styles/neonui.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/styles/neonui.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "These parts use a few motion classes (nui-*) from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neonui/styles/neonui.css\";",
+      "meta": {
+        "title": "Courbe de consommation",
+        "description": "Série temporelle de consommation : axes nommés, totaux selon l'unité, lecture au survol et légende.",
+        "category": "composants",
+        "source": "neonui",
+        "family": "consommation",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright 2026 Databricks, Inc."
+      }
+    },
+    {
+      "name": "neonui-storage-breakdown",
+      "type": "registry:ui",
+      "title": "Répartition du stockage",
+      "description": "Une barre qui répartit le stockage par volume ou par coût, avec le détail de chaque segment.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neonui-utils.json",
+        "https://design.dahomey.dev/r/neonui-skeleton.json",
+        "https://design.dahomey.dev/r/neonui-consumption.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neonui/storage-breakdown/storage-breakdown.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neonui/storage-breakdown/storage-breakdown.tsx"
+        },
+        {
+          "path": "registry/dahomey/neonui/hooks/use-controllable-state.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neonui/hooks/use-controllable-state.tsx"
+        },
+        {
+          "path": "registry/dahomey/neonui/storage-breakdown/fixtures.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/storage-breakdown/fixtures.ts"
+        },
+        {
+          "path": "registry/dahomey/neonui/styles/neonui.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/styles/neonui.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "These parts use a few motion classes (nui-*) from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neonui/styles/neonui.css\";",
+      "meta": {
+        "title": "Répartition du stockage",
+        "description": "Une barre qui répartit le stockage par volume ou par coût, avec le détail de chaque segment.",
+        "category": "composants",
+        "source": "neonui",
+        "family": "consommation",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright 2026 Databricks, Inc."
+      }
+    },
+    {
+      "name": "neonui-cost-estimate-card",
+      "type": "registry:ui",
+      "title": "Estimation de coût",
+      "description": "Estimation en forme de facture : quantité par tarif, franchises et limite de dépense.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neonui-utils.json",
+        "https://design.dahomey.dev/r/neonui-skeleton.json",
+        "https://design.dahomey.dev/r/neonui-consumption.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neonui/cost-estimate-card/cost-estimate-card.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neonui/cost-estimate-card/cost-estimate-card.tsx"
+        },
+        {
+          "path": "registry/dahomey/neonui/cost-estimate-card/fixtures.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/cost-estimate-card/fixtures.ts"
+        },
+        {
+          "path": "registry/dahomey/neonui/styles/neonui.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/styles/neonui.css"
+        }
+      ],
+      "docs": "These parts use a few motion classes (nui-*) from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neonui/styles/neonui.css\";",
+      "meta": {
+        "title": "Estimation de coût",
+        "description": "Estimation en forme de facture : quantité par tarif, franchises et limite de dépense.",
+        "category": "composants",
+        "source": "neonui",
+        "family": "consommation",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright 2026 Databricks, Inc."
+      }
+    },
+    {
+      "name": "neonui-branch-usage-table",
+      "type": "registry:ui",
+      "title": "Consommation par branche",
+      "description": "Tableau triable de la consommation par branche, règles de magnitude et queue repliable.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/neonui-utils.json",
+        "https://design.dahomey.dev/r/neonui-skeleton.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/neonui/branch-usage-table/branch-usage-table.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/neonui/branch-usage-table/branch-usage-table.tsx"
+        },
+        {
+          "path": "registry/dahomey/neonui/branch-usage-table/fixtures.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/branch-usage-table/fixtures.ts"
+        },
+        {
+          "path": "registry/dahomey/neonui/styles/neonui.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/neonui/styles/neonui.css"
+        }
+      ],
+      "docs": "These parts use a few motion classes (nui-*) from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/neonui/styles/neonui.css\";",
+      "meta": {
+        "title": "Consommation par branche",
+        "description": "Tableau triable de la consommation par branche, règles de magnitude et queue repliable.",
+        "category": "composants",
+        "source": "neonui",
+        "family": "bases",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright 2026 Databricks, Inc."
+      }
+    }
+  ]
+}

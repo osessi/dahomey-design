@@ -1,0 +1,1102 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dahomey",
+  "homepage": "https://design.dahomey.dev",
+  "items": [
+    {
+      "name": "ghostui-ghost-tokens",
+      "type": "registry:ui",
+      "title": "Ghost UI tokens",
+      "description": "Canonical Ghost UI shadcn theme roles, neutral palettes, geometry, and status tokens. Install once before structural styles.",
+      "files": [
+        {
+          "path": "registry/dahomey/ghostui/ui/tokens.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/ghostui/ui/tokens.css"
+        }
+      ],
+      "meta": {
+        "title": "Ghost UI tokens",
+        "description": "Canonical Ghost UI shadcn theme roles, neutral palettes, geometry, and status tokens. Install once before structural styles.",
+        "category": "composants",
+        "source": "ghostui",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Ghost UI"
+      }
+    },
+    {
+      "name": "ghostui-button",
+      "type": "registry:ui",
+      "title": "Button",
+      "description": "A Base UI button adapter with Ghost UI emphasis variants, sizes, shapes, icons, loading, and disabled states.",
+      "dependencies": [
+        "@base-ui/react",
+        "class-variance-authority"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ghostui-ghost-tokens.json",
+        "https://design.dahomey.dev/r/ghostui-foundation.json",
+        "https://design.dahomey.dev/r/ghostui-loader.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ghostui/ui/button.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ghostui/ui/button.tsx"
+        },
+        {
+          "path": "registry/dahomey/ghostui/ui/button.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/ghostui/ui/button.css"
+        }
+      ],
+      "meta": {
+        "title": "Button",
+        "description": "A Base UI button adapter with Ghost UI emphasis variants, sizes, shapes, icons, loading, and disabled states.",
+        "category": "composants",
+        "source": "ghostui",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Ghost UI",
+        "review": [
+          "glass"
+        ]
+      }
+    },
+    {
+      "name": "ghostui-button-group",
+      "type": "registry:ui",
+      "title": "Button Group",
+      "description": "A labelled group for closely related actions and split buttons.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ghostui-ghost-tokens.json",
+        "https://design.dahomey.dev/r/ghostui-button.json",
+        "https://design.dahomey.dev/r/ghostui-separator.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ghostui/ui/button-group.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ghostui/ui/button-group.tsx"
+        },
+        {
+          "path": "registry/dahomey/ghostui/ui/button-group.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/ghostui/ui/button-group.css"
+        }
+      ],
+      "meta": {
+        "title": "Button Group",
+        "description": "A labelled group for closely related actions and split buttons.",
+        "category": "composants",
+        "source": "ghostui",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Ghost UI"
+      }
+    },
+    {
+      "name": "ghostui-tabs",
+      "type": "registry:ui",
+      "title": "Tabs",
+      "description": "Compact segmented, line, and ghost tabs with horizontal or vertical orientation.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ghostui-ghost-tokens.json",
+        "https://design.dahomey.dev/r/ghostui-shared-background.json",
+        "https://design.dahomey.dev/r/ghostui-foundation.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ghostui/ui/tabs.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ghostui/ui/tabs.tsx"
+        },
+        {
+          "path": "registry/dahomey/ghostui/ui/tabs.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/ghostui/ui/tabs.css"
+        }
+      ],
+      "meta": {
+        "title": "Tabs",
+        "description": "Compact segmented, line, and ghost tabs with horizontal or vertical orientation.",
+        "category": "composants",
+        "source": "ghostui",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Ghost UI",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "ghostui-shared-background",
+      "type": "registry:ui",
+      "title": "Shared Background",
+      "description": "A gliding hover background for quiet lists with keyboard-focus parity and reduced-motion support.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ghostui-ghost-tokens.json",
+        "https://design.dahomey.dev/r/ghostui-foundation.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ghostui/ui/shared-background.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ghostui/ui/shared-background.tsx"
+        },
+        {
+          "path": "registry/dahomey/ghostui/ui/shared-background.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/ghostui/ui/shared-background.css"
+        }
+      ],
+      "meta": {
+        "title": "Shared Background",
+        "description": "A gliding hover background for quiet lists with keyboard-focus parity and reduced-motion support.",
+        "category": "composants",
+        "source": "ghostui",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Ghost UI"
+      }
+    },
+    {
+      "name": "ghostui-link",
+      "type": "registry:ui",
+      "title": "Link",
+      "description": "Native anchors with destination cues, reference tones, and compact inline chips.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ghostui-ghost-tokens.json",
+        "https://design.dahomey.dev/r/ghostui-foundation.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ghostui/ui/link.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ghostui/ui/link.tsx"
+        },
+        {
+          "path": "registry/dahomey/ghostui/ui/link.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/ghostui/ui/link.css"
+        }
+      ],
+      "meta": {
+        "title": "Link",
+        "description": "Native anchors with destination cues, reference tones, and compact inline chips.",
+        "category": "composants",
+        "source": "ghostui",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Ghost UI"
+      }
+    },
+    {
+      "name": "ghostui-postcard",
+      "type": "registry:ui",
+      "title": "Carte postale à deux faces",
+      "description": "Une carte postale qu'on retourne : la photo et la citation au recto, la lettre, les tampons et l'adresse au verso, avec un sélecteur recto/verso.",
+      "dependencies": [
+        "@base-ui/react",
+        "motion",
+        "lucide-react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ghostui-button.json",
+        "https://design.dahomey.dev/r/ghostui-tabs.json",
+        "https://design.dahomey.dev/r/ghostui-progress.json",
+        "https://design.dahomey.dev/r/ghostui-ghost-tokens.json",
+        "https://design.dahomey.dev/r/ghostui-link.json",
+        "https://design.dahomey.dev/r/ghostui-kbd.json",
+        "https://design.dahomey.dev/r/ghostui-dialog.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ghostui/ui/postcard.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ghostui/ui/postcard.tsx"
+        },
+        {
+          "path": "registry/dahomey/ghostui/ui/postcard.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/ghostui/ui/postcard.css"
+        },
+        {
+          "path": "registry/dahomey/ghostui/ui/postcard-only.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ghostui/ui/postcard-only.tsx"
+        },
+        {
+          "path": "registry/dahomey/ghostui/ui/postcard-default.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ghostui/ui/postcard-default.tsx"
+        },
+        {
+          "path": "registry/dahomey/ghostui/ui/postcard-progress.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ghostui/ui/postcard-progress.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Carte postale à deux faces",
+        "description": "Une carte postale qu'on retourne : la photo et la citation au recto, la lettre, les tampons et l'adresse au verso, avec un sélecteur recto/verso.",
+        "category": "composants",
+        "source": "ghostui",
+        "family": "cartes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Ghost UI",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "ghostui-checkbox",
+      "type": "registry:ui",
+      "title": "Checkbox",
+      "description": "An easily stylable checkbox component.",
+      "dependencies": [
+        "@base-ui/react",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ghostui-ghost-tokens.json",
+        "https://design.dahomey.dev/r/ghostui-foundation.json",
+        "https://design.dahomey.dev/r/ghostui-base-styled.json",
+        "https://design.dahomey.dev/r/ghostui-tooltip.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ghostui/ui/checkbox.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ghostui/ui/checkbox.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Checkbox",
+        "description": "An easily stylable checkbox component.",
+        "category": "composants",
+        "source": "ghostui",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Ghost UI"
+      }
+    },
+    {
+      "name": "ghostui-checkbox-group",
+      "type": "registry:ui",
+      "title": "Checkbox Group",
+      "description": "Provides shared state to a series of checkboxes.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ghostui-ghost-tokens.json",
+        "https://design.dahomey.dev/r/ghostui-foundation.json",
+        "https://design.dahomey.dev/r/ghostui-base-styled.json",
+        "https://design.dahomey.dev/r/ghostui-shared-background.json",
+        "https://design.dahomey.dev/r/ghostui-checkbox.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ghostui/ui/checkbox-group.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ghostui/ui/checkbox-group.tsx"
+        },
+        {
+          "path": "registry/dahomey/ghostui/ui/checkbox-group.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/ghostui/ui/checkbox-group.css"
+        }
+      ],
+      "meta": {
+        "title": "Checkbox Group",
+        "description": "Provides shared state to a series of checkboxes.",
+        "category": "composants",
+        "source": "ghostui",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Ghost UI"
+      }
+    },
+    {
+      "name": "ghostui-radio-group",
+      "type": "registry:ui",
+      "title": "Radio Group",
+      "description": "Provides shared state to a series of radio buttons.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ghostui-ghost-tokens.json",
+        "https://design.dahomey.dev/r/ghostui-foundation.json",
+        "https://design.dahomey.dev/r/ghostui-base-styled.json",
+        "https://design.dahomey.dev/r/ghostui-shared-background.json",
+        "https://design.dahomey.dev/r/ghostui-tooltip.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ghostui/ui/radio-group.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ghostui/ui/radio-group.tsx"
+        },
+        {
+          "path": "registry/dahomey/ghostui/ui/radio-group.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/ghostui/ui/radio-group.css"
+        }
+      ],
+      "meta": {
+        "title": "Radio Group",
+        "description": "Provides shared state to a series of radio buttons.",
+        "category": "composants",
+        "source": "ghostui",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Ghost UI"
+      }
+    },
+    {
+      "name": "ghostui-dialog",
+      "type": "registry:ui",
+      "title": "Dialog",
+      "description": "A popup that opens on top of the entire page.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ghostui-ghost-tokens.json",
+        "https://design.dahomey.dev/r/ghostui-button.json",
+        "https://design.dahomey.dev/r/ghostui-drawer.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ghostui/ui/dialog.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ghostui/ui/dialog.tsx"
+        },
+        {
+          "path": "registry/dahomey/ghostui/ui/dialog.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/ghostui/ui/dialog.css"
+        },
+        {
+          "path": "registry/dahomey/ghostui/ui/base-styled.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ghostui/ui/base-styled.tsx"
+        },
+        {
+          "path": "registry/dahomey/ghostui/ui/foundation.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/ghostui/ui/foundation.css"
+        },
+        {
+          "path": "registry/dahomey/ghostui/ui/overlay-regions.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ghostui/ui/overlay-regions.tsx"
+        },
+        {
+          "path": "registry/dahomey/ghostui/ui/overlay-regions.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/ghostui/ui/overlay-regions.css"
+        },
+        {
+          "path": "registry/dahomey/ghostui/ui/internal/responsive-overlay.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ghostui/ui/internal/responsive-overlay.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Dialog",
+        "description": "A popup that opens on top of the entire page.",
+        "category": "composants",
+        "source": "ghostui",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Ghost UI",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "ghostui-drawer",
+      "type": "registry:ui",
+      "title": "Drawer",
+      "description": "Drawer: styled Base UI composition.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ghostui-ghost-tokens.json",
+        "https://design.dahomey.dev/r/ghostui-button.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ghostui/ui/drawer.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ghostui/ui/drawer.tsx"
+        },
+        {
+          "path": "registry/dahomey/ghostui/ui/drawer.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/ghostui/ui/drawer.css"
+        },
+        {
+          "path": "registry/dahomey/ghostui/ui/base-styled.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ghostui/ui/base-styled.tsx"
+        },
+        {
+          "path": "registry/dahomey/ghostui/ui/foundation.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/ghostui/ui/foundation.css"
+        },
+        {
+          "path": "registry/dahomey/ghostui/ui/overlay-regions.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ghostui/ui/overlay-regions.tsx"
+        },
+        {
+          "path": "registry/dahomey/ghostui/ui/overlay-regions.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/ghostui/ui/overlay-regions.css"
+        }
+      ],
+      "meta": {
+        "title": "Drawer",
+        "description": "Drawer: styled Base UI composition.",
+        "category": "composants",
+        "source": "ghostui",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Ghost UI",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "ghostui-foundation",
+      "type": "registry:ui",
+      "title": "Foundation styles",
+      "description": "Shared styles for the foundational controls. Import foundation.css once after tokens.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ghostui-ghost-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ghostui/ui/foundation.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/ghostui/ui/foundation.css"
+        }
+      ],
+      "meta": {
+        "title": "Foundation styles",
+        "description": "Shared styles for the foundational controls. Import foundation.css once after tokens.",
+        "category": "composants",
+        "source": "ghostui",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Ghost UI",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "ghostui-base-styled",
+      "type": "registry:lib",
+      "title": "Base UI styling helper",
+      "description": "Preserve Base UI props and refs while adding owned classes.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ghostui-foundation.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ghostui/ui/base-styled.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/ghostui/ui/base-styled.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Base UI styling helper",
+        "description": "Preserve Base UI props and refs while adding owned classes.",
+        "category": "composants",
+        "source": "ghostui",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Ghost UI"
+      }
+    },
+    {
+      "name": "ghostui-progress",
+      "type": "registry:ui",
+      "title": "Progress",
+      "description": "Show task completion as a bar, circle, clock or background.",
+      "dependencies": [
+        "@base-ui/react",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ghostui-ghost-tokens.json",
+        "https://design.dahomey.dev/r/ghostui-base-styled.json",
+        "https://design.dahomey.dev/r/ghostui-label.json",
+        "https://design.dahomey.dev/r/ghostui-tooltip.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ghostui/ui/progress.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ghostui/ui/progress.tsx"
+        },
+        {
+          "path": "registry/dahomey/ghostui/ui/internal/progress-sector.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ghostui/ui/internal/progress-sector.ts"
+        },
+        {
+          "path": "registry/dahomey/ghostui/ui/progress.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/ghostui/ui/progress.css"
+        }
+      ],
+      "meta": {
+        "title": "Progress",
+        "description": "Show task completion as a bar, circle, clock or background.",
+        "category": "composants",
+        "source": "ghostui",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Ghost UI",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "ghostui-separator",
+      "type": "registry:ui",
+      "title": "Separator",
+      "description": "Separate adjacent content.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ghostui-ghost-tokens.json",
+        "https://design.dahomey.dev/r/ghostui-foundation.json",
+        "https://design.dahomey.dev/r/ghostui-base-styled.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ghostui/ui/separator.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ghostui/ui/separator.tsx"
+        },
+        {
+          "path": "registry/dahomey/ghostui/ui/separator.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/ghostui/ui/separator.css"
+        }
+      ],
+      "meta": {
+        "title": "Separator",
+        "description": "Separate adjacent content.",
+        "category": "composants",
+        "source": "ghostui",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Ghost UI"
+      }
+    },
+    {
+      "name": "ghostui-input",
+      "type": "registry:ui",
+      "title": "Input",
+      "description": "Input provides its canonical documented behavior.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ghostui-ghost-tokens.json",
+        "https://design.dahomey.dev/r/ghostui-foundation.json",
+        "https://design.dahomey.dev/r/ghostui-base-styled.json",
+        "https://design.dahomey.dev/r/ghostui-input-appearance-internal.json",
+        "https://design.dahomey.dev/r/ghostui-tooltip.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ghostui/ui/input.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ghostui/ui/input.tsx"
+        },
+        {
+          "path": "registry/dahomey/ghostui/ui/input.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/ghostui/ui/input.css"
+        },
+        {
+          "path": "registry/dahomey/ghostui/ui/validation-tooltip-internal.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ghostui/ui/validation-tooltip-internal.ts"
+        }
+      ],
+      "meta": {
+        "title": "Input",
+        "description": "Input provides its canonical documented behavior.",
+        "category": "composants",
+        "source": "ghostui",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Ghost UI"
+      }
+    },
+    {
+      "name": "ghostui-select",
+      "type": "registry:ui",
+      "title": "Select",
+      "description": "Select provides its canonical documented behavior.",
+      "dependencies": [
+        "@base-ui/react",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ghostui-ghost-tokens.json",
+        "https://design.dahomey.dev/r/ghostui-foundation.json",
+        "https://design.dahomey.dev/r/ghostui-base-styled.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ghostui/ui/select.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ghostui/ui/select.tsx"
+        },
+        {
+          "path": "registry/dahomey/ghostui/ui/select.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/ghostui/ui/select.css"
+        }
+      ],
+      "meta": {
+        "title": "Select",
+        "description": "Select provides its canonical documented behavior.",
+        "category": "composants",
+        "source": "ghostui",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Ghost UI",
+        "review": [
+          "gradient",
+          "glass"
+        ]
+      }
+    },
+    {
+      "name": "ghostui-field",
+      "type": "registry:ui",
+      "title": "Field",
+      "description": "Coordinate a control, label, help, errors and field state.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ghostui-ghost-tokens.json",
+        "https://design.dahomey.dev/r/ghostui-foundation.json",
+        "https://design.dahomey.dev/r/ghostui-base-styled.json",
+        "https://design.dahomey.dev/r/ghostui-label.json",
+        "https://design.dahomey.dev/r/ghostui-input.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ghostui/ui/field.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ghostui/ui/field.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Field",
+        "description": "Coordinate a control, label, help, errors and field state.",
+        "category": "composants",
+        "source": "ghostui",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Ghost UI"
+      }
+    },
+    {
+      "name": "ghostui-scroll-area",
+      "type": "registry:ui",
+      "title": "ScrollArea",
+      "description": "ScrollArea provides its canonical documented behavior.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ghostui-ghost-tokens.json",
+        "https://design.dahomey.dev/r/ghostui-foundation.json",
+        "https://design.dahomey.dev/r/ghostui-base-styled.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ghostui/ui/scroll-area.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ghostui/ui/scroll-area.tsx"
+        },
+        {
+          "path": "registry/dahomey/ghostui/ui/scroll-area.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/ghostui/ui/scroll-area.css"
+        }
+      ],
+      "meta": {
+        "title": "ScrollArea",
+        "description": "ScrollArea provides its canonical documented behavior.",
+        "category": "composants",
+        "source": "ghostui",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Ghost UI",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "ghostui-kbd",
+      "type": "registry:ui",
+      "title": "Kbd",
+      "description": "Show a key or shortcut hint beside a caller-owned action.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ghostui-ghost-tokens.json",
+        "https://design.dahomey.dev/r/ghostui-foundation.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ghostui/ui/kbd.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ghostui/ui/kbd.tsx"
+        },
+        {
+          "path": "registry/dahomey/ghostui/ui/kbd.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/ghostui/ui/kbd.css"
+        }
+      ],
+      "meta": {
+        "title": "Kbd",
+        "description": "Show a key or shortcut hint beside a caller-owned action.",
+        "category": "composants",
+        "source": "ghostui",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Ghost UI"
+      }
+    },
+    {
+      "name": "ghostui-choice-matrix",
+      "type": "registry:ui",
+      "title": "Matrice de choix pour questionnaire",
+      "description": "Une grille de questions en lignes et de réponses en colonnes, à choix unique ou multiple, utilisable au clavier.",
+      "dependencies": [
+        "@base-ui/react",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ghostui-ghost-tokens.json",
+        "https://design.dahomey.dev/r/ghostui-foundation.json",
+        "https://design.dahomey.dev/r/ghostui-radio-group.json",
+        "https://design.dahomey.dev/r/ghostui-checkbox.json",
+        "https://design.dahomey.dev/r/ghostui-checkbox-group.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ghostui/ui/choice-matrix.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ghostui/ui/choice-matrix.tsx"
+        },
+        {
+          "path": "registry/dahomey/ghostui/ui/choice-matrix.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/ghostui/ui/choice-matrix.css"
+        }
+      ],
+      "meta": {
+        "title": "Matrice de choix pour questionnaire",
+        "description": "Une grille de questions en lignes et de réponses en colonnes, à choix unique ou multiple, utilisable au clavier.",
+        "category": "composants",
+        "source": "ghostui",
+        "family": "formulaires",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Ghost UI"
+      }
+    },
+    {
+      "name": "ghostui-ranking-field",
+      "type": "registry:ui",
+      "title": "Classement par glisser-déposer",
+      "description": "Une liste à ordonner en glissant les éléments ou avec les flèches, pour exprimer des priorités.",
+      "dependencies": [
+        "@base-ui/react",
+        "lucide-react",
+        "react-aria"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ghostui-ghost-tokens.json",
+        "https://design.dahomey.dev/r/ghostui-foundation.json",
+        "https://design.dahomey.dev/r/ghostui-button.json",
+        "https://design.dahomey.dev/r/ghostui-input.json",
+        "https://design.dahomey.dev/r/ghostui-button-group.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ghostui/ui/ranking-field.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ghostui/ui/ranking-field.tsx"
+        },
+        {
+          "path": "registry/dahomey/ghostui/ui/ranking-field.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/ghostui/ui/ranking-field.css"
+        },
+        {
+          "path": "registry/dahomey/ghostui/ui/internal/drag-drop.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ghostui/ui/internal/drag-drop.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Classement par glisser-déposer",
+        "description": "Une liste à ordonner en glissant les éléments ou avec les flèches, pour exprimer des priorités.",
+        "category": "composants",
+        "source": "ghostui",
+        "family": "formulaires",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Ghost UI"
+      }
+    },
+    {
+      "name": "ghostui-fill-in-the-blank",
+      "type": "registry:ui",
+      "title": "Texte à trous",
+      "description": "Un exercice de texte à compléter : des trous à taper, à choisir ou à glisser dans la phrase.",
+      "dependencies": [
+        "@base-ui/react",
+        "lucide-react",
+        "react-aria"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ghostui-ghost-tokens.json",
+        "https://design.dahomey.dev/r/ghostui-foundation.json",
+        "https://design.dahomey.dev/r/ghostui-input.json",
+        "https://design.dahomey.dev/r/ghostui-select.json",
+        "https://design.dahomey.dev/r/ghostui-button.json",
+        "https://design.dahomey.dev/r/ghostui-separator.json",
+        "https://design.dahomey.dev/r/ghostui-kbd.json",
+        "https://design.dahomey.dev/r/ghostui-tooltip.json",
+        "https://design.dahomey.dev/r/ghostui-scroll-area.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ghostui/ui/fill-in-the-blank.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ghostui/ui/fill-in-the-blank.tsx"
+        },
+        {
+          "path": "registry/dahomey/ghostui/ui/fill-in-the-blank.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/ghostui/ui/fill-in-the-blank.css"
+        },
+        {
+          "path": "registry/dahomey/ghostui/ui/internal/drag-drop.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ghostui/ui/internal/drag-drop.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Texte à trous",
+        "description": "Un exercice de texte à compléter : des trous à taper, à choisir ou à glisser dans la phrase.",
+        "category": "composants",
+        "source": "ghostui",
+        "family": "exercices",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Ghost UI"
+      }
+    },
+    {
+      "name": "ghostui-tooltip",
+      "type": "registry:ui",
+      "title": "Tooltip",
+      "description": "A brief, anchored hint with an arrow.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ghostui-ghost-tokens.json",
+        "https://design.dahomey.dev/r/ghostui-foundation.json",
+        "https://design.dahomey.dev/r/ghostui-button.json",
+        "https://design.dahomey.dev/r/ghostui-base-styled.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ghostui/ui/tooltip.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ghostui/ui/tooltip.tsx"
+        },
+        {
+          "path": "registry/dahomey/ghostui/ui/tooltip.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/ghostui/ui/tooltip.css"
+        },
+        {
+          "path": "registry/dahomey/ghostui/ui/validation-tooltip-internal.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ghostui/ui/validation-tooltip-internal.ts"
+        }
+      ],
+      "meta": {
+        "title": "Tooltip",
+        "description": "A brief, anchored hint with an arrow.",
+        "category": "composants",
+        "source": "ghostui",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Ghost UI"
+      }
+    },
+    {
+      "name": "ghostui-label",
+      "type": "registry:ui",
+      "title": "Label",
+      "description": "Associate a visible name with a native form control.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ghostui-ghost-tokens.json",
+        "https://design.dahomey.dev/r/ghostui-input-appearance-internal.json",
+        "https://design.dahomey.dev/r/ghostui-foundation.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ghostui/ui/label.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ghostui/ui/label.tsx"
+        },
+        {
+          "path": "registry/dahomey/ghostui/ui/label.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/ghostui/ui/label.css"
+        },
+        {
+          "path": "registry/dahomey/ghostui/ui/internal/label-presentation.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ghostui/ui/internal/label-presentation.ts"
+        }
+      ],
+      "meta": {
+        "title": "Label",
+        "description": "Associate a visible name with a native form control.",
+        "category": "composants",
+        "source": "ghostui",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Ghost UI"
+      }
+    },
+    {
+      "name": "ghostui-loader",
+      "type": "registry:ui",
+      "title": "Loader",
+      "description": "Show indeterminate activity beside task feedback.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ghostui-ghost-tokens.json",
+        "https://design.dahomey.dev/r/ghostui-foundation.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ghostui/ui/loader.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ghostui/ui/loader.tsx"
+        },
+        {
+          "path": "registry/dahomey/ghostui/ui/loader.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/ghostui/ui/loader.css"
+        }
+      ],
+      "meta": {
+        "title": "Loader",
+        "description": "Show indeterminate activity beside task feedback.",
+        "category": "composants",
+        "source": "ghostui",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Ghost UI"
+      }
+    },
+    {
+      "name": "ghostui-input-appearance-internal",
+      "type": "registry:lib",
+      "title": "Input appearance context (internal)",
+      "description": "Shared presentation for Input, Field, Label and custom input surfaces.",
+      "files": [
+        {
+          "path": "registry/dahomey/ghostui/ui/internal/input-appearance.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/ghostui/ui/internal/input-appearance.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Input appearance context (internal)",
+        "description": "Shared presentation for Input, Field, Label and custom input surfaces.",
+        "category": "composants",
+        "source": "ghostui",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Ghost UI"
+      }
+    }
+  ]
+}

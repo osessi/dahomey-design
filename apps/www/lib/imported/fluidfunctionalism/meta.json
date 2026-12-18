@@ -1,0 +1,59 @@
+{
+ "id": "fluidfunctionalism",
+ "name": "Fluid Functionalism",
+ "homepage": "https://www.fluidfunctionalism.com",
+ "licence": {
+  "spdx": "MIT",
+  "copyright": "Copyright (c) 2026 Micka Touillaud",
+  "url": "https://github.com/mickadesign/fluid-functionalism/blob/ec4f5105277c2079d1a7412b8588c7bd9d2cdc58/LICENSE"
+ },
+ "page": {
+  "route": "fluidfunctionalism",
+  "title": "Fluid Functionalism",
+  "section": "composants",
+  "icon": "fluidfunctionalism",
+  "lead": "des composants sobres au mouvement fluide : un surlignage qui glisse vers la ligne la plus proche du pointeur, des lignes cochées dont les fonds se fondent en un seul bloc."
+ },
+ "preview": {
+  "size": "sm",
+  "interactive": true
+ },
+ "count": 1,
+ "categories": [
+  {
+   "id": "cases",
+   "label": "Cases à cocher",
+   "count": 1
+  }
+ ],
+ "items": [
+  {
+   "slug": "checkbox-group",
+   "name": "fluid-checkbox-group",
+   "title": "Cases à cocher dont la sélection se fond en un bloc",
+   "description": "Une liste de cases où les lignes cochées voisines partagent un seul fond, qui s'étire, se coupe et se ressoude à chaque clic ; un surlignage glisse d'une ligne à l'autre sous le pointeur.",
+   "category": "cases",
+   "file": "checkbox-group.tsx",
+   "files": [
+    "checkbox-group.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion",
+    "@base-ui/react"
+   ],
+   "needs": [
+    "springs",
+    "omit",
+    "font-weight",
+    "shape-context",
+    "use-fluid-hover",
+    "use-merge-split",
+    "size-context"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-cases"
+  }
+ ]
+}

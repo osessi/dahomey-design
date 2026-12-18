@@ -1,0 +1,25 @@
+/**
+ * Live Poll, from devl (https://devl.dev).
+ * Copyright (c) 2026 Sean Brydon. MIT licence.
+ * Adapted for Dahomey Design: Dahomey tokens and paths. See THIRD_PARTY.md.
+ */
+
+import { LivePoll } from "./live-poll";
+
+export default function LivePollDemo() {
+  return (
+    <LivePoll
+      defaultPoll={{
+        question: "Where should we hold the Q1 offsite?",
+        author: "You",
+        options: [
+          { id: "lisbon", label: "Lisbon", votes: 7 },
+          { id: "valencia", label: "Valencia", votes: 5 },
+          { id: "porto", label: "Porto", votes: 4 },
+          { id: "snow", label: "Somewhere with snow", votes: 2 },
+        ],
+      }}
+      simulateCrowd
+    />
+  );
+}

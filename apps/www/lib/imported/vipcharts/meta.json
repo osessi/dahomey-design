@@ -1,0 +1,1331 @@
+{
+ "id": "vipcharts",
+ "name": "vip/ui charts",
+ "homepage": "https://vip-ui.dev/charts",
+ "licence": {
+  "spdx": "MIT",
+  "copyright": "Copyright (c) 2026 vip/ui contributors",
+  "url": "https://github.com/thevipinmishra/vip-ui"
+ },
+ "page": {
+  "route": "graphiques-vip",
+  "title": "Graphiques vip/ui",
+  "section": "graphiques",
+  "icon": "chartVip",
+  "lead": "graphiques sur @tanstack/charts : distributions (violon, crêtes, essaim, densité), cartes de chaleur, hexagones, contours, Voronoï, hiérarchies, réseaux, finance et graphiques interactifs (zoom, brosse, réticule, graphiques liés). Chaque graphique a sa légende, son infobulle et sa table de données pour les lecteurs d'écran."
+ },
+ "preview": {
+  "size": "md",
+  "interactive": true,
+  "frame": [
+   640,
+   420
+  ]
+ },
+ "count": 59,
+ "categories": [
+  {
+   "id": "aires",
+   "label": "Aires",
+   "count": 6
+  },
+  {
+   "id": "barres",
+   "label": "Barres et histogrammes",
+   "count": 8
+  },
+  {
+   "id": "courbes",
+   "label": "Courbes et finance",
+   "count": 9
+  },
+  {
+   "id": "parts",
+   "label": "Parts et hiérarchies",
+   "count": 10
+  },
+  {
+   "id": "nuages",
+   "label": "Nuages et cartes de chaleur",
+   "count": 11
+  },
+  {
+   "id": "distributions",
+   "label": "Distributions",
+   "count": 3
+  },
+  {
+   "id": "flux",
+   "label": "Flux et réseaux",
+   "count": 3
+  },
+  {
+   "id": "interactifs",
+   "label": "Interactifs",
+   "count": 9
+  }
+ ],
+ "items": [
+  {
+   "slug": "chart-area-stacked",
+   "name": "vipc-chart-area-stacked",
+   "title": "Aires empilées",
+   "description": "Plusieurs séries empilées, pour lire le total et la part de chacune au fil des mois.",
+   "category": "aires",
+   "file": "charts/chart-area-stacked.tsx",
+   "files": [
+    "charts/chart-area-stacked.tsx"
+   ],
+   "exportName": "ChartAreaStacked",
+   "dependencies": [
+    "@tanstack/charts"
+   ],
+   "needs": [
+    "chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-aires"
+  },
+  {
+   "slug": "chart-area-expanded",
+   "name": "vipc-chart-area-expanded",
+   "title": "Aires à 100 %",
+   "description": "Les parts de chaque série ramenées à 100 % à chaque date.",
+   "category": "aires",
+   "file": "charts/chart-area-expanded.tsx",
+   "files": [
+    "charts/chart-area-expanded.tsx"
+   ],
+   "exportName": "ChartAreaExpanded",
+   "dependencies": [
+    "@tanstack/charts"
+   ],
+   "needs": [
+    "chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-aires"
+  },
+  {
+   "slug": "chart-area-range",
+   "name": "vipc-chart-area-range",
+   "title": "Aire de prévision",
+   "description": "Une courbe réelle, sa prévision en pointillés et une bande d'incertitude.",
+   "category": "aires",
+   "file": "charts/chart-area-range.tsx",
+   "files": [
+    "charts/chart-area-range.tsx"
+   ],
+   "exportName": "ChartAreaRange",
+   "dependencies": [
+    "@tanstack/charts"
+   ],
+   "needs": [
+    "chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-aires"
+  },
+  {
+   "slug": "chart-area-interactive",
+   "name": "vipc-chart-area-interactive",
+   "title": "Aire à période choisie",
+   "description": "Une aire avec un sélecteur 7, 30 ou 90 jours qui recalcule le total affiché.",
+   "category": "aires",
+   "file": "charts/chart-area-interactive.tsx",
+   "files": [
+    "charts/chart-area-interactive.tsx"
+   ],
+   "exportName": "ChartAreaInteractive",
+   "dependencies": [
+    "@tanstack/charts"
+   ],
+   "needs": [
+    "animated-number",
+    "chart",
+    "toggle-button",
+    "toggle-button-group"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-aires"
+  },
+  {
+   "slug": "chart-area-horizontal",
+   "name": "vipc-chart-area-horizontal",
+   "title": "Aire horizontale",
+   "description": "Une aire qui court de haut en bas, pour les valeurs classées par équipe.",
+   "category": "aires",
+   "file": "charts/chart-area-horizontal.tsx",
+   "files": [
+    "charts/chart-area-horizontal.tsx"
+   ],
+   "exportName": "ChartAreaHorizontal",
+   "dependencies": [
+    "@tanstack/charts"
+   ],
+   "needs": [
+    "chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-aires"
+  },
+  {
+   "slug": "chart-streamgraph",
+   "name": "vipc-chart-streamgraph",
+   "title": "Flux empilé",
+   "description": "Des aires centrées sur un axe, qui montrent comment les volumes se déplacent d'une série à l'autre.",
+   "category": "aires",
+   "file": "charts/chart-streamgraph.tsx",
+   "files": [
+    "charts/chart-streamgraph.tsx"
+   ],
+   "exportName": "ChartStreamgraph",
+   "dependencies": [
+    "@tanstack/charts",
+    "d3-shape"
+   ],
+   "needs": [
+    "chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-aires"
+  },
+  {
+   "slug": "chart-bar-horizontal",
+   "name": "vipc-chart-bar-horizontal",
+   "title": "Barres horizontales",
+   "description": "Des barres couchées, pour les catégories à libellé long.",
+   "category": "barres",
+   "file": "charts/chart-bar-horizontal.tsx",
+   "files": [
+    "charts/chart-bar-horizontal.tsx"
+   ],
+   "exportName": "ChartBarHorizontal",
+   "dependencies": [
+    "@tanstack/charts"
+   ],
+   "needs": [
+    "chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "chart-bar-multiple",
+   "name": "vipc-chart-bar-multiple",
+   "title": "Barres groupées",
+   "description": "Deux séries côte à côte pour chaque mois.",
+   "category": "barres",
+   "file": "charts/chart-bar-multiple.tsx",
+   "files": [
+    "charts/chart-bar-multiple.tsx"
+   ],
+   "exportName": "ChartBarMultiple",
+   "dependencies": [
+    "@tanstack/charts"
+   ],
+   "needs": [
+    "chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "chart-bar-stacked",
+   "name": "vipc-chart-bar-stacked",
+   "title": "Barres empilées",
+   "description": "Une barre par mois, découpée par série.",
+   "category": "barres",
+   "file": "charts/chart-bar-stacked.tsx",
+   "files": [
+    "charts/chart-bar-stacked.tsx"
+   ],
+   "exportName": "ChartBarStacked",
+   "dependencies": [
+    "@tanstack/charts"
+   ],
+   "needs": [
+    "chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "chart-bar-negative",
+   "name": "vipc-chart-bar-negative",
+   "title": "Barres positives et négatives",
+   "description": "Des écarts au-dessus et au-dessous de zéro, colorés selon le signe.",
+   "category": "barres",
+   "file": "charts/chart-bar-negative.tsx",
+   "files": [
+    "charts/chart-bar-negative.tsx"
+   ],
+   "exportName": "ChartBarNegative",
+   "dependencies": [
+    "@tanstack/charts"
+   ],
+   "needs": [
+    "chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "chart-bar-interactive",
+   "name": "vipc-chart-bar-interactive",
+   "title": "Barres à série choisie",
+   "description": "Des barres quotidiennes avec un choix de série qui met à jour le total.",
+   "category": "barres",
+   "file": "charts/chart-bar-interactive.tsx",
+   "files": [
+    "charts/chart-bar-interactive.tsx"
+   ],
+   "exportName": "ChartBarInteractive",
+   "dependencies": [
+    "@tanstack/charts"
+   ],
+   "needs": [
+    "animated-number",
+    "chart",
+    "toggle-button",
+    "toggle-button-group"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "chart-bar-rank",
+   "name": "vipc-chart-bar-rank",
+   "title": "Classement en barres",
+   "description": "Des catégories triées de la plus grande à la plus petite, avec leur valeur.",
+   "category": "barres",
+   "file": "charts/chart-bar-rank.tsx",
+   "files": [
+    "charts/chart-bar-rank.tsx"
+   ],
+   "exportName": "ChartBarRank",
+   "dependencies": [
+    "@tanstack/charts"
+   ],
+   "needs": [
+    "chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "chart-line-multiple",
+   "name": "vipc-chart-line-multiple",
+   "title": "Courbes multiples",
+   "description": "Deux séries sur le même axe du temps.",
+   "category": "courbes",
+   "file": "charts/chart-line-multiple.tsx",
+   "files": [
+    "charts/chart-line-multiple.tsx"
+   ],
+   "exportName": "ChartLineMultiple",
+   "dependencies": [
+    "@tanstack/charts"
+   ],
+   "needs": [
+    "chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "chart-line-dots",
+   "name": "vipc-chart-line-dots",
+   "title": "Courbe à points",
+   "description": "Une courbe dont chaque mesure est marquée d'un point.",
+   "category": "courbes",
+   "file": "charts/chart-line-dots.tsx",
+   "files": [
+    "charts/chart-line-dots.tsx"
+   ],
+   "exportName": "ChartLineDots",
+   "dependencies": [
+    "@tanstack/charts"
+   ],
+   "needs": [
+    "chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "chart-line-step",
+   "name": "vipc-chart-line-step",
+   "title": "Courbe en escalier",
+   "description": "Une valeur qui change par paliers (prix, quotas, versions).",
+   "category": "courbes",
+   "file": "charts/chart-line-step.tsx",
+   "files": [
+    "charts/chart-line-step.tsx"
+   ],
+   "exportName": "ChartLineStep",
+   "dependencies": [
+    "@tanstack/charts",
+    "d3-shape"
+   ],
+   "needs": [
+    "chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "chart-line-interactive",
+   "name": "vipc-chart-line-interactive",
+   "title": "Courbe à série choisie",
+   "description": "Une courbe avec un choix de série et son total.",
+   "category": "courbes",
+   "file": "charts/chart-line-interactive.tsx",
+   "files": [
+    "charts/chart-line-interactive.tsx"
+   ],
+   "exportName": "ChartLineInteractive",
+   "dependencies": [
+    "@tanstack/charts"
+   ],
+   "needs": [
+    "chart",
+    "toggle-button"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "chart-line-difference",
+   "name": "vipc-chart-line-difference",
+   "title": "Écart entre deux courbes",
+   "description": "Deux courbes et l'aire qui les sépare, colorée selon celle qui passe devant.",
+   "category": "courbes",
+   "file": "charts/chart-line-difference.tsx",
+   "files": [
+    "charts/chart-line-difference.tsx"
+   ],
+   "exportName": "ChartLineDifference",
+   "dependencies": [
+    "@tanstack/charts"
+   ],
+   "needs": [
+    "chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "chart-annotations",
+   "name": "vipc-chart-annotations",
+   "title": "Courbe annotée",
+   "description": "Une courbe avec des repères et des notes sur les dates qui comptent.",
+   "category": "courbes",
+   "file": "charts/chart-annotations.tsx",
+   "files": [
+    "charts/chart-annotations.tsx"
+   ],
+   "exportName": "ChartAnnotations",
+   "dependencies": [
+    "@tanstack/charts"
+   ],
+   "needs": [
+    "chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "chart-pie-default",
+   "name": "vipc-chart-pie-default",
+   "title": "Secteurs",
+   "description": "Les parts d'un total en secteurs, avec leur légende.",
+   "category": "parts",
+   "file": "charts/chart-pie-default.tsx",
+   "files": [
+    "charts/chart-pie-default.tsx"
+   ],
+   "exportName": "ChartPieDefault",
+   "dependencies": [
+    "@tanstack/charts"
+   ],
+   "needs": [
+    "chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-secteurs"
+  },
+  {
+   "slug": "chart-pie-rounded",
+   "name": "vipc-chart-pie-rounded",
+   "title": "Anneau à bouts arrondis",
+   "description": "Un anneau dont les segments sont séparés et arrondis.",
+   "category": "parts",
+   "file": "charts/chart-pie-rounded.tsx",
+   "files": [
+    "charts/chart-pie-rounded.tsx"
+   ],
+   "exportName": "ChartPieRounded",
+   "dependencies": [
+    "@tanstack/charts"
+   ],
+   "needs": [
+    "chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-secteurs"
+  },
+  {
+   "slug": "chart-radar-multiple",
+   "name": "vipc-chart-radar-multiple",
+   "title": "Radar comparatif",
+   "description": "Deux profils superposés sur les mêmes axes.",
+   "category": "parts",
+   "file": "charts/chart-radar-multiple.tsx",
+   "files": [
+    "charts/chart-radar-multiple.tsx"
+   ],
+   "exportName": "ChartRadarMultiple",
+   "dependencies": [
+    "@tanstack/charts",
+    "d3-shape"
+   ],
+   "needs": [
+    "chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-secteurs"
+  },
+  {
+   "slug": "chart-radar-dots",
+   "name": "vipc-chart-radar-dots",
+   "title": "Radar à points",
+   "description": "Un profil sur plusieurs axes, chaque valeur marquée d'un point.",
+   "category": "parts",
+   "file": "charts/chart-radar-dots.tsx",
+   "files": [
+    "charts/chart-radar-dots.tsx"
+   ],
+   "exportName": "ChartRadarDots",
+   "dependencies": [
+    "@tanstack/charts"
+   ],
+   "needs": [
+    "chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-secteurs"
+  },
+  {
+   "slug": "chart-radial-rose",
+   "name": "vipc-chart-radial-rose",
+   "title": "Rose des valeurs",
+   "description": "Des secteurs dont le rayon suit la valeur (diagramme de Nightingale).",
+   "category": "parts",
+   "file": "charts/chart-radial-rose.tsx",
+   "files": [
+    "charts/chart-radial-rose.tsx"
+   ],
+   "exportName": "ChartRadialRose",
+   "dependencies": [
+    "@tanstack/charts"
+   ],
+   "needs": [
+    "chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-secteurs"
+  },
+  {
+   "slug": "chart-radial-rings",
+   "name": "vipc-chart-radial-rings",
+   "title": "Anneaux concentriques",
+   "description": "Plusieurs objectifs, un anneau chacun, autour du même centre.",
+   "category": "parts",
+   "file": "charts/chart-radial-rings.tsx",
+   "files": [
+    "charts/chart-radial-rings.tsx"
+   ],
+   "exportName": "ChartRadialRings",
+   "dependencies": [
+    "@tanstack/charts"
+   ],
+   "needs": [
+    "chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-secteurs"
+  },
+  {
+   "slug": "chart-scatter-bubble",
+   "name": "vipc-chart-scatter-bubble",
+   "title": "Bulles",
+   "description": "Un nuage de points dont la taille porte une troisième valeur.",
+   "category": "nuages",
+   "file": "charts/chart-scatter-bubble.tsx",
+   "files": [
+    "charts/chart-scatter-bubble.tsx"
+   ],
+   "exportName": "ChartScatterBubble",
+   "dependencies": [
+    "@tanstack/charts"
+   ],
+   "needs": [
+    "chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-chaleur"
+  },
+  {
+   "slug": "chart-scatter-trend",
+   "name": "vipc-chart-scatter-trend",
+   "title": "Nuage et tendance",
+   "description": "Un nuage de points et sa droite de régression.",
+   "category": "nuages",
+   "file": "charts/chart-scatter-trend.tsx",
+   "files": [
+    "charts/chart-scatter-trend.tsx"
+   ],
+   "exportName": "ChartScatterTrend",
+   "dependencies": [
+    "@tanstack/charts"
+   ],
+   "needs": [
+    "chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-chaleur"
+  },
+  {
+   "slug": "chart-scatter-canvas",
+   "name": "vipc-chart-scatter-canvas",
+   "title": "Nuage dense",
+   "description": "Des milliers de points dessinés sur canvas, sans ralentir.",
+   "category": "nuages",
+   "file": "charts/chart-scatter-canvas.tsx",
+   "files": [
+    "charts/chart-scatter-canvas.tsx"
+   ],
+   "exportName": "ChartScatterCanvas",
+   "dependencies": [
+    "@tanstack/charts"
+   ],
+   "needs": [
+    "chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-chaleur"
+  },
+  {
+   "slug": "chart-time-bins",
+   "name": "vipc-chart-time-bins",
+   "title": "Barres par tranche horaire",
+   "description": "Des événements regroupés par tranche de temps.",
+   "category": "barres",
+   "file": "charts/chart-time-bins.tsx",
+   "files": [
+    "charts/chart-time-bins.tsx"
+   ],
+   "exportName": "ChartTimeBins",
+   "dependencies": [
+    "@tanstack/charts"
+   ],
+   "needs": [
+    "chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "chart-beeswarm",
+   "name": "vipc-chart-beeswarm",
+   "title": "Essaim",
+   "description": "Chaque valeur est un point, poussé de côté pour ne pas en cacher un autre.",
+   "category": "nuages",
+   "file": "charts/chart-beeswarm.tsx",
+   "files": [
+    "charts/chart-beeswarm.tsx"
+   ],
+   "exportName": "ChartBeeswarm",
+   "dependencies": [
+    "@tanstack/charts"
+   ],
+   "needs": [
+    "chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-chaleur"
+  },
+  {
+   "slug": "chart-violin",
+   "name": "vipc-chart-violin",
+   "title": "Violons",
+   "description": "La forme de chaque distribution, sa médiane et ses quartiles.",
+   "category": "distributions",
+   "file": "charts/chart-violin.tsx",
+   "files": [
+    "charts/chart-violin.tsx"
+   ],
+   "exportName": "ChartViolin",
+   "dependencies": [
+    "@tanstack/charts"
+   ],
+   "needs": [
+    "chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-distributions"
+  },
+  {
+   "slug": "chart-ridgeline",
+   "name": "vipc-chart-ridgeline",
+   "title": "Crêtes",
+   "description": "Des distributions empilées comme des lignes de crête, pour les comparer d'un coup d'œil.",
+   "category": "distributions",
+   "file": "charts/chart-ridgeline.tsx",
+   "files": [
+    "charts/chart-ridgeline.tsx"
+   ],
+   "exportName": "ChartRidgeline",
+   "dependencies": [
+    "@tanstack/charts"
+   ],
+   "needs": [
+    "chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-distributions"
+  },
+  {
+   "slug": "chart-ecdf",
+   "name": "vipc-chart-ecdf",
+   "title": "Fonction de répartition",
+   "description": "La part cumulée des valeurs sous chaque seuil.",
+   "category": "courbes",
+   "file": "charts/chart-ecdf.tsx",
+   "files": [
+    "charts/chart-ecdf.tsx"
+   ],
+   "exportName": "ChartEcdf",
+   "dependencies": [
+    "@tanstack/charts",
+    "d3-shape"
+   ],
+   "needs": [
+    "chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "chart-error-bars",
+   "name": "vipc-chart-error-bars",
+   "title": "Barres d'erreur",
+   "description": "Des moyennes et leur intervalle de confiance.",
+   "category": "distributions",
+   "file": "charts/chart-error-bars.tsx",
+   "files": [
+    "charts/chart-error-bars.tsx"
+   ],
+   "exportName": "ChartErrorBars",
+   "dependencies": [
+    "@tanstack/charts"
+   ],
+   "needs": [
+    "chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-distributions"
+  },
+  {
+   "slug": "chart-heatmap-matrix",
+   "name": "vipc-chart-heatmap-matrix",
+   "title": "Matrice de chaleur",
+   "description": "Deux catégories croisées en cases teintées selon la valeur.",
+   "category": "nuages",
+   "file": "charts/chart-heatmap-matrix.tsx",
+   "files": [
+    "charts/chart-heatmap-matrix.tsx"
+   ],
+   "exportName": "ChartHeatmapMatrix",
+   "dependencies": [
+    "@tanstack/charts"
+   ],
+   "needs": [
+    "chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-chaleur"
+  },
+  {
+   "slug": "chart-heatmap-binxy",
+   "name": "vipc-chart-heatmap-binxy",
+   "title": "Carte de chaleur à deux axes",
+   "description": "Deux mesures croisées en cases teintées selon le nombre.",
+   "category": "nuages",
+   "file": "charts/chart-heatmap-binxy.tsx",
+   "files": [
+    "charts/chart-heatmap-binxy.tsx"
+   ],
+   "exportName": "ChartHeatmapBinxy",
+   "dependencies": [
+    "@tanstack/charts",
+    "d3-scale"
+   ],
+   "needs": [
+    "chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-chaleur"
+  },
+  {
+   "slug": "chart-hexbin",
+   "name": "vipc-chart-hexbin",
+   "title": "Hexagones de densité",
+   "description": "Les points regroupés en hexagones teintés selon leur nombre.",
+   "category": "nuages",
+   "file": "charts/chart-hexbin.tsx",
+   "files": [
+    "charts/chart-hexbin.tsx"
+   ],
+   "exportName": "ChartHexbin",
+   "dependencies": [
+    "@tanstack/charts",
+    "d3-scale"
+   ],
+   "needs": [
+    "chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-chaleur"
+  },
+  {
+   "slug": "chart-density",
+   "name": "vipc-chart-density",
+   "title": "Densité",
+   "description": "La forme d'une distribution, lissée.",
+   "category": "nuages",
+   "file": "charts/chart-density.tsx",
+   "files": [
+    "charts/chart-density.tsx"
+   ],
+   "exportName": "ChartDensity",
+   "dependencies": [
+    "@tanstack/charts"
+   ],
+   "needs": [
+    "chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-chaleur"
+  },
+  {
+   "slug": "chart-voronoi",
+   "name": "vipc-chart-voronoi",
+   "title": "Voronoï",
+   "description": "Les cellules de proximité autour de chaque point.",
+   "category": "nuages",
+   "file": "charts/chart-voronoi.tsx",
+   "files": [
+    "charts/chart-voronoi.tsx"
+   ],
+   "exportName": "ChartVoronoi",
+   "dependencies": [
+    "@tanstack/charts"
+   ],
+   "needs": [
+    "chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-chaleur"
+  },
+  {
+   "slug": "chart-geo",
+   "name": "vipc-chart-geo",
+   "title": "Plan d'occupation",
+   "description": "Des zones dessinées sur un plan, teintées selon leur occupation.",
+   "category": "nuages",
+   "file": "charts/chart-geo.tsx",
+   "files": [
+    "charts/chart-geo.tsx"
+   ],
+   "exportName": "ChartGeo",
+   "dependencies": [
+    "@tanstack/charts",
+    "d3-geo",
+    "d3-scale"
+   ],
+   "needs": [
+    "chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-chaleur"
+  },
+  {
+   "slug": "chart-contour",
+   "name": "vipc-chart-contour",
+   "title": "Lignes de niveau",
+   "description": "La densité d'un nuage dessinée en courbes de niveau.",
+   "category": "nuages",
+   "file": "charts/chart-contour.tsx",
+   "files": [
+    "charts/chart-contour.tsx"
+   ],
+   "exportName": "ChartContour",
+   "dependencies": [
+    "@tanstack/charts"
+   ],
+   "needs": [
+    "chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-chaleur"
+  },
+  {
+   "slug": "chart-treemap",
+   "name": "vipc-chart-treemap",
+   "title": "Carte proportionnelle",
+   "description": "Des rectangles imbriqués dont l'aire suit la valeur.",
+   "category": "parts",
+   "file": "charts/chart-treemap.tsx",
+   "files": [
+    "charts/chart-treemap.tsx"
+   ],
+   "exportName": "ChartTreemap",
+   "dependencies": [
+    "@tanstack/charts"
+   ],
+   "needs": [
+    "chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-secteurs"
+  },
+  {
+   "slug": "chart-sunburst",
+   "name": "vipc-chart-sunburst",
+   "title": "Soleil hiérarchique",
+   "description": "Une hiérarchie en anneaux, du centre vers les feuilles.",
+   "category": "parts",
+   "file": "charts/chart-sunburst.tsx",
+   "files": [
+    "charts/chart-sunburst.tsx"
+   ],
+   "exportName": "ChartSunburst",
+   "dependencies": [
+    "@tanstack/charts"
+   ],
+   "needs": [
+    "chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-secteurs"
+  },
+  {
+   "slug": "chart-waffle",
+   "name": "vipc-chart-waffle",
+   "title": "Gaufre",
+   "description": "Cent cases colorées selon la part de chaque catégorie.",
+   "category": "parts",
+   "file": "charts/chart-waffle.tsx",
+   "files": [
+    "charts/chart-waffle.tsx"
+   ],
+   "exportName": "ChartWaffle",
+   "dependencies": [
+    "@tanstack/charts"
+   ],
+   "needs": [
+    "chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-secteurs"
+  },
+  {
+   "slug": "chart-mosaic",
+   "name": "vipc-chart-mosaic",
+   "title": "Mosaïque",
+   "description": "Deux répartitions croisées en rectangles proportionnels.",
+   "category": "parts",
+   "file": "charts/chart-mosaic.tsx",
+   "files": [
+    "charts/chart-mosaic.tsx"
+   ],
+   "exportName": "ChartMosaic",
+   "dependencies": [
+    "@tanstack/charts"
+   ],
+   "needs": [
+    "chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-secteurs"
+  },
+  {
+   "slug": "chart-facet",
+   "name": "vipc-chart-facet",
+   "title": "Petits multiples",
+   "description": "Le même graphique répété par catégorie, sur des axes communs.",
+   "category": "flux",
+   "file": "charts/chart-facet.tsx",
+   "files": [
+    "charts/chart-facet.tsx"
+   ],
+   "exportName": "ChartFacet",
+   "dependencies": [
+    "@tanstack/charts"
+   ],
+   "needs": [
+    "chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-flux"
+  },
+  {
+   "slug": "chart-funnel",
+   "name": "vipc-chart-funnel",
+   "title": "Entonnoir de conversion",
+   "description": "Les étapes d'un parcours et la part qui passe de l'une à l'autre.",
+   "category": "barres",
+   "file": "charts/chart-funnel.tsx",
+   "files": [
+    "charts/chart-funnel.tsx"
+   ],
+   "exportName": "ChartFunnel",
+   "dependencies": [
+    "@tanstack/charts"
+   ],
+   "needs": [
+    "chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "chart-tree",
+   "name": "vipc-chart-tree",
+   "title": "Arbre",
+   "description": "Une hiérarchie en arbre, de la racine aux feuilles.",
+   "category": "flux",
+   "file": "charts/chart-tree.tsx",
+   "files": [
+    "charts/chart-tree.tsx"
+   ],
+   "exportName": "ChartTree",
+   "dependencies": [
+    "@tanstack/charts"
+   ],
+   "needs": [
+    "chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-flux"
+  },
+  {
+   "slug": "chart-force",
+   "name": "vipc-chart-force",
+   "title": "Réseau",
+   "description": "Des nœuds et leurs liens, placés par simulation de forces.",
+   "category": "flux",
+   "file": "charts/chart-force.tsx",
+   "files": [
+    "charts/chart-force.tsx"
+   ],
+   "exportName": "ChartForce",
+   "dependencies": [
+    "@tanstack/charts"
+   ],
+   "needs": [
+    "chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-flux"
+  },
+  {
+   "slug": "chart-candlestick",
+   "name": "vipc-chart-candlestick",
+   "title": "Chandeliers",
+   "description": "Ouverture, clôture, plus haut et plus bas de chaque séance.",
+   "category": "courbes",
+   "file": "charts/chart-candlestick.tsx",
+   "files": [
+    "charts/chart-candlestick.tsx"
+   ],
+   "exportName": "ChartCandlestick",
+   "dependencies": [
+    "@tanstack/charts"
+   ],
+   "needs": [
+    "chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-finance"
+  },
+  {
+   "slug": "chart-bollinger",
+   "name": "vipc-chart-bollinger",
+   "title": "Bandes de Bollinger",
+   "description": "Un cours, sa moyenne mobile et ses bandes d'écart.",
+   "category": "courbes",
+   "file": "charts/chart-bollinger.tsx",
+   "files": [
+    "charts/chart-bollinger.tsx"
+   ],
+   "exportName": "ChartBollinger",
+   "dependencies": [
+    "@tanstack/charts"
+   ],
+   "needs": [
+    "chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "chart-crosshair",
+   "name": "vipc-chart-crosshair",
+   "title": "Réticule",
+   "description": "Une croix qui suit le pointeur et lit les deux axes.",
+   "category": "interactifs",
+   "file": "charts/chart-crosshair.tsx",
+   "files": [
+    "charts/chart-crosshair.tsx"
+   ],
+   "exportName": "ChartCrosshair",
+   "dependencies": [
+    "@tanstack/charts"
+   ],
+   "needs": [
+    "chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-base"
+  },
+  {
+   "slug": "chart-zoom",
+   "name": "vipc-chart-zoom",
+   "title": "Zoom",
+   "description": "Un graphique qu'on agrandit à la molette ou au geste, et qu'on déplace.",
+   "category": "interactifs",
+   "file": "charts/chart-zoom.tsx",
+   "files": [
+    "charts/chart-zoom.tsx"
+   ],
+   "exportName": "ChartZoom",
+   "dependencies": [
+    "@tanstack/charts"
+   ],
+   "needs": [
+    "button",
+    "chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "chart-brush",
+   "name": "vipc-chart-brush",
+   "title": "Brosse de sélection",
+   "description": "Un aperçu complet où l'on choisit la période à afficher en grand.",
+   "category": "interactifs",
+   "file": "charts/chart-brush.tsx",
+   "files": [
+    "charts/chart-brush.tsx"
+   ],
+   "exportName": "ChartBrush",
+   "dependencies": [
+    "@tanstack/charts"
+   ],
+   "needs": [
+    "button",
+    "chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "chart-selection-table",
+   "name": "vipc-chart-selection-table",
+   "title": "Sélection et tableau",
+   "description": "Les points sélectionnés à la souris s'affichent dans un tableau.",
+   "category": "interactifs",
+   "file": "charts/chart-selection-table.tsx",
+   "files": [
+    "charts/chart-selection-table.tsx"
+   ],
+   "exportName": "ChartSelectionTable",
+   "dependencies": [
+    "@tanstack/charts"
+   ],
+   "needs": [
+    "button",
+    "chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "chart-tooltip",
+   "name": "vipc-chart-tooltip",
+   "title": "Infobulle riche",
+   "description": "Une infobulle avec icônes, valeurs et écart à la période précédente.",
+   "category": "interactifs",
+   "file": "charts/chart-tooltip.tsx",
+   "files": [
+    "charts/chart-tooltip.tsx"
+   ],
+   "exportName": "ChartTooltip",
+   "dependencies": [
+    "@tanstack/charts",
+    "lucide-react"
+   ],
+   "needs": [
+    "chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-base"
+  },
+  {
+   "slug": "chart-color-legend",
+   "name": "vipc-chart-color-legend",
+   "title": "Légende des séries",
+   "description": "Plusieurs courbes et la légende qui nomme chacune par sa couleur.",
+   "category": "interactifs",
+   "file": "charts/chart-color-legend.tsx",
+   "files": [
+    "charts/chart-color-legend.tsx"
+   ],
+   "exportName": "ChartColorLegend",
+   "dependencies": [
+    "@tanstack/charts"
+   ],
+   "needs": [
+    "chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-base"
+  },
+  {
+   "slug": "chart-scrubber",
+   "name": "vipc-chart-scrubber",
+   "title": "Curseur de lecture",
+   "description": "Une ligne qu'on fait glisser pour lire la valeur à chaque date.",
+   "category": "interactifs",
+   "file": "charts/chart-scrubber.tsx",
+   "files": [
+    "charts/chart-scrubber.tsx"
+   ],
+   "exportName": "ChartScrubber",
+   "dependencies": [
+    "@tanstack/charts"
+   ],
+   "needs": [
+    "chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "chart-linked",
+   "name": "vipc-chart-linked",
+   "title": "Graphiques liés",
+   "description": "Deux graphiques qui suivent le même pointeur.",
+   "category": "interactifs",
+   "file": "charts/chart-linked.tsx",
+   "files": [
+    "charts/chart-linked.tsx"
+   ],
+   "exportName": "ChartLinked",
+   "dependencies": [
+    "@tanstack/charts"
+   ],
+   "needs": [
+    "chart"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "chart-export",
+   "name": "vipc-chart-export",
+   "title": "Export en image",
+   "description": "Un graphique qu'on télécharge en PNG ou en SVG.",
+   "category": "interactifs",
+   "file": "charts/chart-export.tsx",
+   "files": [
+    "charts/chart-export.tsx"
+   ],
+   "exportName": "ChartExport",
+   "dependencies": [
+    "@tanstack/charts",
+    "lucide-react"
+   ],
+   "needs": [
+    "button",
+    "chart",
+    "menu"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  }
+ ]
+}

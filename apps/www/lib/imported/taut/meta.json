@@ -1,0 +1,486 @@
+{
+ "id": "taut",
+ "name": "Taut UI",
+ "homepage": "https://taut-ui.com",
+ "licence": {
+  "spdx": "MIT",
+  "copyright": "Copyright (c) 2026 Williamlp-dev",
+  "url": "https://github.com/Williamlp-dev/taut-ui/blob/4f3a821db63bd4ed5da7f965553a3f25438e3008/LICENSE"
+ },
+ "page": {
+  "route": "taut",
+  "title": "Taut UI",
+  "section": "composants",
+  "icon": "taut",
+  "lead": "composants Base UI au toucher travaillé : pressions à ressort, coins qui se transforment, ondes au clic. Chaque exemple s'installe avec les composants Taut qui lui donnent ce mouvement."
+ },
+ "preview": {
+  "size": "md",
+  "interactive": true,
+  "categoryWidth": {
+   "cartes": 380,
+   "navigation": 420,
+   "listes": 380,
+   "retours": 380,
+   "saisie": 340,
+   "selection": 340
+  },
+  "categorySize": {
+   "cartes": "md",
+   "navigation": "md",
+   "listes": "md",
+   "retours": "md",
+   "saisie": "md",
+   "selection": "md"
+  },
+  "categoryFrame": {}
+ },
+ "count": 21,
+ "categories": [
+  {
+   "id": "boutons",
+   "label": "Boutons",
+   "count": 3
+  },
+  {
+   "id": "cartes",
+   "label": "Cartes",
+   "count": 3
+  },
+  {
+   "id": "navigation",
+   "label": "Navigation et repliables",
+   "count": 5
+  },
+  {
+   "id": "selection",
+   "label": "Choix et réglages",
+   "count": 4
+  },
+  {
+   "id": "saisie",
+   "label": "Champs et formulaires",
+   "count": 3
+  },
+  {
+   "id": "retours",
+   "label": "États vides",
+   "count": 1
+  },
+  {
+   "id": "listes",
+   "label": "Listes défilantes",
+   "count": 2
+  }
+ ],
+ "items": [
+  {
+   "slug": "p-accordion-1",
+   "name": "taut-p-accordion-1",
+   "title": "Accordéon de questions",
+   "description": "Questions qui se déplient avec onde à la pression et coins qui se transforment.",
+   "category": "navigation",
+   "file": "particles/p-accordion-1.tsx",
+   "files": [
+    "particles/p-accordion-1.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [
+    "accordion"
+   ],
+   "preview": true,
+   "usage": "n-accordeons"
+  },
+  {
+   "slug": "p-button-1",
+   "name": "taut-p-button-1",
+   "title": "Bouton à pression élastique",
+   "description": "Le bouton s'enfonce sur un ressort et une onde part du point de contact ; ses coins se resserrent à l'appui.",
+   "category": "boutons",
+   "file": "particles/p-button-1.tsx",
+   "files": [
+    "particles/p-button-1.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [
+    "button"
+   ],
+   "preview": true,
+   "usage": "blocs-boutons"
+  },
+  {
+   "slug": "p-button-7",
+   "name": "taut-p-button-7",
+   "title": "Bouton à icône et onde",
+   "description": "Bouton « Send email » avec icône : pression élastique et onde au clic.",
+   "category": "boutons",
+   "file": "particles/p-button-7.tsx",
+   "files": [
+    "particles/p-button-7.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "button"
+   ],
+   "preview": true,
+   "usage": "blocs-boutons"
+  },
+  {
+   "slug": "p-button-9",
+   "name": "taut-p-button-9",
+   "title": "Bouton qui devient chargement",
+   "description": "Au clic, le bouton se rétracte en pastille et affiche un indicateur de chargement.",
+   "category": "boutons",
+   "file": "particles/p-button-9.tsx",
+   "files": [
+    "particles/p-button-9.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [
+    "button"
+   ],
+   "preview": true,
+   "usage": "blocs-boutons"
+  },
+  {
+   "slug": "p-card-1",
+   "name": "taut-p-card-1",
+   "title": "Carte de mise à jour de projet",
+   "description": "Carte d'annonce de déploiement avec deux actions, pressable avec onde.",
+   "category": "cartes",
+   "file": "particles/p-card-1.tsx",
+   "files": [
+    "particles/p-card-1.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [
+    "button",
+    "card"
+   ],
+   "preview": true,
+   "usage": "a-cartes"
+  },
+  {
+   "slug": "p-card-3",
+   "name": "taut-p-card-3",
+   "title": "Carte de formule active",
+   "description": "Formule en cours avec badge, prix et description, pressable.",
+   "category": "cartes",
+   "file": "particles/p-card-3.tsx",
+   "files": [
+    "particles/p-card-3.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [
+    "badge",
+    "card"
+   ],
+   "preview": true,
+   "usage": "a-cartes"
+  },
+  {
+   "slug": "p-card-6",
+   "name": "taut-p-card-6",
+   "title": "Carte de préférences de notifications",
+   "description": "Réglages de notifications dans une carte avec bouton d'enregistrement.",
+   "category": "cartes",
+   "file": "particles/p-card-6.tsx",
+   "files": [
+    "particles/p-card-6.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [
+    "button",
+    "card"
+   ],
+   "preview": true,
+   "usage": "a-cartes"
+  },
+  {
+   "slug": "p-checkbox-group-2",
+   "name": "taut-p-checkbox-group-2",
+   "title": "Permissions en cases imbriquées",
+   "description": "Une case parente à état intermédiaire qui coche ou décoche ses permissions.",
+   "category": "selection",
+   "file": "particles/p-checkbox-group-2.tsx",
+   "files": [
+    "particles/p-checkbox-group-2.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [
+    "checkbox",
+    "checkbox-group"
+   ],
+   "preview": true,
+   "usage": "f-cases"
+  },
+  {
+   "slug": "p-collapsible-1",
+   "name": "taut-p-collapsible-1",
+   "title": "Liste de dépendances repliable",
+   "description": "Paquets d'un projet avec leurs versions, dans un panneau qui se replie.",
+   "category": "navigation",
+   "file": "particles/p-collapsible-1.tsx",
+   "files": [
+    "particles/p-collapsible-1.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "badge",
+    "button",
+    "card",
+    "collapsible",
+    "separator"
+   ],
+   "preview": true,
+   "usage": "n-accordeons"
+  },
+  {
+   "slug": "p-collapsible-3",
+   "name": "taut-p-collapsible-3",
+   "title": "Déploiement en étapes repliable",
+   "description": "Étapes d'un déploiement (vérifications, build, envoi) avec leur état, repliables.",
+   "category": "navigation",
+   "file": "particles/p-collapsible-3.tsx",
+   "files": [
+    "particles/p-collapsible-3.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "button",
+    "card",
+    "collapsible",
+    "separator"
+   ],
+   "preview": true,
+   "usage": "n-accordeons"
+  },
+  {
+   "slug": "p-empty-2",
+   "name": "taut-p-empty-2",
+   "title": "État vide avec deux actions",
+   "description": "Aucun projet : icône, explication et deux boutons pour commencer.",
+   "category": "retours",
+   "file": "particles/p-empty-2.tsx",
+   "files": [
+    "particles/p-empty-2.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "button",
+    "empty"
+   ],
+   "preview": true,
+   "usage": "r-vides"
+  },
+  {
+   "slug": "p-field-2",
+   "name": "taut-p-field-2",
+   "title": "Champ avec erreur de validation",
+   "description": "Champ e-mail en erreur, bordure et message d'aide.",
+   "category": "saisie",
+   "file": "particles/p-field-2.tsx",
+   "files": [
+    "particles/p-field-2.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [
+    "field",
+    "input"
+   ],
+   "preview": true,
+   "usage": "f-champs"
+  },
+  {
+   "slug": "p-form-2",
+   "name": "taut-p-form-2",
+   "title": "Vérification d'un domaine",
+   "description": "Saisie d'un domaine avec message d'erreur et bouton de vérification.",
+   "category": "saisie",
+   "file": "particles/p-form-2.tsx",
+   "files": [
+    "particles/p-form-2.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [
+    "button",
+    "field",
+    "form",
+    "input"
+   ],
+   "preview": true,
+   "usage": "f-formulaires"
+  },
+  {
+   "slug": "p-number-field-4",
+   "name": "taut-p-number-field-4",
+   "title": "Champ de budget à boutons",
+   "description": "Montant en devise réglé au clavier ou avec les boutons moins et plus.",
+   "category": "saisie",
+   "file": "particles/p-number-field-4.tsx",
+   "files": [
+    "particles/p-number-field-4.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [
+    "number-field"
+   ],
+   "preview": true,
+   "usage": "f-nombres"
+  },
+  {
+   "slug": "p-pagination-1",
+   "name": "taut-p-pagination-1",
+   "title": "Pagination à page active morphée",
+   "description": "La page active change de forme et glisse d'un numéro à l'autre.",
+   "category": "navigation",
+   "file": "particles/p-pagination-1.tsx",
+   "files": [
+    "particles/p-pagination-1.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [
+    "pagination"
+   ],
+   "preview": true,
+   "usage": "n-pagination"
+  },
+  {
+   "slug": "p-radio-group-3",
+   "name": "taut-p-radio-group-3",
+   "title": "Choix de livraison en cartes",
+   "description": "Options de livraison en cartes à prix, la sélection se déplace d'une carte à l'autre.",
+   "category": "selection",
+   "file": "particles/p-radio-group-3.tsx",
+   "files": [
+    "particles/p-radio-group-3.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [
+    "card",
+    "radio-group"
+   ],
+   "preview": true,
+   "usage": "f-cases"
+  },
+  {
+   "slug": "p-scroll-area-4",
+   "name": "taut-p-scroll-area-4",
+   "title": "Table de jetons défilante",
+   "description": "Jetons de thème (clair et sombre) dans une zone qui défile avec ombres de bord.",
+   "category": "listes",
+   "file": "particles/p-scroll-area-4.tsx",
+   "files": [
+    "particles/p-scroll-area-4.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [
+    "card",
+    "scroll-area"
+   ],
+   "preview": true,
+   "usage": "a-listes"
+  },
+  {
+   "slug": "p-scroll-area-5",
+   "name": "taut-p-scroll-area-5",
+   "title": "Liste de points d'accès défilante",
+   "description": "Méthodes et chemins d'API dans une zone qui défile.",
+   "category": "listes",
+   "file": "particles/p-scroll-area-5.tsx",
+   "files": [
+    "particles/p-scroll-area-5.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [
+    "badge",
+    "card",
+    "scroll-area"
+   ],
+   "preview": true,
+   "usage": "a-listes"
+  },
+  {
+   "slug": "p-slider-3",
+   "name": "taut-p-slider-3",
+   "title": "Curseur à crans de qualité",
+   "description": "Curseur qui s'arrête sur des crans, avec la valeur affichée.",
+   "category": "selection",
+   "file": "particles/p-slider-3.tsx",
+   "files": [
+    "particles/p-slider-3.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [
+    "slider"
+   ],
+   "preview": true,
+   "usage": "f-curseurs"
+  },
+  {
+   "slug": "p-switch-2",
+   "name": "taut-p-switch-2",
+   "title": "Interrupteur à rosette",
+   "description": "Le pouce de l'interrupteur porte la rosette quand il est activé.",
+   "category": "selection",
+   "file": "particles/p-switch-2.tsx",
+   "files": [
+    "particles/p-switch-2.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [
+    "switch"
+   ],
+   "preview": true,
+   "usage": "f-interrupteurs"
+  },
+  {
+   "slug": "p-tabs-6",
+   "name": "taut-p-tabs-6",
+   "title": "Sélecteur de thème en onglets d'icônes",
+   "description": "Clair, sombre ou système : l'onglet actif glisse et change de forme.",
+   "category": "navigation",
+   "file": "particles/p-tabs-6.tsx",
+   "files": [
+    "particles/p-tabs-6.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "tabs"
+   ],
+   "preview": true,
+   "usage": "f-segmentes"
+  }
+ ]
+}

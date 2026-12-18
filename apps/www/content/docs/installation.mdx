@@ -1,0 +1,59 @@
+---
+title: Installation
+description: Déclare le registre @dahomey dans ton projet, puis ajoute les éléments un par un.
+icon: book
+---
+
+## Prérequis
+
+Un projet React 19 avec Tailwind CSS v4, déjà initialisé avec shadcn (un fichier `components.json` à la racine).
+Sinon, commence par :
+
+```bash
+pnpm dlx shadcn@latest init
+```
+
+## Compatibilité [#compatibilite]
+
+Les composants Dahomey vivent dans leur propre dossier, `components/dahomey/` : ils n'écrasent jamais les composants shadcn de `components/ui/`, et les deux se côtoient (`@/components/ui/button` et `@/components/dahomey/button`).
+
+Les composants interactifs reposent sur [Base UI](https://base-ui.com), comme les styles `base-*` de shadcn (`base-nova`…), et non sur Radix. Pour rendre un composant sous un autre élément, on passe donc `render` au lieu de `asChild` : `<Button render={<a href="/docs" />}>Docs</Button>`. Dans un projet Radix (style `new-york`), c'est la seule différence à retenir quand tu utilises un composant Dahomey.
+
+Ton `globals.css` n'est pas écrasé : la CLI y ajoute seulement les variables qui manquent (voir [Les couleurs](#les-couleurs)).
+
+## Déclarer le registre [#declarer-le-registre]
+
+Ajoute `@dahomey` dans la clé `registries` de ton `components.json` :
+
+```json title="components.json"
+{
+  "registries": {
+    "@dahomey": "{{SITE_URL}}/r/{name}.json"
+  }
+}
+```
+
+## Ajouter un élément
+
+```bash
+pnpm dlx shadcn@latest add @dahomey/fa-loader
+```
+
+Le fichier arrive dans `components/dahomey/`, avec ses dépendances : `import { FaLoader } from "@/components/dahomey/fa-loader"`. Les éléments qui partagent du code (le modèle des signes du Fa, par exemple) l'installent dans `lib/`. L'orbe a son sous-dossier : `import { Orb } from "@/components/dahomey/orb/orb"`.
+
+## Sans déclarer le registre
+
+Chaque élément a aussi une adresse directe, qui marche dans tout projet shadcn sans configuration :
+
+```bash
+pnpm dlx shadcn@latest add {{SITE_URL}}/r/fa-loader.json
+```
+
+## Les couleurs [#les-couleurs]
+
+Les composants lisent les variables CSS de shadcn (`--primary`, `--background`…), plus deux couleurs de marque (`--brand-2`, `--brand-3`) et trois surfaces (`--surface-1` à `--surface-3`).
+
+Les éléments qui s'en servent les apportent : à l'installation, la CLI les ajoute à ton `globals.css`, en clair (`:root`) et en sombre (`.dark`), avec les valeurs du thème Latérite, et les déclare à Tailwind (`bg-surface-1`, `text-brand-2`…). Une variable que tu as déjà définie n'est jamais remplacée.
+
+Si elles manquent malgré tout, les composants retombent sur les variables de shadcn : `--card` pour la surface 1, `--muted` pour la surface 2, `--accent` pour la surface 3 et `--primary` pour les couleurs de marque.
+La page [Thèmes et palettes](/docs/themes) explique comment choisir d'autres valeurs.

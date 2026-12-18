@@ -1,0 +1,207 @@
+{
+ "id": "bevel",
+ "name": "Bevel",
+ "homepage": "https://bevel-ui.vercel.app",
+ "licence": {
+  "spdx": "MIT",
+  "copyright": "Copyright (c) 2026 the Bevel authors",
+  "url": "https://github.com/hiteshbandhu/bevel/blob/dc3ffb7c11365d1a7cd303931d9711a44aa679c0/LICENSE"
+ },
+ "page": {
+  "route": "bevel",
+  "title": "Bevel",
+  "section": "composants",
+  "icon": "bevel",
+  "lead": "objets de papier et d'encre qui font un vrai travail : grand livre, carnet de tickets, fiche de prêt, carte de pointage, plan sur bloc-notes, planche contact. Chacun s'installe avec l'exemple de sa documentation."
+ },
+ "preview": {
+  "size": "md",
+  "interactive": true,
+  "categoryWidth": {
+   "papiers": 520,
+   "agents": 520
+  },
+  "categorySize": {}
+ },
+ "count": 8,
+ "categories": [
+  {
+   "id": "papiers",
+   "label": "Papiers et registres",
+   "count": 5
+  },
+  {
+   "id": "agents",
+   "label": "Notes d'agent",
+   "count": 3
+  }
+ ],
+ "items": [
+  {
+   "slug": "ticket-sheet",
+   "name": "bevel-ticket-sheet",
+   "title": "Carnet de tickets à détacher",
+   "description": "Des crédits en tickets perforés : on en détache un à l'unité ou une bande entière.",
+   "category": "papiers",
+   "file": "ticket-sheet.tsx",
+   "files": [
+    "ticket-sheet.tsx",
+    "styles/bevel.css"
+   ],
+   "exportName": "TicketSheet",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "co-portefeuille"
+  },
+  {
+   "slug": "ledger",
+   "name": "bevel-ledger",
+   "title": "Grand livre à lignes",
+   "description": "Les écritures d'un compte sur un registre ligné, montants alignés et tampon sur les lignes réglées.",
+   "category": "papiers",
+   "file": "ledger.tsx",
+   "files": [
+    "ledger.tsx",
+    "styles/bevel.css"
+   ],
+   "exportName": "Ledger",
+   "dependencies": [],
+   "needs": [
+    "amount",
+    "stamp"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "co-factures"
+  },
+  {
+   "slug": "citation",
+   "name": "bevel-citation",
+   "title": "Citation en pastille autocollante",
+   "description": "La source d'une réponse collée en pastille dans le texte, qui ouvre l'extrait cité.",
+   "category": "agents",
+   "file": "citation.tsx",
+   "files": [
+    "citation.tsx",
+    "styles/bevel.css"
+   ],
+   "exportName": "Citation",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [
+    "stamp"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-citations"
+  },
+  {
+   "slug": "task-plan",
+   "name": "bevel-task-plan",
+   "title": "Plan de tâches sur bloc-notes",
+   "description": "Les étapes d'un agent écrites sur un bloc ligné, cochées ou barrées au fil du travail.",
+   "category": "agents",
+   "file": "task-plan.tsx",
+   "files": [
+    "task-plan.tsx",
+    "styles/bevel.css"
+   ],
+   "exportName": "TaskPlan",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-raisonnement"
+  },
+  {
+   "slug": "activity-log",
+   "name": "bevel-activity-log",
+   "title": "Journal d'activité d'un agent",
+   "description": "Ce qu'un agent a fait, consigné ligne par ligne sur papier, avec l'heure et l'auteur.",
+   "category": "agents",
+   "file": "activity-log.tsx",
+   "files": [
+    "activity-log.tsx",
+    "styles/bevel.css"
+   ],
+   "exportName": "ActivityLog",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-journaux"
+  },
+  {
+   "slug": "contact-sheet",
+   "name": "bevel-contact-sheet",
+   "title": "Planche contact",
+   "description": "Une planche de vues numérotées où l'on coche les images retenues.",
+   "category": "papiers",
+   "file": "contact-sheet.tsx",
+   "files": [
+    "contact-sheet.tsx",
+    "styles/bevel.css"
+   ],
+   "exportName": "ContactSheet",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "m-images"
+  },
+  {
+   "slug": "time-card",
+   "name": "bevel-time-card",
+   "title": "Carte de pointage",
+   "description": "Les heures d'une semaine poinçonnées sur une carte, avec le total qui se met à jour.",
+   "category": "papiers",
+   "file": "time-card.tsx",
+   "files": [
+    "time-card.tsx",
+    "styles/bevel.css"
+   ],
+   "exportName": "TimeCard",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [
+    "feedback"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "c-evenements"
+  },
+  {
+   "slug": "due-date-slip",
+   "name": "bevel-due-date-slip",
+   "title": "Fiche de prêt avec date de retour",
+   "description": "Une fiche de bibliothèque tamponnée de ses dates, pour une clé d'API ou un accès qui expire.",
+   "category": "papiers",
+   "file": "due-date-slip.tsx",
+   "files": [
+    "due-date-slip.tsx",
+    "styles/bevel.css"
+   ],
+   "exportName": "DueDateSlip",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [
+    "stamp"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "doc-documents"
+  }
+ ]
+}

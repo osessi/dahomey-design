@@ -1,0 +1,36 @@
+"use client";
+
+/**
+ * Kbd demo, from SmoothUI (https://smoothui.dev).
+ * Copyright (c) 2024 Eduardo Calvo. MIT licence.
+ * Adapted for Dahomey Design: Dahomey tokens and paths. See THIRD_PARTY.md.
+ */
+
+import Kbd from "@/registry/dahomey/smoothui/kbd";
+
+const FeaturesDemo = () => (
+  <div className="flex items-center gap-2 p-8 text-muted-foreground text-sm">
+    <span>Open command palette</span>
+    <Kbd>⌘</Kbd>
+    <Kbd>K</Kbd>
+  </div>
+);
+
+const KeysDemo = () => (
+  <div className="flex flex-wrap items-center gap-2 p-8">
+    <Kbd>Esc</Kbd>
+    <Kbd>↵</Kbd>
+    <Kbd>⇧</Kbd>
+    <Kbd>⌥</Kbd>
+    <Kbd>⌃</Kbd>
+  </div>
+);
+
+export const demoScenes = {
+  Features: FeaturesDemo,
+  Keys: KeysDemo,
+};
+
+export default function KbdDemo() {
+  return <FeaturesDemo />;
+}

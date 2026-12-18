@@ -1,0 +1,1055 @@
+{
+ "id": "kavynui",
+ "name": "kavynUI",
+ "homepage": "https://www.kavynui.com",
+ "licence": {
+  "spdx": "MIT",
+  "copyright": "Copyright (c) kavynUI (kavynui.com)",
+  "url": "https://www.kavynui.com/llms.txt"
+ },
+ "page": {
+  "route": "kavynui",
+  "title": "kavynUI",
+  "section": "composants",
+  "icon": "kavynui",
+  "lead": "composants animés et sections de page monochromes : boutons qui répondent au curseur, navigation, textes, données en direct, chargements et effets de défilement. Chaque élément suit le mode clair ou sombre et les thèmes du site."
+ },
+ "preview": {
+  "size": "md",
+  "interactive": true,
+  "width": 640,
+  "categorySize": {
+   "sections": "lg",
+   "fonds": "lg",
+   "defilement": "lg"
+  },
+  "categoryWidth": {
+   "sections": 1200
+  },
+  "categoryFrame": {
+   "fonds": [
+    960,
+    540
+   ]
+  }
+ },
+ "count": 51,
+ "categories": [
+  {
+   "id": "sections",
+   "label": "Sections de page",
+   "count": 7
+  },
+  {
+   "id": "boutons",
+   "label": "Boutons",
+   "count": 3
+  },
+  {
+   "id": "formulaires",
+   "label": "Formulaires",
+   "count": 2
+  },
+  {
+   "id": "navigation",
+   "label": "Navigation",
+   "count": 9
+  },
+  {
+   "id": "texte",
+   "label": "Animations de texte",
+   "count": 3
+  },
+  {
+   "id": "cartes",
+   "label": "Cartes et mises en page",
+   "count": 4
+  },
+  {
+   "id": "preuve",
+   "label": "Preuve sociale",
+   "count": 1
+  },
+  {
+   "id": "interactifs",
+   "label": "Interactifs",
+   "count": 5
+  },
+  {
+   "id": "donnees",
+   "label": "Cartes et données",
+   "count": 9
+  },
+  {
+   "id": "chargements",
+   "label": "Chargements",
+   "count": 2
+  },
+  {
+   "id": "defilement",
+   "label": "Défilement et curseur",
+   "count": 3
+  },
+  {
+   "id": "fonds",
+   "label": "Arrière-plans",
+   "count": 3
+  }
+ ],
+ "items": [
+  {
+   "slug": "product-hero",
+   "name": "kavynui-product-hero",
+   "title": "Héros produit avec déploiement en direct",
+   "description": "Titre et actions à côté d’une fenêtre d’application qui déroule un déploiement.",
+   "category": "sections",
+   "file": "product-hero.jsx",
+   "files": [
+    "product-hero.jsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-heros"
+  },
+  {
+   "slug": "feature-bento",
+   "name": "kavynui-feature-bento",
+   "title": "Bento de fonctionnalités vivantes",
+   "description": "Quatre tuiles, chacune avec sa petite démonstration animée.",
+   "category": "sections",
+   "file": "feature-bento.jsx",
+   "files": [
+    "feature-bento.jsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-fonctionnalites"
+  },
+  {
+   "slug": "proof-wall",
+   "name": "kavynui-proof-wall",
+   "title": "Mur de logos et citation tournante",
+   "description": "Noms de marques fictives en défilement et citation de client qui change.",
+   "category": "sections",
+   "file": "proof-wall.jsx",
+   "files": [
+    "proof-wall.jsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "preview": true,
+   "usage": "blocs-temoignages"
+  },
+  {
+   "slug": "globe-cta",
+   "name": "kavynui-globe-cta",
+   "title": "Appel à l’action avec globe à points",
+   "description": "Appel final à côté d’un globe en points qui tourne.",
+   "category": "sections",
+   "file": "globe-cta.jsx",
+   "files": [
+    "globe-cta.jsx",
+    "edge-globe.jsx",
+    "world-dots.js"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "preview": true,
+   "usage": "blocs-appels"
+  },
+  {
+   "slug": "changelog-feed",
+   "name": "kavynui-changelog-feed",
+   "title": "Journal des nouveautés dépliable",
+   "description": "Frise de versions dont chaque entrée se déplie sur place.",
+   "category": "sections",
+   "file": "changelog-feed.jsx",
+   "files": [
+    "changelog-feed.jsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-changelog"
+  },
+  {
+   "slug": "status-board",
+   "name": "kavynui-status-board",
+   "title": "Page d’état des services",
+   "description": "État global et historique sur 90 jours pour chaque service.",
+   "category": "sections",
+   "file": "status-board.jsx",
+   "files": [
+    "status-board.jsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "r-statuts"
+  },
+  {
+   "slug": "edge-dashboard",
+   "name": "kavynui-edge-dashboard",
+   "title": "Tableau de bord de trafic en direct",
+   "description": "Indicateurs, carte des requêtes et pays principaux qui se mettent à jour.",
+   "category": "sections",
+   "file": "edge-dashboard.jsx",
+   "files": [
+    "edge-dashboard.jsx",
+    "traffic-map.jsx",
+    "world-dots.js"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "canvas colours"
+   ],
+   "preview": true,
+   "usage": "ecrans-tableaux-de-bord"
+  },
+  {
+   "slug": "liquid-button",
+   "name": "kavynui-liquid-button",
+   "title": "Bouton liquide",
+   "description": "Des gouttes fusionnent et se séparent au survol, comme un liquide.",
+   "category": "boutons",
+   "file": "liquid-button.jsx",
+   "files": [
+    "liquid-button.jsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-boutons"
+  },
+  {
+   "slug": "magnet-pill",
+   "name": "kavynui-magnet-pill",
+   "title": "Pastille aimantée",
+   "description": "Le libellé glisse vers le curseur et la pastille s’étire puis revient.",
+   "category": "boutons",
+   "file": "magnet-pill.jsx",
+   "files": [
+    "magnet-pill.jsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-boutons"
+  },
+  {
+   "slug": "hold-to-confirm",
+   "name": "kavynui-hold-to-confirm",
+   "title": "Bouton à maintenir pour confirmer",
+   "description": "Un anneau se remplit pendant l’appui puis devient une coche : pour les actions graves.",
+   "category": "boutons",
+   "file": "hold-to-confirm.jsx",
+   "files": [
+    "hold-to-confirm.jsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-boutons"
+  },
+  {
+   "slug": "avatar-upload",
+   "name": "kavynui-avatar-upload",
+   "title": "Envoi de photo de profil",
+   "description": "Choisir ou déposer une photo, la voir recadrée en rond, la progression puis remplacer ou retirer.",
+   "category": "formulaires",
+   "file": "avatar-upload.jsx",
+   "files": [
+    "avatar-upload.jsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "f-fichiers"
+  },
+  {
+   "slug": "quick-menu",
+   "name": "kavynui-quick-menu",
+   "title": "Menu rapide en pastille",
+   "description": "Une pastille en ligne ouvre un petit menu d’options au-dessus d’elle.",
+   "category": "formulaires",
+   "file": "quick-menu.jsx",
+   "files": [
+    "quick-menu.jsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "n-menus"
+  },
+  {
+   "slug": "pocket-nav",
+   "name": "kavynui-pocket-nav",
+   "title": "Navigation qui se replie en pastille",
+   "description": "La barre se replie en pastille flottante au défilement.",
+   "category": "navigation",
+   "file": "pocket-nav.jsx",
+   "files": [
+    "pocket-nav.jsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-menus"
+  },
+  {
+   "slug": "tab-lens",
+   "name": "kavynui-tab-lens",
+   "title": "Onglets à loupe",
+   "description": "Une lentille glisse d’un onglet à l’autre et grossit celui qu’elle couvre.",
+   "category": "navigation",
+   "file": "tab-lens.jsx",
+   "files": [
+    "tab-lens.jsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "n-onglets"
+  },
+  {
+   "slug": "command-rail",
+   "name": "kavynui-command-rail",
+   "title": "Rail de commandes avec raccourcis",
+   "description": "Barre latérale d’icônes avec touches de raccourci, qui s’élargit au survol.",
+   "category": "navigation",
+   "file": "command-rail.jsx",
+   "files": [
+    "command-rail.jsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "n-laterales"
+  },
+  {
+   "slug": "crumb-fold",
+   "name": "kavynui-crumb-fold",
+   "title": "Fil d’Ariane qui se replie",
+   "description": "Les niveaux profonds se replient en points et se déplient au besoin.",
+   "category": "navigation",
+   "file": "crumb-fold.jsx",
+   "files": [
+    "crumb-fold.jsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "n-fil"
+  },
+  {
+   "slug": "stack-menu",
+   "name": "kavynui-stack-menu",
+   "title": "Menu en cartes empilées",
+   "description": "Les entrées du menu se déploient vers le bas comme un jeu de cartes.",
+   "category": "navigation",
+   "file": "stack-menu.jsx",
+   "files": [
+    "stack-menu.jsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "n-menus"
+  },
+  {
+   "slug": "section-beads",
+   "name": "kavynui-section-beads",
+   "title": "Perles de progression par section",
+   "description": "Des perles se remplissent à mesure qu’on lit chaque section.",
+   "category": "navigation",
+   "file": "section-beads.jsx",
+   "files": [
+    "section-beads.jsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "n-sommaires"
+  },
+  {
+   "slug": "flow-chips",
+   "name": "kavynui-flow-chips",
+   "title": "Filtres en pastilles qui se réordonnent",
+   "description": "Les pastilles choisies passent devant dans un mouvement fluide.",
+   "category": "navigation",
+   "file": "flow-chips.jsx",
+   "files": [
+    "flow-chips.jsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "d-filtres"
+  },
+  {
+   "slug": "workspace-shuffle",
+   "name": "kavynui-workspace-shuffle",
+   "title": "Sélecteur d’espace en pile",
+   "description": "Les espaces de travail glissent en pile de cartes.",
+   "category": "navigation",
+   "file": "workspace-shuffle.jsx",
+   "files": [
+    "workspace-shuffle.jsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "n-menus"
+  },
+  {
+   "slug": "gooey-search",
+   "name": "kavynui-gooey-search",
+   "title": "Recherche qui s’étire depuis un bouton",
+   "description": "Un bouton rond s’étire en champ de recherche et déverse ses résultats.",
+   "category": "navigation",
+   "file": "gooey-search.tsx",
+   "files": [
+    "gooey-search.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "n-commandes"
+  },
+  {
+   "slug": "highlighter-sweep",
+   "name": "kavynui-highlighter-sweep",
+   "title": "Surligneur qui passe",
+   "description": "Un trait de surligneur se dessine sous la phrase clé.",
+   "category": "texte",
+   "file": "highlighter-sweep.jsx",
+   "files": [
+    "highlighter-sweep.jsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "dial-counter",
+   "name": "kavynui-dial-counter",
+   "title": "Molette à nombre qui roule",
+   "description": "On tourne un cadran en arc et le nombre roule avec lui.",
+   "category": "texte",
+   "file": "dial-counter.jsx",
+   "files": [
+    "dial-counter.jsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "preview": true,
+   "usage": "f-nombres"
+  },
+  {
+   "slug": "dust-letters",
+   "name": "kavynui-dust-letters",
+   "title": "Titre en poussière",
+   "description": "Un titre fait de grains qui s’éparpillent puis reviennent.",
+   "category": "texte",
+   "file": "dust-letters.jsx",
+   "files": [
+    "dust-letters.jsx",
+    "canvas-loop.js"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "canvas colours"
+   ],
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "ledger-bento",
+   "name": "kavynui-ledger-bento",
+   "title": "Bento de compte qui se met à jour",
+   "description": "Solde, opérations et budget qui changent sur place.",
+   "category": "cartes",
+   "file": "ledger-bento.jsx",
+   "files": [
+    "ledger-bento.jsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "a-bento"
+  },
+  {
+   "slug": "focus-grid",
+   "name": "kavynui-focus-grid",
+   "title": "Grille qui fait la mise au point",
+   "description": "La case survolée devient nette, les autres se floutent.",
+   "category": "cartes",
+   "file": "focus-grid.jsx",
+   "files": [
+    "focus-grid.jsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "a-bento"
+  },
+  {
+   "slug": "timeline-rail",
+   "name": "kavynui-timeline-rail",
+   "title": "Frise sur un rail",
+   "description": "Les évènements s’accrochent le long d’un rail qu’on fait défiler.",
+   "category": "cartes",
+   "file": "timeline-rail.jsx",
+   "files": [
+    "timeline-rail.jsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "a-chronologies"
+  },
+  {
+   "slug": "layer-explode",
+   "name": "kavynui-layer-explode",
+   "title": "Carte qui s’éclate en calques",
+   "description": "Une carte se sépare en ses calques de conception, en 3D.",
+   "category": "cartes",
+   "file": "layer-explode.jsx",
+   "files": [
+    "layer-explode.jsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "a-cartes"
+  },
+  {
+   "slug": "avatar-orbit",
+   "name": "kavynui-avatar-orbit",
+   "title": "Avatars en orbite",
+   "description": "Des avatars tournent autour d’un repère central.",
+   "category": "preuve",
+   "file": "avatar-orbit.jsx",
+   "files": [
+    "avatar-orbit.jsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "av-composants"
+  },
+  {
+   "slug": "terminal-replay",
+   "name": "kavynui-terminal-replay",
+   "title": "Session de terminal rejouée",
+   "description": "Une session de terminal rejouée avec son vrai rythme.",
+   "category": "interactifs",
+   "file": "terminal-replay.jsx",
+   "files": [
+    "terminal-replay.jsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "a-code"
+  },
+  {
+   "slug": "lens-loupe",
+   "name": "kavynui-lens-loupe",
+   "title": "Loupe qui suit le curseur",
+   "description": "Une loupe agrandit l’image là où passe le curseur.",
+   "category": "interactifs",
+   "file": "lens-loupe.jsx",
+   "files": [
+    "lens-loupe.jsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "preview": true,
+   "usage": "m-images"
+  },
+  {
+   "slug": "isometric-stack",
+   "name": "kavynui-isometric-stack",
+   "title": "Calques isométriques qui se séparent",
+   "description": "Les couches d’une application s’écartent en isométrie.",
+   "category": "interactifs",
+   "file": "isometric-stack.jsx",
+   "files": [
+    "isometric-stack.jsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "an-defilement"
+  },
+  {
+   "slug": "topic-bubbles",
+   "name": "kavynui-topic-bubbles",
+   "title": "Bulles de sujets à lancer",
+   "description": "Des sujets tombent avec du poids ; on les touche pour choisir, on les lance.",
+   "category": "interactifs",
+   "file": "topic-bubbles.jsx",
+   "files": [
+    "topic-bubbles.jsx",
+    "canvas-loop.js"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "canvas colours"
+   ],
+   "preview": true,
+   "usage": "f-cases"
+  },
+  {
+   "slug": "traffic-map",
+   "name": "kavynui-traffic-map",
+   "title": "Carte du trafic en direct",
+   "description": "Carte du monde en points avec des arcs de requêtes entre villes.",
+   "category": "donnees",
+   "file": "traffic-map.jsx",
+   "files": [
+    "traffic-map.jsx",
+    "world-dots.js"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "canvas colours"
+   ],
+   "preview": true,
+   "usage": "geo-composants"
+  },
+  {
+   "slug": "edge-globe",
+   "name": "kavynui-edge-globe",
+   "title": "Globe des points de présence",
+   "description": "Globe de terres en points avec des arcs ; on le fait tourner.",
+   "category": "donnees",
+   "file": "edge-globe.jsx",
+   "files": [
+    "edge-globe.jsx",
+    "world-dots.js"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "preview": true,
+   "usage": "geo-composants"
+  },
+  {
+   "slug": "uptime-bars",
+   "name": "kavynui-uptime-bars",
+   "title": "Barres de disponibilité sur 90 jours",
+   "description": "Barres quotidiennes qui montent, avec le détail de chaque jour.",
+   "category": "donnees",
+   "file": "uptime-bars.jsx",
+   "files": [
+    "uptime-bars.jsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "r-statuts"
+  },
+  {
+   "slug": "latency-stream",
+   "name": "kavynui-latency-stream",
+   "title": "Latence en flux continu",
+   "description": "Courbe de latence qui défile depuis la droite avec sa moyenne.",
+   "category": "donnees",
+   "file": "latency-stream.jsx",
+   "files": [
+    "latency-stream.jsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "preview": true,
+   "usage": "g-mini"
+  },
+  {
+   "slug": "threat-feed",
+   "name": "kavynui-threat-feed",
+   "title": "Flux d’évènements de sécurité",
+   "description": "Les évènements glissent dans une liste en direct ; le survol la met en pause.",
+   "category": "donnees",
+   "file": "threat-feed.jsx",
+   "files": [
+    "threat-feed.jsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "d-journaux"
+  },
+  {
+   "slug": "region-bars",
+   "name": "kavynui-region-bars",
+   "title": "Classement des pays par trafic",
+   "description": "Barres qui se réordonnent quand les parts changent.",
+   "category": "donnees",
+   "file": "region-bars.jsx",
+   "files": [
+    "region-bars.jsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "request-heatmap",
+   "name": "kavynui-request-heatmap",
+   "title": "Carte de chaleur des requêtes",
+   "description": "Grille heure × jour qui se remplit en vague diagonale.",
+   "category": "donnees",
+   "file": "request-heatmap.jsx",
+   "files": [
+    "request-heatmap.jsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "g-chaleur"
+  },
+  {
+   "slug": "cache-ring",
+   "name": "kavynui-cache-ring",
+   "title": "Anneau de taux de cache",
+   "description": "Anneau et nombre qui rebondissent vers chaque nouveau taux.",
+   "category": "donnees",
+   "file": "cache-ring.jsx",
+   "files": [
+    "cache-ring.jsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "g-secteurs"
+  },
+  {
+   "slug": "commit-grove",
+   "name": "kavynui-commit-grove",
+   "title": "Calendrier de contributions",
+   "description": "Calendrier quotidien à intensité, navigation au clavier et faits marquants.",
+   "category": "donnees",
+   "file": "commit-grove.jsx",
+   "files": [
+    "commit-grove.jsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "g-chaleur"
+  },
+  {
+   "slug": "ring-weave",
+   "name": "kavynui-ring-weave",
+   "title": "Anneaux entrelacés",
+   "description": "Deux anneaux s’entrelacent et s’échangent pendant la synchronisation.",
+   "category": "chargements",
+   "file": "ring-weave.jsx",
+   "files": [
+    "ring-weave.jsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "ch-interface"
+  },
+  {
+   "slug": "stitch-progress",
+   "name": "kavynui-stitch-progress",
+   "title": "Progression cousue",
+   "description": "Un fil coud la barre à mesure que l’envoi avance.",
+   "category": "chargements",
+   "file": "stitch-progress.jsx",
+   "files": [
+    "stitch-progress.jsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "ch-interface"
+  },
+  {
+   "slug": "pinned-chapters",
+   "name": "kavynui-pinned-chapters",
+   "title": "Chapitres à image épinglée",
+   "description": "Le récit défile pendant que l’image reste en place et change.",
+   "category": "defilement",
+   "file": "pinned-chapters.jsx",
+   "files": [
+    "pinned-chapters.jsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "an-defilement"
+  },
+  {
+   "slug": "reading-meter",
+   "name": "kavynui-reading-meter",
+   "title": "Jauge de lecture",
+   "description": "Barre de progression en haut et anneau des minutes restantes.",
+   "category": "defilement",
+   "file": "reading-meter.jsx",
+   "files": [
+    "reading-meter.jsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "an-defilement"
+  },
+  {
+   "slug": "snap-cursor",
+   "name": "kavynui-snap-cursor",
+   "title": "Curseur qui épouse les liens",
+   "description": "Un curseur personnalisé qui enveloppe le lien survolé.",
+   "category": "defilement",
+   "file": "snap-cursor.jsx",
+   "files": [
+    "snap-cursor.jsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "an-curseurs"
+  },
+  {
+   "slug": "shader-ink",
+   "name": "kavynui-shader-ink",
+   "title": "Encre dans l’eau",
+   "description": "Une encre qui se plie dans l’eau et s’écarte du pointeur (WebGL, aux couleurs du thème).",
+   "category": "fonds",
+   "file": "shader-ink.tsx",
+   "files": [
+    "shader-ink.tsx",
+    "shader-bg.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "preview": true,
+   "usage": "an-arriere-plans"
+  },
+  {
+   "slug": "shader-strands",
+   "name": "kavynui-shader-strands",
+   "title": "Faisceau de fibres",
+   "description": "Un faisceau de lignes fines qui se tord comme une fibre dans le courant (WebGL).",
+   "category": "fonds",
+   "file": "shader-strands.tsx",
+   "files": [
+    "shader-strands.tsx",
+    "shader-bg.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "preview": true,
+   "usage": "an-arriere-plans"
+  },
+  {
+   "slug": "circuit-pulse",
+   "name": "kavynui-circuit-pulse",
+   "title": "Impulsions sur un circuit",
+   "description": "Des pistes de circuit transportent des impulsions.",
+   "category": "fonds",
+   "file": "circuit-pulse.jsx",
+   "files": [
+    "circuit-pulse.jsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "an-arriere-plans"
+  },
+  {
+   "slug": "glass-sphere-slider",
+   "name": "kavynui-glass-sphere-slider",
+   "title": "Curseur de formes tramées",
+   "description": "Une rangée de formes tramées qui s’étirent et coulent comme un liquide quand on la fait glisser.",
+   "category": "interactifs",
+   "file": "glass-sphere-slider.jsx",
+   "files": [
+    "glass-sphere-slider.jsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "f-curseurs"
+  }
+ ]
+}

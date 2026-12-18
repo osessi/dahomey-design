@@ -1,0 +1,1766 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dahomey",
+  "homepage": "https://design.dahomey.dev",
+  "items": [
+    {
+      "name": "organui-anatomy-tree",
+      "type": "registry:ui",
+      "title": "Arbre anatomique",
+      "description": "Arborescence de structures anatomiques avec recherche, sélection et bascule de visibilité par élément, au clavier comme à la souris.",
+      "dependencies": [
+        "@base-ui/react@^1.8.0",
+        "class-variance-authority@^0.7.1"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/button.json",
+        "https://design.dahomey.dev/r/input.json",
+        "https://design.dahomey.dev/r/label.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/organui/anatomy-tree/anatomy-tree.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/organui/anatomy-tree/anatomy-tree.tsx"
+        },
+        {
+          "path": "registry/dahomey/organui/ui/empty.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/organui/ui/empty.tsx"
+        },
+        {
+          "path": "registry/dahomey/organui/ui/field.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/organui/ui/field.tsx"
+        },
+        {
+          "path": "registry/dahomey/organui/ui/separator.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/organui/ui/separator.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Arbre anatomique",
+        "description": "Arborescence de structures anatomiques avec recherche, sélection et bascule de visibilité par élément, au clavier comme à la souris.",
+        "category": "composants",
+        "source": "organui",
+        "family": "clinique",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 OrganUI contributors"
+      }
+    },
+    {
+      "name": "organui-ecg-trace",
+      "type": "registry:ui",
+      "title": "Tracé ECG en direct",
+      "description": "Bande de rythme ECG sur papier millimétré standard, avec ondes P, QRS et T légendées, fréquence et pause ; ici un rythme sinusal synthétique généré dans le navigateur.",
+      "dependencies": [
+        "@base-ui/react@^1.8.0",
+        "class-variance-authority@^0.7.1"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/button.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/organui/ecg-trace/ecg-trace.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/organui/ecg-trace/ecg-trace.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Tracé ECG en direct",
+        "description": "Bande de rythme ECG sur papier millimétré standard, avec ondes P, QRS et T légendées, fréquence et pause ; ici un rythme sinusal synthétique généré dans le navigateur.",
+        "category": "composants",
+        "source": "organui",
+        "family": "clinique",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 OrganUI contributors"
+      }
+    },
+    {
+      "name": "organui-body-map",
+      "type": "registry:ui",
+      "title": "Carte du corps face et dos",
+      "description": "Silhouettes de face et de dos dont on sélectionne les régions pour noter où se situent la douleur ou les symptômes.",
+      "dependencies": [
+        "@base-ui/react@^1.8.0",
+        "class-variance-authority@^0.7.1"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/button.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/organui/body-map/body-map.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/organui/body-map/body-map.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Carte du corps face et dos",
+        "description": "Silhouettes de face et de dos dont on sélectionne les régions pour noter où se situent la douleur ou les symptômes.",
+        "category": "composants",
+        "source": "organui",
+        "family": "clinique",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 OrganUI contributors"
+      }
+    },
+    {
+      "name": "organui-dna-helix",
+      "type": "registry:ui",
+      "title": "Hélice d'ADN en 3D",
+      "description": "Double hélice d'ADN B construite à partir d'une séquence, en 3D procédurale : paires de bases sélectionnables, rotation et zoom.",
+      "dependencies": [
+        "three@^0.186.0",
+        "@base-ui/react@^1.8.0",
+        "class-variance-authority@^0.7.1"
+      ],
+      "devDependencies": [
+        "@types/three@^0.186.0"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/button.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/organui/dna-helix/dna-helix.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/organui/dna-helix/dna-helix.tsx"
+        },
+        {
+          "path": "registry/dahomey/organui/ui/alert.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/organui/ui/alert.tsx"
+        },
+        {
+          "path": "registry/dahomey/organui/ui/tooltip.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/organui/ui/tooltip.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Hélice d'ADN en 3D",
+        "description": "Double hélice d'ADN B construite à partir d'une séquence, en 3D procédurale : paires de bases sélectionnables, rotation et zoom.",
+        "category": "composants",
+        "source": "organui",
+        "family": "imagerie",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 OrganUI contributors",
+        "review": [
+          "canvas colours"
+        ]
+      }
+    },
+    {
+      "name": "organui-medication-schedule",
+      "type": "registry:ui",
+      "title": "Plan de prise des médicaments",
+      "description": "Frise quotidienne des prises avec suivi des doses (prise, oubliée) et alertes d'interactions issues des données fournies.",
+      "dependencies": [
+        "@base-ui/react@^1.8.0",
+        "class-variance-authority@^0.7.1"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/badge.json",
+        "https://design.dahomey.dev/r/button.json",
+        "https://design.dahomey.dev/r/card.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/organui/medication-schedule/medication-schedule.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/organui/medication-schedule/medication-schedule.tsx"
+        },
+        {
+          "path": "registry/dahomey/organui/ui/alert.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/organui/ui/alert.tsx"
+        },
+        {
+          "path": "registry/dahomey/organui/ui/button-group.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/organui/ui/button-group.tsx"
+        },
+        {
+          "path": "registry/dahomey/organui/ui/empty.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/organui/ui/empty.tsx"
+        },
+        {
+          "path": "registry/dahomey/organui/ui/item.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/organui/ui/item.tsx"
+        },
+        {
+          "path": "registry/dahomey/organui/ui/separator.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/organui/ui/separator.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Plan de prise des médicaments",
+        "description": "Frise quotidienne des prises avec suivi des doses (prise, oubliée) et alertes d'interactions issues des données fournies.",
+        "category": "composants",
+        "source": "organui",
+        "family": "clinique",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 OrganUI contributors"
+      }
+    },
+    {
+      "name": "organui-dermatome-map",
+      "type": "registry:ui",
+      "title": "Carte des dermatomes",
+      "description": "Carte du corps de face et de dos montrant la zone de peau de chaque nerf spinal, de C2 à S4-5, avec points sensitifs clés et sélection par niveau.",
+      "dependencies": [
+        "@base-ui/react@^1.8.0",
+        "class-variance-authority@^0.7.1"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/button.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/organui/dermatome-map/dermatome-map.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/organui/dermatome-map/dermatome-map.tsx"
+        },
+        {
+          "path": "registry/dahomey/organui/ui/item.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/organui/ui/item.tsx"
+        },
+        {
+          "path": "registry/dahomey/organui/ui/toggle.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/organui/ui/toggle.tsx"
+        },
+        {
+          "path": "registry/dahomey/organui/ui/separator.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/organui/ui/separator.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Carte des dermatomes",
+        "description": "Carte du corps de face et de dos montrant la zone de peau de chaque nerf spinal, de C2 à S4-5, avec points sensitifs clés et sélection par niveau.",
+        "category": "composants",
+        "source": "organui",
+        "family": "clinique",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 OrganUI contributors"
+      }
+    },
+    {
+      "name": "organui-scan-viewer",
+      "type": "registry:ui",
+      "title": "Visionneuse de coupes scanner et IRM",
+      "description": "Défilement des coupes avec fenêtre et niveau, zoom et déplacement, lecture de fichiers DICOM ; démo sur un fantôme de tête généré.",
+      "dependencies": [
+        "@base-ui/react@^1.8.0",
+        "class-variance-authority@^0.7.1",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/button.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/organui/scan-viewer/scan-viewer.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/organui/scan-viewer/scan-viewer.tsx"
+        },
+        {
+          "path": "registry/dahomey/organui/scan-viewer/dicom.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/organui/scan-viewer/dicom.ts"
+        },
+        {
+          "path": "registry/dahomey/organui/scan-viewer/head-phantom.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/organui/scan-viewer/head-phantom.ts"
+        },
+        {
+          "path": "registry/dahomey/organui/ui/alert.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/organui/ui/alert.tsx"
+        },
+        {
+          "path": "registry/dahomey/organui/ui/progress.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/organui/ui/progress.tsx"
+        },
+        {
+          "path": "registry/dahomey/organui/ui/select.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/organui/ui/select.tsx"
+        },
+        {
+          "path": "registry/dahomey/organui/ui/slider.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/organui/ui/slider.tsx"
+        },
+        {
+          "path": "registry/dahomey/organui/ui/toggle-group.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/organui/ui/toggle-group.tsx"
+        },
+        {
+          "path": "registry/dahomey/organui/ui/tooltip.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/organui/ui/tooltip.tsx"
+        },
+        {
+          "path": "registry/dahomey/organui/ui/toggle.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/organui/ui/toggle.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Visionneuse de coupes scanner et IRM",
+        "description": "Défilement des coupes avec fenêtre et niveau, zoom et déplacement, lecture de fichiers DICOM ; démo sur un fantôme de tête généré.",
+        "category": "composants",
+        "source": "organui",
+        "family": "imagerie",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 OrganUI contributors",
+        "review": [
+          "canvas colours"
+        ]
+      }
+    },
+    {
+      "name": "organui-ai-disclaimer",
+      "type": "registry:ui",
+      "title": "Mention de contenu généré par IA",
+      "description": "Bandeau qui signale un contenu rédigé par IA : le modèle, l'heure de génération et si un clinicien l'a relu.",
+      "dependencies": [
+        "class-variance-authority"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/organui/ai-disclaimer/ai-disclaimer.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/organui/ai-disclaimer/ai-disclaimer.tsx"
+        },
+        {
+          "path": "registry/dahomey/organui/ui/alert.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/organui/ui/alert.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Mention de contenu généré par IA",
+        "description": "Bandeau qui signale un contenu rédigé par IA : le modèle, l'heure de génération et si un clinicien l'a relu.",
+        "category": "composants",
+        "source": "organui",
+        "family": "ia",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 OrganUI contributors"
+      }
+    },
+    {
+      "name": "organui-clinical-citation",
+      "type": "registry:ui",
+      "title": "Citation d'un élément du dossier",
+      "description": "Pastille insérée dans une phrase qui cite l'élément du dossier sur lequel elle s'appuie (résultat, note, image, recommandation), avec aperçu au survol.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/button.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/organui/clinical-citation/clinical-citation.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/organui/clinical-citation/clinical-citation.tsx"
+        },
+        {
+          "path": "registry/dahomey/organui/ui/hover-card.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/organui/ui/hover-card.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Citation d'un élément du dossier",
+        "description": "Pastille insérée dans une phrase qui cite l'élément du dossier sur lequel elle s'appuie (résultat, note, image, recommandation), avec aperçu au survol.",
+        "category": "composants",
+        "source": "organui",
+        "family": "ia",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 OrganUI contributors"
+      }
+    },
+    {
+      "name": "organui-clinical-sources",
+      "type": "registry:ui",
+      "title": "Sources d'une réponse clinique",
+      "description": "Une ligne « 4 éléments utilisés » qui s'ouvre sur la liste des éléments du dossier qu'une réponse d'IA a consultés.",
+      "dependencies": [
+        "lucide-react",
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/organui-clinical-citation.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/organui/clinical-sources/clinical-sources.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/organui/clinical-sources/clinical-sources.tsx"
+        },
+        {
+          "path": "registry/dahomey/organui/ui/trace.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/organui/ui/trace.tsx"
+        },
+        {
+          "path": "registry/dahomey/organui/ui/collapsible.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/organui/ui/collapsible.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Sources d'une réponse clinique",
+        "description": "Une ligne « 4 éléments utilisés » qui s'ouvre sur la liste des éléments du dossier qu'une réponse d'IA a consultés.",
+        "category": "composants",
+        "source": "organui",
+        "family": "ia",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 OrganUI contributors"
+      }
+    },
+    {
+      "name": "organui-differential-list",
+      "type": "registry:ui",
+      "title": "Diagnostics différentiels classés",
+      "description": "Diagnostics proposés classés par confiance du modèle, chacun avec son code, sa barre de confiance et les éléments qui l'appuient.",
+      "dependencies": [
+        "@base-ui/react",
+        "class-variance-authority",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/organui/differential-list/differential-list.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/organui/differential-list/differential-list.tsx"
+        },
+        {
+          "path": "registry/dahomey/organui/ui/item.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/organui/ui/item.tsx"
+        },
+        {
+          "path": "registry/dahomey/organui/ui/progress.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/organui/ui/progress.tsx"
+        },
+        {
+          "path": "registry/dahomey/organui/ui/trace.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/organui/ui/trace.tsx"
+        },
+        {
+          "path": "registry/dahomey/organui/ui/separator.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/organui/ui/separator.tsx"
+        },
+        {
+          "path": "registry/dahomey/organui/ui/collapsible.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/organui/ui/collapsible.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Diagnostics différentiels classés",
+        "description": "Diagnostics proposés classés par confiance du modèle, chacun avec son code, sa barre de confiance et les éléments qui l'appuient.",
+        "category": "composants",
+        "source": "organui",
+        "family": "ia",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 OrganUI contributors"
+      }
+    },
+    {
+      "name": "organui-clinician-review",
+      "type": "registry:ui",
+      "title": "Validation par un clinicien",
+      "description": "Validation d'un contenu rédigé par IA : approuver, refuser ou demander des changements, avec commentaire et statut.",
+      "dependencies": [
+        "class-variance-authority",
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/badge.json",
+        "https://design.dahomey.dev/r/button.json",
+        "https://design.dahomey.dev/r/label.json",
+        "https://design.dahomey.dev/r/textarea.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/organui/clinician-review/clinician-review.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/organui/clinician-review/clinician-review.tsx"
+        },
+        {
+          "path": "registry/dahomey/organui/ui/field.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/organui/ui/field.tsx"
+        },
+        {
+          "path": "registry/dahomey/organui/ui/item.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/organui/ui/item.tsx"
+        },
+        {
+          "path": "registry/dahomey/organui/ui/separator.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/organui/ui/separator.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Validation par un clinicien",
+        "description": "Validation d'un contenu rédigé par IA : approuver, refuser ou demander des changements, avec commentaire et statut.",
+        "category": "composants",
+        "source": "organui",
+        "family": "ia",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 OrganUI contributors"
+      }
+    },
+    {
+      "name": "organui-ai-note",
+      "type": "registry:ui",
+      "title": "Note clinique rédigée par IA",
+      "description": "Note structurée (subjectif, objectif, évaluation, plan) dont chaque affirmation cite l'élément du dossier qui l'appuie ; le texte non sourcé est souligné en pointillé.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/organui-clinical-citation.json",
+        "https://design.dahomey.dev/r/organui-clinical-sources.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/organui/ai-note/ai-note.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/organui/ai-note/ai-note.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Note clinique rédigée par IA",
+        "description": "Note structurée (subjectif, objectif, évaluation, plan) dont chaque affirmation cite l'élément du dossier qui l'appuie ; le texte non sourcé est souligné en pointillé.",
+        "category": "composants",
+        "source": "organui",
+        "family": "ia",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 OrganUI contributors"
+      }
+    },
+    {
+      "name": "organui-age",
+      "type": "registry:lib",
+      "title": "Calcul de l'âge et de l'âge corrigé",
+      "description": "Âge en mois et en années, âge corrigé de la prématurité et âge formaté pour les courbes, avec un petit calculateur de démonstration.",
+      "files": [
+        {
+          "path": "registry/dahomey/organui/age/age.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/organui/age/age.ts"
+        }
+      ],
+      "meta": {
+        "title": "Calcul de l'âge et de l'âge corrigé",
+        "description": "Âge en mois et en années, âge corrigé de la prématurité et âge formaté pour les courbes, avec un petit calculateur de démonstration.",
+        "category": "composants",
+        "source": "organui",
+        "family": "aides",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 OrganUI contributors"
+      }
+    },
+    {
+      "name": "organui-z-scores",
+      "type": "registry:lib",
+      "title": "Z-scores et percentiles",
+      "description": "Z-score et percentile à partir de paramètres LMS de référence ; la démo utilise des paramètres d'illustration réglés au curseur.",
+      "files": [
+        {
+          "path": "registry/dahomey/organui/z-scores/z-scores.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/organui/z-scores/z-scores.ts"
+        }
+      ],
+      "meta": {
+        "title": "Z-scores et percentiles",
+        "description": "Z-score et percentile à partir de paramètres LMS de référence ; la démo utilise des paramètres d'illustration réglés au curseur.",
+        "category": "composants",
+        "source": "organui",
+        "family": "aides",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 OrganUI contributors"
+      }
+    },
+    {
+      "name": "organui-reference-ranges",
+      "type": "registry:lib",
+      "title": "Valeurs de référence",
+      "description": "Signale une valeur basse, haute ou critique par rapport à sa plage de référence et affiche la plage ; démo au curseur sur le potassium.",
+      "files": [
+        {
+          "path": "registry/dahomey/organui/reference-ranges/reference-ranges.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/organui/reference-ranges/reference-ranges.ts"
+        }
+      ],
+      "meta": {
+        "title": "Valeurs de référence",
+        "description": "Signale une valeur basse, haute ou critique par rapport à sa plage de référence et affiche la plage ; démo au curseur sur le potassium.",
+        "category": "composants",
+        "source": "organui",
+        "family": "aides",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 OrganUI contributors"
+      }
+    },
+    {
+      "name": "organui-clinical-units",
+      "type": "registry:lib",
+      "title": "Conversion d'unités de laboratoire",
+      "description": "Convertit les valeurs de laboratoire entre unités conventionnelles et SI, ainsi que température, poids et taille.",
+      "files": [
+        {
+          "path": "registry/dahomey/organui/clinical-units/clinical-units.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/organui/clinical-units/clinical-units.ts"
+        }
+      ],
+      "meta": {
+        "title": "Conversion d'unités de laboratoire",
+        "description": "Convertit les valeurs de laboratoire entre unités conventionnelles et SI, ainsi que température, poids et taille.",
+        "category": "composants",
+        "source": "organui",
+        "family": "aides",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 OrganUI contributors"
+      }
+    },
+    {
+      "name": "organui-body-measurements",
+      "type": "registry:lib",
+      "title": "IMC et surface corporelle",
+      "description": "Indice de masse corporelle avec sa catégorie OMS et surface corporelle selon Mosteller, Du Bois ou Haycock.",
+      "files": [
+        {
+          "path": "registry/dahomey/organui/body-measurements/body-measurements.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/organui/body-measurements/body-measurements.ts"
+        }
+      ],
+      "meta": {
+        "title": "IMC et surface corporelle",
+        "description": "Indice de masse corporelle avec sa catégorie OMS et surface corporelle selon Mosteller, Du Bois ou Haycock.",
+        "category": "composants",
+        "source": "organui",
+        "family": "aides",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 OrganUI contributors"
+      }
+    },
+    {
+      "name": "organui-chart-area-ed-arrivals",
+      "type": "registry:block",
+      "title": "Arrivées aux urgences sur six mois",
+      "description": "Arrivées quotidiennes aux urgences avec moyenne sur 7 jours, seuil d'afflux et évènements annotés.",
+      "dependencies": [
+        "recharts@^3.8.0"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/badge.json",
+        "https://design.dahomey.dev/r/card.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/organui/charts/chart-area-ed-arrivals.tsx",
+          "type": "registry:block",
+          "target": "@components/dahomey/organui/charts/chart-area-ed-arrivals.tsx"
+        },
+        {
+          "path": "registry/dahomey/organui/ui/chart.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/organui/ui/chart.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Arrivées aux urgences sur six mois",
+        "description": "Arrivées quotidiennes aux urgences avec moyenne sur 7 jours, seuil d'afflux et évènements annotés.",
+        "category": "composants",
+        "source": "organui",
+        "family": "aires",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 OrganUI contributors"
+      }
+    },
+    {
+      "name": "organui-chart-area-admissions",
+      "type": "registry:block",
+      "title": "Admissions face aux trois années passées",
+      "description": "Admissions mensuelles tracées sur la plage des trois dernières années, comme dans les rapports de surveillance.",
+      "dependencies": [
+        "recharts@^3.8.0"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/badge.json",
+        "https://design.dahomey.dev/r/card.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/organui/charts/chart-area-admissions.tsx",
+          "type": "registry:block",
+          "target": "@components/dahomey/organui/charts/chart-area-admissions.tsx"
+        },
+        {
+          "path": "registry/dahomey/organui/ui/chart.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/organui/ui/chart.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Admissions face aux trois années passées",
+        "description": "Admissions mensuelles tracées sur la plage des trois dernières années, comme dans les rapports de surveillance.",
+        "category": "composants",
+        "source": "organui",
+        "family": "aires",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 OrganUI contributors"
+      }
+    },
+    {
+      "name": "organui-chart-area-glucose-profile",
+      "type": "registry:block",
+      "title": "Profil glycémique ambulatoire",
+      "description": "Quatorze jours ramenés sur une journée : médiane et bandes de percentiles, avec la plage cible.",
+      "dependencies": [
+        "recharts@^3.8.0"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/card.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/organui/charts/chart-area-glucose-profile.tsx",
+          "type": "registry:block",
+          "target": "@components/dahomey/organui/charts/chart-area-glucose-profile.tsx"
+        },
+        {
+          "path": "registry/dahomey/organui/ui/chart.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/organui/ui/chart.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Profil glycémique ambulatoire",
+        "description": "Quatorze jours ramenés sur une journée : médiane et bandes de percentiles, avec la plage cible.",
+        "category": "composants",
+        "source": "organui",
+        "family": "aires",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 OrganUI contributors"
+      }
+    },
+    {
+      "name": "organui-chart-bar-turnaround",
+      "type": "registry:block",
+      "title": "Délai des analyses urgentes",
+      "description": "Délai quotidien des analyses de sang urgentes face à l'objectif, les jours hors objectif mis en avant.",
+      "dependencies": [
+        "recharts@^3.8.0"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/badge.json",
+        "https://design.dahomey.dev/r/card.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/organui/charts/chart-bar-turnaround.tsx",
+          "type": "registry:block",
+          "target": "@components/dahomey/organui/charts/chart-bar-turnaround.tsx"
+        },
+        {
+          "path": "registry/dahomey/organui/ui/chart.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/organui/ui/chart.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Délai des analyses urgentes",
+        "description": "Délai quotidien des analyses de sang urgentes face à l'objectif, les jours hors objectif mis en avant.",
+        "category": "composants",
+        "source": "organui",
+        "family": "barres",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 OrganUI contributors"
+      }
+    },
+    {
+      "name": "organui-chart-bar-appointments",
+      "type": "registry:block",
+      "title": "Rendez-vous manqués par mois",
+      "description": "Taux de rendez-vous non honorés en consultation, mois par mois, face à l'objectif.",
+      "dependencies": [
+        "recharts@^3.8.0"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/badge.json",
+        "https://design.dahomey.dev/r/card.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/organui/charts/chart-bar-appointments.tsx",
+          "type": "registry:block",
+          "target": "@components/dahomey/organui/charts/chart-bar-appointments.tsx"
+        },
+        {
+          "path": "registry/dahomey/organui/ui/chart.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/organui/ui/chart.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Rendez-vous manqués par mois",
+        "description": "Taux de rendez-vous non honorés en consultation, mois par mois, face à l'objectif.",
+        "category": "composants",
+        "source": "organui",
+        "family": "barres",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 OrganUI contributors"
+      }
+    },
+    {
+      "name": "organui-chart-bar-diagnoses",
+      "type": "registry:block",
+      "title": "Durée de séjour par diagnostic",
+      "description": "Durée médiane de séjour des principaux diagnostics face à la durée attendue, en haltères.",
+      "dependencies": [
+        "recharts@^3.8.0"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/badge.json",
+        "https://design.dahomey.dev/r/card.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/organui/charts/chart-bar-diagnoses.tsx",
+          "type": "registry:block",
+          "target": "@components/dahomey/organui/charts/chart-bar-diagnoses.tsx"
+        },
+        {
+          "path": "registry/dahomey/organui/ui/chart.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/organui/ui/chart.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Durée de séjour par diagnostic",
+        "description": "Durée médiane de séjour des principaux diagnostics face à la durée attendue, en haltères.",
+        "category": "composants",
+        "source": "organui",
+        "family": "barres",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 OrganUI contributors"
+      }
+    },
+    {
+      "name": "organui-chart-bar-ed-visits",
+      "type": "registry:block",
+      "title": "Prise en charge aux urgences en moins de 4 h",
+      "description": "Part des passages aux urgences traités en moins de quatre heures, par jour de la semaine, face à l'objectif.",
+      "dependencies": [
+        "recharts@^3.8.0"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/badge.json",
+        "https://design.dahomey.dev/r/card.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/organui/charts/chart-bar-ed-visits.tsx",
+          "type": "registry:block",
+          "target": "@components/dahomey/organui/charts/chart-bar-ed-visits.tsx"
+        },
+        {
+          "path": "registry/dahomey/organui/ui/chart.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/organui/ui/chart.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Prise en charge aux urgences en moins de 4 h",
+        "description": "Part des passages aux urgences traités en moins de quatre heures, par jour de la semaine, face à l'objectif.",
+        "category": "composants",
+        "source": "organui",
+        "family": "barres",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 OrganUI contributors"
+      }
+    },
+    {
+      "name": "organui-chart-bar-blood-pressure",
+      "type": "registry:block",
+      "title": "Tension artérielle sur 24 heures",
+      "description": "Mesures ambulatoires en barres de la diastolique à la systolique, avec la baisse nocturne.",
+      "dependencies": [
+        "recharts@^3.8.0"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/badge.json",
+        "https://design.dahomey.dev/r/card.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/organui/charts/chart-bar-blood-pressure.tsx",
+          "type": "registry:block",
+          "target": "@components/dahomey/organui/charts/chart-bar-blood-pressure.tsx"
+        },
+        {
+          "path": "registry/dahomey/organui/ui/chart.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/organui/ui/chart.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Tension artérielle sur 24 heures",
+        "description": "Mesures ambulatoires en barres de la diastolique à la systolique, avec la baisse nocturne.",
+        "category": "composants",
+        "source": "organui",
+        "family": "barres",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 OrganUI contributors"
+      }
+    },
+    {
+      "name": "organui-chart-bar-time-in-range",
+      "type": "registry:block",
+      "title": "Temps dans la cible glycémique",
+      "description": "Temps passé dans chaque plage du capteur de glucose, semaine par semaine, en barres empilées.",
+      "dependencies": [
+        "recharts@^3.8.0"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/badge.json",
+        "https://design.dahomey.dev/r/card.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/organui/charts/chart-bar-time-in-range.tsx",
+          "type": "registry:block",
+          "target": "@components/dahomey/organui/charts/chart-bar-time-in-range.tsx"
+        },
+        {
+          "path": "registry/dahomey/organui/ui/chart.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/organui/ui/chart.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Temps dans la cible glycémique",
+        "description": "Temps passé dans chaque plage du capteur de glucose, semaine par semaine, en barres empilées.",
+        "category": "composants",
+        "source": "organui",
+        "family": "barres",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 OrganUI contributors"
+      }
+    },
+    {
+      "name": "organui-chart-bar-lab-panel",
+      "type": "registry:block",
+      "title": "Bilan biologique sur ses plages",
+      "description": "Chaque résultat d'un bilan placé sur sa propre plage de référence, avec signalement haut et bas.",
+      "dependencies": [
+        "recharts@^3.8.0"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/badge.json",
+        "https://design.dahomey.dev/r/card.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/organui/charts/chart-bar-lab-panel.tsx",
+          "type": "registry:block",
+          "target": "@components/dahomey/organui/charts/chart-bar-lab-panel.tsx"
+        },
+        {
+          "path": "registry/dahomey/organui/ui/chart.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/organui/ui/chart.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Bilan biologique sur ses plages",
+        "description": "Chaque résultat d'un bilan placé sur sa propre plage de référence, avec signalement haut et bas.",
+        "category": "composants",
+        "source": "organui",
+        "family": "barres",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 OrganUI contributors"
+      }
+    },
+    {
+      "name": "organui-chart-line-rehab",
+      "type": "registry:block",
+      "title": "Réadaptation cardiaque",
+      "description": "Fréquence cardiaque au repos pendant la réadaptation : relevés quotidiens, moyenne sur 7 jours et étapes.",
+      "dependencies": [
+        "recharts@^3.8.0"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/badge.json",
+        "https://design.dahomey.dev/r/card.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/organui/charts/chart-line-rehab.tsx",
+          "type": "registry:block",
+          "target": "@components/dahomey/organui/charts/chart-line-rehab.tsx"
+        },
+        {
+          "path": "registry/dahomey/organui/ui/chart.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/organui/ui/chart.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Réadaptation cardiaque",
+        "description": "Fréquence cardiaque au repos pendant la réadaptation : relevés quotidiens, moyenne sur 7 jours et étapes.",
+        "category": "composants",
+        "source": "organui",
+        "family": "courbes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 OrganUI contributors"
+      }
+    },
+    {
+      "name": "organui-chart-line-survival",
+      "type": "registry:block",
+      "title": "Courbes de survie de Kaplan-Meier",
+      "description": "Survie sans évènement de deux bras d'essai, avec censures et nombre de patients à risque.",
+      "dependencies": [
+        "recharts@^3.8.0"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/card.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/organui/charts/chart-line-survival.tsx",
+          "type": "registry:block",
+          "target": "@components/dahomey/organui/charts/chart-line-survival.tsx"
+        },
+        {
+          "path": "registry/dahomey/organui/ui/chart.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/organui/ui/chart.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Courbes de survie de Kaplan-Meier",
+        "description": "Survie sans évènement de deux bras d'essai, avec censures et nombre de patients à risque.",
+        "category": "composants",
+        "source": "organui",
+        "family": "courbes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 OrganUI contributors"
+      }
+    },
+    {
+      "name": "organui-chart-line-forest-plot",
+      "type": "registry:block",
+      "title": "Forest plot par sous-groupe",
+      "description": "Rapports de risque avec intervalles de confiance à 95 % par sous-groupe, sur échelle logarithmique.",
+      "dependencies": [
+        "recharts@^3.8.0"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/card.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/organui/charts/chart-line-forest-plot.tsx",
+          "type": "registry:block",
+          "target": "@components/dahomey/organui/charts/chart-line-forest-plot.tsx"
+        },
+        {
+          "path": "registry/dahomey/organui/ui/chart.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/organui/ui/chart.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Forest plot par sous-groupe",
+        "description": "Rapports de risque avec intervalles de confiance à 95 % par sous-groupe, sur échelle logarithmique.",
+        "category": "composants",
+        "source": "organui",
+        "family": "courbes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 OrganUI contributors"
+      }
+    },
+    {
+      "name": "organui-chart-pie-pdc",
+      "type": "registry:block",
+      "title": "Observance d'un traitement sur un an",
+      "description": "Proportion de jours couverts par un médicament sur l'année, avec le seuil d'observance de 80 %.",
+      "dependencies": [
+        "recharts@^3.8.0"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/badge.json",
+        "https://design.dahomey.dev/r/card.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/organui/charts/chart-pie-pdc.tsx",
+          "type": "registry:block",
+          "target": "@components/dahomey/organui/charts/chart-pie-pdc.tsx"
+        },
+        {
+          "path": "registry/dahomey/organui/ui/chart.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/organui/ui/chart.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Observance d'un traitement sur un an",
+        "description": "Proportion de jours couverts par un médicament sur l'année, avec le seuil d'observance de 80 %.",
+        "category": "composants",
+        "source": "organui",
+        "family": "secteurs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 OrganUI contributors"
+      }
+    },
+    {
+      "name": "organui-chart-pie-blood-types",
+      "type": "registry:block",
+      "title": "Dons de sang par groupe",
+      "description": "Dons par groupe ABO face à la population, en deux anneaux.",
+      "dependencies": [
+        "recharts@^3.8.0"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/badge.json",
+        "https://design.dahomey.dev/r/card.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/organui/charts/chart-pie-blood-types.tsx",
+          "type": "registry:block",
+          "target": "@components/dahomey/organui/charts/chart-pie-blood-types.tsx"
+        },
+        {
+          "path": "registry/dahomey/organui/ui/chart.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/organui/ui/chart.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Dons de sang par groupe",
+        "description": "Dons par groupe ABO face à la population, en deux anneaux.",
+        "category": "composants",
+        "source": "organui",
+        "family": "secteurs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 OrganUI contributors"
+      }
+    },
+    {
+      "name": "organui-chart-pie-adherence",
+      "type": "registry:block",
+      "title": "Prises du mois en anneau",
+      "description": "Un mois de prises biquotidiennes en anneau, chaque prise à l'heure, en retard ou oubliée.",
+      "dependencies": [
+        "recharts@^3.8.0"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/badge.json",
+        "https://design.dahomey.dev/r/card.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/organui/charts/chart-pie-adherence.tsx",
+          "type": "registry:block",
+          "target": "@components/dahomey/organui/charts/chart-pie-adherence.tsx"
+        },
+        {
+          "path": "registry/dahomey/organui/ui/chart.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/organui/ui/chart.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Prises du mois en anneau",
+        "description": "Un mois de prises biquotidiennes en anneau, chaque prise à l'heure, en retard ou oubliée.",
+        "category": "composants",
+        "source": "organui",
+        "family": "secteurs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 OrganUI contributors"
+      }
+    },
+    {
+      "name": "organui-chart-radar-news2",
+      "type": "registry:block",
+      "title": "Score d'alerte précoce NEWS2",
+      "description": "Score NEWS2 calculé à partir des observations, en radar de la contribution de chaque paramètre.",
+      "dependencies": [
+        "recharts@^3.8.0"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/badge.json",
+        "https://design.dahomey.dev/r/card.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/organui/charts/chart-radar-news2.tsx",
+          "type": "registry:block",
+          "target": "@components/dahomey/organui/charts/chart-radar-news2.tsx"
+        },
+        {
+          "path": "registry/dahomey/organui/ui/chart.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/organui/ui/chart.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Score d'alerte précoce NEWS2",
+        "description": "Score NEWS2 calculé à partir des observations, en radar de la contribution de chaque paramètre.",
+        "category": "composants",
+        "source": "organui",
+        "family": "radar",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 OrganUI contributors"
+      }
+    },
+    {
+      "name": "organui-chart-radial-coverage",
+      "type": "registry:block",
+      "title": "Couverture vaccinale",
+      "description": "Couverture par vaccin en anneaux concentriques, face à l'objectif de 95 %.",
+      "dependencies": [
+        "recharts@^3.8.0"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/card.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/organui/charts/chart-radial-coverage.tsx",
+          "type": "registry:block",
+          "target": "@components/dahomey/organui/charts/chart-radial-coverage.tsx"
+        },
+        {
+          "path": "registry/dahomey/organui/ui/chart.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/organui/ui/chart.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Couverture vaccinale",
+        "description": "Couverture par vaccin en anneaux concentriques, face à l'objectif de 95 %.",
+        "category": "composants",
+        "source": "organui",
+        "family": "radiaux",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 OrganUI contributors"
+      }
+    }
+  ]
+}

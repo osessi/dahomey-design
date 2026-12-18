@@ -1,0 +1,26 @@
+/**
+ * Fonctionnement en trois étapes, from uiception (https://uiception.com).
+ * Copyright (c) 2026 Jeffery Pippitt. MIT licence.
+ * Adapted for Dahomey Design: Dahomey tokens and paths. See THIRD_PARTY.md.
+ */
+
+import StepsGrid from "./steps-grid"
+import "../styles/how-it-works-section-v1.css"
+
+export default function HowItWorksSectionV1() {
+  return (
+    <section className="py-4 md:py-6 lg:py-8">
+      <div className="mx-auto max-w-6xl px-4">
+        <div className="mb-12 flex flex-col items-center text-center md:mb-16">
+          <h2 className="max-w-2xl text-4xl font-medium tracking-tight sm:text-5xl lg:text-6xl">
+            <span className="text-muted-foreground">3 Steps</span>{" "}
+            To Ship
+            <br />
+            Faster Than Ever
+          </h2>
+        </div>
+        <StepsGrid />
+      </div>
+    </section>
+  )
+}

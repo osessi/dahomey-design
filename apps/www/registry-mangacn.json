@@ -1,0 +1,1330 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dahomey",
+  "homepage": "https://design.dahomey.dev",
+  "items": [
+    {
+      "name": "mangacn-base",
+      "type": "registry:ui",
+      "title": "Manga base",
+      "description": "Shared foundation for every mangacn item: ink/paper tokens mapped onto shadcn variables (dark mode is the negative) and one accent colour, --mg-accent (stamp red by default; presets via data-accent=\"indigo|pine|ochre\"), which also drives --destructive. Screentone utilities (tone-10/20/35/50, tone-lines, tone-cross, tone-fade-r/l/t/b, tone-frame), on-tone (paper plate for labels over tones), knockout (outline for heavy SFX), speed-lines and focus-lines, tone-shadow (offset screentone, never a blur), ink-fill, focus-ink, border-ink, shape-burst, edge-jagged, mark-error, a reading-rtl: variant for manga reading order (data-reading=\"rtl\"), a screentone veil for every shadcn overlay, and stepped 12 fps animations. Installed automatically as a dependency of every other item. Includes stepped keyframes for tabs, clicks, switches, dialogs and toasts; all motion stops with prefers-reduced-motion.",
+      "files": [
+        {
+          "path": "registry/dahomey/mangacn/styles/mangacn.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mangacn/styles/mangacn.css"
+        }
+      ],
+      "docs": "Import it once in your Tailwind entry file, after `@import \"tailwindcss\";`: `@import \"../components/dahomey/mangacn/styles/mangacn.css\";` (adjust the path to your stylesheet).",
+      "meta": {
+        "title": "Manga base",
+        "description": "Shared foundation for every mangacn item: ink/paper tokens mapped onto shadcn variables (dark mode is the negative) and one accent colour, --mg-accent (stamp red by default; presets via data-accent=\"indigo|pine|ochre\"), which also drives --destructive. Screentone utilities (tone-10/20/35/50, tone-lines, tone-cross, tone-fade-r/l/t/b, tone-frame), on-tone (paper plate for labels over tones), knockout (outline for heavy SFX), speed-lines and focus-lines, tone-shadow (offset screentone, never a blur), ink-fill, focus-ink, border-ink, shape-burst, edge-jagged, mark-error, a reading-rtl: variant for manga reading order (data-reading=\"rtl\"), a screentone veil for every shadcn overlay, and stepped 12 fps animations. Installed automatically as a dependency of every other item. Includes stepped keyframes for tabs, clicks, switches, dialogs and toasts; all motion stops with prefers-reduced-motion.",
+        "category": "composants",
+        "source": "mangacn",
+        "family": "effets",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Romcharted",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "mangacn-gestures",
+      "type": "registry:lib",
+      "title": "Gestures",
+      "description": "The JavaScript half of the mangacn grammar: punch() and withImpact() play the G4 impact on click or keyboard validation (data-impact for ~250 ms), <ImpactLines> draws the short speed lines outside the element, <FocusFlash> draws an optional halo of concentration lines around a window as it opens (G5, never full screen). Everything is skipped with prefers-reduced-motion.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/mangacn-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mangacn/lib/gestures.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mangacn/lib/gestures.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Gestures",
+        "description": "The JavaScript half of the mangacn grammar: punch() and withImpact() play the G4 impact on click or keyboard validation (data-impact for ~250 ms), <ImpactLines> draws the short speed lines outside the element, <FocusFlash> draws an optional halo of concentration lines around a window as it opens (G5, never full screen). Everything is skipped with prefers-reduced-motion.",
+        "category": "composants",
+        "source": "mangacn",
+        "family": "effets",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Romcharted",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "mangacn-button",
+      "type": "registry:ui",
+      "title": "Button",
+      "description": "Manga-styled wrapper around your shadcn Button. Variants: default (ink flat), outline, tone (screentone band on the bottom third, label on paper), ghost, link (wavy underline that thickens on hover), destructive (accent colour, jagged edge), shout (burst shape for the one call to action on a page; its focus ring is a second burst). Sizes sm, default, lg, icon. Hover: a screentone shadow appears. Pressed: 2px offset and a negative that stays visible in dark mode. Disabled: dashed line, tone frame, label on paper. Adds loading (concentration lines turning in steps, aria-busy) and fullWidth. A click plays a three-frame impact (negative, recoil, settle) with short speed lines on both sides; the shout burst fidgets on hover.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/button.json",
+        "https://design.dahomey.dev/r/mangacn-base.json",
+        "https://design.dahomey.dev/r/mangacn-gestures.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mangacn/ui/button.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mangacn/ui/button.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Button",
+        "description": "Manga-styled wrapper around your shadcn Button. Variants: default (ink flat), outline, tone (screentone band on the bottom third, label on paper), ghost, link (wavy underline that thickens on hover), destructive (accent colour, jagged edge), shout (burst shape for the one call to action on a page; its focus ring is a second burst). Sizes sm, default, lg, icon. Hover: a screentone shadow appears. Pressed: 2px offset and a negative that stays visible in dark mode. Disabled: dashed line, tone frame, label on paper. Adds loading (concentration lines turning in steps, aria-busy) and fullWidth. A click plays a three-frame impact (negative, recoil, settle) with short speed lines on both sides; the shout burst fidgets on hover.",
+        "category": "composants",
+        "source": "mangacn",
+        "family": "effets",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Romcharted"
+      }
+    },
+    {
+      "name": "mangacn-badge",
+      "type": "registry:ui",
+      "title": "Badge",
+      "description": "Manga-styled wrapper around your shadcn Badge in lettering type. Variants: default (ink flat), outline, tone (screentone tab at the start, label on paper), destructive (clean accent flat), burst (\"NEW!\" star) and stamp (tilted accent stamp). Optional square status dot; icons via data-icon.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/badge.json",
+        "https://design.dahomey.dev/r/mangacn-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mangacn/ui/badge.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mangacn/ui/badge.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Badge",
+        "description": "Manga-styled wrapper around your shadcn Badge in lettering type. Variants: default (ink flat), outline, tone (screentone tab at the start, label on paper), destructive (clean accent flat), burst (\"NEW!\" star) and stamp (tilted accent stamp). Optional square status dot; icons via data-icon.",
+        "category": "composants",
+        "source": "mangacn",
+        "family": "effets",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Romcharted"
+      }
+    },
+    {
+      "name": "mangacn-speech-bubble",
+      "type": "registry:ui",
+      "title": "Bulles de manga en sept formes",
+      "description": "Bulles dessinées en SVG à leur vraie taille autour d'un vrai texte : parole, pensée en nuage, cri à pointes, murmure en pointillés, récitatif, voix électronique et voix tremblante, avec une queue orientable.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/mangacn-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mangacn/signature/speech-bubble.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mangacn/signature/speech-bubble.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Bulles de manga en sept formes",
+        "description": "Bulles dessinées en SVG à leur vraie taille autour d'un vrai texte : parole, pensée en nuage, cri à pointes, murmure en pointillés, récitatif, voix électronique et voix tremblante, avec une queue orientable.",
+        "category": "composants",
+        "source": "mangacn",
+        "family": "bulles",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Romcharted"
+      }
+    },
+    {
+      "name": "mangacn-screentone",
+      "type": "registry:ui",
+      "title": "Trames de points, de lignes et de hachures",
+      "description": "Trame de manga en composant : points, lignes, hachures croisées ou bruit, avec densité, angle et taille de cellule, et un dégradé par paliers francs vers n'importe quel côté.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/mangacn-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mangacn/signature/screentone.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mangacn/signature/screentone.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Trames de points, de lignes et de hachures",
+        "description": "Trame de manga en composant : points, lignes, hachures croisées ou bruit, avec densité, angle et taille de cellule, et un dégradé par paliers francs vers n'importe quel côté.",
+        "category": "composants",
+        "source": "mangacn",
+        "family": "effets",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Romcharted"
+      }
+    },
+    {
+      "name": "mangacn-speed-lines",
+      "type": "registry:ui",
+      "title": "Lignes de vitesse et de concentration",
+      "description": "Lignes de concentration rayonnantes autour d'un centre vide, ou lignes de mouvement effilées dans n'importe quelle direction, animées par paliers.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/mangacn-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mangacn/signature/speed-lines.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mangacn/signature/speed-lines.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Lignes de vitesse et de concentration",
+        "description": "Lignes de concentration rayonnantes autour d'un centre vide, ou lignes de mouvement effilées dans n'importe quelle direction, animées par paliers.",
+        "category": "composants",
+        "source": "mangacn",
+        "family": "effets",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Romcharted"
+      }
+    },
+    {
+      "name": "mangacn-panel",
+      "type": "registry:ui",
+      "title": "Planche de manga à cases",
+      "description": "Le modèle de page de manga : format fixe, bandes de cases, coupes en biais, gabarits prêts, bulles et onomatopées qui visent un point de la case et suivent l'échelle de la page.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/mangacn-base.json",
+        "https://design.dahomey.dev/r/mangacn-speech-bubble.json",
+        "https://design.dahomey.dev/r/mangacn-sfx.json",
+        "https://design.dahomey.dev/r/mangacn-toned-image.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mangacn/signature/panel.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mangacn/signature/panel.tsx"
+        },
+        {
+          "path": "registry/dahomey/mangacn/signature/page-geometry.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/mangacn/signature/page-geometry.ts"
+        }
+      ],
+      "meta": {
+        "title": "Planche de manga à cases",
+        "description": "Le modèle de page de manga : format fixe, bandes de cases, coupes en biais, gabarits prêts, bulles et onomatopées qui visent un point de la case et suivent l'échelle de la page.",
+        "category": "composants",
+        "source": "mangacn",
+        "family": "planches",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Romcharted"
+      }
+    },
+    {
+      "name": "mangacn-sfx",
+      "type": "registry:ui",
+      "title": "Onomatopées en lettrage épais",
+      "description": "Onomatopées en lettres lourdes détourées de papier, inclinées, qui surgissent par paliers ; pleines ou au trait.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/mangacn-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mangacn/signature/sfx.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mangacn/signature/sfx.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Onomatopées en lettrage épais",
+        "description": "Onomatopées en lettres lourdes détourées de papier, inclinées, qui surgissent par paliers ; pleines ou au trait.",
+        "category": "composants",
+        "source": "mangacn",
+        "family": "effets",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Romcharted"
+      }
+    },
+    {
+      "name": "mangacn-spinner",
+      "type": "registry:ui",
+      "title": "Spinner",
+      "description": "Waiting mark: concentration lines turning in steps. The stock Spinner is only an icon, so this one draws its own lines (same props: className and svg attributes; role=\"status\").",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/mangacn-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mangacn/ui/spinner.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mangacn/ui/spinner.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Spinner",
+        "description": "Waiting mark: concentration lines turning in steps. The stock Spinner is only an icon, so this one draws its own lines (same props: className and svg attributes; role=\"status\").",
+        "category": "composants",
+        "source": "mangacn",
+        "family": "effets",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Romcharted"
+      }
+    },
+    {
+      "name": "mangacn-manpu",
+      "type": "registry:ui",
+      "title": "Signes d'émotion de manga",
+      "description": "Veine de colère, goutte de sueur, traits de surprise, point d'interrogation, étincelle, lignes de déprime, cœur et soupir, tracés à l'encre qui apparaissent d'un coup.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/mangacn-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mangacn/signature/manpu.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mangacn/signature/manpu.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Signes d'émotion de manga",
+        "description": "Veine de colère, goutte de sueur, traits de surprise, point d'interrogation, étincelle, lignes de déprime, cœur et soupir, tracés à l'encre qui apparaissent d'un coup.",
+        "category": "composants",
+        "source": "mangacn",
+        "family": "bulles",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Romcharted"
+      }
+    },
+    {
+      "name": "mangacn-burst",
+      "type": "registry:ui",
+      "title": "Éclat en étoile pour annonces",
+      "description": "Une étoile à pointes irrégulières tracée en SVG, contenu centré sur l'aplat ; elle s'agite par paliers au survol ou en continu.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/mangacn-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mangacn/signature/burst.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mangacn/signature/burst.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Éclat en étoile pour annonces",
+        "description": "Une étoile à pointes irrégulières tracée en SVG, contenu centré sur l'aplat ; elle s'agite par paliers au survol ou en continu.",
+        "category": "composants",
+        "source": "mangacn",
+        "family": "effets",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Romcharted"
+      }
+    },
+    {
+      "name": "mangacn-stamp",
+      "type": "registry:ui",
+      "title": "Tampon qui s'abat",
+      "description": "Un sceau à double cadre carré dans la couleur d'accent, lettrage épais et encre légèrement inégale, posé de travers avec un choc ; horizontal ou vertical.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/mangacn-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mangacn/signature/stamp.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mangacn/signature/stamp.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Tampon qui s'abat",
+        "description": "Un sceau à double cadre carré dans la couleur d'accent, lettrage épais et encre légèrement inégale, posé de travers avec un choc ; horizontal ou vertical.",
+        "category": "composants",
+        "source": "mangacn",
+        "family": "effets",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Romcharted",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "mangacn-banner",
+      "type": "registry:ui",
+      "title": "Ruban de titre et d'annonce",
+      "description": "Un ruban d'encre, de papier ou d'accent, à queues d'aronde ou droites, avec des lignes de vitesse qui partent des deux bouts.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/mangacn-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mangacn/signature/banner.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mangacn/signature/banner.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Ruban de titre et d'annonce",
+        "description": "Un ruban d'encre, de papier ou d'accent, à queues d'aronde ou droites, avec des lignes de vitesse qui partent des deux bouts.",
+        "category": "composants",
+        "source": "mangacn",
+        "family": "interface",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Romcharted",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "mangacn-stepper",
+      "type": "registry:ui",
+      "title": "Étapes en marques de chapitre",
+      "description": "Les étapes faites cochées au pinceau, l'étape en cours en aplat d'encre, le rail entre les étapes faites parcouru de lignes de vitesse.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/mangacn-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mangacn/signature/stepper.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mangacn/signature/stepper.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Étapes en marques de chapitre",
+        "description": "Les étapes faites cochées au pinceau, l'étape en cours en aplat d'encre, le rail entre les étapes faites parcouru de lignes de vitesse.",
+        "category": "composants",
+        "source": "mangacn",
+        "family": "interface",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Romcharted"
+      }
+    },
+    {
+      "name": "mangacn-stat",
+      "type": "registry:ui",
+      "title": "Chiffre clé en lettrage lourd",
+      "description": "Un libellé en lettrage, le nombre en caractères d'onomatopée et une flèche au pinceau pour la tendance, avec des lignes de concentration en option.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/mangacn-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mangacn/signature/stat.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mangacn/signature/stat.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Chiffre clé en lettrage lourd",
+        "description": "Un libellé en lettrage, le nombre en caractères d'onomatopée et une flèche au pinceau pour la tendance, avec des lignes de concentration en option.",
+        "category": "composants",
+        "source": "mangacn",
+        "family": "interface",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Romcharted"
+      }
+    },
+    {
+      "name": "mangacn-toned-image",
+      "type": "registry:ui",
+      "title": "Photo convertie en trame de manga",
+      "description": "N'importe quelle image passée en noir et blanc tramé dans le navigateur : les zones sombres en points ou en lignes denses, les claires en papier, avec densité, contraste et seuil.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/mangacn-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mangacn/signature/toned-image.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mangacn/signature/toned-image.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Photo convertie en trame de manga",
+        "description": "N'importe quelle image passée en noir et blanc tramé dans le navigateur : les zones sombres en points ou en lignes denses, les claires en papier, avec densité, contraste et seuil.",
+        "category": "composants",
+        "source": "mangacn",
+        "family": "effets",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Romcharted",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "mangacn-character-card",
+      "type": "registry:ui",
+      "title": "Fiche de personnage",
+      "description": "Portrait tramé, nom en lettrage, rôle, statistiques en barres de lignes de vitesse, étiquettes et une courte réplique dans une bulle.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/mangacn-base.json",
+        "https://design.dahomey.dev/r/mangacn-badge.json",
+        "https://design.dahomey.dev/r/mangacn-speech-bubble.json",
+        "https://design.dahomey.dev/r/mangacn-toned-image.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mangacn/signature/character-card.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mangacn/signature/character-card.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Fiche de personnage",
+        "description": "Portrait tramé, nom en lettrage, rôle, statistiques en barres de lignes de vitesse, étiquettes et une courte réplique dans une bulle.",
+        "category": "composants",
+        "source": "mangacn",
+        "family": "series",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Romcharted"
+      }
+    },
+    {
+      "name": "mangacn-impact-counter",
+      "type": "registry:ui",
+      "title": "Score qui encaisse chaque coup",
+      "description": "Un nombre qui prend un choc en trois images à chaque changement, avec des lignes de vitesse de chaque côté et un éclat « +n » quand il monte.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/mangacn-gestures.json",
+        "https://design.dahomey.dev/r/mangacn-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mangacn/signature/impact-counter.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mangacn/signature/impact-counter.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Score qui encaisse chaque coup",
+        "description": "Un nombre qui prend un choc en trois images à chaque changement, avec des lignes de vitesse de chaque côté et un éclat « +n » quand il monte.",
+        "category": "composants",
+        "source": "mangacn",
+        "family": "effets",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Romcharted"
+      }
+    },
+    {
+      "name": "mangacn-versus-panel",
+      "type": "registry:ui",
+      "title": "Comparaison en face-à-face",
+      "description": "Deux options séparées par une diagonale d'encre avec un éclat « VS » au croisement ; les moitiés s'empilent sur un écran étroit.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/mangacn-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mangacn/signature/versus-panel.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mangacn/signature/versus-panel.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Comparaison en face-à-face",
+        "description": "Deux options séparées par une diagonale d'encre avec un éclat « VS » au croisement ; les moitiés s'empilent sur un écran étroit.",
+        "category": "composants",
+        "source": "mangacn",
+        "family": "planches",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Romcharted"
+      }
+    },
+    {
+      "name": "mangacn-loading-screen",
+      "type": "registry:ui",
+      "title": "Écran d'attente à lignes de concentration",
+      "description": "Des lignes de concentration qui tournent derrière une plaque de papier, une onomatopée au centre et une barre ou un indicateur de progression.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/mangacn-base.json",
+        "https://design.dahomey.dev/r/mangacn-speed-lines.json",
+        "https://design.dahomey.dev/r/mangacn-sfx.json",
+        "https://design.dahomey.dev/r/mangacn-spinner.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mangacn/signature/loading-screen.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mangacn/signature/loading-screen.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Écran d'attente à lignes de concentration",
+        "description": "Des lignes de concentration qui tournent derrière une plaque de papier, une onomatopée au centre et une barre ou un indicateur de progression.",
+        "category": "composants",
+        "source": "mangacn",
+        "family": "interface",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Romcharted"
+      }
+    },
+    {
+      "name": "mangacn-volume-card",
+      "type": "registry:ui",
+      "title": "Carte de volume avec progression",
+      "description": "Un volume avec sa couverture, son numéro en étiquette, l'auteur, son statut (nouveau, en cours, terminé, en pause) et la progression de lecture.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/mangacn-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mangacn/signature/volume-card.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mangacn/signature/volume-card.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Carte de volume avec progression",
+        "description": "Un volume avec sa couverture, son numéro en étiquette, l'auteur, son statut (nouveau, en cours, terminé, en pause) et la progression de lecture.",
+        "category": "composants",
+        "source": "mangacn",
+        "family": "series",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Romcharted"
+      }
+    },
+    {
+      "name": "mangacn-typing-bubble",
+      "type": "registry:ui",
+      "title": "Bulle qui attend puis écrit",
+      "description": "Trois petits carrés d'encre montent l'un après l'autre, puis la réplique s'écrit quelques lettres par image derrière un curseur en bloc.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/mangacn-speech-bubble.json",
+        "https://design.dahomey.dev/r/mangacn-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mangacn/signature/typing-bubble.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mangacn/signature/typing-bubble.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Bulle qui attend puis écrit",
+        "description": "Trois petits carrés d'encre montent l'un après l'autre, puis la réplique s'écrit quelques lettres par image derrière un curseur en bloc.",
+        "category": "composants",
+        "source": "mangacn",
+        "family": "bulles",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Romcharted"
+      }
+    },
+    {
+      "name": "mangacn-reader-strip",
+      "type": "registry:ui",
+      "title": "Lecture en bande verticale",
+      "description": "Les pages empilées en une bande verticale pour lire au défilement, centrée et à pleine largeur sur téléphone.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/mangacn-base.json",
+        "https://design.dahomey.dev/r/mangacn-button.json",
+        "https://design.dahomey.dev/r/mangacn-spinner.json",
+        "https://design.dahomey.dev/r/mangacn-sfx.json",
+        "https://design.dahomey.dev/r/mangacn-reading-progress.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mangacn/signature/reader-strip.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mangacn/signature/reader-strip.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Lecture en bande verticale",
+        "description": "Les pages empilées en une bande verticale pour lire au défilement, centrée et à pleine largeur sur téléphone.",
+        "category": "composants",
+        "source": "mangacn",
+        "family": "lecture",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Romcharted"
+      }
+    },
+    {
+      "name": "mangacn-reading-progress",
+      "type": "registry:ui",
+      "title": "Progression de lecture en lignes de vitesse",
+      "description": "Une barre fine qui indique jusqu'où le lecteur est allé, traversée d'une ligne de vitesse pendant le défilement.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/mangacn-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mangacn/signature/reading-progress.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mangacn/signature/reading-progress.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Progression de lecture en lignes de vitesse",
+        "description": "Une barre fine qui indique jusqu'où le lecteur est allé, traversée d'une ligne de vitesse pendant le défilement.",
+        "category": "composants",
+        "source": "mangacn",
+        "family": "lecture",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Romcharted"
+      }
+    },
+    {
+      "name": "mangacn-page-reader",
+      "type": "registry:ui",
+      "title": "Liseuse de manga page par page",
+      "description": "Lecture page par page avec doubles pages, sens de lecture du manga, glissement, zoom et plein écran.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/mangacn-panel.json",
+        "https://design.dahomey.dev/r/mangacn-reader-strip.json",
+        "https://design.dahomey.dev/r/mangacn-reading-progress.json",
+        "https://design.dahomey.dev/r/mangacn-button.json",
+        "https://design.dahomey.dev/r/mangacn-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mangacn/signature/page-reader.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mangacn/signature/page-reader.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Liseuse de manga page par page",
+        "description": "Lecture page par page avec doubles pages, sens de lecture du manga, glissement, zoom et plein écran.",
+        "category": "composants",
+        "source": "mangacn",
+        "family": "lecture",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Romcharted"
+      }
+    },
+    {
+      "name": "mangacn-page-thumbnails",
+      "type": "registry:ui",
+      "title": "Vignettes de toutes les pages",
+      "description": "Toutes les pages d'un chapitre en grille numérotée pour sauter n'importe où ; la page lue est marquée.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/mangacn-panel.json",
+        "https://design.dahomey.dev/r/mangacn-reader-strip.json",
+        "https://design.dahomey.dev/r/mangacn-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mangacn/signature/page-thumbnails.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mangacn/signature/page-thumbnails.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Vignettes de toutes les pages",
+        "description": "Toutes les pages d'un chapitre en grille numérotée pour sauter n'importe où ; la page lue est marquée.",
+        "category": "composants",
+        "source": "mangacn",
+        "family": "lecture",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Romcharted"
+      }
+    },
+    {
+      "name": "mangacn-guided-view",
+      "type": "registry:ui",
+      "title": "Lecture guidée case par case",
+      "description": "Pensée pour le téléphone : l'écran zoome d'une case à la suivante en lisant la géométrie de la planche.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/mangacn-panel.json",
+        "https://design.dahomey.dev/r/mangacn-reader-strip.json",
+        "https://design.dahomey.dev/r/mangacn-reading-progress.json",
+        "https://design.dahomey.dev/r/mangacn-button.json",
+        "https://design.dahomey.dev/r/mangacn-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mangacn/signature/guided-view.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mangacn/signature/guided-view.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Lecture guidée case par case",
+        "description": "Pensée pour le téléphone : l'écran zoome d'une case à la suivante en lisant la géométrie de la planche.",
+        "category": "composants",
+        "source": "mangacn",
+        "family": "lecture",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Romcharted"
+      }
+    },
+    {
+      "name": "mangacn-reader-settings",
+      "type": "registry:ui",
+      "title": "Réglages de lecture",
+      "description": "Sens de lecture, mode page, double page ou bande, ajustement et fond de la liseuse, chacun en onglets encadrés.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/mangacn-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mangacn/signature/reader-settings.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mangacn/signature/reader-settings.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Réglages de lecture",
+        "description": "Sens de lecture, mode page, double page ou bande, ajustement et fond de la liseuse, chacun en onglets encadrés.",
+        "category": "composants",
+        "source": "mangacn",
+        "family": "lecture",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Romcharted"
+      }
+    },
+    {
+      "name": "mangacn-chapter-end",
+      "type": "registry:ui",
+      "title": "Carte de fin de chapitre",
+      "description": "« À suivre » en grand lettrage au centre de lignes de concentration, avec le chapitre suivant et une flèche au pinceau.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/mangacn-base.json",
+        "https://design.dahomey.dev/r/mangacn-button.json",
+        "https://design.dahomey.dev/r/mangacn-sfx.json",
+        "https://design.dahomey.dev/r/mangacn-stamp.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mangacn/signature/chapter-end.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mangacn/signature/chapter-end.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Carte de fin de chapitre",
+        "description": "« À suivre » en grand lettrage au centre de lignes de concentration, avec le chapitre suivant et une flèche au pinceau.",
+        "category": "composants",
+        "source": "mangacn",
+        "family": "lecture",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Romcharted"
+      }
+    },
+    {
+      "name": "mangacn-shelf",
+      "type": "registry:ui",
+      "title": "Étagère de volumes vus par la tranche",
+      "description": "Des volumes debout sur une étagère, tranche visible ; on en tire un pour l'ouvrir.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/mangacn-volume-card.json",
+        "https://design.dahomey.dev/r/mangacn-button.json",
+        "https://design.dahomey.dev/r/mangacn-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mangacn/signature/shelf.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mangacn/signature/shelf.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Étagère de volumes vus par la tranche",
+        "description": "Des volumes debout sur une étagère, tranche visible ; on en tire un pour l'ouvrir.",
+        "category": "composants",
+        "source": "mangacn",
+        "family": "series",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Romcharted"
+      }
+    },
+    {
+      "name": "mangacn-series-header",
+      "type": "registry:ui",
+      "title": "En-tête de page de série",
+      "description": "Couverture, statut tamponné, titre, genres, résumé repliable et actions d'une série.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/mangacn-stamp.json",
+        "https://design.dahomey.dev/r/mangacn-badge.json",
+        "https://design.dahomey.dev/r/mangacn-button.json",
+        "https://design.dahomey.dev/r/mangacn-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mangacn/signature/series-header.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mangacn/signature/series-header.tsx"
+        }
+      ],
+      "meta": {
+        "title": "En-tête de page de série",
+        "description": "Couverture, statut tamponné, titre, genres, résumé repliable et actions d'une série.",
+        "category": "composants",
+        "source": "mangacn",
+        "family": "series",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Romcharted"
+      }
+    },
+    {
+      "name": "mangacn-obi-band",
+      "type": "registry:ui",
+      "title": "Bandeau promotionnel de volume",
+      "description": "Le bandeau de papier enroulé autour du bas d'un volume, qui dépasse légèrement de la couverture, avec une accroche.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/mangacn-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mangacn/signature/obi-band.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mangacn/signature/obi-band.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Bandeau promotionnel de volume",
+        "description": "Le bandeau de papier enroulé autour du bas d'un volume, qui dépasse légèrement de la couverture, avec une accroche.",
+        "category": "composants",
+        "source": "mangacn",
+        "family": "series",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Romcharted"
+      }
+    },
+    {
+      "name": "mangacn-spoiler",
+      "type": "registry:ui",
+      "title": "Contenu caché sous une trame",
+      "description": "Un passage recouvert d'une trame avec une plaque qui nomme ce qui est caché ; un clic le révèle.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/mangacn-base.json",
+        "https://design.dahomey.dev/r/mangacn-button.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mangacn/signature/spoiler.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mangacn/signature/spoiler.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Contenu caché sous une trame",
+        "description": "Un passage recouvert d'une trame avec une plaque qui nomme ce qui est caché ; un clic le révèle.",
+        "category": "composants",
+        "source": "mangacn",
+        "family": "lecture",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Romcharted"
+      }
+    },
+    {
+      "name": "mangacn-ranking-list",
+      "type": "registry:ui",
+      "title": "Classement hebdomadaire",
+      "description": "Grands numéros de rang, couvertures, titres, scores et flèches de montée ou de descente ; le premier dans la couleur d'accent.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/mangacn-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mangacn/signature/ranking-list.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mangacn/signature/ranking-list.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Classement hebdomadaire",
+        "description": "Grands numéros de rang, couvertures, titres, scores et flèches de montée ou de descente ; le premier dans la couleur d'accent.",
+        "category": "composants",
+        "source": "mangacn",
+        "family": "series",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Romcharted"
+      }
+    },
+    {
+      "name": "mangacn-release-calendar",
+      "type": "registry:ui",
+      "title": "Calendrier des sorties de la semaine",
+      "description": "Les sorties par jour : une bande de jours sur téléphone, sept colonnes sur grand écran.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/mangacn-base.json",
+        "https://design.dahomey.dev/r/mangacn-stamp.json",
+        "https://design.dahomey.dev/r/mangacn-gestures.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mangacn/signature/release-calendar.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mangacn/signature/release-calendar.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Calendrier des sorties de la semaine",
+        "description": "Les sorties par jour : une bande de jours sur téléphone, sept colonnes sur grand écran.",
+        "category": "composants",
+        "source": "mangacn",
+        "family": "series",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Romcharted"
+      }
+    },
+    {
+      "name": "mangacn-password-strength",
+      "type": "registry:ui",
+      "title": "Jauge de robustesse du mot de passe",
+      "description": "Quatre segments encadrés qui se remplissent de lignes de vitesse l'un après l'autre ; le niveau est annoncé poliment.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/mangacn-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mangacn/signature/password-strength.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mangacn/signature/password-strength.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Jauge de robustesse du mot de passe",
+        "description": "Quatre segments encadrés qui se remplissent de lignes de vitesse l'un après l'autre ; le niveau est annoncé poliment.",
+        "category": "composants",
+        "source": "mangacn",
+        "family": "interface",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Romcharted"
+      }
+    },
+    {
+      "name": "mangacn-yonkoma",
+      "type": "registry:ui",
+      "title": "Strip en quatre cases",
+      "description": "Quatre cases lues de haut en bas pour expliquer quelque chose en quatre temps, ou alignées dans le sens de lecture du manga.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/mangacn-panel.json",
+        "https://design.dahomey.dev/r/mangacn-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mangacn/signature/yonkoma.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mangacn/signature/yonkoma.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Strip en quatre cases",
+        "description": "Quatre cases lues de haut en bas pour expliquer quelque chose en quatre temps, ou alignées dans le sens de lecture du manga.",
+        "category": "composants",
+        "source": "mangacn",
+        "family": "planches",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Romcharted"
+      }
+    },
+    {
+      "name": "mangacn-dialogue-box",
+      "type": "registry:ui",
+      "title": "Boîte de dialogue de personnage",
+      "description": "Un portrait encadré, le nom du personnage sur une plaque d'encre et la réplique qui s'écrit à 12 images par seconde, avec une flèche pour passer à la suivante.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/mangacn-gestures.json",
+        "https://design.dahomey.dev/r/mangacn-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mangacn/signature/dialogue-box.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mangacn/signature/dialogue-box.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Boîte de dialogue de personnage",
+        "description": "Un portrait encadré, le nom du personnage sur une plaque d'encre et la réplique qui s'écrit à 12 images par seconde, avec une flèche pour passer à la suivante.",
+        "category": "composants",
+        "source": "mangacn",
+        "family": "bulles",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Romcharted"
+      }
+    },
+    {
+      "name": "mangacn-chapter-title",
+      "type": "registry:ui",
+      "title": "Page de titre de chapitre",
+      "description": "Un grand numéro de chapitre, le titre en lettrage, un filet d'encre, un sous-titre et une colonne de texte vertical en option.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/mangacn-vertical-text.json",
+        "https://design.dahomey.dev/r/mangacn-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mangacn/signature/chapter-title.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mangacn/signature/chapter-title.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Page de titre de chapitre",
+        "description": "Un grand numéro de chapitre, le titre en lettrage, un filet d'encre, un sous-titre et une colonne de texte vertical en option.",
+        "category": "composants",
+        "source": "mangacn",
+        "family": "planches",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Romcharted"
+      }
+    },
+    {
+      "name": "mangacn-magazine-cover",
+      "type": "registry:ui",
+      "title": "Couverture de magazine de prépublication",
+      "description": "Titre du magazine sur un bandeau d'encre, numéro et date, accroches réparties autour de l'illustration.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/mangacn-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mangacn/signature/magazine-cover.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mangacn/signature/magazine-cover.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Couverture de magazine de prépublication",
+        "description": "Titre du magazine sur un bandeau d'encre, numéro et date, accroches réparties autour de l'illustration.",
+        "category": "composants",
+        "source": "mangacn",
+        "family": "series",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Romcharted"
+      }
+    },
+    {
+      "name": "mangacn-scene-transition",
+      "type": "registry:ui",
+      "title": "Volet par paliers entre deux scènes",
+      "description": "Un volet balaie l'écran ou un bloc en quatre images, marque une pause, puis découvre la scène suivante, dans le sens de lecture.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/mangacn-gestures.json",
+        "https://design.dahomey.dev/r/mangacn-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mangacn/signature/scene-transition.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mangacn/signature/scene-transition.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Volet par paliers entre deux scènes",
+        "description": "Un volet balaie l'écran ou un bloc en quatre images, marque une pause, puis découvre la scène suivante, dans le sens de lecture.",
+        "category": "composants",
+        "source": "mangacn",
+        "family": "effets",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Romcharted"
+      }
+    },
+    {
+      "name": "mangacn-ruby",
+      "type": "registry:ui",
+      "title": "Lectures au-dessus des caractères",
+      "description": "Des furigana au-dessus, en dessous ou à côté des caractères qu'ils lisent, en balises ruby natives : le texte se copie et se lit à voix haute.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/mangacn-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mangacn/signature/ruby.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mangacn/signature/ruby.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Lectures au-dessus des caractères",
+        "description": "Des furigana au-dessus, en dessous ou à côté des caractères qu'ils lisent, en balises ruby natives : le texte se copie et se lit à voix haute.",
+        "category": "composants",
+        "source": "mangacn",
+        "family": "planches",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Romcharted"
+      }
+    },
+    {
+      "name": "mangacn-vertical-text",
+      "type": "registry:ui",
+      "title": "Texte vertical en colonnes",
+      "description": "L'écriture verticale japonaise : les caractères descendent et les colonnes vont de droite à gauche, en vrai texte sélectionnable.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/mangacn-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mangacn/signature/vertical-text.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mangacn/signature/vertical-text.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Texte vertical en colonnes",
+        "description": "L'écriture verticale japonaise : les caractères descendent et les colonnes vont de droite à gauche, en vrai texte sélectionnable.",
+        "category": "composants",
+        "source": "mangacn",
+        "family": "planches",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Romcharted",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "mangacn-bilingual-bubble",
+      "type": "registry:ui",
+      "title": "Bulle qui bascule entre original et traduction",
+      "description": "Une bulle de parole qui passe de la réplique originale à sa traduction sans changer de taille ; chaque texte garde sa langue.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/mangacn-speech-bubble.json",
+        "https://design.dahomey.dev/r/mangacn-gestures.json",
+        "https://design.dahomey.dev/r/mangacn-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mangacn/signature/bilingual-bubble.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mangacn/signature/bilingual-bubble.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Bulle qui bascule entre original et traduction",
+        "description": "Une bulle de parole qui passe de la réplique originale à sa traduction sans changer de taille ; chaque texte garde sa langue.",
+        "category": "composants",
+        "source": "mangacn",
+        "family": "bulles",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Romcharted"
+      }
+    },
+    {
+      "name": "mangacn-story-landing",
+      "type": "registry:block",
+      "title": "Page produit racontée en manga",
+      "description": "Une page de lancement racontée comme un court manga : couverture de magazine, strip en quatre cases, un guide qui parle et des chapitres.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/mangacn-magazine-cover.json",
+        "https://design.dahomey.dev/r/mangacn-chapter-title.json",
+        "https://design.dahomey.dev/r/mangacn-yonkoma.json",
+        "https://design.dahomey.dev/r/mangacn-panel.json",
+        "https://design.dahomey.dev/r/mangacn-dialogue-box.json",
+        "https://design.dahomey.dev/r/mangacn-scene-transition.json",
+        "https://design.dahomey.dev/r/mangacn-speech-bubble.json",
+        "https://design.dahomey.dev/r/mangacn-sfx.json",
+        "https://design.dahomey.dev/r/mangacn-button.json",
+        "https://design.dahomey.dev/r/mangacn-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/mangacn/blocks/story-landing/story-landing.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mangacn/blocks/story-landing/story-landing.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Page produit racontée en manga",
+        "description": "Une page de lancement racontée comme un court manga : couverture de magazine, strip en quatre cases, un guide qui parle et des chapitres.",
+        "category": "composants",
+        "source": "mangacn",
+        "family": "pages",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Romcharted"
+      }
+    }
+  ]
+}

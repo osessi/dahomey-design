@@ -1,0 +1,393 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dahomey",
+  "homepage": "https://dahomey-design.vercel.app",
+  "items": [
+    {
+      "name": "control-list",
+      "type": "registry:ui",
+      "title": "Control list",
+      "description": "The controls of a compliance framework (ISO/IEC 27001, SOC 2 or your own) by section, each with the progress of the measures that cover it: filter by state, search, unfold a control to change its measures' states in place from a menu.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/compliance/compliance-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/compliance/compliance-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/compliance/compliance-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/compliance/compliance-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/compliance/control-list.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/compliance/control-list.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Control list",
+        "description": "The controls of a compliance framework (ISO/IEC 27001, SOC 2 or your own) by section, each with the progress of the measures that cover it: filter by state, search, unfold a control to change its measures' states in place from a menu.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-14",
+        "tags": [
+          "compliance",
+          "iso 27001",
+          "soc 2",
+          "controls",
+          "measures",
+          "audit"
+        ]
+      }
+    },
+    {
+      "name": "soa-table",
+      "type": "registry:ui",
+      "title": "Statement of applicability",
+      "description": "An editable statement of applicability: for each control whether it applies, why (regulatory, contractual, best practice, risk), its maturity and the justification of every exclusion; says what each line still lacks before publishing, exports to CSV with formula-safe cells; a table on wide containers, cards on narrow ones.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/compliance/compliance-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/compliance/compliance-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/compliance/compliance-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/compliance/compliance-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/compliance/soa-table.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/compliance/soa-table.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Statement of applicability",
+        "description": "An editable statement of applicability: for each control whether it applies, why (regulatory, contractual, best practice, risk), its maturity and the justification of every exclusion; says what each line still lacks before publishing, exports to CSV with formula-safe cells; a table on wide containers, cards on narrow ones.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-14",
+        "tags": [
+          "compliance",
+          "iso 27001",
+          "statement of applicability",
+          "soa",
+          "table",
+          "csv"
+        ]
+      }
+    },
+    {
+      "name": "trust-center",
+      "type": "registry:ui",
+      "title": "Trust center",
+      "description": "A public trust center: frameworks and their status, security commitments by category, documents that are public, on request or under NDA with an access request dialog, searchable subprocessors and an updates timeline. Requests and subscriptions go to your callbacks; nothing is sent by the component.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://dahomey-design.vercel.app/r/tabs.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/compliance/compliance-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/compliance/compliance-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/compliance/compliance-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/compliance/compliance-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/compliance/trust-center.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/compliance/trust-center.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Trust center",
+        "description": "A public trust center: frameworks and their status, security commitments by category, documents that are public, on request or under NDA with an access request dialog, searchable subprocessors and an updates timeline. Requests and subscriptions go to your callbacks; nothing is sent by the component.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-14",
+        "tags": [
+          "compliance",
+          "trust center",
+          "security",
+          "documents",
+          "subprocessors",
+          "nda"
+        ]
+      }
+    },
+    {
+      "name": "scorm-player",
+      "type": "registry:ui",
+      "title": "SCORM player",
+      "description": "A SCORM 1.2 / 2004 player: the package runs in a frame sandboxed to scripts and forms only (opaque origin, never same-origin; forms go nowhere) behind a content security policy that keeps it to its own folder; an injected runtime answers its API and reports by message on a random channel; resume, status, score, multi-SCO contents and navigation requests, saving through your callback.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/lms/lms-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/lms/lms-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/lms/lms-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/lms/lms-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/lms/scorm-player.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/lms/scorm-player.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "SCORM player",
+        "description": "A SCORM 1.2 / 2004 player: the package runs in a frame sandboxed to scripts and forms only (opaque origin, never same-origin; forms go nowhere) behind a content security policy that keeps it to its own folder; an injected runtime answers its API and reports by message on a random channel; resume, status, score, multi-SCO contents and navigation requests, saving through your callback.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-14",
+        "tags": [
+          "lms",
+          "scorm",
+          "e-learning",
+          "player",
+          "sandbox",
+          "course"
+        ]
+      }
+    },
+    {
+      "name": "lesson-player",
+      "type": "registry:ui",
+      "title": "Lesson player",
+      "description": "A course player: modules and lessons in an outline, and video with captions, audio with transcript, reading, PDF, quiz or custom lessons. A lesson is done when its media was really played (seeking ahead does not count), its reading time passed with the tab in view, or its quiz passed; lessons can open in order.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/lms/lms-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/lms/lms-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/lms/lms-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/lms/lms-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/lms/quiz.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/lms/quiz.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/lms/lesson-player.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/lms/lesson-player.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Lesson player",
+        "description": "A course player: modules and lessons in an outline, and video with captions, audio with transcript, reading, PDF, quiz or custom lessons. A lesson is done when its media was really played (seeking ahead does not count), its reading time passed with the tab in view, or its quiz passed; lessons can open in order.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-14",
+        "tags": [
+          "lms",
+          "course",
+          "lesson",
+          "video",
+          "e-learning",
+          "progress"
+        ]
+      }
+    },
+    {
+      "name": "quiz",
+      "type": "registry:ui",
+      "title": "Quiz",
+      "description": "A quiz with single, multiple, true or false and typed answers; feedback after each question or at the end, hints, pass mark, attempts and a time limit. Right answers never reach the page before an answer is checked: grade from an in-memory key or on your server.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/lms/lms-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/lms/lms-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/lms/lms-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/lms/lms-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/lms/quiz.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/lms/quiz.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Quiz",
+        "description": "A quiz with single, multiple, true or false and typed answers; feedback after each question or at the end, hints, pass mark, attempts and a time limit. Right answers never reach the page before an answer is checked: grade from an in-memory key or on your server.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-14",
+        "tags": [
+          "quiz",
+          "lms",
+          "assessment",
+          "education",
+          "test",
+          "questions"
+        ]
+      }
+    }
+  ]
+}

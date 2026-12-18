@@ -1,0 +1,4233 @@
+{
+ "id": "calmui",
+ "name": "Calm UI",
+ "homepage": "https://calmui.dev",
+ "licence": {
+  "spdx": "MIT",
+  "copyright": "Copyright 2025 Calm UI",
+  "url": "https://github.com/akash3444/shadcn-ui-blocks/blob/cfc61718460b3a0f321745b7430ec570d6c74ba0/LICENSE"
+ },
+ "page": {
+  "route": "calm-ui",
+  "title": "Calm UI",
+  "section": "composants",
+  "icon": "calmui",
+  "lead": "sections de page (héros, fonctionnalités, tarifs, témoignages, équipe, questions fréquentes, chronologies, connexion…) et variantes de composants sur les primitives Dahomey. Chaque élément garde le contenu d'exemple de Calm UI et suit les jetons du thème."
+ },
+ "preview": {
+  "size": "md",
+  "interactive": true,
+  "categorySize": {
+   "blocs-heros": "lg",
+   "blocs-fonctionnalites": "lg",
+   "blocs-tarifs": "lg",
+   "blocs-temoignages": "lg",
+   "blocs-equipe": "lg",
+   "blocs-faq": "lg",
+   "blocs-chiffres": "lg",
+   "blocs-logos": "lg",
+   "blocs-appels-action": "lg",
+   "blocs-navigation": "lg",
+   "blocs-pieds-de-page": "lg",
+   "blocs-blog": "lg",
+   "blocs-contact": "lg",
+   "blocs-connexion": "lg",
+   "blocs-erreurs": "lg",
+   "blocs-chronologies": "lg",
+   "blocs-integrations": "lg",
+   "blocs-code": "lg",
+   "blocs-raccourcis": "lg",
+   "blocs-comptes": "lg",
+   "blocs-parcours": "lg",
+   "blocs-carrousels": "lg"
+  },
+  "categoryFrame": {
+   "blocs-heros": [
+    1280,
+    800
+   ],
+   "blocs-fonctionnalites": [
+    1280,
+    1000
+   ],
+   "blocs-tarifs": [
+    1280,
+    900
+   ],
+   "blocs-temoignages": [
+    1280,
+    900
+   ],
+   "blocs-equipe": [
+    1280,
+    1000
+   ],
+   "blocs-faq": [
+    1280,
+    1000
+   ],
+   "blocs-chiffres": [
+    1280,
+    800
+   ],
+   "blocs-logos": [
+    1280,
+    800
+   ],
+   "blocs-appels-action": [
+    1280,
+    800
+   ],
+   "blocs-navigation": [
+    1280,
+    800
+   ],
+   "blocs-pieds-de-page": [
+    1280,
+    800
+   ],
+   "blocs-blog": [
+    1280,
+    1100
+   ],
+   "blocs-contact": [
+    1280,
+    860
+   ],
+   "blocs-connexion": [
+    1280,
+    800
+   ],
+   "blocs-erreurs": [
+    1280,
+    800
+   ],
+   "blocs-chronologies": [
+    1280,
+    1100
+   ],
+   "blocs-integrations": [
+    1280,
+    800
+   ],
+   "blocs-code": [
+    1280,
+    800
+   ],
+   "blocs-raccourcis": [
+    1280,
+    1000
+   ],
+   "blocs-comptes": [
+    1280,
+    1000
+   ],
+   "blocs-parcours": [
+    1280,
+    800
+   ],
+   "blocs-carrousels": [
+    1280,
+    800
+   ]
+  },
+  "categoryWidth": {
+   "accordeons": 420,
+   "alertes": 440,
+   "avatars": 320,
+   "badges": 360,
+   "cartes": 400,
+   "cases": 380,
+   "menus": 420,
+   "saisie": 320,
+   "textes": 340,
+   "selects": 300,
+   "radios": 380,
+   "interrupteurs": 400,
+   "curseurs": 340,
+   "fils-ariane": 400,
+   "pagination": 440,
+   "onglets": 460,
+   "tableaux": 640,
+   "etats-vides": 460,
+   "elements": 440,
+   "touches": 440,
+   "progression": 380,
+   "separateurs": 360,
+   "carrousels": 420
+  }
+ },
+ "count": 202,
+ "categories": [
+  {
+   "id": "blocs-heros",
+   "label": "Héros",
+   "count": 1
+  },
+  {
+   "id": "blocs-fonctionnalites",
+   "label": "Fonctionnalités",
+   "count": 10
+  },
+  {
+   "id": "blocs-tarifs",
+   "label": "Tarifs",
+   "count": 2
+  },
+  {
+   "id": "blocs-temoignages",
+   "label": "Témoignages",
+   "count": 7
+  },
+  {
+   "id": "blocs-equipe",
+   "label": "Équipe",
+   "count": 10
+  },
+  {
+   "id": "blocs-faq",
+   "label": "Questions fréquentes",
+   "count": 7
+  },
+  {
+   "id": "blocs-chiffres",
+   "label": "Chiffres clés",
+   "count": 7
+  },
+  {
+   "id": "blocs-appels-action",
+   "label": "Appels à l'action et bannières",
+   "count": 7
+  },
+  {
+   "id": "blocs-navigation",
+   "label": "Barres de navigation",
+   "count": 5
+  },
+  {
+   "id": "blocs-pieds-de-page",
+   "label": "Pieds de page",
+   "count": 6
+  },
+  {
+   "id": "blocs-blog",
+   "label": "Blog",
+   "count": 5
+  },
+  {
+   "id": "blocs-contact",
+   "label": "Contact",
+   "count": 3
+  },
+  {
+   "id": "blocs-connexion",
+   "label": "Connexion et vérification",
+   "count": 1
+  },
+  {
+   "id": "blocs-erreurs",
+   "label": "Pages 404 et états vides",
+   "count": 11
+  },
+  {
+   "id": "blocs-chronologies",
+   "label": "Chronologies et nouveautés",
+   "count": 5
+  },
+  {
+   "id": "blocs-raccourcis",
+   "label": "Raccourcis clavier",
+   "count": 3
+  },
+  {
+   "id": "blocs-comptes",
+   "label": "Profils et membres",
+   "count": 3
+  },
+  {
+   "id": "blocs-parcours",
+   "label": "Premiers pas et commandes",
+   "count": 5
+  },
+  {
+   "id": "blocs-carrousels",
+   "label": "Carrousels de collection",
+   "count": 2
+  },
+  {
+   "id": "badges",
+   "label": "Badges",
+   "count": 3
+  },
+  {
+   "id": "avatars",
+   "label": "Avatars",
+   "count": 3
+  },
+  {
+   "id": "cartes",
+   "label": "Cartes",
+   "count": 8
+  },
+  {
+   "id": "alertes",
+   "label": "Alertes",
+   "count": 3
+  },
+  {
+   "id": "accordeons",
+   "label": "Accordéons et repliables",
+   "count": 6
+  },
+  {
+   "id": "saisie",
+   "label": "Champs de saisie",
+   "count": 8
+  },
+  {
+   "id": "textes",
+   "label": "Zones de texte",
+   "count": 5
+  },
+  {
+   "id": "selects",
+   "label": "Listes déroulantes",
+   "count": 4
+  },
+  {
+   "id": "cases",
+   "label": "Cases à cocher",
+   "count": 3
+  },
+  {
+   "id": "radios",
+   "label": "Boutons radio",
+   "count": 3
+  },
+  {
+   "id": "interrupteurs",
+   "label": "Interrupteurs",
+   "count": 2
+  },
+  {
+   "id": "curseurs",
+   "label": "Curseurs",
+   "count": 5
+  },
+  {
+   "id": "menus",
+   "label": "Menus",
+   "count": 2
+  },
+  {
+   "id": "fils-ariane",
+   "label": "Fils d'Ariane",
+   "count": 3
+  },
+  {
+   "id": "pagination",
+   "label": "Pagination",
+   "count": 3
+  },
+  {
+   "id": "onglets",
+   "label": "Onglets",
+   "count": 6
+  },
+  {
+   "id": "tableaux",
+   "label": "Tableaux",
+   "count": 8
+  },
+  {
+   "id": "etats-vides",
+   "label": "États vides",
+   "count": 5
+  },
+  {
+   "id": "elements",
+   "label": "Éléments de liste",
+   "count": 7
+  },
+  {
+   "id": "touches",
+   "label": "Touches clavier",
+   "count": 5
+  },
+  {
+   "id": "progression",
+   "label": "Progression et chargement",
+   "count": 6
+  },
+  {
+   "id": "separateurs",
+   "label": "Séparateurs",
+   "count": 1
+  },
+  {
+   "id": "carrousels",
+   "label": "Carrousels",
+   "count": 3
+  }
+ ],
+ "items": [
+  {
+   "slug": "accordion-04",
+   "name": "calm-accordion-04",
+   "title": "Accordéon à icônes",
+   "description": "Chaque question porte une icône devant son intitulé.",
+   "category": "accordeons",
+   "file": "components/accordion/accordion-04.tsx",
+   "files": [
+    "components/accordion/accordion-04.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "n-accordeons"
+  },
+  {
+   "slug": "accordion-05",
+   "name": "calm-accordion-05",
+   "title": "Accordéon en cartes séparées",
+   "description": "Chaque question dans sa propre carte arrondie, espacée des autres.",
+   "category": "accordeons",
+   "file": "components/accordion/accordion-05.tsx",
+   "files": [
+    "components/accordion/accordion-05.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "preview": true,
+   "usage": "n-accordeons"
+  },
+  {
+   "slug": "accordion-06",
+   "name": "calm-accordion-06",
+   "title": "Accordéon dans un cadre",
+   "description": "Les questions réunies dans un seul cadre, séparées par un filet.",
+   "category": "accordeons",
+   "file": "components/accordion/accordion-06.tsx",
+   "files": [
+    "components/accordion/accordion-06.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "preview": true,
+   "usage": "n-accordeons"
+  },
+  {
+   "slug": "accordion-07",
+   "name": "calm-accordion-07",
+   "title": "Accordéon imbriqué",
+   "description": "Des rubriques (commandes, facturation, compte) qui s'ouvrent sur leurs propres questions.",
+   "category": "accordeons",
+   "file": "components/accordion/accordion-07.tsx",
+   "files": [
+    "components/accordion/accordion-07.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "n-accordeons"
+  },
+  {
+   "slug": "alert-01",
+   "name": "calm-alert-01",
+   "title": "Alerte d'information",
+   "description": "Une alerte avec icône, titre et texte, aux couleurs du thème.",
+   "category": "alertes",
+   "file": "components/alert/alert-01.tsx",
+   "files": [
+    "components/alert/alert-01.tsx",
+    "primitives/alert.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "class-variance-authority",
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "r-alertes"
+  },
+  {
+   "slug": "alert-05",
+   "name": "calm-alert-05",
+   "title": "Alerte avec bouton d'action",
+   "description": "Une mise à jour annoncée avec son bouton pour l'installer.",
+   "category": "alertes",
+   "file": "components/alert/alert-05.tsx",
+   "files": [
+    "components/alert/alert-05.tsx",
+    "primitives/alert.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "class-variance-authority",
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "r-alertes"
+  },
+  {
+   "slug": "alert-07",
+   "name": "calm-alert-07",
+   "title": "Alerte avec liste d'erreurs",
+   "description": "Un message d'erreur suivi de la liste des points à corriger.",
+   "category": "alertes",
+   "file": "components/alert/alert-07.tsx",
+   "files": [
+    "components/alert/alert-07.tsx",
+    "primitives/alert.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "class-variance-authority",
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "r-alertes"
+  },
+  {
+   "slug": "avatar-04",
+   "name": "calm-avatar-04",
+   "title": "Avatar avec pastille de statut",
+   "description": "Un avatar marqué d'une pastille de couleur dans son coin.",
+   "category": "avatars",
+   "file": "components/avatar/avatar-04.tsx",
+   "files": [
+    "components/avatar/avatar-04.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "preview": true,
+   "usage": "av-composants"
+  },
+  {
+   "slug": "avatar-05",
+   "name": "calm-avatar-05",
+   "title": "Avatars cerclés",
+   "description": "Des avatars entourés d'un anneau à la couleur du thème, en trois tailles.",
+   "category": "avatars",
+   "file": "components/avatar/avatar-05.tsx",
+   "files": [
+    "components/avatar/avatar-05.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "preview": true,
+   "usage": "av-composants"
+  },
+  {
+   "slug": "avatar-06",
+   "name": "calm-avatar-06",
+   "title": "Avatars avec compteur",
+   "description": "Des avatars surmontés d'un badge chiffré.",
+   "category": "avatars",
+   "file": "components/avatar/avatar-06.tsx",
+   "files": [
+    "components/avatar/avatar-06.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "preview": true,
+   "usage": "av-composants"
+  },
+  {
+   "slug": "badge-07",
+   "name": "calm-badge-07",
+   "title": "Badges avec icône",
+   "description": "Des badges « vérifié », « synchronisation » et « suivant » avec leur icône.",
+   "category": "badges",
+   "file": "components/badge/badge-07.tsx",
+   "files": [
+    "components/badge/badge-07.tsx",
+    "primitives/spinner.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "r-badges"
+  },
+  {
+   "slug": "badge-08",
+   "name": "calm-badge-08",
+   "title": "Badges de statut",
+   "description": "En ligne, absent, hors ligne : chaque badge avec son point de couleur.",
+   "category": "badges",
+   "file": "components/badge/badge-08.tsx",
+   "files": [
+    "components/badge/badge-08.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "preview": true,
+   "usage": "r-badges"
+  },
+  {
+   "slug": "badge-09",
+   "name": "calm-badge-09",
+   "title": "Badges compteurs",
+   "description": "Un chiffre posé sur le coin d'un bouton d'icône (notifications, messages).",
+   "category": "badges",
+   "file": "components/badge/badge-09.tsx",
+   "files": [
+    "components/badge/badge-09.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "r-badges"
+  },
+  {
+   "slug": "card-01",
+   "name": "calm-card-01",
+   "title": "Carte de création de tâche",
+   "description": "Un formulaire court dans une carte, avec boutons annuler et créer.",
+   "category": "cartes",
+   "file": "components/card/card-01.tsx",
+   "files": [
+    "components/card/card-01.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "preview": true,
+   "usage": "a-cartes"
+  },
+  {
+   "slug": "card-02",
+   "name": "calm-card-02",
+   "title": "Carte d'espace de stockage",
+   "description": "Une carte compacte qui résume l'espace utilisé et propose une mise à niveau.",
+   "category": "cartes",
+   "file": "components/card/card-02.tsx",
+   "files": [
+    "components/card/card-02.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "preview": true,
+   "usage": "a-cartes"
+  },
+  {
+   "slug": "card-03",
+   "name": "calm-card-03",
+   "title": "Carte avec image",
+   "description": "Une image en tête, un titre, un texte et un bouton pleine largeur.",
+   "category": "cartes",
+   "file": "components/card/card-03.tsx",
+   "files": [
+    "components/card/card-03.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "preview": true,
+   "usage": "m-images"
+  },
+  {
+   "slug": "card-04",
+   "name": "calm-card-04",
+   "title": "Carte de connexion",
+   "description": "Une carte avec e-mail, mot de passe et bouton de connexion.",
+   "category": "cartes",
+   "file": "components/card/card-04.tsx",
+   "files": [
+    "components/card/card-04.tsx",
+    "primitives/field.tsx",
+    "primitives/separator.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "ecrans-connexion"
+  },
+  {
+   "slug": "card-05",
+   "name": "calm-card-05",
+   "title": "Carte avec menu d'actions",
+   "description": "Un projet avec sa date de mise à jour et un bouton de menu dans l'en-tête.",
+   "category": "cartes",
+   "file": "components/card/card-05.tsx",
+   "files": [
+    "components/card/card-05.tsx",
+    "primitives/dropdown-menu.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "n-menus"
+  },
+  {
+   "slug": "card-06",
+   "name": "calm-card-06",
+   "title": "Carte d'indicateur",
+   "description": "Le revenu total, sa variation et sa période de comparaison.",
+   "category": "cartes",
+   "file": "components/card/card-06.tsx",
+   "files": [
+    "components/card/card-06.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "a-indicateurs"
+  },
+  {
+   "slug": "card-07",
+   "name": "calm-card-07",
+   "title": "Carte de formule tarifaire",
+   "description": "Une formule avec son prix, ses avantages et son bouton.",
+   "category": "cartes",
+   "file": "components/card/card-07.tsx",
+   "files": [
+    "components/card/card-07.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-tarifs"
+  },
+  {
+   "slug": "card-08",
+   "name": "calm-card-08",
+   "title": "Carte de notifications",
+   "description": "Les dernières notifications avec avatars, pastilles non lues et « tout marquer comme lu ».",
+   "category": "cartes",
+   "file": "components/card/card-08.tsx",
+   "files": [
+    "components/card/card-08.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "preview": true,
+   "usage": "r-notifications"
+  },
+  {
+   "slug": "checkbox-02",
+   "name": "calm-checkbox-02",
+   "title": "Case à cocher avec description",
+   "description": "Une option cochée suivie d'un texte qui l'explique.",
+   "category": "cases",
+   "file": "components/checkbox/checkbox-02.tsx",
+   "files": [
+    "components/checkbox/checkbox-02.tsx",
+    "primitives/field.tsx",
+    "primitives/separator.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "f-cases"
+  },
+  {
+   "slug": "checkbox-06",
+   "name": "calm-checkbox-06",
+   "title": "Groupe de cases en ligne",
+   "description": "Des garnitures à choisir, alignées sur une seule ligne.",
+   "category": "cases",
+   "file": "components/checkbox/checkbox-06.tsx",
+   "files": [
+    "components/checkbox/checkbox-06.tsx",
+    "primitives/field.tsx",
+    "primitives/separator.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "f-cases"
+  },
+  {
+   "slug": "checkbox-07",
+   "name": "calm-checkbox-07",
+   "title": "Cases à cocher en cartes de choix",
+   "description": "Chaque option dans une carte avec titre et description.",
+   "category": "cases",
+   "file": "components/checkbox/checkbox-07.tsx",
+   "files": [
+    "components/checkbox/checkbox-07.tsx",
+    "primitives/field.tsx",
+    "primitives/separator.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "f-cases"
+  },
+  {
+   "slug": "dropdown-menu-07",
+   "name": "calm-dropdown-menu-07",
+   "title": "Liste avec menu d'actions par ligne",
+   "description": "Des membres avec avatar et e-mail, chacun avec son bouton « … ».",
+   "category": "menus",
+   "file": "components/dropdown-menu/dropdown-menu-07.tsx",
+   "files": [
+    "components/dropdown-menu/dropdown-menu-07.tsx",
+    "primitives/dropdown-menu.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "n-menus"
+  },
+  {
+   "slug": "empty-01",
+   "name": "calm-empty-01",
+   "title": "État vide de projets",
+   "description": "Aucun projet : icône, explication, bouton créer et bouton importer.",
+   "category": "etats-vides",
+   "file": "components/empty/empty-01.tsx",
+   "files": [
+    "components/empty/empty-01.tsx",
+    "primitives/empty.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "class-variance-authority",
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "r-vides"
+  },
+  {
+   "slug": "empty-02",
+   "name": "calm-empty-02",
+   "title": "État vide de dépôt de fichiers",
+   "description": "Une zone pointillée qui invite à déposer ou parcourir des fichiers.",
+   "category": "etats-vides",
+   "file": "components/empty/empty-02.tsx",
+   "files": [
+    "components/empty/empty-02.tsx",
+    "primitives/empty.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "class-variance-authority",
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "r-vides"
+  },
+  {
+   "slug": "empty-03",
+   "name": "calm-empty-03",
+   "title": "État vide d'invitation d'équipe",
+   "description": "Des avatars en grappe et un bouton pour inviter les membres.",
+   "category": "etats-vides",
+   "file": "components/empty/empty-03.tsx",
+   "files": [
+    "components/empty/empty-03.tsx",
+    "primitives/empty.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "class-variance-authority",
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "r-vides"
+  },
+  {
+   "slug": "empty-04",
+   "name": "calm-empty-04",
+   "title": "Page introuvable avec recherche",
+   "description": "Un 404 compact avec champ de recherche et lien vers l'aide.",
+   "category": "etats-vides",
+   "file": "components/empty/empty-04.tsx",
+   "files": [
+    "components/empty/empty-04.tsx",
+    "primitives/empty.tsx",
+    "primitives/input-group.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "class-variance-authority",
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "r-vides"
+  },
+  {
+   "slug": "empty-05",
+   "name": "calm-empty-05",
+   "title": "État vide discret",
+   "description": "Aucune notification, en tons sourds, avec un bouton actualiser.",
+   "category": "etats-vides",
+   "file": "components/empty/empty-05.tsx",
+   "files": [
+    "components/empty/empty-05.tsx",
+    "primitives/empty.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "class-variance-authority",
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "r-vides"
+  },
+  {
+   "slug": "input-05",
+   "name": "calm-input-05",
+   "title": "Champ d'envoi de fichier",
+   "description": "Un champ pour choisir une image, avec son libellé.",
+   "category": "saisie",
+   "file": "components/input/input-05.tsx",
+   "files": [
+    "components/input/input-05.tsx",
+    "primitives/field.tsx",
+    "primitives/separator.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "f-champs"
+  },
+  {
+   "slug": "input-06",
+   "name": "calm-input-06",
+   "title": "Champ avec compteur de caractères",
+   "description": "Le nombre de caractères tapés s'affiche à droite du champ.",
+   "category": "saisie",
+   "file": "components/input/input-06.tsx",
+   "files": [
+    "components/input/input-06.tsx",
+    "primitives/field.tsx",
+    "primitives/input-group.tsx",
+    "primitives/separator.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "f-champs"
+  },
+  {
+   "slug": "input-07",
+   "name": "calm-input-07",
+   "title": "Champ de recherche avec icône",
+   "description": "Une loupe à gauche du texte saisi.",
+   "category": "saisie",
+   "file": "components/input/input-07.tsx",
+   "files": [
+    "components/input/input-07.tsx",
+    "primitives/input-group.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "class-variance-authority",
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "f-champs"
+  },
+  {
+   "slug": "input-08",
+   "name": "calm-input-08",
+   "title": "Champ d'inscription à la lettre",
+   "description": "Une adresse e-mail et son bouton « s'abonner » dans le même champ.",
+   "category": "saisie",
+   "file": "components/input/input-08.tsx",
+   "files": [
+    "components/input/input-08.tsx",
+    "primitives/field.tsx",
+    "primitives/input-group.tsx",
+    "primitives/separator.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-newsletter"
+  },
+  {
+   "slug": "input-09",
+   "name": "calm-input-09",
+   "title": "Mot de passe affichable",
+   "description": "Un œil pour montrer ou masquer le mot de passe.",
+   "category": "saisie",
+   "file": "components/input/input-09.tsx",
+   "files": [
+    "components/input/input-09.tsx",
+    "primitives/field.tsx",
+    "primitives/input-group.tsx",
+    "primitives/separator.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "f-code"
+  },
+  {
+   "slug": "input-10",
+   "name": "calm-input-10",
+   "title": "Champ avec préfixe et suffixe",
+   "description": "Une adresse web encadrée par « https:// » et « .com ».",
+   "category": "saisie",
+   "file": "components/input/input-10.tsx",
+   "files": [
+    "components/input/input-10.tsx",
+    "primitives/field.tsx",
+    "primitives/input-group.tsx",
+    "primitives/separator.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "f-champs"
+  },
+  {
+   "slug": "input-11",
+   "name": "calm-input-11",
+   "title": "Recherche avec raccourci clavier",
+   "description": "Un champ de recherche qui affiche sa touche de raccourci.",
+   "category": "saisie",
+   "file": "components/input/input-11.tsx",
+   "files": [
+    "components/input/input-11.tsx",
+    "primitives/input-group.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "class-variance-authority",
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "f-champs"
+  },
+  {
+   "slug": "input-12",
+   "name": "calm-input-12",
+   "title": "Champ numérique à boutons",
+   "description": "Moins et plus de part et d'autre du nombre d'invités.",
+   "category": "saisie",
+   "file": "components/input/input-12.tsx",
+   "files": [
+    "components/input/input-12.tsx",
+    "primitives/field.tsx",
+    "primitives/button-group.tsx",
+    "primitives/separator.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "f-nombres"
+  },
+  {
+   "slug": "breadcrumb-02",
+   "name": "calm-breadcrumb-02",
+   "title": "Fil d'Ariane avec points de suspension",
+   "description": "Les niveaux du milieu repliés derrière « … ».",
+   "category": "fils-ariane",
+   "file": "components/breadcrumb/breadcrumb-02.tsx",
+   "files": [
+    "components/breadcrumb/breadcrumb-02.tsx",
+    "primitives/breadcrumb.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "n-fil"
+  },
+  {
+   "slug": "breadcrumb-04",
+   "name": "calm-breadcrumb-04",
+   "title": "Fil d'Ariane avec menu déroulant",
+   "description": "Un niveau qui s'ouvre sur ses voisins.",
+   "category": "fils-ariane",
+   "file": "components/breadcrumb/breadcrumb-04.tsx",
+   "files": [
+    "components/breadcrumb/breadcrumb-04.tsx",
+    "primitives/breadcrumb.tsx",
+    "primitives/dropdown-menu.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "n-fil"
+  },
+  {
+   "slug": "breadcrumb-05",
+   "name": "calm-breadcrumb-05",
+   "title": "Fil d'Ariane adaptatif",
+   "description": "Un chemin long qui se resserre sur les petits écrans.",
+   "category": "fils-ariane",
+   "file": "components/breadcrumb/breadcrumb-05.tsx",
+   "files": [
+    "components/breadcrumb/breadcrumb-05.tsx",
+    "primitives/breadcrumb.tsx",
+    "primitives/dropdown-menu.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "n-fil"
+  },
+  {
+   "slug": "carousel-01",
+   "name": "calm-carousel-01",
+   "title": "Carrousel d'images",
+   "description": "Une image par diapositive avec flèches précédent et suivant.",
+   "category": "carrousels",
+   "file": "components/carousel/carousel-01.tsx",
+   "files": [
+    "components/carousel/carousel-01.tsx",
+    "primitives/carousel.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "embla-carousel-react",
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "m-carrousels"
+  },
+  {
+   "slug": "carousel-04",
+   "name": "calm-carousel-04",
+   "title": "Carrousel à points",
+   "description": "Des diapositives et leurs points de position en dessous.",
+   "category": "carrousels",
+   "file": "components/carousel/carousel-04.tsx",
+   "files": [
+    "components/carousel/carousel-04.tsx",
+    "primitives/carousel.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "embla-carousel-react",
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "m-carrousels"
+  },
+  {
+   "slug": "carousel-05",
+   "name": "calm-carousel-05",
+   "title": "Carrousel à vignettes",
+   "description": "Des diapositives et leurs numéros cliquables en dessous.",
+   "category": "carrousels",
+   "file": "components/carousel/carousel-05.tsx",
+   "files": [
+    "components/carousel/carousel-05.tsx",
+    "primitives/carousel.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "embla-carousel-react",
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "m-carrousels"
+  },
+  {
+   "slug": "collapsible-02",
+   "name": "calm-collapsible-02",
+   "title": "Liste repliable « Afficher plus »",
+   "description": "Trois intégrations visibles, les autres dévoilées d'un clic.",
+   "category": "accordeons",
+   "file": "components/collapsible/collapsible-02.tsx",
+   "files": [
+    "components/collapsible/collapsible-02.tsx",
+    "primitives/collapsible.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "n-accordeons"
+  },
+  {
+   "slug": "collapsible-04",
+   "name": "calm-collapsible-04",
+   "title": "Groupe de navigation repliable",
+   "description": "Un dossier de projets qui se déplie dans une barre latérale, entrée active surlignée.",
+   "category": "accordeons",
+   "file": "components/collapsible/collapsible-04.tsx",
+   "files": [
+    "components/collapsible/collapsible-04.tsx",
+    "primitives/collapsible.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "n-accordeons"
+  },
+  {
+   "slug": "item-01",
+   "name": "calm-item-01",
+   "title": "Ligne de réglage avec bouton",
+   "description": "Un réglage décrit et son bouton d'activation.",
+   "category": "elements",
+   "file": "components/item/item-01.tsx",
+   "files": [
+    "components/item/item-01.tsx",
+    "primitives/item.tsx",
+    "primitives/separator.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "a-listes"
+  },
+  {
+   "slug": "item-02",
+   "name": "calm-item-02",
+   "title": "Lignes en trois styles",
+   "description": "Trois lignes de réglages : nue, encadrée et atténuée.",
+   "category": "elements",
+   "file": "components/item/item-02.tsx",
+   "files": [
+    "components/item/item-02.tsx",
+    "primitives/item.tsx",
+    "primitives/separator.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "a-listes"
+  },
+  {
+   "slug": "item-03",
+   "name": "calm-item-03",
+   "title": "Lignes en deux tailles",
+   "description": "Une ligne détaillée et une ligne compacte avec chevron.",
+   "category": "elements",
+   "file": "components/item/item-03.tsx",
+   "files": [
+    "components/item/item-03.tsx",
+    "primitives/item.tsx",
+    "primitives/separator.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "a-listes"
+  },
+  {
+   "slug": "item-04",
+   "name": "calm-item-04",
+   "title": "Ligne d'alerte de sécurité",
+   "description": "Une nouvelle connexion signalée, avec son bouton « vérifier ».",
+   "category": "elements",
+   "file": "components/item/item-04.tsx",
+   "files": [
+    "components/item/item-04.tsx",
+    "primitives/item.tsx",
+    "primitives/separator.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "a-listes"
+  },
+  {
+   "slug": "item-05",
+   "name": "calm-item-05",
+   "title": "Ligne de contact avec avatar",
+   "description": "Un contact, son e-mail et ses actions.",
+   "category": "elements",
+   "file": "components/item/item-05.tsx",
+   "files": [
+    "components/item/item-05.tsx",
+    "primitives/item.tsx",
+    "primitives/separator.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "a-listes"
+  },
+  {
+   "slug": "item-06",
+   "name": "calm-item-06",
+   "title": "Liste de titres avec pochettes",
+   "description": "Des morceaux avec leur image, leur artiste et leur durée.",
+   "category": "elements",
+   "file": "components/item/item-06.tsx",
+   "files": [
+    "components/item/item-06.tsx",
+    "primitives/item.tsx",
+    "primitives/separator.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "a-listes"
+  },
+  {
+   "slug": "item-07",
+   "name": "calm-item-07",
+   "title": "Groupe de liens de réglages",
+   "description": "Profil, notifications et facturation, chacun avec icône et chevron.",
+   "category": "elements",
+   "file": "components/item/item-07.tsx",
+   "files": [
+    "components/item/item-07.tsx",
+    "primitives/item.tsx",
+    "primitives/separator.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "a-listes"
+  },
+  {
+   "slug": "kbd-02",
+   "name": "calm-kbd-02",
+   "title": "Combinaisons de touches",
+   "description": "Des touches assemblées en raccourcis, avec ou sans signe plus.",
+   "category": "touches",
+   "file": "components/kbd/kbd-02.tsx",
+   "files": [
+    "components/kbd/kbd-02.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "preview": true,
+   "usage": "a-clavier"
+  },
+  {
+   "slug": "kbd-03",
+   "name": "calm-kbd-03",
+   "title": "Boutons avec raccourci",
+   "description": "Rechercher, annuler, enregistrer : chaque bouton affiche sa touche.",
+   "category": "touches",
+   "file": "components/kbd/kbd-03.tsx",
+   "files": [
+    "components/kbd/kbd-03.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "preview": true,
+   "usage": "a-clavier"
+  },
+  {
+   "slug": "kbd-04",
+   "name": "calm-kbd-04",
+   "title": "Touches dans une phrase",
+   "description": "Des touches de raccourci glissées dans un texte d'aide.",
+   "category": "touches",
+   "file": "components/kbd/kbd-04.tsx",
+   "files": [
+    "components/kbd/kbd-04.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "preview": true,
+   "usage": "a-clavier"
+  },
+  {
+   "slug": "kbd-05",
+   "name": "calm-kbd-05",
+   "title": "Liste de raccourcis",
+   "description": "Des actions alignées avec leurs combinaisons de touches.",
+   "category": "touches",
+   "file": "components/kbd/kbd-05.tsx",
+   "files": [
+    "components/kbd/kbd-05.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "preview": true,
+   "usage": "a-clavier"
+  },
+  {
+   "slug": "kbd-06",
+   "name": "calm-kbd-06",
+   "title": "Champ de recherche avec touche",
+   "description": "Un champ de recherche qui affiche ⌘ K à droite.",
+   "category": "touches",
+   "file": "components/kbd/kbd-06.tsx",
+   "files": [
+    "components/kbd/kbd-06.tsx",
+    "primitives/input-group.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "class-variance-authority",
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "a-clavier"
+  },
+  {
+   "slug": "navigation-menu-02",
+   "name": "calm-navigation-menu-02",
+   "title": "Menu de navigation à panneaux",
+   "description": "Produits et ressources qui s'ouvrent sur des liens décrits.",
+   "category": "menus",
+   "file": "components/navigation-menu/navigation-menu-02.tsx",
+   "files": [
+    "components/navigation-menu/navigation-menu-02.tsx",
+    "primitives/navigation-menu.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "n-menus"
+  },
+  {
+   "slug": "pagination-02",
+   "name": "calm-pagination-02",
+   "title": "Pagination compacte",
+   "description": "Précédent, « page 3 sur 10 » et suivant.",
+   "category": "pagination",
+   "file": "components/pagination/pagination-02.tsx",
+   "files": [
+    "components/pagination/pagination-02.tsx",
+    "primitives/pagination.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "n-pagination"
+  },
+  {
+   "slug": "pagination-03",
+   "name": "calm-pagination-03",
+   "title": "Pagination avec lignes par page",
+   "description": "Un choix du nombre de lignes à côté des pages.",
+   "category": "pagination",
+   "file": "components/pagination/pagination-03.tsx",
+   "files": [
+    "components/pagination/pagination-03.tsx",
+    "primitives/field.tsx",
+    "primitives/pagination.tsx",
+    "primitives/separator.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "n-pagination"
+  },
+  {
+   "slug": "pagination-04",
+   "name": "calm-pagination-04",
+   "title": "Cartes précédent et suivant",
+   "description": "Deux liens vers la page d'avant et celle d'après, titres compris.",
+   "category": "pagination",
+   "file": "components/pagination/pagination-04.tsx",
+   "files": [
+    "components/pagination/pagination-04.tsx",
+    "primitives/item.tsx",
+    "primitives/separator.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "n-pagination"
+  },
+  {
+   "slug": "progress-02",
+   "name": "calm-progress-02",
+   "title": "Barre de progression avec libellé",
+   "description": "Un envoi de fichiers et son pourcentage.",
+   "category": "progression",
+   "file": "components/progress/progress-02.tsx",
+   "files": [
+    "components/progress/progress-02.tsx",
+    "primitives/progress.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "r-progression"
+  },
+  {
+   "slug": "progress-03",
+   "name": "calm-progress-03",
+   "title": "Progression d'un envoi de fichier",
+   "description": "Le nom du fichier, sa taille envoyée et sa barre.",
+   "category": "progression",
+   "file": "components/progress/progress-03.tsx",
+   "files": [
+    "components/progress/progress-03.tsx",
+    "primitives/progress.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "r-progression"
+  },
+  {
+   "slug": "progress-04",
+   "name": "calm-progress-04",
+   "title": "Progression par étapes",
+   "description": "Une configuration et l'étape en cours sur cinq.",
+   "category": "progression",
+   "file": "components/progress/progress-04.tsx",
+   "files": [
+    "components/progress/progress-04.tsx",
+    "primitives/progress.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "n-etapes"
+  },
+  {
+   "slug": "progress-05",
+   "name": "calm-progress-05",
+   "title": "Jauge d'espace de stockage",
+   "description": "L'espace utilisé, son pourcentage et un bouton de mise à niveau.",
+   "category": "progression",
+   "file": "components/progress/progress-05.tsx",
+   "files": [
+    "components/progress/progress-05.tsx",
+    "primitives/progress.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "r-progression"
+  },
+  {
+   "slug": "radio-group-03",
+   "name": "calm-radio-group-03",
+   "title": "Boutons radio en ligne",
+   "description": "Petit, moyen, grand sur une seule ligne.",
+   "category": "radios",
+   "file": "components/radio-group/radio-group-03.tsx",
+   "files": [
+    "components/radio-group/radio-group-03.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "preview": true,
+   "usage": "f-cases"
+  },
+  {
+   "slug": "radio-group-04",
+   "name": "calm-radio-group-04",
+   "title": "Boutons radio avec description",
+   "description": "Des modes de livraison et leurs délais.",
+   "category": "radios",
+   "file": "components/radio-group/radio-group-04.tsx",
+   "files": [
+    "components/radio-group/radio-group-04.tsx",
+    "primitives/field.tsx",
+    "primitives/separator.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "f-cases"
+  },
+  {
+   "slug": "radio-group-05",
+   "name": "calm-radio-group-05",
+   "title": "Boutons radio en cartes de choix",
+   "description": "Des formules dans des cartes, celle choisie surlignée.",
+   "category": "radios",
+   "file": "components/radio-group/radio-group-05.tsx",
+   "files": [
+    "components/radio-group/radio-group-05.tsx",
+    "primitives/field.tsx",
+    "primitives/separator.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "f-cases"
+  },
+  {
+   "slug": "select-03",
+   "name": "calm-select-03",
+   "title": "Liste déroulante groupée",
+   "description": "Des aliments rangés par familles.",
+   "category": "selects",
+   "file": "components/select/select-03.tsx",
+   "files": [
+    "components/select/select-03.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "preview": true,
+   "usage": "f-listes"
+  },
+  {
+   "slug": "select-06",
+   "name": "calm-select-06",
+   "title": "Liste déroulante à icônes",
+   "description": "Des statuts avec leur icône.",
+   "category": "selects",
+   "file": "components/select/select-06.tsx",
+   "files": [
+    "components/select/select-06.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "f-listes"
+  },
+  {
+   "slug": "select-07",
+   "name": "calm-select-07",
+   "title": "Liste déroulante en erreur",
+   "description": "Un pays à choisir, avec son message d'erreur.",
+   "category": "selects",
+   "file": "components/select/select-07.tsx",
+   "files": [
+    "components/select/select-07.tsx",
+    "primitives/field.tsx",
+    "primitives/separator.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "f-listes"
+  },
+  {
+   "slug": "select-09",
+   "name": "calm-select-09",
+   "title": "Liste déroulante avec avatars",
+   "description": "Un responsable choisi parmi des personnes et leur avatar.",
+   "category": "selects",
+   "file": "components/select/select-09.tsx",
+   "files": [
+    "components/select/select-09.tsx",
+    "primitives/field.tsx",
+    "primitives/separator.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "f-listes"
+  },
+  {
+   "slug": "separator-03",
+   "name": "calm-separator-03",
+   "title": "Séparateur avec libellé",
+   "description": "Un filet interrompu par « ou continuer avec ».",
+   "category": "separateurs",
+   "file": "components/separator/separator-03.tsx",
+   "files": [
+    "components/separator/separator-03.tsx",
+    "primitives/separator.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-cadres"
+  },
+  {
+   "slug": "slider-05",
+   "name": "calm-slider-05",
+   "title": "Curseur de volume",
+   "description": "Un curseur avec son libellé et sa valeur.",
+   "category": "curseurs",
+   "file": "components/slider/slider-05.tsx",
+   "files": [
+    "components/slider/slider-05.tsx",
+    "primitives/field.tsx",
+    "primitives/slider.tsx",
+    "primitives/separator.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "f-curseurs"
+  },
+  {
+   "slug": "slider-06",
+   "name": "calm-slider-06",
+   "title": "Curseur à crans",
+   "description": "Un curseur qui avance par paliers, valeur affichée.",
+   "category": "curseurs",
+   "file": "components/slider/slider-06.tsx",
+   "files": [
+    "components/slider/slider-06.tsx",
+    "primitives/slider.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "f-curseurs"
+  },
+  {
+   "slug": "slider-07",
+   "name": "calm-slider-07",
+   "title": "Curseur de note de 0 à 10",
+   "description": "Une question de recommandation et sa graduation.",
+   "category": "curseurs",
+   "file": "components/slider/slider-07.tsx",
+   "files": [
+    "components/slider/slider-07.tsx",
+    "primitives/field.tsx",
+    "primitives/slider.tsx",
+    "primitives/separator.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "f-curseurs"
+  },
+  {
+   "slug": "slider-08",
+   "name": "calm-slider-08",
+   "title": "Barre de lecture audio",
+   "description": "Un bouton lecture, le temps écoulé et la durée.",
+   "category": "curseurs",
+   "file": "components/slider/slider-08.tsx",
+   "files": [
+    "components/slider/slider-08.tsx",
+    "primitives/slider.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "f-curseurs"
+  },
+  {
+   "slug": "slider-09",
+   "name": "calm-slider-09",
+   "title": "Curseur de fourchette de prix",
+   "description": "Deux poignées et les champs minimum et maximum.",
+   "category": "curseurs",
+   "file": "components/slider/slider-09.tsx",
+   "files": [
+    "components/slider/slider-09.tsx",
+    "primitives/field.tsx",
+    "primitives/input-group.tsx",
+    "primitives/slider.tsx",
+    "primitives/separator.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "f-curseurs"
+  },
+  {
+   "slug": "spinner-04",
+   "name": "calm-spinner-04",
+   "title": "Champs avec indicateur de chargement",
+   "description": "Une recherche et une vérification en cours dans le champ.",
+   "category": "progression",
+   "file": "components/spinner/spinner-04.tsx",
+   "files": [
+    "components/spinner/spinner-04.tsx",
+    "primitives/input-group.tsx",
+    "primitives/spinner.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "class-variance-authority",
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "ch-interface"
+  },
+  {
+   "slug": "spinner-05",
+   "name": "calm-spinner-05",
+   "title": "Écran de traitement en cours",
+   "description": "Un indicateur, un message d'attente et un bouton annuler.",
+   "category": "progression",
+   "file": "components/spinner/spinner-05.tsx",
+   "files": [
+    "components/spinner/spinner-05.tsx",
+    "primitives/empty.tsx",
+    "primitives/spinner.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "class-variance-authority",
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "ch-interface"
+  },
+  {
+   "slug": "switch-04",
+   "name": "calm-switch-04",
+   "title": "Interrupteur avec description",
+   "description": "Une option d'e-mails dans une carte, avec son explication.",
+   "category": "interrupteurs",
+   "file": "components/switch/switch-04.tsx",
+   "files": [
+    "components/switch/switch-04.tsx",
+    "primitives/field.tsx",
+    "primitives/separator.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "f-interrupteurs"
+  },
+  {
+   "slug": "switch-06",
+   "name": "calm-switch-06",
+   "title": "Liste de réglages à interrupteurs",
+   "description": "Des notifications à activer une à une.",
+   "category": "interrupteurs",
+   "file": "components/switch/switch-06.tsx",
+   "files": [
+    "components/switch/switch-06.tsx",
+    "primitives/field.tsx",
+    "primitives/separator.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "f-interrupteurs"
+  },
+  {
+   "slug": "table-02",
+   "name": "calm-table-02",
+   "title": "Tableau de facture avec total",
+   "description": "Des prestations, le sous-total, la taxe et le total.",
+   "category": "tableaux",
+   "file": "components/table/table-02.tsx",
+   "files": [
+    "components/table/table-02.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "preview": true,
+   "usage": "d-tableaux"
+  },
+  {
+   "slug": "table-03",
+   "name": "calm-table-03",
+   "title": "Tableau de membres avec actions",
+   "description": "Nom, e-mail, rôle et menu « … » par ligne.",
+   "category": "tableaux",
+   "file": "components/table/table-03.tsx",
+   "files": [
+    "components/table/table-03.tsx",
+    "primitives/dropdown-menu.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "d-tableaux"
+  },
+  {
+   "slug": "table-04",
+   "name": "calm-table-04",
+   "title": "Tableau à lignes sélectionnables",
+   "description": "Des tâches à cocher, avec le nombre de lignes choisies.",
+   "category": "tableaux",
+   "file": "components/table/table-04.tsx",
+   "files": [
+    "components/table/table-04.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "preview": true,
+   "usage": "d-tableaux"
+  },
+  {
+   "slug": "table-05",
+   "name": "calm-table-05",
+   "title": "Tableau de déploiements",
+   "description": "Branches, statuts en badges et durées.",
+   "category": "tableaux",
+   "file": "components/table/table-05.tsx",
+   "files": [
+    "components/table/table-05.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "preview": true,
+   "usage": "d-tableaux"
+  },
+  {
+   "slug": "table-06",
+   "name": "calm-table-06",
+   "title": "Tableau triable",
+   "description": "Des produits triés par stock ou par prix d'un clic sur l'en-tête.",
+   "category": "tableaux",
+   "file": "components/table/table-06.tsx",
+   "files": [
+    "components/table/table-06.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "d-tableaux"
+  },
+  {
+   "slug": "table-07",
+   "name": "calm-table-07",
+   "title": "Tableau à en-tête fixe",
+   "description": "Un journal d'activité qui défile sous son en-tête.",
+   "category": "tableaux",
+   "file": "components/table/table-07.tsx",
+   "files": [
+    "components/table/table-07.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "preview": true,
+   "usage": "d-tableaux"
+  },
+  {
+   "slug": "table-08",
+   "name": "calm-table-08",
+   "title": "Tableau à lignes dépliables",
+   "description": "Des commandes qui s'ouvrent sur leur détail.",
+   "category": "tableaux",
+   "file": "components/table/table-08.tsx",
+   "files": [
+    "components/table/table-08.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "d-tableaux"
+  },
+  {
+   "slug": "table-09",
+   "name": "calm-table-09",
+   "title": "Tableau vide",
+   "description": "Aucun client trouvé, avec un bouton pour effacer les filtres.",
+   "category": "tableaux",
+   "file": "components/table/table-09.tsx",
+   "files": [
+    "components/table/table-09.tsx",
+    "primitives/empty.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "class-variance-authority",
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "d-tableaux"
+  },
+  {
+   "slug": "tabs-01",
+   "name": "calm-tabs-01",
+   "title": "Onglets de commande d'installation",
+   "description": "pnpm, npm, yarn et bun, chacun avec sa commande à copier.",
+   "category": "onglets",
+   "file": "components/tabs/tabs-01.tsx",
+   "files": [
+    "components/tabs/tabs-01.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "n-onglets"
+  },
+  {
+   "slug": "tabs-02",
+   "name": "calm-tabs-02",
+   "title": "Onglets soulignés",
+   "description": "Des onglets marqués d'un trait sous l'onglet actif.",
+   "category": "onglets",
+   "file": "components/tabs/tabs-02.tsx",
+   "files": [
+    "components/tabs/tabs-02.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "preview": true,
+   "usage": "n-onglets"
+  },
+  {
+   "slug": "tabs-03",
+   "name": "calm-tabs-03",
+   "title": "Onglets verticaux",
+   "description": "La liste des onglets à gauche, le contenu à droite.",
+   "category": "onglets",
+   "file": "components/tabs/tabs-03.tsx",
+   "files": [
+    "components/tabs/tabs-03.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "preview": true,
+   "usage": "n-onglets"
+  },
+  {
+   "slug": "tabs-05",
+   "name": "calm-tabs-05",
+   "title": "Onglets à icônes",
+   "description": "Compte, sécurité, notifications, chacun avec son icône.",
+   "category": "onglets",
+   "file": "components/tabs/tabs-05.tsx",
+   "files": [
+    "components/tabs/tabs-05.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "n-onglets"
+  },
+  {
+   "slug": "tabs-06",
+   "name": "calm-tabs-06",
+   "title": "Onglets avec compteurs",
+   "description": "Boîte de réception, brouillons, archives et leur nombre.",
+   "category": "onglets",
+   "file": "components/tabs/tabs-06.tsx",
+   "files": [
+    "components/tabs/tabs-06.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "preview": true,
+   "usage": "n-onglets"
+  },
+  {
+   "slug": "tabs-07",
+   "name": "calm-tabs-07",
+   "title": "Onglets dans une carte",
+   "description": "Un projet, ses onglets et ses chiffres du moment.",
+   "category": "onglets",
+   "file": "components/tabs/tabs-07.tsx",
+   "files": [
+    "components/tabs/tabs-07.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "preview": true,
+   "usage": "n-onglets"
+  },
+  {
+   "slug": "textarea-04",
+   "name": "calm-textarea-04",
+   "title": "Zone de texte en erreur",
+   "description": "Une biographie trop courte, avec son message.",
+   "category": "textes",
+   "file": "components/textarea/textarea-04.tsx",
+   "files": [
+    "components/textarea/textarea-04.tsx",
+    "primitives/field.tsx",
+    "primitives/separator.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "f-zones"
+  },
+  {
+   "slug": "textarea-05",
+   "name": "calm-textarea-05",
+   "title": "Zone de texte avec compteur",
+   "description": "Le nombre de caractères sur 200 dans le coin.",
+   "category": "textes",
+   "file": "components/textarea/textarea-05.tsx",
+   "files": [
+    "components/textarea/textarea-05.tsx",
+    "primitives/field.tsx",
+    "primitives/input-group.tsx",
+    "primitives/separator.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "f-zones"
+  },
+  {
+   "slug": "textarea-06",
+   "name": "calm-textarea-06",
+   "title": "Zone de commentaire avec bouton",
+   "description": "Un commentaire et son bouton publier dans le même cadre.",
+   "category": "textes",
+   "file": "components/textarea/textarea-06.tsx",
+   "files": [
+    "components/textarea/textarea-06.tsx",
+    "primitives/field.tsx",
+    "primitives/input-group.tsx",
+    "primitives/separator.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "f-zones"
+  },
+  {
+   "slug": "textarea-07",
+   "name": "calm-textarea-07",
+   "title": "Zone de texte extensible",
+   "description": "Elle grandit avec le texte, puis défile.",
+   "category": "textes",
+   "file": "components/textarea/textarea-07.tsx",
+   "files": [
+    "components/textarea/textarea-07.tsx",
+    "primitives/field.tsx",
+    "primitives/separator.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "f-zones"
+  },
+  {
+   "slug": "textarea-08",
+   "name": "calm-textarea-08",
+   "title": "Zone de rédaction de message",
+   "description": "Un message, un trombone et un bouton envoyer.",
+   "category": "textes",
+   "file": "components/textarea/textarea-08.tsx",
+   "files": [
+    "components/textarea/textarea-08.tsx",
+    "primitives/input-group.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "class-variance-authority",
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "f-zones"
+  },
+  {
+   "slug": "blog-01",
+   "name": "calm-blog-01",
+   "title": "Grille d'articles",
+   "description": "Des articles en trois colonnes, catégorie, auteur et date.",
+   "category": "blocs-blog",
+   "file": "blocks/blog-01/blog.tsx",
+   "files": [
+    "blocks/blog-01/blog.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-blog"
+  },
+  {
+   "slug": "blog-02",
+   "name": "calm-blog-02",
+   "title": "Grille d'articles avec résumé",
+   "description": "Image, temps de lecture, résumé et lien « lire la suite ».",
+   "category": "blocs-blog",
+   "file": "blocks/blog-02/blog.tsx",
+   "files": [
+    "blocks/blog-02/blog.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-blog"
+  },
+  {
+   "slug": "blog-03",
+   "name": "calm-blog-03",
+   "title": "Liste d'articles avec catégories",
+   "description": "Des articles en liste et leurs catégories dans une colonne à côté.",
+   "category": "blocs-blog",
+   "file": "blocks/blog-03/blog.tsx",
+   "files": [
+    "blocks/blog-03/blog.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-blog"
+  },
+  {
+   "slug": "contact-01",
+   "name": "calm-contact-01",
+   "title": "Coordonnées en trois colonnes",
+   "description": "E-mail, bureau et téléphone sous un titre centré.",
+   "category": "blocs-contact",
+   "file": "blocks/contact-01/contact.tsx",
+   "files": [
+    "blocks/contact-01/contact.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-contact"
+  },
+  {
+   "slug": "contact-02",
+   "name": "calm-contact-02",
+   "title": "Contact avec formulaire",
+   "description": "Des cartes de coordonnées à côté d'un formulaire de message.",
+   "category": "blocs-contact",
+   "file": "blocks/contact-02/contact.tsx",
+   "files": [
+    "blocks/contact-02/contact.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-contact"
+  },
+  {
+   "slug": "contact-03",
+   "name": "calm-contact-03",
+   "title": "Coordonnées en quatre colonnes",
+   "description": "E-mail, discussion, bureau et téléphone alignés.",
+   "category": "blocs-contact",
+   "file": "blocks/contact-03/contact.tsx",
+   "files": [
+    "blocks/contact-03/contact.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-contact"
+  },
+  {
+   "slug": "faq-02",
+   "name": "calm-faq-02",
+   "title": "Questions fréquentes sur deux colonnes",
+   "description": "Dix questions réparties en deux colonnes à ouvrir.",
+   "category": "blocs-faq",
+   "file": "blocks/faq-02/faq.tsx",
+   "files": [
+    "blocks/faq-02/faq.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-faq"
+  },
+  {
+   "slug": "faq-03",
+   "name": "calm-faq-03",
+   "title": "Questions fréquentes en cartes",
+   "description": "Six réponses visibles, chacune dans une carte avec icône.",
+   "category": "blocs-faq",
+   "file": "blocks/faq-03/faq.tsx",
+   "files": [
+    "blocks/faq-03/faq.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-faq"
+  },
+  {
+   "slug": "faq-05",
+   "name": "calm-faq-05",
+   "title": "Questions fréquentes dans un panneau",
+   "description": "Un accordéon dans une carte, signe plus pour ouvrir.",
+   "category": "blocs-faq",
+   "file": "blocks/faq-05/faq.tsx",
+   "files": [
+    "blocks/faq-05/faq.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-faq"
+  },
+  {
+   "slug": "features-01",
+   "name": "calm-features-01",
+   "title": "Fonctionnalités en six cartes",
+   "description": "Six atouts avec icône, titre et texte.",
+   "category": "blocs-fonctionnalites",
+   "file": "blocks/features-01/features.tsx",
+   "files": [
+    "blocks/features-01/features.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-fonctionnalites"
+  },
+  {
+   "slug": "features-02",
+   "name": "calm-features-02",
+   "title": "Fonctionnalités illustrées",
+   "description": "Trois atouts chacun sous une grande image.",
+   "category": "blocs-fonctionnalites",
+   "file": "blocks/features-02/features.tsx",
+   "files": [
+    "blocks/features-02/features.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-fonctionnalites"
+  },
+  {
+   "slug": "features-03",
+   "name": "calm-features-03",
+   "title": "Fonctionnalités en zigzag",
+   "description": "Texte et illustration qui alternent d'une ligne à l'autre.",
+   "category": "blocs-fonctionnalites",
+   "file": "blocks/features-03/features.tsx",
+   "files": [
+    "blocks/features-03/features.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-fonctionnalites"
+  },
+  {
+   "slug": "features-04",
+   "name": "calm-features-04",
+   "title": "Fonctionnalités en accordéon avec image",
+   "description": "Une liste d'atouts dépliable à côté d'une illustration.",
+   "category": "blocs-fonctionnalites",
+   "file": "blocks/features-04/features.tsx",
+   "files": [
+    "blocks/features-04/features.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-fonctionnalites"
+  },
+  {
+   "slug": "features-07",
+   "name": "calm-features-07",
+   "title": "Fonctionnalités en liste à vignettes",
+   "description": "Neuf atouts, chacun avec une petite image.",
+   "category": "blocs-fonctionnalites",
+   "file": "blocks/features-07/features.tsx",
+   "files": [
+    "blocks/features-07/features.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-fonctionnalites"
+  },
+  {
+   "slug": "footer-01",
+   "name": "calm-footer-01",
+   "title": "Pied de page à six colonnes",
+   "description": "Produit, entreprise, ressources, usages, réseaux et mentions légales.",
+   "category": "blocs-pieds-de-page",
+   "file": "blocks/footer-01/footer.tsx",
+   "files": [
+    "blocks/footer-01/footer.tsx",
+    "primitives/separator.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-pieds"
+  },
+  {
+   "slug": "footer-02",
+   "name": "calm-footer-02",
+   "title": "Pied de page avec présentation",
+   "description": "Logo et phrase de présentation, cinq colonnes de liens et réseaux.",
+   "category": "blocs-pieds-de-page",
+   "file": "blocks/footer-02/footer.tsx",
+   "files": [
+    "blocks/footer-02/footer.tsx",
+    "primitives/separator.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-pieds"
+  },
+  {
+   "slug": "footer-03",
+   "name": "calm-footer-03",
+   "title": "Pied de page avec lettre d'information",
+   "description": "Deux colonnes de liens et un champ d'inscription.",
+   "category": "blocs-pieds-de-page",
+   "file": "blocks/footer-03/footer.tsx",
+   "files": [
+    "blocks/footer-03/footer.tsx",
+    "primitives/separator.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-pieds"
+  },
+  {
+   "slug": "footer-04",
+   "name": "calm-footer-04",
+   "title": "Pied de page compact avec inscription",
+   "description": "Une ligne de liens et un champ d'inscription.",
+   "category": "blocs-pieds-de-page",
+   "file": "blocks/footer-04/footer.tsx",
+   "files": [
+    "blocks/footer-04/footer.tsx",
+    "primitives/separator.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-pieds"
+  },
+  {
+   "slug": "footer-05",
+   "name": "calm-footer-05",
+   "title": "Pied de page centré",
+   "description": "Logo et liens au centre, réseaux en bas.",
+   "category": "blocs-pieds-de-page",
+   "file": "blocks/footer-05/footer.tsx",
+   "files": [
+    "blocks/footer-05/footer.tsx",
+    "primitives/separator.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-pieds"
+  },
+  {
+   "slug": "hero-05",
+   "name": "calm-hero-05",
+   "title": "Héros centré sur grille animée",
+   "description": "Un grand titre posé sur une grille de cases qui s'allument.",
+   "category": "blocs-heros",
+   "file": "blocks/hero-05/hero.tsx",
+   "files": [
+    "blocks/hero-05/hero.tsx",
+    "blocks/hero-05/ui/animated-grid-pattern.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [
+    "animated-grid-pattern"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "preview": true,
+   "usage": "blocs-heros"
+  },
+  {
+   "slug": "navbar-01",
+   "name": "calm-navbar-01",
+   "title": "Barre de navigation centrée",
+   "description": "Logo, liens au centre, connexion et bouton d'action.",
+   "category": "blocs-navigation",
+   "file": "blocks/navbar-01/navbar.tsx",
+   "files": [
+    "blocks/navbar-01/navbar.tsx",
+    "blocks/navbar-01/logo.tsx",
+    "blocks/navbar-01/nav-menu.tsx",
+    "blocks/navbar-01/navigation-sheet.tsx",
+    "primitives/navigation-menu.tsx",
+    "primitives/sheet.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-en-tetes"
+  },
+  {
+   "slug": "navbar-02",
+   "name": "calm-navbar-02",
+   "title": "Barre de navigation avec thème",
+   "description": "Liens à gauche, connexion, inscription et bascule clair/sombre.",
+   "category": "blocs-navigation",
+   "file": "blocks/navbar-02/navbar.tsx",
+   "files": [
+    "blocks/navbar-02/navbar.tsx",
+    "blocks/navbar-02/logo.tsx",
+    "blocks/navbar-02/nav-menu.tsx",
+    "blocks/navbar-02/navigation-sheet.tsx",
+    "primitives/navigation-menu.tsx",
+    "primitives/sheet.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-en-tetes"
+  },
+  {
+   "slug": "navbar-03",
+   "name": "calm-navbar-03",
+   "title": "Barre de navigation à menus",
+   "description": "Des liens qui s'ouvrent sur des sous-menus.",
+   "category": "blocs-navigation",
+   "file": "blocks/navbar-03/navbar.tsx",
+   "files": [
+    "blocks/navbar-03/navbar.tsx",
+    "blocks/navbar-03/logo.tsx",
+    "blocks/navbar-03/nav-menu.tsx",
+    "blocks/navbar-03/navigation-sheet.tsx",
+    "blocks/navbar-03/config/navbar.ts",
+    "primitives/navigation-menu.tsx",
+    "primitives/sheet.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-en-tetes"
+  },
+  {
+   "slug": "navbar-04",
+   "name": "calm-navbar-04",
+   "title": "Barre de navigation flottante",
+   "description": "Une barre arrondie détachée du haut de la page.",
+   "category": "blocs-navigation",
+   "file": "blocks/navbar-04/navbar.tsx",
+   "files": [
+    "blocks/navbar-04/navbar.tsx",
+    "blocks/navbar-04/logo.tsx",
+    "blocks/navbar-04/nav-menu.tsx",
+    "blocks/navbar-04/navigation-sheet.tsx",
+    "primitives/navigation-menu.tsx",
+    "primitives/sheet.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-en-tetes"
+  },
+  {
+   "slug": "navbar-05",
+   "name": "calm-navbar-05",
+   "title": "Barre de navigation avec recherche",
+   "description": "Logo, champ de recherche et boutons dans une barre flottante.",
+   "category": "blocs-navigation",
+   "file": "blocks/navbar-05/navbar.tsx",
+   "files": [
+    "blocks/navbar-05/navbar.tsx",
+    "blocks/navbar-05/logo.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-en-tetes"
+  },
+  {
+   "slug": "pricing-01",
+   "name": "calm-pricing-01",
+   "title": "Tarifs en trois formules",
+   "description": "Trois formules et leurs avantages, celle du milieu mise en avant.",
+   "category": "blocs-tarifs",
+   "file": "blocks/pricing-01/pricing.tsx",
+   "files": [
+    "blocks/pricing-01/pricing.tsx",
+    "primitives/separator.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-tarifs"
+  },
+  {
+   "slug": "stats-02",
+   "name": "calm-stats-02",
+   "title": "Chiffres clés en grand",
+   "description": "Quatre grands nombres avec leur titre et leur texte.",
+   "category": "blocs-chiffres",
+   "file": "blocks/stats-02/stats.tsx",
+   "files": [
+    "blocks/stats-02/stats.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-chiffres"
+  },
+  {
+   "slug": "team-01",
+   "name": "calm-team-01",
+   "title": "Équipe en portraits ronds",
+   "description": "Huit membres, leur nom et leur rôle.",
+   "category": "blocs-equipe",
+   "file": "blocks/team-01/team.tsx",
+   "files": [
+    "blocks/team-01/team.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-equipe"
+  },
+  {
+   "slug": "team-02",
+   "name": "calm-team-02",
+   "title": "Équipe avec biographies",
+   "description": "Huit membres, leur rôle et une ligne de parcours.",
+   "category": "blocs-equipe",
+   "file": "blocks/team-02/team.tsx",
+   "files": [
+    "blocks/team-02/team.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-equipe"
+  },
+  {
+   "slug": "team-03",
+   "name": "calm-team-03",
+   "title": "Équipe de direction",
+   "description": "Une présentation à gauche, des membres avec liens à droite.",
+   "category": "blocs-equipe",
+   "file": "blocks/team-03/team.tsx",
+   "files": [
+    "blocks/team-03/team.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-equipe"
+  },
+  {
+   "slug": "team-04",
+   "name": "calm-team-04",
+   "title": "Équipe en cartes",
+   "description": "Des membres en cartes avec biographie et liens.",
+   "category": "blocs-equipe",
+   "file": "blocks/team-04/team.tsx",
+   "files": [
+    "blocks/team-04/team.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-equipe"
+  },
+  {
+   "slug": "team-05",
+   "name": "calm-team-05",
+   "title": "Équipe en grandes photos",
+   "description": "Des portraits pleine carte avec nom, rôle et liens.",
+   "category": "blocs-equipe",
+   "file": "blocks/team-05/team.tsx",
+   "files": [
+    "blocks/team-05/team.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-equipe"
+  },
+  {
+   "slug": "testimonials-01",
+   "name": "calm-testimonials-01",
+   "title": "Témoignages en colonnes",
+   "description": "Six avis courts avec auteur et lien vers la publication.",
+   "category": "blocs-temoignages",
+   "file": "blocks/testimonials-01/testimonials.tsx",
+   "files": [
+    "blocks/testimonials-01/testimonials.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-temoignages"
+  },
+  {
+   "slug": "testimonials-02",
+   "name": "calm-testimonials-02",
+   "title": "Témoignages défilants",
+   "description": "Deux rangées d'avis qui défilent en continu.",
+   "category": "blocs-temoignages",
+   "file": "blocks/testimonials-02/testimonials.tsx",
+   "files": [
+    "blocks/testimonials-02/testimonials.tsx",
+    "blocks/testimonials-02/ui/marquee.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [
+    "marquee"
+   ],
+   "preview": true,
+   "usage": "blocs-temoignages"
+  },
+  {
+   "slug": "testimonials-03",
+   "name": "calm-testimonials-03",
+   "title": "Témoignages avec étoiles",
+   "description": "Six avis notés cinq étoiles sur une grille quadrillée.",
+   "category": "blocs-temoignages",
+   "file": "blocks/testimonials-03/testimonials.tsx",
+   "files": [
+    "blocks/testimonials-03/testimonials.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-temoignages"
+  },
+  {
+   "slug": "testimonials-04",
+   "name": "calm-testimonials-04",
+   "title": "Témoignage en carrousel",
+   "description": "Un grand avis illustré à la fois, avec points de position.",
+   "category": "blocs-temoignages",
+   "file": "blocks/testimonials-04/testimonials.tsx",
+   "files": [
+    "blocks/testimonials-04/testimonials.tsx",
+    "primitives/carousel.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "embla-carousel-react",
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-temoignages"
+  },
+  {
+   "slug": "timeline-03",
+   "name": "calm-timeline-03",
+   "title": "Parcours professionnel",
+   "description": "Des postes successifs avec dates, description et compétences.",
+   "category": "blocs-chronologies",
+   "file": "blocks/timeline-03/timeline.tsx",
+   "files": [
+    "blocks/timeline-03/timeline.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-changelog"
+  },
+  {
+   "slug": "timeline-05",
+   "name": "calm-timeline-05",
+   "title": "Étapes d'un projet",
+   "description": "Sept étapes numérotées, les premières cochées.",
+   "category": "blocs-chronologies",
+   "file": "blocks/timeline-05/timeline.tsx",
+   "files": [
+    "blocks/timeline-05/timeline.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-changelog"
+  },
+  {
+   "slug": "timeline-06",
+   "name": "calm-timeline-06",
+   "title": "Historique des versions",
+   "description": "Des versions avec leur date, leur numéro et ce qui a changé.",
+   "category": "blocs-chronologies",
+   "file": "blocks/timeline-06/timeline.tsx",
+   "files": [
+    "blocks/timeline-06/timeline.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-changelog"
+  },
+  {
+   "slug": "banner-01",
+   "name": "calm-banner-01",
+   "title": "Bandeau de fin d'essai",
+   "description": "Une bande pleine largeur qui annonce la fin de la période d'essai.",
+   "category": "blocs-appels-action",
+   "file": "blocks/banner-01/banner.tsx",
+   "files": [
+    "blocks/banner-01/banner.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-appels"
+  },
+  {
+   "slug": "banner-02",
+   "name": "calm-banner-02",
+   "title": "Bandeau d'annonce",
+   "description": "Une nouveauté, son bouton et une croix pour fermer.",
+   "category": "blocs-appels-action",
+   "file": "blocks/banner-02/banner.tsx",
+   "files": [
+    "blocks/banner-02/banner.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-appels"
+  },
+  {
+   "slug": "banner-03",
+   "name": "calm-banner-03",
+   "title": "Bandeau de nouveauté",
+   "description": "Une annonce encadrée avec icône, bouton et fermeture.",
+   "category": "blocs-appels-action",
+   "file": "blocks/banner-03/banner.tsx",
+   "files": [
+    "blocks/banner-03/banner.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-appels"
+  },
+  {
+   "slug": "banner-04",
+   "name": "calm-banner-04",
+   "title": "Bandeau d'inscription",
+   "description": "Une invitation à créer un compte, ignorer ou s'inscrire.",
+   "category": "blocs-appels-action",
+   "file": "blocks/banner-04/banner.tsx",
+   "files": [
+    "blocks/banner-04/banner.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-appels"
+  },
+  {
+   "slug": "cta-01",
+   "name": "calm-cta-01",
+   "title": "Appel à télécharger l'application",
+   "description": "Un panneau sombre avec titre et bouton de téléchargement.",
+   "category": "blocs-appels-action",
+   "file": "blocks/cta-01/cta.tsx",
+   "files": [
+    "blocks/cta-01/cta.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-appels"
+  },
+  {
+   "slug": "cta-02",
+   "name": "calm-cta-02",
+   "title": "Appel à l'action illustré",
+   "description": "Un titre, un bouton et une illustration sur une trame.",
+   "category": "blocs-appels-action",
+   "file": "blocks/cta-02/cta.tsx",
+   "files": [
+    "blocks/cta-02/cta.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "preview": true,
+   "usage": "blocs-appels"
+  },
+  {
+   "slug": "cta-04",
+   "name": "calm-cta-04",
+   "title": "Appel à l'action centré",
+   "description": "Un symbole, un titre, un texte et un bouton dans une carte.",
+   "category": "blocs-appels-action",
+   "file": "blocks/cta-04/cta.tsx",
+   "files": [
+    "blocks/cta-04/cta.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-appels"
+  },
+  {
+   "slug": "carousel-block-01",
+   "name": "calm-carousel-block-01",
+   "title": "Carrousel de collection",
+   "description": "Une rangée d'objets qui défile, titre et « tout voir ».",
+   "category": "blocs-carrousels",
+   "file": "blocks/carousel-block-01/carousel.tsx",
+   "files": [
+    "blocks/carousel-block-01/carousel.tsx",
+    "primitives/carousel.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "embla-carousel-react",
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "m-carrousels"
+  },
+  {
+   "slug": "carousel-block-02",
+   "name": "calm-carousel-block-02",
+   "title": "Carrousel de collection en carte",
+   "description": "La même rangée dans une carte, flèches en haut.",
+   "category": "blocs-carrousels",
+   "file": "blocks/carousel-block-02/carousel.tsx",
+   "files": [
+    "blocks/carousel-block-02/carousel.tsx",
+    "primitives/carousel.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "embla-carousel-react",
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "m-carrousels"
+  },
+  {
+   "slug": "changelog-01",
+   "name": "calm-changelog-01",
+   "title": "Journal des nouveautés",
+   "description": "Des versions datées avec leurs ajouts et changements.",
+   "category": "blocs-chronologies",
+   "file": "blocks/changelog-01/changelog.tsx",
+   "files": [
+    "blocks/changelog-01/changelog.tsx",
+    "primitives/separator.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-changelog"
+  },
+  {
+   "slug": "changelog-02",
+   "name": "calm-changelog-02",
+   "title": "Journal des nouveautés en frise",
+   "description": "Les mêmes notes de version le long d'une ligne de temps.",
+   "category": "blocs-chronologies",
+   "file": "blocks/changelog-02/changelog.tsx",
+   "files": [
+    "blocks/changelog-02/changelog.tsx",
+    "primitives/separator.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-changelog"
+  },
+  {
+   "slug": "empty-state-01",
+   "name": "calm-empty-state-01",
+   "title": "Carte de projets vide",
+   "description": "Une carte sans projet, bouton créer et importer.",
+   "category": "blocs-erreurs",
+   "file": "blocks/empty-state-01/empty-state.tsx",
+   "files": [
+    "blocks/empty-state-01/empty-state.tsx",
+    "primitives/empty.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "class-variance-authority",
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "r-vides"
+  },
+  {
+   "slug": "empty-state-02",
+   "name": "calm-empty-state-02",
+   "title": "Tableau de factures vide",
+   "description": "Un tableau sans facture et ses boutons d'action.",
+   "category": "blocs-erreurs",
+   "file": "blocks/empty-state-02/empty-state.tsx",
+   "files": [
+    "blocks/empty-state-02/empty-state.tsx",
+    "primitives/empty.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "class-variance-authority",
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "r-vides"
+  },
+  {
+   "slug": "empty-state-03",
+   "name": "calm-empty-state-03",
+   "title": "Onglets de facturation vides",
+   "description": "Factures, paiements et abonnements, encore vides.",
+   "category": "blocs-erreurs",
+   "file": "blocks/empty-state-03/empty-state.tsx",
+   "files": [
+    "blocks/empty-state-03/empty-state.tsx",
+    "primitives/empty.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "class-variance-authority",
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "r-vides"
+  },
+  {
+   "slug": "empty-state-04",
+   "name": "calm-empty-state-04",
+   "title": "État vide à dossiers défilants",
+   "description": "Des dossiers qui défilent au-dessus d'un appel à créer.",
+   "category": "blocs-erreurs",
+   "file": "blocks/empty-state-04/empty-state.tsx",
+   "files": [
+    "blocks/empty-state-04/empty-state.tsx",
+    "blocks/empty-state-04/magicui/marquee.tsx",
+    "primitives/empty.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "class-variance-authority",
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "r-vides"
+  },
+  {
+   "slug": "keyboard-shortcuts-01",
+   "name": "calm-keyboard-shortcuts-01",
+   "title": "Liste de raccourcis clavier",
+   "description": "Quatorze actions et leurs combinaisons.",
+   "category": "blocs-raccourcis",
+   "file": "blocks/keyboard-shortcuts-01/keyboard-shortcuts.tsx",
+   "files": [
+    "blocks/keyboard-shortcuts-01/keyboard-shortcuts.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "preview": true,
+   "usage": "a-clavier"
+  },
+  {
+   "slug": "keyboard-shortcuts-03",
+   "name": "calm-keyboard-shortcuts-03",
+   "title": "Raccourcis clavier par rubriques",
+   "description": "Fichiers, navigation, édition, affichage, sélection, espace de travail.",
+   "category": "blocs-raccourcis",
+   "file": "blocks/keyboard-shortcuts-03/keyboard-shortcuts.tsx",
+   "files": [
+    "blocks/keyboard-shortcuts-03/keyboard-shortcuts.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "preview": true,
+   "usage": "a-clavier"
+  },
+  {
+   "slug": "keyboard-shortcuts-04",
+   "name": "calm-keyboard-shortcuts-04",
+   "title": "Grille de raccourcis clavier",
+   "description": "Huit rubriques de raccourcis en cases.",
+   "category": "blocs-raccourcis",
+   "file": "blocks/keyboard-shortcuts-04/keyboard-shortcuts.tsx",
+   "files": [
+    "blocks/keyboard-shortcuts-04/keyboard-shortcuts.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "preview": true,
+   "usage": "a-clavier"
+  },
+  {
+   "slug": "members-01",
+   "name": "calm-members-01",
+   "title": "Liste des membres",
+   "description": "Les membres d'une équipe, leur e-mail, leur rôle et leur date d'arrivée.",
+   "category": "blocs-comptes",
+   "file": "blocks/members-01/members.tsx",
+   "files": [
+    "blocks/members-01/members.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "preview": true,
+   "usage": "col-membres"
+  },
+  {
+   "slug": "members-02",
+   "name": "calm-members-02",
+   "title": "Liste des membres avec recherche",
+   "description": "La même liste avec une recherche et l'invitation.",
+   "category": "blocs-comptes",
+   "file": "blocks/members-02/members.tsx",
+   "files": [
+    "blocks/members-02/members.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "col-membres"
+  },
+  {
+   "slug": "members-03",
+   "name": "calm-members-03",
+   "title": "Membres en portraits",
+   "description": "Les membres d'une équipe en grille de portraits.",
+   "category": "blocs-comptes",
+   "file": "blocks/members-03/members.tsx",
+   "files": [
+    "blocks/members-03/members.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "col-membres"
+  },
+  {
+   "slug": "order-confirmation-01",
+   "name": "calm-order-confirmation-01",
+   "title": "Commande confirmée",
+   "description": "Une confirmation courte avec voir la commande et retour.",
+   "category": "blocs-parcours",
+   "file": "blocks/order-confirmation-01/order-confirmation.tsx",
+   "files": [
+    "blocks/order-confirmation-01/order-confirmation.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "co-produits"
+  },
+  {
+   "slug": "order-confirmation-02",
+   "name": "calm-order-confirmation-02",
+   "title": "Récapitulatif d'achat",
+   "description": "Les articles commandés, leurs prix et le total.",
+   "category": "blocs-parcours",
+   "file": "blocks/order-confirmation-02/order-confirmation.tsx",
+   "files": [
+    "blocks/order-confirmation-02/order-confirmation.tsx",
+    "primitives/separator.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "co-paiement"
+  },
+  {
+   "slug": "setup-guide-01",
+   "name": "calm-setup-guide-01",
+   "title": "Guide de mise en route",
+   "description": "Cinq étapes pour ouvrir un portail client, la première faite.",
+   "category": "blocs-parcours",
+   "file": "blocks/setup-guide-01/setup-guide.tsx",
+   "files": [
+    "blocks/setup-guide-01/setup-guide.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "ecrans-accueil"
+  },
+  {
+   "slug": "setup-guide-02",
+   "name": "calm-setup-guide-02",
+   "title": "Guide de mise en route avec barre",
+   "description": "Les étapes d'ouverture d'une boutique et leur progression.",
+   "category": "blocs-parcours",
+   "file": "blocks/setup-guide-02/setup-guide.tsx",
+   "files": [
+    "blocks/setup-guide-02/setup-guide.tsx",
+    "primitives/progress.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "ecrans-accueil"
+  },
+  {
+   "slug": "setup-guide-03",
+   "name": "calm-setup-guide-03",
+   "title": "Guide de mise en route détaillé",
+   "description": "Cinq étapes numérotées et décrites.",
+   "category": "blocs-parcours",
+   "file": "blocks/setup-guide-03/setup-guide.tsx",
+   "files": [
+    "blocks/setup-guide-03/setup-guide.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "ecrans-accueil"
+  },
+  {
+   "slug": "verification-01",
+   "name": "calm-verification-01",
+   "title": "Vérification de l'adresse e-mail",
+   "description": "Un code à six chiffres, un bouton vérifier et un lien pour le renvoyer.",
+   "category": "blocs-connexion",
+   "file": "blocks/verification-01/verification.tsx",
+   "files": [
+    "blocks/verification-01/verification.tsx",
+    "primitives/input-otp.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "input-otp",
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "preview": true,
+   "usage": "ecrans-connexion"
+  },
+  {
+   "slug": "features-08",
+   "name": "calm-features-08",
+   "title": "Fonctionnalités avec courbes",
+   "description": "Six cartes avec leur chiffre et une courbe de tendance.",
+   "category": "blocs-fonctionnalites",
+   "file": "blocks/features-08/features.tsx",
+   "files": [
+    "blocks/features-08/features.tsx",
+    "blocks/features-08/stats-card.tsx",
+    "primitives/chart.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react",
+    "recharts"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-fonctionnalites"
+  },
+  {
+   "slug": "features-09",
+   "name": "calm-features-09",
+   "title": "Fonctionnalités avec bouton",
+   "description": "Six cartes, chacune avec son lien « en savoir plus ».",
+   "category": "blocs-fonctionnalites",
+   "file": "blocks/features-09/features.tsx",
+   "files": [
+    "blocks/features-09/features.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-fonctionnalites"
+  },
+  {
+   "slug": "features-12",
+   "name": "calm-features-12",
+   "title": "Pourquoi nous choisir",
+   "description": "Trois arguments centrés, chacun avec son icône et son lien.",
+   "category": "blocs-fonctionnalites",
+   "file": "blocks/features-12/features.tsx",
+   "files": [
+    "blocks/features-12/features.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "preview": true,
+   "usage": "blocs-fonctionnalites"
+  },
+  {
+   "slug": "features-13",
+   "name": "calm-features-13",
+   "title": "Fonctionnalités en grille d'images",
+   "description": "Six cases illustrées, avec texte dans la première rangée.",
+   "category": "blocs-fonctionnalites",
+   "file": "blocks/features-13/features.tsx",
+   "files": [
+    "blocks/features-13/features.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-fonctionnalites"
+  },
+  {
+   "slug": "features-15",
+   "name": "calm-features-15",
+   "title": "Fonctionnalités avec appel à l'action",
+   "description": "Un titre, un bouton et six atouts dans un panneau.",
+   "category": "blocs-fonctionnalites",
+   "file": "blocks/features-15/features.tsx",
+   "files": [
+    "blocks/features-15/features.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-fonctionnalites"
+  },
+  {
+   "slug": "faq-07",
+   "name": "calm-faq-07",
+   "title": "Questions fréquentes à icônes",
+   "description": "Chaque question précédée de son icône.",
+   "category": "blocs-faq",
+   "file": "blocks/faq-07/faq.tsx",
+   "files": [
+    "blocks/faq-07/faq.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-faq"
+  },
+  {
+   "slug": "faq-08",
+   "name": "calm-faq-08",
+   "title": "Questions fréquentes par thème",
+   "description": "Des rubriques à gauche, leurs questions à droite.",
+   "category": "blocs-faq",
+   "file": "blocks/faq-08/faq.tsx",
+   "files": [
+    "blocks/faq-08/faq.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-faq"
+  },
+  {
+   "slug": "faq-09",
+   "name": "calm-faq-09",
+   "title": "Grille de réponses à icônes",
+   "description": "Toutes les réponses visibles, sur une grille quadrillée.",
+   "category": "blocs-faq",
+   "file": "blocks/faq-09/faq.tsx",
+   "files": [
+    "blocks/faq-09/faq.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "preview": true,
+   "usage": "blocs-faq"
+  },
+  {
+   "slug": "faq-11",
+   "name": "calm-faq-11",
+   "title": "Questions fréquentes encadrées",
+   "description": "Un accordéon bordé, icône dans une colonne à part.",
+   "category": "blocs-faq",
+   "file": "blocks/faq-11/faq.tsx",
+   "files": [
+    "blocks/faq-11/faq.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "preview": true,
+   "usage": "blocs-faq"
+  },
+  {
+   "slug": "footer-06",
+   "name": "calm-footer-06",
+   "title": "Pied de page en barre",
+   "description": "Une seule bande : nom, liens et réseaux.",
+   "category": "blocs-pieds-de-page",
+   "file": "blocks/footer-06/footer.tsx",
+   "files": [
+    "blocks/footer-06/footer.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-pieds"
+  },
+  {
+   "slug": "pricing-04",
+   "name": "calm-pricing-04",
+   "title": "Tarifs avec formule populaire",
+   "description": "Trois formules à paiement unique, la plus choisie encadrée.",
+   "category": "blocs-tarifs",
+   "file": "blocks/pricing-04/pricing.tsx",
+   "files": [
+    "blocks/pricing-04/pricing.tsx",
+    "primitives/separator.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-tarifs"
+  },
+  {
+   "slug": "stats-03",
+   "name": "calm-stats-03",
+   "title": "Chiffres clés encadrés",
+   "description": "Trois chiffres dans une bande à cases.",
+   "category": "blocs-chiffres",
+   "file": "blocks/stats-03/stats.tsx",
+   "files": [
+    "blocks/stats-03/stats.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-chiffres"
+  },
+  {
+   "slug": "stats-04",
+   "name": "calm-stats-04",
+   "title": "Chiffres clés à icônes",
+   "description": "Trois chiffres, chacun sous son icône.",
+   "category": "blocs-chiffres",
+   "file": "blocks/stats-04/stats.tsx",
+   "files": [
+    "blocks/stats-04/stats.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-chiffres"
+  },
+  {
+   "slug": "stats-05",
+   "name": "calm-stats-05",
+   "title": "Chiffres clés en mosaïque",
+   "description": "Cinq chiffres et une illustration dans des cases teintées.",
+   "category": "blocs-chiffres",
+   "file": "blocks/stats-05/stats.tsx",
+   "files": [
+    "blocks/stats-05/stats.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-chiffres"
+  },
+  {
+   "slug": "stats-07",
+   "name": "calm-stats-07",
+   "title": "Chiffres clés en cartes illustrées",
+   "description": "Trois pourcentages avec un symbole au-dessus.",
+   "category": "blocs-chiffres",
+   "file": "blocks/stats-07/stats.tsx",
+   "files": [
+    "blocks/stats-07/stats.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-chiffres"
+  },
+  {
+   "slug": "stats-09",
+   "name": "calm-stats-09",
+   "title": "Chiffres clés avec texte",
+   "description": "Un titre et un bouton à gauche, trois chiffres à droite.",
+   "category": "blocs-chiffres",
+   "file": "blocks/stats-09/stats.tsx",
+   "files": [
+    "blocks/stats-09/stats.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-chiffres"
+  },
+  {
+   "slug": "stats-10",
+   "name": "calm-stats-10",
+   "title": "Chiffres clés centrés",
+   "description": "Trois chiffres en ligne sous un titre.",
+   "category": "blocs-chiffres",
+   "file": "blocks/stats-10/stats.tsx",
+   "files": [
+    "blocks/stats-10/stats.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-chiffres"
+  },
+  {
+   "slug": "team-06",
+   "name": "calm-team-06",
+   "title": "Équipe en grands portraits",
+   "description": "Huit portraits détourés, nom et rôle dessous.",
+   "category": "blocs-equipe",
+   "file": "blocks/team-06/team.tsx",
+   "files": [
+    "blocks/team-06/team.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-equipe"
+  },
+  {
+   "slug": "team-07",
+   "name": "calm-team-07",
+   "title": "Équipe en grille quadrillée",
+   "description": "Des portraits séparés par des filets, avec liens.",
+   "category": "blocs-equipe",
+   "file": "blocks/team-07/team.tsx",
+   "files": [
+    "blocks/team-07/team.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-equipe"
+  },
+  {
+   "slug": "team-10",
+   "name": "calm-team-10",
+   "title": "Équipe en carrousel",
+   "description": "Des membres qui défilent, avec points de position.",
+   "category": "blocs-equipe",
+   "file": "blocks/team-10/team.tsx",
+   "files": [
+    "blocks/team-10/team.tsx",
+    "primitives/carousel.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "embla-carousel-react",
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-equipe"
+  },
+  {
+   "slug": "team-11",
+   "name": "calm-team-11",
+   "title": "Équipe en liste compacte",
+   "description": "Des membres en trois colonnes, petit portrait et rôle.",
+   "category": "blocs-equipe",
+   "file": "blocks/team-11/team.tsx",
+   "files": [
+    "blocks/team-11/team.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-equipe"
+  },
+  {
+   "slug": "team-12",
+   "name": "calm-team-12",
+   "title": "Équipe en tableau avec place libre",
+   "description": "Des membres en grille et une case « votre nom ».",
+   "category": "blocs-equipe",
+   "file": "blocks/team-12/team.tsx",
+   "files": [
+    "blocks/team-12/team.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "preview": true,
+   "usage": "blocs-equipe"
+  },
+  {
+   "slug": "testimonials-05",
+   "name": "calm-testimonials-05",
+   "title": "Témoignages à guillemets",
+   "description": "Six avis précédés de grands guillemets, auteur et entreprise.",
+   "category": "blocs-temoignages",
+   "file": "blocks/testimonials-05/testimonials.tsx",
+   "files": [
+    "blocks/testimonials-05/testimonials.tsx",
+    "primitives/separator.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-temoignages"
+  },
+  {
+   "slug": "testimonials-07",
+   "name": "calm-testimonials-07",
+   "title": "Témoignage unique en diaporama",
+   "description": "Un avis en grand à côté d'un portrait, flèches et points.",
+   "category": "blocs-temoignages",
+   "file": "blocks/testimonials-07/testimonials.tsx",
+   "files": [
+    "blocks/testimonials-07/testimonials.tsx",
+    "primitives/carousel.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "embla-carousel-react",
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-temoignages"
+  },
+  {
+   "slug": "testimonials-08",
+   "name": "calm-testimonials-08",
+   "title": "Témoignages en mosaïque",
+   "description": "Des avis de longueurs différentes en colonnes décalées.",
+   "category": "blocs-temoignages",
+   "file": "blocks/testimonials-08/testimonials.tsx",
+   "files": [
+    "blocks/testimonials-08/testimonials.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-temoignages"
+  },
+  {
+   "slug": "blog-04",
+   "name": "calm-blog-04",
+   "title": "Grille d'articles à étiquettes",
+   "description": "Des articles avec plusieurs étiquettes et un lien « lire l'article ».",
+   "category": "blocs-blog",
+   "file": "blocks/blog-04/blog.tsx",
+   "files": [
+    "blocks/blog-04/blog.tsx",
+    "primitives/separator.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-blog"
+  },
+  {
+   "slug": "blog-05",
+   "name": "calm-blog-05",
+   "title": "Page d'accueil de blog",
+   "description": "Une liste d'articles sur deux colonnes, inscription à la lettre et « charger plus ».",
+   "category": "blocs-blog",
+   "file": "blocks/blog-05/blog.tsx",
+   "files": [
+    "blocks/blog-05/blog.tsx",
+    "primitives/separator.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-blog"
+  },
+  {
+   "slug": "not-found-01",
+   "name": "calm-not-found-01",
+   "title": "Page 404 simple",
+   "description": "Un titre, une phrase et deux boutons.",
+   "category": "blocs-erreurs",
+   "file": "blocks/not-found-01/not-found.tsx",
+   "files": [
+    "blocks/not-found-01/not-found.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-erreurs"
+  },
+  {
+   "slug": "not-found-02",
+   "name": "calm-not-found-02",
+   "title": "Page 404 avec liens utiles",
+   "description": "Un grand 404 et cinq pages où aller.",
+   "category": "blocs-erreurs",
+   "file": "blocks/not-found-02/not-found.tsx",
+   "files": [
+    "blocks/not-found-02/not-found.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-erreurs"
+  },
+  {
+   "slug": "not-found-04",
+   "name": "calm-not-found-04",
+   "title": "Page 404 avec recherche",
+   "description": "Une recherche pour retrouver la page.",
+   "category": "blocs-erreurs",
+   "file": "blocks/not-found-04/not-found.tsx",
+   "files": [
+    "blocks/not-found-04/not-found.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-erreurs"
+  },
+  {
+   "slug": "not-found-05",
+   "name": "calm-not-found-05",
+   "title": "Page 404 minimale",
+   "description": "Une phrase et un bouton de retour.",
+   "category": "blocs-erreurs",
+   "file": "blocks/not-found-05/not-found.tsx",
+   "files": [
+    "blocks/not-found-05/not-found.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-erreurs"
+  },
+  {
+   "slug": "not-found-06",
+   "name": "calm-not-found-06",
+   "title": "Page 404 avec cartes de liens",
+   "description": "Quatre pages proposées en cartes.",
+   "category": "blocs-erreurs",
+   "file": "blocks/not-found-06/not-found.tsx",
+   "files": [
+    "blocks/not-found-06/not-found.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-erreurs"
+  },
+  {
+   "slug": "not-found-07",
+   "name": "calm-not-found-07",
+   "title": "Page 404 décalée",
+   "description": "Un 404 en relief et un texte qui s'amuse du vide.",
+   "category": "blocs-erreurs",
+   "file": "blocks/not-found-07/not-found.tsx",
+   "files": [
+    "blocks/not-found-07/not-found.tsx",
+    "blocks/not-found-07/glitch-text.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-erreurs"
+  },
+  {
+   "slug": "not-found-08",
+   "name": "calm-not-found-08",
+   "title": "Page 404 en filigrane",
+   "description": "Un 404 géant en fond, le message par-dessus.",
+   "category": "blocs-erreurs",
+   "file": "blocks/not-found-08/not-found.tsx",
+   "files": [
+    "blocks/not-found-08/not-found.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-erreurs"
+  }
+ ]
+}

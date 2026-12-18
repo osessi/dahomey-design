@@ -1,0 +1,1016 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dahomey",
+  "homepage": "https://design.dahomey.dev",
+  "items": [
+    {
+      "name": "mega-menu",
+      "type": "registry:ui",
+      "title": "Mega menu",
+      "description": "A mega menu: a trigger that opens a wide panel with featured cards (icon tile, title, line, numbered index) beside columns of links, and a footer line. Hover with a fine pointer and a short grace delay, click everywhere; Escape and a click outside close it, focus back on the trigger; Arrow Down opens on the first link and arrows move through them. Tinted surfaces, no coloured shadows.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/refined/refined-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/mega-menu.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/mega-menu.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#64655b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#8c8f84"
+        }
+      },
+      "meta": {
+        "title": "Mega menu",
+        "description": "A mega menu: a trigger that opens a wide panel with featured cards (icon tile, title, line, numbered index) beside columns of links, and a footer line. Hover with a fine pointer and a short grace delay, click everywhere; Escape and a click outside close it, focus back on the trigger; Arrow Down opens on the first link and arrows move through them. Tinted surfaces, no coloured shadows.",
+        "category": "blocs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-14",
+        "tags": [
+          "navigation",
+          "mega menu",
+          "menu",
+          "header",
+          "dropdown"
+        ]
+      }
+    },
+    {
+      "name": "flowing-menu",
+      "type": "registry:ui",
+      "title": "Flowing menu",
+      "description": "A menu of full-width bands: on hover a band in the theme colour slides in from the edge the pointer came through (top or bottom) and runs a ticker of the item's words, then leaves by the exit edge. Keyboard focus brings it from the top; fades and stands still under prefers-reduced-motion. Written from the behaviour, no third-party code.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/refined/refined-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/refined-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/flowing-menu.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/flowing-menu.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#64655b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#8c8f84"
+        }
+      },
+      "meta": {
+        "title": "Flowing menu",
+        "description": "A menu of full-width bands: on hover a band in the theme colour slides in from the edge the pointer came through (top or bottom) and runs a ticker of the item's words, then leaves by the exit edge. Keyboard focus brings it from the top; fades and stands still under prefers-reduced-motion. Written from the behaviour, no third-party code.",
+        "category": "blocs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-14",
+        "tags": [
+          "navigation",
+          "menu",
+          "marquee",
+          "hover"
+        ]
+      }
+    },
+    {
+      "name": "back-to-top",
+      "type": "registry:ui",
+      "title": "Back to top",
+      "description": "A back-to-top button that appears past a scroll threshold; its ring fills with the share of the page read and the percentage shows on hover. Scrolls up smoothly (at once under prefers-reduced-motion) and hands focus to a target so keyboard users start over. Window or scrolling container; inert while hidden.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/refined/refined-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/refined-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/back-to-top.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/back-to-top.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#64655b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#8c8f84"
+        }
+      },
+      "meta": {
+        "title": "Back to top",
+        "description": "A back-to-top button that appears past a scroll threshold; its ring fills with the share of the page read and the percentage shows on hover. Scrolls up smoothly (at once under prefers-reduced-motion) and hands focus to a target so keyboard users start over. Window or scrolling container; inert while hidden.",
+        "category": "composants",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-14",
+        "tags": [
+          "scroll",
+          "back to top",
+          "progress",
+          "button"
+        ]
+      }
+    },
+    {
+      "name": "banner",
+      "type": "registry:ui",
+      "title": "Banner",
+      "description": "A full-width strip for a site or an app: a short tag, one sentence, an action and a close button that can be remembered in localStorage, tinted by its tone with a hairline under it. An optional row of ticks reads as a progress bar. TrialBanner counts the days left in a trial (a started day counts), one tick per day, its tone tightening in the last week and the last three days.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/refined/refined-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/refined-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/banner.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/banner.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#64655b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#8c8f84"
+        }
+      },
+      "meta": {
+        "title": "Banner",
+        "description": "A full-width strip for a site or an app: a short tag, one sentence, an action and a close button that can be remembered in localStorage, tinted by its tone with a hairline under it. An optional row of ticks reads as a progress bar. TrialBanner counts the days left in a trial (a started day counts), one tick per day, its tone tightening in the last week and the last three days.",
+        "category": "composants",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-14",
+        "tags": [
+          "banner",
+          "announcement",
+          "trial",
+          "alert"
+        ]
+      }
+    },
+    {
+      "name": "impersonation-banner",
+      "type": "registry:ui",
+      "title": "Impersonation banner",
+      "description": "The strip an admin sees while acting as someone else: initials, name, email and role, a clock of the session read out in words on focus, an optional read-only flag and one way back that waits for the exit to finish. A hatched rule in the warning tone keeps it apart from the app's chrome.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/refined/refined-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/refined-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/impersonation-banner.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/impersonation-banner.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#64655b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#8c8f84"
+        }
+      },
+      "meta": {
+        "title": "Impersonation banner",
+        "description": "The strip an admin sees while acting as someone else: initials, name, email and role, a clock of the session read out in words on focus, an optional read-only flag and one way back that waits for the exit to finish. A hatched rule in the warning tone keeps it apart from the app's chrome.",
+        "category": "composants",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-14",
+        "tags": [
+          "admin",
+          "impersonation",
+          "support",
+          "banner"
+        ]
+      }
+    },
+    {
+      "name": "hero-3d",
+      "type": "registry:ui",
+      "title": "Hero with 3D bot",
+      "description": "A hero built around a living 3D bot (bot-3d): eyebrow, title, sentence, two actions and a line of facts beside the bot on a measured stage (fine grid, centre marks, a crosshair that follows the pointer with its coordinates) and a radio group that makes it idle, listen, think or speak. Stacks under 768 px of width.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/bot-3d.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/refined/refined-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/hero-3d.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/hero-3d.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#64655b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#8c8f84"
+        }
+      },
+      "meta": {
+        "title": "Hero with 3D bot",
+        "description": "A hero built around a living 3D bot (bot-3d): eyebrow, title, sentence, two actions and a line of facts beside the bot on a measured stage (fine grid, centre marks, a crosshair that follows the pointer with its coordinates) and a radio group that makes it idle, listen, think or speak. Stacks under 768 px of width.",
+        "category": "sections",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-14",
+        "tags": [
+          "hero",
+          "3d",
+          "bot",
+          "assistant",
+          "landing"
+        ]
+      }
+    },
+    {
+      "name": "pain-points",
+      "type": "registry:ui",
+      "title": "Pain points",
+      "description": "A « say goodbye to… » section: the heading names one chore at a time and strikes it with a drawn line; a ruled grid lists every chore with what covers it. Hovering or focusing a cell shows it and holds the turn. Paused off screen; still under prefers-reduced-motion; the heading carries every chore for screen readers.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/refined/refined-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/refined-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/pain-points.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/pain-points.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#64655b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#8c8f84"
+        }
+      },
+      "meta": {
+        "title": "Pain points",
+        "description": "A « say goodbye to… » section: the heading names one chore at a time and strikes it with a drawn line; a ruled grid lists every chore with what covers it. Hovering or focusing a cell shows it and holds the turn. Paused off screen; still under prefers-reduced-motion; the heading carries every chore for screen readers.",
+        "category": "sections",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-14",
+        "tags": [
+          "features",
+          "landing",
+          "before after",
+          "pain points"
+        ]
+      }
+    },
+    {
+      "name": "cta-stages",
+      "type": "registry:ui",
+      "title": "Closing CTA with stages",
+      "description": "The closing call to action: eyebrow, large title, sentence, a primary action and a quiet link in a hairline frame with corner ticks and ruled margins; under them the customer's path lights up stage by stage along a numbered track with a counter. Paused off screen and in a hidden tab; full and still under prefers-reduced-motion.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/refined/refined-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/refined-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/cta-stages.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/cta-stages.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#64655b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#8c8f84"
+        }
+      },
+      "meta": {
+        "title": "Closing CTA with stages",
+        "description": "The closing call to action: eyebrow, large title, sentence, a primary action and a quiet link in a hairline frame with corner ticks and ruled margins; under them the customer's path lights up stage by stage along a numbered track with a counter. Paused off screen and in a hidden tab; full and still under prefers-reduced-motion.",
+        "category": "sections",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-14",
+        "tags": [
+          "cta",
+          "call to action",
+          "closing",
+          "steps"
+        ]
+      }
+    },
+    {
+      "name": "trust-seals",
+      "type": "registry:ui",
+      "title": "Trust seals",
+      "description": "A strip of round seals: words running round a graduated ring, a short label in the middle and a caption below, drawn in the text colour with one accent so they never borrow an authority's badge. The ring turns a third on hover or focus; seals can be links.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/refined/refined-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/refined-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/trust-seals.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/trust-seals.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#64655b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#8c8f84"
+        }
+      },
+      "meta": {
+        "title": "Trust seals",
+        "description": "A strip of round seals: words running round a graduated ring, a short label in the middle and a caption below, drawn in the text colour with one accent so they never borrow an authority's badge. The ring turns a third on hover or focus; seals can be links.",
+        "category": "sections",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-14",
+        "tags": [
+          "trust",
+          "seals",
+          "security",
+          "compliance",
+          "badges"
+        ]
+      }
+    },
+    {
+      "name": "orbit-showcase",
+      "type": "registry:ui",
+      "title": "Orbit showcase",
+      "description": "A core and three to six round cards riding a graduated ring that turns slowly, a dashed inner ring turning the other way, the cards kept upright by counter-rotation. Hovering or focusing a card stops the turn and writes its description in the core (a polite live region). Paused off screen; still under prefers-reduced-motion.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/refined/refined-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/refined-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/orbit-showcase.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/orbit-showcase.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#64655b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#8c8f84"
+        }
+      },
+      "meta": {
+        "title": "Orbit showcase",
+        "description": "A core and three to six round cards riding a graduated ring that turns slowly, a dashed inner ring turning the other way, the cards kept upright by counter-rotation. Hovering or focusing a card stops the turn and writes its description in the core (a polite live region). Paused off screen; still under prefers-reduced-motion.",
+        "category": "sections",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-14",
+        "tags": [
+          "hero",
+          "orbit",
+          "pillars",
+          "features"
+        ]
+      }
+    },
+    {
+      "name": "live-card",
+      "type": "registry:ui",
+      "title": "Live card",
+      "description": "A small live card for a hero: a live dot, a tag, then one entry at a time (calendar leaf with day and time, title, status with the rosette, person). Turns to the next entry while a segmented bar fills, lines arriving one by one; pauses on hover, focus, off screen and with its own pause button; first entry, still, under prefers-reduced-motion.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/refined/refined-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/refined-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/live-card.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/live-card.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#64655b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#8c8f84"
+        }
+      },
+      "meta": {
+        "title": "Live card",
+        "description": "A small live card for a hero: a live dot, a tag, then one entry at a time (calendar leaf with day and time, title, status with the rosette, person). Turns to the next entry while a segmented bar fills, lines arriving one by one; pauses on hover, focus, off screen and with its own pause button; first entry, still, under prefers-reduced-motion.",
+        "category": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-14",
+        "tags": [
+          "hero",
+          "live",
+          "meeting",
+          "card",
+          "ticker"
+        ]
+      }
+    },
+    {
+      "name": "page-glyph",
+      "type": "registry:ui",
+      "title": "Page glyph",
+      "description": "A page's glyph: its icon on a tile tinted with its section colour (primary, brand-2, brand-3 or neutral) and a hairline in the tone. On appear four corner ticks close in and a playable icon (any { start, stop } handle, such as Dahomey's animated icons) plays once, again on hover. Never grows, never glows; decorative unless labelled.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/refined/page-glyph.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/page-glyph.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#64655b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#8c8f84"
+        }
+      },
+      "meta": {
+        "title": "Page glyph",
+        "description": "A page's glyph: its icon on a tile tinted with its section colour (primary, brand-2, brand-3 or neutral) and a hairline in the tone. On appear four corner ticks close in and a playable icon (any { start, stop } handle, such as Dahomey's animated icons) plays once, again on hover. Never grows, never glows; decorative unless labelled.",
+        "category": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-14",
+        "tags": [
+          "icon",
+          "tile",
+          "page",
+          "glyph"
+        ]
+      }
+    },
+    {
+      "name": "step-list",
+      "type": "registry:ui",
+      "title": "Step list",
+      "description": "A numbered list of steps whose rows turn over to the theme colour: a fill wipes in from the left on hover and keyboard focus and stays on the chosen step, whose description opens. Rows are buttons with aria-current=\"step\"; arrows, Home and End move between them. Controlled or not.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/refined/refined-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/step-list.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/step-list.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#64655b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#8c8f84"
+        }
+      },
+      "meta": {
+        "title": "Step list",
+        "description": "A numbered list of steps whose rows turn over to the theme colour: a fill wipes in from the left on hover and keyboard focus and stays on the chosen step, whose description opens. Rows are buttons with aria-current=\"step\"; arrows, Home and End move between them. Controlled or not.",
+        "category": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-14",
+        "tags": [
+          "steps",
+          "list",
+          "onboarding",
+          "hover"
+        ]
+      }
+    },
+    {
+      "name": "mockup-pipeline",
+      "type": "registry:ui",
+      "title": "Mockup: sales pipeline",
+      "description": "A product mockup that plays by itself: every step a scripted deal glides to its next column, column totals and the won amount update, won deals carry the rosette. Laid out at a design width and scaled down to fit; an image for assistive tech. Paused off screen and in a hidden tab; the end of the script, still, under prefers-reduced-motion.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/refined/refined-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/refined-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/mockup-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/mockup-frame.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/mockup-pipeline.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/mockup-pipeline.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#64655b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#8c8f84"
+        }
+      },
+      "meta": {
+        "title": "Mockup: sales pipeline",
+        "description": "A product mockup that plays by itself: every step a scripted deal glides to its next column, column totals and the won amount update, won deals carry the rosette. Laid out at a design width and scaled down to fit; an image for assistive tech. Paused off screen and in a hidden tab; the end of the script, still, under prefers-reduced-motion.",
+        "category": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-14",
+        "tags": [
+          "mockup",
+          "product",
+          "pipeline",
+          "crm",
+          "animated"
+        ]
+      }
+    },
+    {
+      "name": "mockup-invoice",
+      "type": "registry:ui",
+      "title": "Mockup: invoice",
+      "description": "A product mockup of an invoice that writes itself: lines arrive one by one while the total climbs, then it is sent, then paid (the status turns to the rosette), then it starts over. Integer minor units; scaled to fit; an image for assistive tech; paused off screen; the paid invoice, still, under prefers-reduced-motion.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/refined/refined-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/refined-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/mockup-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/mockup-frame.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/mockup-invoice.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/mockup-invoice.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#64655b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#8c8f84"
+        }
+      },
+      "meta": {
+        "title": "Mockup: invoice",
+        "description": "A product mockup of an invoice that writes itself: lines arrive one by one while the total climbs, then it is sent, then paid (the status turns to the rosette), then it starts over. Integer minor units; scaled to fit; an image for assistive tech; paused off screen; the paid invoice, still, under prefers-reduced-motion.",
+        "category": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-14",
+        "tags": [
+          "mockup",
+          "product",
+          "invoice",
+          "animated"
+        ]
+      }
+    },
+    {
+      "name": "mockup-workflow",
+      "type": "registry:ui",
+      "title": "Mockup: workflow run",
+      "description": "A product mockup of an automation run: a column of nodes joined by a rule that a pulse travels along; each node lights while it works, earns the rosette and writes its line in the run log, and the run is stamped before the next one starts. Scaled to fit; an image for assistive tech; paused off screen; a finished run, still, under prefers-reduced-motion.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/refined/refined-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/refined-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/refined-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/mockup-frame.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/mockup-frame.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/refined/mockup-workflow.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/refined/mockup-workflow.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#64655b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b",
+          "faint": "#8c8f84"
+        }
+      },
+      "meta": {
+        "title": "Mockup: workflow run",
+        "description": "A product mockup of an automation run: a column of nodes joined by a rule that a pulse travels along; each node lights while it works, earns the rosette and writes its line in the run log, and the run is stamped before the next one starts. Scaled to fit; an image for assistive tech; paused off screen; a finished run, still, under prefers-reduced-motion.",
+        "category": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-14",
+        "tags": [
+          "mockup",
+          "product",
+          "automation",
+          "workflow",
+          "animated"
+        ]
+      }
+    }
+  ]
+}

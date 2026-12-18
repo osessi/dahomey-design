@@ -1,0 +1,207 @@
+/*
+ * Dahomey Design colour tokens.
+ *
+ * Variable names follow shadcn/ui so Dahomey components sit next to stock
+ * shadcn components. `--secondary`, `--muted` and `--accent` are neutral
+ * surfaces; the brand colours are `--primary`, `--brand-2` and `--brand-3`.
+ *
+ * <html> carries `data-theme` (dark | light) and `data-preset` (one of the ten
+ * themes). A custom palette is set as inline variables on <html>, which wins
+ * over the preset rules below. Keep the preset values in sync with
+ * lib/theme/presets.ts (enforced by lib/theme/tokens.test.ts).
+ */
+
+:root,
+[data-theme="dark"] {
+  color-scheme: dark;
+  --background: #0d0e0b;
+  --foreground: #f5f6f0;
+  --surface-1: #151610;
+  --surface-2: #1d1f18;
+  --surface-3: #25271f;
+  --card: var(--surface-1);
+  --card-foreground: var(--foreground);
+  --popover: var(--surface-1);
+  --popover-foreground: var(--foreground);
+  --secondary: var(--surface-2);
+  --secondary-foreground: var(--foreground);
+  --muted: var(--surface-2);
+  --muted-foreground: #9da095;
+  /* Quiet labels (counts, hints, file names): 4.5:1 on the background and surfaces 1 to 3. */
+  --faint: #8c8f84;
+  --accent: var(--surface-3);
+  --accent-foreground: var(--foreground);
+  --destructive: #e5484d;
+  --border: rgb(245 246 240 / 0.08);
+  --input: rgb(245 246 240 / 0.12);
+  --ring: var(--primary);
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+  --background: #f8f8f5;
+  --foreground: #171714;
+  --surface-1: #ffffff;
+  --surface-2: #efeee8;
+  --surface-3: #e6e4dc;
+  --card: var(--surface-1);
+  --card-foreground: var(--foreground);
+  --popover: var(--surface-1);
+  --popover-foreground: var(--foreground);
+  --secondary: var(--surface-2);
+  --secondary-foreground: var(--foreground);
+  --muted: var(--surface-2);
+  --muted-foreground: #5f6058;
+  --faint: #64655b;
+  --accent: var(--surface-3);
+  --accent-foreground: var(--foreground);
+  --destructive: #d93036;
+  --border: rgb(23 23 20 / 0.08);
+  --input: rgb(23 23 20 / 0.14);
+  --ring: var(--primary);
+}
+
+:root {
+  /* 8px; the Tailwind scale derives 6px (sm) and 12px (lg) from it. */
+  --radius: 8px;
+}
+
+/* Latérite */
+[data-preset="laterite"] {
+  --primary: #c4521a;
+  --primary-foreground: #ffffff;
+  --brand-2: #6f60e6;
+  --brand-3: #3d9a8b;
+}
+[data-theme="light"][data-preset="laterite"] {
+  --primary: #c4521a;
+  --primary-foreground: #ffffff;
+  --brand-2: #6f60e6;
+  --brand-3: #3d9a8b;
+}
+
+/* Kente */
+[data-preset="kente"] {
+  --primary: #238052;
+  --primary-foreground: #ffffff;
+  --brand-2: #d4542f;
+  --brand-3: #e0b13b;
+}
+[data-theme="light"][data-preset="kente"] {
+  --primary: #238052;
+  --primary-foreground: #ffffff;
+  --brand-2: #d4542f;
+  --brand-3: #e0b13b;
+}
+
+/* Ouidah */
+[data-preset="ouidah"] {
+  --primary: #3172e0;
+  --primary-foreground: #ffffff;
+  --brand-2: #36a7a0;
+  --brand-3: #e0692b;
+}
+[data-theme="light"][data-preset="ouidah"] {
+  --primary: #3172e0;
+  --primary-foreground: #ffffff;
+  --brand-2: #36a7a0;
+  --brand-3: #e0692b;
+}
+
+/* Encre */
+[data-preset="encre"] {
+  --primary: #e9eef2;
+  --primary-foreground: #0d0e0b;
+  --brand-2: #9aa6b2;
+  --brand-3: #6f60e6;
+}
+[data-theme="light"][data-preset="encre"] {
+  --primary: #14171a;
+  --primary-foreground: #ffffff;
+  --brand-2: #9aa6b2;
+  --brand-3: #6f60e6;
+}
+
+/* Indigo */
+[data-preset="indigo"] {
+  --primary: #6f60e6;
+  --primary-foreground: #ffffff;
+  --brand-2: #3d9a8b;
+  --brand-3: #d4542f;
+}
+[data-theme="light"][data-preset="indigo"] {
+  --primary: #5b4bd6;
+  --primary-foreground: #ffffff;
+  --brand-2: #3d9a8b;
+  --brand-3: #d4542f;
+}
+
+/* Abomey */
+[data-preset="abomey"] {
+  --primary: #d0402f;
+  --primary-foreground: #ffffff;
+  --brand-2: #2f7d5b;
+  --brand-3: #3a5fb0;
+}
+[data-theme="light"][data-preset="abomey"] {
+  --primary: #b3301f;
+  --primary-foreground: #ffffff;
+  --brand-2: #2f7d5b;
+  --brand-3: #3a5fb0;
+}
+
+/* Ganvié */
+[data-preset="ganvie"] {
+  --primary: #1f9bb0;
+  --primary-foreground: #0d0e0b;
+  --brand-2: #8a6a4f;
+  --brand-3: #3172e0;
+}
+[data-theme="light"][data-preset="ganvie"] {
+  --primary: #13788a;
+  --primary-foreground: #ffffff;
+  --brand-2: #8a6a4f;
+  --brand-3: #3172e0;
+}
+
+/* Sahel */
+[data-preset="sahel"] {
+  --primary: #c98552;
+  --primary-foreground: #0d0e0b;
+  --brand-2: #5f8a8b;
+  --brand-3: #8c4a3a;
+}
+[data-theme="light"][data-preset="sahel"] {
+  --primary: #9a5a2c;
+  --primary-foreground: #ffffff;
+  --brand-2: #5f8a8b;
+  --brand-3: #8c4a3a;
+}
+
+/* Baobab */
+[data-preset="baobab"] {
+  --primary: #7f9a3d;
+  --primary-foreground: #0d0e0b;
+  --brand-2: #8a6a4f;
+  --brand-3: #c27a4a;
+}
+[data-theme="light"][data-preset="baobab"] {
+  --primary: #5f7a24;
+  --primary-foreground: #ffffff;
+  --brand-2: #8a6a4f;
+  --brand-3: #c27a4a;
+}
+
+/* Nuit */
+[data-preset="nuit"] {
+  --primary: #9aa7ff;
+  --primary-foreground: #0d0e0b;
+  --brand-2: #6f60e6;
+  --brand-3: #36a7a0;
+}
+[data-theme="light"][data-preset="nuit"] {
+  --primary: #2b2a6b;
+  --primary-foreground: #ffffff;
+  --brand-2: #6f60e6;
+  --brand-3: #36a7a0;
+}

@@ -1,0 +1,42 @@
+/*
+ * mdxcn palette and frame utilities, from mdxcn (https://mdxcn.dev).
+ * Copyright (c) 2026 Keshav Bagaade. MIT licence. Adapted for Dahomey Design: the --graph-* palette on Dahomey tokens. See THIRD_PARTY.md.
+ */
+@theme inline {
+  --color-graph-accent: var(--graph-accent);
+  --color-graph-accent-2: var(--graph-accent-2);
+  --color-graph-accent-3: var(--graph-accent-3);
+  --color-graph-frame: var(--graph-frame);
+  --color-graph-muted: var(--graph-muted);
+  --color-graph-faint: var(--graph-faint);
+  --color-contrast-14: var(--contrast-14);
+  --color-contrast-23: var(--contrast-23);
+  --color-contrast-45: var(--contrast-45);
+  --color-contrast-70: var(--contrast-70);
+}
+:root {
+  --graph-accent: color-mix(in oklab, var(--primary) 72%, var(--foreground));
+  --graph-accent-2: var(--brand-2, oklch(0.58 0.14 70));
+  --graph-accent-3: var(--brand-3, oklch(0.5 0.12 165));
+  --graph-frame: color-mix(in oklab, var(--foreground) 34%, transparent);
+  --graph-muted: var(--muted-foreground);
+  --graph-faint: color-mix(in oklab, var(--foreground) 16%, transparent);
+  --contrast-14: color-mix(in oklab, var(--foreground) 14%, var(--background));
+  --contrast-23: color-mix(in oklab, var(--foreground) 23%, var(--background));
+  --contrast-45: color-mix(in oklab, var(--foreground) 55%, var(--background));
+  --contrast-70: color-mix(in oklab, var(--foreground) 80%, var(--background));
+}
+@utility graph-frame {
+  background-image: repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px), repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px);
+  background-repeat: repeat-x, repeat-y, repeat-x, repeat-y;
+  background-position: 0 0, 100% 0, 0 100%, 0 0;
+  background-size: 100% 1px, 1px 100%, 100% 1px, 1px 100%;
+}
+@utility graph-rule {
+  height: 1px;
+  background-image: repeating-linear-gradient(to right, var(--graph-frame) 0 2px, transparent 2px 7px);
+}
+@utility graph-rule-y {
+  width: 1px;
+  background-image: repeating-linear-gradient(to bottom, var(--graph-frame) 0 2px, transparent 2px 7px);
+}

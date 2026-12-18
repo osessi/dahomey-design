@@ -1,0 +1,934 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dahomey",
+  "homepage": "https://design.dahomey.dev",
+  "items": [
+    {
+      "name": "diagram",
+      "type": "registry:ui",
+      "title": "Diagram",
+      "description": "The diagram engine: line diagrams as data (box, pill, circle and icon nodes on a grid; straight, orthogonal and curved edges; labels and groups), drawn as thin-line SVG in the theme colours. Edges draw in rank by rank on entering the view, then dashes flow and packets travel along them; a scenario lights the nodes step by step and counters count up; hovering a node lights its edges and neighbours. Optional toolbar: play the scenario with captions, zoom and pan. Narrow containers get a tall layout. Still under prefers-reduced-motion. Screen readers get a summary and the list of steps.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/diagrams/geometry.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/diagrams/geometry.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/diagrams/diagram.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/diagrams/diagram.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Diagram",
+        "description": "The diagram engine: line diagrams as data (box, pill, circle and icon nodes on a grid; straight, orthogonal and curved edges; labels and groups), drawn as thin-line SVG in the theme colours. Edges draw in rank by rank on entering the view, then dashes flow and packets travel along them; a scenario lights the nodes step by step and counters count up; hovering a node lights its edges and neighbours. Optional toolbar: play the scenario with captions, zoom and pan. Narrow containers get a tall layout. Still under prefers-reduced-motion. Screen readers get a summary and the list of steps.",
+        "category": "diagrammes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-02",
+        "tags": [
+          "diagram",
+          "flow",
+          "architecture",
+          "svg",
+          "animated",
+          "lines"
+        ]
+      }
+    },
+    {
+      "name": "diagram-tool-calling",
+      "type": "registry:ui",
+      "title": "Appel d'outils",
+      "description": "Le modèle choisit un outil, l'application l'exécute et lui rend le résultat structuré. (IA et agents)",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/diagram.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/diagrams/presets/tool-calling.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/diagrams/presets/tool-calling.ts"
+        }
+      ],
+      "meta": {
+        "title": "Appel d'outils",
+        "description": "Le modèle choisit un outil, l'application l'exécute et lui rend le résultat structuré. (IA et agents)",
+        "category": "diagrammes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-02",
+        "tags": [
+          "tool calling",
+          "function calling",
+          "outils",
+          "json",
+          "llm",
+          "ia"
+        ],
+        "diagram": "tool-calling",
+        "diagramFamily": "ia"
+      }
+    },
+    {
+      "name": "diagram-agent-loop",
+      "type": "registry:ui",
+      "title": "Boucle d'agent",
+      "description": "L'utilisateur, l'agent, ses outils et sa mémoire : la boucle qui tourne jusqu'à la réponse. (IA et agents)",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/diagram.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/diagrams/presets/agent-loop.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/diagrams/presets/agent-loop.ts"
+        }
+      ],
+      "meta": {
+        "title": "Boucle d'agent",
+        "description": "L'utilisateur, l'agent, ses outils et sa mémoire : la boucle qui tourne jusqu'à la réponse. (IA et agents)",
+        "category": "diagrammes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-02",
+        "tags": [
+          "agent",
+          "ia",
+          "llm",
+          "outils",
+          "mémoire",
+          "boucle"
+        ],
+        "diagram": "agent-loop",
+        "diagramFamily": "ia"
+      }
+    },
+    {
+      "name": "diagram-multi-agent",
+      "type": "registry:ui",
+      "title": "Équipe multi-agent",
+      "description": "Un planificateur, un exécutant et un relecteur se passent le travail jusqu'à ce qu'il soit validé. (IA et agents)",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/diagram.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/diagrams/presets/multi-agent.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/diagrams/presets/multi-agent.ts"
+        }
+      ],
+      "meta": {
+        "title": "Équipe multi-agent",
+        "description": "Un planificateur, un exécutant et un relecteur se passent le travail jusqu'à ce qu'il soit validé. (IA et agents)",
+        "category": "diagrammes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-02",
+        "tags": [
+          "multi-agent",
+          "planificateur",
+          "relecture",
+          "agents",
+          "ia",
+          "boucle"
+        ],
+        "diagram": "multi-agent",
+        "diagramFamily": "ia"
+      }
+    },
+    {
+      "name": "diagram-guardrails",
+      "type": "registry:ui",
+      "title": "Garde-fous",
+      "description": "Filtres en entrée et en sortie autour du modèle, avec escalade vers un humain quand un contrôle échoue. (IA et agents)",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/diagram.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/diagrams/presets/guardrails.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/diagrams/presets/guardrails.ts"
+        }
+      ],
+      "meta": {
+        "title": "Garde-fous",
+        "description": "Filtres en entrée et en sortie autour du modèle, avec escalade vers un humain quand un contrôle échoue. (IA et agents)",
+        "category": "diagrammes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-02",
+        "tags": [
+          "garde-fous",
+          "guardrails",
+          "modération",
+          "sécurité",
+          "llm",
+          "humain"
+        ],
+        "diagram": "guardrails",
+        "diagramFamily": "ia"
+      }
+    },
+    {
+      "name": "diagram-agent-memory",
+      "type": "registry:ui",
+      "title": "Mémoire d'agent",
+      "description": "Mémoire de travail, mémoire épisodique et faits durables : ce que l'agent retient, résume et retrouve. (IA et agents)",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/diagram.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/diagrams/presets/agent-memory.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/diagrams/presets/agent-memory.ts"
+        }
+      ],
+      "meta": {
+        "title": "Mémoire d'agent",
+        "description": "Mémoire de travail, mémoire épisodique et faits durables : ce que l'agent retient, résume et retrouve. (IA et agents)",
+        "category": "diagrammes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-02",
+        "tags": [
+          "mémoire",
+          "agent",
+          "contexte",
+          "résumé",
+          "vecteur",
+          "ia"
+        ],
+        "diagram": "agent-memory",
+        "diagramFamily": "ia"
+      }
+    },
+    {
+      "name": "diagram-ifa-orchestration",
+      "type": "registry:ui",
+      "title": "Orchestration Ifa",
+      "description": "Ifa reçoit la demande, la répartit entre ses sous-agents, puis assemble et vérifie leur travail. (IA et agents)",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/diagram.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/diagrams/presets/ifa-orchestration.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/diagrams/presets/ifa-orchestration.ts"
+        }
+      ],
+      "meta": {
+        "title": "Orchestration Ifa",
+        "description": "Ifa reçoit la demande, la répartit entre ses sous-agents, puis assemble et vérifie leur travail. (IA et agents)",
+        "category": "diagrammes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-02",
+        "tags": [
+          "ifa",
+          "orchestration",
+          "sous-agents",
+          "multi-agent",
+          "ia",
+          "dispatch"
+        ],
+        "diagram": "ifa-orchestration",
+        "diagramFamily": "ia"
+      }
+    },
+    {
+      "name": "diagram-eval-pipeline",
+      "type": "registry:ui",
+      "title": "Pipeline d'évaluation",
+      "description": "Un jeu de cas passe dans deux versions du modèle ; un juge note les réponses et le tableau compare les scores. (IA et agents)",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/diagram.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/diagrams/presets/eval-pipeline.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/diagrams/presets/eval-pipeline.ts"
+        }
+      ],
+      "meta": {
+        "title": "Pipeline d'évaluation",
+        "description": "Un jeu de cas passe dans deux versions du modèle ; un juge note les réponses et le tableau compare les scores. (IA et agents)",
+        "category": "diagrammes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-02",
+        "tags": [
+          "évaluation",
+          "eval",
+          "llm",
+          "juge",
+          "benchmark",
+          "qualité",
+          "ia"
+        ],
+        "diagram": "eval-pipeline",
+        "diagramFamily": "ia"
+      }
+    },
+    {
+      "name": "diagram-rag-pipeline",
+      "type": "registry:ui",
+      "title": "Pipeline RAG",
+      "description": "Ingestion des documents dans un index vectoriel, puis recherche des passages qui nourrissent le modèle. (IA et agents)",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/diagram.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/diagrams/presets/rag-pipeline.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/diagrams/presets/rag-pipeline.ts"
+        }
+      ],
+      "meta": {
+        "title": "Pipeline RAG",
+        "description": "Ingestion des documents dans un index vectoriel, puis recherche des passages qui nourrissent le modèle. (IA et agents)",
+        "category": "diagrammes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-02",
+        "tags": [
+          "rag",
+          "embeddings",
+          "vecteur",
+          "recherche",
+          "llm",
+          "ia"
+        ],
+        "diagram": "rag-pipeline",
+        "diagramFamily": "ia"
+      }
+    },
+    {
+      "name": "diagram-event-driven",
+      "type": "registry:ui",
+      "title": "Architecture événementielle",
+      "description": "Les services publient leurs événements sur un bus ; les abonnés réagissent chacun de leur côté. (Architecture)",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/diagram.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/diagrams/presets/event-driven.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/diagrams/presets/event-driven.ts"
+        }
+      ],
+      "meta": {
+        "title": "Architecture événementielle",
+        "description": "Les services publient leurs événements sur un bus ; les abonnés réagissent chacun de leur côté. (Architecture)",
+        "category": "diagrammes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-02",
+        "tags": [
+          "événements",
+          "bus",
+          "pub/sub",
+          "kafka",
+          "asynchrone",
+          "architecture"
+        ],
+        "diagram": "event-driven",
+        "diagramFamily": "architecture"
+      }
+    },
+    {
+      "name": "diagram-client-server",
+      "type": "registry:ui",
+      "title": "Client, serveur, cache et base",
+      "description": "Le classique du web : une API devant un cache et une base, une file pour le travail en arrière-plan. (Architecture)",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/diagram.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/diagrams/presets/client-server.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/diagrams/presets/client-server.ts"
+        }
+      ],
+      "meta": {
+        "title": "Client, serveur, cache et base",
+        "description": "Le classique du web : une API devant un cache et une base, une file pour le travail en arrière-plan. (Architecture)",
+        "category": "diagrammes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-02",
+        "tags": [
+          "client",
+          "serveur",
+          "api",
+          "cache",
+          "base de données",
+          "file",
+          "worker",
+          "architecture"
+        ],
+        "diagram": "client-server",
+        "diagramFamily": "architecture"
+      }
+    },
+    {
+      "name": "diagram-cqrs",
+      "type": "registry:ui",
+      "title": "CQRS",
+      "description": "Écritures et lectures séparées : les commandes modifient un modèle, une projection alimente l'autre. (Architecture)",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/diagram.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/diagrams/presets/cqrs.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/diagrams/presets/cqrs.ts"
+        }
+      ],
+      "meta": {
+        "title": "CQRS",
+        "description": "Écritures et lectures séparées : les commandes modifient un modèle, une projection alimente l'autre. (Architecture)",
+        "category": "diagrammes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-02",
+        "tags": [
+          "cqrs",
+          "commandes",
+          "requêtes",
+          "projection",
+          "event sourcing",
+          "architecture"
+        ],
+        "diagram": "cqrs",
+        "diagramFamily": "architecture"
+      }
+    },
+    {
+      "name": "diagram-monolith-to-microservices",
+      "type": "registry:ui",
+      "title": "Du monolithe aux microservices",
+      "description": "Le monolithe se découpe derrière une passerelle : chaque service garde sa propre base. (Architecture)",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/diagram.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/diagrams/presets/monolith-to-microservices.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/diagrams/presets/monolith-to-microservices.ts"
+        }
+      ],
+      "meta": {
+        "title": "Du monolithe aux microservices",
+        "description": "Le monolithe se découpe derrière une passerelle : chaque service garde sa propre base. (Architecture)",
+        "category": "diagrammes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-02",
+        "tags": [
+          "microservices",
+          "monolithe",
+          "migration",
+          "passerelle",
+          "architecture",
+          "découpage"
+        ],
+        "diagram": "monolith-to-microservices",
+        "diagramFamily": "architecture"
+      }
+    },
+    {
+      "name": "diagram-edge-cdn",
+      "type": "registry:ui",
+      "title": "Edge et CDN",
+      "description": "Le nœud le plus proche répond depuis son cache ; seuls les manques remontent vers l'origine. (Architecture)",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/diagram.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/diagrams/presets/edge-cdn.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/diagrams/presets/edge-cdn.ts"
+        }
+      ],
+      "meta": {
+        "title": "Edge et CDN",
+        "description": "Le nœud le plus proche répond depuis son cache ; seuls les manques remontent vers l'origine. (Architecture)",
+        "category": "diagrammes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-02",
+        "tags": [
+          "cdn",
+          "edge",
+          "cache",
+          "origine",
+          "latence",
+          "architecture"
+        ],
+        "diagram": "edge-cdn",
+        "diagramFamily": "architecture"
+      }
+    },
+    {
+      "name": "diagram-multi-region",
+      "type": "registry:ui",
+      "title": "Multi-région",
+      "description": "Un équilibreur global envoie chaque visiteur vers la région la plus proche ; les bases se répliquent entre elles. (Architecture)",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/diagram.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/diagrams/presets/multi-region.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/diagrams/presets/multi-region.ts"
+        }
+      ],
+      "meta": {
+        "title": "Multi-région",
+        "description": "Un équilibreur global envoie chaque visiteur vers la région la plus proche ; les bases se répliquent entre elles. (Architecture)",
+        "category": "diagrammes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-02",
+        "tags": [
+          "multi-région",
+          "réplication",
+          "équilibrage",
+          "haute disponibilité",
+          "géo",
+          "architecture"
+        ],
+        "diagram": "multi-region",
+        "diagramFamily": "architecture"
+      }
+    },
+    {
+      "name": "diagram-api-gateway",
+      "type": "registry:ui",
+      "title": "Passerelle d'API",
+      "description": "Un seul point d'entrée qui authentifie, limite le débit et route vers les services. (Architecture)",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/diagram.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/diagrams/presets/api-gateway.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/diagrams/presets/api-gateway.ts"
+        }
+      ],
+      "meta": {
+        "title": "Passerelle d'API",
+        "description": "Un seul point d'entrée qui authentifie, limite le débit et route vers les services. (Architecture)",
+        "category": "diagrammes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-02",
+        "tags": [
+          "api",
+          "passerelle",
+          "gateway",
+          "authentification",
+          "limitation",
+          "routage",
+          "architecture"
+        ],
+        "diagram": "api-gateway",
+        "diagramFamily": "architecture"
+      }
+    },
+    {
+      "name": "diagram-serverless",
+      "type": "registry:ui",
+      "title": "Serverless",
+      "description": "Des fonctions lancées à la demande, par une requête HTTP ou un planificateur, qui montent en charge seules. (Architecture)",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/diagram.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/diagrams/presets/serverless.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/diagrams/presets/serverless.ts"
+        }
+      ],
+      "meta": {
+        "title": "Serverless",
+        "description": "Des fonctions lancées à la demande, par une requête HTTP ou un planificateur, qui montent en charge seules. (Architecture)",
+        "category": "diagrammes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-02",
+        "tags": [
+          "serverless",
+          "fonctions",
+          "lambda",
+          "cron",
+          "à la demande",
+          "architecture"
+        ],
+        "diagram": "serverless",
+        "diagramFamily": "architecture"
+      }
+    },
+    {
+      "name": "diagram-blue-green",
+      "type": "registry:ui",
+      "title": "Déploiement bleu/vert",
+      "description": "La nouvelle version tourne à côté de l'ancienne ; le routeur bascule d'un coup, et peut revenir aussi vite. (DevOps)",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/diagram.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/diagrams/presets/blue-green.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/diagrams/presets/blue-green.ts"
+        }
+      ],
+      "meta": {
+        "title": "Déploiement bleu/vert",
+        "description": "La nouvelle version tourne à côté de l'ancienne ; le routeur bascule d'un coup, et peut revenir aussi vite. (DevOps)",
+        "category": "diagrammes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-02",
+        "tags": [
+          "blue green",
+          "bleu vert",
+          "déploiement",
+          "bascule",
+          "retour arrière",
+          "devops"
+        ],
+        "diagram": "blue-green",
+        "diagramFamily": "devops"
+      }
+    },
+    {
+      "name": "diagram-canary",
+      "type": "registry:ui",
+      "title": "Déploiement canari",
+      "description": "Une part du trafic part vers la nouvelle version ; les métriques décident d'élargir ou de revenir en arrière. (DevOps)",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/diagram.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/diagrams/presets/canary.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/diagrams/presets/canary.ts"
+        }
+      ],
+      "meta": {
+        "title": "Déploiement canari",
+        "description": "Une part du trafic part vers la nouvelle version ; les métriques décident d'élargir ou de revenir en arrière. (DevOps)",
+        "category": "diagrammes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-02",
+        "tags": [
+          "canary",
+          "canari",
+          "déploiement progressif",
+          "métriques",
+          "retour arrière",
+          "devops"
+        ],
+        "diagram": "canary",
+        "diagramFamily": "devops"
+      }
+    },
+    {
+      "name": "diagram-feature-flags",
+      "type": "registry:ui",
+      "title": "Drapeaux de fonctionnalité",
+      "description": "Le code part en production éteint ; le drapeau l'allume pour l'équipe, puis la bêta, puis tout le monde. (DevOps)",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/diagram.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/diagrams/presets/feature-flags.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/diagrams/presets/feature-flags.ts"
+        }
+      ],
+      "meta": {
+        "title": "Drapeaux de fonctionnalité",
+        "description": "Le code part en production éteint ; le drapeau l'allume pour l'équipe, puis la bêta, puis tout le monde. (DevOps)",
+        "category": "diagrammes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-02",
+        "tags": [
+          "feature flags",
+          "drapeaux",
+          "déploiement progressif",
+          "bêta",
+          "segments",
+          "devops"
+        ],
+        "diagram": "feature-flags",
+        "diagramFamily": "devops"
+      }
+    },
+    {
+      "name": "diagram-incident-response",
+      "type": "registry:ui",
+      "title": "Gestion d'incident",
+      "description": "De l'alerte au post-mortem : triage, correctif ou retour arrière, et les leçons qui reviennent dans les alertes. (DevOps)",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/diagram.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/diagrams/presets/incident-response.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/diagrams/presets/incident-response.ts"
+        }
+      ],
+      "meta": {
+        "title": "Gestion d'incident",
+        "description": "De l'alerte au post-mortem : triage, correctif ou retour arrière, et les leçons qui reviennent dans les alertes. (DevOps)",
+        "category": "diagrammes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-02",
+        "tags": [
+          "incident",
+          "astreinte",
+          "triage",
+          "post-mortem",
+          "sre",
+          "devops"
+        ],
+        "diagram": "incident-response",
+        "diagramFamily": "devops"
+      }
+    },
+    {
+      "name": "diagram-gitops",
+      "type": "registry:ui",
+      "title": "GitOps",
+      "description": "Le dépôt décrit l'état voulu ; un contrôleur rapproche le cluster de ce qui est écrit, en boucle. (DevOps)",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/diagram.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/diagrams/presets/gitops.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/diagrams/presets/gitops.ts"
+        }
+      ],
+      "meta": {
+        "title": "GitOps",
+        "description": "Le dépôt décrit l'état voulu ; un contrôleur rapproche le cluster de ce qui est écrit, en boucle. (DevOps)",
+        "category": "diagrammes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-02",
+        "tags": [
+          "gitops",
+          "kubernetes",
+          "réconciliation",
+          "pull request",
+          "cluster",
+          "devops"
+        ],
+        "diagram": "gitops",
+        "diagramFamily": "devops"
+      }
+    },
+    {
+      "name": "diagram-infrastructure-as-code",
+      "type": "registry:ui",
+      "title": "Infrastructure as code",
+      "description": "L'infrastructure décrite en code : plan, revue, application, et chaque ressource suit le fichier. (DevOps)",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/diagram.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/diagrams/presets/infrastructure-as-code.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/diagrams/presets/infrastructure-as-code.ts"
+        }
+      ],
+      "meta": {
+        "title": "Infrastructure as code",
+        "description": "L'infrastructure décrite en code : plan, revue, application, et chaque ressource suit le fichier. (DevOps)",
+        "category": "diagrammes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-02",
+        "tags": [
+          "infrastructure as code",
+          "terraform",
+          "plan",
+          "revue",
+          "cloud",
+          "devops"
+        ],
+        "diagram": "infrastructure-as-code",
+        "diagramFamily": "devops"
+      }
+    },
+    {
+      "name": "diagram-observability",
+      "type": "registry:ui",
+      "title": "Observabilité",
+      "description": "Métriques, journaux et traces collectés au même endroit, pour les tableaux de bord et les alertes. (DevOps)",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/diagram.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/diagrams/presets/observability.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/diagrams/presets/observability.ts"
+        }
+      ],
+      "meta": {
+        "title": "Observabilité",
+        "description": "Métriques, journaux et traces collectés au même endroit, pour les tableaux de bord et les alertes. (DevOps)",
+        "category": "diagrammes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-02",
+        "tags": [
+          "observabilité",
+          "opentelemetry",
+          "métriques",
+          "logs",
+          "traces",
+          "alertes",
+          "devops"
+        ],
+        "diagram": "observability",
+        "diagramFamily": "devops"
+      }
+    },
+    {
+      "name": "diagram-ci-cd",
+      "type": "registry:ui",
+      "title": "Pipeline CI/CD",
+      "description": "Du commit à la production : construction, tests, préproduction, puis mise en ligne validée. (DevOps)",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/diagram.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/diagrams/presets/ci-cd.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/diagrams/presets/ci-cd.ts"
+        }
+      ],
+      "meta": {
+        "title": "Pipeline CI/CD",
+        "description": "Du commit à la production : construction, tests, préproduction, puis mise en ligne validée. (DevOps)",
+        "category": "diagrammes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-02",
+        "tags": [
+          "ci",
+          "cd",
+          "pipeline",
+          "tests",
+          "déploiement",
+          "devops"
+        ],
+        "diagram": "ci-cd",
+        "diagramFamily": "devops"
+      }
+    }
+  ]
+}

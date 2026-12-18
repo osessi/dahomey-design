@@ -1,0 +1,51 @@
+{
+ "id": "quill",
+ "name": "Quill",
+ "homepage": "https://www.quilldesignsystem.com",
+ "licence": {
+  "spdx": "none",
+  "copyright": "Craftwell",
+  "url": "https://www.quilldesignsystem.com"
+ },
+ "page": {
+  "route": "quill",
+  "title": "Quill",
+  "section": "composants",
+  "icon": "quill",
+  "lead": "suggestion d'IA posée à côté du passage qu'elle réécrit. Le reste de Quill (thème, éléments d'IA et blocs) existe déjà dans Dahomey ou tient à son thème, qui n'est pas repris."
+ },
+ "preview": {
+  "size": "lg",
+  "interactive": true
+ },
+ "count": 1,
+ "categories": [
+  {
+   "id": "ia",
+   "label": "Éléments d'IA",
+   "count": 1
+  }
+ ],
+ "items": [
+  {
+   "slug": "ai-popover",
+   "name": "quill-ai-popover",
+   "title": "Suggestion d'IA sur un passage",
+   "description": "Une suggestion posée à côté du passage surligné qu'elle concerne : ce que l'IA a fait, le texte proposé, puis Ignorer, Réessayer ou Remplacer. Suit une sélection dans un éditeur.",
+   "category": "ia",
+   "file": "ai-popover.tsx",
+   "files": [
+    "ai-popover.tsx"
+   ],
+   "exportName": "AiPopover",
+   "dependencies": [],
+   "needs": [
+    "popover",
+    "ai-mark"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-artefacts"
+  }
+ ]
+}

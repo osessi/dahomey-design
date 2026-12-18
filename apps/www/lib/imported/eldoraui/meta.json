@@ -1,0 +1,204 @@
+{
+ "id": "eldoraui",
+ "name": "Eldora UI",
+ "homepage": "https://www.eldoraui.site",
+ "licence": {
+  "spdx": "MIT",
+  "copyright": "Copyright (c) Mudunuri Bhaskara Karthikeya Varma",
+  "url": "https://github.com/karthikmudunuri/eldoraui/blob/6bb8fd211ecbdfa983f5780bead27d9f3890f20a/LICENSE.md"
+ },
+ "page": {
+  "route": "eldoraui",
+  "title": "Eldora UI",
+  "section": "composants",
+  "icon": "eldoraui",
+  "lead": "composants animés et blocs de page : textes qui apparaissent lettre par lettre, terminal qui s'écrit, carte aux repères, fonds animés, boutons et sections de site. Chaque élément garde sa démo d'origine et suit le mode clair ou sombre et les thèmes du site."
+ },
+ "preview": {
+  "size": "md",
+  "interactive": true,
+  "width": 640,
+  "categorySize": {
+   "fonds": "md"
+  },
+  "categoryWidth": {},
+  "categoryFrame": {}
+ },
+ "count": 8,
+ "categories": [
+  {
+   "id": "texte",
+   "label": "Animations de texte",
+   "count": 6
+  },
+  {
+   "id": "fonds",
+   "label": "Arrière-plans animés",
+   "count": 1
+  },
+  {
+   "id": "composants",
+   "label": "Composants",
+   "count": 1
+  }
+ ],
+ "items": [
+  {
+   "slug": "terminal",
+   "name": "eldoraui-terminal",
+   "title": "Terminal qui s’écrit tout seul",
+   "description": "Une commande se tape caractère par caractère, ses étapes s’affichent l’une après l’autre puis une fenêtre « localhost » annonce l’application créée.",
+   "category": "composants",
+   "file": "terminal.tsx",
+   "files": [
+    "terminal.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-code"
+  },
+  {
+   "slug": "svg-ripple-effect",
+   "name": "eldoraui-svg-ripple-effect",
+   "title": "Ondes concentriques autour d’un portrait",
+   "description": "Des cercles fins se propagent en ondes régulières autour d’une image centrale, avec un fondu en haut et en bas.",
+   "category": "fonds",
+   "file": "svg-ripple-effect.tsx",
+   "files": [
+    "svg-ripple-effect.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-effets"
+  },
+  {
+   "slug": "gradual-spacing-text",
+   "name": "eldoraui-gradual-spacing-text",
+   "title": "Lettres qui se resserrent en apparaissant",
+   "description": "Les lettres arrivent une à une en glissant de côté jusqu’à leur espacement final.",
+   "category": "texte",
+   "file": "gradual-spacing-text.tsx",
+   "files": [
+    "gradual-spacing-text.tsx"
+   ],
+   "exportName": "GradualSpacingText",
+   "dependencies": [
+    "motion",
+    "clsx"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "letter-pull-up-text",
+   "name": "eldoraui-letter-pull-up-text",
+   "title": "Lettres qui montent une à une",
+   "description": "Chaque lettre du titre remonte du bas à son tour, dans un léger rebond.",
+   "category": "texte",
+   "file": "letter-pull-up-text.tsx",
+   "files": [
+    "letter-pull-up-text.tsx"
+   ],
+   "exportName": "LetterPullUpText",
+   "dependencies": [
+    "motion",
+    "clsx"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "seperate-away-text",
+   "name": "eldoraui-seperate-away-text",
+   "title": "Titre qui s’ouvre en deux",
+   "description": "Les deux moitiés d’un titre s’écartent vers le haut et le bas pour se révéler.",
+   "category": "texte",
+   "file": "seperate-away-text.tsx",
+   "files": [
+    "seperate-away-text.tsx"
+   ],
+   "exportName": "SeparateAwayText",
+   "dependencies": [
+    "motion",
+    "clsx"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "wavy-text",
+   "name": "eldoraui-wavy-text",
+   "title": "Texte en vague",
+   "description": "Les lettres d’un titre arrivent en ondulant, décalées comme une vague.",
+   "category": "texte",
+   "file": "wavy-text.tsx",
+   "files": [
+    "wavy-text.tsx"
+   ],
+   "exportName": "WavyText",
+   "dependencies": [
+    "motion",
+    "clsx"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "scale-letter-text",
+   "name": "eldoraui-scale-letter-text",
+   "title": "Lettres qui bondissent au survol",
+   "description": "Au survol, chaque lettre s’agrandit puis reprend sa taille, l’une après l’autre.",
+   "category": "texte",
+   "file": "scale-letter-text.tsx",
+   "files": [
+    "scale-letter-text.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "dock-text",
+   "name": "eldoraui-dock-text",
+   "title": "Lettres qui grossissent comme un dock",
+   "description": "Chaque lettre d’un mot grossit à l’approche du curseur et entraîne ses voisines, comme les icônes d’un dock.",
+   "category": "texte",
+   "file": "dock-text.tsx",
+   "files": [
+    "dock-text.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  }
+ ]
+}

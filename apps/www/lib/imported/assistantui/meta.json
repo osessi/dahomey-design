@@ -1,0 +1,1388 @@
+{
+ "id": "assistantui",
+ "name": "assistant-ui",
+ "homepage": "https://www.assistant-ui.com",
+ "licence": {
+  "spdx": "MIT",
+  "copyright": "Copyright (c) 2026 AgentbaseAI Inc.",
+  "url": "https://github.com/assistant-ui/assistant-ui/blob/9c1f18ef46dd31200307dfaac090fd49c676d176/LICENSE"
+ },
+ "page": {
+  "route": "assistant-ui",
+  "title": "assistant-ui",
+  "section": "composants",
+  "icon": "assistantui",
+  "lead": "les pièces d'une interface d'assistant : raisonnement, messages, appels d'outils, sources, réponses structurées, agents, zone de saisie et fil de discussion, chacune avec sa démonstration scénarisée qui tourne hors ligne."
+ },
+ "preview": {
+  "size": "md",
+  "interactive": true,
+  "categorySize": {
+   "saisie": "lg",
+   "fil": "lg"
+  },
+  "categoryWidth": {},
+  "categoryFrame": {}
+ },
+ "count": 53,
+ "categories": [
+  {
+   "id": "raisonnement",
+   "label": "Raisonnement",
+   "count": 2
+  },
+  {
+   "id": "messages",
+   "label": "Messages",
+   "count": 9
+  },
+  {
+   "id": "outils",
+   "label": "Appels d'outils",
+   "count": 9
+  },
+  {
+   "id": "recherche",
+   "label": "Recherche et sources",
+   "count": 5
+  },
+  {
+   "id": "sorties",
+   "label": "Réponses structurées",
+   "count": 7
+  },
+  {
+   "id": "agents",
+   "label": "Agents",
+   "count": 6
+  },
+  {
+   "id": "saisie",
+   "label": "Zone de saisie",
+   "count": 6
+  },
+  {
+   "id": "voix",
+   "label": "Voix",
+   "count": 1
+  },
+  {
+   "id": "fil",
+   "label": "Fil de discussion",
+   "count": 8
+  }
+ ],
+ "items": [
+  {
+   "slug": "reasoning-effort",
+   "name": "assistantui-reasoning-effort",
+   "title": "Effort de réflexion et budget consommé",
+   "description": "Choisir combien le modèle doit réfléchir, de faible à maximal, et voir la part du budget de jetons que la réponse a réellement dépensée.",
+   "category": "raisonnement",
+   "file": "previews/reasoning-effort.tsx",
+   "files": [
+    "previews/reasoning-effort.tsx",
+    "elements/reasoning-effort.tsx",
+    "previews/hooks/use-demo.ts",
+    "elements/surfaces.tsx",
+    "utils/range.ts",
+    "previews/demo-stage.tsx",
+    "utils/useIsomorphicLayoutEffect.ts",
+    "utils/range.shared.ts"
+   ],
+   "exportName": "ReasoningEffortDemo",
+   "dependencies": [
+    "lucide-react",
+    "tw-shimmer"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-raisonnement"
+  },
+  {
+   "slug": "guardrail-notice",
+   "name": "assistantui-guardrail-notice",
+   "title": "Refus avec alternatives proposées",
+   "description": "Un refus du modèle présenté à part, avec la règle en cause et les demandes voisines qu'il peut traiter à la place.",
+   "category": "raisonnement",
+   "file": "previews/guardrail-notice.tsx",
+   "files": [
+    "previews/guardrail-notice.tsx",
+    "elements/guardrail-notice.tsx",
+    "elements/surfaces.tsx",
+    "utils/useIsomorphicLayoutEffect.ts"
+   ],
+   "exportName": "GuardrailNoticeDemo",
+   "dependencies": [
+    "lucide-react",
+    "tw-shimmer"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-raisonnement"
+  },
+  {
+   "slug": "error-state",
+   "name": "assistantui-error-state",
+   "title": "Erreur de génération avec nouvel essai",
+   "description": "Un bandeau discret quand une réponse échoue, avec la raison et un bouton pour réessayer, sans fenêtre modale.",
+   "category": "messages",
+   "file": "previews/error-state.tsx",
+   "files": [
+    "previews/error-state.tsx",
+    "elements/error-state.tsx",
+    "elements/surfaces.tsx",
+    "utils/useIsomorphicLayoutEffect.ts"
+   ],
+   "exportName": "ErrorStateDemo",
+   "dependencies": [
+    "lucide-react",
+    "tw-shimmer"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-conversation"
+  },
+  {
+   "slug": "message-queue",
+   "name": "assistantui-message-queue",
+   "title": "File des messages en attente",
+   "description": "Les messages tapés pendant qu'une réponse est en cours, empilés, réordonnables et annulables jusqu'à leur envoi.",
+   "category": "messages",
+   "file": "previews/message-queue.tsx",
+   "files": [
+    "previews/message-queue.tsx",
+    "elements/message-queue.tsx",
+    "elements/surfaces.tsx",
+    "utils/useIsomorphicLayoutEffect.ts"
+   ],
+   "exportName": "MessageQueueDemo",
+   "dependencies": [
+    "lucide-react",
+    "tw-shimmer"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-conversation"
+  },
+  {
+   "slug": "edit-message",
+   "name": "assistantui-edit-message",
+   "title": "Modifier un message déjà envoyé",
+   "description": "Réécrire un message sur place comme une nouvelle branche, en indiquant combien de réponses restent sur l'ancienne.",
+   "category": "messages",
+   "file": "previews/edit-message.tsx",
+   "files": [
+    "previews/edit-message.tsx",
+    "elements/edit-message.tsx",
+    "elements/surfaces.tsx",
+    "utils/useIsomorphicLayoutEffect.ts"
+   ],
+   "exportName": "EditMessageDemo",
+   "dependencies": [
+    "lucide-react",
+    "tw-shimmer"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-conversation"
+  },
+  {
+   "slug": "stopped-run",
+   "name": "assistantui-stopped-run",
+   "title": "Réponse arrêtée en cours de route",
+   "description": "Après un arrêt, le début de réponse reste affiché, avec de quoi la poursuivre ou l'écarter d'un geste.",
+   "category": "messages",
+   "file": "previews/stopped-run.tsx",
+   "files": [
+    "previews/stopped-run.tsx",
+    "elements/stopped-run.tsx",
+    "previews/hooks/use-demo.ts",
+    "elements/surfaces.tsx",
+    "previews/demo-stage.tsx",
+    "utils/useIsomorphicLayoutEffect.ts"
+   ],
+   "exportName": "StoppedRunDemo",
+   "dependencies": [
+    "lucide-react",
+    "tw-shimmer"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-conversation"
+  },
+  {
+   "slug": "speaker-identity",
+   "name": "assistantui-speaker-identity",
+   "title": "Qui parle dans un fil à plusieurs agents",
+   "description": "Chaque intervenant d'une conversation, personne, agent, sous-agent ou outil, identifié par son nom, son rôle et une pastille.",
+   "category": "messages",
+   "file": "previews/speaker-identity.tsx",
+   "files": [
+    "previews/speaker-identity.tsx",
+    "elements/speaker-identity.tsx",
+    "elements/surfaces.tsx",
+    "utils/useIsomorphicLayoutEffect.ts"
+   ],
+   "exportName": "SpeakerIdentityDemo",
+   "dependencies": [
+    "lucide-react",
+    "tw-shimmer"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-conversation"
+  },
+  {
+   "slug": "regenerate-menu",
+   "name": "assistantui-regenerate-menu",
+   "title": "Régénérer avec un autre modèle",
+   "description": "Relancer la même réponse avec un autre modèle, plus lent ou plus rapide, au lieu de retenter le même.",
+   "category": "messages",
+   "file": "previews/regenerate-menu.tsx",
+   "files": [
+    "previews/regenerate-menu.tsx",
+    "elements/regenerate-menu.tsx",
+    "elements/surfaces.tsx",
+    "utils/useIsomorphicLayoutEffect.ts"
+   ],
+   "exportName": "RegenerateMenuDemo",
+   "dependencies": [
+    "lucide-react",
+    "tw-shimmer"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-conversation"
+  },
+  {
+   "slug": "confidence-marker",
+   "name": "assistantui-confidence-marker",
+   "title": "Degré de confiance par affirmation",
+   "description": "Chaque phrase de la réponse soulignée selon son origine : tirée d'une source, déduite ou non vérifiée, avec le détail au survol.",
+   "category": "messages",
+   "file": "previews/confidence-marker.tsx",
+   "files": [
+    "previews/confidence-marker.tsx",
+    "elements/confidence-marker.tsx",
+    "elements/surfaces.tsx",
+    "utils/useIsomorphicLayoutEffect.ts"
+   ],
+   "exportName": "ConfidenceMarkerDemo",
+   "dependencies": [
+    "tw-shimmer"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-conversation"
+  },
+  {
+   "slug": "message-timing",
+   "name": "assistantui-message-timing",
+   "title": "Temps et coût d'une réponse",
+   "description": "Une ligne de mesures sous un message : délai du premier jeton, durée, débit, jetons et coût, en direct pendant la réponse.",
+   "category": "messages",
+   "file": "previews/message-timing.tsx",
+   "files": [
+    "previews/message-timing.tsx",
+    "elements/message-timing.tsx",
+    "previews/hooks/use-demo.ts",
+    "elements/surfaces.tsx",
+    "previews/demo-stage.tsx",
+    "utils/useIsomorphicLayoutEffect.ts"
+   ],
+   "exportName": "MessageTimingDemo",
+   "dependencies": [
+    "lucide-react",
+    "tw-shimmer"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-conversation"
+  },
+  {
+   "slug": "quote-reply",
+   "name": "assistantui-quote-reply",
+   "title": "Citer un passage de la réponse",
+   "description": "Sélectionner un extrait du message ouvre une petite barre pour le citer, le faire expliquer ou le reformuler.",
+   "category": "messages",
+   "file": "previews/quote-reply.tsx",
+   "files": [
+    "previews/quote-reply.tsx",
+    "elements/quote-reply.tsx",
+    "previews/hooks/use-demo.ts",
+    "elements/surfaces.tsx",
+    "previews/demo-stage.tsx",
+    "utils/useIsomorphicLayoutEffect.ts"
+   ],
+   "exportName": "QuoteReplyDemo",
+   "dependencies": [
+    "lucide-react",
+    "tw-shimmer"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-conversation"
+  },
+  {
+   "slug": "tool-timeline",
+   "name": "assistantui-tool-timeline",
+   "title": "Résumé d'une séance de travail de l'agent",
+   "description": "Toute une séance résumée en verbes, cibles et fichiers modifiés, qui se replie en une ligne une fois terminée.",
+   "category": "outils",
+   "file": "previews/tool-timeline.tsx",
+   "files": [
+    "previews/tool-timeline.tsx",
+    "elements/tool-timeline.tsx",
+    "previews/hooks/use-demo.ts",
+    "elements/collapsible-root.tsx",
+    "elements/surfaces.tsx",
+    "utils/range.ts",
+    "previews/demo-stage.tsx",
+    "utils/useIsomorphicLayoutEffect.ts",
+    "utils/range.shared.ts"
+   ],
+   "exportName": "ToolTimelineDemo",
+   "dependencies": [
+    "@base-ui/react",
+    "lucide-react",
+    "tw-shimmer"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-raisonnement"
+  },
+  {
+   "slug": "terminal-block",
+   "name": "assistantui-terminal-block",
+   "title": "Sortie de terminal en direct",
+   "description": "La sortie d'une commande qui défile ligne à ligne, en couleurs ANSI, puis se termine par son code de sortie.",
+   "category": "outils",
+   "file": "previews/terminal-block.tsx",
+   "files": [
+    "previews/terminal-block.tsx",
+    "elements/terminal-block.tsx",
+    "previews/hooks/use-demo.ts",
+    "hooks/use-copy-to-clipboard.ts",
+    "elements/surfaces.tsx",
+    "utils/range.ts",
+    "previews/demo-stage.tsx",
+    "utils/useIsomorphicLayoutEffect.ts",
+    "utils/range.shared.ts",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "TerminalBlockDemo",
+   "dependencies": [
+    "lucide-react",
+    "tw-shimmer"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-raisonnement"
+  },
+  {
+   "slug": "reviewable-diff",
+   "name": "assistantui-reviewable-diff",
+   "title": "Modifications à valider bloc par bloc",
+   "description": "Chaque bloc de modifications devient une décision : le garder ou l'écarter, puis appliquer ce qui reste.",
+   "category": "outils",
+   "file": "previews/reviewable-diff.tsx",
+   "files": [
+    "previews/reviewable-diff.tsx",
+    "elements/reviewable-diff.tsx",
+    "elements/surfaces.tsx",
+    "elements/code-diff.tsx",
+    "utils/useIsomorphicLayoutEffect.ts",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "ReviewableDiffDemo",
+   "dependencies": [
+    "lucide-react",
+    "tw-shimmer"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-raisonnement"
+  },
+  {
+   "slug": "elicitation-form",
+   "name": "assistantui-elicitation-form",
+   "title": "Formulaire demandé par un outil en cours",
+   "description": "Un serveur d'outils s'interrompt pour demander les champs qui lui manquent avant de continuer.",
+   "category": "outils",
+   "file": "previews/elicitation-form.tsx",
+   "files": [
+    "previews/elicitation-form.tsx",
+    "elements/elicitation-form.tsx",
+    "elements/surfaces.tsx",
+    "elements/receipt-focus.ts",
+    "utils/useIsomorphicLayoutEffect.ts",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "ElicitationFormDemo",
+   "dependencies": [
+    "lucide-react",
+    "tw-shimmer"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-validation"
+  },
+  {
+   "slug": "mcp-server-panel",
+   "name": "assistantui-mcp-server-panel",
+   "title": "Serveurs d'outils connectés",
+   "description": "Les serveurs MCP branchés, leur transport, leurs outils et celui qui attend encore une autorisation.",
+   "category": "outils",
+   "file": "previews/mcp-server-panel.tsx",
+   "files": [
+    "previews/mcp-server-panel.tsx",
+    "elements/mcp-server-panel.tsx",
+    "elements/surfaces.tsx",
+    "utils/useIsomorphicLayoutEffect.ts"
+   ],
+   "exportName": "McpServerPanelDemo",
+   "dependencies": [
+    "lucide-react",
+    "tw-shimmer"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-raisonnement"
+  },
+  {
+   "slug": "tool-error",
+   "name": "assistantui-tool-error",
+   "title": "Échec d'un appel d'outil",
+   "description": "Un appel qui a échoué, avec l'erreur, le nombre d'essais et de quoi le relancer sans recommencer toute la réponse.",
+   "category": "outils",
+   "file": "previews/tool-error.tsx",
+   "files": [
+    "previews/tool-error.tsx",
+    "elements/tool-error.tsx",
+    "elements/surfaces.tsx",
+    "utils/useIsomorphicLayoutEffect.ts"
+   ],
+   "exportName": "ToolErrorDemo",
+   "dependencies": [
+    "lucide-react",
+    "tw-shimmer"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-raisonnement"
+  },
+  {
+   "slug": "permission-grant",
+   "name": "assistantui-permission-grant",
+   "title": "Accorder une permission à un agent",
+   "description": "Donner une capacité plutôt qu'approuver une action : sa portée détaillée, pour cette session ou pour toujours.",
+   "category": "outils",
+   "file": "previews/permission-grant.tsx",
+   "files": [
+    "previews/permission-grant.tsx",
+    "elements/permission-grant.tsx",
+    "elements/surfaces.tsx",
+    "elements/receipt-focus.ts",
+    "utils/useIsomorphicLayoutEffect.ts"
+   ],
+   "exportName": "PermissionGrantDemo",
+   "dependencies": [
+    "lucide-react",
+    "tw-shimmer"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-validation"
+  },
+  {
+   "slug": "computer-use",
+   "name": "assistantui-computer-use",
+   "title": "Agent qui pilote un écran",
+   "description": "L'écran que l'agent manipule, avec la trace de son curseur et l'action qu'il mène à cet instant.",
+   "category": "outils",
+   "file": "previews/computer-use.tsx",
+   "files": [
+    "previews/computer-use.tsx",
+    "elements/computer-use.tsx",
+    "previews/hooks/use-demo.ts",
+    "elements/surfaces.tsx",
+    "utils/range.ts",
+    "previews/demo-stage.tsx",
+    "utils/useIsomorphicLayoutEffect.ts",
+    "utils/range.shared.ts"
+   ],
+   "exportName": "ComputerUseDemo",
+   "dependencies": [
+    "lucide-react",
+    "tw-shimmer"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-raisonnement"
+  },
+  {
+   "slug": "code-runner",
+   "name": "assistantui-code-runner",
+   "title": "Extrait de code exécutable",
+   "description": "Un extrait de code avec un bouton pour l'exécuter, et la sortie obtenue affichée juste dessous.",
+   "category": "outils",
+   "file": "previews/code-runner.tsx",
+   "files": [
+    "previews/code-runner.tsx",
+    "elements/code-runner.tsx",
+    "elements/surfaces.tsx",
+    "utils/useIsomorphicLayoutEffect.ts"
+   ],
+   "exportName": "CodeRunnerDemo",
+   "dependencies": [
+    "lucide-react",
+    "tw-shimmer"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-raisonnement"
+  },
+  {
+   "slug": "web-search",
+   "name": "assistantui-web-search",
+   "title": "Recherche web en direct",
+   "description": "La requête de l'agent et les résultats qui arrivent un à un à mesure qu'il les lit.",
+   "category": "recherche",
+   "file": "previews/web-search.tsx",
+   "files": [
+    "previews/web-search.tsx",
+    "elements/web-search.tsx",
+    "previews/hooks/use-demo.ts",
+    "elements/surfaces.tsx",
+    "utils/range.ts",
+    "previews/demo-stage.tsx",
+    "utils/useIsomorphicLayoutEffect.ts",
+    "utils/range.shared.ts"
+   ],
+   "exportName": "WebSearchDemo",
+   "dependencies": [
+    "lucide-react",
+    "tw-shimmer"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-citations"
+  },
+  {
+   "slug": "link-preview",
+   "name": "assistantui-link-preview",
+   "title": "Aperçu d'un lien renvoyé",
+   "description": "Une adresse renvoyée par le modèle dépliée en carte, grande ou compacte, pour décider s'il faut l'ouvrir.",
+   "category": "recherche",
+   "file": "previews/link-preview.tsx",
+   "files": [
+    "previews/link-preview.tsx",
+    "elements/link-preview.tsx",
+    "utils/href.ts",
+    "elements/surfaces.tsx",
+    "utils/useIsomorphicLayoutEffect.ts"
+   ],
+   "exportName": "LinkPreviewDemo",
+   "dependencies": [
+    "tw-shimmer"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-citations"
+  },
+  {
+   "slug": "document-reference",
+   "name": "assistantui-document-reference",
+   "title": "Document cité avec ses passages",
+   "description": "Un document sur lequel la réponse s'appuie, avec les passages cités et la page où se rendre.",
+   "category": "recherche",
+   "file": "previews/document-reference.tsx",
+   "files": [
+    "previews/document-reference.tsx",
+    "elements/document-reference.tsx",
+    "elements/surfaces.tsx",
+    "utils/useIsomorphicLayoutEffect.ts"
+   ],
+   "exportName": "DocumentReferenceDemo",
+   "dependencies": [
+    "lucide-react",
+    "tw-shimmer"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-citations"
+  },
+  {
+   "slug": "research-report",
+   "name": "assistantui-research-report",
+   "title": "Rapport de recherche rédigé section par section",
+   "description": "Un plan qui se remplit section après section, chacune avec les sources qui la soutiennent.",
+   "category": "recherche",
+   "file": "previews/research-report.tsx",
+   "files": [
+    "previews/research-report.tsx",
+    "elements/research-report.tsx",
+    "previews/hooks/use-demo.ts",
+    "elements/surfaces.tsx",
+    "previews/demo-stage.tsx",
+    "utils/useIsomorphicLayoutEffect.ts",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "HEADINGS",
+   "dependencies": [
+    "lucide-react",
+    "tw-shimmer"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-citations"
+  },
+  {
+   "slug": "map-answer",
+   "name": "assistantui-map-answer",
+   "title": "Réponse sous forme de carte",
+   "description": "Une réponse de lieux : des repères, l'itinéraire qui les relie et la liste dont ils viennent.",
+   "category": "recherche",
+   "file": "previews/map-answer.tsx",
+   "files": [
+    "previews/map-answer.tsx",
+    "elements/map-answer.tsx",
+    "elements/surfaces.tsx",
+    "utils/useIsomorphicLayoutEffect.ts"
+   ],
+   "exportName": "MapAnswerDemo",
+   "dependencies": [
+    "tw-shimmer"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-citations"
+  },
+  {
+   "slug": "web-preview",
+   "name": "assistantui-web-preview",
+   "title": "Aperçu d'une page générée",
+   "description": "Le cadre d'un aperçu isolé : barre d'adresse, rechargement et ouverture dans un nouvel onglet.",
+   "category": "sorties",
+   "file": "previews/web-preview.tsx",
+   "files": [
+    "previews/web-preview.tsx",
+    "elements/web-preview.tsx",
+    "previews/hooks/use-demo.ts",
+    "elements/surfaces.tsx",
+    "previews/demo-stage.tsx",
+    "utils/useIsomorphicLayoutEffect.ts"
+   ],
+   "exportName": "WebPreviewDemo",
+   "dependencies": [
+    "lucide-react",
+    "tw-shimmer"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-artefacts"
+  },
+  {
+   "slug": "diagram",
+   "name": "assistantui-diagram",
+   "title": "Schéma avec zoom",
+   "description": "Une réponse dessinée qu'on peut agrandir, réduire, recentrer ou ouvrir en plein écran.",
+   "category": "sorties",
+   "file": "previews/diagram.tsx",
+   "files": [
+    "previews/diagram.tsx",
+    "elements/diagram.tsx",
+    "elements/surfaces.tsx",
+    "utils/useIsomorphicLayoutEffect.ts"
+   ],
+   "exportName": "DiagramDemo",
+   "dependencies": [
+    "lucide-react",
+    "tw-shimmer"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-artefacts"
+  },
+  {
+   "slug": "flow-graph",
+   "name": "assistantui-flow-graph",
+   "title": "Graphe d'étapes d'un agent",
+   "description": "Le travail présenté en graphe plutôt qu'en liste : des branches qui se séparent puis se rejoignent.",
+   "category": "sorties",
+   "file": "previews/flow-graph.tsx",
+   "files": [
+    "previews/flow-graph.tsx",
+    "elements/flow-graph.tsx",
+    "previews/hooks/use-demo.ts",
+    "elements/surfaces.tsx",
+    "utils/range.ts",
+    "previews/demo-stage.tsx",
+    "utils/useIsomorphicLayoutEffect.ts",
+    "utils/range.shared.ts"
+   ],
+   "exportName": "FlowGraphDemo",
+   "dependencies": [
+    "lucide-react",
+    "tw-shimmer"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-artefacts"
+  },
+  {
+   "slug": "math-block",
+   "name": "assistantui-math-block",
+   "title": "Calcul mathématique pas à pas",
+   "description": "Des expressions mises en forme, avec le raisonnement révélé une étape après l'autre.",
+   "category": "sorties",
+   "file": "previews/math-block.tsx",
+   "files": [
+    "previews/math-block.tsx",
+    "elements/math-block.tsx",
+    "previews/hooks/use-demo.ts",
+    "elements/surfaces.tsx",
+    "utils/range.ts",
+    "previews/demo-stage.tsx",
+    "utils/useIsomorphicLayoutEffect.ts",
+    "utils/range.shared.ts"
+   ],
+   "exportName": "MathBlockDemo",
+   "dependencies": [
+    "lucide-react",
+    "tw-shimmer"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-artefacts"
+  },
+  {
+   "slug": "comparison-card",
+   "name": "assistantui-comparison-card",
+   "title": "Comparaison de deux options",
+   "description": "Deux options mises côte à côte sur les mêmes critères, avec le choix recommandé et sa justification.",
+   "category": "sorties",
+   "file": "previews/comparison-card.tsx",
+   "files": [
+    "previews/comparison-card.tsx",
+    "elements/comparison-card.tsx",
+    "elements/surfaces.tsx",
+    "utils/useIsomorphicLayoutEffect.ts",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "ComparisonCardDemo",
+   "dependencies": [
+    "lucide-react",
+    "tw-shimmer"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-artefacts"
+  },
+  {
+   "slug": "job-progress",
+   "name": "assistantui-job-progress",
+   "title": "Progression d'une tâche longue",
+   "description": "Un travail qui se compte en minutes : étapes pondérées, temps restant et bouton pour annuler.",
+   "category": "sorties",
+   "file": "previews/job-progress.tsx",
+   "files": [
+    "previews/job-progress.tsx",
+    "elements/job-progress.tsx",
+    "previews/hooks/use-demo.ts",
+    "elements/surfaces.tsx",
+    "utils/range.ts",
+    "previews/demo-stage.tsx",
+    "utils/useIsomorphicLayoutEffect.ts",
+    "utils/range.shared.ts",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "JobProgressDemo",
+   "dependencies": [
+    "lucide-react",
+    "tw-shimmer"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-artefacts"
+  },
+  {
+   "slug": "score-breakdown",
+   "name": "assistantui-score-breakdown",
+   "title": "Note détaillée par critère",
+   "description": "Un verdict avec son calcul : critères, poids, et ce qui a fait baisser la note.",
+   "category": "sorties",
+   "file": "previews/score-breakdown.tsx",
+   "files": [
+    "previews/score-breakdown.tsx",
+    "elements/score-breakdown.tsx",
+    "previews/hooks/use-demo.ts",
+    "elements/surfaces.tsx",
+    "utils/range.ts",
+    "previews/demo-stage.tsx",
+    "utils/useIsomorphicLayoutEffect.ts",
+    "utils/range.shared.ts"
+   ],
+   "exportName": "ScoreBreakdownDemo",
+   "dependencies": [
+    "lucide-react",
+    "tw-shimmer"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-artefacts"
+  },
+  {
+   "slug": "task-card",
+   "name": "assistantui-task-card",
+   "title": "Tâche confiée à un sous-agent",
+   "description": "Une tâche déléguée avec son état, sa durée, son résultat et le détail de ce qui a été fait, dans une carte.",
+   "category": "agents",
+   "file": "previews/task-card.tsx",
+   "files": [
+    "previews/task-card.tsx",
+    "elements/task-card.tsx",
+    "previews/hooks/use-demo.ts",
+    "elements/surfaces.tsx",
+    "previews/demo-stage.tsx",
+    "utils/useIsomorphicLayoutEffect.ts",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "TaskCardDemo",
+   "dependencies": [
+    "lucide-react",
+    "tw-shimmer"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-agents"
+  },
+  {
+   "slug": "question-flow",
+   "name": "assistantui-question-flow",
+   "title": "Questions posées une à une",
+   "description": "Quelques questions courtes posées l'une après l'autre, répondues ensemble et gardées en récapitulatif.",
+   "category": "agents",
+   "file": "previews/question-flow.tsx",
+   "files": [
+    "previews/question-flow.tsx",
+    "elements/question-flow.tsx",
+    "utils/useIsomorphicLayoutEffect.ts",
+    "elements/option-list.tsx",
+    "elements/surfaces.tsx",
+    "elements/receipt-focus.ts",
+    "utils/range.ts",
+    "utils/range.shared.ts",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "QuestionFlowDemo",
+   "dependencies": [
+    "lucide-react",
+    "tw-shimmer"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-validation"
+  },
+  {
+   "slug": "recommendation-card",
+   "name": "assistantui-recommendation-card",
+   "title": "Recommandation à accepter",
+   "description": "L'agent propose un changement avec son degré de confiance et attend un oui avant d'agir.",
+   "category": "agents",
+   "file": "previews/recommendation-card.tsx",
+   "files": [
+    "previews/recommendation-card.tsx",
+    "elements/recommendation-card.tsx",
+    "elements/surfaces.tsx",
+    "elements/receipt-focus.ts",
+    "utils/useIsomorphicLayoutEffect.ts",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "RecommendationCardDemo",
+   "dependencies": [
+    "lucide-react",
+    "tw-shimmer"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-validation"
+  },
+  {
+   "slug": "checkpoint-history",
+   "name": "assistantui-checkpoint-history",
+   "title": "Points de restauration",
+   "description": "Les états vers lesquels revenir, avec l'heure et le nombre de fichiers que chacun rétablirait.",
+   "category": "agents",
+   "file": "previews/checkpoint-history.tsx",
+   "files": [
+    "previews/checkpoint-history.tsx",
+    "elements/checkpoint-history.tsx",
+    "elements/surfaces.tsx",
+    "utils/useIsomorphicLayoutEffect.ts"
+   ],
+   "exportName": "CHECKPOINTS",
+   "dependencies": [
+    "lucide-react",
+    "tw-shimmer"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-agents"
+  },
+  {
+   "slug": "schedule-card",
+   "name": "assistantui-schedule-card",
+   "title": "Tâche planifiée de l'agent",
+   "description": "Une exécution qui se répète seule, avec sa fréquence, la prochaine échéance et l'historique des passages.",
+   "category": "agents",
+   "file": "previews/schedule-card.tsx",
+   "files": [
+    "previews/schedule-card.tsx",
+    "elements/schedule-card.tsx",
+    "elements/surfaces.tsx",
+    "utils/useIsomorphicLayoutEffect.ts",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "ScheduleCardDemo",
+   "dependencies": [
+    "lucide-react",
+    "tw-shimmer"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-agents"
+  },
+  {
+   "slug": "quota-banner",
+   "name": "assistantui-quota-banner",
+   "title": "Quota d'utilisation restant",
+   "description": "Ce qu'il reste à consommer, quand le compteur repart, et comment obtenir davantage.",
+   "category": "agents",
+   "file": "previews/quota-banner.tsx",
+   "files": [
+    "previews/quota-banner.tsx",
+    "elements/quota-banner.tsx",
+    "previews/hooks/use-demo.ts",
+    "elements/surfaces.tsx",
+    "utils/range.ts",
+    "previews/demo-stage.tsx",
+    "utils/useIsomorphicLayoutEffect.ts",
+    "utils/range.shared.ts"
+   ],
+   "exportName": "QuotaBannerDemo",
+   "dependencies": [
+    "lucide-react",
+    "tw-shimmer"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-agents"
+  },
+  {
+   "slug": "composer-slash",
+   "name": "assistantui-composer-slash",
+   "title": "Commandes par barre oblique",
+   "description": "Taper « / » ouvre au-dessus de la zone de saisie un menu de commandes qui se filtre à mesure.",
+   "category": "saisie",
+   "file": "previews/composer-slash.tsx",
+   "files": [
+    "previews/composer-slash.tsx",
+    "elements/composer.tsx",
+    "elements/surfaces.tsx",
+    "utils/range.ts",
+    "utils/useIsomorphicLayoutEffect.ts",
+    "utils/range.shared.ts",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "ComposerSlashDemo",
+   "dependencies": [
+    "lucide-react",
+    "tw-shimmer"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-saisie"
+  },
+  {
+   "slug": "composer-mentions",
+   "name": "assistantui-composer-mentions",
+   "title": "Mentions de personnes et d'agents",
+   "description": "Taper « @ » propose les personnes et les agents à inviter dans la conversation, filtrés à la frappe.",
+   "category": "saisie",
+   "file": "previews/composer-mentions.tsx",
+   "files": [
+    "previews/composer-mentions.tsx",
+    "elements/composer.tsx",
+    "elements/surfaces.tsx",
+    "utils/range.ts",
+    "utils/useIsomorphicLayoutEffect.ts",
+    "utils/range.shared.ts",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "ComposerMentionsDemo",
+   "dependencies": [
+    "lucide-react",
+    "tw-shimmer"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-saisie"
+  },
+  {
+   "slug": "composer-attachments",
+   "name": "assistantui-composer-attachments",
+   "title": "Pièces jointes dans la zone de saisie",
+   "description": "Les fichiers se rangent dans la zone de saisie avec leur progression d'envoi avant le départ du message.",
+   "category": "saisie",
+   "file": "previews/composer-attachments.tsx",
+   "files": [
+    "previews/composer-attachments.tsx",
+    "elements/composer.tsx",
+    "previews/hooks/use-demo.ts",
+    "elements/surfaces.tsx",
+    "utils/range.ts",
+    "previews/demo-stage.tsx",
+    "utils/useIsomorphicLayoutEffect.ts",
+    "utils/range.shared.ts",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "ComposerAttachmentsDemo",
+   "dependencies": [
+    "lucide-react",
+    "tw-shimmer"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-saisie"
+  },
+  {
+   "slug": "draft-restore",
+   "name": "assistantui-draft-restore",
+   "title": "Brouillon retrouvé",
+   "description": "En revenant sur un fil, la phrase jamais envoyée attend toujours, prête à être restaurée ou supprimée.",
+   "category": "saisie",
+   "file": "previews/draft-restore.tsx",
+   "files": [
+    "previews/draft-restore.tsx",
+    "elements/draft-restore.tsx",
+    "elements/surfaces.tsx",
+    "utils/useIsomorphicLayoutEffect.ts"
+   ],
+   "exportName": "DraftRestoreDemo",
+   "dependencies": [
+    "lucide-react",
+    "tw-shimmer"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-saisie"
+  },
+  {
+   "slug": "prompt-library",
+   "name": "assistantui-prompt-library",
+   "title": "Bibliothèque de consignes",
+   "description": "Les consignes enregistrées, avec recherche et leurs variables affichées avant de les insérer.",
+   "category": "saisie",
+   "file": "previews/prompt-library.tsx",
+   "files": [
+    "previews/prompt-library.tsx",
+    "elements/prompt-library.tsx",
+    "elements/surfaces.tsx",
+    "utils/useIsomorphicLayoutEffect.ts"
+   ],
+   "exportName": "PromptLibraryDemo",
+   "dependencies": [
+    "lucide-react",
+    "tw-shimmer"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-saisie"
+  },
+  {
+   "slug": "mobile-composer",
+   "name": "assistantui-mobile-composer",
+   "title": "Zone de saisie mobile",
+   "description": "La saisie en bas d'écran sur téléphone : actions rapides au-dessus, cibles larges, attentive au clavier.",
+   "category": "saisie",
+   "file": "previews/mobile-composer.tsx",
+   "files": [
+    "previews/mobile-composer.tsx",
+    "elements/mobile-composer.tsx",
+    "elements/surfaces.tsx",
+    "utils/useIsomorphicLayoutEffect.ts"
+   ],
+   "exportName": "MobileComposerDemo",
+   "dependencies": [
+    "lucide-react",
+    "tw-shimmer"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-saisie"
+  },
+  {
+   "slug": "read-aloud",
+   "name": "assistantui-read-aloud",
+   "title": "Lecture à voix haute",
+   "description": "Une réponse relue à voix haute, le mot prononcé mis en évidence, avec la vitesse au bout du pouce.",
+   "category": "voix",
+   "file": "previews/read-aloud.tsx",
+   "files": [
+    "previews/read-aloud.tsx",
+    "elements/read-aloud.tsx",
+    "elements/surfaces.tsx",
+    "utils/range.ts",
+    "utils/useIsomorphicLayoutEffect.ts",
+    "utils/range.shared.ts"
+   ],
+   "exportName": "ReadAloudDemo",
+   "dependencies": [
+    "lucide-react",
+    "tw-shimmer"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-voix"
+  },
+  {
+   "slug": "scroll-anchor",
+   "name": "assistantui-scroll-anchor",
+   "title": "Défilement qui suit la réponse",
+   "description": "Pendant la réponse, la vue ne vous arrache jamais votre position ; une pastille ramène en bas.",
+   "category": "fil",
+   "file": "previews/scroll-anchor.tsx",
+   "files": [
+    "previews/scroll-anchor.tsx",
+    "elements/scroll-anchor.tsx",
+    "previews/demo-stage.tsx",
+    "elements/surfaces.tsx",
+    "utils/useIsomorphicLayoutEffect.ts"
+   ],
+   "exportName": "ScrollAnchorDemo",
+   "dependencies": [
+    "lucide-react",
+    "tw-shimmer"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-conversation"
+  },
+  {
+   "slug": "canvas-split",
+   "name": "assistantui-canvas-split",
+   "title": "Canevas à côté de la conversation",
+   "description": "Le fil s'écarte et le document prend la place, toujours en cours d'écriture pendant que vous lisez.",
+   "category": "fil",
+   "file": "previews/canvas-split.tsx",
+   "files": [
+    "previews/canvas-split.tsx",
+    "elements/canvas-split.tsx",
+    "previews/hooks/use-demo.ts",
+    "elements/surfaces.tsx",
+    "previews/demo-stage.tsx",
+    "utils/useIsomorphicLayoutEffect.ts",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "CanvasSplitDemo",
+   "dependencies": [
+    "lucide-react",
+    "tw-shimmer"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-artefacts"
+  },
+  {
+   "slug": "shared-conversation",
+   "name": "assistantui-shared-conversation",
+   "title": "Conversation partagée en lecture seule",
+   "description": "Une transcription reçue d'un collègue, en lecture seule, avec de quoi la poursuivre chez soi.",
+   "category": "fil",
+   "file": "previews/shared-conversation.tsx",
+   "files": [
+    "previews/shared-conversation.tsx",
+    "elements/shared-conversation.tsx",
+    "elements/surfaces.tsx",
+    "utils/useIsomorphicLayoutEffect.ts"
+   ],
+   "exportName": "SharedConversationDemo",
+   "dependencies": [
+    "lucide-react",
+    "tw-shimmer"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-conversation"
+  },
+  {
+   "slug": "conversation-search",
+   "name": "assistantui-conversation-search",
+   "title": "Recherche dans une conversation",
+   "description": "Chercher dans un long fil, chaque occurrence repérée le long de la barre de défilement.",
+   "category": "fil",
+   "file": "previews/conversation-search.tsx",
+   "files": [
+    "previews/conversation-search.tsx",
+    "elements/conversation-search.tsx",
+    "elements/surfaces.tsx",
+    "utils/useIsomorphicLayoutEffect.ts"
+   ],
+   "exportName": "ConversationSearchDemo",
+   "dependencies": [
+    "lucide-react",
+    "tw-shimmer"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-conversation"
+  },
+  {
+   "slug": "thread-search",
+   "name": "assistantui-thread-search",
+   "title": "Recherche dans l'historique des fils",
+   "description": "Retrouver une ancienne conversation : épinglées d'abord, puis groupées par date.",
+   "category": "fil",
+   "file": "previews/thread-search.tsx",
+   "files": [
+    "previews/thread-search.tsx",
+    "elements/thread-search.tsx",
+    "elements/surfaces.tsx",
+    "utils/useIsomorphicLayoutEffect.ts"
+   ],
+   "exportName": "ThreadSearchDemo",
+   "dependencies": [
+    "lucide-react",
+    "tw-shimmer"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-conversation"
+  },
+  {
+   "slug": "launcher-bubble",
+   "name": "assistantui-launcher-bubble",
+   "title": "Bulle d'assistant flottante",
+   "description": "Le bouton flottant d'un assistant intégré et le panneau qu'il ouvre, avec des questions pour démarrer.",
+   "category": "fil",
+   "file": "previews/launcher-bubble.tsx",
+   "files": [
+    "previews/launcher-bubble.tsx",
+    "elements/launcher-bubble.tsx",
+    "previews/hooks/use-demo.ts",
+    "elements/surfaces.tsx",
+    "previews/demo-stage.tsx",
+    "utils/useIsomorphicLayoutEffect.ts"
+   ],
+   "exportName": "LauncherBubbleDemo",
+   "dependencies": [
+    "lucide-react",
+    "tw-shimmer"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-pages"
+  },
+  {
+   "slug": "settings-panel",
+   "name": "assistantui-settings-panel",
+   "title": "Réglages de l'assistant",
+   "description": "Modèle, consigne système, température et ce que l'assistant a le droit de faire, dans un panneau.",
+   "category": "fil",
+   "file": "previews/settings-panel.tsx",
+   "files": [
+    "previews/settings-panel.tsx",
+    "elements/settings-panel.tsx",
+    "elements/surfaces.tsx",
+    "utils/range.ts",
+    "utils/useIsomorphicLayoutEffect.ts",
+    "utils/range.shared.ts"
+   ],
+   "exportName": "SettingsPanelDemo",
+   "dependencies": [
+    "tw-shimmer"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-pages"
+  },
+  {
+   "slug": "onboarding",
+   "name": "assistantui-onboarding",
+   "title": "Découverte d'un assistant en trois étapes",
+   "description": "La première visite : trois écrans qui montrent à quoi sert l'assistant, avec un exemple chacun.",
+   "category": "fil",
+   "file": "previews/onboarding.tsx",
+   "files": [
+    "previews/onboarding.tsx",
+    "elements/onboarding.tsx",
+    "elements/surfaces.tsx",
+    "utils/range.ts",
+    "utils/useIsomorphicLayoutEffect.ts",
+    "utils/range.shared.ts"
+   ],
+   "exportName": "OnboardingDemo",
+   "dependencies": [
+    "tw-shimmer"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-pages"
+  }
+ ]
+}

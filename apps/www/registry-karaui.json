@@ -1,0 +1,1796 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dahomey",
+  "homepage": "https://design.dahomey.dev",
+  "items": [
+    {
+      "name": "karaui-markdown-editor",
+      "type": "registry:ui",
+      "title": "Éditeur Markdown",
+      "description": "Écriture, aperçu ou vue partagée, barre de mise en forme et raccourcis, listes qui se continuent, et compte de mots.",
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/karaui/motion/markdown-editor.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/markdown-editor.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/lib/ease.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/karaui/lib/ease.ts"
+        },
+        {
+          "path": "registry/dahomey/karaui/previews/motion/markdown-editor.preview.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/previews/motion/markdown-editor.preview.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Éditeur Markdown",
+        "description": "Écriture, aperçu ou vue partagée, barre de mise en forme et raccourcis, listes qui se continuent, et compte de mots.",
+        "category": "composants",
+        "source": "karaui",
+        "family": "saisie",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 Saurabh Chauhan (beUI, original work), Copyright (c) 2026 kara (karaUI)"
+      }
+    },
+    {
+      "name": "karaui-booking-calendar",
+      "type": "registry:ui",
+      "title": "Calendrier de séjour avec prix",
+      "description": "Deux mois côte à côte, prix de chaque nuit sous le jour et jours les moins chers teintés, séjour minimum et réservation.",
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/karaui/motion/booking-calendar.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/booking-calendar.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/button/index.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/button/index.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/calendar.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/calendar.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/lib/ease.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/karaui/lib/ease.ts"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/button/base.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/button/base.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/button/magnetic.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/button/magnetic.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/button/stateful.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/button/stateful.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/lib/hooks/use-hover-capable.ts",
+          "type": "registry:hook",
+          "target": "@components/dahomey/karaui/lib/hooks/use-hover-capable.ts"
+        },
+        {
+          "path": "registry/dahomey/karaui/lib/touch.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/karaui/lib/touch.ts"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/magnetic.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/magnetic.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/previews/motion/booking-calendar.preview.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/previews/motion/booking-calendar.preview.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Calendrier de séjour avec prix",
+        "description": "Deux mois côte à côte, prix de chaque nuit sous le jour et jours les moins chers teintés, séjour minimum et réservation.",
+        "category": "composants",
+        "source": "karaui",
+        "family": "dates",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 Saurabh Chauhan (beUI, original work), Copyright (c) 2026 kara (karaUI)"
+      }
+    },
+    {
+      "name": "karaui-month-picker",
+      "type": "registry:ui",
+      "title": "Sélecteur de mois",
+      "description": "Grille de douze mois avec pastille qui glisse, changement d'année et vue des années ; aussi en champ d'expiration MM / AA.",
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/karaui/motion/month-picker.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/month-picker.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/popover-morph.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/popover-morph.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/lib/ease.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/karaui/lib/ease.ts"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/popover-position.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/popover-position.ts"
+        },
+        {
+          "path": "registry/dahomey/karaui/previews/motion/month-picker.preview.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/previews/motion/month-picker.preview.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Sélecteur de mois",
+        "description": "Grille de douze mois avec pastille qui glisse, changement d'année et vue des années ; aussi en champ d'expiration MM / AA.",
+        "category": "composants",
+        "source": "karaui",
+        "family": "dates",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 Saurabh Chauhan (beUI, original work), Copyright (c) 2026 kara (karaUI)"
+      }
+    },
+    {
+      "name": "karaui-branch-navigator",
+      "type": "registry:ui",
+      "title": "Versions d'une réponse",
+      "description": "Parcourir les réponses régénérées d'un message (1 / 3), avec copie, régénération et avis sous la réponse.",
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/karaui/agents/branch-navigator.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/agents/branch-navigator.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/lib/ease.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/karaui/lib/ease.ts"
+        },
+        {
+          "path": "registry/dahomey/karaui/previews/agents/branch-navigator.preview.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/previews/agents/branch-navigator.preview.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/agents/message.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/agents/message.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/agents/message-actions.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/agents/message-actions.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/agents/message-bubble.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/agents/message-bubble.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/agents/streaming-response.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/agents/streaming-response.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/agents/message-context.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/agents/message-context.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/agents/message-scroller.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/agents/message-scroller.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/button/index.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/button/index.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/dropdown-menu.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/dropdown-menu.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/popover-morph.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/popover-morph.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/textarea.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/textarea.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/toggle-group.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/toggle-group.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/agents/citations.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/agents/citations.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/agents/agent-disclosure.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/agents/agent-disclosure.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/preview-rail.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/preview-rail.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/button/base.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/button/base.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/button/magnetic.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/button/magnetic.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/button/stateful.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/button/stateful.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/anchored-placement.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/anchored-placement.ts"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/popover-position.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/popover-position.ts"
+        },
+        {
+          "path": "registry/dahomey/karaui/lib/hooks/use-dismiss.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/karaui/lib/hooks/use-dismiss.ts"
+        },
+        {
+          "path": "registry/dahomey/karaui/lib/touch.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/karaui/lib/touch.ts"
+        },
+        {
+          "path": "registry/dahomey/karaui/lib/hooks/use-favicon.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/karaui/lib/hooks/use-favicon.ts"
+        },
+        {
+          "path": "registry/dahomey/karaui/lib/hooks/use-hover-gesture.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/karaui/lib/hooks/use-hover-gesture.ts"
+        },
+        {
+          "path": "registry/dahomey/karaui/lib/hooks/use-tap-gesture.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/karaui/lib/hooks/use-tap-gesture.ts"
+        },
+        {
+          "path": "registry/dahomey/karaui/lib/hooks/use-hover-capable.ts",
+          "type": "registry:hook",
+          "target": "@components/dahomey/karaui/lib/hooks/use-hover-capable.ts"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/magnetic.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/magnetic.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/lib/favicon.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/karaui/lib/favicon.ts"
+        }
+      ],
+      "meta": {
+        "title": "Versions d'une réponse",
+        "description": "Parcourir les réponses régénérées d'un message (1 / 3), avec copie, régénération et avis sous la réponse.",
+        "category": "composants",
+        "source": "karaui",
+        "family": "agents",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 Saurabh Chauhan (beUI, original work), Copyright (c) 2026 kara (karaUI)",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "karaui-conversation-history",
+      "type": "registry:ui",
+      "title": "Historique des conversations",
+      "description": "Conversations groupées en Épinglées, Aujourd'hui, Hier, 7 derniers jours ; recherche, et titre d'une nouvelle conversation qui s'écrit.",
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/karaui/agents/conversation-history.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/agents/conversation-history.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/empty-state.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/empty-state.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/inline-edit.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/inline-edit.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/scroll-area.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/scroll-area.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/skeleton.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/skeleton.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/lib/ease.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/karaui/lib/ease.ts"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/loader.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/loader.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/previews/agents/conversation-history.preview.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/previews/agents/conversation-history.preview.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Historique des conversations",
+        "description": "Conversations groupées en Épinglées, Aujourd'hui, Hier, 7 derniers jours ; recherche, et titre d'une nouvelle conversation qui s'écrit.",
+        "category": "composants",
+        "source": "karaui",
+        "family": "agents",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 Saurabh Chauhan (beUI, original work), Copyright (c) 2026 kara (karaUI)",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "karaui-artifact-panel",
+      "type": "registry:ui",
+      "title": "Panneau d'artefact",
+      "description": "Un panneau qui s'ouvre à côté de la conversation : aperçu ou code, versions à parcourir, copie, téléchargement et plein écran.",
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "shiki",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/karaui/agents/artifact-panel.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/agents/artifact-panel.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/agents/agent-code.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/agents/agent-code.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/agents/code-block.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/agents/code-block.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/copy-button.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/copy-button.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/skeleton.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/skeleton.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/tabs.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/tabs.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/text-shimmer.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/text-shimmer.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/lib/ease.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/karaui/lib/ease.ts"
+        },
+        {
+          "path": "registry/dahomey/karaui/lib/touch.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/karaui/lib/touch.ts"
+        },
+        {
+          "path": "registry/dahomey/karaui/lib/text-shimmer.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/karaui/lib/text-shimmer.ts"
+        },
+        {
+          "path": "registry/dahomey/karaui/previews/agents/artifact-panel.preview.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/previews/agents/artifact-panel.preview.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Panneau d'artefact",
+        "description": "Un panneau qui s'ouvre à côté de la conversation : aperçu ou code, versions à parcourir, copie, téléchargement et plein écran.",
+        "category": "composants",
+        "source": "karaui",
+        "family": "agents",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 Saurabh Chauhan (beUI, original work), Copyright (c) 2026 kara (karaUI)",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "karaui-inbox-app",
+      "type": "registry:block",
+      "title": "Messagerie avec balayage",
+      "description": "Dossiers et non-lus, liste filtrable avec étoiles et cases, volet de lecture en fondu, et lignes qu'on balaie pour archiver ou supprimer, avec annulation.",
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/karaui/motion/inbox-app.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/inbox-app.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/checkbox.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/checkbox.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/lib/ease.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/karaui/lib/ease.ts"
+        },
+        {
+          "path": "registry/dahomey/karaui/lib/touch.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/karaui/lib/touch.ts"
+        },
+        {
+          "path": "registry/dahomey/karaui/previews/blocks/inbox-app.preview.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/previews/blocks/inbox-app.preview.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Messagerie avec balayage",
+        "description": "Dossiers et non-lus, liste filtrable avec étoiles et cases, volet de lecture en fondu, et lignes qu'on balaie pour archiver ou supprimer, avec annulation.",
+        "category": "composants",
+        "source": "karaui",
+        "family": "blocs-app",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 Saurabh Chauhan (beUI, original work), Copyright (c) 2026 kara (karaUI)"
+      }
+    },
+    {
+      "name": "karaui-music-player",
+      "type": "registry:block",
+      "title": "Lecteur en cours d'écoute",
+      "description": "Titre et artiste qui changent dans le sens du saut, barre de lecture avec mémoire tampon, aléatoire, répétition, volume et file d'attente.",
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/karaui/motion/music-player.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/music-player.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/toggle-group.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/toggle-group.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/lib/ease.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/karaui/lib/ease.ts"
+        },
+        {
+          "path": "registry/dahomey/karaui/lib/hooks/use-slider.ts",
+          "type": "registry:hook",
+          "target": "@components/dahomey/karaui/lib/hooks/use-slider.ts"
+        },
+        {
+          "path": "registry/dahomey/karaui/lib/touch.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/karaui/lib/touch.ts"
+        },
+        {
+          "path": "registry/dahomey/karaui/previews/blocks/music-player.preview.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/previews/blocks/music-player.preview.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Lecteur en cours d'écoute",
+        "description": "Titre et artiste qui changent dans le sens du saut, barre de lecture avec mémoire tampon, aléatoire, répétition, volume et file d'attente.",
+        "category": "composants",
+        "source": "karaui",
+        "family": "blocs-app",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 Saurabh Chauhan (beUI, original work), Copyright (c) 2026 kara (karaUI)"
+      }
+    },
+    {
+      "name": "karaui-file-manager",
+      "type": "registry:block",
+      "title": "Gestionnaire de fichiers",
+      "description": "Fil d'Ariane, dossiers qui glissent dans le sens du parcours, grille ou liste, tri par nom, taille ou date, et jauge de stockage.",
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/karaui/motion/file-manager.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/file-manager.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/breadcrumb.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/breadcrumb.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/dropdown-menu.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/dropdown-menu.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/progress.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/progress.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/toggle-group.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/toggle-group.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/lib/ease.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/karaui/lib/ease.ts"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/anchored-placement.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/anchored-placement.ts"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/popover-position.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/popover-position.ts"
+        },
+        {
+          "path": "registry/dahomey/karaui/lib/hooks/use-dismiss.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/karaui/lib/hooks/use-dismiss.ts"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/number-ticker.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/number-ticker.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/lib/touch.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/karaui/lib/touch.ts"
+        },
+        {
+          "path": "registry/dahomey/karaui/previews/blocks/file-manager.preview.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/previews/blocks/file-manager.preview.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Gestionnaire de fichiers",
+        "description": "Fil d'Ariane, dossiers qui glissent dans le sens du parcours, grille ou liste, tri par nom, taille ou date, et jauge de stockage.",
+        "category": "composants",
+        "source": "karaui",
+        "family": "blocs-app",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 Saurabh Chauhan (beUI, original work), Copyright (c) 2026 kara (karaUI)"
+      }
+    },
+    {
+      "name": "karaui-dashboard-shell",
+      "type": "registry:block",
+      "title": "Coquille de tableau de bord",
+      "description": "Barre latérale qui se replie en icônes avec infobulles, repère actif qui glisse, recherche et indicateurs ; la mise en page suit la largeur du cadre.",
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/karaui/motion/dashboard-shell.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/dashboard-shell.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/breadcrumb.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/breadcrumb.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/drawer.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/drawer.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/dropdown-menu.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/dropdown-menu.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/kbd.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/kbd.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/tooltip.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/tooltip.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/lib/ease.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/karaui/lib/ease.ts"
+        },
+        {
+          "path": "registry/dahomey/karaui/lib/touch.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/karaui/lib/touch.ts"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/anchored-placement.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/anchored-placement.ts"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/popover-position.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/popover-position.ts"
+        },
+        {
+          "path": "registry/dahomey/karaui/lib/hooks/use-dismiss.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/karaui/lib/hooks/use-dismiss.ts"
+        },
+        {
+          "path": "registry/dahomey/karaui/lib/hooks/use-hover-gesture.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/karaui/lib/hooks/use-hover-gesture.ts"
+        },
+        {
+          "path": "registry/dahomey/karaui/lib/hooks/use-tap-gesture.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/karaui/lib/hooks/use-tap-gesture.ts"
+        },
+        {
+          "path": "registry/dahomey/karaui/previews/blocks/dashboard-shell.preview.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/previews/blocks/dashboard-shell.preview.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/button/index.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/button/index.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/segmented-control.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/segmented-control.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/button/base.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/button/base.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/button/magnetic.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/button/magnetic.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/button/stateful.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/button/stateful.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/lib/hooks/use-hover-capable.ts",
+          "type": "registry:hook",
+          "target": "@components/dahomey/karaui/lib/hooks/use-hover-capable.ts"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/magnetic.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/magnetic.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Coquille de tableau de bord",
+        "description": "Barre latérale qui se replie en icônes avec infobulles, repère actif qui glisse, recherche et indicateurs ; la mise en page suit la largeur du cadre.",
+        "category": "composants",
+        "source": "karaui",
+        "family": "blocs-app",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 Saurabh Chauhan (beUI, original work), Copyright (c) 2026 kara (karaUI)"
+      }
+    },
+    {
+      "name": "karaui-roadmap",
+      "type": "registry:block",
+      "title": "Feuille de route publique",
+      "description": "Colonnes Prévu, En cours et Livré ou frise par trimestre, avec étiquettes et votes qui comptent vraiment.",
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/karaui/motion/roadmap.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/roadmap.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/badge.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/badge.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/empty-state.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/empty-state.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/segmented-control.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/segmented-control.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/toggle-group.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/toggle-group.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/lib/ease.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/karaui/lib/ease.ts"
+        },
+        {
+          "path": "registry/dahomey/karaui/lib/touch.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/karaui/lib/touch.ts"
+        },
+        {
+          "path": "registry/dahomey/karaui/previews/blocks/roadmap.preview.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/previews/blocks/roadmap.preview.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/scroll-area.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/scroll-area.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Feuille de route publique",
+        "description": "Colonnes Prévu, En cours et Livré ou frise par trimestre, avec étiquettes et votes qui comptent vraiment.",
+        "category": "composants",
+        "source": "karaui",
+        "family": "blocs-pilotage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 Saurabh Chauhan (beUI, original work), Copyright (c) 2026 kara (karaUI)",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "karaui-checkout",
+      "type": "registry:block",
+      "title": "Paiement en trois étapes",
+      "description": "Livraison avec choix de vitesse qui glisse, paiement et récapitulatif ; quantités, code promo et total qui se recalculent.",
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/karaui/motion/checkout.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/checkout.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/badge.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/badge.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/button/index.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/button/index.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/input.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/input.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/number-ticker.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/number-ticker.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/stepper.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/stepper.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/lib/ease.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/karaui/lib/ease.ts"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/button/base.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/button/base.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/button/magnetic.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/button/magnetic.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/button/stateful.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/button/stateful.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/lib/hooks/use-hover-capable.ts",
+          "type": "registry:hook",
+          "target": "@components/dahomey/karaui/lib/hooks/use-hover-capable.ts"
+        },
+        {
+          "path": "registry/dahomey/karaui/lib/touch.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/karaui/lib/touch.ts"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/magnetic.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/magnetic.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/previews/blocks/checkout.preview.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/previews/blocks/checkout.preview.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Paiement en trois étapes",
+        "description": "Livraison avec choix de vitesse qui glisse, paiement et récapitulatif ; quantités, code promo et total qui se recalculent.",
+        "category": "composants",
+        "source": "karaui",
+        "family": "blocs-app",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 Saurabh Chauhan (beUI, original work), Copyright (c) 2026 kara (karaUI)"
+      }
+    },
+    {
+      "name": "karaui-invoice",
+      "type": "registry:block",
+      "title": "Facture imprimable",
+      "description": "Numéro, dates, statut Payée / À payer / En retard animé, lignes, taxe et total, avec envoi, téléchargement et marquage payé.",
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/karaui/motion/invoice.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/invoice.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/badge.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/badge.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/button/index.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/button/index.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/number-ticker.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/number-ticker.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/lib/ease.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/karaui/lib/ease.ts"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/button/base.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/button/base.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/button/magnetic.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/button/magnetic.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/button/stateful.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/button/stateful.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/lib/hooks/use-hover-capable.ts",
+          "type": "registry:hook",
+          "target": "@components/dahomey/karaui/lib/hooks/use-hover-capable.ts"
+        },
+        {
+          "path": "registry/dahomey/karaui/lib/touch.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/karaui/lib/touch.ts"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/magnetic.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/magnetic.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/previews/blocks/invoice.preview.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/previews/blocks/invoice.preview.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Facture imprimable",
+        "description": "Numéro, dates, statut Payée / À payer / En retard animé, lignes, taxe et total, avec envoi, téléchargement et marquage payé.",
+        "category": "composants",
+        "source": "karaui",
+        "family": "blocs-app",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 Saurabh Chauhan (beUI, original work), Copyright (c) 2026 kara (karaUI)"
+      }
+    },
+    {
+      "name": "karaui-integrations-section",
+      "type": "registry:block",
+      "title": "Section des intégrations",
+      "description": "Orbite d'icônes autour de votre logo à côté d'une liste filtrable par catégorie, avec recherche et pastilles Nouveau ou Bêta.",
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/karaui/motion/integrations-section.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/integrations-section.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/lib/ease.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/karaui/lib/ease.ts"
+        },
+        {
+          "path": "registry/dahomey/karaui/previews/blocks/integrations-section.preview.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/previews/blocks/integrations-section.preview.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Section des intégrations",
+        "description": "Orbite d'icônes autour de votre logo à côté d'une liste filtrable par catégorie, avec recherche et pastilles Nouveau ou Bêta.",
+        "category": "composants",
+        "source": "karaui",
+        "family": "blocs-marketing",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 Saurabh Chauhan (beUI, original work), Copyright (c) 2026 kara (karaUI)"
+      }
+    },
+    {
+      "name": "karaui-audit-trail",
+      "type": "registry:block",
+      "title": "Journal d'audit",
+      "description": "Activité groupée par jour avec avatars, gravité, filtres par type et par personne, recherche, et détail des champs modifiés à déplier.",
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/karaui/motion/audit-trail.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/audit-trail.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/button/index.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/button/index.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/chart/shared.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/chart/shared.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/empty-state.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/empty-state.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/multi-select.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/multi-select.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/segmented-control.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/segmented-control.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/skeleton.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/skeleton.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/lib/ease.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/karaui/lib/ease.ts"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/button/base.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/button/base.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/button/magnetic.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/button/magnetic.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/button/stateful.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/button/stateful.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/lib/hooks/use-dismiss.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/karaui/lib/hooks/use-dismiss.ts"
+        },
+        {
+          "path": "registry/dahomey/karaui/lib/hooks/use-hover-capable.ts",
+          "type": "registry:hook",
+          "target": "@components/dahomey/karaui/lib/hooks/use-hover-capable.ts"
+        },
+        {
+          "path": "registry/dahomey/karaui/lib/touch.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/karaui/lib/touch.ts"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/magnetic.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/magnetic.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/previews/blocks/audit-trail.preview.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/previews/blocks/audit-trail.preview.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Journal d'audit",
+        "description": "Activité groupée par jour avec avatars, gravité, filtres par type et par personne, recherche, et détail des champs modifiés à déplier.",
+        "category": "composants",
+        "source": "karaui",
+        "family": "blocs-pilotage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 Saurabh Chauhan (beUI, original work), Copyright (c) 2026 kara (karaUI)",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "karaui-approval-queue",
+      "type": "registry:block",
+      "title": "File d'approbations",
+      "description": "Dépenses, accès, déploiements et congés en attente : approuver ou refuser une ligne ou une sélection, raccourcis clavier et annulation.",
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/karaui/motion/approval-queue.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/approval-queue.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/animated-toast-stack.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/animated-toast-stack.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/button/index.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/button/index.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/checkbox.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/checkbox.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/dialog.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/dialog.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/empty-state.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/empty-state.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/kbd.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/kbd.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/number-ticker.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/number-ticker.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/tabs.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/tabs.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/lib/ease.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/karaui/lib/ease.ts"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/button/base.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/button/base.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/button/magnetic.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/button/magnetic.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/button/stateful.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/button/stateful.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/lib/touch.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/karaui/lib/touch.ts"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/input.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/input.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/lib/hooks/use-hover-capable.ts",
+          "type": "registry:hook",
+          "target": "@components/dahomey/karaui/lib/hooks/use-hover-capable.ts"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/magnetic.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/magnetic.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/previews/blocks/approval-queue.preview.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/previews/blocks/approval-queue.preview.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "File d'approbations",
+        "description": "Dépenses, accès, déploiements et congés en attente : approuver ou refuser une ligne ou une sélection, raccourcis clavier et annulation.",
+        "category": "composants",
+        "source": "karaui",
+        "family": "blocs-pilotage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 Saurabh Chauhan (beUI, original work), Copyright (c) 2026 kara (karaUI)"
+      }
+    },
+    {
+      "name": "karaui-log-explorer",
+      "type": "registry:block",
+      "title": "Explorateur de journaux",
+      "description": "Histogramme du volume à cliquer ou balayer pour cibler une période, filtres par niveau, recherche et flux en direct des lignes.",
+      "dependencies": [
+        "@tanstack/react-virtual",
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/karaui/motion/log-explorer.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/log-explorer.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/segmented-control.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/segmented-control.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/lib/ease.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/karaui/lib/ease.ts"
+        },
+        {
+          "path": "registry/dahomey/karaui/previews/blocks/log-explorer.preview.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/previews/blocks/log-explorer.preview.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Explorateur de journaux",
+        "description": "Histogramme du volume à cliquer ou balayer pour cibler une période, filtres par niveau, recherche et flux en direct des lignes.",
+        "category": "composants",
+        "source": "karaui",
+        "family": "blocs-pilotage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 Saurabh Chauhan (beUI, original work), Copyright (c) 2026 kara (karaUI)"
+      }
+    },
+    {
+      "name": "karaui-performance-report",
+      "type": "registry:block",
+      "title": "Rapport de performance",
+      "description": "Période et comparaison à la précédente, indicateurs qui roulent, courbe des sessions, répartition par canal et faits marquants.",
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/karaui/motion/performance-report.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/performance-report.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/calendar.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/calendar.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/chart/area-chart.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/chart/area-chart.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/chart/shared.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/chart/shared.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/date-range-picker.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/date-range-picker.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/skeleton.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/skeleton.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/stat-card.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/stat-card.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/switch.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/switch.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/lib/ease.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/karaui/lib/ease.ts"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/chart/cartesian.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/chart/cartesian.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/popover-morph.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/popover-morph.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/chart/sparkline.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/chart/sparkline.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/number-ticker.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/number-ticker.tsx"
+        },
+        {
+          "path": "registry/dahomey/karaui/lib/touch.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/karaui/lib/touch.ts"
+        },
+        {
+          "path": "registry/dahomey/karaui/motion/popover-position.ts",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/motion/popover-position.ts"
+        },
+        {
+          "path": "registry/dahomey/karaui/previews/blocks/performance-report.preview.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/karaui/previews/blocks/performance-report.preview.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Rapport de performance",
+        "description": "Période et comparaison à la précédente, indicateurs qui roulent, courbe des sessions, répartition par canal et faits marquants.",
+        "category": "composants",
+        "source": "karaui",
+        "family": "blocs-pilotage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-04",
+        "licence": "MIT, Copyright (c) 2026 Saurabh Chauhan (beUI, original work), Copyright (c) 2026 kara (karaUI)",
+        "review": [
+          "gradient"
+        ]
+      }
+    }
+  ]
+}

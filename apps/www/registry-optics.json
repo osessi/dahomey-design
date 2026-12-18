@@ -1,0 +1,384 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dahomey",
+  "homepage": "https://design.dahomey.dev",
+  "items": [
+    {
+      "name": "optics-accordion",
+      "type": "registry:ui",
+      "title": "Accordion",
+      "description": "A vertically stacked set of interactive headings that each reveal a section of content.",
+      "dependencies": [
+        "@base-ui/react",
+        "lucide-react",
+        "motion",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/optics-get-strict-context.json",
+        "https://design.dahomey.dev/r/optics-use-controlled-state.json",
+        "https://design.dahomey.dev/r/optics-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/optics/accordion.jsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/optics/accordion.jsx"
+        }
+      ],
+      "meta": {
+        "title": "Accordion",
+        "description": "A vertically stacked set of interactive headings that each reveal a section of content.",
+        "category": "composants",
+        "source": "optics",
+        "family": "composants",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2025 Agustín Mayol",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "optics-button",
+      "type": "registry:ui",
+      "title": "Button",
+      "description": "Displays a button or a component that looks like a button.",
+      "dependencies": [
+        "@base-ui/react",
+        "class-variance-authority",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/optics-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/optics/button.jsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/optics/button.jsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Button",
+        "description": "Displays a button or a component that looks like a button.",
+        "category": "composants",
+        "source": "optics",
+        "family": "composants",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2025 Agustín Mayol",
+        "review": [
+          "glass"
+        ]
+      }
+    },
+    {
+      "name": "optics-guided-tour",
+      "type": "registry:ui",
+      "title": "Visite guidée pas à pas",
+      "description": "Une visite qui met en avant chaque zone de l'interface tour à tour, avec voile, bulle d'explication, précédent, suivant et terminer.",
+      "dependencies": [
+        "@base-ui/react",
+        "lucide-react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/optics-button.json",
+        "https://design.dahomey.dev/r/optics-popover.json",
+        "https://design.dahomey.dev/r/optics-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/optics/guided-tour.jsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/optics/guided-tour.jsx"
+        }
+      ],
+      "meta": {
+        "title": "Visite guidée pas à pas",
+        "description": "Une visite qui met en avant chaque zone de l'interface tour à tour, avec voile, bulle d'explication, précédent, suivant et terminer.",
+        "category": "composants",
+        "source": "optics",
+        "family": "etapes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2025 Agustín Mayol"
+      }
+    },
+    {
+      "name": "optics-input",
+      "type": "registry:ui",
+      "title": "Input",
+      "description": "Displays a form input field or a component that looks like an input.",
+      "dependencies": [
+        "@base-ui/react",
+        "class-variance-authority",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/optics-button.json",
+        "https://design.dahomey.dev/r/optics-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/optics/input.jsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/optics/input.jsx"
+        }
+      ],
+      "meta": {
+        "title": "Input",
+        "description": "Displays a form input field or a component that looks like an input.",
+        "category": "composants",
+        "source": "optics",
+        "family": "composants",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2025 Agustín Mayol"
+      }
+    },
+    {
+      "name": "optics-label",
+      "type": "registry:ui",
+      "title": "Label",
+      "description": "Renders an accessible label associated with controls.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/optics-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/optics/label.jsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/optics/label.jsx"
+        }
+      ],
+      "meta": {
+        "title": "Label",
+        "description": "Renders an accessible label associated with controls.",
+        "category": "composants",
+        "source": "optics",
+        "family": "composants",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2025 Agustín Mayol"
+      }
+    },
+    {
+      "name": "optics-popover",
+      "type": "registry:ui",
+      "title": "Popover",
+      "description": "Displays rich content in a portal, triggered by a button.",
+      "dependencies": [
+        "@base-ui/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/optics-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/optics/popover.jsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/optics/popover.jsx"
+        }
+      ],
+      "meta": {
+        "title": "Popover",
+        "description": "Displays rich content in a portal, triggered by a button.",
+        "category": "composants",
+        "source": "optics",
+        "family": "composants",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2025 Agustín Mayol"
+      }
+    },
+    {
+      "name": "optics-separator",
+      "type": "registry:ui",
+      "title": "Separator",
+      "description": "Visually or semantically separates content.",
+      "dependencies": [
+        "@base-ui/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/optics-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/optics/separator.jsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/optics/separator.jsx"
+        }
+      ],
+      "meta": {
+        "title": "Separator",
+        "description": "Visually or semantically separates content.",
+        "category": "composants",
+        "source": "optics",
+        "family": "composants",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2025 Agustín Mayol"
+      }
+    },
+    {
+      "name": "optics-show-more",
+      "type": "registry:ui",
+      "title": "Texte qui se déplie sous un fondu",
+      "description": "Le texte s'arrête sous un fondu ; un bouton « Show more » déplie la suite et la replie.",
+      "dependencies": [
+        "lucide-react",
+        "motion",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/optics-separator.json",
+        "https://design.dahomey.dev/r/optics-button.json",
+        "https://design.dahomey.dev/r/optics-accordion.json",
+        "https://design.dahomey.dev/r/optics-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/optics/show-more.jsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/optics/show-more.jsx"
+        }
+      ],
+      "meta": {
+        "title": "Texte qui se déplie sous un fondu",
+        "description": "Le texte s'arrête sous un fondu ; un bouton « Show more » déplie la suite et la replie.",
+        "category": "composants",
+        "source": "optics",
+        "family": "contenu",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2025 Agustín Mayol",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "optics-get-strict-context",
+      "type": "registry:ui",
+      "title": "Get strict context",
+      "description": "Library utility: get-strict-context",
+      "files": [
+        {
+          "path": "registry/dahomey/optics/lib/get-strict-context.jsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/optics/lib/get-strict-context.jsx"
+        }
+      ],
+      "meta": {
+        "title": "Get strict context",
+        "description": "Library utility: get-strict-context",
+        "category": "composants",
+        "source": "optics",
+        "family": "composants",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2025 Agustín Mayol"
+      }
+    },
+    {
+      "name": "optics-use-controlled-state",
+      "type": "registry:ui",
+      "title": "Use controlled state",
+      "description": "Hook utility: use-controlled-state",
+      "files": [
+        {
+          "path": "registry/dahomey/optics/hooks/use-controlled-state.jsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/optics/hooks/use-controlled-state.jsx"
+        }
+      ],
+      "meta": {
+        "title": "Use controlled state",
+        "description": "Hook utility: use-controlled-state",
+        "category": "composants",
+        "source": "optics",
+        "family": "composants",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2025 Agustín Mayol"
+      }
+    },
+    {
+      "name": "optics-utils",
+      "type": "registry:ui",
+      "title": "Utils",
+      "description": "Library utility: utils",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/optics/lib/utils.js",
+          "type": "registry:lib",
+          "target": "@components/dahomey/optics/lib/utils.js"
+        }
+      ],
+      "meta": {
+        "title": "Utils",
+        "description": "Library utility: utils",
+        "category": "composants",
+        "source": "optics",
+        "family": "composants",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2025 Agustín Mayol"
+      }
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+/* The AI guide's links sit inside .dh-prose: keep them tiles, not a bulleted list of underlined links. */
+.dh-prose .dh-ai ul {
+  padding-left: 0;
+  list-style: none;
+  gap: 0.375rem;
+}
+.dh-prose .dh-ai a {
+  color: var(--muted-foreground);
+  text-decoration: none;
+}
+.dh-prose .dh-ai a:hover {
+  color: var(--foreground);
+}
+.dh-prose .dh-ai a b {
+  color: var(--foreground);
+}
+.dh-prose a.dh-ai-install {
+  color: var(--foreground);
+  text-decoration: none;
+}
+
+/* Logos with a dark variant follow the site's mode. */
+.dh-logo-dark {
+  display: none;
+}
+[data-theme="dark"] .dh-logo-light {
+  display: none;
+}
+[data-theme="dark"] .dh-logo-dark {
+  display: block;
+}
+
+/* MCP client tabs: the panel's title sits right under the tabs. */
+.dh-prose .dh-mcp h3 {
+  margin-top: 0;
+}
+.dh-prose .dh-mcp a.dh-ai-install {
+  color: var(--foreground);
+  text-decoration: none;
+}

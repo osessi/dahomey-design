@@ -1,0 +1,1074 @@
+{
+ "id": "mdxcn",
+ "name": "mdxcn",
+ "homepage": "https://mdxcn.dev",
+ "licence": {
+  "spdx": "MIT",
+  "copyright": "Copyright (c) 2026 Keshav Bagaade",
+  "url": "https://github.com/shadcn-labs/mdxcn/blob/b90cfb6e84e71384029062092491224bce4e9aa9/LICENSE"
+ },
+ "page": {
+  "route": "mdxcn",
+  "title": "mdxcn",
+  "section": "composants",
+  "icon": "mdxcn",
+  "lead": "des composants pour Markdown et MDX dessinés en caractères : encadrés, étapes, sessions de terminal, journaux de versions, et des graphiques, tableaux et schémas faits de glyphes dans un cadre en pointillés. On les écrit avec des listes et des tableaux, comme du texte."
+ },
+ "preview": {
+  "size": "md",
+  "interactive": false,
+  "categoryWidth": {
+   "contenu": 560,
+   "schemas": 560,
+   "donnees": 560,
+   "graphiques": 520,
+   "temps": 520
+  }
+ },
+ "count": 46,
+ "categories": [
+  {
+   "id": "contenu",
+   "label": "Contenu rédactionnel",
+   "count": 12
+  },
+  {
+   "id": "schemas",
+   "label": "Schémas",
+   "count": 6
+  },
+  {
+   "id": "donnees",
+   "label": "Données",
+   "count": 9
+  },
+  {
+   "id": "graphiques",
+   "label": "Graphiques",
+   "count": 15
+  },
+  {
+   "id": "temps",
+   "label": "Temps et calendrier",
+   "count": 4
+  }
+ ],
+ "items": [
+  {
+   "slug": "callout",
+   "name": "mdx-callout",
+   "title": "Encadré de note en caractères",
+   "description": "Note, astuce, avertissement ou danger entre deux paragraphes, dans un cadre en pointillés.",
+   "category": "contenu",
+   "file": "graph-frame/graph-frame.tsx",
+   "files": [
+    "graph-frame/graph-frame.tsx",
+    "graph-frame/graph-markdown.ts",
+    "graph-frame/graph-motion.ts",
+    "callout/callout.tsx"
+   ],
+   "exportName": "GRAPH_HOST_TAGS",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "r-alertes"
+  },
+  {
+   "slug": "quote",
+   "name": "mdx-quote",
+   "title": "Citation en exergue ASCII",
+   "description": "Citation mise en avant avec son auteur et sa source.",
+   "category": "contenu",
+   "file": "graph-frame/graph-frame.tsx",
+   "files": [
+    "graph-frame/graph-frame.tsx",
+    "graph-frame/graph-markdown.ts",
+    "graph-frame/graph-motion.ts",
+    "quote/quote.tsx"
+   ],
+   "exportName": "GRAPH_HOST_TAGS",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-typographie"
+  },
+  {
+   "slug": "steps",
+   "name": "mdx-steps",
+   "title": "Étapes numérotées ASCII",
+   "description": "Procédure numérotée : chaque étape a un titre et un texte en Markdown.",
+   "category": "contenu",
+   "file": "graph-frame/graph-frame.tsx",
+   "files": [
+    "graph-frame/graph-frame.tsx",
+    "graph-frame/graph-markdown.ts",
+    "graph-frame/graph-motion.ts",
+    "steps/steps.tsx"
+   ],
+   "exportName": "GRAPH_HOST_TAGS",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-etapes"
+  },
+  {
+   "slug": "terminal",
+   "name": "mdx-terminal",
+   "title": "Session de terminal",
+   "description": "Session de terminal : les lignes en $ sont des commandes, le reste est la sortie.",
+   "category": "contenu",
+   "file": "graph-frame/graph-frame.tsx",
+   "files": [
+    "graph-frame/graph-frame.tsx",
+    "graph-frame/graph-markdown.ts",
+    "graph-frame/graph-motion.ts",
+    "terminal/terminal.tsx"
+   ],
+   "exportName": "GRAPH_HOST_TAGS",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-code"
+  },
+  {
+   "slug": "changelog",
+   "name": "mdx-changelog",
+   "title": "Notes de version ASCII",
+   "description": "Une version et ses changements marqués ajouté, modifié, corrigé ou retiré.",
+   "category": "contenu",
+   "file": "graph-frame/graph-frame.tsx",
+   "files": [
+    "graph-frame/graph-frame.tsx",
+    "graph-frame/graph-markdown.ts",
+    "graph-frame/graph-motion.ts",
+    "changelog/changelog.tsx"
+   ],
+   "exportName": "GRAPH_HOST_TAGS",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-changelog"
+  },
+  {
+   "slug": "annotate",
+   "name": "mdx-annotate",
+   "title": "Code annoté",
+   "description": "Code avec des notes numérotées : des repères // (1) dans le bloc, puis une liste ordonnée.",
+   "category": "contenu",
+   "file": "graph-frame/graph-frame.tsx",
+   "files": [
+    "graph-frame/graph-frame.tsx",
+    "graph-frame/graph-markdown.ts",
+    "graph-frame/graph-motion.ts",
+    "annotate/annotate.tsx"
+   ],
+   "exportName": "GRAPH_HOST_TAGS",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-code"
+  },
+  {
+   "slug": "decision",
+   "name": "mdx-decision",
+   "title": "Fiche de décision",
+   "description": "Une décision et les options écartées à côté : en gras le choix, en italique le refus.",
+   "category": "contenu",
+   "file": "graph-frame/graph-frame.tsx",
+   "files": [
+    "graph-frame/graph-frame.tsx",
+    "graph-frame/graph-markdown.ts",
+    "graph-frame/graph-motion.ts",
+    "decision/decision.tsx"
+   ],
+   "exportName": "GRAPH_HOST_TAGS",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-journaux"
+  },
+  {
+   "slug": "chat",
+   "name": "mdx-chat",
+   "title": "Conversation avec un agent",
+   "description": "Une conversation, tours de l'utilisateur et de l'agent, en caractères.",
+   "category": "contenu",
+   "file": "graph-frame/graph-frame.tsx",
+   "files": [
+    "graph-frame/graph-frame.tsx",
+    "graph-frame/graph-markdown.ts",
+    "graph-frame/graph-motion.ts",
+    "chat/chat.tsx"
+   ],
+   "exportName": "GRAPH_HOST_TAGS",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-conversation"
+  },
+  {
+   "slug": "env",
+   "name": "mdx-env",
+   "title": "Variables d'environnement",
+   "description": "Les variables d'un fichier .env, commentées, les obligatoires marquées.",
+   "category": "contenu",
+   "file": "graph-frame/graph-frame.tsx",
+   "files": [
+    "graph-frame/graph-frame.tsx",
+    "graph-frame/graph-markdown.ts",
+    "graph-frame/graph-motion.ts",
+    "env/env.tsx"
+   ],
+   "exportName": "GRAPH_HOST_TAGS",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-code"
+  },
+  {
+   "slug": "endpoint",
+   "name": "mdx-endpoint",
+   "title": "Route d'API",
+   "description": "Une route d'API : méthode et chemin, tableau des paramètres, requête et réponse.",
+   "category": "contenu",
+   "file": "graph-frame/graph-frame.tsx",
+   "files": [
+    "graph-frame/graph-frame.tsx",
+    "graph-frame/graph-markdown.ts",
+    "graph-frame/graph-motion.ts",
+    "endpoint/endpoint.tsx"
+   ],
+   "exportName": "GRAPH_HOST_TAGS",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-dev"
+  },
+  {
+   "slug": "keys",
+   "name": "mdx-keys",
+   "title": "Raccourcis clavier ASCII",
+   "description": "Raccourcis clavier en touches dessinées : « ⌘K: chercher ».",
+   "category": "contenu",
+   "file": "graph-frame/graph-frame.tsx",
+   "files": [
+    "graph-frame/graph-frame.tsx",
+    "graph-frame/graph-markdown.ts",
+    "graph-frame/graph-motion.ts",
+    "keys/keys.tsx"
+   ],
+   "exportName": "GRAPH_HOST_TAGS",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-clavier"
+  },
+  {
+   "slug": "faq",
+   "name": "mdx-faq",
+   "title": "Questions fréquentes ASCII",
+   "description": "Questions et réponses écrites en Markdown, dans un cadre en pointillés.",
+   "category": "contenu",
+   "file": "graph-frame/graph-frame.tsx",
+   "files": [
+    "graph-frame/graph-frame.tsx",
+    "graph-frame/graph-markdown.ts",
+    "graph-frame/graph-motion.ts",
+    "faq/faq.tsx"
+   ],
+   "exportName": "GRAPH_HOST_TAGS",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-faq"
+  },
+  {
+   "slug": "graph-table",
+   "name": "mdx-graph-table",
+   "title": "Tableau encadré",
+   "description": "Tableau de données dans un cadre en pointillés, avec ligne de totaux.",
+   "category": "donnees",
+   "file": "graph-frame/graph-frame.tsx",
+   "files": [
+    "graph-frame/graph-frame.tsx",
+    "graph-frame/graph-markdown.ts",
+    "graph-frame/graph-motion.ts",
+    "graph-table/graph-table.tsx"
+   ],
+   "exportName": "GRAPH_HOST_TAGS",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-tableaux"
+  },
+  {
+   "slug": "graph-sheet",
+   "name": "mdx-graph-sheet",
+   "title": "Tableau groupé",
+   "description": "Tableau découpé en sections titrées.",
+   "category": "donnees",
+   "file": "graph-frame/graph-frame.tsx",
+   "files": [
+    "graph-frame/graph-frame.tsx",
+    "graph-frame/graph-markdown.ts",
+    "graph-frame/graph-motion.ts",
+    "graph-sheet/graph-sheet.tsx"
+   ],
+   "exportName": "GRAPH_HOST_TAGS",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-tableaux"
+  },
+  {
+   "slug": "graph-flow",
+   "name": "mdx-graph-flow",
+   "title": "Schéma de processus",
+   "description": "Étapes d'un processus reliées par des flèches en pointillés.",
+   "category": "schemas",
+   "file": "graph-frame/graph-frame.tsx",
+   "files": [
+    "graph-frame/graph-frame.tsx",
+    "graph-frame/graph-markdown.ts",
+    "graph-frame/graph-motion.ts",
+    "graph-frame/graph-arrow.tsx",
+    "graph-flow/graph-flow.tsx"
+   ],
+   "exportName": "GRAPH_HOST_TAGS",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "il-diagrammes"
+  },
+  {
+   "slug": "graph-bars",
+   "name": "mdx-graph-bars",
+   "title": "Barres avant / après",
+   "description": "Comparaison de séries avant et après, en barres de caractères.",
+   "category": "graphiques",
+   "file": "graph-frame/graph-frame.tsx",
+   "files": [
+    "graph-frame/graph-frame.tsx",
+    "graph-frame/graph-markdown.ts",
+    "graph-frame/graph-motion.ts",
+    "graph-frame/graph-arrow.tsx",
+    "graph-bars/graph-bars.tsx"
+   ],
+   "exportName": "GRAPH_HOST_TAGS",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "graph-rank",
+   "name": "mdx-graph-rank",
+   "title": "Classement en barres",
+   "description": "Libellés classés avec une barre de caractères et un nombre à droite.",
+   "category": "graphiques",
+   "file": "graph-frame/graph-frame.tsx",
+   "files": [
+    "graph-frame/graph-frame.tsx",
+    "graph-frame/graph-markdown.ts",
+    "graph-frame/graph-motion.ts",
+    "graph-rank/graph-rank.tsx"
+   ],
+   "exportName": "GRAPH_HOST_TAGS",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "graph-cells",
+   "name": "mdx-graph-cells",
+   "title": "Grilles de cellules",
+   "description": "Grilles de cellules pleines et vides pour comparer des densités.",
+   "category": "graphiques",
+   "file": "graph-frame/graph-frame.tsx",
+   "files": [
+    "graph-frame/graph-frame.tsx",
+    "graph-frame/graph-markdown.ts",
+    "graph-frame/graph-motion.ts",
+    "graph-cells/graph-cells.tsx"
+   ],
+   "exportName": "GRAPH_HOST_TAGS",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "g-chaleur"
+  },
+  {
+   "slug": "graph-meter",
+   "name": "mdx-graph-meter",
+   "title": "Jauge en caractères",
+   "description": "Pourcentage dessiné en caractères, pas une barre de progression.",
+   "category": "graphiques",
+   "file": "graph-frame/graph-frame.tsx",
+   "files": [
+    "graph-frame/graph-frame.tsx",
+    "graph-frame/graph-markdown.ts",
+    "graph-frame/graph-motion.ts",
+    "graph-meter/graph-meter.tsx"
+   ],
+   "exportName": "GRAPH_HOST_TAGS",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "r-progression"
+  },
+  {
+   "slug": "graph-spark",
+   "name": "mdx-graph-spark",
+   "title": "Mini-courbe en blocs",
+   "description": "Mini-courbe faite de glyphes de blocs.",
+   "category": "graphiques",
+   "file": "graph-frame/graph-frame.tsx",
+   "files": [
+    "graph-frame/graph-frame.tsx",
+    "graph-frame/graph-markdown.ts",
+    "graph-frame/graph-motion.ts",
+    "graph-spark/graph-spark.tsx"
+   ],
+   "exportName": "GRAPH_HOST_TAGS",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "g-mini"
+  },
+  {
+   "slug": "graph-tree",
+   "name": "mdx-graph-tree",
+   "title": "Arborescence ASCII",
+   "description": "Arborescence de fichiers ou d'organisation, avec ses branches en glyphes.",
+   "category": "schemas",
+   "file": "graph-frame/graph-frame.tsx",
+   "files": [
+    "graph-frame/graph-frame.tsx",
+    "graph-frame/graph-markdown.ts",
+    "graph-frame/graph-motion.ts",
+    "graph-tree/graph-tree.tsx"
+   ],
+   "exportName": "GRAPH_HOST_TAGS",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-arbres"
+  },
+  {
+   "slug": "graph-timeline",
+   "name": "mdx-graph-timeline",
+   "title": "Frise verticale",
+   "description": "Frise des étapes ; la ligne en cours prend l'accent.",
+   "category": "schemas",
+   "file": "graph-frame/graph-frame.tsx",
+   "files": [
+    "graph-frame/graph-frame.tsx",
+    "graph-frame/graph-markdown.ts",
+    "graph-frame/graph-motion.ts",
+    "graph-timeline/graph-timeline.tsx"
+   ],
+   "exportName": "GRAPH_HOST_TAGS",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-chronologies"
+  },
+  {
+   "slug": "graph-check",
+   "name": "mdx-graph-check",
+   "title": "Liste de contrôle",
+   "description": "Liste de tâches cochées [x] ou ouvertes [ ].",
+   "category": "schemas",
+   "file": "graph-frame/graph-frame.tsx",
+   "files": [
+    "graph-frame/graph-frame.tsx",
+    "graph-frame/graph-markdown.ts",
+    "graph-frame/graph-motion.ts",
+    "graph-check/graph-check.tsx"
+   ],
+   "exportName": "GRAPH_HOST_TAGS",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "col-projets"
+  },
+  {
+   "slug": "graph-stack",
+   "name": "mdx-graph-stack",
+   "title": "Parts empilées",
+   "description": "Parts d'un tout : des glyphes distinguent les séries.",
+   "category": "graphiques",
+   "file": "graph-frame/graph-frame.tsx",
+   "files": [
+    "graph-frame/graph-frame.tsx",
+    "graph-frame/graph-markdown.ts",
+    "graph-frame/graph-motion.ts",
+    "graph-stack/graph-stack.tsx"
+   ],
+   "exportName": "GRAPH_HOST_TAGS",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "graph-funnel",
+   "name": "mdx-graph-funnel",
+   "title": "Entonnoir de conversion",
+   "description": "Étapes de conversion, en pourcentage de la première ligne.",
+   "category": "graphiques",
+   "file": "graph-frame/graph-frame.tsx",
+   "files": [
+    "graph-frame/graph-frame.tsx",
+    "graph-frame/graph-markdown.ts",
+    "graph-frame/graph-motion.ts",
+    "graph-funnel/graph-funnel.tsx"
+   ],
+   "exportName": "GRAPH_HOST_TAGS",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "g-flux"
+  },
+  {
+   "slug": "graph-gantt",
+   "name": "mdx-graph-gantt",
+   "title": "Planning en barres",
+   "description": "Planning en tirets et en blocs, avec l'avancement.",
+   "category": "schemas",
+   "file": "graph-frame/graph-frame.tsx",
+   "files": [
+    "graph-frame/graph-frame.tsx",
+    "graph-frame/graph-markdown.ts",
+    "graph-frame/graph-motion.ts",
+    "graph-gantt/graph-gantt.tsx"
+   ],
+   "exportName": "GRAPH_HOST_TAGS",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "col-projets"
+  },
+  {
+   "slug": "graph-board",
+   "name": "mdx-graph-board",
+   "title": "Tableau de colonnes",
+   "description": "Colonnes de travail par titre : en gras le maintenant, en italique le prochain.",
+   "category": "schemas",
+   "file": "graph-frame/graph-frame.tsx",
+   "files": [
+    "graph-frame/graph-frame.tsx",
+    "graph-frame/graph-markdown.ts",
+    "graph-frame/graph-motion.ts",
+    "graph-board/graph-board.tsx"
+   ],
+   "exportName": "GRAPH_HOST_TAGS",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "col-projets"
+  },
+  {
+   "slug": "graph-plot",
+   "name": "mdx-graph-plot",
+   "title": "Courbe en colonnes",
+   "description": "Courbe ou aire faite de colonnes de caractères.",
+   "category": "graphiques",
+   "file": "graph-frame/graph-frame.tsx",
+   "files": [
+    "graph-frame/graph-frame.tsx",
+    "graph-frame/graph-markdown.ts",
+    "graph-frame/graph-motion.ts",
+    "graph-plot/graph-plot.tsx"
+   ],
+   "exportName": "GRAPH_HOST_TAGS",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "graph-waffle",
+   "name": "mdx-graph-waffle",
+   "title": "Gaufre de 100 cases",
+   "description": "Cent cases ; la valeur dit combien sont allumées.",
+   "category": "graphiques",
+   "file": "graph-frame/graph-frame.tsx",
+   "files": [
+    "graph-frame/graph-frame.tsx",
+    "graph-frame/graph-markdown.ts",
+    "graph-frame/graph-motion.ts",
+    "graph-waffle/graph-waffle.tsx"
+   ],
+   "exportName": "GRAPH_HOST_TAGS",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "g-secteurs"
+  },
+  {
+   "slug": "graph-diff",
+   "name": "mdx-graph-diff",
+   "title": "Écart de valeurs",
+   "description": "Plus, moins, inchangé : un registre des écarts.",
+   "category": "donnees",
+   "file": "graph-frame/graph-frame.tsx",
+   "files": [
+    "graph-frame/graph-frame.tsx",
+    "graph-frame/graph-markdown.ts",
+    "graph-frame/graph-motion.ts",
+    "graph-diff/graph-diff.tsx"
+   ],
+   "exportName": "GRAPH_HOST_TAGS",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-tableaux"
+  },
+  {
+   "slug": "graph-invoice",
+   "name": "mdx-graph-invoice",
+   "title": "Facture en caractères",
+   "description": "Facture ou devis : émetteur, client, lignes, totaux.",
+   "category": "donnees",
+   "file": "graph-frame/graph-frame.tsx",
+   "files": [
+    "graph-frame/graph-frame.tsx",
+    "graph-frame/graph-markdown.ts",
+    "graph-frame/graph-motion.ts",
+    "graph-invoice/graph-invoice.tsx"
+   ],
+   "exportName": "GRAPH_HOST_TAGS",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "co-factures"
+  },
+  {
+   "slug": "graph-compare",
+   "name": "mdx-graph-compare",
+   "title": "Matrice de fonctionnalités",
+   "description": "Comparaison de formules ; oui et non dessinés en ✓ et –.",
+   "category": "donnees",
+   "file": "graph-frame/graph-frame.tsx",
+   "files": [
+    "graph-frame/graph-frame.tsx",
+    "graph-frame/graph-markdown.ts",
+    "graph-frame/graph-motion.ts",
+    "graph-compare/graph-compare.tsx"
+   ],
+   "exportName": "GRAPH_HOST_TAGS",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-tarifs"
+  },
+  {
+   "slug": "graph-matrix",
+   "name": "mdx-graph-matrix",
+   "title": "Matrice de confusion",
+   "description": "Nombres exacts sur deux axes.",
+   "category": "donnees",
+   "file": "graph-frame/graph-frame.tsx",
+   "files": [
+    "graph-frame/graph-frame.tsx",
+    "graph-frame/graph-markdown.ts",
+    "graph-frame/graph-motion.ts",
+    "graph-matrix/graph-matrix.tsx"
+   ],
+   "exportName": "GRAPH_HOST_TAGS",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-tableaux"
+  },
+  {
+   "slug": "graph-stat",
+   "name": "mdx-graph-stat",
+   "title": "Rangée de chiffres clés",
+   "description": "Une rangée de grands nombres avec leurs libellés.",
+   "category": "donnees",
+   "file": "graph-frame/graph-frame.tsx",
+   "files": [
+    "graph-frame/graph-frame.tsx",
+    "graph-frame/graph-markdown.ts",
+    "graph-frame/graph-motion.ts",
+    "graph-stat/graph-stat.tsx"
+   ],
+   "exportName": "GRAPH_HOST_TAGS",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-indicateurs"
+  },
+  {
+   "slug": "graph-kpi",
+   "name": "mdx-graph-kpi",
+   "title": "Indicateur et mini-courbe",
+   "description": "Un grand nombre et une mini-courbe dessous.",
+   "category": "donnees",
+   "file": "graph-frame/graph-frame.tsx",
+   "files": [
+    "graph-frame/graph-frame.tsx",
+    "graph-frame/graph-markdown.ts",
+    "graph-frame/graph-motion.ts",
+    "graph-kpi/graph-kpi.tsx"
+   ],
+   "exportName": "GRAPH_HOST_TAGS",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-indicateurs"
+  },
+  {
+   "slug": "graph-spec",
+   "name": "mdx-graph-spec",
+   "title": "Fiche technique",
+   "description": "Libellés et valeurs alignés : fiche technique, étiquette, spécimen typographique.",
+   "category": "donnees",
+   "file": "graph-frame/graph-frame.tsx",
+   "files": [
+    "graph-frame/graph-frame.tsx",
+    "graph-frame/graph-markdown.ts",
+    "graph-frame/graph-motion.ts",
+    "graph-spec/graph-spec.tsx"
+   ],
+   "exportName": "GRAPH_HOST_TAGS",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-listes"
+  },
+  {
+   "slug": "graph-activity",
+   "name": "mdx-graph-activity",
+   "title": "Grille d'activité",
+   "description": "Grille de contributions par jour, à partir de comptes datés.",
+   "category": "graphiques",
+   "file": "graph-frame/graph-frame.tsx",
+   "files": [
+    "graph-frame/graph-frame.tsx",
+    "graph-frame/graph-markdown.ts",
+    "graph-frame/graph-motion.ts",
+    "graph-activity/graph-activity.tsx"
+   ],
+   "exportName": "GRAPH_HOST_TAGS",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "g-chaleur"
+  },
+  {
+   "slug": "graph-heatmap",
+   "name": "mdx-graph-heatmap",
+   "title": "Carte de chaleur ASCII",
+   "description": "Matrice d'intensité étiquetée, mêmes glyphes que la grille d'activité.",
+   "category": "graphiques",
+   "file": "graph-frame/graph-frame.tsx",
+   "files": [
+    "graph-frame/graph-frame.tsx",
+    "graph-frame/graph-markdown.ts",
+    "graph-frame/graph-motion.ts",
+    "graph-heatmap/graph-heatmap.tsx"
+   ],
+   "exportName": "GRAPH_HOST_TAGS",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "g-chaleur"
+  },
+  {
+   "slug": "graph-calendar",
+   "name": "mdx-graph-calendar",
+   "title": "Calendrier du mois",
+   "description": "Un mois en sept colonnes, avec des jours marqués par l'accent.",
+   "category": "temps",
+   "file": "graph-frame/graph-frame.tsx",
+   "files": [
+    "graph-frame/graph-frame.tsx",
+    "graph-frame/graph-markdown.ts",
+    "graph-frame/graph-motion.ts",
+    "graph-calendar/graph-calendar.tsx"
+   ],
+   "exportName": "GRAPH_HOST_TAGS",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "c-vues"
+  },
+  {
+   "slug": "graph-waterfall",
+   "name": "mdx-graph-waterfall",
+   "title": "Cascade",
+   "description": "Total cumulé en barres flottantes : départ, entrées, sorties, arrivée.",
+   "category": "graphiques",
+   "file": "graph-frame/graph-frame.tsx",
+   "files": [
+    "graph-frame/graph-frame.tsx",
+    "graph-frame/graph-markdown.ts",
+    "graph-frame/graph-motion.ts",
+    "graph-waterfall/graph-waterfall.tsx"
+   ],
+   "exportName": "GRAPH_HOST_TAGS",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "g-finance"
+  },
+  {
+   "slug": "graph-uptime",
+   "name": "mdx-graph-uptime",
+   "title": "Disponibilité par jour",
+   "description": "Un glyphe par jour : disponible, dégradé, en panne ou vide.",
+   "category": "temps",
+   "file": "graph-frame/graph-frame.tsx",
+   "files": [
+    "graph-frame/graph-frame.tsx",
+    "graph-frame/graph-markdown.ts",
+    "graph-frame/graph-motion.ts",
+    "graph-uptime/graph-uptime.tsx"
+   ],
+   "exportName": "GRAPH_HOST_TAGS",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "r-statuts"
+  },
+  {
+   "slug": "graph-slope",
+   "name": "mdx-graph-slope",
+   "title": "Pente entre deux dates",
+   "description": "Deux valeurs par ligne reliées par une flèche.",
+   "category": "graphiques",
+   "file": "graph-frame/graph-frame.tsx",
+   "files": [
+    "graph-frame/graph-frame.tsx",
+    "graph-frame/graph-markdown.ts",
+    "graph-frame/graph-motion.ts",
+    "graph-slope/graph-slope.tsx"
+   ],
+   "exportName": "GRAPH_HOST_TAGS",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "graph-bullet",
+   "name": "mdx-graph-bullet",
+   "title": "Réel contre objectif",
+   "description": "Valeur réelle et objectif sur la même piste ; le repère est l'objectif.",
+   "category": "graphiques",
+   "file": "graph-frame/graph-frame.tsx",
+   "files": [
+    "graph-frame/graph-frame.tsx",
+    "graph-frame/graph-markdown.ts",
+    "graph-frame/graph-motion.ts",
+    "graph-bullet/graph-bullet.tsx"
+   ],
+   "exportName": "GRAPH_HOST_TAGS",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "graph-score",
+   "name": "mdx-graph-score",
+   "title": "Notes en points",
+   "description": "Notes en points, demi-points compris : « Documentation: 4/5 ».",
+   "category": "graphiques",
+   "file": "graph-frame/graph-frame.tsx",
+   "files": [
+    "graph-frame/graph-frame.tsx",
+    "graph-frame/graph-markdown.ts",
+    "graph-frame/graph-motion.ts",
+    "graph-score/graph-score.tsx"
+   ],
+   "exportName": "GRAPH_HOST_TAGS",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-notation"
+  },
+  {
+   "slug": "graph-timer",
+   "name": "mdx-graph-timer",
+   "title": "Chronomètre",
+   "description": "Temps écoulé, il y a combien, ou l'heure : mis à jour chaque seconde.",
+   "category": "temps",
+   "file": "graph-frame/graph-frame.tsx",
+   "files": [
+    "graph-frame/graph-frame.tsx",
+    "graph-frame/graph-markdown.ts",
+    "graph-frame/graph-motion.ts",
+    "graph-frame/graph-clock.ts",
+    "graph-timer/graph-timer.tsx"
+   ],
+   "exportName": "GRAPH_HOST_TAGS",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "c-evenements"
+  },
+  {
+   "slug": "graph-countdown",
+   "name": "mdx-graph-countdown",
+   "title": "Compte à rebours",
+   "description": "Temps restant jusqu'à une date, puis un court libellé.",
+   "category": "temps",
+   "file": "graph-frame/graph-frame.tsx",
+   "files": [
+    "graph-frame/graph-frame.tsx",
+    "graph-frame/graph-markdown.ts",
+    "graph-frame/graph-motion.ts",
+    "graph-frame/graph-clock.ts",
+    "graph-countdown/graph-countdown.tsx"
+   ],
+   "exportName": "GRAPH_HOST_TAGS",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "c-evenements"
+  }
+ ]
+}

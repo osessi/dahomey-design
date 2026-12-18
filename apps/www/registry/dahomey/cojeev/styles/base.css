@@ -1,0 +1,26 @@
+/*
+ * Cojeev, from Cojeev UI (https://cojeev.com/ui).
+ * Copyright (c) 2026 Sanjay Kumar. MIT licence.
+ * Adapted for Dahomey Design: Dahomey tokens and paths. See THIRD_PARTY.md.
+ */
+/* Reset follows the reference. Component rules live in layers so accessibility
+   overrides can come last without an importance flag. */
+
+/* Disabled controls remain hit-testable so their unavailable cursor is visible.
+   Their native primitive or event guard still owns activation prevention. */
+:is(button,input,select,textarea,[role],[data-slot]):is(:disabled,[aria-disabled="true"],[data-disabled]:not([data-disabled="false"])),
+label:has(input:disabled) { cursor:not-allowed; }
+:is([aria-disabled="true"],[data-disabled]:not([data-disabled="false"]),label:has(input:disabled)) :where(span,svg,path) { cursor:inherit; }
+@layer components {
+  .v-body-2 { font-size:var(--fs-body); line-height:1.5; color:var(--muted-foreground); }
+  .v-meta { font-size:var(--fs-meta); line-height:1.3; color:var(--muted-foreground); }
+  .v-id { font-variant-numeric:tabular-nums; letter-spacing:.02em; }
+  .v-icon { width:var(--icon-md); height:var(--icon-md); flex:none; stroke-width:var(--icon-stroke); fill:none; }
+}
+@layer cojeev-accessibility {
+  [hidden]:not([hidden="until-found"]) { display:none; }
+  .v-sr { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0 0 0 0); clip-path:inset(50%); white-space:nowrap; border:0; inset-inline-start:0; inset-block-start:0; }
+  @media (prefers-reduced-motion:reduce) {
+    *,*::before,*::after { animation-duration:0s; animation-iteration-count:1; transition-duration:0s; scroll-behavior:auto; }
+  }
+}

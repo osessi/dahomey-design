@@ -1,0 +1,844 @@
+{
+ "id": "organui",
+ "name": "OrganUI",
+ "homepage": "https://organui.com",
+ "licence": {
+  "spdx": "MIT",
+  "copyright": "Copyright (c) 2026 OrganUI contributors",
+  "url": "https://github.com/organui/organui/blob/21439ee45a2efb8cd9d970e9b56405b294e3744d/LICENSE"
+ },
+ "page": {
+  "route": "organui",
+  "title": "OrganUI",
+  "section": "composants",
+  "icon": "organui",
+  "lead": "composants pour les interfaces de santé : tracé ECG, carte du corps et des dermatomes, plan de prise des médicaments, visionneuse de coupes, hélice d'ADN, éléments d'IA clinique, aides de calcul et graphiques de données de santé. Toutes les données d'exemple sont fictives."
+ },
+ "preview": {
+  "size": "md",
+  "interactive": true,
+  "width": 640,
+  "categorySize": {
+   "aires": "md",
+   "barres": "md",
+   "courbes": "md",
+   "secteurs": "md",
+   "radar": "md",
+   "radiaux": "md",
+   "infobulles": "md"
+  },
+  "categoryWidth": {
+   "clinique": 720,
+   "imagerie": 720,
+   "ia": 640,
+   "aides": 640,
+   "aires": 800,
+   "barres": 800,
+   "courbes": 800
+  },
+  "categoryFrame": {}
+ },
+ "count": 36,
+ "categories": [
+  {
+   "id": "clinique",
+   "label": "Composants cliniques",
+   "count": 5
+  },
+  {
+   "id": "imagerie",
+   "label": "Imagerie et ADN",
+   "count": 2
+  },
+  {
+   "id": "aides",
+   "label": "Aides de calcul cliniques",
+   "count": 5
+  },
+  {
+   "id": "ia",
+   "label": "IA clinique",
+   "count": 6
+  },
+  {
+   "id": "aires",
+   "label": "Graphiques en aires",
+   "count": 3
+  },
+  {
+   "id": "barres",
+   "label": "Graphiques en barres",
+   "count": 7
+  },
+  {
+   "id": "courbes",
+   "label": "Courbes et survie",
+   "count": 3
+  },
+  {
+   "id": "secteurs",
+   "label": "Secteurs et anneaux",
+   "count": 3
+  },
+  {
+   "id": "radar",
+   "label": "Radars",
+   "count": 1
+  },
+  {
+   "id": "radiaux",
+   "label": "Graphiques radiaux",
+   "count": 1
+  }
+ ],
+ "items": [
+  {
+   "slug": "anatomy-tree",
+   "name": "organui-anatomy-tree",
+   "title": "Arbre anatomique",
+   "description": "Arborescence de structures anatomiques avec recherche, sélection et bascule de visibilité par élément, au clavier comme à la souris.",
+   "category": "clinique",
+   "file": "anatomy-tree/anatomy-tree.tsx",
+   "files": [
+    "anatomy-tree/anatomy-tree.tsx",
+    "ui/empty.tsx",
+    "ui/field.tsx",
+    "ui/separator.tsx"
+   ],
+   "exportName": "AnatomyTree",
+   "dependencies": [
+    "@base-ui/react@^1.8.0",
+    "class-variance-authority@^0.7.1"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "sante-clinique"
+  },
+  {
+   "slug": "ecg-trace",
+   "name": "organui-ecg-trace",
+   "title": "Tracé ECG en direct",
+   "description": "Bande de rythme ECG sur papier millimétré standard, avec ondes P, QRS et T légendées, fréquence et pause ; ici un rythme sinusal synthétique généré dans le navigateur.",
+   "category": "clinique",
+   "file": "ecg-trace/ecg-trace.tsx",
+   "files": [
+    "ecg-trace/ecg-trace.tsx"
+   ],
+   "exportName": "EcgTrace",
+   "dependencies": [
+    "@base-ui/react@^1.8.0",
+    "class-variance-authority@^0.7.1"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "sante-clinique"
+  },
+  {
+   "slug": "body-map",
+   "name": "organui-body-map",
+   "title": "Carte du corps face et dos",
+   "description": "Silhouettes de face et de dos dont on sélectionne les régions pour noter où se situent la douleur ou les symptômes.",
+   "category": "clinique",
+   "file": "body-map/body-map.tsx",
+   "files": [
+    "body-map/body-map.tsx"
+   ],
+   "exportName": "BodyMap",
+   "dependencies": [
+    "@base-ui/react@^1.8.0",
+    "class-variance-authority@^0.7.1"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "sante-clinique"
+  },
+  {
+   "slug": "dna-helix",
+   "name": "organui-dna-helix",
+   "title": "Hélice d'ADN en 3D",
+   "description": "Double hélice d'ADN B construite à partir d'une séquence, en 3D procédurale : paires de bases sélectionnables, rotation et zoom.",
+   "category": "imagerie",
+   "file": "dna-helix/dna-helix.tsx",
+   "files": [
+    "dna-helix/dna-helix.tsx",
+    "ui/alert.tsx",
+    "ui/tooltip.tsx"
+   ],
+   "exportName": "DnaHelix",
+   "dependencies": [
+    "three@^0.186.0",
+    "@base-ui/react@^1.8.0",
+    "class-variance-authority@^0.7.1"
+   ],
+   "needs": [],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "sante-clinique"
+  },
+  {
+   "slug": "medication-schedule",
+   "name": "organui-medication-schedule",
+   "title": "Plan de prise des médicaments",
+   "description": "Frise quotidienne des prises avec suivi des doses (prise, oubliée) et alertes d'interactions issues des données fournies.",
+   "category": "clinique",
+   "file": "medication-schedule/medication-schedule.tsx",
+   "files": [
+    "medication-schedule/medication-schedule.tsx",
+    "ui/alert.tsx",
+    "ui/button-group.tsx",
+    "ui/empty.tsx",
+    "ui/item.tsx",
+    "ui/separator.tsx"
+   ],
+   "exportName": "MedicationSchedule",
+   "dependencies": [
+    "@base-ui/react@^1.8.0",
+    "class-variance-authority@^0.7.1"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "sante-clinique"
+  },
+  {
+   "slug": "dermatome-map",
+   "name": "organui-dermatome-map",
+   "title": "Carte des dermatomes",
+   "description": "Carte du corps de face et de dos montrant la zone de peau de chaque nerf spinal, de C2 à S4-5, avec points sensitifs clés et sélection par niveau.",
+   "category": "clinique",
+   "file": "dermatome-map/dermatome-map.tsx",
+   "files": [
+    "dermatome-map/dermatome-map.tsx",
+    "ui/item.tsx",
+    "ui/toggle.tsx",
+    "ui/separator.tsx"
+   ],
+   "exportName": "DermatomeMap",
+   "dependencies": [
+    "@base-ui/react@^1.8.0",
+    "class-variance-authority@^0.7.1"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "sante-clinique"
+  },
+  {
+   "slug": "scan-viewer",
+   "name": "organui-scan-viewer",
+   "title": "Visionneuse de coupes scanner et IRM",
+   "description": "Défilement des coupes avec fenêtre et niveau, zoom et déplacement, lecture de fichiers DICOM ; démo sur un fantôme de tête généré.",
+   "category": "imagerie",
+   "file": "scan-viewer/scan-viewer.tsx",
+   "files": [
+    "scan-viewer/scan-viewer.tsx",
+    "scan-viewer/dicom.ts",
+    "scan-viewer/head-phantom.ts",
+    "ui/alert.tsx",
+    "ui/progress.tsx",
+    "ui/select.tsx",
+    "ui/slider.tsx",
+    "ui/toggle-group.tsx",
+    "ui/tooltip.tsx",
+    "ui/toggle.tsx"
+   ],
+   "exportName": "ScanViewer",
+   "dependencies": [
+    "@base-ui/react@^1.8.0",
+    "class-variance-authority@^0.7.1",
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "sante-clinique"
+  },
+  {
+   "slug": "ai-disclaimer",
+   "name": "organui-ai-disclaimer",
+   "title": "Mention de contenu généré par IA",
+   "description": "Bandeau qui signale un contenu rédigé par IA : le modèle, l'heure de génération et si un clinicien l'a relu.",
+   "category": "ia",
+   "file": "ai-disclaimer/ai-disclaimer.tsx",
+   "files": [
+    "ai-disclaimer/ai-disclaimer.tsx",
+    "ui/alert.tsx"
+   ],
+   "exportName": "AiDisclaimer",
+   "dependencies": [
+    "class-variance-authority"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-validation"
+  },
+  {
+   "slug": "clinical-citation",
+   "name": "organui-clinical-citation",
+   "title": "Citation d'un élément du dossier",
+   "description": "Pastille insérée dans une phrase qui cite l'élément du dossier sur lequel elle s'appuie (résultat, note, image, recommandation), avec aperçu au survol.",
+   "category": "ia",
+   "file": "clinical-citation/clinical-citation.tsx",
+   "files": [
+    "clinical-citation/clinical-citation.tsx",
+    "ui/hover-card.tsx"
+   ],
+   "exportName": "ClinicalCitation",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-citations"
+  },
+  {
+   "slug": "clinical-sources",
+   "name": "organui-clinical-sources",
+   "title": "Sources d'une réponse clinique",
+   "description": "Une ligne « 4 éléments utilisés » qui s'ouvre sur la liste des éléments du dossier qu'une réponse d'IA a consultés.",
+   "category": "ia",
+   "file": "clinical-sources/clinical-sources.tsx",
+   "files": [
+    "clinical-sources/clinical-sources.tsx",
+    "ui/trace.tsx",
+    "ui/collapsible.tsx"
+   ],
+   "exportName": "ClinicalSources",
+   "dependencies": [
+    "lucide-react",
+    "@base-ui/react"
+   ],
+   "needs": [
+    "clinical-citation"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-citations"
+  },
+  {
+   "slug": "differential-list",
+   "name": "organui-differential-list",
+   "title": "Diagnostics différentiels classés",
+   "description": "Diagnostics proposés classés par confiance du modèle, chacun avec son code, sa barre de confiance et les éléments qui l'appuient.",
+   "category": "ia",
+   "file": "differential-list/differential-list.tsx",
+   "files": [
+    "differential-list/differential-list.tsx",
+    "ui/item.tsx",
+    "ui/progress.tsx",
+    "ui/trace.tsx",
+    "ui/separator.tsx",
+    "ui/collapsible.tsx"
+   ],
+   "exportName": "DifferentialList",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-raisonnement"
+  },
+  {
+   "slug": "clinician-review",
+   "name": "organui-clinician-review",
+   "title": "Validation par un clinicien",
+   "description": "Validation d'un contenu rédigé par IA : approuver, refuser ou demander des changements, avec commentaire et statut.",
+   "category": "ia",
+   "file": "clinician-review/clinician-review.tsx",
+   "files": [
+    "clinician-review/clinician-review.tsx",
+    "ui/field.tsx",
+    "ui/item.tsx",
+    "ui/separator.tsx"
+   ],
+   "exportName": "ClinicianReview",
+   "dependencies": [
+    "class-variance-authority",
+    "@base-ui/react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-validation"
+  },
+  {
+   "slug": "ai-note",
+   "name": "organui-ai-note",
+   "title": "Note clinique rédigée par IA",
+   "description": "Note structurée (subjectif, objectif, évaluation, plan) dont chaque affirmation cite l'élément du dossier qui l'appuie ; le texte non sourcé est souligné en pointillé.",
+   "category": "ia",
+   "file": "ai-note/ai-note.tsx",
+   "files": [
+    "ai-note/ai-note.tsx"
+   ],
+   "exportName": "AiNote",
+   "dependencies": [],
+   "needs": [
+    "clinical-citation",
+    "clinical-sources"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-artefacts"
+  },
+  {
+   "slug": "age",
+   "name": "organui-age",
+   "title": "Calcul de l'âge et de l'âge corrigé",
+   "description": "Âge en mois et en années, âge corrigé de la prématurité et âge formaté pour les courbes, avec un petit calculateur de démonstration.",
+   "category": "aides",
+   "file": "age/age.ts",
+   "files": [
+    "age/age.ts"
+   ],
+   "exportName": null,
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "sante-clinique"
+  },
+  {
+   "slug": "z-scores",
+   "name": "organui-z-scores",
+   "title": "Z-scores et percentiles",
+   "description": "Z-score et percentile à partir de paramètres LMS de référence ; la démo utilise des paramètres d'illustration réglés au curseur.",
+   "category": "aides",
+   "file": "z-scores/z-scores.ts",
+   "files": [
+    "z-scores/z-scores.ts"
+   ],
+   "exportName": null,
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "sante-clinique"
+  },
+  {
+   "slug": "reference-ranges",
+   "name": "organui-reference-ranges",
+   "title": "Valeurs de référence",
+   "description": "Signale une valeur basse, haute ou critique par rapport à sa plage de référence et affiche la plage ; démo au curseur sur le potassium.",
+   "category": "aides",
+   "file": "reference-ranges/reference-ranges.ts",
+   "files": [
+    "reference-ranges/reference-ranges.ts"
+   ],
+   "exportName": null,
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "sante-clinique"
+  },
+  {
+   "slug": "clinical-units",
+   "name": "organui-clinical-units",
+   "title": "Conversion d'unités de laboratoire",
+   "description": "Convertit les valeurs de laboratoire entre unités conventionnelles et SI, ainsi que température, poids et taille.",
+   "category": "aides",
+   "file": "clinical-units/clinical-units.ts",
+   "files": [
+    "clinical-units/clinical-units.ts"
+   ],
+   "exportName": null,
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "sante-clinique"
+  },
+  {
+   "slug": "body-measurements",
+   "name": "organui-body-measurements",
+   "title": "IMC et surface corporelle",
+   "description": "Indice de masse corporelle avec sa catégorie OMS et surface corporelle selon Mosteller, Du Bois ou Haycock.",
+   "category": "aides",
+   "file": "body-measurements/body-measurements.ts",
+   "files": [
+    "body-measurements/body-measurements.ts"
+   ],
+   "exportName": null,
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "sante-clinique"
+  },
+  {
+   "slug": "chart-area-ed-arrivals",
+   "name": "organui-chart-area-ed-arrivals",
+   "title": "Arrivées aux urgences sur six mois",
+   "description": "Arrivées quotidiennes aux urgences avec moyenne sur 7 jours, seuil d'afflux et évènements annotés.",
+   "category": "aires",
+   "file": "charts/chart-area-ed-arrivals.tsx",
+   "files": [
+    "charts/chart-area-ed-arrivals.tsx",
+    "ui/chart.tsx"
+   ],
+   "exportName": "ChartAreaEdArrivals",
+   "dependencies": [
+    "recharts@^3.8.0"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "g-aires"
+  },
+  {
+   "slug": "chart-area-admissions",
+   "name": "organui-chart-area-admissions",
+   "title": "Admissions face aux trois années passées",
+   "description": "Admissions mensuelles tracées sur la plage des trois dernières années, comme dans les rapports de surveillance.",
+   "category": "aires",
+   "file": "charts/chart-area-admissions.tsx",
+   "files": [
+    "charts/chart-area-admissions.tsx",
+    "ui/chart.tsx"
+   ],
+   "exportName": "ChartAreaAdmissions",
+   "dependencies": [
+    "recharts@^3.8.0"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "g-aires"
+  },
+  {
+   "slug": "chart-area-glucose-profile",
+   "name": "organui-chart-area-glucose-profile",
+   "title": "Profil glycémique ambulatoire",
+   "description": "Quatorze jours ramenés sur une journée : médiane et bandes de percentiles, avec la plage cible.",
+   "category": "aires",
+   "file": "charts/chart-area-glucose-profile.tsx",
+   "files": [
+    "charts/chart-area-glucose-profile.tsx",
+    "ui/chart.tsx"
+   ],
+   "exportName": "ChartAreaGlucoseProfile",
+   "dependencies": [
+    "recharts@^3.8.0"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "g-aires"
+  },
+  {
+   "slug": "chart-bar-turnaround",
+   "name": "organui-chart-bar-turnaround",
+   "title": "Délai des analyses urgentes",
+   "description": "Délai quotidien des analyses de sang urgentes face à l'objectif, les jours hors objectif mis en avant.",
+   "category": "barres",
+   "file": "charts/chart-bar-turnaround.tsx",
+   "files": [
+    "charts/chart-bar-turnaround.tsx",
+    "ui/chart.tsx"
+   ],
+   "exportName": "ChartBarTurnaround",
+   "dependencies": [
+    "recharts@^3.8.0"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "chart-bar-appointments",
+   "name": "organui-chart-bar-appointments",
+   "title": "Rendez-vous manqués par mois",
+   "description": "Taux de rendez-vous non honorés en consultation, mois par mois, face à l'objectif.",
+   "category": "barres",
+   "file": "charts/chart-bar-appointments.tsx",
+   "files": [
+    "charts/chart-bar-appointments.tsx",
+    "ui/chart.tsx"
+   ],
+   "exportName": "ChartBarAppointments",
+   "dependencies": [
+    "recharts@^3.8.0"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "chart-bar-diagnoses",
+   "name": "organui-chart-bar-diagnoses",
+   "title": "Durée de séjour par diagnostic",
+   "description": "Durée médiane de séjour des principaux diagnostics face à la durée attendue, en haltères.",
+   "category": "barres",
+   "file": "charts/chart-bar-diagnoses.tsx",
+   "files": [
+    "charts/chart-bar-diagnoses.tsx",
+    "ui/chart.tsx"
+   ],
+   "exportName": "ChartBarDiagnoses",
+   "dependencies": [
+    "recharts@^3.8.0"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "chart-bar-ed-visits",
+   "name": "organui-chart-bar-ed-visits",
+   "title": "Prise en charge aux urgences en moins de 4 h",
+   "description": "Part des passages aux urgences traités en moins de quatre heures, par jour de la semaine, face à l'objectif.",
+   "category": "barres",
+   "file": "charts/chart-bar-ed-visits.tsx",
+   "files": [
+    "charts/chart-bar-ed-visits.tsx",
+    "ui/chart.tsx"
+   ],
+   "exportName": "ChartBarEdVisits",
+   "dependencies": [
+    "recharts@^3.8.0"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "chart-bar-blood-pressure",
+   "name": "organui-chart-bar-blood-pressure",
+   "title": "Tension artérielle sur 24 heures",
+   "description": "Mesures ambulatoires en barres de la diastolique à la systolique, avec la baisse nocturne.",
+   "category": "barres",
+   "file": "charts/chart-bar-blood-pressure.tsx",
+   "files": [
+    "charts/chart-bar-blood-pressure.tsx",
+    "ui/chart.tsx"
+   ],
+   "exportName": "ChartBarBloodPressure",
+   "dependencies": [
+    "recharts@^3.8.0"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "chart-bar-time-in-range",
+   "name": "organui-chart-bar-time-in-range",
+   "title": "Temps dans la cible glycémique",
+   "description": "Temps passé dans chaque plage du capteur de glucose, semaine par semaine, en barres empilées.",
+   "category": "barres",
+   "file": "charts/chart-bar-time-in-range.tsx",
+   "files": [
+    "charts/chart-bar-time-in-range.tsx",
+    "ui/chart.tsx"
+   ],
+   "exportName": "ChartBarTimeInRange",
+   "dependencies": [
+    "recharts@^3.8.0"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "chart-bar-lab-panel",
+   "name": "organui-chart-bar-lab-panel",
+   "title": "Bilan biologique sur ses plages",
+   "description": "Chaque résultat d'un bilan placé sur sa propre plage de référence, avec signalement haut et bas.",
+   "category": "barres",
+   "file": "charts/chart-bar-lab-panel.tsx",
+   "files": [
+    "charts/chart-bar-lab-panel.tsx",
+    "ui/chart.tsx"
+   ],
+   "exportName": "ChartBarLabPanel",
+   "dependencies": [
+    "recharts@^3.8.0"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "chart-line-rehab",
+   "name": "organui-chart-line-rehab",
+   "title": "Réadaptation cardiaque",
+   "description": "Fréquence cardiaque au repos pendant la réadaptation : relevés quotidiens, moyenne sur 7 jours et étapes.",
+   "category": "courbes",
+   "file": "charts/chart-line-rehab.tsx",
+   "files": [
+    "charts/chart-line-rehab.tsx",
+    "ui/chart.tsx"
+   ],
+   "exportName": "ChartLineRehab",
+   "dependencies": [
+    "recharts@^3.8.0"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "chart-line-survival",
+   "name": "organui-chart-line-survival",
+   "title": "Courbes de survie de Kaplan-Meier",
+   "description": "Survie sans évènement de deux bras d'essai, avec censures et nombre de patients à risque.",
+   "category": "courbes",
+   "file": "charts/chart-line-survival.tsx",
+   "files": [
+    "charts/chart-line-survival.tsx",
+    "ui/chart.tsx"
+   ],
+   "exportName": "ChartLineSurvival",
+   "dependencies": [
+    "recharts@^3.8.0"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "chart-line-forest-plot",
+   "name": "organui-chart-line-forest-plot",
+   "title": "Forest plot par sous-groupe",
+   "description": "Rapports de risque avec intervalles de confiance à 95 % par sous-groupe, sur échelle logarithmique.",
+   "category": "courbes",
+   "file": "charts/chart-line-forest-plot.tsx",
+   "files": [
+    "charts/chart-line-forest-plot.tsx",
+    "ui/chart.tsx"
+   ],
+   "exportName": "ChartLineForestPlot",
+   "dependencies": [
+    "recharts@^3.8.0"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "g-distributions"
+  },
+  {
+   "slug": "chart-pie-pdc",
+   "name": "organui-chart-pie-pdc",
+   "title": "Observance d'un traitement sur un an",
+   "description": "Proportion de jours couverts par un médicament sur l'année, avec le seuil d'observance de 80 %.",
+   "category": "secteurs",
+   "file": "charts/chart-pie-pdc.tsx",
+   "files": [
+    "charts/chart-pie-pdc.tsx",
+    "ui/chart.tsx"
+   ],
+   "exportName": "ChartPiePdc",
+   "dependencies": [
+    "recharts@^3.8.0"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "g-secteurs"
+  },
+  {
+   "slug": "chart-pie-blood-types",
+   "name": "organui-chart-pie-blood-types",
+   "title": "Dons de sang par groupe",
+   "description": "Dons par groupe ABO face à la population, en deux anneaux.",
+   "category": "secteurs",
+   "file": "charts/chart-pie-blood-types.tsx",
+   "files": [
+    "charts/chart-pie-blood-types.tsx",
+    "ui/chart.tsx"
+   ],
+   "exportName": "ChartPieBloodTypes",
+   "dependencies": [
+    "recharts@^3.8.0"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "g-secteurs"
+  },
+  {
+   "slug": "chart-pie-adherence",
+   "name": "organui-chart-pie-adherence",
+   "title": "Prises du mois en anneau",
+   "description": "Un mois de prises biquotidiennes en anneau, chaque prise à l'heure, en retard ou oubliée.",
+   "category": "secteurs",
+   "file": "charts/chart-pie-adherence.tsx",
+   "files": [
+    "charts/chart-pie-adherence.tsx",
+    "ui/chart.tsx"
+   ],
+   "exportName": "ChartPieAdherence",
+   "dependencies": [
+    "recharts@^3.8.0"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "g-secteurs"
+  },
+  {
+   "slug": "chart-radar-news2",
+   "name": "organui-chart-radar-news2",
+   "title": "Score d'alerte précoce NEWS2",
+   "description": "Score NEWS2 calculé à partir des observations, en radar de la contribution de chaque paramètre.",
+   "category": "radar",
+   "file": "charts/chart-radar-news2.tsx",
+   "files": [
+    "charts/chart-radar-news2.tsx",
+    "ui/chart.tsx"
+   ],
+   "exportName": "ChartRadarNews2",
+   "dependencies": [
+    "recharts@^3.8.0"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "g-radar"
+  },
+  {
+   "slug": "chart-radial-coverage",
+   "name": "organui-chart-radial-coverage",
+   "title": "Couverture vaccinale",
+   "description": "Couverture par vaccin en anneaux concentriques, face à l'objectif de 95 %.",
+   "category": "radiaux",
+   "file": "charts/chart-radial-coverage.tsx",
+   "files": [
+    "charts/chart-radial-coverage.tsx",
+    "ui/chart.tsx"
+   ],
+   "exportName": "ChartRadialCoverage",
+   "dependencies": [
+    "recharts@^3.8.0"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "g-radial"
+  }
+ ]
+}

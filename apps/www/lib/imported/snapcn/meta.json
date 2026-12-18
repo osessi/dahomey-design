@@ -1,0 +1,953 @@
+{
+ "id": "snapcn",
+ "name": "snapcn",
+ "homepage": "https://snapcn.dev",
+ "licence": {
+  "spdx": "MIT",
+  "copyright": "Copyright (c) 2026 Sri Nath (snap-cn)",
+  "url": "https://github.com/shadcn-labs/snapcn"
+ },
+ "page": {
+  "route": "snapcn",
+  "title": "snapcn",
+  "section": "video",
+  "icon": "snapcn",
+  "lead": "compositions Remotion pour des vidéos de produit : titres et texte animés, sous-titres, consignes d'IA, génériques de logo, maquettes d'appareils et scènes. Chaque aperçu joue la composition dans le lecteur Remotion, en boucle.",
+  "notice": {
+   "text": "Ces compositions s'appuient sur Remotion, sous sa propre licence : gratuit pour les particuliers et les entreprises jusqu'à 3 personnes, licence entreprise payante au-delà pour une entreprise à but lucratif.",
+   "href": "https://www.remotion.dev/license",
+   "link": "Lire la licence Remotion"
+  }
+ },
+ "preview": {
+  "size": "md",
+  "frame": [
+   640,
+   360
+  ]
+ },
+ "count": 37,
+ "categories": [
+  {
+   "id": "texte",
+   "label": "Titres et texte",
+   "count": 15
+  },
+  {
+   "id": "sous-titres",
+   "label": "Sous-titres",
+   "count": 2
+  },
+  {
+   "id": "ia",
+   "label": "Consignes et réponses d'IA",
+   "count": 4
+  },
+  {
+   "id": "curseur",
+   "label": "Curseur et clics",
+   "count": 1
+  },
+  {
+   "id": "logos",
+   "label": "Génériques de logo",
+   "count": 2
+  },
+  {
+   "id": "scenes",
+   "label": "Scènes et lancements",
+   "count": 9
+  },
+  {
+   "id": "ecrans",
+   "label": "Écrans et appareils",
+   "count": 2
+  },
+  {
+   "id": "social",
+   "label": "Réseaux et messagerie",
+   "count": 1
+  },
+  {
+   "id": "transitions",
+   "label": "Transitions",
+   "count": 1
+  }
+ ],
+ "items": [
+  {
+   "slug": "answer-highlight",
+   "name": "snapcn-answer-highlight",
+   "title": "Réponse d'assistant surlignée",
+   "description": "Une question, une réponse qui s'écrit, puis une phrase sélectionnée et un mot mis en avant.",
+   "category": "ia",
+   "file": "answer-highlight.tsx",
+   "files": [
+    "answer-highlight.tsx",
+    "lib/local-fonts.ts"
+   ],
+   "exportName": "AnswerHighlight",
+   "dependencies": [
+    "remotion"
+   ],
+   "needs": [
+    "snap-cn-ui"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-conversation"
+  },
+  {
+   "slug": "agent-steps",
+   "name": "snapcn-agent-steps",
+   "title": "Étapes d'un agent qui travaille",
+   "description": "Un journal de tâches en direct : chaque étape tourne, puis se coche, jusqu'au résultat.",
+   "category": "ia",
+   "file": "agent-steps.tsx",
+   "files": [
+    "agent-steps.tsx",
+    "lib/local-fonts.ts"
+   ],
+   "exportName": "AgentSteps",
+   "dependencies": [
+    "remotion"
+   ],
+   "needs": [
+    "snap-cn-ui"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-agents"
+  },
+  {
+   "slug": "answer-stream",
+   "name": "snapcn-answer-stream",
+   "title": "Réponse d'IA qui s'écrit",
+   "description": "De l'envoi de la question à la réponse qui arrive mot à mot, avec son titre.",
+   "category": "ia",
+   "file": "answer-stream.tsx",
+   "files": [
+    "answer-stream.tsx",
+    "lib/local-fonts.ts"
+   ],
+   "exportName": "AnswerStream",
+   "dependencies": [
+    "remotion"
+   ],
+   "needs": [
+    "snap-cn-ui",
+    "input"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-conversation"
+  },
+  {
+   "slug": "text-reveal",
+   "name": "snapcn-text-reveal",
+   "title": "Texte révélé mot à mot",
+   "description": "Révélation mot par mot ou lettre par lettre, avec flou, glissement ou rebond.",
+   "category": "texte",
+   "file": "text-reveal.tsx",
+   "files": [
+    "text-reveal.tsx"
+   ],
+   "exportName": "TextReveal",
+   "dependencies": [
+    "remotion"
+   ],
+   "needs": [
+    "snap-cn-ui"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "text-highlight",
+   "name": "snapcn-text-highlight",
+   "title": "Mot surligné, souligné ou barré",
+   "description": "Un surligneur, un soulignement ou une rature passent sur un mot.",
+   "category": "texte",
+   "file": "text-highlight.tsx",
+   "files": [
+    "text-highlight.tsx"
+   ],
+   "exportName": "TextHighlight",
+   "dependencies": [
+    "remotion"
+   ],
+   "needs": [
+    "snap-cn-ui"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "text-rewrite",
+   "name": "snapcn-text-rewrite",
+   "title": "Ligne qui se réécrit",
+   "description": "Une ligne tapée efface sa fin et la réécrit.",
+   "category": "texte",
+   "file": "text-rewrite.tsx",
+   "files": [
+    "text-rewrite.tsx",
+    "lib/local-fonts.ts"
+   ],
+   "exportName": "TextRewrite",
+   "dependencies": [
+    "remotion"
+   ],
+   "needs": [
+    "snap-cn-ui"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "text-select",
+   "name": "snapcn-text-select",
+   "title": "Ligne tapée puis sélectionnée",
+   "description": "Une ligne s'écrit mot par mot, puis se fait sélectionner.",
+   "category": "texte",
+   "file": "text-select.tsx",
+   "files": [
+    "text-select.tsx",
+    "lib/local-fonts.ts"
+   ],
+   "exportName": "TextSelect",
+   "dependencies": [
+    "remotion"
+   ],
+   "needs": [
+    "snap-cn-ui"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "text-swap",
+   "name": "snapcn-text-swap",
+   "title": "Titre qui remplace une ligne",
+   "description": "Un titre tournant qui remplace une ligne par une autre.",
+   "category": "texte",
+   "file": "text-swap.tsx",
+   "files": [
+    "text-swap.tsx"
+   ],
+   "exportName": "TextSwap",
+   "dependencies": [
+    "remotion"
+   ],
+   "needs": [
+    "snap-cn-ui"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "text-swell",
+   "name": "snapcn-text-swell",
+   "title": "Titre en vague de lettres",
+   "description": "Le premier mot rebondit en vague de lettres, le reste suit.",
+   "category": "texte",
+   "file": "text-swell.tsx",
+   "files": [
+    "text-swell.tsx"
+   ],
+   "exportName": "TextSwell",
+   "dependencies": [
+    "remotion"
+   ],
+   "needs": [
+    "snap-cn-ui"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "text-build",
+   "name": "snapcn-text-build",
+   "title": "Phrase construite mot à mot",
+   "description": "Les mots entrent un par un et la ligne reste centrée.",
+   "category": "texte",
+   "file": "text-build.tsx",
+   "files": [
+    "text-build.tsx"
+   ],
+   "exportName": "TextBuild",
+   "dependencies": [
+    "remotion"
+   ],
+   "needs": [
+    "snap-cn-ui"
+   ],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "word-flip",
+   "name": "snapcn-word-flip",
+   "title": "Mot qui pivote en 3D",
+   "description": "Un titre se tape, puis un mot pivote en 3D pour en montrer un autre.",
+   "category": "texte",
+   "file": "word-flip.tsx",
+   "files": [
+    "word-flip.tsx"
+   ],
+   "exportName": "WordFlip",
+   "dependencies": [
+    "remotion"
+   ],
+   "needs": [
+    "snap-cn-ui"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "word-captions",
+   "name": "snapcn-word-captions",
+   "title": "Sous-titres mot par mot",
+   "description": "Des sous-titres animés où chaque mot surgit, en boîte ou en pilule.",
+   "category": "sous-titres",
+   "file": "word-captions.tsx",
+   "files": [
+    "word-captions.tsx",
+    "lib/local-fonts.ts"
+   ],
+   "exportName": "WordCaptions",
+   "dependencies": [
+    "remotion"
+   ],
+   "needs": [
+    "snap-cn-ui"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "karaoke-captions",
+   "name": "snapcn-karaoke-captions",
+   "title": "Sous-titres karaoké",
+   "description": "Une ligne de sous-titres où chaque mot s'allume au moment où il est dit.",
+   "category": "sous-titres",
+   "file": "karaoke-captions.tsx",
+   "files": [
+    "karaoke-captions.tsx",
+    "lib/local-fonts.ts"
+   ],
+   "exportName": "KaraokeCaptions",
+   "dependencies": [
+    "remotion"
+   ],
+   "needs": [
+    "snap-cn-ui"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "logo-assemble",
+   "name": "snapcn-logo-assemble",
+   "title": "Logo assemblé par des images en orbite",
+   "description": "Des cartes d'images tournent puis se referment sur le logo et le nom.",
+   "category": "logos",
+   "file": "logo-assemble.tsx",
+   "files": [
+    "logo-assemble.tsx"
+   ],
+   "exportName": "LogoAssemble",
+   "dependencies": [
+    "remotion"
+   ],
+   "needs": [
+    "snap-cn-ui"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-apparitions"
+  },
+  {
+   "slug": "logo-flicker",
+   "name": "snapcn-logo-flicker",
+   "title": "Logo révélé par un défilé d'images",
+   "description": "Des images défilent très vite au centre puis s'arrêtent sur le logo.",
+   "category": "logos",
+   "file": "logo-flicker.tsx",
+   "files": [
+    "logo-flicker.tsx"
+   ],
+   "exportName": "LogoFlicker",
+   "dependencies": [
+    "remotion"
+   ],
+   "needs": [
+    "snap-cn-ui"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-apparitions"
+  },
+  {
+   "slug": "screen-recording",
+   "name": "snapcn-screen-recording",
+   "title": "Enregistrement d'écran recadré et zoomé",
+   "description": "Une capture de démonstration recadrée, avec des zooms automatiques.",
+   "category": "ecrans",
+   "file": "screen-recording.tsx",
+   "files": [
+    "screen-recording.tsx"
+   ],
+   "exportName": "ScreenRecording",
+   "dependencies": [
+    "remotion"
+   ],
+   "needs": [
+    "snap-cn-ui"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "m-lecteurs"
+  },
+  {
+   "slug": "count-grid",
+   "name": "snapcn-count-grid",
+   "title": "Grille de vignettes et compteur",
+   "description": "Les vignettes se multiplient pendant que le compteur saute d'un nombre à l'autre.",
+   "category": "scenes",
+   "file": "count-grid.tsx",
+   "files": [
+    "count-grid.tsx",
+    "lib/local-fonts.ts"
+   ],
+   "exportName": "CountGrid",
+   "dependencies": [
+    "remotion"
+   ],
+   "needs": [
+    "snap-cn-ui"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-chiffres"
+  },
+  {
+   "slug": "punch-lines",
+   "name": "snapcn-punch-lines",
+   "title": "Phrases chocs en cartons",
+   "description": "Des affirmations en grand qui se coupent net d'un temps à l'autre.",
+   "category": "texte",
+   "file": "punch-lines.tsx",
+   "files": [
+    "punch-lines.tsx",
+    "lib/local-fonts.ts"
+   ],
+   "exportName": "PunchLines",
+   "dependencies": [
+    "remotion"
+   ],
+   "needs": [
+    "snap-cn-ui"
+   ],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "orbit-gallery",
+   "name": "snapcn-orbit-gallery",
+   "title": "Galerie en spirale autour d'un titre",
+   "description": "Des photos s'enroulent vers le centre autour d'un titre et d'un bouton.",
+   "category": "scenes",
+   "file": "orbit-gallery.tsx",
+   "files": [
+    "orbit-gallery.tsx"
+   ],
+   "exportName": "OrbitGallery",
+   "dependencies": [
+    "remotion"
+   ],
+   "needs": [
+    "snap-cn-ui"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "m-images"
+  },
+  {
+   "slug": "hero-launch",
+   "name": "snapcn-hero-launch",
+   "title": "Héros de lancement de produit",
+   "description": "Une scène de lancement : la commande d'installation, puis les vidéos du produit.",
+   "category": "scenes",
+   "file": "hero-launch.tsx",
+   "files": [
+    "hero-launch.tsx",
+    "lib/local-fonts.ts"
+   ],
+   "exportName": "HeroLaunch",
+   "dependencies": [
+    "remotion"
+   ],
+   "needs": [
+    "snap-cn-ui"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-apparitions"
+  },
+  {
+   "slug": "moodboard-reveal",
+   "name": "snapcn-moodboard-reveal",
+   "title": "Planche d'inspiration traversée",
+   "description": "Un titre animé, puis un vol à travers une planche d'images jusqu'à la photo principale.",
+   "category": "scenes",
+   "file": "moodboard-reveal.tsx",
+   "files": [
+    "moodboard-reveal.tsx"
+   ],
+   "exportName": "MoodboardReveal",
+   "dependencies": [
+    "remotion"
+   ],
+   "needs": [
+    "snap-cn-ui"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "m-images"
+  },
+  {
+   "slug": "reel-collage",
+   "name": "snapcn-reel-collage",
+   "title": "Bobine de photos qui se ferme en collage",
+   "description": "Une image passe dans une bobine rapide entre deux légendes puis forme un collage.",
+   "category": "scenes",
+   "file": "reel-collage.tsx",
+   "files": [
+    "reel-collage.tsx"
+   ],
+   "exportName": "ReelCollage",
+   "dependencies": [
+    "remotion"
+   ],
+   "needs": [
+    "snap-cn-ui"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "m-images"
+  },
+  {
+   "slug": "portal-intro",
+   "name": "snapcn-portal-intro",
+   "title": "Phrase qui s'ouvre sur une image",
+   "description": "Les mots montent un à un, puis la ligne s'ouvre sur une image et le nom.",
+   "category": "scenes",
+   "file": "portal-intro.tsx",
+   "files": [
+    "portal-intro.tsx"
+   ],
+   "exportName": "PortalIntro",
+   "dependencies": [
+    "remotion"
+   ],
+   "needs": [
+    "snap-cn-ui"
+   ],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-apparitions"
+  },
+  {
+   "slug": "dot-bloom",
+   "name": "snapcn-dot-bloom",
+   "title": "Transition en trame de points",
+   "description": "Des points blancs éclatent sur le plan sortant pendant qu'il se lave vers le suivant.",
+   "category": "transitions",
+   "file": "dot-bloom.tsx",
+   "files": [
+    "dot-bloom.tsx"
+   ],
+   "exportName": "DotBloom",
+   "dependencies": [
+    "remotion"
+   ],
+   "needs": [],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-transitions"
+  },
+  {
+   "slug": "hello-zoom",
+   "name": "snapcn-hello-zoom",
+   "title": "Bonjour, puis plongée dans les lettres",
+   "description": "Des mots clignotent, une ligne s'écrit, puis la caméra plonge à travers ses lettres.",
+   "category": "texte",
+   "file": "hello-zoom/index.tsx",
+   "files": [
+    "hello-zoom/index.tsx",
+    "lib/local-fonts.ts"
+   ],
+   "exportName": "HelloZoom",
+   "dependencies": [
+    "remotion"
+   ],
+   "needs": [
+    "snap-cn-ui"
+   ],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "spec-sweep",
+   "name": "snapcn-spec-sweep",
+   "title": "Promesse soulignée en balayage",
+   "description": "Une ligne arrive mot à mot pendant qu'un surlignage la parcourt.",
+   "category": "texte",
+   "file": "spec-sweep/index.tsx",
+   "files": [
+    "spec-sweep/index.tsx",
+    "spec-sweep/data.ts",
+    "lib/local-fonts.ts"
+   ],
+   "exportName": "SpecSweep",
+   "dependencies": [
+    "remotion"
+   ],
+   "needs": [
+    "snap-cn-ui"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "drop-line",
+   "name": "snapcn-drop-line",
+   "title": "Mots coupés puis chute du dernier",
+   "description": "Les mots passent carte par carte, puis le dernier s'enfonce sous son point.",
+   "category": "texte",
+   "file": "drop-line/index.tsx",
+   "files": [
+    "drop-line/index.tsx",
+    "drop-line/data.ts",
+    "lib/local-fonts.ts"
+   ],
+   "exportName": "DropLine",
+   "dependencies": [
+    "remotion"
+   ],
+   "needs": [
+    "snap-cn-ui"
+   ],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "bloom-lockup",
+   "name": "snapcn-bloom-lockup",
+   "title": "Logo sur un mur de réalisations",
+   "description": "Un mur d'images s'ouvre autour du logo, puis le nom et l'adresse se posent.",
+   "category": "scenes",
+   "file": "bloom-lockup/index.tsx",
+   "files": [
+    "bloom-lockup/index.tsx",
+    "bloom-lockup/data.ts",
+    "lib/local-fonts.ts"
+   ],
+   "exportName": "BloomLockup",
+   "dependencies": [
+    "remotion"
+   ],
+   "needs": [
+    "snap-cn-ui"
+   ],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-apparitions"
+  },
+  {
+   "slug": "gather-lockup",
+   "name": "snapcn-gather-lockup",
+   "title": "Logo qui rassemble un mur d'images",
+   "description": "Un mur d'images sous une ligne de texte se rassemble vers le logo.",
+   "category": "scenes",
+   "file": "gather-lockup/index.tsx",
+   "files": [
+    "gather-lockup/index.tsx",
+    "gather-lockup/data.ts",
+    "lib/local-fonts.ts"
+   ],
+   "exportName": "GatherLockup",
+   "dependencies": [
+    "remotion"
+   ],
+   "needs": [
+    "snap-cn-ui"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-apparitions"
+  },
+  {
+   "slug": "sky-lockup",
+   "name": "snapcn-sky-lockup",
+   "title": "Promesse qui se défait en logo",
+   "description": "Une promesse se défait mot à mot, puis le nom se pose.",
+   "category": "scenes",
+   "file": "sky-lockup/index.tsx",
+   "files": [
+    "sky-lockup/index.tsx",
+    "sky-lockup/data.ts",
+    "lib/local-fonts.ts"
+   ],
+   "exportName": "SkyLockup",
+   "dependencies": [
+    "remotion"
+   ],
+   "needs": [
+    "snap-cn-ui"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-apparitions"
+  },
+  {
+   "slug": "search-typing",
+   "name": "snapcn-search-typing",
+   "title": "Recherche qui s'écrit",
+   "description": "Un champ de recherche large où la question se tape lettre à lettre.",
+   "category": "ia",
+   "file": "search-typing.tsx",
+   "files": [
+    "search-typing.tsx",
+    "lib/local-fonts.ts"
+   ],
+   "exportName": "SearchTyping",
+   "dependencies": [
+    "remotion"
+   ],
+   "needs": [
+    "snap-cn-ui",
+    "caret",
+    "input"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-saisie"
+  },
+  {
+   "slug": "type-morph",
+   "name": "snapcn-type-morph",
+   "title": "Machine à écrire qui se transforme",
+   "description": "Un titre se tape avec son curseur, puis se transforme lettre par lettre.",
+   "category": "texte",
+   "file": "type-morph.tsx",
+   "files": [
+    "type-morph.tsx",
+    "type-morph-timeline.ts",
+    "lib/local-fonts.ts"
+   ],
+   "exportName": "TypeMorph",
+   "dependencies": [
+    "remotion"
+   ],
+   "needs": [
+    "snap-cn-ui",
+    "text-reveal"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "word-gather",
+   "name": "snapcn-word-gather",
+   "title": "Mots qui se rassemblent en phrase",
+   "description": "Les mots arrivent dans le désordre puis se rangent dans la ligne.",
+   "category": "texte",
+   "file": "word-gather.tsx",
+   "files": [
+    "word-gather.tsx",
+    "lib/local-fonts.ts"
+   ],
+   "exportName": "WordGather",
+   "dependencies": [
+    "remotion"
+   ],
+   "needs": [
+    "snap-cn-ui"
+   ],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "word-wheel",
+   "name": "snapcn-word-wheel",
+   "title": "Roue de mots à rouleau",
+   "description": "Une colonne de mots tourne comme un rouleau de machine à sous et s'arrête sur un mot.",
+   "category": "texte",
+   "file": "word-wheel.tsx",
+   "files": [
+    "word-wheel.tsx",
+    "lib/local-fonts.ts"
+   ],
+   "exportName": "WordWheel",
+   "dependencies": [
+    "remotion"
+   ],
+   "needs": [
+    "snap-cn-ui"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "button-press",
+   "name": "snapcn-button-press",
+   "title": "Curseur qui clique un bouton d'action",
+   "description": "Un curseur rejoint un bouton partagé, clique, et le bouton passe d'en cours à terminé.",
+   "category": "curseur",
+   "file": "button-press.tsx",
+   "files": [
+    "button-press.tsx",
+    "lib/local-fonts.ts"
+   ],
+   "exportName": "ButtonPress",
+   "dependencies": [
+    "remotion"
+   ],
+   "needs": [
+    "snap-cn-ui",
+    "cursor-track"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-curseurs"
+  },
+  {
+   "slug": "capture-reveal",
+   "name": "snapcn-capture-reveal",
+   "title": "Capture d'écran révélée",
+   "description": "Un titre, puis une notification compte la capture jusqu'à 100 % et dévoile la fenêtre.",
+   "category": "ecrans",
+   "file": "capture-reveal.tsx",
+   "files": [
+    "capture-reveal.tsx",
+    "lib/local-fonts.ts"
+   ],
+   "exportName": "CaptureReveal",
+   "dependencies": [
+    "remotion"
+   ],
+   "needs": [
+    "snap-cn-ui"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-apparitions"
+  },
+  {
+   "slug": "channel-thread",
+   "name": "snapcn-channel-thread",
+   "title": "Fil d'équipe qui se remplit",
+   "description": "Une messagerie d'équipe : les messages arrivent un à un, précédés des points de saisie.",
+   "category": "social",
+   "file": "channel-thread.tsx",
+   "files": [
+    "channel-thread.tsx",
+    "lib/local-fonts.ts"
+   ],
+   "exportName": "ChannelThread",
+   "dependencies": [
+    "remotion"
+   ],
+   "needs": [
+    "snap-cn-ui"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "col-messagerie"
+  }
+ ]
+}

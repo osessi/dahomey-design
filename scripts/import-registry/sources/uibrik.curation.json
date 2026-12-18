@@ -1,0 +1,951 @@
+{
+ "categories": {
+  "texte-entrees": "Apparitions de texte",
+  "texte-transitions": "Transitions de texte",
+  "texte-interactif": "Texte interactif",
+  "boutons": "Boutons",
+  "etats": "Changements d'état",
+  "saisie": "Champs et saisie",
+  "navigation": "Navigation",
+  "avis": "Avis et retours",
+  "donnees": "Données et code",
+  "identite": "Avatars et badges",
+  "mise-en-page": "Mise en page",
+  "medias": "Médias",
+  "graphiques": "Graphiques et chiffres",
+  "blocs-site": "Blocs de site",
+  "blocs-app": "Blocs d'application"
+ },
+ "listed": {
+  "fade-left-to-right": "texte-entrees",
+  "line-rise": "texte-entrees",
+  "plucked-curve": "texte-entrees",
+  "ripple-to-still": "texte-entrees",
+  "tracking-in": "texte-entrees",
+  "anagram-shuffle": "texte-transitions",
+  "redact-reveal": "texte-transitions",
+  "scramble-to-word": "texte-transitions",
+  "draggable-letters": "texte-interactif",
+  "lean-scramble": "texte-interactif",
+  "rust-text": "texte-interactif",
+  "balloon-button": "boutons",
+  "chain-copy": "boutons",
+  "consequence-button": "boutons",
+  "expand-button": "boutons",
+  "inline-confirm": "boutons",
+  "progress-submit": "boutons",
+  "share-menu": "boutons",
+  "stepper-button": "boutons",
+  "tactile-toggle": "boutons",
+  "archive-button": "etats",
+  "disabled-reason": "etats",
+  "live-kbd": "etats",
+  "print-button": "etats",
+  "sync-button": "etats",
+  "typing-dots": "etats",
+  "amount-pad": "saisie",
+  "elastic-slider": "saisie",
+  "reject-drop-input": "saisie",
+  "smart-paste": "saisie",
+  "spill-textarea": "saisie",
+  "swap-fields": "saisie",
+  "tactile-toggles": "saisie",
+  "waitlist-input": "saisie",
+  "collapsing-breadcrumb": "navigation",
+  "fold-toolbar": "navigation",
+  "hamburger-sheet": "navigation",
+  "large-title-header": "navigation",
+  "on-this-page": "navigation",
+  "page-indicator": "navigation",
+  "progress-dots": "navigation",
+  "section-pill": "navigation",
+  "tear-off-tabs": "navigation",
+  "tick-nav": "navigation",
+  "gliding-tooltip": "navigation",
+  "effort-dial": "avis",
+  "nps-strip": "avis",
+  "send": "etats",
+  "stack-trace": "donnees",
+  "strike-todos": "donnees",
+  "avatar-upload": "identite",
+  "verified-badge": "identite",
+  "filter-grid": "mise-en-page",
+  "fold-tabs": "mise-en-page",
+  "jiggle-grid": "mise-en-page",
+  "split-panes": "mise-en-page",
+  "folder-peek": "medias",
+  "podcast-chapters": "medias",
+  "gauge-dial": "graphiques",
+  "kpi-tile": "graphiques",
+  "priority-navbar": "blocs-site",
+  "folder-faq": "blocs-site",
+  "split-accordion": "blocs-site",
+  "testimonial-notifications": "blocs-site",
+  "energy-flow": "blocs-app",
+  "event-feed": "blocs-app",
+  "file-card": "blocs-app",
+  "package-tracker": "blocs-app",
+  "bar-list": "graphiques",
+  "sleep-stages": "graphiques",
+  "split-bar": "graphiques",
+  "org-chart": "blocs-app",
+  "setup-checklist": "blocs-app",
+  "interest-picker": "blocs-app"
+ },
+ "parts": [],
+ "excludeReasons": {
+  "gsap": "GSAP",
+  "brands": "brand marks",
+  "duplicate": "duplicate",
+  "effects": "forbidden effect",
+  "quality": "quality",
+  "demo": "no usable demo"
+ },
+ "exclude": {
+  "scramble-text": [
+   "gsap",
+   "needs gsap and @gsap/react (GSAP is limited to three Avara items)"
+  ],
+  "social-avatar": [
+   "brands",
+   "draws social network brand marks (_brands/brands.ts)"
+  ],
+  "tech-stack": [
+   "brands",
+   "draws technology brand logos (_brands/brands.ts)"
+  ],
+  "highlighter": [
+   "duplicate",
+   "vip/ui, devl and Glint highlighters"
+  ],
+  "typewriter": [
+   "duplicate",
+   "Glint, Knowns and SmoothUI typewriters"
+  ],
+  "outline-fill": [
+   "duplicate",
+   "Glint outline-fill"
+  ],
+  "loading-shimmer": [
+   "duplicate",
+   "shimmering text of vip/ui, Knowns, beUI"
+  ],
+  "blur-reveal": [
+   "duplicate",
+   "Glint unblur heading, SmoothUI soft blur in"
+  ],
+  "falling-letters": [
+   "duplicate",
+   "Cojeev falling text"
+  ],
+  "rolling-word": [
+   "duplicate",
+   "SmoothUI rolling text, vip/ui text loop"
+  ],
+  "zoom-past": [
+   "duplicate",
+   "Cojeev zoom words"
+  ],
+  "hover-weight": [
+   "duplicate",
+   "Helpmarq variable weight, Glint weight press, BJORK weight wave"
+  ],
+  "pull-to-cursor": [
+   "duplicate",
+   "BJORK magnetic letters, AI Canvas responsive letters"
+  ],
+  "scroll-highlight": [
+   "duplicate",
+   "SmoothUI scroll reveal paragraph"
+  ],
+  "status-stamp": [
+   "duplicate",
+   "devl ink stamp"
+  ],
+  "slot-letters": [
+   "duplicate",
+   "Helpmarq text slot rotate"
+  ],
+  "announcement-pill": [
+   "duplicate",
+   "Knowns announcement pill"
+  ],
+  "bookmark-button": [
+   "duplicate",
+   "beUI bookmark button"
+  ],
+  "copy-button": [
+   "duplicate",
+   "vip/ui, Helpmarq and Hairline copy buttons"
+  ],
+  "hold-to-confirm": [
+   "duplicate",
+   "Glint and Hairline hold to confirm"
+  ],
+  "split-button": [
+   "duplicate",
+   "Hairline split button"
+  ],
+  "soft-button": [
+   "duplicate",
+   "Dahomey button"
+  ],
+  "theme-switch": [
+   "duplicate",
+   "Dahomey theme switch and imported theme toggles"
+  ],
+  "download-button": [
+   "duplicate",
+   "beUI download button"
+  ],
+  "follow-button": [
+   "duplicate",
+   "beUI follow button"
+  ],
+  "mute-toggle": [
+   "duplicate",
+   "beUI mute toggle"
+  ],
+  "notification-bell": [
+   "duplicate",
+   "beUI and Helpmarq notification bells"
+  ],
+  "password-peek": [
+   "duplicate",
+   "password fields of devl, Watermelon, vip/ui"
+  ],
+  "read-receipts": [
+   "duplicate",
+   "devl read receipts"
+  ],
+  "checkbox": [
+   "duplicate",
+   "Dahomey checkbox and 20 imported checkboxes"
+  ],
+  "inline-edit": [
+   "duplicate",
+   "Hairline inline edit"
+  ],
+  "radio-group": [
+   "duplicate",
+   "Dahomey radio group and 15 imported ones"
+  ],
+  "segmented-control": [
+   "duplicate",
+   "vip/ui, Andromeda, Hairline segmented controls"
+  ],
+  "tag-input": [
+   "duplicate",
+   "Hairline and Helpmarq tag inputs"
+  ],
+  "prompt-input": [
+   "duplicate",
+   "SmoothUI AI prompt input and assistant-ui composers"
+  ],
+  "pagination": [
+   "duplicate",
+   "Dahomey pagination and 15 imported ones"
+  ],
+  "command-menu": [
+   "duplicate",
+   "Dahomey command palette and imported ones"
+  ],
+  "context-menu": [
+   "duplicate",
+   "beUI, Cojeev and Helpmarq context menus"
+  ],
+  "cookie-consent": [
+   "duplicate",
+   "Knowns and Hairline cookie consent"
+  ],
+  "dialog": [
+   "duplicate",
+   "Dahomey dialog and imported ones"
+  ],
+  "dropdown-menu": [
+   "duplicate",
+   "Dahomey dropdown menu and imported ones"
+  ],
+  "hover-card": [
+   "duplicate",
+   "Glint, Cojeev, SmoothUI hover cards"
+  ],
+  "morphing-popover": [
+   "duplicate",
+   "beUI morphing popover"
+  ],
+  "notification-stack": [
+   "duplicate",
+   "beUI notification stack"
+  ],
+  "popover": [
+   "duplicate",
+   "Dahomey popover and imported ones"
+  ],
+  "toast": [
+   "duplicate",
+   "Dahomey toasts and imported ones"
+  ],
+  "tooltip": [
+   "duplicate",
+   "Dahomey tooltip and imported ones"
+  ],
+  "liquid-progress": [
+   "duplicate",
+   "devl liquid progress"
+  ],
+  "progress": [
+   "duplicate",
+   "Dahomey progress and imported ones"
+  ],
+  "skeleton": [
+   "duplicate",
+   "Dahomey skeleton and imported ones"
+  ],
+  "spinner": [
+   "duplicate",
+   "Dahomey spinner and imported ones"
+  ],
+  "code-block": [
+   "duplicate",
+   "vip/ui, SmoothUI, Glint code blocks"
+  ],
+  "request-waterfall": [
+   "duplicate",
+   "Knowns trace waterfall"
+  ],
+  "tree-view": [
+   "duplicate",
+   "Hairline tree view"
+  ],
+  "avatar-stack": [
+   "duplicate",
+   "Helpmarq avatar stack and imported avatar groups"
+  ],
+  "status-badge": [
+   "duplicate",
+   "BJORK animated status badge"
+  ],
+  "marquee": [
+   "duplicate",
+   "Cojeev, Glint, Onlytype marquees"
+  ],
+  "compare-slider": [
+   "duplicate",
+   "devl and beUI before/after sliders"
+  ],
+  "area-chart": [
+   "duplicate",
+   "EvilCharts, Chartory area charts"
+  ],
+  "cohort-retention": [
+   "duplicate",
+   "BJORK cohort retention"
+  ],
+  "classic-navbar": [
+   "duplicate",
+   "imported navigation bars (Calm UI, ReactFrame…)"
+  ],
+  "accordion": [
+   "duplicate",
+   "Dahomey accordion and imported ones"
+  ],
+  "testimonial-carousel": [
+   "duplicate",
+   "Glint testimonial carousel"
+  ],
+  "email-composer": [
+   "duplicate",
+   "editorcn e-mail composer"
+  ],
+  "light-badge": [
+   "effects",
+   "gradient stroke that sweeps around a pill (glow)"
+  ],
+  "aurora": [
+   "effects",
+   "aurora of blurred colour glows"
+  ],
+  "diagonal-beams": [
+   "effects",
+   "beams of light (glows)"
+  ],
+  "dither-gradient": [
+   "effects",
+   "decorative colour gradient"
+  ],
+  "grain-gradient": [
+   "effects",
+   "decorative grainy gradient (also Glint grain gradient)"
+  ],
+  "horizon-gradient": [
+   "effects",
+   "glowing horizon gradient"
+  ],
+  "light-rain": [
+   "effects",
+   "streaks of light (glows)"
+  ],
+  "light-stream": [
+   "effects",
+   "stream of light with flare (glow)"
+  ],
+  "silk-vortex": [
+   "effects",
+   "glossy colour vortex (gradient sheen)"
+  ],
+  "silk-cloth": [
+   "effects",
+   "glossy coloured silk (gradient sheen)"
+  ],
+  "open-source": [
+   "brands",
+   "a GitHub repository card (GitHub mark, stars, forks)"
+  ],
+  "inline-connect": [
+   "brands",
+   "its demo connects named third-party apps (GitHub and others)"
+  ],
+  "particle-scatter": [
+   "effects",
+   "WebGL particles with a glow at the peak of the wave"
+  ],
+  "scatter-text": [
+   "effects",
+   "shimmer sweep and glow on the WebGL letters"
+  ],
+  "caustics": [
+   "effects",
+   "sunlight caustics with bloom and sparkles (glow)"
+  ],
+  "story-ring": [
+   "quality",
+   "its ring takes the social-network story gradient and its demo shows placeholders"
+  ],
+  "dot-grid": [
+   "duplicate",
+   "AI Canvas reactive dot grid (and its light is a glow)"
+  ],
+  "halftone": [
+   "duplicate",
+   "Knowns halftone drift"
+  ],
+  "topographic-lines": [
+   "duplicate",
+   "Knowns contour lines"
+  ],
+  "riso-flow": [
+   "effects",
+   "a flowing colour gradient in grainy inks"
+  ]
+ },
+ "fr": {
+  "amount-pad": [
+   "Saisie de montant à chiffres qui tombent",
+   "Champ de montant : chaque chiffre tombe en place, les séparateurs glissent quand le nombre grandit et un chiffre de trop rebondit."
+  ],
+  "anagram-shuffle": [
+   "Mot qui se réarrange en anagramme",
+   "Les lettres d'un mot se déplacent pour former l'anagramme suivante."
+  ],
+  "archive-button": [
+   "Bouton d'archivage avec annulation",
+   "L'enveloppe tombe dans sa boîte, puis un anneau se vide autour de l'icône pendant le délai d'annulation."
+  ],
+  "avatar-upload": [
+   "Envoi de photo de profil",
+   "La photo choisie s'affiche floue et se précise à mesure qu'un anneau d'envoi se remplit autour de l'avatar."
+  ],
+  "balloon-button": [
+   "Bouton gonflé en relief",
+   "Bouton en demi-ballon dessiné en WebGL, avec ses plis le long de la couture et un enfoncement élastique à l'appui."
+  ],
+  "bar-list": [
+   "Classement en barres qui se réordonne",
+   "Pages, sources ou pays classés en barres : les lignes glissent à leur nouveau rang quand on change de liste."
+  ],
+  "caustics": [
+   "Reflets de lumière au fond de l'eau",
+   "Motif de caustiques d'une piscine au soleil ; un clic fait naître une onde."
+  ],
+  "chain-copy": [
+   "Bouton copier le lien à chaîne",
+   "L'icône de chaîne se brise au clic, puis se ressoude pendant que le libellé passe à « Copié »."
+  ],
+  "collapsing-breadcrumb": [
+   "Fil d'Ariane qui se replie",
+   "Les étapes du milieu se replient en points de suspension quand la place manque et se déplient au survol."
+  ],
+  "consequence-button": [
+   "Bouton qui annonce son effet",
+   "Au survol, le bouton s'élargit pour montrer ce que le clic va faire (branche, cible) avant qu'on s'engage."
+  ],
+  "disabled-reason": [
+   "Bouton désactivé qui explique pourquoi",
+   "Pressé, le bouton désactivé tremble, dit ce qui bloque et place le focus sur le champ à corriger."
+  ],
+  "dot-grid": [
+   "Grille de points éclairée",
+   "Grille de points discrète, éclairée par une vague lente et par le pointeur."
+  ],
+  "draggable-letters": [
+   "Lettres à étirer",
+   "Les lettres se tirent à la souris et reviennent en place sur un ressort."
+  ],
+  "effort-dial": [
+   "Cadran d'effort client",
+   "Jauge de score d'effort : l'arc se remplit en suivant le bouton, les graduations s'allument à son passage."
+  ],
+  "elastic-slider": [
+   "Curseur élastique",
+   "Curseur qui s'étire comme du caoutchouc au-delà de ses bornes, puis revient."
+  ],
+  "energy-flow": [
+   "Carte de flux d'énergie domestique",
+   "Solaire, batterie, réseau et maison reliés par des points qui circulent à la vitesse de la puissance en kW."
+  ],
+  "event-feed": [
+   "Fil d'évènements en direct",
+   "Les nouveaux évènements arrivent en haut, poussent les autres et vieillissent en temps réel."
+  ],
+  "expand-button": [
+   "Bouton icône qui révèle son libellé",
+   "Le bouton d'icône s'ouvre sur un ressort pour afficher son libellé au survol ou au clavier."
+  ],
+  "fade-left-to-right": [
+   "Texte révélé de gauche à droite",
+   "Un masque au bord doux dévoile le texte de gauche à droite."
+  ],
+  "file-card": [
+   "Carte de document à coin corné",
+   "Le coin de la page se soulève au survol pour montrer la suivante, les anciennes versions empilées derrière."
+  ],
+  "filter-grid": [
+   "Grille de tuiles filtrée par onglets",
+   "Les tuiles glissent à leur nouvelle place, celles qui partent s'estompent, les nouvelles apparaissent une à une."
+  ],
+  "fold-tabs": [
+   "Onglets qui deviennent accordéon",
+   "Quand le conteneur rétrécit, les onglets se replient en accordéon en emportant la pastille active."
+  ],
+  "fold-toolbar": [
+   "Barre d'outils qui se déplie",
+   "Un bouton d'icône se déplie en plateau d'outils et se replie sur l'outil choisi."
+  ],
+  "folder-faq": [
+   "Questions fréquentes en dossiers suspendus",
+   "Chaque question dépasse sur son onglet ; l'ouvrir la sort de la pile pendant que les dossiers de devant descendent."
+  ],
+  "folder-peek": [
+   "Dossier qui laisse voir ses fichiers",
+   "Les aperçus montent et s'éventaillent au survol, sortent en liste à l'ouverture, et le dossier accepte les fichiers déposés."
+  ],
+  "gauge-dial": [
+   "Jauge à cadran réglable",
+   "Cadran de 240 degrés avec bouton à ressort, graduations allumées et pastille de zone ; au glisser ou aux flèches."
+  ],
+  "gliding-tooltip": [
+   "Infobulle qui glisse entre les boutons",
+   "Une seule infobulle pour une rangée de boutons d'icônes : elle glisse d'un bouton à l'autre en ajustant sa largeur."
+  ],
+  "halftone": [
+   "Trame de points en demi-teinte",
+   "Écran de points dont la taille dessine des rubans de lumière qui tournent."
+  ],
+  "hamburger-sheet": [
+   "Menu burger qui devient panneau",
+   "Le bouton grandit en panneau depuis son coin pendant que les trois traits se croisent en croix de fermeture."
+  ],
+  "inline-confirm": [
+   "Confirmation dans le bouton",
+   "Le bouton de suppression se divise en Annuler et Confirmer sans rien déplacer autour."
+  ],
+  "interest-picker": [
+   "Choix de centres d'intérêt",
+   "Les pastilles choisies montent dans un plateau, le compteur roule et le bouton s'active une fois assez de choix faits."
+  ],
+  "jiggle-grid": [
+   "Grille d'icônes à réarranger",
+   "Comme sur un téléphone : un appui long fait trembler les tuiles, on en glisse une et les autres s'écartent."
+  ],
+  "kpi-tile": [
+   "Indicateur avec mini-courbe à parcourir",
+   "Chiffre clé avec sa variation et une courbe qu'on parcourt du doigt pour lire chaque jour."
+  ],
+  "large-title-header": [
+   "Grand titre qui rejoint la barre",
+   "Le grand titre monte avec le contenu et vient se loger dans la barre du haut au défilement."
+  ],
+  "lean-scramble": [
+   "Mots qui penchent et se brouillent",
+   "Sous le pointeur, les mots se penchent et leurs lettres se brouillent."
+  ],
+  "line-rise": [
+   "Texte qui monte ligne par ligne",
+   "Chaque ligne du paragraphe monte en place à son tour."
+  ],
+  "live-kbd": [
+   "Raccourci clavier qui s'enfonce",
+   "Les touches s'enfoncent quand on presse les vraies, puis déclenchent l'action : on apprend le raccourci en l'utilisant."
+  ],
+  "nps-strip": [
+   "Note de recommandation de 0 à 10",
+   "La note glisse sur une seule piste dans la couleur de son groupe et la question qui suit change avec elle."
+  ],
+  "on-this-page": [
+   "Sommaire « Sur cette page » qui suit la lecture",
+   "Un point suit le défilement sur un rail, les sous-parties s'ouvrent quand on les atteint, un clic y mène."
+  ],
+  "org-chart": [
+   "Organigramme à parcourir",
+   "Organigramme à déplacer et zoomer : les équipes sortent de leur responsable, recherche, minicarte et fiches."
+  ],
+  "package-tracker": [
+   "Suivi de colis sur une ville isométrique",
+   "Le trajet d'un colis tracé dans une ville isométrique, avec livreur, étapes et réponses rapides."
+  ],
+  "page-indicator": [
+   "Indicateur de page à tirets",
+   "Tirets de pagination à cliquer, faire glisser, parcourir aux flèches ou saisir."
+  ],
+  "plucked-curve": [
+   "Texte sur une corde pincée",
+   "Le texte suit une courbe qui vibre comme une corde pincée."
+  ],
+  "podcast-chapters": [
+   "Lecteur d'épisode à chapitres",
+   "Forme d'onde découpée en chapitres, transcription qui s'écrit, marque-pages et vitesses de lecture."
+  ],
+  "print-button": [
+   "Bouton d'impression qui sort les pages",
+   "Une feuille sort de l'imprimante pour chaque page pendant que le compte monte, puis une coche apparaît."
+  ],
+  "priority-navbar": [
+   "Barre de navigation qui range le surplus",
+   "La barre garde les liens qui tiennent et range les autres, un à un, dans un menu « Plus » qui les compte."
+  ],
+  "progress-dots": [
+   "Points de progression en pastille",
+   "Le point actif s'étire en pastille qui se remplit ; au survol la rangée s'ouvre en étapes nommées."
+  ],
+  "progress-submit": [
+   "Bouton d'envoi qui se remplit avec le formulaire",
+   "Le bouton se remplit à mesure que les champs sont faits, s'allume à la fin, puis affiche chargement et validation."
+  ],
+  "redact-reveal": [
+   "Ligne caviardée puis révélée",
+   "Des barres noires caviardent une ligne, puis se lèvent pour révéler la suivante."
+  ],
+  "reject-drop-input": [
+   "Champ qui rejette les caractères interdits",
+   "Un caractère refusé apparaît, rougit, bascule et tombe hors du champ."
+  ],
+  "ripple-to-still": [
+   "Texte qui ondule puis se calme",
+   "Le texte ondule comme de l'eau, puis s'immobilise."
+  ],
+  "riso-flow": [
+   "Flux imprimé en risographie",
+   "Formes fluides imprimées en encres granuleuses légèrement décalées."
+  ],
+  "rust-text": [
+   "Texte qui rouille",
+   "Lettres en acier brossé qui rouillent et s'écaillent, polies à nouveau au passage du pointeur."
+  ],
+  "scramble-to-word": [
+   "Tableau à palettes qui affiche un mot",
+   "Les cases d'un tableau à palettes défilent jusqu'au mot suivant."
+  ],
+  "section-pill": [
+   "Pastille de section flottante",
+   "Une pastille nomme la section lue, avec un anneau d'avancement, et s'ouvre sur la liste complète."
+  ],
+  "send": [
+   "Envoi de fichier en avion de papier",
+   "L'envoi se remplit, puis un avion de papier s'envole de la carte."
+  ],
+  "setup-checklist": [
+   "Liste de premiers pas avec anneau",
+   "Terminer une tâche trace sa coche, replie la ligne et envoie un point dans l'anneau segmenté."
+  ],
+  "share-menu": [
+   "Menu de partage qui se déplie",
+   "Le bouton Partager s'ouvre en pastille d'options et se redimensionne pour les contenir."
+  ],
+  "sleep-stages": [
+   "Semaine de sommeil en hypnogrammes",
+   "Un hypnogramme par nuit : éveil, sommeil paradoxal, léger et profond, avec score et durée."
+  ],
+  "smart-paste": [
+   "Champ de lien qui devient pastille",
+   "Un lien collé se replie en pastille avec titre et domaine ; Retour arrière le redéplie en texte."
+  ],
+  "spill-textarea": [
+   "Zone de texte qui déborde",
+   "Un anneau se remplit à l'écriture ; au-delà de la limite chaque lettre rougit, bascule et tombe."
+  ],
+  "split-accordion": [
+   "Accordéon qui se scinde",
+   "Ouvrir une section la détache de ses voisines avec une marge qui s'ouvre et des coins arrondis."
+  ],
+  "split-bar": [
+   "Barre de répartition reliée à une liste",
+   "Les parts d'un tout sur une barre, reliées à une liste ; les segments glissent quand les données changent."
+  ],
+  "split-panes": [
+   "Panneaux redimensionnables",
+   "Panneaux qui suivent le pointeur, se replient en rail d'icônes sous leur minimum et quand la place manque."
+  ],
+  "stack-trace": [
+   "Carte d'erreur avec pile d'appels",
+   "L'erreur, sa fréquence et une barre par heure ; un clic ouvre la pile d'appels et le code source."
+  ],
+  "stepper-button": [
+   "Bouton panier qui devient compteur",
+   "Le bouton « Ajouter au panier » se transforme en sélecteur de quantité dans la même pastille."
+  ],
+  "story-ring": [
+   "Anneau de story autour d'un avatar",
+   "L'anneau segmenté tourne en tirets pendant le chargement, puis l'arc ouvert passe au gris."
+  ],
+  "strike-todos": [
+   "Liste de tâches barrées",
+   "Cocher une tâche la barre d'un trait ; la décocher efface le trait."
+  ],
+  "swap-fields": [
+   "Champs départ et arrivée à intervertir",
+   "Les deux champs échangent leur place en arcs opposés en emportant leur valeur."
+  ],
+  "sync-button": [
+   "Bouton de synchronisation",
+   "Les flèches tournent, ralentissent jusqu'à l'arrêt, tracent une coche et tiennent « Synchronisé il y a 3 min » à jour."
+  ],
+  "tactile-toggle": [
+   "Interrupteur tactile",
+   "Le bouton de l'interrupteur s'écrase sous le doigt, se fait glisser et revient sur un ressort."
+  ],
+  "tactile-toggles": [
+   "Liste de réglages à interrupteurs tactiles",
+   "Interrupteurs qui s'écrasent sous le doigt ; la ligne se teinte légèrement quand on l'active."
+  ],
+  "tear-off-tabs": [
+   "Onglets à détacher en fenêtre",
+   "On réordonne les onglets ou on en tire un vers le bas jusqu'à ce qu'il devienne une fenêtre flottante."
+  ],
+  "testimonial-notifications": [
+   "Témoignages en notifications",
+   "Les témoignages arrivent comme des notifications d'écran verrouillé et s'empilent ; un clic en ouvre un."
+  ],
+  "tick-nav": [
+   "Navigation sur une règle graduée",
+   "Les graduations grossissent comme un dock sous le pointeur et sortent leur libellé."
+  ],
+  "topographic-lines": [
+   "Courbes de niveau",
+   "Les courbes d'un relief qui change lentement, comme une carte ; le pointeur soulève une colline."
+  ],
+  "tracking-in": [
+   "Texte qui resserre ses lettres",
+   "Les lignes s'ouvrent lettres espacées, puis les espaces se referment un à un."
+  ],
+  "typing-dots": [
+   "Indicateur de saisie qui devient message",
+   "La bulle grandit des trois points jusqu'au message, qui arrive à leur place."
+  ],
+  "verified-badge": [
+   "Badge vérifié qui s'appose",
+   "Un sceau festonné s'appose en tournant et trace sa coche."
+  ],
+  "waitlist-input": [
+   "Champ de liste d'attente",
+   "Le bouton intégré se réduit en chargement puis laisse place à une confirmation au même endroit."
+  ]
+ },
+ "people": {
+  "Ada Lovelace": "Aïcha Bello",
+  "Ada Park": "Aïcha Bello",
+  "@ada": "@aicha",
+  "@maya": "@aicha",
+  "Writing notes on the Analytical Engine. Poetical science.": "Notes de terrain sur la lagune.",
+  "Maria Santos": "Mariam Sanni",
+  "Lukas Weber": "Landry Wabi",
+  "Daniel Brooks": "Didier Bossou",
+  "Nia Mensah": "Nadège Mensah",
+  "Sofia Reyes": "Sika Rékya",
+  "Theo Laurent": "Thierry Lawani",
+  "Elena Novak": "Edwige Noudé",
+  "Hannah Cole": "Habiba Codjo",
+  "Tobi Adeyemi": "Tobias Adjovi",
+  "Claire Dubois": "Carine Dossou",
+  "Adrian Petrov": "Armel Padonou",
+  "Milo Harris": "Malik Houngbo",
+  "Amara Nwosu": "Adjoa Noudéhou",
+  "Ava Moreno": "Awa Moussa",
+  "Ben Carter": "Brice Capo",
+  "Clara Jensen": "Codjo Jossou",
+  "Clara Novak": "Carole Nouatin",
+  "Daniel Okafor": "Djibril Okoumassou",
+  "Ethan Cole": "Ezéchiel Codo",
+  "Felix Wagner": "Fifamè Wédjo",
+  "Grace Liu": "Gisèle Lokossou",
+  "Jonah Weiss": "Josué Wanou",
+  "Julia Novak": "Judith Noudogbessi",
+  "Kevin Mori": "Kokou Mouzoun",
+  "Leo Hartmann": "Léon Houéto",
+  "Lina Haddad": "Lydie Hounkpè",
+  "Marcus Hale": "Marius Hessou",
+  "Marcus Reid": "Martin Ridjo",
+  "Maya Iyer": "Mariam Ouédraogo",
+  "Naomi Brooks": "Nafissatou Bio",
+  "Noah Fischer": "Noël Fagla",
+  "Olivia Grant": "Ornella Gbaguidi",
+  "Ravi Menon": "Romaric Mêhou",
+  "Sam Park": "Sèna Agbo",
+  "Sara Lindqvist": "Sabine Lègba",
+  "Acme Inc": "Lagune Studio",
+  "Acme": "Lagune",
+  "Swift Parcel": "Atlantique Fret",
+  "Head of Design, Fable": "Head of Design, Nokoué",
+  "Engineer, Quill": "Engineer, Ifè",
+  "CTO, Northbeam": "CTO, Kora",
+  "Visa 4242": "card 4242",
+  "Visa 1881": "card 1881",
+  "Visa 0071": "card 0071",
+  "Apple Pay": "mobile money",
+  "PayPal": "bank transfer",
+  "\"Google\"": "\"Search\"",
+  "\"github.com\"": "\"lagune.example\"",
+  "https://github.com/vercel/next.js": "https://atlantique.example/fret/suivi",
+  "linear.app/changelog": "lagune.example/nouveautes",
+  "Chrome 131": "Browser 131",
+  "Fix Safari tooltip": "Fix mobile tooltip",
+  "Rust never sleeps": "Rust takes its time",
+  "San Francisco": "Cotonou",
+  "New York": "Porto-Novo",
+  "Mexico City": "Parakou",
+  "Tel Aviv": "Abomey",
+  "San Mateo, CA": "Ouidah",
+  "United States": "Bénin",
+  "United Kingdom": "Togo",
+  "214 Elm St": "214 rue des Cocotiers"
+ },
+ "demoPatches": {
+  "kpi-tile": [
+   [
+    "const format = { style: \"currency\", currency: \"USD\", maximumFractionDigits: 0 };",
+    "const format = { style: \"currency\", currency: \"USD\", maximumFractionDigits: 0 } as const;"
+   ]
+  ],
+  "nps-strip": [
+   [
+    "colors={[\"var(--destructive)\", \"var(--primary)\", \"var(--brand-3)\"]}",
+    "colors={[\"var(--destructive)\", \"var(--primary)\", \"var(--brand-3)\"] as [string, string, string]}"
+   ]
+  ],
+  "podcast-chapters": [
+   [
+    "color=\"var(--destructive)\"",
+    "color=\"var(--primary)\""
+   ],
+   [
+    "trailColors={[\"var(--destructive)\", \"var(--primary)\"]}",
+    "trailColors={[\"var(--primary)\", \"var(--primary)\"]}"
+   ]
+  ],
+  "disabled-reason": [
+   [
+    "      children=\"Continue\"\n",
+    ""
+   ],
+   [
+    "      onBlocked={() => {}}\n    />",
+    "      onBlocked={() => {}}\n    >\n      Continue\n    </DisabledReason>"
+   ]
+  ]
+ },
+ "filePatches": {
+  "balloon-button/balloon-button.tsx": [
+   [
+    "    u.uColor.value.set(color);",
+    "    // A theme colour (var(--…)) is resolved on the button, where --balloon holds it.\n    const button = buttonRef.current;\n    u.uColor.value.set(color.startsWith(\"var(\") && button ? getComputedStyle(button).getPropertyValue(\"--balloon\").trim() || \"#000000\" : color);"
+   ]
+  ],
+  "package-tracker/package-tracker.tsx": [
+   [
+    "[--pt-panel:#ffffff] [--pt-tint:#f0f0f0] [--pt-well:#f4f4f4]",
+    "[--pt-panel:var(--surface-1)] [--pt-tint:var(--surface-2)] [--pt-well:var(--surface-2)]"
+   ],
+   [
+    "  x.fillStyle = c;",
+    "  // A theme colour (var(--…)) is read from the page; the canvas cannot read it.\n  x.fillStyle = c.startsWith(\"var(\") ? getComputedStyle(document.documentElement).getPropertyValue(c.slice(4, -1)).trim() || \"#808080\" : c;"
+   ],
+   [
+    "const GREEN = \"#30a46c\";",
+    "const GREEN = \"var(--brand-3)\";"
+   ],
+   [
+    "  color = \"#8e4ec6\",",
+    "  color = \"var(--primary)\","
+   ],
+   [
+    "className=\"text-[#f5a623]\"",
+    "className=\"text-primary\""
+   ]
+  ],
+  "_shader-background/ShaderSurface.tsx": [
+   [
+    "  let h = hex.trim().replace(/^#/, \"\");",
+    "  // A theme colour (var(--…)) is read from the page, where it is a hex value.\n  const raw = hex.trim();\n  const value = raw.startsWith(\"var(\") && typeof document !== \"undefined\" ? getComputedStyle(document.documentElement).getPropertyValue(raw.slice(4, -1)).trim() : raw;\n  let h = value.replace(/^#/, \"\");"
+   ]
+  ],
+  "podcast-chapters/podcast-chapters.tsx": [
+   [
+    "const DEFAULT_TRAIL = [\"var(--destructive)\", \"var(--primary)\"];",
+    "const DEFAULT_TRAIL = [\"var(--primary)\", \"var(--primary)\"];"
+   ],
+   [
+    "  color = \"var(--destructive)\",",
+    "  color = \"var(--primary)\","
+   ]
+  ],
+  "tactile-toggles/tactile-toggles.tsx": [
+   [
+    "style={{ background: `linear-gradient(to left, ${accent}, transparent)` }}",
+    "style={{ background: accent }}"
+   ]
+  ]
+ },
+ "categoryWidth": {
+  "saisie": 360,
+  "navigation": 440,
+  "blocs-site": 720,
+  "blocs-app": 560,
+  "graphiques": 440,
+  "mise-en-page": 440,
+  "identite": 320,
+  "medias": 520,
+  "avis": 460,
+  "donnees": 560,
+  "texte-entrees": 480,
+  "texte-transitions": 480,
+  "texte-interactif": 480,
+  "boutons": 360,
+  "etats": 360
+ },
+ "categorySize": {
+  "blocs-site": "lg",
+  "blocs-app": "lg",
+  "donnees": "lg",
+  "medias": "lg"
+ },
+ "categoryFrame": {},
+ "previewBox": {
+  "org-chart": {
+   "width": 560,
+   "height": 520
+  },
+  "priority-navbar": {
+   "width": 960
+  }
+ }
+}

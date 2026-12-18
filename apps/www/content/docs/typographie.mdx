@@ -1,0 +1,40 @@
+---
+title: Typographie
+description: Essaie onze polices libres sur ton propre texte, règle la lecture et installe la feuille de style en une commande.
+icon: typography
+---
+
+La typographie de Dahomey tient dans une classe : `typography`. Pose-la sur l'élément qui contient ton texte riche (HTML, markdown rendu, réponse d'une IA) ; titres, paragraphes, listes, tableaux, code et citations prennent leur forme.
+
+## Choisir sa police
+
+Écris ton texte dans le champ : chaque police l'affiche, dans la graisse et la taille choisies. Clique sur « Titres », « Texte » ou « Code » pour l'utiliser dans le réglage plus bas. Les onze polices sont sous licence SIL Open Font License 1.1 : libres, y compris pour un usage commercial.
+
+<TypographyGallery />
+
+## Régler la lecture
+
+Quatre préréglages servent de point de départ : **Documentation**, **Lecture** (une serif à 19 px pour les longs textes), **Compact** et **Discussion**. La taille, l'interligne, l'espacement entre les blocs et la longueur de ligne se changent un par un ; l'aperçu suit en direct, avec trois exemples ou ton propre paragraphe.
+
+<TypographyTuner />
+
+## Installer
+
+La commande installe la feuille de style `typographie` et les polices du réglage. Chaque police est un élément du registre (`@dahomey/font-inter`, `@dahomey/font-newsreader`…) que la ligne de commande de shadcn charge avec `next/font` :
+
+```bash
+pnpm dlx shadcn@latest add @dahomey/typographie @dahomey/font-newsreader @dahomey/font-jetbrains-mono
+```
+
+Colle ensuite le CSS du réglage après la feuille de style. Il ne fait que poser des variables :
+
+| Variable | Rôle |
+| --- | --- |
+| `--typography-font-heading` | Police des titres |
+| `--typography-font-body` | Police du texte |
+| `--typography-font-mono` | Police du code |
+| `--typography-size` | Taille du texte |
+| `--typography-leading` | Interligne |
+| `--typography-flow` | Espace entre les blocs |
+
+Un élément marqué `not-typography` (ou `data-not-typography`) garde son propre style à l'intérieur d'un texte mis en forme : c'est ainsi qu'on y glisse un composant.

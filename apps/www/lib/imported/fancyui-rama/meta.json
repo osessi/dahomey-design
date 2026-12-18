@@ -1,0 +1,389 @@
+{
+ "id": "fancyui-rama",
+ "name": "Fancy UI",
+ "homepage": "https://fancy-ui.rama.app",
+ "licence": {
+  "spdx": "MIT",
+  "copyright": "Copyright (c) 2025 RamaHerbin",
+  "url": "https://github.com/RamaHerbin/fancy-ui/blob/665c6b1b1fd17a70622f3ee416a335332db11868/LICENSE"
+ },
+ "page": {
+  "route": "fancyui-rama",
+  "title": "Fancy UI",
+  "section": "animations",
+  "icon": "fancyui-rama",
+  "lead": "des pièces animées qui ont du caractère : transition de page en datamosh, boule de verre qui se balance, paquet cadeau qui s'ouvre, guirlande d'ampoules, paysage en pixels vu à la loupe, neige en profondeur, récit qui défile de côté, interrupteur soleil, traînée de photos au curseur, vitre qui givre et verre dépoli."
+ },
+ "preview": {
+  "size": "lg",
+  "interactive": true,
+  "frame": [
+   720,
+   480
+  ]
+ },
+ "count": 11,
+ "categories": [
+  {
+   "id": "transitions",
+   "label": "Transitions",
+   "count": 1
+  },
+  {
+   "id": "objets",
+   "label": "Objets animés",
+   "count": 3
+  },
+  {
+   "id": "fonds",
+   "label": "Arrière-plans",
+   "count": 2
+  },
+  {
+   "id": "defilement",
+   "label": "Défilement",
+   "count": 1
+  },
+  {
+   "id": "interrupteurs",
+   "label": "Interrupteurs",
+   "count": 1
+  },
+  {
+   "id": "curseurs",
+   "label": "Curseurs",
+   "count": 1
+  },
+  {
+   "id": "verre",
+   "label": "Verre",
+   "count": 2
+  }
+ ],
+ "items": [
+  {
+   "slug": "datamosh-transition",
+   "name": "rama-datamosh-transition",
+   "title": "Transition de page en datamosh",
+   "description": "La page se couvre de blocs de couleur comme une vidéo corrompue, change dessous, puis se découvre ; le passage d'une page à l'autre reste à vous.",
+   "category": "transitions",
+   "file": "datamosh-transition/DatamoshTransition.tsx",
+   "files": [
+    "datamosh-transition/DatamoshTransition.tsx",
+    "utils.ts",
+    "internals/dom/use-live-ref.ts",
+    "internals/motion/media-query.ts",
+    "datamosh-transition/datamosh-transition-core.ts"
+   ],
+   "exportName": "DatamoshTransition",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-transitions"
+  },
+  {
+   "slug": "frost-glass",
+   "name": "rama-frost-glass",
+   "title": "Vitre qui givre depuis les bords",
+   "description": "Des cristaux de givre poussent depuis les bords d'une vitre ; le pointeur y fait fondre un passage qui regèle lentement.",
+   "category": "verre",
+   "file": "frost-glass/FrostGlass.tsx",
+   "files": [
+    "frost-glass/FrostGlass.tsx",
+    "utils.ts",
+    "internals/dom/use-live-ref.ts",
+    "internals/motion/media-query.ts",
+    "frost-glass/frost-glass-core.ts"
+   ],
+   "exportName": "FrostGlass",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "gradient",
+    "glass",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-verre"
+  },
+  {
+   "slug": "frosted-glass",
+   "name": "rama-frosted-glass",
+   "title": "Verre dépoli aux ondulations souples",
+   "description": "Une surface de verre dépoli qui déforme en vagues douces ce qui se trouve derrière, sur un filtre SVG.",
+   "category": "verre",
+   "file": "frosted-glass/FrostedGlass.tsx",
+   "files": [
+    "frosted-glass/FrostedGlass.tsx",
+    "utils.ts",
+    "internals/use-id.ts",
+    "frosted-glass/frosted-glass.css"
+   ],
+   "exportName": "FrostedGlass",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "gradient",
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-verre"
+  },
+  {
+   "slug": "gift-reveal",
+   "name": "rama-gift-reveal",
+   "title": "Paquet cadeau qui s'ouvre sur un contenu",
+   "description": "Une boîte emballée en CSS : au clic le ruban se défait, le couvercle s'envole et le contenu monte de la boîte.",
+   "category": "objets",
+   "file": "gift-reveal/GiftReveal.tsx",
+   "files": [
+    "gift-reveal/GiftReveal.tsx",
+    "utils.ts",
+    "internals/motion/media-query.ts",
+    "internals/dom/use-inert-attribute.ts",
+    "internals/dom/use-live-ref.ts",
+    "internals/use-id.ts",
+    "gift-reveal/gift-reveal-core.ts",
+    "gift-reveal/gift-reveal.css",
+    "internals/dom/ssr.ts"
+   ],
+   "exportName": "GiftReveal",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "gradient",
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-objets"
+  },
+  {
+   "slug": "image-trail-cursor",
+   "name": "rama-image-trail-cursor",
+   "title": "Traînée de photos qui suit le curseur",
+   "description": "Des photos naissent sous le pointeur et s'effacent derrière lui, avec dix-huit façons de disparaître (fondu, chute, rideau, pixels…).",
+   "category": "curseurs",
+   "file": "image-trail-cursor/ImageTrailCursor.tsx",
+   "files": [
+    "image-trail-cursor/ImageTrailCursor.tsx",
+    "internals/motion/media-query.ts",
+    "utils.ts",
+    "image-trail-cursor/trail-variants.ts"
+   ],
+   "exportName": "ImageTrailCursor",
+   "dependencies": [
+    "clsx",
+    "gsap",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-curseurs"
+  },
+  {
+   "slug": "ornament",
+   "name": "rama-ornament",
+   "title": "Boule de verre suspendue qui se balance",
+   "description": "Une boule de verre au bout d'un fil, dessinée en WebGL : elle oscille, se pousse ou se tire, puis revient au repos.",
+   "category": "objets",
+   "file": "ornament/Ornament.tsx",
+   "files": [
+    "ornament/Ornament.tsx",
+    "utils.ts",
+    "internals/dom/use-live-ref.ts",
+    "internals/motion/media-query.ts",
+    "ornament/ornament-core.ts"
+   ],
+   "exportName": "Ornament",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-objets"
+  },
+  {
+   "slug": "pixel-scene",
+   "name": "rama-pixel-scene",
+   "title": "Paysage en pixels vu à la loupe",
+   "description": "Un paysage animé sur une grille de points : encre clairsemée au repos, couleurs pleines sous une loupe qui suit le pointeur, de jour comme de nuit.",
+   "category": "fonds",
+   "file": "pixel-scene/PixelScene.tsx",
+   "files": [
+    "pixel-scene/PixelScene.tsx",
+    "utils.ts",
+    "internals/dom/use-composed-refs.ts",
+    "internals/dom/use-element-ref.ts",
+    "internals/dom/use-live-ref.ts",
+    "pixel-scene/pixel-scene-core.ts",
+    "pixel-scene/pixel-scene-scenes.ts",
+    "pixel-scene/pixel-scene-hdr.ts"
+   ],
+   "exportName": "PixelScene",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-arriere-plans"
+  },
+  {
+   "slug": "snowfall",
+   "name": "rama-snowfall",
+   "title": "Neige qui tombe en profondeur",
+   "description": "Des flocons nets au loin et flous au premier plan, poussés par le vent, en un seul dessin WebGL.",
+   "category": "fonds",
+   "file": "snowfall/Snowfall.tsx",
+   "files": [
+    "snowfall/Snowfall.tsx",
+    "utils.ts",
+    "internals/dom/use-live-ref.ts",
+    "internals/motion/media-query.ts",
+    "snowfall/snowfall-core.ts"
+   ],
+   "exportName": "Snowfall",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-arriere-plans"
+  },
+  {
+   "slug": "story-thread",
+   "name": "rama-story-thread",
+   "title": "Récit qui défile de côté le long d'un fil",
+   "description": "En faisant défiler, la page glisse de côté et un fil pointillé se trace d'un repère à l'autre, chapitre après chapitre.",
+   "category": "defilement",
+   "file": "story-thread/StoryThread.tsx",
+   "files": [
+    "story-thread/StoryThread.tsx",
+    "story-thread/StoryNode.tsx",
+    "utils.ts",
+    "sound/sound.ts",
+    "internals/motion/media-query.ts",
+    "internals/dom/use-element-ref.ts",
+    "internals/dom/use-live-ref.ts",
+    "story-thread/story-thread-core.ts",
+    "story-thread/types.ts",
+    "story-thread/story-thread.css",
+    "sound/engine.ts",
+    "sound/themes.ts",
+    "sound/types.ts"
+   ],
+   "exportName": "StoryThread",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-defilement"
+  },
+  {
+   "slug": "string-lights",
+   "name": "rama-string-lights",
+   "title": "Guirlande d'ampoules qui s'allument en vague",
+   "description": "Une guirlande d'ampoules sur un fil qui pend ; la lumière la parcourt selon cinq motifs, en CSS seulement.",
+   "category": "objets",
+   "file": "string-lights/StringLights.tsx",
+   "files": [
+    "string-lights/StringLights.tsx",
+    "utils.ts",
+    "internals/motion/media-query.ts",
+    "string-lights/string-lights-core.ts",
+    "string-lights/string-lights.css"
+   ],
+   "exportName": "StringLights",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-objets"
+  },
+  {
+   "slug": "sun-switch",
+   "name": "rama-sun-switch",
+   "title": "Interrupteur jour et nuit en soleil de pixels",
+   "description": "Un soleil en pixels qui passe du jour à la nuit : le nouveau thème se répand depuis le soleil en une vague tramée.",
+   "category": "interrupteurs",
+   "file": "sun-switch/SunSwitch.tsx",
+   "files": [
+    "sun-switch/SunSwitch.tsx",
+    "utils.ts",
+    "internals/dom/use-composed-refs.ts",
+    "internals/dom/use-element-ref.ts",
+    "internals/dom/use-live-ref.ts",
+    "internals/motion/in-view.ts",
+    "internals/motion/media-query.ts",
+    "sound/use-sound.ts",
+    "sun-switch/pixel-wave-core.ts",
+    "sun-switch/sun-switch-core.ts",
+    "sun-switch/sun-switch-hdr.ts",
+    "sun-switch/sun-switch.css",
+    "internals/dom/ssr.ts",
+    "internals/dom/use-event-callback.ts",
+    "sound/sound.ts",
+    "sound/types.ts",
+    "sound/engine.ts",
+    "sound/themes.ts"
+   ],
+   "exportName": "SunSwitch",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-interrupteurs"
+  }
+ ]
+}

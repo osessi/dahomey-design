@@ -1,0 +1,278 @@
+{
+ "id": "panelui",
+ "name": "PanelUI",
+ "homepage": "https://panelui.dev",
+ "licence": {
+  "spdx": "MIT",
+  "copyright": "Copyright (c) 2026 Khalid Abdi",
+  "url": "https://github.com/panel-ui/PanelUI/blob/afd773fd38079f49205268814ae44c11318b779b/LICENSE"
+ },
+ "page": {
+  "route": "panelui",
+  "title": "PanelUI",
+  "section": "composants",
+  "icon": "panelui",
+  "lead": "des contrôles et des pièces d'application précis : pavé XY, sélecteur en colonnes lumineuses, convertisseur de devises, règle de mesure, panneau d'inspection et cadre d'éditeur, orbes qui pensent."
+ },
+ "preview": {
+  "size": "md",
+  "interactive": true,
+  "categoryWidth": {
+   "controles": 460,
+   "finance": 460,
+   "ia": 460,
+   "editeur": 960,
+   "pastilles": 720
+  },
+  "categorySize": {
+   "editeur": "lg",
+   "pastilles": "lg"
+  }
+ },
+ "count": 10,
+ "categories": [
+  {
+   "id": "controles",
+   "label": "Contrôles",
+   "count": 4
+  },
+  {
+   "id": "finance",
+   "label": "Montants et devises",
+   "count": 1
+  },
+  {
+   "id": "ia",
+   "label": "Agents IA",
+   "count": 2
+  },
+  {
+   "id": "editeur",
+   "label": "Éditeur",
+   "count": 2
+  },
+  {
+   "id": "pastilles",
+   "label": "Pastilles",
+   "count": 1
+  }
+ ],
+ "items": [
+  {
+   "slug": "bar-picker",
+   "name": "panelui-bar-picker",
+   "title": "Sélecteur en colonnes de lumières",
+   "description": "Une courte série de valeurs en colonnes de petites lumières ; on en choisit une au clic ou au clavier.",
+   "category": "controles",
+   "file": "bar-picker.tsx",
+   "files": [
+    "bar-picker.tsx"
+   ],
+   "exportName": "BarPicker",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-segmentes"
+  },
+  {
+   "slug": "choice-cards",
+   "name": "panelui-choice-cards",
+   "title": "Cartes de choix illustrées",
+   "description": "Une option parmi quelques-unes, chacune montrée par un petit dessin de ce qu'elle fait.",
+   "category": "controles",
+   "file": "choice-cards.tsx",
+   "files": [
+    "choice-cards.tsx"
+   ],
+   "exportName": "ChoiceCards",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-cases"
+  },
+  {
+   "slug": "command-dock",
+   "name": "panelui-command-dock",
+   "title": "Recherche qui s'ouvre depuis un bouton",
+   "description": "Un petit bouton qui s'ouvre en champ de recherche ; les réponses arrivent dessous, une ligne après l'autre.",
+   "category": "ia",
+   "file": "command-dock.tsx",
+   "files": [
+    "command-dock.tsx"
+   ],
+   "exportName": "CommandDock",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-commandes"
+  },
+  {
+   "slug": "exchange",
+   "name": "panelui-exchange",
+   "title": "Convertisseur de devises en deux cartes",
+   "description": "Un montant dans une devise et sa conversion dans une autre, en deux cartes qui échangent leur place.",
+   "category": "finance",
+   "file": "exchange/index.tsx",
+   "files": [
+    "exchange/index.tsx",
+    "exchange/parse.ts"
+   ],
+   "exportName": "Exchange",
+   "dependencies": [
+    "tailwind-variants"
+   ],
+   "needs": [
+    "scroll-area"
+   ],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "co-portefeuille"
+  },
+  {
+   "slug": "inspector",
+   "name": "panelui-inspector",
+   "title": "Panneau d'inspection d'éditeur",
+   "description": "Le panneau de réglages à côté du canevas d'un éditeur : un rail d'icônes, chacune ouvrant une page de réglages titrés.",
+   "category": "editeur",
+   "file": "inspector.tsx",
+   "files": [
+    "inspector.tsx"
+   ],
+   "exportName": "Inspector",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-reglages"
+  },
+  {
+   "slug": "micro",
+   "name": "panelui-micro",
+   "title": "Pastilles de lecture et de contrôle",
+   "description": "Des pastilles qui tiennent une petite valeur ou un contrôle : un compteur et sa tendance, un anneau, un minutage, une lecture.",
+   "category": "pastilles",
+   "file": "micro.tsx",
+   "files": [
+    "micro.tsx"
+   ],
+   "exportName": "Micro",
+   "dependencies": [
+    "tailwind-variants"
+   ],
+   "needs": [
+    "rolling-number",
+    "switch"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-maquettes"
+  },
+  {
+   "slug": "range-meter",
+   "name": "panelui-range-meter",
+   "title": "Règle de mesure graduée",
+   "description": "Une valeur lue sur une règle de traits qui monte à l'endroit de la valeur, avec le nombre au-dessus ; réglable ou en lecture seule.",
+   "category": "controles",
+   "file": "range-meter.tsx",
+   "files": [
+    "range-meter.tsx"
+   ],
+   "exportName": "RangeMeter",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "r-progression"
+  },
+  {
+   "slug": "thinking-orbs",
+   "name": "panelui-thinking-orbs",
+   "title": "Orbe de points qui pense",
+   "description": "Un essaim de points qui prend une forme différente pour chaque chose que fait l'agent : écouter, chercher, réfléchir, répondre.",
+   "category": "ia",
+   "file": "thinking-orbs/index.tsx",
+   "files": [
+    "thinking-orbs/index.tsx",
+    "thinking-orbs/orbs.ts"
+   ],
+   "exportName": "ThinkingOrbs",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ],
+   "needs": [],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-orbes"
+  },
+  {
+   "slug": "workbench",
+   "name": "panelui-workbench",
+   "title": "Cadre d'éditeur complet",
+   "description": "Le cadre d'un éditeur : le canevas avec l'œuvre, une barre d'outils, l'inspecteur à côté et une frise en bas.",
+   "category": "editeur",
+   "file": "workbench.tsx",
+   "files": [
+    "workbench.tsx"
+   ],
+   "exportName": "Workbench",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ],
+   "needs": [
+    "sheet"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-coques"
+  },
+  {
+   "slug": "xy-pad",
+   "name": "panelui-xy-pad",
+   "title": "Pavé XY pour deux valeurs à la fois",
+   "description": "Deux nombres réglés d'un seul geste : un point qu'on déplace sur un champ à grille de points, avec axes et repères qui le suivent.",
+   "category": "controles",
+   "file": "xy-pad.tsx",
+   "files": [
+    "xy-pad.tsx"
+   ],
+   "exportName": "XYPad",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-curseurs"
+  }
+ ]
+}

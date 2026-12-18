@@ -1,0 +1,21 @@
+/* The isometric catalogue: the same two shell tones as the docs. */
+.iso-page {
+  --panel: #111209;
+  --faint: #7d8075;
+  font-size: 14px;
+  line-height: 1.55;
+}
+[data-theme="light"] .iso-page {
+  --panel: #f3f2ed;
+  --faint: #6e6f66;
+}
+
+/*
+ * With hundreds of live figures, cards off screen skip layout and paint until they
+ * scroll near the viewport. The browser keeps their last measured size, so the
+ * scrollbar stays steady; filters, search and ?figure= links are unaffected.
+ */
+.iso-page [data-testid="iso-card"] {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 240px;
+}

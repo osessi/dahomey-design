@@ -1,0 +1,25 @@
+/* The illustration catalogue: the same two shell tones as the docs, and a paper card behind the art. */
+.illu-page {
+  --panel: #111209;
+  --faint: #7d8075;
+  font-size: 14px;
+  line-height: 1.55;
+}
+[data-theme="light"] .illu-page {
+  --panel: #f3f2ed;
+  --faint: #6e6f66;
+}
+
+/* Cards off screen skip layout and paint until they scroll near the viewport. */
+.illu-page [data-testid="illu-card"] {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 220px;
+}
+
+/* Most of the art is black ink on white: it is shown on paper in both modes, as printed (the panel too, outside the page). */
+.illu-paper {
+  background: #ecebe5;
+}
+[data-theme="light"] .illu-paper {
+  background: #f6f5f1;
+}

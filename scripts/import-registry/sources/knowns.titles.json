@@ -1,0 +1,554 @@
+{
+ "action-button": {
+  "title": "Bouton qui suit une exécution",
+  "description": "Un seul bouton qui passe de Lancer à En cours puis Terminé, sans changer d'élément."
+ },
+ "agent-cli-neutral-session": {
+  "title": "Session d'agent en terminal",
+  "description": "La session d'un agent de code dans un terminal : consigne, réflexion, appels d'outils, diff, liste de tâches et barre d'état."
+ },
+ "agent-cursors": {
+  "title": "Curseurs d'agents sur un document",
+  "description": "Des agents qui modifient un document comme des coéquipiers : curseurs nommés, suggestions à accepter, commentaires en marge."
+ },
+ "agent-fleet": {
+  "title": "Flotte d'agents",
+  "description": "Tous les agents d'un coup d'œil : tâche en cours, état, coût, sous-agents et demandes en attente."
+ },
+ "agent-graph": {
+  "title": "Graphe d'agents en direct",
+  "description": "Le graphe vivant des agents et des outils qu'ils appellent, alimenté par une exécution rejouée."
+ },
+ "agent-handoff": {
+  "title": "Relais entre agents",
+  "description": "Qui a passé quoi à qui, avec le contexte transmis à chaque relais."
+ },
+ "agent-lanes": {
+  "title": "Couloirs d'agents",
+  "description": "Un couloir par agent sur une fenêtre de temps : les tâches s'y allongent en direct."
+ },
+ "agent-loader": {
+  "title": "Indicateur de phase d'agent",
+  "description": "Un glyphe animé par phase (réflexion, recherche, lecture, écriture, outil, attente, fini, échec) et son minuteur."
+ },
+ "agent-monitor": {
+  "title": "Moniteur d'un agent",
+  "description": "Un agent au travail sur une carte : étape en cours, historique, coût et accord demandé au clavier."
+ },
+ "agent-plan": {
+  "title": "Plan d'agent coché en direct",
+  "description": "Les étapes qu'un agent prévoit, cochées au fil de l'eau, avec étape remplacée et étape soumise à accord."
+ },
+ "ai-answer": {
+  "title": "Réponse IA avec sources",
+  "description": "Une réponse rédigée avec étapes, sources numérotées, citations, suggestions de suite et retour."
+ },
+ "answer-pad": {
+  "title": "Pavé de réponse de quiz",
+  "description": "La vue téléphone d'un élève face à une question en direct : grandes cibles et compte à rebours."
+ },
+ "approval-prompt": {
+  "title": "Demande d'accord d'agent",
+  "description": "Les demandes d'un agent en attente d'une décision : Autoriser ou Refuser, avec l'historique."
+ },
+ "permission-request": {
+  "title": "Demande de permission de commande",
+  "description": "Un agent demande à lancer une commande : la commande exacte, son risque, ce qu'elle change et la durée de l'autorisation."
+ },
+ "area-trend-card": {
+  "title": "Carte de tendance en aires",
+  "description": "Un total et ses parties dans le temps, en aires empilées, avec l'écart et le choix de période."
+ },
+ "eval-score": {
+  "title": "Score d'évaluation",
+  "description": "Un score sur 100 fait de sous-scores pondérés, en jauge, avec le passage d'un essai à l'autre."
+ },
+ "funnel-chart": {
+  "title": "Entonnoir de conversion",
+  "description": "Les étapes du premier contact au dernier sur une même échelle, avec la plus forte perte signalée."
+ },
+ "goal-rings": {
+  "title": "Anneaux d'objectifs",
+  "description": "Des anneaux de progression et leur chiffre, avec la moyenne au centre."
+ },
+ "app-shell": {
+  "title": "Coque d'application",
+  "description": "Le cadre d'une application connectée : espaces, navigation repliable, fil d'Ariane et recherche."
+ },
+ "activity-feed": {
+  "title": "Fil d'activité",
+  "description": "Ce que les personnes et les agents ont fait, avec non-lus, filtres par type et Tout marquer comme lu."
+ },
+ "notification-center": {
+  "title": "Panneau de notifications",
+  "description": "Notifications groupées par jour, avec onglets, état lu et actions d'agent en ligne."
+ },
+ "auth-card": {
+  "title": "Carte de connexion par code",
+  "description": "Connexion ou inscription par code envoyé par courriel, avec renvoi et délais gérés."
+ },
+ "auth-page": {
+  "title": "Page de connexion en deux panneaux",
+  "description": "La page autour de la carte de connexion : un panneau de marque avec arrière-plan, le formulaire à côté."
+ },
+ "ascii-field": {
+  "title": "Champ de caractères ASCII",
+  "description": "Des glyphes monospace qui se resserrent autour du pointeur ou d'un foyer qui erre."
+ },
+ "contours": {
+  "title": "Courbes de niveau",
+  "description": "Des lignes topographiques sur un relief qui monte et descend lentement."
+ },
+ "cube-field": {
+  "title": "Champ de cubes",
+  "description": "Une trame de petits cubes ombrés soulevés par le pointeur."
+ },
+ "dither-field": {
+  "title": "Champ tramé",
+  "description": "Une lumière douce rendue en points de trame ordonnée, nette à toutes les tailles."
+ },
+ "dither-wave": {
+  "title": "Vague tramée",
+  "description": "Une bande de cellules tramées dont le bord ondule lentement."
+ },
+ "dot-ripple": {
+  "title": "Ondes sur grille de points",
+  "description": "Deux ondulations lentes qui se croisent sur une grille de points ; le pointeur en ajoute une."
+ },
+ "dot-spotlight": {
+  "title": "Projecteur sur grille de points",
+  "description": "Une grille de points discrète qu'une lumière soulève là où elle passe."
+ },
+ "flickering-grid": {
+  "title": "Grille scintillante",
+  "description": "De petits carrés qui s'allument quelques-uns à la fois."
+ },
+ "grid-pattern": {
+  "title": "Quadrillage au trait",
+  "description": "Une grille fine dont quelques cases allumées échangent leur place."
+ },
+ "halftone-drift": {
+  "title": "Trame de demi-teintes",
+  "description": "Une trame inclinée dont les points grossissent et rétrécissent en dérivant."
+ },
+ "node-field": {
+  "title": "Champ de nœuds reliés",
+  "description": "Des points qui dérivent et se relient d'un trait quand ils se rapprochent."
+ },
+ "perspective-grid": {
+  "title": "Sol en perspective",
+  "description": "Une grille qui file vers un horizon qui s'efface."
+ },
+ "rain-field": {
+  "title": "Pluie de lumière",
+  "description": "Des traits fins qui tombent à des vitesses différentes derrière une trame de points."
+ },
+ "signal-lines": {
+  "title": "Pistes et impulsions",
+  "description": "Des pistes routées où passent des impulsions, comme des appels entre agents."
+ },
+ "catalog-grid": {
+  "title": "Grille de catalogue",
+  "description": "Onglets de catégories et vignettes dessinées, avec compte et nouveautés."
+ },
+ "conversation-list": {
+  "title": "Liste de conversations",
+  "description": "L'historique des discussions : recherche, épinglées, groupes par jour, renommer et supprimer."
+ },
+ "order-summary": {
+  "title": "Récapitulatif de commande",
+  "description": "Les lignes achetées, un code promo, la TVA et le total à payer."
+ },
+ "payment-form": {
+  "title": "Formulaire de paiement",
+  "description": "L'étape de paiement : courriel du reçu, carte avec détection du réseau, et bouton au montant."
+ },
+ "receipt-card": {
+  "title": "Reçu de paiement",
+  "description": "Le reçu après paiement : montant, numéro, moyen de paiement, lignes et téléchargement."
+ },
+ "cookie-consent": {
+  "title": "Bandeau de cookies",
+  "description": "Tout accepter, tout refuser ou personnaliser, sans bloquer la page."
+ },
+ "blog-grid": {
+  "title": "Grille de blog",
+  "description": "Un article à la une et une grille d'articles filtrable par étiquette."
+ },
+ "blog-post": {
+  "title": "Page d'article",
+  "description": "Un article de blog : en-tête, typographie, encadrés, tableau et articles liés."
+ },
+ "changelog-feed": {
+  "title": "Journal des nouveautés",
+  "description": "Versions datées avec étiquettes Nouveau, Amélioré, Corrigé, résumé et liens."
+ },
+ "search-results": {
+  "title": "Page de résultats de recherche",
+  "description": "Champ de recherche, nombre et temps de réponse, filtres par type et extraits surlignés."
+ },
+ "deal-pipeline": {
+  "title": "Pipeline de ventes",
+  "description": "Colonnes d'étapes avec valeur pondérée ; les affaires se déplacent d'une étape à l'autre."
+ },
+ "record-header": {
+  "title": "En-tête de fiche contact",
+  "description": "Le haut d'une fiche CRM : nom, rôle, étape, propriétaire, actions rapides et faits clés."
+ },
+ "record-timeline": {
+  "title": "Historique d'une fiche",
+  "description": "Courriels, appels, réunions, notes et changements d'étape, groupés par jour et filtrables."
+ },
+ "class-roster": {
+  "title": "Liste de classe",
+  "description": "Les élèves avec la présence du jour, la moyenne et la dernière activité."
+ },
+ "error-pages": {
+  "title": "Page 404",
+  "description": "Une page introuvable avec illustration, recherche et liens utiles."
+ },
+ "category-budget": {
+  "title": "Budget par catégorie",
+  "description": "Le budget du mois par catégorie : anneau, rythme de dépense et alertes."
+ },
+ "subscriptions": {
+  "title": "Abonnements détectés",
+  "description": "Les prélèvements récurrents, les prochains débits de la semaine et ceux qui ne servent plus."
+ },
+ "transactions-list": {
+  "title": "Liste de transactions",
+  "description": "Les dépenses groupées par jour, avec catégorie, carte, reçu manquant et recatégorisation."
+ },
+ "bento-section": {
+  "title": "Section bento",
+  "description": "Un titre et un mur de tuiles de tailles variées, chacune avec un contenu vivant."
+ },
+ "contact-section": {
+  "title": "Section contact",
+  "description": "Les moyens de contact à côté d'un formulaire avec sujet et message."
+ },
+ "cta-section": {
+  "title": "Appel à l'action final",
+  "description": "Un titre, une phrase et deux boutons pour clore une page."
+ },
+ "display-heading": {
+  "title": "Grand titre d'accroche",
+  "description": "Un titre de 72 à 96 px avec un mot souligné et une action."
+ },
+ "faq-section": {
+  "title": "Section questions fréquentes",
+  "description": "Questions en accordéon, filtres par thème, recherche et contact."
+ },
+ "feature-grid": {
+  "title": "Grille de fonctionnalités",
+  "description": "Les fonctionnalités en trois colonnes, chacune avec icône, titre et texte."
+ },
+ "feature-trio": {
+  "title": "Trois cartes de fonctionnalités",
+  "description": "Trois cartes calmes, chacune avec une phrase forte et un visuel vivant."
+ },
+ "footer-status": {
+  "title": "Pied de page avec état du service",
+  "description": "Liens, état du service et barre de disponibilité sur 30 jours."
+ },
+ "footer-wordmark": {
+  "title": "Pied de page à grand logotype",
+  "description": "Un pied de page qui se termine sur le nom de la marque, aussi large que la page."
+ },
+ "frame": {
+  "title": "Cadre de page au trait fin",
+  "description": "La structure d'une page de lancement : cadre centré, sections et grilles séparées par des traits fins."
+ },
+ "hero": {
+  "title": "Section d'accueil centrée",
+  "description": "Accroche, titre, phrase, deux actions et preuve sociale sur un arrière-plan."
+ },
+ "logo-cloud": {
+  "title": "Nuage de logos clients",
+  "description": "Une grille de noms ou de logos de clients, discrets jusqu'au survol."
+ },
+ "newsletter": {
+  "title": "Inscription à la lettre",
+  "description": "Une carte d'inscription par courriel avec vérification et confirmation."
+ },
+ "reply-wall": {
+  "title": "Mur de réponses",
+  "description": "Des messages d'utilisateurs en colonnes qui défilent doucement."
+ },
+ "stats-band": {
+  "title": "Bande de chiffres clés",
+  "description": "Trois chiffres qui s'animent à l'apparition, avec tendance et contexte."
+ },
+ "team-grid": {
+  "title": "Grille d'équipe",
+  "description": "Les personnes derrière le produit : photo, rôle, ville et biographie."
+ },
+ "testimonials": {
+  "title": "Témoignages",
+  "description": "Citations de clients en mosaïque, avec note et citation mise en avant."
+ },
+ "typed-search-demo": {
+  "title": "Recherche qui se tape seule",
+  "description": "Un champ qui tape des requêtes d'exemple tour à tour, avec leurs résultats."
+ },
+ "onboarding-checklist": {
+  "title": "Liste de démarrage",
+  "description": "Les premières étapes avec progression, étape en cours, étape verrouillée et rappel."
+ },
+ "booking-card": {
+  "title": "Carte de réservation",
+  "description": "Un calendrier, les créneaux libres du jour et la durée, pour réserver un appel."
+ },
+ "day-agenda": {
+  "title": "Agenda du jour",
+  "description": "Un calendrier du mois à côté des évènements du jour choisi."
+ },
+ "time-range-card": {
+  "title": "Carte de plage horaire",
+  "description": "Choisir un début et une fin, avec des durées prêtes à l'emploi."
+ },
+ "settings-api-keys": {
+  "title": "Réglages des clés d'API",
+  "description": "Clés de production et de test, inactivité signalée, création et révocation."
+ },
+ "settings-billing": {
+  "title": "Réglages de facturation",
+  "description": "Formule en cours, consommation, moyen de paiement et factures."
+ },
+ "settings-license-key": {
+  "title": "Réglages des clés de licence",
+  "description": "Clés de licence à afficher, copier ou régénérer, avec les activations."
+ },
+ "settings-notifications": {
+  "title": "Réglages des notifications",
+  "description": "Évènements par canal, résumé périodique et heures calmes."
+ },
+ "settings-profile": {
+  "title": "Réglages du profil",
+  "description": "Photo, nom, identifiant, courriel et biographie, avec enregistrement."
+ },
+ "settings-security": {
+  "title": "Réglages de sécurité",
+  "description": "Connexions associées et sessions actives, avec déconnexion à distance."
+ },
+ "settings-team": {
+  "title": "Réglages de l'équipe",
+  "description": "Inviter, changer les rôles, retirer, et suivre les invitations en attente."
+ },
+ "setup-wizard": {
+  "title": "Assistant de configuration",
+  "description": "Une configuration en plusieurs étapes avec validation, étape facultative, vérification et succès."
+ },
+ "sidebar": {
+  "title": "Barre latérale d'application",
+  "description": "Navigation arborescente au clavier, compteurs, favoris et mode rail."
+ },
+ "announcement-bar": {
+  "title": "Barre d'annonce",
+  "description": "Une annonce au-dessus de l'en-tête, avec lien, compte à rebours et fermeture."
+ },
+ "announcement-pill": {
+  "title": "Pastille d'annonce qui s'ouvre",
+  "description": "Une pastille Nouveau au-dessus du titre qui s'ouvre en petite carte de nouveautés."
+ },
+ "site-footer": {
+  "title": "Pied de page de site",
+  "description": "Marque, colonnes de liens, lettre, état du service, thème et mentions."
+ },
+ "site-header": {
+  "title": "En-tête de site",
+  "description": "En-tête avec méga-menu, menus déroulants, recherche, connexion et action."
+ },
+ "template-app-dashboard": {
+  "title": "Modèle de tableau de bord",
+  "description": "Un tableau de bord complet sur la coque d'application : chiffres, flotte d'agents et activité."
+ },
+ "template-docs-site": {
+  "title": "Modèle de site de documentation",
+  "description": "Un site de documentation : accueil avec recherche, puis pages avec barre latérale et sommaire."
+ },
+ "call-overlay": {
+  "title": "Superposition d'appel vocal",
+  "description": "Un appel avec une assistante vocale et un enregistrement : minuteur, micro, attente et fin."
+ },
+ "card-input": {
+  "title": "Champ de carte bancaire",
+  "description": "Numéro, expiration et code de sécurité dans un seul champ, avec détection du réseau."
+ },
+ "chat-composer": {
+  "title": "Zone de saisie d'agent",
+  "description": "Texte qui s'agrandit, pièces jointes, choix du modèle, du mode et du dossier."
+ },
+ "citation-fly": {
+  "title": "Citations qui s'envolent",
+  "description": "Une réponse dont la citation choisie s'envole vers la carte de sa source."
+ },
+ "clarify-choice": {
+  "title": "Question de clarification",
+  "description": "L'agent demande lequel de deux choix vous vouliez dire, avec réponse libre."
+ },
+ "comment": {
+  "title": "Fil de commentaires",
+  "description": "Commentaires avec mentions, réactions, agent participant et réponse."
+ },
+ "context-window": {
+  "title": "Fenêtre de contexte",
+  "description": "Ce qui remplit le contexte d'un modèle, en cellules, avec fichiers retirables et compaction."
+ },
+ "countdown": {
+  "title": "Compte à rebours",
+  "description": "Jours, heures, minutes et secondes, en chiffres simples ou en volets."
+ },
+ "emoji-picker": {
+  "title": "Sélecteur d'émojis",
+  "description": "Recherche par nom, catégories et teintes de peau."
+ },
+ "fan-stack": {
+  "title": "Pile de cartes en éventail",
+  "description": "Des cartes empilées qui s'ouvrent en éventail au survol ou au clavier."
+ },
+ "file-result": {
+  "title": "Fichier produit par un agent",
+  "description": "La carte d'un fichier créé : en cours, prêt à ouvrir ou en échec avec relance."
+ },
+ "filter-chips": {
+  "title": "Filtres en pastilles",
+  "description": "Une barre de filtres : une pastille par champ avec opérateur et valeurs."
+ },
+ "floating-dock": {
+  "title": "Panneau flottant",
+  "description": "Un panneau épinglé dans un coin de l'écran ou d'une zone."
+ },
+ "ghost-text": {
+  "title": "Complétion en texte fantôme",
+  "description": "Une suggestion discrète après le curseur, acceptée avec Tab."
+ },
+ "heading-mark": {
+  "title": "Icônes dans un titre",
+  "description": "Des icônes qui prennent la place de mots dans une phrase de titre."
+ },
+ "hold-button": {
+  "title": "Bouton à maintenir",
+  "description": "Une action risquée qui ne part qu'après un appui maintenu."
+ },
+ "context-memory": {
+  "title": "Illustration de mémoire d'agent",
+  "description": "Une longue conversation se résume en notes, puis l'exécution suivante en rappelle une."
+ },
+ "empty-states": {
+  "title": "États vides illustrés",
+  "description": "Des scènes calmes pour aucune exécution, rien à valider, aucun agent, aucun résultat."
+ },
+ "prompt-to-team": {
+  "title": "Illustration consigne vers équipe",
+  "description": "Une consigne se tape puis se répartit entre une équipe d'agents."
+ },
+ "run-pulse": {
+  "title": "Illustration d'équipe d'agents",
+  "description": "Un petit graphe vivant : un pilote, ses agents et leurs outils."
+ },
+ "tab-overload": {
+  "title": "Illustration de fenêtres empilées",
+  "description": "Des fenêtres qui se chevauchent ; la mise en avant passe de l'une à l'autre."
+ },
+ "tool-beam": {
+  "title": "Illustration d'outils connectés",
+  "description": "Votre produit entre les outils qu'il relie, avec des données qui circulent."
+ },
+ "issue-chip": {
+  "title": "Pastille de ticket",
+  "description": "Un ticket en pastille : état, identifiant et titre, ou création d'un nouveau."
+ },
+ "json-inspector": {
+  "title": "Inspecteur JSON",
+  "description": "Lire un JSON en arbre : replier, chercher, copier une valeur ou un chemin."
+ },
+ "magnet-chips": {
+  "title": "Suggestions aimantées",
+  "description": "Des suggestions de consigne qui se penchent vers le pointeur puis s'envolent dans le champ."
+ },
+ "marked-heading": {
+  "title": "Titre annoté",
+  "description": "Un titre avec des marques d'éditeur : sélection, surlignage, accent et rature."
+ },
+ "message-actions": {
+  "title": "Actions sous un message",
+  "description": "Copier, régénérer avec versions, avis et menu, sous une réponse."
+ },
+ "now-playing": {
+  "title": "Lecteur en cours",
+  "description": "Un lecteur audio compact : pochette, progression, lecture et volume."
+ },
+ "parallax-card": {
+  "title": "Cartes à parallaxe",
+  "description": "Des cartes qui s'inclinent légèrement sous le pointeur, avec média débordant."
+ },
+ "password-strength": {
+  "title": "Force du mot de passe",
+  "description": "Jauge segmentée, règles vérifiées en direct et génération d'un mot de passe solide."
+ },
+ "pill-picker": {
+  "title": "Pastilles de propriétés",
+  "description": "Statut, priorité, responsable, étiquettes et échéance en pastilles à choix."
+ },
+ "pixel-wave": {
+  "title": "Transition en vague de points",
+  "description": "Une vue passe à la suivante à travers une vague de points."
+ },
+ "priority-bars": {
+  "title": "Barres de priorité",
+  "description": "La priorité en trois barres montantes, et un carré pour l'urgent."
+ },
+ "question-card": {
+  "title": "Carte de question de quiz",
+  "description": "Une question à choix, la vérification et l'explication."
+ },
+ "related-links": {
+  "title": "Liens associés",
+  "description": "Les liens d'un élément groupés : bloqué par, bloque, lié."
+ },
+ "save-state": {
+  "title": "État d'enregistrement",
+  "description": "Enregistrement, enregistré, hors ligne, échec ou conflit, dans l'en-tête d'un éditeur."
+ },
+ "secret-field": {
+  "title": "Champ de clé secrète",
+  "description": "Une clé masquée jusqu'à son préfixe et ses 4 derniers caractères, à révéler ou copier."
+ },
+ "social-post": {
+  "title": "Carte de message social",
+  "description": "Un message avec avatar, identifiant, texte et date."
+ },
+ "shimmer-text": {
+  "title": "Texte qui scintille",
+  "description": "Une bande lumineuse qui traverse un libellé en cours, comme Réflexion…"
+ },
+ "typewriter": {
+  "title": "Texte tapé à la machine",
+  "description": "Tape, se trompe, efface et retape ; ou fait défiler des phrases."
+ },
+ "thinking-state": {
+  "title": "État de réflexion d'agent",
+  "description": "Ce que fait l'agent avant de répondre : étapes, sources consultées et raisonnement."
+ },
+ "time-slots": {
+  "title": "Créneaux horaires",
+  "description": "Les heures d'une journée à choisir, les créneaux pris grisés."
+ },
+ "timeline-scrubber": {
+  "title": "Curseur de frise temporelle",
+  "description": "Un axe de temps avec graduations et un repère à faire glisser."
+ },
+ "tool-call-card": {
+  "title": "Carte d'appel d'outil",
+  "description": "Un appel d'outil en ligne ou en carte : état, durée, arguments, résultat ou erreur."
+ },
+ "trace-waterfall": {
+  "title": "Trace en cascade",
+  "description": "Chaque appel d'une exécution sur un même axe de temps, imbriqué par appelant."
+ },
+ "uptime-bar": {
+  "title": "Barre de disponibilité",
+  "description": "Une ligne de barres par jour : disponible, dégradé ou en panne."
+ }
+}

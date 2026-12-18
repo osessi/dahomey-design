@@ -1,0 +1,490 @@
+{
+ "id": "crucible",
+ "name": "Crucible",
+ "homepage": "https://crucibleui.com",
+ "licence": {
+  "spdx": "MIT",
+  "copyright": "Copyright (c) 2026 Crucible (crucibleui.com)",
+  "url": "https://crucibleui.com/license"
+ },
+ "page": {
+  "route": "crucible",
+  "title": "Crucible",
+  "section": "composants",
+  "icon": "crucible",
+  "lead": "composants animés en mouvement réel : sections de site, boutons, navigation, effets de défilement, textes et arrière-plans sur canevas. Chaque élément garde sa scène d'exemple et suit le mode clair ou sombre et les thèmes du site."
+ },
+ "preview": {
+  "size": "md",
+  "interactive": true,
+  "width": 640,
+  "categorySize": {},
+  "categoryWidth": {},
+  "categoryFrame": {}
+ },
+ "count": 18,
+ "categories": [
+  {
+   "id": "sections",
+   "label": "Sections de site",
+   "count": 4
+  },
+  {
+   "id": "texte",
+   "label": "Animations de texte",
+   "count": 2
+  },
+  {
+   "id": "champs",
+   "label": "Champs et interrupteurs",
+   "count": 1
+  },
+  {
+   "id": "boutons",
+   "label": "Boutons",
+   "count": 3
+  },
+  {
+   "id": "cartes",
+   "label": "Cartes",
+   "count": 1
+  },
+  {
+   "id": "navigation",
+   "label": "Navigation",
+   "count": 2
+  },
+  {
+   "id": "defilement",
+   "label": "Défilement",
+   "count": 2
+  },
+  {
+   "id": "chargements",
+   "label": "Chargements",
+   "count": 1
+  },
+  {
+   "id": "effets",
+   "label": "Effets",
+   "count": 1
+  },
+  {
+   "id": "fonds",
+   "label": "Arrière-plans animés",
+   "count": 1
+  }
+ ],
+ "items": [
+  {
+   "slug": "annals",
+   "name": "crucible-annals",
+   "title": "Journal des nouveautés sur une frise",
+   "description": "Versions sur une frise qui suit le défilement : version et date collantes, changements en pastilles Nouveau, Amélioré, Corrigé, Retiré, filtres et recherche qui surligne, abonnement en ligne.",
+   "category": "sections",
+   "file": "annals.tsx",
+   "files": [
+    "annals.tsx"
+   ],
+   "exportName": "Annals",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "use-reduced-motion"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-changelog"
+  },
+  {
+   "slug": "bitmap",
+   "name": "crucible-bitmap",
+   "title": "Chargements en pixels 8 bits",
+   "description": "Une barre qui se remplit case par case, une bande qui défile et un radar en pixels qui saute d'une case à l'autre.",
+   "category": "chargements",
+   "file": "bitmap.tsx",
+   "files": [
+    "bitmap.tsx"
+   ],
+   "exportName": "Bitmap",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ch-interface"
+  },
+  {
+   "slug": "buoy",
+   "name": "crucible-buoy",
+   "title": "Bouton flottant à actions en arc",
+   "description": "Le bouton s'ouvre sur un arc de bulles d'action qui rebondissent et flottent ; navigation au clavier et Échap pour fermer.",
+   "category": "navigation",
+   "file": "buoy.tsx",
+   "files": [
+    "buoy.tsx"
+   ],
+   "exportName": "Buoy",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "use-reduced-motion"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-menus"
+  },
+  {
+   "slug": "casement",
+   "name": "crucible-casement",
+   "title": "Cartes qui s'ouvrent en fenêtre",
+   "description": "Chaque carte se déploie en fenêtre centrée par une vraie transition d'élément partagé ; piège du focus, Échap et clic à l'extérieur.",
+   "category": "cartes",
+   "file": "casement.tsx",
+   "files": [
+    "casement.tsx"
+   ],
+   "exportName": "Casement",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "use-reduced-motion"
+   ],
+   "review": [
+    "gradient",
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-cartes"
+  },
+  {
+   "slug": "conduit",
+   "name": "crucible-conduit",
+   "title": "Faisceau entre deux éléments",
+   "description": "Une trace animée relie deux éléments de la page par une courbe et arrive sur la cible ; elle suit les redimensionnements.",
+   "category": "effets",
+   "file": "conduit.tsx",
+   "files": [
+    "conduit.tsx"
+   ],
+   "exportName": "Conduit",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "use-reduced-motion"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-effets"
+  },
+  {
+   "slug": "guild",
+   "name": "crucible-guild",
+   "title": "Section équipe et mission",
+   "description": "Mission, chiffres qui roulent sur des tambours, équipe filtrée par pôle aux portraits génératifs qui se colorent au survol, et liste de valeurs dont les filets se tracent.",
+   "category": "sections",
+   "file": "guild.tsx",
+   "files": [
+    "guild.tsx"
+   ],
+   "exportName": "Guild",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "tally",
+    "detent",
+    "use-reduced-motion"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-equipe"
+  },
+  {
+   "slug": "gyre",
+   "name": "crucible-gyre",
+   "title": "Texte qui suit un tracé",
+   "description": "Le texte défile en boucle sur un cercle, une vague ou un huit ; le défilement l'accélère ou l'inverse, on le fait glisser avec inertie.",
+   "category": "texte",
+   "file": "gyre.tsx",
+   "files": [
+    "gyre.tsx"
+   ],
+   "exportName": "Gyre",
+   "dependencies": [],
+   "needs": [
+    "use-reduced-motion",
+    "use-visibility-pause"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "millrace",
+   "name": "crucible-millrace",
+   "title": "Bandeau défilant qui suit la vitesse du défilement",
+   "description": "Un bandeau sans fin dont la vitesse et l'inclinaison suivent le défilement de la page ; le texte au trait se remplit quand on défile vite.",
+   "category": "defilement",
+   "file": "millrace.tsx",
+   "files": [
+    "millrace.tsx"
+   ],
+   "exportName": "Millrace",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "use-reduced-motion"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-defilement"
+  },
+  {
+   "slug": "pantograph",
+   "name": "crucible-pantograph",
+   "title": "Menu déroulant à panneau partagé",
+   "description": "Un seul panneau glisse et se redimensionne d'un onglet à l'autre au lieu de se fermer et se rouvrir, avec un repère qui suit l'onglet actif.",
+   "category": "navigation",
+   "file": "pantograph.tsx",
+   "files": [
+    "pantograph.tsx"
+   ],
+   "exportName": "Pantograph",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "use-reduced-motion"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-menus"
+  },
+  {
+   "slug": "parley",
+   "name": "crucible-parley",
+   "title": "Contact qui oriente avant de demander",
+   "description": "Des pastilles de sujet (ventes, aide, presse, autre) remodèlent le formulaire ; validation à la sortie du champ, envoi avec coche tracée, canaux à copier et carte du bureau.",
+   "category": "sections",
+   "file": "parley.tsx",
+   "files": [
+    "parley.tsx"
+   ],
+   "exportName": "Parley",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "use-reduced-motion"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-contact"
+  },
+  {
+   "slug": "pennant",
+   "name": "crucible-pennant",
+   "title": "Bandeau d'annonce et consentement aux cookies",
+   "description": "Bandeau fin qui fait défiler des annonces avec compte à rebours et se replie quand on le ferme ; carte de cookies non modale avec accepter, refuser et réglages.",
+   "category": "sections",
+   "file": "pennant.tsx",
+   "files": [
+    "pennant.tsx"
+   ],
+   "exportName": "Pennant",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "use-reduced-motion"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-alertes"
+  },
+  {
+   "slug": "piston",
+   "name": "crucible-piston",
+   "title": "Bouton d'envoi qui gère son attente",
+   "description": "Libellé et indicateur glissent sur un axe, la largeur respire, une coche se trace au succès ; un échec secoue le bouton et propose de réessayer.",
+   "category": "boutons",
+   "file": "piston.tsx",
+   "files": [
+    "piston.tsx"
+   ],
+   "exportName": "Piston",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "use-reduced-motion"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-boutons"
+  },
+  {
+   "slug": "quench",
+   "name": "crucible-quench",
+   "title": "Bouton à onde de choc au clic",
+   "description": "Une onde fine part du point exact du clic avec un cœur refroidi et des étincelles éjectées ; au clavier, elle part du centre.",
+   "category": "boutons",
+   "file": "quench.tsx",
+   "files": [
+    "quench.tsx"
+   ],
+   "exportName": "Quench",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "use-reduced-motion"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-boutons"
+  },
+  {
+   "slug": "ripple",
+   "name": "crucible-ripple",
+   "title": "Bouton à onde d'encre",
+   "description": "Une onde d'encre éclot au point de contact, avec un léger enfoncement à ressort ; les ondes successives se superposent.",
+   "category": "boutons",
+   "file": "ripple.tsx",
+   "files": [
+    "ripple.tsx"
+   ],
+   "exportName": "Ripple",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "use-reduced-motion"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-boutons"
+  },
+  {
+   "slug": "sightline",
+   "name": "crucible-sightline",
+   "title": "Média qui s'ouvre en plein écran au défilement",
+   "description": "Section épinglée : une carte média grandit jusqu'au plein cadre à travers une ouverture arrondie, et la légende suit son bord.",
+   "category": "defilement",
+   "file": "sightline.tsx",
+   "files": [
+    "sightline.tsx"
+   ],
+   "exportName": "Sightline",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "use-reduced-motion"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-defilement"
+  },
+  {
+   "slug": "stencil",
+   "name": "crucible-stencil",
+   "title": "Titre peint au pochoir",
+   "description": "Un titre peint à la bombe à travers un pochoir découpé, avec grain, voile et coulures, puis la plaque se soulève ; glisser ajoute une couche.",
+   "category": "texte",
+   "file": "stencil.tsx",
+   "files": [
+    "stencil.tsx"
+   ],
+   "exportName": "Stencil",
+   "dependencies": [],
+   "needs": [
+    "use-visibility-pause",
+    "use-reduced-motion"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "swell",
+   "name": "crucible-swell",
+   "title": "Lignes en houle",
+   "description": "Des rangées de lignes ondulent sur un champ de bruit, une houle traverse toutes les huit secondes et le pointeur pousse les vagues.",
+   "category": "fonds",
+   "file": "swell.tsx",
+   "files": [
+    "swell.tsx",
+    "kit/canvas-tokens.ts"
+   ],
+   "exportName": "Swell",
+   "dependencies": [],
+   "needs": [
+    "use-visibility-pause",
+    "use-reduced-motion"
+   ],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-arriere-plans"
+  },
+  {
+   "slug": "winnow",
+   "name": "crucible-winnow",
+   "title": "Recherche dont le texte s'envole en grains",
+   "description": "L'invite change en glissant vers le haut ; à l'envoi, le texte tapé se défait en grains qui s'envolent et vident le champ.",
+   "category": "champs",
+   "file": "winnow.tsx",
+   "files": [
+    "winnow.tsx",
+    "kit/canvas-tokens.ts"
+   ],
+   "exportName": "Winnow",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "use-reduced-motion"
+   ],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-champs"
+  }
+ ]
+}

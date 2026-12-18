@@ -1,0 +1,120 @@
+{
+ "id": "formbuilder",
+ "name": "Form Builder",
+ "homepage": "https://www.shadcn-form.com",
+ "licence": {
+  "spdx": "MIT",
+  "copyright": "Copyright (c) 2025 Hasan Harman",
+  "url": "https://github.com/shadcn-labs/form-builder/blob/4fbae4ef98caa0296560e5749648305b9263f92a/LICENSE"
+ },
+ "page": {
+  "route": "form-builder",
+  "title": "Form Builder",
+  "section": "composants",
+  "icon": "formbuilder",
+  "lead": "ce que le générateur de formulaires shadcn apporte et que Dahomey n'avait pas : deux dépôts de fichiers joués comme un jeu (tir au panier, tirs au but), un sélecteur arborescent et un champ à masque de saisie. Ses autres champs doublent ceux du site."
+ },
+ "preview": {
+  "size": "md",
+  "interactive": true,
+  "categorySize": {
+   "envois": "lg"
+  },
+  "categoryWidth": {
+   "champs": 380,
+   "envois": 460
+  }
+ },
+ "count": 4,
+ "categories": [
+  {
+   "id": "envois",
+   "label": "Envois de fichiers ludiques",
+   "count": 2
+  },
+  {
+   "id": "champs",
+   "label": "Champs de formulaire",
+   "count": 2
+  }
+ ],
+ "items": [
+  {
+   "slug": "masked-input",
+   "name": "fb-masked-input",
+   "title": "Champ à masque de saisie",
+   "description": "Champ qui formate la saisie selon un masque (numéros, dates, codes).",
+   "category": "champs",
+   "file": "masked-input.tsx",
+   "files": [
+    "masked-input.tsx"
+   ],
+   "exportName": "MaskedInput",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-champs"
+  },
+  {
+   "slug": "tree-select",
+   "name": "fb-tree-select",
+   "title": "Sélecteur arborescent",
+   "description": "Liste déroulante hiérarchique : nœuds dépliables et sélection par cases à cocher.",
+   "category": "champs",
+   "file": "tree-select.tsx",
+   "files": [
+    "tree-select.tsx"
+   ],
+   "exportName": "TreeSelect",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "popover",
+    "scroll-area"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-listes"
+  },
+  {
+   "slug": "basketball-upload",
+   "name": "fb-basketball-upload",
+   "title": "Envoi de fichier au basket",
+   "description": "Dépôt de fichier en tir au panier : on tire le fichier en arrière, on vise, et le filet se remplit pendant le téléversement.",
+   "category": "envois",
+   "file": "basketball-upload.tsx",
+   "files": [
+    "basketball-upload.tsx"
+   ],
+   "exportName": "BasketballUpload",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-fichiers"
+  },
+  {
+   "slug": "penalty-upload",
+   "name": "fb-penalty-upload",
+   "title": "Envoi de fichier aux tirs au but",
+   "description": "Dépôt de fichier en penalty : on vise un point du but, le gardien plonge, et le but se remplit pendant le téléversement.",
+   "category": "envois",
+   "file": "penalty-upload.tsx",
+   "files": [
+    "penalty-upload.tsx"
+   ],
+   "exportName": "PenaltyUpload",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-fichiers"
+  }
+ ]
+}

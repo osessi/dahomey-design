@@ -1,0 +1,215 @@
+{
+ "id": "affectui",
+ "name": "affectUI",
+ "homepage": "https://www.affectui.com",
+ "licence": {
+  "spdx": "MIT",
+  "copyright": "Copyright (c) 2026 Florian Höller (adfects)",
+  "url": "https://github.com/flohoeller/affectui/blob/04c27aa1c154c1edee89858848521e48af9b89e8/LICENSE"
+ },
+ "page": {
+  "route": "affectui",
+  "title": "affectUI",
+  "section": "composants",
+  "icon": "affectui",
+  "lead": "composants pour produits d'IA et illustrations animées, chacun en un seul fichier avec sa propre feuille de styles. Chaque élément garde son contenu d'exemple et suit le mode clair ou sombre et les thèmes du site."
+ },
+ "preview": {
+  "size": "md",
+  "interactive": true,
+  "width": 560,
+  "categorySize": {},
+  "categoryWidth": {},
+  "categoryFrame": {}
+ },
+ "count": 9,
+ "categories": [
+  {
+   "id": "composants",
+   "label": "Composants pour produits d'IA",
+   "count": 3
+  },
+  {
+   "id": "illustrations",
+   "label": "Illustrations animées",
+   "count": 6
+  }
+ ],
+ "items": [
+  {
+   "slug": "email-draft",
+   "name": "affectui-email-draft",
+   "title": "E-mail rédigé par un agent, à relire",
+   "description": "Un agent prépare un e-mail de renouvellement : changer de destinataire et de ton, modifier le texte, retirer la pièce jointe, envoyer ou abandonner avec annulation.",
+   "category": "composants",
+   "file": "email-draft.tsx",
+   "files": [
+    "email-draft.tsx"
+   ],
+   "exportName": "EmailDraft",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "ia-validation"
+  },
+  {
+   "slug": "profile-menu",
+   "name": "affectui-profile-menu",
+   "title": "Menu de compte avec progression du profil",
+   "description": "Carte du compte connecté, actions du menu au clavier et barre de progression de la configuration du profil.",
+   "category": "composants",
+   "file": "profile-menu.tsx",
+   "files": [
+    "profile-menu.tsx"
+   ],
+   "exportName": "ProfileMenu",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "n-menus"
+  },
+  {
+   "slug": "smart-recommendation",
+   "name": "affectui-smart-recommendation",
+   "title": "Recommandation avec indice de confiance",
+   "description": "Une carte de suggestion avec son indice de confiance, des alternatives à choisir et une acceptation annulable.",
+   "category": "composants",
+   "file": "smart-recommendation.tsx",
+   "files": [
+    "smart-recommendation.tsx"
+   ],
+   "exportName": "SmartRecommendation",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-validation"
+  },
+  {
+   "slug": "region-dach",
+   "name": "affectui-region-dach",
+   "title": "Carte d'une région et de ses voisins",
+   "description": "La région DACH avec ses voisins estompés et une bande le long de la frontière, à basculer vers d'autres pays.",
+   "category": "illustrations",
+   "file": "region-dach.tsx",
+   "files": [
+    "region-dach.tsx"
+   ],
+   "exportName": "RegionDach",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": false,
+   "preview": true,
+   "usage": "geo-composants"
+  },
+  {
+   "slug": "empty-calendar",
+   "name": "affectui-empty-calendar",
+   "title": "Calendrier vide en cartes",
+   "description": "Une pile de cartes de calendrier marquées vides, qui s'ouvre en éventail au survol.",
+   "category": "illustrations",
+   "file": "empty-calendar.tsx",
+   "files": [
+    "empty-calendar.tsx"
+   ],
+   "exportName": "EmptyCalendar",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": false,
+   "preview": true,
+   "usage": "il-interface"
+  },
+  {
+   "slug": "ghosted-chat",
+   "name": "affectui-ghosted-chat",
+   "title": "Messages restés sans réponse",
+   "description": "Des messages marqués lus mais sans réponse, avec un pouce baissé qui apparaît au survol.",
+   "category": "illustrations",
+   "file": "ghosted-chat.tsx",
+   "files": [
+    "ghosted-chat.tsx"
+   ],
+   "exportName": "GhostedChat",
+   "dependencies": [],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "il-interface"
+  },
+  {
+   "slug": "side-folder",
+   "name": "affectui-side-folder",
+   "title": "Dossier qui laisse glisser ses documents",
+   "description": "Un dossier posé sur le côté ; au survol, la poche s'ouvre et les documents glissent vers la droite.",
+   "category": "illustrations",
+   "file": "side-folder.tsx",
+   "files": [
+    "side-folder.tsx"
+   ],
+   "exportName": "SideFolder",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "gradient",
+    "glass"
+   ],
+   "demo": false,
+   "preview": true,
+   "usage": "il-interface"
+  },
+  {
+   "slug": "tab-overload",
+   "name": "affectui-tab-overload",
+   "title": "Trop d'onglets ouverts",
+   "description": "Des fenêtres de navigateur superposées ; la surbrillance suit l'onglet survolé.",
+   "category": "illustrations",
+   "file": "tab-overload.tsx",
+   "files": [
+    "tab-overload.tsx"
+   ],
+   "exportName": "TabOverload",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": false,
+   "preview": true,
+   "usage": "il-interface"
+  },
+  {
+   "slug": "team-invite",
+   "name": "affectui-team-invite",
+   "title": "Invitation d'un coéquipier",
+   "description": "Des coéquipiers reliés : un curseur glisse un nouveau membre dans la place libre, le lien devient plein et il passe en ligne.",
+   "category": "illustrations",
+   "file": "team-invite.tsx",
+   "files": [
+    "team-invite.tsx"
+   ],
+   "exportName": "TeamInvite",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "il-interface"
+  }
+ ]
+}

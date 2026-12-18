@@ -1,0 +1,81 @@
+{
+ "id": "persianlabs",
+ "name": "PersianLabs/ui",
+ "homepage": "https://ui.persian-labs.ir",
+ "licence": {
+  "spdx": "none",
+  "copyright": "PersianLabs (Taymaz Akbari)",
+  "url": "https://github.com/persianlabs/ui"
+ },
+ "page": {
+  "route": "persianlabs",
+  "title": "PersianLabs/ui",
+  "section": "composants",
+  "icon": "persianlabs",
+  "lead": "des composants pensés d'abord pour la lecture de droite à gauche : une imprimante de ticket de caisse animée et un curseur de fourchette élastique. Les primitives déjà présentes et les pièces propres à l'Iran ne sont pas reprises."
+ },
+ "preview": {
+  "size": "md",
+  "categorySize": {
+   "commerce": "lg"
+  },
+  "categoryWidth": {
+   "commerce": 380
+  },
+  "interactive": true
+ },
+ "count": 2,
+ "categories": [
+  {
+   "id": "commerce",
+   "label": "Commerce",
+   "count": 1
+  },
+  {
+   "id": "champs",
+   "label": "Champs et saisie",
+   "count": 1
+  }
+ ],
+ "items": [
+  {
+   "slug": "elastic-range-slider",
+   "name": "persianlabs-elastic-range-slider",
+   "title": "Curseur de fourchette élastique",
+   "description": "Une barre à deux poignées qui choisit une fourchette (prix, remise) : elle s'étire comme du caoutchouc au-delà des bornes et affiche les deux valeurs dans la barre.",
+   "category": "champs",
+   "file": "ui/elastic-range-slider.tsx",
+   "files": [
+    "ui/elastic-range-slider.tsx",
+    "hooks/use-controllable-state.ts"
+   ],
+   "exportName": "ElasticRangeSlider",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-curseurs"
+  },
+  {
+   "slug": "receipt-printer",
+   "name": "persianlabs-receipt-printer",
+   "title": "Imprimante de ticket de caisse",
+   "description": "Une petite imprimante de caisse qui autorise le paiement, puis fait sortir le ticket par à-coups, avec l'état de la commande et un bouton pour rejouer.",
+   "category": "commerce",
+   "file": "ui/receipt-printer.tsx",
+   "files": [
+    "ui/receipt-printer.tsx"
+   ],
+   "exportName": "ReceiptPrinter",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "co-paiement"
+  }
+ ]
+}

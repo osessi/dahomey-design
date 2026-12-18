@@ -1,0 +1,2990 @@
+{
+ "id": "hairline",
+ "name": "Hairline UI",
+ "homepage": "https://hairlineui.com",
+ "licence": {
+  "spdx": "MIT",
+  "copyright": "Copyright (c) 2026 Hairline UI",
+  "url": "https://hairlineui.com/license#components"
+ },
+ "page": {
+  "route": "hairline",
+  "title": "Hairline",
+  "section": "composants",
+  "icon": "hairline",
+  "lead": "composants et blocs au trait fin : des interactions qui ont du poids (ressorts, morphoses, retours sonores discrets), des écrans d'application, de l'IA et des graphiques. Tous suivent les jetons du thème."
+ },
+ "preview": {
+  "size": "md",
+  "interactive": true,
+  "width": 400,
+  "categorySize": {
+   "sections": "lg",
+   "ecrans": "lg"
+  },
+  "categoryWidth": {
+   "sections": 1280,
+   "ecrans": 1100,
+   "application": 720,
+   "ia": 560,
+   "graphiques": 560
+  }
+ },
+ "count": 128,
+ "categories": [
+  {
+   "id": "interactions",
+   "label": "Interactions",
+   "count": 18
+  },
+  {
+   "id": "essentiels",
+   "label": "Essentiels",
+   "count": 29
+  },
+  {
+   "id": "dynamiques",
+   "label": "Texte et chiffres animés",
+   "count": 7
+  },
+  {
+   "id": "marketing",
+   "label": "Sections marketing",
+   "count": 5
+  },
+  {
+   "id": "saisie",
+   "label": "Saisie avancée",
+   "count": 19
+  },
+  {
+   "id": "application",
+   "label": "Écrans d'application",
+   "count": 16
+  },
+  {
+   "id": "ia",
+   "label": "Interfaces IA",
+   "count": 13
+  },
+  {
+   "id": "graphiques",
+   "label": "Graphiques",
+   "count": 3
+  },
+  {
+   "id": "ecrans",
+   "label": "Blocs d'application",
+   "count": 7
+  },
+  {
+   "id": "sections",
+   "label": "Blocs de site",
+   "count": 11
+  }
+ ],
+ "items": [
+  {
+   "slug": "liquid-tabs",
+   "name": "hairline-liquid-tabs",
+   "title": "Liquid tabs",
+   "description": "Tabs whose highlight has a little surface tension: it draws out and pinches for a moment, then it is a pill again.",
+   "category": "interactions",
+   "file": "liquid-tabs.tsx",
+   "files": [
+    "liquid-tabs.tsx",
+    "ui-interaction-motion.ts"
+   ],
+   "exportName": "LiquidTabs",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-onglets"
+  },
+  {
+   "slug": "voice-bar",
+   "name": "hairline-voice-bar",
+   "title": "Voice bar",
+   "description": "A multimodal AI prompt and voice bar on a dither lattice: every word you say condenses out of the wave into the transcript, and the prompt grows line by line.",
+   "category": "interactions",
+   "file": "voice-bar.tsx",
+   "files": [
+    "voice-bar.tsx",
+    "dither-horizon.tsx",
+    "voice-audio.ts",
+    "ui-interaction-motion.ts"
+   ],
+   "exportName": "VoiceBar",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "text-morph"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-voix"
+  },
+  {
+   "slug": "passkey-button",
+   "name": "hairline-passkey-button",
+   "title": "Passkey button",
+   "description": "A biometric passkey button whose 9-ridge fingerprint scans optically ridge by ridge while pending, then sweeps an 8×8 Bayer wave across the pill as the ridges draw into a check.",
+   "category": "interactions",
+   "file": "passkey-button.tsx",
+   "files": [
+    "passkey-button.tsx",
+    "ui-interaction-motion.ts",
+    "ui-sounds.ts"
+   ],
+   "exportName": "PasskeyButton",
+   "dependencies": [],
+   "needs": [
+    "text-morph"
+   ],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-code"
+  },
+  {
+   "slug": "video-player",
+   "name": "hairline-video-player",
+   "title": "Video player",
+   "description": "A hairline video player whose 3px scrubber springs open into a live filmstrip of extracted frames, with chapter micro-gaps, a return-to-spot bookmark and a Bayer buffering veil.",
+   "category": "interactions",
+   "file": "video-player.tsx",
+   "files": [
+    "video-player.tsx",
+    "ui-interaction-motion.ts",
+    "ui-sounds.ts"
+   ],
+   "exportName": "VideoPlayer",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "gradient",
+    "glow",
+    "glass",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "m-lecteurs"
+  },
+  {
+   "slug": "page-outline",
+   "name": "hairline-page-outline",
+   "title": "Page outline",
+   "description": "A spring-guided hairline table of contents and collapsible reading progress pill whose active indicator glides smoothly along a continuous stepped SVG path.",
+   "category": "interactions",
+   "file": "page-outline.tsx",
+   "files": [
+    "page-outline.tsx",
+    "ui-interaction-motion.ts",
+    "ui-sounds.ts"
+   ],
+   "exportName": "PageOutline",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "text-morph",
+    "number-roll"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-sommaires"
+  },
+  {
+   "slug": "spending-ring",
+   "name": "hairline-spending-ring",
+   "title": "Spending ring",
+   "description": "Where the money went, and what is inside it: thick tiles with their amounts on them, and a category that blooms open into a ring of its own.",
+   "category": "interactions",
+   "file": "spending-ring.tsx",
+   "files": [
+    "spending-ring.tsx",
+    "ui-interaction-motion.ts"
+   ],
+   "exportName": "SpendingRing",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "number-roll",
+    "text-morph"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-indicateurs"
+  },
+  {
+   "slug": "slide-to-send",
+   "name": "hairline-slide-to-send",
+   "title": "Slide to send",
+   "description": "The confirm step of a payment: carry the thumb to the person you are paying and the money drains into their avatar.",
+   "category": "interactions",
+   "file": "slide-to-send.tsx",
+   "files": [
+    "slide-to-send.tsx",
+    "ui-interaction-motion.ts",
+    "ui-sounds.ts"
+   ],
+   "exportName": "SlideToSend",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-confirmation"
+  },
+  {
+   "slug": "pay-button",
+   "name": "hairline-pay-button",
+   "title": "Pay button",
+   "description": "The button at the end of a checkout, through the whole wait: the card being charged, a line of light while it pays, and a receipt that slides out from under it.",
+   "category": "interactions",
+   "file": "pay-button.tsx",
+   "files": [
+    "pay-button.tsx",
+    "ui-interaction-motion.ts",
+    "ui-sounds.ts"
+   ],
+   "exportName": "PayButton",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "number-roll"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "co-paiement"
+  },
+  {
+   "slug": "share-bar",
+   "name": "hairline-share-bar",
+   "title": "Share bar",
+   "description": "Parts of a whole as one bar that comes apart into a ranked list: each segment drops out and slides into its own row, keeping its width.",
+   "category": "interactions",
+   "file": "share-bar.tsx",
+   "files": [
+    "share-bar.tsx"
+   ],
+   "exportName": "ShareBar",
+   "dependencies": [],
+   "needs": [
+    "number-roll",
+    "text-morph"
+   ],
+   "review": [
+    "gradient",
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "col-partage"
+  },
+  {
+   "slug": "tick-tape",
+   "name": "hairline-tick-tape",
+   "title": "Tick tape",
+   "description": "Events as they happen, one hairline each: as tall as its latency, bright when it lands and cooling as it travels, with errors in red. Point at it to hold it still and read one.",
+   "category": "interactions",
+   "file": "tick-tape.tsx",
+   "files": [
+    "tick-tape.tsx"
+   ],
+   "exportName": "TickTape",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "glow",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "d-journaux"
+  },
+  {
+   "slug": "dot-meter",
+   "name": "hairline-dot-meter",
+   "title": "Dot meter",
+   "description": "Several goals at once, each a small field of dots that pours in like grains: protein, carbs and fat, or seats, storage and API calls.",
+   "category": "interactions",
+   "file": "dot-meter.tsx",
+   "files": [
+    "dot-meter.tsx"
+   ],
+   "exportName": "DotMeter",
+   "dependencies": [],
+   "needs": [
+    "number-roll",
+    "text-morph"
+   ],
+   "review": [
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-progression"
+  },
+  {
+   "slug": "balance-meter",
+   "name": "hairline-balance-meter",
+   "title": "Balance meter",
+   "description": "What came in against what went out, and the net on a scale of hairline ticks whose needle swings and settles like a scale’s pointer.",
+   "category": "interactions",
+   "file": "balance-meter.tsx",
+   "files": [
+    "balance-meter.tsx",
+    "ui-interaction-motion.ts"
+   ],
+   "exportName": "BalanceMeter",
+   "dependencies": [],
+   "needs": [
+    "number-roll"
+   ],
+   "review": [
+    "glow",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-progression"
+  },
+  {
+   "slug": "liquid-log",
+   "name": "hairline-liquid-log",
+   "title": "Liquid log",
+   "description": "The card is the vessel you log into: tap + and a drop falls into a live surface, the ripple runs to the walls, then the level rises.",
+   "category": "interactions",
+   "file": "liquid-log.tsx",
+   "files": [
+    "liquid-log.tsx",
+    "ui-interaction-motion.ts"
+   ],
+   "exportName": "LiquidLog",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "number-roll",
+    "text-morph"
+   ],
+   "review": [
+    "gradient",
+    "glow",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "d-journaux"
+  },
+  {
+   "slug": "signature-pad",
+   "name": "hairline-signature-pad",
+   "title": "Signature pad",
+   "description": "Sign with ink that behaves like ink: it thickens where you slow down, dries in the order you wrote it, and clearing rewinds your strokes.",
+   "category": "interactions",
+   "file": "signature-pad.tsx",
+   "files": [
+    "signature-pad.tsx"
+   ],
+   "exportName": "SignaturePad",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "text-morph"
+   ],
+   "review": [
+    "glow",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "doc-signature"
+  },
+  {
+   "slug": "token-bucket",
+   "name": "hairline-token-bucket",
+   "title": "Token bucket",
+   "description": "A rate limit you can watch refill: tokens grow at the real rate, requests take them, and waiting requests are carried off as each new one forms.",
+   "category": "interactions",
+   "file": "token-bucket.tsx",
+   "files": [
+    "token-bucket.tsx",
+    "ui-interaction-motion.ts"
+   ],
+   "exportName": "TokenBucket",
+   "dependencies": [],
+   "needs": [
+    "number-roll",
+    "text-morph"
+   ],
+   "review": [
+    "gradient",
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "d-dev"
+  },
+  {
+   "slug": "release-train",
+   "name": "hairline-release-train",
+   "title": "Release train",
+   "description": "Your environments down a rail, each with the version it runs: promote one and a copy rides down to the next station, waits while it deploys, then docks.",
+   "category": "interactions",
+   "file": "release-train.tsx",
+   "files": [
+    "release-train.tsx"
+   ],
+   "exportName": "ReleaseTrain",
+   "dependencies": [],
+   "needs": [
+    "status-button"
+   ],
+   "review": [
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "d-dev"
+  },
+  {
+   "slug": "time-overlap",
+   "name": "hairline-time-overlap",
+   "title": "Time overlap",
+   "description": "Find a meeting time across time zones: each person’s day in hairline marks, a band you drag across everyone, and it settles into the hours you all share.",
+   "category": "interactions",
+   "file": "time-overlap.tsx",
+   "files": [
+    "time-overlap.tsx",
+    "ui-interaction-motion.ts"
+   ],
+   "exportName": "TimeOverlap",
+   "dependencies": [],
+   "needs": [
+    "text-morph"
+   ],
+   "review": [
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "c-evenements"
+  },
+  {
+   "slug": "merge-button",
+   "name": "hairline-merge-button",
+   "title": "Merge button",
+   "description": "Merge a pull request and see it go in: the button carries a small branch graph, and pressing it draws what your merge strategy really does to main.",
+   "category": "interactions",
+   "file": "merge-button.tsx",
+   "files": [
+    "merge-button.tsx",
+    "ui-interaction-motion.ts",
+    "ui-sounds.ts"
+   ],
+   "exportName": "MergeButton",
+   "dependencies": [],
+   "needs": [
+    "text-morph"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-boutons"
+  },
+  {
+   "slug": "button-group",
+   "name": "hairline-button-group",
+   "title": "Button group",
+   "description": "Connected actions on one surface: a selection fill that is thrown to the segment you pick, dividers that fade beside it, labels that fold into icons when narrow.",
+   "category": "essentiels",
+   "file": "button-group.tsx",
+   "files": [
+    "button-group.tsx",
+    "ui-interaction-motion.ts"
+   ],
+   "exportName": "ButtonGroup",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-boutons"
+  },
+  {
+   "slug": "split-button",
+   "name": "hairline-split-button",
+   "title": "Split button",
+   "description": "Dual-action trigger: primary action on the left, trailing chevron on the right opening an aligned dropdown menu.",
+   "category": "essentiels",
+   "file": "split-button.tsx",
+   "files": [
+    "split-button.tsx",
+    "text-morph.tsx",
+    "ui-interaction-motion.ts"
+   ],
+   "exportName": "SplitButton",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-boutons"
+  },
+  {
+   "slug": "copy-button",
+   "name": "hairline-copy-button",
+   "title": "Copy button",
+   "description": "Copies on the press: the icon blurs into a self-drawing check, the label morphs to Copied, and a failed copy shakes and says so.",
+   "category": "essentiels",
+   "file": "copy-button.tsx",
+   "files": [
+    "copy-button.tsx",
+    "ui-interaction-motion.ts"
+   ],
+   "exportName": "CopyButton",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "text-morph"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-boutons"
+  },
+  {
+   "slug": "action-button",
+   "name": "hairline-action-button",
+   "title": "Action button",
+   "description": "A button that runs a promise and shows it: the icon slot opens for a spinner, a check draws itself, failures shake, and the label morphs through each.",
+   "category": "essentiels",
+   "file": "action-button.tsx",
+   "files": [
+    "action-button.tsx",
+    "ui-interaction-motion.ts"
+   ],
+   "exportName": "ActionButton",
+   "dependencies": [],
+   "needs": [
+    "text-morph"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-boutons"
+  },
+  {
+   "slug": "expanding-button-group",
+   "name": "hairline-expanding-button-group",
+   "title": "Expanding button group",
+   "description": "Icon toolbar where the action you point at, tab to or tap opens its label while neighbours slide aside, with ask-first and done states in place.",
+   "category": "essentiels",
+   "file": "expanding-button-group.tsx",
+   "files": [
+    "expanding-button-group.tsx",
+    "ui-interaction-motion.ts"
+   ],
+   "exportName": "ExpandingButtonGroup",
+   "dependencies": [],
+   "needs": [
+    "text-morph"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-boutons"
+  },
+  {
+   "slug": "floating-button-group",
+   "name": "hairline-floating-button-group",
+   "title": "Floating button group",
+   "description": "Floating canvas toolbar: one indicator thrown to the active tool, a zoom stepper whose value rolls, and a menu that grows out of its chevron.",
+   "category": "essentiels",
+   "file": "floating-button-group.tsx",
+   "files": [
+    "floating-button-group.tsx",
+    "ui-interaction-motion.ts"
+   ],
+   "exportName": "FloatingButtonGroup",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "number-roll"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-docks"
+  },
+  {
+   "slug": "icon-morph",
+   "name": "hairline-icon-morph",
+   "title": "Icon morph",
+   "description": "One icon becoming another: blur pop, direction-aware turn, card flip, or strokes that draw themselves. Fast toggling never jumps.",
+   "category": "essentiels",
+   "file": "icon-morph.tsx",
+   "files": [
+    "icon-morph.tsx",
+    "ui-interaction-motion.ts"
+   ],
+   "exportName": "IconMorph",
+   "dependencies": [],
+   "needs": [],
+   "demo": false,
+   "preview": false,
+   "usage": "an-micro"
+  },
+  {
+   "slug": "input",
+   "name": "hairline-input",
+   "title": "Input",
+   "description": "A one-line field with a label, hint and error that trade places, a clear button that folds in, and one shake when an error arrives.",
+   "category": "essentiels",
+   "file": "input.tsx",
+   "files": [
+    "input.tsx",
+    "field.tsx",
+    "ui-interaction-motion.ts"
+   ],
+   "exportName": "Input",
+   "dependencies": [],
+   "needs": [],
+   "demo": false,
+   "preview": false,
+   "usage": "f-champs"
+  },
+  {
+   "slug": "password-input",
+   "name": "hairline-password-input",
+   "title": "Password input",
+   "description": "A password field with an eye that turns into eye-off, a four-step strength meter that fills and names itself, and a Caps Lock warning.",
+   "category": "essentiels",
+   "file": "password-input.tsx",
+   "files": [
+    "password-input.tsx",
+    "field.tsx",
+    "input.tsx",
+    "ui-interaction-motion.ts"
+   ],
+   "exportName": "PasswordInput",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "icon-morph",
+    "text-morph"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-code"
+  },
+  {
+   "slug": "select",
+   "name": "hairline-select",
+   "title": "Select",
+   "description": "A choice from a list that is never the browser's dropdown: the pill grows into its list and folds back as the label morphs.",
+   "category": "essentiels",
+   "file": "select.tsx",
+   "files": [
+    "select.tsx",
+    "field.tsx",
+    "pill-select.tsx",
+    "ui-interaction-motion.ts"
+   ],
+   "exportName": "Select",
+   "dependencies": [],
+   "needs": [
+    "text-morph"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-listes"
+  },
+  {
+   "slug": "multi-select",
+   "name": "hairline-multi-select",
+   "title": "Multi-select",
+   "description": "Several choices from a short list: the pill names them (\"Design, Sales +2\"), the list rises off it with ticks that draw, and it stays open while you pick.",
+   "category": "essentiels",
+   "file": "multi-select.tsx",
+   "files": [
+    "multi-select.tsx",
+    "field.tsx",
+    "floating.ts",
+    "ui-interaction-motion.ts"
+   ],
+   "exportName": "MultiSelect",
+   "dependencies": [],
+   "needs": [
+    "number-roll",
+    "text-morph"
+   ],
+   "review": [
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-listes"
+  },
+  {
+   "slug": "radio-group",
+   "name": "hairline-radio-group",
+   "title": "Radio group",
+   "description": "One choice from a few: the dot pops into the new circle, or, as cards, one selection frame glides from card to card.",
+   "category": "essentiels",
+   "file": "radio-group.tsx",
+   "files": [
+    "radio-group.tsx",
+    "ui-interaction-motion.ts"
+   ],
+   "exportName": "RadioGroup",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-cases"
+  },
+  {
+   "slug": "switch",
+   "name": "hairline-switch",
+   "title": "Switch",
+   "description": "A switch with weight: the thumb stretches on press, is thrown across with a slight overshoot, and spins while an async save settles.",
+   "category": "essentiels",
+   "file": "switch.tsx",
+   "files": [
+    "switch.tsx",
+    "ui-interaction-motion.ts"
+   ],
+   "exportName": "Switch",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-interrupteurs"
+  },
+  {
+   "slug": "slider",
+   "name": "hairline-slider",
+   "title": "Slider",
+   "description": "One value or a range: a press throws the nearest thumb there, a drag tracks the finger, and the value rises out of the thumb.",
+   "category": "essentiels",
+   "file": "slider.tsx",
+   "files": [
+    "slider.tsx",
+    "ui-interaction-motion.ts"
+   ],
+   "exportName": "Slider",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-curseurs"
+  },
+  {
+   "slug": "phone-input",
+   "name": "hairline-phone-input",
+   "title": "Phone input",
+   "description": "An international hairline phone input with searchable calling codes, caret-safe national formatting, automatic +E.164 country detection and structured output.",
+   "category": "essentiels",
+   "file": "phone-input.tsx",
+   "files": [
+    "phone-input.tsx",
+    "ui-interaction-motion.ts",
+    "ui-sounds.ts"
+   ],
+   "exportName": "PhoneInput",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "text-morph"
+   ],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-champs"
+  },
+  {
+   "slug": "segmented-control",
+   "name": "hairline-segmented-control",
+   "title": "Segmented control",
+   "description": "One of a few options side by side: the thumb is thrown to the new segment while its width eases to the new label.",
+   "category": "essentiels",
+   "file": "segmented-control.tsx",
+   "files": [
+    "segmented-control.tsx",
+    "ui-interaction-motion.ts"
+   ],
+   "exportName": "SegmentedControl",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-segmentes"
+  },
+  {
+   "slug": "popover",
+   "name": "hairline-popover",
+   "title": "Popover",
+   "description": "A small panel that belongs to a button: it rises off the trigger from the nearest point, flips to fit, and hands focus to what is inside.",
+   "category": "essentiels",
+   "file": "popover.tsx",
+   "files": [
+    "popover.tsx",
+    "floating.ts",
+    "ui-interaction-motion.ts"
+   ],
+   "exportName": "Popover",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-menus"
+  },
+  {
+   "slug": "dropdown-menu",
+   "name": "hairline-dropdown-menu",
+   "title": "Dropdown menu",
+   "description": "Actions behind a button: the menu rises off the trigger, one highlight glides between rows, and checkbox rows draw their tick in place.",
+   "category": "essentiels",
+   "file": "dropdown-menu.tsx",
+   "files": [
+    "dropdown-menu.tsx",
+    "floating.ts",
+    "menu-list.tsx",
+    "ui-interaction-motion.ts"
+   ],
+   "exportName": "DropdownMenu",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-menus"
+  },
+  {
+   "slug": "dialog",
+   "name": "hairline-dialog",
+   "title": "Dialog",
+   "description": "A decision that needs the whole screen: the page fades back under a veil of its own colour and the panel rises out of a blur.",
+   "category": "essentiels",
+   "file": "dialog.tsx",
+   "files": [
+    "dialog.tsx",
+    "modal.ts",
+    "ui-interaction-motion.ts"
+   ],
+   "exportName": "Dialog",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-fenetres"
+  },
+  {
+   "slug": "sheet",
+   "name": "hairline-sheet",
+   "title": "Sheet",
+   "description": "A panel that slides in from an edge and can be thrown back: drag it toward its edge and release speed decides whether it closes.",
+   "category": "essentiels",
+   "file": "sheet.tsx",
+   "files": [
+    "sheet.tsx",
+    "modal.ts",
+    "ui-interaction-motion.ts"
+   ],
+   "exportName": "Sheet",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-fenetres"
+  },
+  {
+   "slug": "avatar",
+   "name": "hairline-avatar",
+   "title": "Avatar",
+   "description": "A face, or initials until there is one: the photo rises out of a blur once it has loaded, and a stack of avatars fans open when you point at it.",
+   "category": "essentiels",
+   "file": "avatar.tsx",
+   "files": [
+    "avatar.tsx",
+    "ui-interaction-motion.ts"
+   ],
+   "exportName": "Avatar",
+   "dependencies": [],
+   "needs": [
+    "number-roll"
+   ],
+   "review": [
+    "glow"
+   ],
+   "demo": false,
+   "preview": false,
+   "usage": "av-composants"
+  },
+  {
+   "slug": "spinner",
+   "name": "hairline-spinner",
+   "title": "Spinner",
+   "description": "Something is happening: a ring with one sweeping arc, three rising dots, or eight petals fading round, in currentColor.",
+   "category": "essentiels",
+   "file": "spinner.tsx",
+   "files": [
+    "spinner.tsx"
+   ],
+   "exportName": "Spinner",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ch-interface"
+  },
+  {
+   "slug": "empty-state",
+   "name": "hairline-empty-state",
+   "title": "Empty state",
+   "description": "What a list says before there is anything in it: an isometric line drawing in your theme that draws itself, changes with the state and acts out the action.",
+   "category": "essentiels",
+   "file": "empty-state.tsx",
+   "files": [
+    "empty-state.tsx",
+    "empty-state-scenes.ts",
+    "ui-interaction-motion.ts"
+   ],
+   "exportName": "EmptyState",
+   "dependencies": [],
+   "needs": [
+    "status-button",
+    "text-morph"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-vides"
+  },
+  {
+   "slug": "alert",
+   "name": "hairline-alert",
+   "title": "Alert",
+   "description": "A message that sits in the page: its tint, line and icon ease when the tone changes, and dismissing folds it away so the content below slides up.",
+   "category": "essentiels",
+   "file": "alert.tsx",
+   "files": [
+    "alert.tsx",
+    "ui-interaction-motion.ts"
+   ],
+   "exportName": "Alert",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "r-alertes"
+  },
+  {
+   "slug": "kbd",
+   "name": "hairline-kbd",
+   "title": "Kbd",
+   "description": "A keyboard shortcut written for the reader's keyboard (⌘ on a Mac, Ctrl elsewhere) whose keys sink when you press them for real.",
+   "category": "essentiels",
+   "file": "kbd.tsx",
+   "files": [
+    "kbd.tsx"
+   ],
+   "exportName": "Kbd",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-clavier"
+  },
+  {
+   "slug": "shortcut-sheet",
+   "name": "hairline-shortcut-sheet",
+   "title": "Shortcut sheet",
+   "description": "A searchable keyboard shortcuts reference and modal with live physical keycap lighting, chord and sequence matching and OS-aware glyphs.",
+   "category": "essentiels",
+   "file": "shortcut-sheet.tsx",
+   "files": [
+    "shortcut-sheet.tsx",
+    "ui-interaction-motion.ts",
+    "ui-sounds.ts"
+   ],
+   "exportName": "ShortcutSheet",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "text-morph",
+    "number-roll"
+   ],
+   "review": [
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-fenetres"
+  },
+  {
+   "slug": "accordion",
+   "name": "hairline-accordion",
+   "title": "Accordion",
+   "description": "Sections that open in place: the height eases open, the content rises out of a blur a beat later, and opening one folds the other at the same time.",
+   "category": "essentiels",
+   "file": "accordion.tsx",
+   "files": [
+    "accordion.tsx",
+    "ui-interaction-motion.ts"
+   ],
+   "exportName": "Accordion",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-accordeons"
+  },
+  {
+   "slug": "breadcrumb",
+   "name": "hairline-breadcrumb",
+   "title": "Breadcrumb",
+   "description": "Where you are and the way back: a long trail folds its middle into \"…\", which opens the hidden crumbs in place one after another.",
+   "category": "essentiels",
+   "file": "breadcrumb.tsx",
+   "files": [
+    "breadcrumb.tsx",
+    "ui-interaction-motion.ts"
+   ],
+   "exportName": "Breadcrumb",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-fil"
+  },
+  {
+   "slug": "steps",
+   "name": "hairline-steps",
+   "title": "Steps",
+   "description": "Where you are in a flow: the line to the next step fills along its length, the finished number blurs into a drawn check, and phones get \"Step 2 of 4\".",
+   "category": "essentiels",
+   "file": "steps.tsx",
+   "files": [
+    "steps.tsx",
+    "ui-interaction-motion.ts"
+   ],
+   "exportName": "Steps",
+   "dependencies": [],
+   "needs": [
+    "number-roll",
+    "text-morph"
+   ],
+   "review": [
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-etapes"
+  },
+  {
+   "slug": "text-morph",
+   "name": "hairline-text-morph",
+   "title": "Text morph",
+   "description": "Text that changes the way it should: shared letters slide over, new ones rise out of a blur, the width eases.",
+   "category": "dynamiques",
+   "file": "text-morph.tsx",
+   "files": [
+    "text-morph.tsx"
+   ],
+   "exportName": "TextMorph",
+   "dependencies": [],
+   "needs": [],
+   "demo": false,
+   "preview": false,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "status-button",
+   "name": "hairline-status-button",
+   "title": "Status button",
+   "description": "Save, Saving, Saved: the spinner opens in, the check draws itself, errors shake, and the label morphs between them.",
+   "category": "dynamiques",
+   "file": "status-button.tsx",
+   "files": [
+    "status-button.tsx"
+   ],
+   "exportName": "StatusButton",
+   "dependencies": [],
+   "needs": [
+    "text-morph"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-statuts"
+  },
+  {
+   "slug": "number-roll",
+   "name": "hairline-number-roll",
+   "title": "Number roll",
+   "description": "Numbers that change like an odometer: every digit rolls in the direction the number moved.",
+   "category": "dynamiques",
+   "file": "number-roll.tsx",
+   "files": [
+    "number-roll.tsx"
+   ],
+   "exportName": "NumberRoll",
+   "dependencies": [],
+   "needs": [],
+   "demo": false,
+   "preview": false,
+   "usage": "an-chiffres"
+  },
+  {
+   "slug": "pricing-toggle",
+   "name": "hairline-pricing-toggle",
+   "title": "Pricing toggle",
+   "description": "Monthly or yearly: the thumb slides with a little give, and every price on the page rolls to its new amount.",
+   "category": "dynamiques",
+   "file": "pricing-toggle.tsx",
+   "files": [
+    "pricing-toggle.tsx"
+   ],
+   "exportName": "PricingToggle",
+   "dependencies": [],
+   "needs": [
+    "number-roll"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-tarifs"
+  },
+  {
+   "slug": "waitlist-field",
+   "name": "hairline-waitlist-field",
+   "title": "Waitlist field",
+   "description": "An email field that becomes its own answer: the button stretches across it, then settles as \"You’re on the list · #1,248\".",
+   "category": "dynamiques",
+   "file": "waitlist-field.tsx",
+   "files": [
+    "waitlist-field.tsx"
+   ],
+   "exportName": "WaitlistField",
+   "dependencies": [],
+   "needs": [
+    "number-roll",
+    "text-morph"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-newsletter"
+  },
+  {
+   "slug": "code-input",
+   "name": "hairline-code-input",
+   "title": "Code input",
+   "description": "The six boxes, done properly: digits rise in, a paste cascades, a wrong code shakes and clears, the right one becomes a pill with a check.",
+   "category": "dynamiques",
+   "file": "code-input.tsx",
+   "files": [
+    "code-input.tsx"
+   ],
+   "exportName": "CodeInput",
+   "dependencies": [],
+   "needs": [
+    "number-roll",
+    "status-button",
+    "text-morph"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-code"
+  },
+  {
+   "slug": "date-range-picker",
+   "name": "hairline-date-range-picker",
+   "title": "Date range picker",
+   "description": "A range is one liquid band: it follows your pointer between days, presets flow it to their span, and the dates morph as it moves.",
+   "category": "dynamiques",
+   "file": "date-range-picker.tsx",
+   "files": [
+    "date-range-picker.tsx"
+   ],
+   "exportName": "DateRangePicker",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "number-roll",
+    "text-morph"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "c-selecteurs"
+  },
+  {
+   "slug": "stats-band",
+   "name": "hairline-stats-band",
+   "title": "Stats band",
+   "description": "Numbers that arrive when you do: hairlines draw themselves, then each figure rolls up from zero in turn.",
+   "category": "marketing",
+   "file": "stats-band.tsx",
+   "files": [
+    "stats-band.tsx"
+   ],
+   "exportName": "StatsBand",
+   "dependencies": [],
+   "needs": [
+    "number-roll"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-chiffres"
+  },
+  {
+   "slug": "testimonials",
+   "name": "hairline-testimonials",
+   "title": "Testimonials",
+   "description": "One quote, chosen by its people: faces step forward, the words cross-fade through a blur, a ring keeps time.",
+   "category": "marketing",
+   "file": "testimonials.tsx",
+   "files": [
+    "testimonials.tsx"
+   ],
+   "exportName": "Testimonials",
+   "dependencies": [],
+   "needs": [
+    "text-morph"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-temoignages"
+  },
+  {
+   "slug": "faq-accordion",
+   "name": "hairline-faq-accordion",
+   "title": "FAQ accordion",
+   "description": "Questions on hairlines that open like they mean it: the answer eases to its height, the plus folds into a minus.",
+   "category": "marketing",
+   "file": "faq-accordion.tsx",
+   "files": [
+    "faq-accordion.tsx"
+   ],
+   "exportName": "FaqAccordion",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-faq"
+  },
+  {
+   "slug": "expanding-gallery",
+   "name": "hairline-expanding-gallery",
+   "title": "Expanding gallery",
+   "description": "An image opens from its exact place in the grid, becomes a spacious viewer, and finds its way back.",
+   "category": "marketing",
+   "file": "expanding-gallery.tsx",
+   "files": [
+    "expanding-gallery.tsx",
+    "gallery-picture.tsx",
+    "gallery-viewer.tsx",
+    "ui-interaction-motion.ts"
+   ],
+   "exportName": "ExpandingGallery",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "number-roll",
+    "text-morph"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "m-images"
+  },
+  {
+   "slug": "card-deck",
+   "name": "hairline-card-deck",
+   "title": "Card deck",
+   "description": "A tactile stack that fans out, follows your hand, and deals the next card with a measured flick.",
+   "category": "marketing",
+   "file": "card-deck.tsx",
+   "files": [
+    "card-deck.tsx",
+    "use-card-deck-gesture.ts",
+    "ui-interaction-motion.ts"
+   ],
+   "exportName": "CardDeck",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "number-roll"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-cartes"
+  },
+  {
+   "slug": "workflow-canvas",
+   "name": "hairline-workflow-canvas",
+   "title": "Workflow canvas",
+   "description": "Connected steps you can move, inspect and follow as work flows through them.",
+   "category": "saisie",
+   "file": "workflow-canvas.tsx",
+   "files": [
+    "workflow-canvas.tsx",
+    "workflow-types.ts",
+    "workflow-connections.tsx",
+    "workflow-status.tsx",
+    "workflow-inspector.tsx",
+    "use-workflow-viewport.ts",
+    "ui-interaction-motion.ts"
+   ],
+   "exportName": "WorkflowCanvas",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "number-roll",
+    "text-morph"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-flux"
+  },
+  {
+   "slug": "image-compare",
+   "name": "hairline-image-compare",
+   "title": "Image compare",
+   "description": "Two images, one precise divide. Drag to reveal what changed, then let the handle settle.",
+   "category": "saisie",
+   "file": "image-compare.tsx",
+   "files": [
+    "image-compare.tsx",
+    "ui-interaction-motion.ts"
+   ],
+   "exportName": "ImageCompare",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "text-morph"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "m-images"
+  },
+  {
+   "slug": "hold-to-confirm",
+   "name": "hairline-hold-to-confirm",
+   "title": "Hold to confirm",
+   "description": "A deliberate action, held for a moment: the ring fills, the label changes, and confirmation settles into a check.",
+   "category": "saisie",
+   "file": "hold-to-confirm.tsx",
+   "files": [
+    "hold-to-confirm.tsx",
+    "use-hold-confirm.ts",
+    "ui-interaction-motion.ts"
+   ],
+   "exportName": "HoldToConfirm",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "text-morph"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-confirmation"
+  },
+  {
+   "slug": "drop-zone",
+   "name": "hairline-drop-zone",
+   "title": "Drop zone",
+   "description": "A considered file uploader. Clear actions, quiet progress and useful feedback.",
+   "category": "saisie",
+   "file": "drop-zone.tsx",
+   "files": [
+    "drop-zone.tsx",
+    "drop-zone-types.ts",
+    "drop-zone-utils.ts",
+    "drop-zone-file-row.tsx",
+    "drop-zone-status.tsx",
+    "use-drop-zone.ts",
+    "ui-interaction-motion.ts"
+   ],
+   "exportName": "DropZone",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "text-morph",
+    "number-roll"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-fichiers"
+  },
+  {
+   "slug": "drop-zone-membrane",
+   "name": "hairline-drop-zone-membrane",
+   "title": "Drop zone · Membrane",
+   "description": "A drop zone whose border is a membrane: it reaches for the file, holds it, swallows it and passes it through to its row.",
+   "category": "saisie",
+   "file": "drop-zone-membrane.tsx",
+   "files": [
+    "drop-zone-membrane.tsx",
+    "use-membrane.ts",
+    "ui-interaction-motion.ts"
+   ],
+   "exportName": "DropZoneMembrane",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "text-morph",
+    "number-roll"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-fichiers"
+  },
+  {
+   "slug": "wheel-picker",
+   "name": "hairline-wheel-picker",
+   "title": "Wheel picker",
+   "description": "Drums you can fling: each column is a real cylinder that decays onto a row, with a lens in full colour over the middle.",
+   "category": "saisie",
+   "file": "wheel-picker.tsx",
+   "files": [
+    "wheel-picker.tsx",
+    "use-wheel-drum.ts",
+    "ui-interaction-motion.ts"
+   ],
+   "exportName": "WheelPicker",
+   "dependencies": [],
+   "needs": [
+    "text-morph"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": false,
+   "preview": false,
+   "usage": "f-listes"
+  },
+  {
+   "slug": "morphing-chart",
+   "name": "hairline-morphing-chart",
+   "title": "Morphing chart",
+   "description": "Bars, line and area as one set of marks: bars condense into beads, a thread is strung through them, the fill pours down. Drag the switch to scrub it.",
+   "category": "saisie",
+   "file": "morphing-chart.tsx",
+   "files": [
+    "morphing-chart.tsx",
+    "use-chart-morph.ts",
+    "ui-interaction-motion.ts"
+   ],
+   "exportName": "MorphingChart",
+   "dependencies": [],
+   "needs": [
+    "number-roll",
+    "text-morph"
+   ],
+   "review": [
+    "gradient",
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-courbes"
+  },
+  {
+   "slug": "range-ruler",
+   "name": "hairline-range-ruler",
+   "title": "Range ruler",
+   "description": "Two hairline needles across a graduated scale. Thumbs glide without layout thrash and repel each other on contact.",
+   "category": "saisie",
+   "file": "range-ruler.tsx",
+   "files": [
+    "range-ruler.tsx",
+    "use-range-ruler.ts",
+    "ui-interaction-motion.ts"
+   ],
+   "exportName": "RangeRuler",
+   "dependencies": [],
+   "needs": [
+    "number-roll"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-curseurs"
+  },
+  {
+   "slug": "ratio-balancer",
+   "name": "hairline-ratio-balancer",
+   "title": "Ratio balancer",
+   "description": "A multi-segment allocation track. Drag dividers to rebalance constrained percentages with zero initial jump.",
+   "category": "saisie",
+   "file": "ratio-balancer.tsx",
+   "files": [
+    "ratio-balancer.tsx",
+    "use-ratio-balancer.ts",
+    "ui-interaction-motion.ts"
+   ],
+   "exportName": "RatioBalancer",
+   "dependencies": [],
+   "needs": [
+    "number-roll"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-curseurs"
+  },
+  {
+   "slug": "split-pane",
+   "name": "hairline-split-pane",
+   "title": "Split pane",
+   "description": "A desktop-grade resizable dual panel. Zero-lag drag, rubber-band spring limits, and double-click preset snapping.",
+   "category": "saisie",
+   "file": "split-pane.tsx",
+   "files": [
+    "split-pane.tsx",
+    "use-split-pane.ts",
+    "ui-interaction-motion.ts"
+   ],
+   "exportName": "SplitPane",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-bento"
+  },
+  {
+   "slug": "tag-input",
+   "name": "hairline-tag-input",
+   "title": "Tag input",
+   "description": "The invite field, done properly: typed letters grow a chip round themselves, pasted lists spill out of the caret, and a duplicate flies into its twin.",
+   "category": "saisie",
+   "file": "tag-input.tsx",
+   "files": [
+    "tag-input.tsx",
+    "use-token-flip.ts"
+   ],
+   "exportName": "TagInput",
+   "dependencies": [],
+   "needs": [
+    "text-morph",
+    "number-roll"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-etiquettes"
+  },
+  {
+   "slug": "inline-edit",
+   "name": "hairline-inline-edit",
+   "title": "Inline edit",
+   "description": "Rename a title, a project or a row where it stands: the text becomes the field without moving a pixel, and saves itself.",
+   "category": "saisie",
+   "file": "inline-edit.tsx",
+   "files": [
+    "inline-edit.tsx"
+   ],
+   "exportName": "InlineEdit",
+   "dependencies": [],
+   "needs": [
+    "text-morph",
+    "number-roll"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-champs"
+  },
+  {
+   "slug": "combobox",
+   "name": "hairline-combobox",
+   "title": "Combobox",
+   "description": "Pick one or several from a list your server searches: results morph between queries instead of flashing, and picks fly into chips.",
+   "category": "saisie",
+   "file": "combobox.tsx",
+   "files": [
+    "combobox.tsx",
+    "combobox-motion.ts"
+   ],
+   "exportName": "Combobox",
+   "dependencies": [],
+   "needs": [
+    "text-morph",
+    "number-roll",
+    "status-button"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-listes"
+  },
+  {
+   "slug": "cron-input",
+   "name": "hairline-cron-input",
+   "title": "Cron input",
+   "description": "A schedule field people can read: cron or plain English in, the meaning in words and the next runs out, with clock changes flagged.",
+   "category": "saisie",
+   "file": "cron-input.tsx",
+   "files": [
+    "cron-input.tsx",
+    "cron-parse.ts",
+    "pill-select.tsx"
+   ],
+   "exportName": "CronInput",
+   "dependencies": [],
+   "needs": [
+    "text-morph",
+    "number-roll"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "c-selecteurs"
+  },
+  {
+   "slug": "time-range-picker",
+   "name": "hairline-time-range-picker",
+   "title": "Time range picker",
+   "description": "\"Last 15 minutes\" for logs, metrics and traces: type 2h or yesterday 14:00–16:00, step by the window, pause live, or drag across a chart to zoom.",
+   "category": "saisie",
+   "file": "time-range-picker.tsx",
+   "files": [
+    "time-range-picker.tsx",
+    "time-range-parse.ts",
+    "time-brush.tsx"
+   ],
+   "exportName": "TimeRangePicker",
+   "dependencies": [],
+   "needs": [
+    "text-morph"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "c-selecteurs"
+  },
+  {
+   "slug": "json-inspector",
+   "name": "hairline-json-inspector",
+   "title": "JSON inspector",
+   "description": "Read, search and quote a webhook payload or an API response, or see exactly what changed between two versions of a record.",
+   "category": "saisie",
+   "file": "json-inspector.tsx",
+   "files": [
+    "json-inspector.tsx",
+    "json-tree.ts"
+   ],
+   "exportName": "JsonInspector",
+   "dependencies": [],
+   "needs": [
+    "text-morph",
+    "number-roll",
+    "status-button"
+   ],
+   "review": [
+    "gradient",
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-code"
+  },
+  {
+   "slug": "stepper-input",
+   "name": "hairline-stepper-input",
+   "title": "Stepper input",
+   "description": "A tactile incrementer: tap to step, hold to accelerate, bounds give an elastic bumper shake, and digits roll in place.",
+   "category": "saisie",
+   "file": "stepper-input.tsx",
+   "files": [
+    "stepper-input.tsx"
+   ],
+   "exportName": "StepperInput",
+   "dependencies": [],
+   "needs": [
+    "number-roll"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-nombres"
+  },
+  {
+   "slug": "sparkline",
+   "name": "hairline-sparkline",
+   "title": "Sparkline",
+   "description": "An ultra-compact inline trendline with magnetic scrubber and auto-trend color for table cells and stat cards.",
+   "category": "saisie",
+   "file": "sparkline.tsx",
+   "files": [
+    "sparkline.tsx"
+   ],
+   "exportName": "Sparkline",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-mini"
+  },
+  {
+   "slug": "privacy-mask",
+   "name": "hairline-privacy-mask",
+   "title": "Privacy mask",
+   "description": "A frosted optical unmasker for sensitive keys, salaries and tokens, with auto-hide timeout and one-tap copy.",
+   "category": "saisie",
+   "file": "privacy-mask.tsx",
+   "files": [
+    "privacy-mask.tsx"
+   ],
+   "exportName": "PrivacyMask",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "m-masques"
+  },
+  {
+   "slug": "tree-view",
+   "name": "hairline-tree-view",
+   "title": "Tree view",
+   "description": "The sidebar of pages, folders or files: carry a row up, down and sideways to nest it, and folders open as you hold them.",
+   "category": "application",
+   "file": "tree-view.tsx",
+   "files": [
+    "tree-view.tsx",
+    "use-tree-drag.ts",
+    "use-row-motion.ts"
+   ],
+   "exportName": "TreeView",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-arbres"
+  },
+  {
+   "slug": "settings-form",
+   "name": "hairline-settings-form",
+   "title": "Settings form",
+   "description": "A settings page that saves the way people expect: switches save themselves, text edits gather into one bar that rises with \"2 unsaved changes\".",
+   "category": "application",
+   "file": "settings-form.tsx",
+   "files": [
+    "settings-form.tsx"
+   ],
+   "exportName": "SettingsForm",
+   "dependencies": [],
+   "needs": [
+    "text-morph",
+    "number-roll",
+    "status-button"
+   ],
+   "review": [
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-reglages"
+  },
+  {
+   "slug": "auth-card",
+   "name": "hairline-auth-card",
+   "title": "Auth card",
+   "description": "Sign-in that asks one thing at a time: the email field shrinks into a chip round the address, and your server decides whether a password, a code or a link comes next.",
+   "category": "application",
+   "file": "auth-card.tsx",
+   "files": [
+    "auth-card.tsx"
+   ],
+   "exportName": "AuthCard",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "code-input",
+    "text-morph",
+    "number-roll",
+    "status-button"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-connexion"
+  },
+  {
+   "slug": "log-stream",
+   "name": "hairline-log-stream",
+   "title": "Log stream",
+   "description": "A live tail you can actually read: scroll up and it lets go while a \"↓ 128 new\" pill counts what arrives, with pause, level counts, search and lines that open into their fields.",
+   "category": "application",
+   "file": "log-stream.tsx",
+   "files": [
+    "log-stream.tsx"
+   ],
+   "exportName": "LogStream",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "text-morph",
+    "number-roll"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "d-journaux"
+  },
+  {
+   "slug": "csv-import",
+   "name": "hairline-csv-import",
+   "title": "CSV import",
+   "description": "Contacts → Import, done properly: your file's columns thread themselves to your fields, bad cells become fields you fix in place, and the rows go to your server in batches.",
+   "category": "application",
+   "file": "csv-import.tsx",
+   "files": [
+    "csv-import.tsx",
+    "csv-mapper.tsx",
+    "csv-parse.ts",
+    "pill-select.tsx"
+   ],
+   "exportName": "CsvImport",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "text-morph",
+    "number-roll",
+    "status-button"
+   ],
+   "review": [
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "d-tableaux"
+  },
+  {
+   "slug": "live-activity",
+   "name": "hairline-live-activity",
+   "title": "Live activity",
+   "description": "One pill for whatever is happening now: it updates in place, tap it and it grows into a panel, done blurs into a check.",
+   "category": "application",
+   "file": "live-activity.tsx",
+   "files": [
+    "live-activity.tsx"
+   ],
+   "exportName": "LiveActivity",
+   "dependencies": [],
+   "needs": [
+    "number-roll",
+    "text-morph"
+   ],
+   "review": [
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-statuts"
+  },
+  {
+   "slug": "live-map",
+   "name": "hairline-live-map",
+   "title": "Live map",
+   "description": "The world as dots, lighting up where things happen: pings ripple, the light lingers, and one card follows the newest event from city to city.",
+   "category": "application",
+   "file": "live-map.tsx",
+   "files": [
+    "live-map.tsx"
+   ],
+   "exportName": "LiveMap",
+   "dependencies": [],
+   "needs": [
+    "text-morph"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "geo-composants"
+  },
+  {
+   "slug": "theme-toggle",
+   "name": "hairline-theme-toggle",
+   "title": "Theme toggle",
+   "description": "The sun sets into a moon, and the new theme spreads from the button in a circle.",
+   "category": "application",
+   "file": "theme-toggle.tsx",
+   "files": [
+    "theme-toggle.tsx"
+   ],
+   "exportName": "ThemeToggle",
+   "dependencies": [],
+   "needs": [
+    "text-morph"
+   ],
+   "review": [
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-interrupteurs"
+  },
+  {
+   "slug": "pricing-calculator",
+   "name": "hairline-pricing-calculator",
+   "title": "Pricing calculator",
+   "description": "Drag to your size and watch the price roll, the plan morph and, at the top, “Let’s talk”.",
+   "category": "application",
+   "file": "pricing-calculator.tsx",
+   "files": [
+    "pricing-calculator.tsx"
+   ],
+   "exportName": "PricingCalculator",
+   "dependencies": [],
+   "needs": [
+    "number-roll",
+    "text-morph",
+    "pricing-toggle"
+   ],
+   "review": [
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-tarifs"
+  },
+  {
+   "slug": "comparison-table",
+   "name": "hairline-comparison-table",
+   "title": "Comparison table",
+   "description": "Plans side by side, with a column that glides to the plan under your pointer and prices that roll.",
+   "category": "application",
+   "file": "comparison-table.tsx",
+   "files": [
+    "comparison-table.tsx"
+   ],
+   "exportName": "ComparisonTable",
+   "dependencies": [],
+   "needs": [
+    "pricing-toggle"
+   ],
+   "review": [
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-tarifs"
+  },
+  {
+   "slug": "onboarding-checklist",
+   "name": "hairline-onboarding-checklist",
+   "title": "Onboarding checklist",
+   "description": "The first five things, ticked off in place: a ring that fills, checks that draw, and a finish worth seeing.",
+   "category": "application",
+   "file": "onboarding-checklist.tsx",
+   "files": [
+    "onboarding-checklist.tsx"
+   ],
+   "exportName": "OnboardingChecklist",
+   "dependencies": [],
+   "needs": [
+    "number-roll",
+    "text-morph"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-accueil"
+  },
+  {
+   "slug": "changelog-timeline",
+   "name": "hairline-changelog-timeline",
+   "title": "Changelog timeline",
+   "description": "What shipped, drawn as you read: a rail that fills, dots that light, filters that fold the rest away.",
+   "category": "application",
+   "file": "changelog-timeline.tsx",
+   "files": [
+    "changelog-timeline.tsx"
+   ],
+   "exportName": "ChangelogTimeline",
+   "dependencies": [],
+   "needs": [
+    "number-roll",
+    "text-morph"
+   ],
+   "review": [
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-changelog"
+  },
+  {
+   "slug": "changelog-trace",
+   "name": "hairline-changelog-trace",
+   "title": "Changelog trace",
+   "description": "What shipped, routed like a circuit: the line steps aside between releases, and a bead runs down it as you read.",
+   "category": "application",
+   "file": "changelog-trace.tsx",
+   "files": [
+    "changelog-trace.tsx"
+   ],
+   "exportName": "ChangelogTrace",
+   "dependencies": [],
+   "needs": [
+    "number-roll",
+    "text-morph"
+   ],
+   "review": [
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-changelog"
+  },
+  {
+   "slug": "changelog-scrubber",
+   "name": "hairline-changelog-scrubber",
+   "title": "Changelog scrubber",
+   "description": "Your release history on a ruler you scrub: drag the playhead, or press play and watch the product ship.",
+   "category": "application",
+   "file": "changelog-scrubber.tsx",
+   "files": [
+    "changelog-scrubber.tsx"
+   ],
+   "exportName": "ChangelogScrubber",
+   "dependencies": [],
+   "needs": [
+    "number-roll",
+    "text-morph"
+   ],
+   "review": [
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-changelog"
+  },
+  {
+   "slug": "cookie-banner",
+   "name": "hairline-cookie-banner",
+   "title": "Cookie banner",
+   "description": "Asks once, plainly, then folds into a small cookie button in the corner that grows back into the preferences.",
+   "category": "application",
+   "file": "cookie-banner.tsx",
+   "files": [
+    "cookie-banner.tsx"
+   ],
+   "exportName": "CookieBanner",
+   "dependencies": [],
+   "needs": [
+    "text-morph"
+   ],
+   "review": [
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-alertes"
+  },
+  {
+   "slug": "newsletter-footer",
+   "name": "hairline-newsletter-footer",
+   "title": "Newsletter footer",
+   "description": "A footer that’s still alive: a signup that becomes its own confirmation, drawn link underlines and your name in outline.",
+   "category": "application",
+   "file": "newsletter-footer.tsx",
+   "files": [
+    "newsletter-footer.tsx"
+   ],
+   "exportName": "NewsletterFooter",
+   "dependencies": [],
+   "needs": [
+    "number-roll",
+    "text-morph"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-pieds"
+  },
+  {
+   "slug": "mention-menu",
+   "name": "hairline-mention-menu",
+   "title": "Mentions and commands",
+   "description": "Type @ to pull in context or / for a command. The menu grows from the caret and your text becomes a chip.",
+   "category": "ia",
+   "file": "mention-menu.tsx",
+   "files": [
+    "mention-menu.tsx"
+   ],
+   "exportName": "MentionInput",
+   "dependencies": [],
+   "needs": [
+    "text-morph"
+   ],
+   "review": [
+    "gradient",
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "col-commentaires"
+  },
+  {
+   "slug": "attachment-chip",
+   "name": "hairline-attachment-chip",
+   "title": "Attachment chip",
+   "description": "A file on its way into a prompt: uploading, being read, ready or failed.",
+   "category": "ia",
+   "file": "attachment-chip.tsx",
+   "files": [
+    "attachment-chip.tsx"
+   ],
+   "exportName": "AttachmentChip",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "number-roll",
+    "text-morph"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-fichiers"
+  },
+  {
+   "slug": "mode-switcher",
+   "name": "hairline-mode-switcher",
+   "title": "Mode switcher",
+   "description": "Fast, Thinking, Research: a segmented switch with a sliding pill and locked paid modes.",
+   "category": "ia",
+   "file": "mode-switcher.tsx",
+   "files": [
+    "mode-switcher.tsx"
+   ],
+   "exportName": "ModeSwitcher",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "text-morph"
+   ],
+   "review": [
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-saisie"
+  },
+  {
+   "slug": "model-picker",
+   "name": "hairline-model-picker",
+   "title": "Model picker",
+   "description": "The model pill in your composer grows into the menu: what each model is for, speed, smarts and thinking effort.",
+   "category": "ia",
+   "file": "model-picker.tsx",
+   "files": [
+    "model-picker.tsx"
+   ],
+   "exportName": "ModelPicker",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "text-morph"
+   ],
+   "review": [
+    "glow"
+   ],
+   "demo": false,
+   "preview": false,
+   "usage": "ia-saisie"
+  },
+  {
+   "slug": "voice-note",
+   "name": "hairline-voice-note",
+   "title": "Voice note",
+   "description": "A voice message you can scrub and read along with: the waveform fills, the time rolls, and the transcript highlights each word as it’s said.",
+   "category": "ia",
+   "file": "voice-note.tsx",
+   "files": [
+    "voice-note.tsx"
+   ],
+   "exportName": "VoiceNote",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "number-roll"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-voix"
+  },
+  {
+   "slug": "tool-call",
+   "name": "hairline-tool-call",
+   "title": "Tool call",
+   "description": "One tool invocation from arguments to result: preparing, running, done, failed or denied.",
+   "category": "ia",
+   "file": "tool-call.tsx",
+   "files": [
+    "tool-call.tsx"
+   ],
+   "exportName": "ToolCall",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "number-roll",
+    "text-morph"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-raisonnement"
+  },
+  {
+   "slug": "clarifying-question",
+   "name": "hairline-clarifying-question",
+   "title": "Clarifying question",
+   "description": "The agent pauses to ask. Pick with a click or a number key, or type your own; it folds into a one-line receipt.",
+   "category": "ia",
+   "file": "clarifying-question.tsx",
+   "files": [
+    "clarifying-question.tsx"
+   ],
+   "exportName": "ClarifyingQuestion",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "number-roll",
+    "text-morph"
+   ],
+   "review": [
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-raisonnement"
+  },
+  {
+   "slug": "approval-card",
+   "name": "hairline-approval-card",
+   "title": "Approval card",
+   "description": "The agent asks before it acts: what it wants to do, the details, Approve or Deny.",
+   "category": "ia",
+   "file": "approval-card.tsx",
+   "files": [
+    "approval-card.tsx"
+   ],
+   "exportName": "ApprovalCard",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "number-roll",
+    "text-morph"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-validation"
+  },
+  {
+   "slug": "plan",
+   "name": "hairline-plan",
+   "title": "Plan",
+   "description": "An agent’s checklist that ticks itself off: pending, in progress, done, skipped or failed.",
+   "category": "ia",
+   "file": "plan.tsx",
+   "files": [
+    "plan.tsx"
+   ],
+   "exportName": "Plan",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "number-roll"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-raisonnement"
+  },
+  {
+   "slug": "task-log",
+   "name": "hairline-task-log",
+   "title": "Task log",
+   "description": "What the agent did, task by task, as it does it: steps arrive on a hairline trail, files sit in chips, titles turn past tense.",
+   "category": "ia",
+   "file": "task-log.tsx",
+   "files": [
+    "task-log.tsx"
+   ],
+   "exportName": "TaskLog",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "text-morph"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "d-journaux"
+  },
+  {
+   "slug": "citation",
+   "name": "hairline-citation",
+   "title": "Citation",
+   "description": "An inline numbered source that previews the site, title and snippet on hover or focus.",
+   "category": "ia",
+   "file": "citation.tsx",
+   "files": [
+    "citation.tsx"
+   ],
+   "exportName": "Citation",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-citations"
+  },
+  {
+   "slug": "inline-rewrite",
+   "name": "hairline-inline-rewrite",
+   "title": "Inline rewrite",
+   "description": "Drag a dial and the paragraph rewrites itself in place: shared words glide, the rest blur out and rise in.",
+   "category": "ia",
+   "file": "inline-rewrite.tsx",
+   "files": [
+    "inline-rewrite.tsx"
+   ],
+   "exportName": "InlineRewrite",
+   "dependencies": [],
+   "needs": [
+    "number-roll",
+    "text-morph"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-artefacts"
+  },
+  {
+   "slug": "diff-review",
+   "name": "hairline-diff-review",
+   "title": "Diff review",
+   "description": "Accept or reject what the AI changed, word by word for prose or line by line for code.",
+   "category": "ia",
+   "file": "diff-review.tsx",
+   "files": [
+    "diff-review.tsx"
+   ],
+   "exportName": "DiffReview",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "number-roll",
+    "text-morph"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-code"
+  },
+  {
+   "slug": "earnings-chart",
+   "name": "hairline-earnings-chart",
+   "title": "Earnings chart",
+   "description": "A bar chart that changes instead of redrawing: bars glide between periods, the scale and the total roll, a readout follows the pointer.",
+   "category": "graphiques",
+   "file": "earnings-chart.tsx",
+   "files": [
+    "earnings-chart.tsx"
+   ],
+   "exportName": "EarningsChart",
+   "dependencies": [],
+   "needs": [
+    "number-roll",
+    "text-morph"
+   ],
+   "review": [
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-barres"
+  },
+  {
+   "slug": "stage-bars",
+   "name": "hairline-stage-bars",
+   "title": "Stage bars",
+   "description": "A funnel you can read at a glance: every stage as a bar against the first, the drop-off between them, and widths that ease when the period changes.",
+   "category": "graphiques",
+   "file": "stage-bars.tsx",
+   "files": [
+    "stage-bars.tsx"
+   ],
+   "exportName": "StageBars",
+   "dependencies": [],
+   "needs": [
+    "number-roll"
+   ],
+   "review": [
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-distributions"
+  },
+  {
+   "slug": "donut-chart",
+   "name": "hairline-donut-chart",
+   "title": "Donut chart",
+   "description": "Parts of a whole as a ring or a half-ring gauge: point at a slice and the centre rolls to it, hide one and the rest slide round.",
+   "category": "graphiques",
+   "file": "donut-chart.tsx",
+   "files": [
+    "donut-chart.tsx"
+   ],
+   "exportName": "DonutChart",
+   "dependencies": [],
+   "needs": [
+    "number-roll",
+    "text-morph"
+   ],
+   "review": [
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "g-secteurs"
+  },
+  {
+   "slug": "convert",
+   "name": "hairline-convert",
+   "title": "Convert",
+   "description": "A two-sided exchange block joined by a live rate hairline that shortens from both ends as the quote ages, re-quotes in place with delta and snaps taut on lock.",
+   "category": "ecrans",
+   "file": "convert.tsx",
+   "files": [
+    "convert.tsx",
+    "pill-select.tsx",
+    "ui-interaction-motion.ts",
+    "ui-sounds.ts"
+   ],
+   "exportName": "Convert",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "text-morph",
+    "number-roll"
+   ],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "co-portefeuille"
+  },
+  {
+   "slug": "file-share",
+   "name": "hairline-file-share",
+   "title": "File share",
+   "description": "Drop files, watch them upload, and they fold into one share link with an expiry and an optional password.",
+   "category": "ecrans",
+   "file": "file-share.tsx",
+   "files": [
+    "file-share.tsx",
+    "faces.tsx",
+    "field.tsx",
+    "ui-interaction-motion.ts"
+   ],
+   "exportName": "FileShare",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "copy-button",
+    "input",
+    "number-roll",
+    "segmented-control",
+    "status-button",
+    "switch",
+    "text-morph"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "col-fichiers"
+  },
+  {
+   "slug": "cookie-consent",
+   "name": "hairline-cookie-consent",
+   "title": "Cookie consent",
+   "description": "A cookie banner with a mascot: every cookie you allow flies to Crumb, who catches it, nibbles it and gets rounder and happier.",
+   "category": "ecrans",
+   "file": "cookie-consent.tsx",
+   "files": [
+    "cookie-consent.tsx",
+    "cookie-crumb.tsx",
+    "crumb-art.ts",
+    "ui-interaction-motion.ts"
+   ],
+   "exportName": "CookieConsent",
+   "dependencies": [],
+   "needs": [
+    "status-button",
+    "switch",
+    "text-morph"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-alertes"
+  },
+  {
+   "slug": "terms",
+   "name": "hairline-terms",
+   "title": "Terms",
+   "description": "A terms-of-service step with an owl who reads along: Skim sums up each section in one plain line, gets dizzy if you scroll too fast, and gives a thumbs up at the end.",
+   "category": "ecrans",
+   "file": "terms.tsx",
+   "files": [
+    "terms.tsx",
+    "skim-art.ts",
+    "cast-sprite.ts",
+    "ui-interaction-motion.ts"
+   ],
+   "exportName": "Terms",
+   "dependencies": [],
+   "needs": [
+    "status-button"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-formulaires"
+  },
+  {
+   "slug": "waitlist",
+   "name": "hairline-waitlist",
+   "title": "Waitlist",
+   "description": "A waitlist that is an actual line: you step in at the end with your number over your head, and every friend who joins lets you hop past the person ahead.",
+   "category": "ecrans",
+   "file": "waitlist.tsx",
+   "files": [
+    "waitlist.tsx",
+    "queue-art.ts",
+    "ui-interaction-motion.ts"
+   ],
+   "exportName": "Waitlist",
+   "dependencies": [],
+   "needs": [
+    "copy-button",
+    "input",
+    "number-roll",
+    "status-button",
+    "text-morph"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-newsletter"
+  },
+  {
+   "slug": "username",
+   "name": "hairline-username",
+   "title": "Username",
+   "description": "A username picker with a penguin holding a sign: your name appears on it as you type; if it’s taken, its smug owner slides in hugging a sign with your name on it.",
+   "category": "ecrans",
+   "file": "username.tsx",
+   "files": [
+    "username.tsx",
+    "handle-art.ts",
+    "ui-interaction-motion.ts"
+   ],
+   "exportName": "Username",
+   "dependencies": [],
+   "needs": [
+    "input",
+    "status-button",
+    "text-morph"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-formulaires"
+  },
+  {
+   "slug": "timeline",
+   "name": "hairline-timeline",
+   "title": "Timeline",
+   "description": "Tasks over days joined by what they wait for: drag one and the tasks behind it are pushed along on springs, their lines stretching like rubber bands.",
+   "category": "ecrans",
+   "file": "timeline.tsx",
+   "files": [
+    "timeline.tsx",
+    "ui-interaction-motion.ts"
+   ],
+   "exportName": "Timeline",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "gradient",
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-chronologies"
+  },
+  {
+   "slug": "deck-hero",
+   "name": "hairline-deck-hero",
+   "title": "Deck hero",
+   "description": "A hero for design studios and agencies, drawn as their design canvas: rulers, layout columns and the work as artboards a collaborator selects one by one.",
+   "category": "sections",
+   "file": "deck-hero.tsx",
+   "files": [
+    "deck-hero.tsx"
+   ],
+   "exportName": "DeckHero",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-heros"
+  },
+  {
+   "slug": "metric-bento",
+   "name": "hairline-metric-bento",
+   "title": "Metric bento",
+   "description": "A free three-cell analytics bento: headline numbers that roll when you change the period, a bar split into four channels and a live event list you can filter.",
+   "category": "sections",
+   "file": "metric-bento.tsx",
+   "files": [
+    "metric-bento.tsx",
+    "ui-interaction-motion.ts"
+   ],
+   "exportName": "MetricBento",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "number-roll"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-chiffres"
+  },
+  {
+   "slug": "scale-pricing",
+   "name": "hairline-scale-pricing",
+   "title": "Scale pricing",
+   "description": "A pricing section that follows usage: drag the volume slider and every price rolls, the right plan lights up and the comparison table opens below.",
+   "category": "sections",
+   "file": "scale-pricing.tsx",
+   "files": [
+    "scale-pricing.tsx",
+    "ui-interaction-motion.ts"
+   ],
+   "exportName": "ScalePricing",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "number-roll",
+    "text-morph"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-tarifs"
+  },
+  {
+   "slug": "console-pricing",
+   "name": "hairline-console-pricing",
+   "title": "Console pricing",
+   "description": "A dark-room hardware pricing configurator: three sculpted workload faders with LED bargraphs on the left mechanically wired into high-contrast plan slabs on the right.",
+   "category": "sections",
+   "file": "console-pricing.tsx",
+   "files": [
+    "console-pricing.tsx"
+   ],
+   "exportName": "ConsolePricing",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-tarifs"
+  },
+  {
+   "slug": "ledger-pricing",
+   "name": "hairline-ledger-pricing",
+   "title": "Ledger pricing",
+   "description": "A free Swiss architectural pricing section with three flush ruled columns, solid-ink inversion on the featured tier and a mechanical Monthly/Annual switch.",
+   "category": "sections",
+   "file": "ledger-pricing.tsx",
+   "files": [
+    "ledger-pricing.tsx"
+   ],
+   "exportName": "LedgerPricing",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-tarifs"
+  },
+  {
+   "slug": "tide-footer",
+   "name": "hairline-tide-footer",
+   "title": "Tide footer",
+   "description": "A footer drawn as one engraved seascape: your name rises out of the water and stands on the horizon, its reflection ripples under the pointer and every link sends a ring across the sea.",
+   "category": "sections",
+   "file": "tide-footer.tsx",
+   "files": [
+    "tide-footer.tsx",
+    "tide-water.ts",
+    "ui-interaction-motion.ts"
+   ],
+   "exportName": "TideFooter",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-pieds"
+  },
+  {
+   "slug": "skyline-footer",
+   "name": "hairline-skyline-footer",
+   "title": "Skyline footer",
+   "description": "A footer set in a city at night, drawn on a 6px grid: the towers build up as it comes into view, windows come and go, and a click in the sky sends a plane across.",
+   "category": "sections",
+   "file": "skyline-footer.tsx",
+   "files": [
+    "skyline-footer.tsx",
+    "skyline-matrix.ts",
+    "footer-parts.tsx",
+    "ui-interaction-motion.ts"
+   ],
+   "exportName": "SkylineFooter",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "canvas colours",
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-pieds"
+  },
+  {
+   "slug": "fluted-footer",
+   "name": "hairline-fluted-footer",
+   "title": "Fluted footer",
+   "description": "A footer that ends in a pane of reeded glass with your name behind it. Light drifts behind the flutes and turns toward the pointer.",
+   "category": "sections",
+   "file": "fluted-footer.tsx",
+   "files": [
+    "fluted-footer.tsx",
+    "fluted-gl.ts",
+    "footer-parts.tsx",
+    "ui-interaction-motion.ts"
+   ],
+   "exportName": "FlutedFooter",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-pieds"
+  },
+  {
+   "slug": "ridge-footer",
+   "name": "hairline-ridge-footer",
+   "title": "Ridge footer",
+   "description": "A footer that ends in a range of mountains printed in dots, with your name standing among the peaks. The ridges part as the pointer moves.",
+   "category": "sections",
+   "file": "ridge-footer.tsx",
+   "files": [
+    "ridge-footer.tsx",
+    "ridge-gl.ts",
+    "footer-parts.tsx",
+    "ui-interaction-motion.ts"
+   ],
+   "exportName": "RidgeFooter",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-pieds"
+  },
+  {
+   "slug": "monolith-footer",
+   "name": "hairline-monolith-footer",
+   "title": "Monolith footer",
+   "description": "A footer with your name machined into its foot as raised letters: bevelled, lit by one moving light, casting real shadows.",
+   "category": "sections",
+   "file": "monolith-footer.tsx",
+   "files": [
+    "monolith-footer.tsx",
+    "monolith-gl.ts",
+    "footer-parts.tsx",
+    "ui-interaction-motion.ts"
+   ],
+   "exportName": "MonolithFooter",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-pieds"
+  },
+  {
+   "slug": "atlas-footer",
+   "name": "hairline-atlas-footer",
+   "title": "Atlas footer",
+   "description": "A footer that ends on the curve of a dotted globe, with your hubs marked and light running between them. Drag to spin it.",
+   "category": "sections",
+   "file": "atlas-footer.tsx",
+   "files": [
+    "atlas-footer.tsx",
+    "atlas-globe.ts",
+    "footer-parts.tsx",
+    "ui-interaction-motion.ts"
+   ],
+   "exportName": "AtlasFooter",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "canvas colours",
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-pieds"
+  }
+ ]
+}

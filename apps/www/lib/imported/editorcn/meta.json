@@ -1,0 +1,304 @@
+{
+ "id": "editorcn",
+ "name": "editorcn",
+ "homepage": "https://www.rtecn.space",
+ "licence": {
+  "spdx": "MIT",
+  "copyright": "Copyright (c) 2026 Abdullah Mukadam",
+  "url": "https://github.com/shadcn-labs/editorcn/blob/87d4328538d30855e106f3bdc05ad3dec17f76e5/LICENSE"
+ },
+ "page": {
+  "route": "editorcn",
+  "title": "editorcn",
+  "section": "composants",
+  "icon": "editorcn",
+  "lead": "des éditeurs de texte riche sur Tiptap : barre d'outils complète, éditeur par blocs avec menu « / » et poignées, éditeur de document, page de notes, zone de commentaires, rédaction d'e-mail et champ de formulaire. Tout est éditable dans l'aperçu."
+ },
+ "preview": {
+  "size": "lg",
+  "interactive": true,
+  "categoryWidth": {
+   "editeurs": 1040,
+   "champs": 720
+  }
+ },
+ "count": 7,
+ "categories": [
+  {
+   "id": "editeurs",
+   "label": "Éditeurs",
+   "count": 4
+  },
+  {
+   "id": "champs",
+   "label": "Champs et messages",
+   "count": 3
+  }
+ ],
+ "items": [
+  {
+   "slug": "comment-box",
+   "name": "ed-comment-box",
+   "title": "Zone de commentaires",
+   "description": "Fil de commentaires : avatars, dates relatives, réactions emoji, réponses, mentions et éditeur pour publier.",
+   "category": "champs",
+   "file": "templates/comment-box/index.tsx",
+   "files": [
+    "templates/comment-box/index.tsx",
+    "templates/comment-box/composer.tsx",
+    "templates/comment-box/thread.tsx",
+    "templates/comment-box/types.ts",
+    "templates/comment-box/utils.ts"
+   ],
+   "exportName": "CommentBox",
+   "dependencies": [
+    "@tiptap/core",
+    "@tiptap/extension-mention",
+    "@tiptap/extension-placeholder",
+    "@tiptap/pm",
+    "@tiptap/react",
+    "@tiptap/starter-kit",
+    "@tiptap/static-renderer",
+    "lucide-react"
+   ],
+   "needs": [
+    "editor",
+    "mention",
+    "static-renderer",
+    "dropdown-menu",
+    "popover"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "col-commentaires"
+  },
+  {
+   "slug": "email-composer",
+   "name": "ed-email-composer",
+   "title": "Rédaction d'e-mail",
+   "description": "Fenêtre de rédaction d'e-mail : destinataire, objet, corps en texte riche et envoi.",
+   "category": "champs",
+   "file": "templates/email-composer/index.tsx",
+   "files": [
+    "templates/email-composer/index.tsx",
+    "templates/email-composer/toolbar.tsx",
+    "templates/email-composer/types.ts",
+    "templates/email-composer/utils.ts"
+   ],
+   "exportName": "EmailComposer",
+   "dependencies": [
+    "@tiptap/core",
+    "@tiptap/extension-link",
+    "@tiptap/extension-placeholder",
+    "@tiptap/pm",
+    "@tiptap/react",
+    "@tiptap/starter-kit",
+    "lucide-react"
+   ],
+   "needs": [
+    "editor"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "col-messagerie"
+  },
+  {
+   "slug": "full-block-editor",
+   "name": "ed-full-block-editor",
+   "title": "Éditeur par blocs",
+   "description": "Éditeur par blocs façon page de notes : menu « / », poignées de déplacement, menu flottant, tâches, tableaux, encadrés, blocs repliables.",
+   "category": "editeurs",
+   "file": "templates/full-block-editor/index.tsx",
+   "files": [
+    "templates/full-block-editor/index.tsx",
+    "templates/full-block-editor/slash-items.tsx"
+   ],
+   "exportName": "FullBlockEditor",
+   "dependencies": [
+    "@tiptap/core",
+    "@tiptap/extension-color",
+    "@tiptap/extension-highlight",
+    "@tiptap/extension-link",
+    "@tiptap/extension-placeholder",
+    "@tiptap/extension-task-item",
+    "@tiptap/extension-task-list",
+    "@tiptap/extension-text-align",
+    "@tiptap/extension-text-style",
+    "@tiptap/extension-underline",
+    "@tiptap/pm",
+    "@tiptap/react",
+    "@tiptap/starter-kit"
+   ],
+   "needs": [
+    "block-editor",
+    "callout",
+    "code-block",
+    "image-placeholder",
+    "markdown",
+    "mention",
+    "paste-cleanup",
+    "table",
+    "toggle"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-zones"
+  },
+  {
+   "slug": "full-editor",
+   "name": "ed-full-editor",
+   "title": "Éditeur de texte complet",
+   "description": "Éditeur à barre d'outils complète : mise en forme, titres, listes, alignement, liens, encadrés, blocs de code, tableaux, images, intégrations, mentions, export Markdown.",
+   "category": "editeurs",
+   "file": "templates/full-editor/index.tsx",
+   "files": [
+    "templates/full-editor/index.tsx",
+    "templates/full-editor/toolbar.tsx"
+   ],
+   "exportName": "FullEditor",
+   "dependencies": [
+    "@tiptap/core",
+    "@tiptap/extension-character-count",
+    "@tiptap/extension-color",
+    "@tiptap/extension-highlight",
+    "@tiptap/extension-placeholder",
+    "@tiptap/extension-subscript",
+    "@tiptap/extension-superscript",
+    "@tiptap/extension-text-align",
+    "@tiptap/extension-text-style",
+    "@tiptap/extension-underline",
+    "@tiptap/pm",
+    "@tiptap/react",
+    "@tiptap/starter-kit"
+   ],
+   "needs": [
+    "callout",
+    "code-block",
+    "editor",
+    "image-placeholder",
+    "markdown",
+    "mention",
+    "paste-cleanup",
+    "table"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-zones"
+  },
+  {
+   "slug": "note-page",
+   "name": "ed-note-page",
+   "title": "Page de notes",
+   "description": "Page de notes avec titre éditable et éditeur par blocs : listes, tâches, citations, blocs repliables.",
+   "category": "editeurs",
+   "file": "templates/note-page/index.tsx",
+   "files": [
+    "templates/note-page/index.tsx",
+    "templates/note-page/title.tsx",
+    "templates/note-page/types.ts",
+    "templates/note-page/utils.ts"
+   ],
+   "exportName": "NotePage",
+   "dependencies": [
+    "@tiptap/core",
+    "@tiptap/extension-placeholder",
+    "@tiptap/extension-task-item",
+    "@tiptap/extension-task-list",
+    "@tiptap/pm",
+    "@tiptap/react",
+    "@tiptap/starter-kit",
+    "lucide-react"
+   ],
+   "needs": [
+    "block-editor",
+    "toggle"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "col-fichiers"
+  },
+  {
+   "slug": "rich-text-field",
+   "name": "ed-rich-text-field",
+   "title": "Champ de texte riche",
+   "description": "Champ de formulaire en texte riche : libellé, aide, erreur, petite barre d'outils et compteur de caractères.",
+   "category": "champs",
+   "file": "templates/rich-text-field/index.tsx",
+   "files": [
+    "templates/rich-text-field/index.tsx",
+    "templates/rich-text-field/toolbar.tsx",
+    "templates/rich-text-field/types.ts",
+    "templates/rich-text-field/utils.ts"
+   ],
+   "exportName": "RichTextField",
+   "dependencies": [
+    "@tiptap/core",
+    "@tiptap/extension-character-count",
+    "@tiptap/extension-link",
+    "@tiptap/extension-placeholder",
+    "@tiptap/pm",
+    "@tiptap/react",
+    "@tiptap/starter-kit"
+   ],
+   "needs": [
+    "editor"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-zones"
+  },
+  {
+   "slug": "simple-document-editor",
+   "name": "ed-simple-document-editor",
+   "title": "Éditeur de document",
+   "description": "Éditeur de document avec en-tête, collaborateurs, partage, barre d'outils, polices, raccourcis et export Markdown.",
+   "category": "editeurs",
+   "file": "templates/simple-document-editor/index.tsx",
+   "files": [
+    "templates/simple-document-editor/index.tsx",
+    "templates/simple-document-editor/constants.ts",
+    "templates/simple-document-editor/header.tsx",
+    "templates/simple-document-editor/shortcuts.tsx",
+    "templates/simple-document-editor/toolbar.tsx",
+    "templates/simple-document-editor/types.ts",
+    "templates/simple-document-editor/utils.ts"
+   ],
+   "exportName": "SimpleDocumentEditor",
+   "dependencies": [
+    "@tiptap/core",
+    "@tiptap/extension-color",
+    "@tiptap/extension-font-family",
+    "@tiptap/extension-highlight",
+    "@tiptap/extension-link",
+    "@tiptap/extension-placeholder",
+    "@tiptap/extension-subscript",
+    "@tiptap/extension-superscript",
+    "@tiptap/extension-task-item",
+    "@tiptap/extension-task-list",
+    "@tiptap/extension-text-align",
+    "@tiptap/extension-text-style",
+    "@tiptap/markdown",
+    "@tiptap/pm",
+    "@tiptap/react",
+    "@tiptap/starter-kit",
+    "lucide-react"
+   ],
+   "needs": [
+    "code-block",
+    "editor",
+    "image-placeholder",
+    "markdown",
+    "paste-cleanup",
+    "table",
+    "dropdown-menu",
+    "popover"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "doc-documents"
+  }
+ ]
+}

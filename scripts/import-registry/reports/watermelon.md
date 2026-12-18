@@ -1,0 +1,438 @@
+# Watermelon UI import
+
+Source: https://ui.watermelon.sh (https://ui.watermelon.sh/r/registry.json). Licence: MIT, Copyright (c) 2025-present Watermelon Contributors.
+
+| | count |
+| --- | --- |
+| items in the source registry | 1178 |
+| imported | 230 |
+| flagged for review | 36 |
+| excluded | 948 |
+
+## Categories
+
+- Composants animés: 72
+- Widgets: 10
+- Accordéons: 11
+- Alertes: 10
+- Badges: 6
+- Fils d'Ariane: 5
+- Boutons: 6
+- Groupes de boutons: 6
+- Cartes: 11
+- Cases à cocher: 9
+- Tableaux: 12
+- Menus et popovers: 11
+- Pagination: 7
+- Boutons radio: 7
+- Listes déroulantes: 4
+- Interrupteurs: 6
+- Onglets: 4
+- Zones de texte: 7
+- Sections: 26
+
+## Notes
+
+- Families: the shadcn-style variants (accordion-1 … tooltip-15, and watermelon-ui's own avatar-01, badge-01, radiogroup-1…), the animated components, the watermelon-ui widgets and sections, and the dashboards/templates. Previews: the platform's own demo for each animated component (watermelon-platform, pinned commit); variants, widgets and sections render as they ship.
+- Animated components come in two flavours. The theme-ready `-base` one (theme tokens instead of hard-coded hex) is imported, under the plain name; its twin is listed as excluded.
+- Variants: each one was compared, at its natural size, with the others of its sub-category and with what Dahomey already ships (its primitives, and the imported Hairline, Helpmarq, Glint, UI Layouts… items). Same look and behaviour is skipped, and the report says what it duplicates; a near-twin of another kept variant, or « a button with an icon », is not distinct and goes too. The kept ones are listed in sources/watermelon.variants.json with a French title and description of what sets them apart, one sub-category per primitive (Accordéons, Alertes, Badges, Boutons…).
+- Previews: a variant lays out at its natural width (or the width of a form column for alerts, tables, text areas, selects), centred, never stretched, and is only scaled down when it is wider than its card. Popovers and menus show open at rest, inside a frame of their own (680 × 520): the preview hands its frame to the primitive through a small context (`kit/preview-open.tsx`, off in an app), the panel is portalled into that frame under its trigger, so it never leaves its card. Modal windows (dialogs, sheets, alert dialogs) and hover-only tooltips have nothing to show at rest and are left out.
+- Variants are rebuilt on Dahomey: Dahomey's own primitives (button, badge, card, input, textarea, label, kbd, accordion, avatar, checkbox, radio-group, switch, table, tabs, tooltip, select, dialog, toast) installed by absolute URL; Dahomey's hand on top (radii 6/8/12, no drop shadows, the rosette in place of every check icon, from the shared `kit/rosette.tsx`); Radix props Base UI spells otherwise (Accordion's `type`, Select's `position`) rewritten.
+- Primitives Dahomey does not ship travel with the items that use them: alert, native-select, pagination, breadcrumb, skeleton, spinner and empty from the platform (shadcn/ui, MIT, the Radix Slot replaced, pagination on Dahomey's button), and popover, collapsible, dropdown-menu, hover-card, scroll-area, separator, progress, sheet and alert-dialog rewritten on Base UI with the Radix-style API the variants call (`asChild`, `onOpenChange`, `onCheckedChange`), in Dahomey's tokens. They live in `primitives/`.
+- Icons: no icon package is added. Every react-icons, Hugeicons, Tabler and @aliimam/icons icon is swapped for a lucide-react one with the same meaning (sources/watermelon.icons.json, 738 icons reviewed by hand); react-icons drew at the text size, so swapped icons keep `size="1em"` unless sized otherwise. Items that show a brand logo icon (react-icons/si, Font Awesome brands, Hugeicons' ChatGPT/Claude/Gemini, Tabler brand icons) are left out.
+- Other packages are rewritten rather than added: `framer-motion` reads `motion/react`, `react-use-measure` becomes a 30-line ResizeObserver hook (`kit/use-measure.ts`), `sonner` maps onto Dahomey's toast. Packages with no such stand-in (react-day-picker, react-hook-form, input-otp, next-themes, @number-flow/react, @dnd-kit, Radix packages, cmdk-based command palettes…) keep their items out.
+- Credits were read in the platform's docs (`inspiredByName`, `inspiredBy`, pinned commit). Components credited to another component library (SkiperUI, Aceternity UI, Material UI, AlignUI Pro) are left out, as are watermelon-ui items built on Animate UI's primitives and hooks, and a calendar taken from Origin UI. Components inspired by designers stay: nitishkmrk (khagwal.com/interactions) and Maxim Kuznetsov (Dribbble) are visual references, the code is Watermelon's.
+- Watermelon's own brand (« Watermelon », « Melon » in sample copy), logo and pictures (assets.watermelon.sh) are left out with the items that carry them, as for the earlier imports. So are items whose sample content uses real people (well-known developers, the author's name and photo), sign-in buttons with brand logos, grids of brand names and real products.
+- Sample copy is never colour-mapped: a number after « # » in a sentence (« PR #405 », « deployment #842 ») is shielded from the hex-colour mapping.
+- Stock photos (Unsplash, pravatar, Pinterest, DiceBear's API) are replaced by Dahomey's own renders (`public/demo-media/render-*.webp`), as for UI Layouts. A few brand names in sample copy are made neutral (model names, « Google Meet », « Google Pay », « Apple Pay », « Stripe », « Figma », a film character).
+- Reviewed on contact sheets (dark and light, 1280 and 390 px) and by opening the popovers, menus, dialogs, sheets and collapsibles. Excluded on sight: gradients, glows and glass, panels that ignore the dark theme, previews that overflow, overlap or rest empty (see the exclude list).
+- Dashboards, templates and the real-estate page are left out: they need Radix packages, react-router-dom, next-themes, @dnd-kit or fonts the site does not carry, or shadcn's sidebar; none passed the type check.
+
+## Flagged for review
+
+Effects the house style forbids, kept as the source draws them until reviewed.
+
+- wm-adaptive-slider: gradient
+- wm-calendar-widget: gradient
+- wm-carousel-navigator: glow
+- wm-deployment-card: gradient
+- wm-discrete-tabs: gradient
+- wm-edit-profile: glass
+- wm-fractional-picker: gradient
+- wm-inline-toast: gradient
+- wm-journal-navigation: gradient, glass
+- wm-labeled-progress-indicator: gradient
+- wm-morphing-discovery-bar: glass
+- wm-radial-carousel: glass
+- wm-reveal-copy: gradient
+- wm-shuffle-pinned-item: gradient, glass
+- wm-task-widget-disclosure: gradient
+- wm-trade-summary: glass
+- wm-card-12: gradient, glass
+- wm-popover-2: glass
+- wm-popover-3: glass
+- wm-popover-7: glow, glass
+- wm-popover-8: glow, glass
+- wm-switch-20: glow
+- wm-auth-06: gradient
+- wm-contact-6: glass
+- wm-feature-3: glass
+- wm-feature-5: glass
+- wm-file-upload-2: gradient, glass
+- wm-newsletter-5: glass
+- wm-pricing-4: glass
+- wm-stats-4: gradient
+- wm-widget-1: glass
+- wm-widget-2: glow
+- wm-widget-3: glass
+- wm-widget-4: glass
+- wm-widget-5: gradient, glass
+- wm-widget-7: gradient
+
+## Excluded
+
+- the theme-ready -base variant is imported instead (135): inline-disclosure-menu, aave-swap-component, activities-card, adaptive-slider, add-cash-disclosure, budget-card, calendar-widget, card-cue, card-split-accordian, card-swipe, carousel-navigator, carousel-slider, changeable-pricing-section, collection-grid-disclosure, command-search, compose-email-card, contextual-ai-bar, continuous-pagination, continuous-tabs, copy-confirm, create-community, create-new-disclosure, credit-usage-card, deployment-card, dialog-stack, discrete-tabs, dock, draw-signature, dropdown-disclosure, edit-badge, edit-profile, editable-chip, emoji-spree-choice-chips, event-reminders, expand-details, expandable-event-card, expandable-profile-card, extended-toolbar, family-receive-button, family-wallet, feature-tour, feedback-action, feedback, filter-disclosure, floating-disclosure, floating-input, fluid-tabs, fractional-picker, frequency-selector, fund-widget, gooey-menu, inline-action, inline-edit, inline-overflow, inline-table-control, inline-toast, integration-card, invite-disclosure, journal-navigation, knob-slider, labeled-progress-indicator, layered-progressive-disclosure, licence-key, list-stack, macos-sidebar, meeting-card, minimal-carousel, morphing-button, morphing-discovery-bar, morphing-sidebar-controls, onboarding-checklist, onboarding-screen, onboarding-setup, shadcn-pagination, pin-item, pop-stepper, predictive-text, pricing-widget, profile-card, progressive-input-stack, quick-feedback, quick-option-picker, quick-paste, quick-switcher, radial-carousel, range-selection-slider, returns-calculator-snippet, reveal-copy, revealing-cards, run-action-button, run-widget, save-toggle, schedule-button, schedule-date, scroll-island, scrub-slider, select-ai-agent, send-money, share-sheet, shimmer-button, show-qr, shuffle-pinned-item, slot-picker, split-actions, split-button, split-to-edit, status-picker, step-indicator, step-pager, stepper, subscription-calendar, swap-currency-card, swap-form, switch-disclosure, switch-mode, tags, task-widget-disclosure, time-undo-action, tooltip-navbar, trade-summary, transaction-list, tree-menu, uniswap-dialog, vertical-tooltip-navbar, view-on-map, voice-chat-disclosure, voice-note, voice-transcribe, waveform-scrub, weight-widget, wiggling-cards, card-split-accordion, family-receive-component, license-key, timed-undo-action
+- credited to another library: SkiperUI (9): aave-swap-component-base, command-search-base, family-receive-button-base, family-wallet-base, gooey-menu-base, minimal-carousel-base, tooltip-navbar-base, uniswap-dialog-base, vertical-tooltip-navbar-base
+- the preview crops the card (its top falls outside the frame) (1): budget-card-base
+- needs next-themes, which the site does not carry (13): card-swipe-base, continuous-pagination-base, draw-signature-base, pop-stepper-base, save-toggle-base, switch-mode-base, waveform-scrub-base, weight-widget-base, ai-input-005, portfolio-dashboard, task-management-dashboard, web3-dashboard, workflow-management-dashboard
+- its picture does not load (a broken image in an empty card) (1): carousel-slider-base
+- too tall for a preview: the plans are cut at both ends (1): changeable-pricing-section-base
+- its rows overlap at rest (1): collection-grid-disclosure-base
+- a bare pill at rest, with nothing to show (1): create-community-base
+- does not type-check: error TS2304: Cannot find name 'HugeiconsIcon'. (1): dialog-stack-base
+- a blank pill at rest (1): edit-badge-base
+- the chips run off both sides of the frame (1): emoji-spree-choice-chips-base
+- a decorative gradient fills the card (1): expandable-profile-card-base
+- a lone plus sign at rest (1): floating-disclosure-base
+- credited to another library: Material UI (1): floating-input-base
+- does not type-check: error TS2307: Cannot find module '@hugeicons/core-free-icons/index' or its corresponding type declarations. (1): inline-edit-base
+- its digits overlap (1): knob-slider-base
+- does not type-check: error TS2307: Cannot find module 'react-icons' or its corresponding type declarations. (3): list-stack-base, contact-5, option-picker
+- needs @number-flow/react, which the site does not carry (4): pricing-widget-base, returns-calculator-snippet-base, run-widget-base, bento-2
+- two empty pills at rest (1): quick-feedback-base
+- stacked cards read as a clipped, overlapping mess at rest (1): revealing-cards-base
+- the date-range panel overflows its frame (1): schedule-date-base
+- its floating bar escapes the preview frame (1): scroll-island-base
+- credited to another library: Aceternity UI (1): shimmer-button-base
+- needs qrcode.react, which the site does not carry (1): show-qr-base
+- a faint lone label at rest (1): split-button-base
+- a lone line of monospaced text at rest (1): split-to-edit-base
+- an almost empty pane at rest (one tiny label) (1): status-picker-base
+- its button is clipped at rest (1): time-undo-action-base
+- a picture covers its label (1): view-on-map-base
+- needs @radix-ui/react-accordion, which the site does not carry (10): accordion-6, accordion-8, accordion-9, accordion-10, accordion-11, accordion-12, accordion-14, accordion-15, accordion-multiselect, data-table
+- a light panel that ignores the dark theme (2): accordion-16, bento-12
+- duplicates alert-1 (the same plain message alert) (1): alert-16
+- duplicates Dahomey's avatar (an initials circle) (2): avatar-5, avatar-6
+- duplicates Dahomey's badge (its default, secondary, outline and destructive variants) (4): badge-1, badge-2, badge-3, badge-8
+- duplicates badge-1 (the same badge, rounder or resized) (3): badge-4, badge-5, badge-6
+- its label is a brand name (GitHub) (1): badge-10
+- does not type-check: error TS2322: Type '{ children: Element; asChild: true; }' is not assignable to type 'IntrinsicAttributes & ClassAttributes<HTMLSpanElement> & HTMLAttributes<HT (1): badge-14
+- a gradient outline (1): badge-20
+- a gradient fill (3): badge-21, button-31, button-35
+- duplicates Dahomey's button (default, disabled, sizes, loading) (6): button-1, button-5, button-6, button-7, button-8, button-9
+- duplicates Dahomey's primary and secondary buttons (1): button-3
+- duplicates Dahomey's button with an icon (2): button-4, button-10
+- does not type-check: error TS2322: Type '{ children: Element; asChild: true; }' is not assignable to type 'IntrinsicAttributes & Props<unknown>'. (12): button-28, tabs-7, tabs-21, tooltip-1, tooltip-2, tooltip-3, tooltip-4, tooltip-6, tooltip-7, tooltip-8, tooltip-9, tooltip-10
+- a white pill that ignores the dark theme (1): button-group-10
+- does not type-check: error TS2307: Cannot find module '@/components/base-ui/calendar' or its corresponding type declarations. (23): calendar-1, calendar-2, calendar-6, calendar-9, calendar-10, calendar-12, calendar-13, calendar-15, calendar-16, calendar-17, calendar-18, calendar-19, calendar-20, calendar-22, calendar-24, calendar-25, date-picker-1, date-picker-3, date-picker-4, date-picker-7, date-picker-10, date-picker-11, date-picker-12
+- needs react-day-picker, which the site does not carry (10): calendar-3, calendar-4, calendar-5, calendar-7, calendar-8, calendar-14, calendar-23, date-picker-2, date-picker-13, alphine-booking-form
+- needs little-date, which the site does not carry (2): calendar-11, date-picker-6
+- credited to another library: Origin UI (links to originui.com/calendar-date-picker) (1): calendar-21
+- a gradient panel (1): card-7
+- duplicates Dahomey's card (a title and a description) (2): card-8, card-9
+- duplicates Dahomey's checkbox with a label (2): checkbox-1, checkbox-3
+- duplicates Dahomey's checkbox (its indeterminate state) (1): checkbox-2
+- duplicates Dahomey's checkbox (a row of checked boxes) (1): checkbox-5
+- does not type-check: error TS2307: Cannot find module '@/components/base-ui/command' or its corresponding type declarations. (12): combobox-1, combobox-2, combobox-3, combobox-4, combobox-5, combobox-6, combobox-7, combobox-8, combobox-9, combobox-10, combobox-11, combobox-12
+- duplicates data-table-3 (identical) (1): data-table-5
+- sample rows are real products (Apple, Xiaomi, BenQ) (1): data-table-7
+- needs @dnd-kit/core, which the site does not carry (5): data-table-8, availability, jobtracker-dashboard, lead-dashboard, timeline
+- does not type-check: error TS2307: Cannot find module '@/hooks/use-pagination' or its corresponding type declarations. (1): data-table-11
+- does not type-check: error TS2307: Cannot find module 'papaparse' or its corresponding type declarations. (1): data-table-12
+- does not type-check: error TS2307: Cannot find module 'chrono-node' or its corresponding type declarations. (1): date-picker-5
+- duplicates Dahomey's dialog (1): dialog-1
+- a modal window: at rest its preview is a lone trigger button, and Dahomey's dialog already covers the pattern (24): dialog-2, dialog-3, dialog-7, dialog-8, dialog-9, dialog-13, dialog-14, dialog-15, dialog-16, dialog-17, dialog-18, dialog-19, dialog-20, dialog-21, dialog-22, dialog-23, sheet-1, sheet-2, sheet-3, sheet-4, sheet-5, alert-dialog-01, alert-dialog-02, alert-dialog-03
+- does not type-check: error TS2322: Type '{ children: Element; asChild: true; }' is not assignable to type 'IntrinsicAttributes & DialogCloseProps'. (5): dialog-4, dialog-5, dialog-6, dialog-10, dialog-11
+- needs input-otp, which the site does not carry (3): dialog-12, input-otp-1, input-otp-3
+- needs @hookform/resolvers, which the site does not carry (10): form-1, form-2, form-3, form-4, form-5, form-6, form-7, form-8, form-9, form-10
+- needs use-mask-input, which the site does not carry (2): input-mask-1, input-mask-6
+- needs react-payment-inputs, which the site does not carry (4): input-mask-2, input-mask-3, input-mask-4, input-mask-5
+- does not type-check: error TS2307: Cannot find module '@/components/base-ui/input-otp' or its corresponding type declarations. (8): input-otp-2, input-otp-4, input-otp-5, input-otp-6, input-otp-7, input-otp-8, input-otp-9, input-otp-10
+- duplicates pagination-1 (the same tonal current page) (2): pagination-6, pagination-10
+- does not type-check: error TS2322: Type '{ children: Element; asChild: true; className: string; }' is not assignable to type 'IntrinsicAttributes & Props<unknown>'. (2): pagination-8, pagination-15
+- does not type-check: error TS2322: Type '{ children: Element; sideOffset: number; collisionPadding: number; className: string; }' is not assignable to type 'IntrinsicAttributes & Om (1): popover-1
+- does not type-check: error TS2307: Cannot find module '@/components/base-ui/slider' or its corresponding type declarations. (2): popover-4, popover-9
+- does not type-check: error TS2322: Type '{ children: Element; size: "sm"; className: string; asChild: true; }' is not assignable to type 'IntrinsicAttributes & ButtonProps & Variant (1): popover-5
+- duplicates Dahomey's radio group (a plain list) (2): radio-group-1, radio-group-2
+- duplicates Dahomey's select (a label over a select) (22): select-1, select-2, select-6, select-7, select-10, select-11, select-16, select-17, select-18, select-20, select-21, select-22, select-23, select-24, select-25, select-26, select-27, select-28, select-29, select-30, select-31, select-32
+- needs react-aria-components, which the site does not carry (2): select-35, select-36
+- does not type-check: error TS2339: Property 'custom' does not exist on type '((title: ReactNode, options?: ToastOptions | undefined) => string) & { success: (title: ReactNode, optio (1): sheet-6
+- does not type-check: error TS2322: Type '(v: UserType["role"]) => void' is not assignable to type '(value: "user" | "admin" | "viewer" | null, eventDetails: SelectRootChangeEventDet (1): sheet-7
+- duplicates Dahomey's toast: the same notification calls, and once their inline colours give way to Dahomey's look nothing else sets them apart (20): sonner-1, sonner-2, sonner-3, sonner-4, sonner-5, sonner-6, sonner-7, sonner-8, sonner-9, sonner-10, sonner-11, sonner-12, sonner-13, sonner-14, sonner-15, sonner-16, sonner-17, sonner-18, sonner-19, sonner-20
+- duplicates Dahomey's switch with a label (3): switch-1, switch-6, switch-15
+- duplicates switch-3 (the same row of switches) (1): switch-5
+- sample rows are real products (Apple, Sony, Dell, Samsung) (1): table-3
+- sample copy is a real product and the author's name (1): table-11
+- duplicates Dahomey's tabs (2): tabs-1, tabs-2
+- does not type-check: error TS2322: Type 'number' is not assignable to type 'string'. (8): tabs-3, tabs-5, tabs-11, tabs-12, tabs-13, tabs-14, tabs-15, tabs-22
+- sample copy is a real product's specifications (Apple) (1): tabs-26
+- duplicates Dahomey's textarea with a label (5): textarea-1, textarea-2, textarea-5, textarea-11, textarea-15
+- duplicates textarea-3 (a textarea with helper text) (1): textarea-20
+- a tooltip shows on hover only: at rest its preview is a lone label (6): tooltip-5, tooltip-11, tooltip-12, tooltip-13, tooltip-14, tooltip-15
+- Watermelon's copy of the shadcn primitive « accordion »: the items that use it get Dahomey's own (1): shadcn-accordion
+- giant overlapping text (1): accordion-05
+- does not type-check: error TS2307: Cannot find module '@/components/ui/sidebar' or its corresponding type declarations. (4): agndex-dashboard, business-operations-dashboard, bionis-dashboard, capitalio-dashboard
+- credited to another library: SkiperUI (« Skiper Input 001 » in its copy) (2): ai-input-001, ai-input-002
+- does not type-check: error TS2305: Module '"lucide-react"' has no exported member 'Youtube'. (1): ai-input-003
+- Watermelon's copy of the shadcn primitive « alert »: the items that use it get Dahomey's own (1): shadcn-alert
+- Watermelon's copy of the shadcn primitive « alert-dialog »: the items that use it get Dahomey's own (1): shadcn-alert-dialog
+- needs radix-ui, which the site does not carry (2): animated-accordion, preview-link-card
+- a gradient bar (2): announcement-4, announcement-5
+- does not type-check: error TS2307: Cannot find module '@/components/ui/input-group' or its corresponding type declarations. (1): astrix-dashboard
+- does not type-check: error TS2307: Cannot find module 'wavesurfer.js' or its corresponding type declarations. (1): audio-player-with-waveform
+- Watermelon's copy of the shadcn primitive « avatar »: the items that use it get Dahomey's own (1): shadcn-avatar
+- needs @aliimam/logos, which the site does not carry (2): avatar-05, button-04
+- needs @floating-ui/react, which the site does not carry (2): avatar-group, tooltip-animated
+- Watermelon's copy of the shadcn primitive « badge »: the items that use it get Dahomey's own (1): shadcn-badge
+- duplicates Dahomey's badge (its four variants side by side) (1): badge-01
+- needs react-router-dom, which the site does not carry (2): badge-03, landing-01
+- a light panel that ignores the dark theme, mixed violet and orange accents, cluttered (1): bento-11
+- brand logos (Meta, Amazon, Behance) (1): bento-15
+- does not type-check: error TS2724: '"lucide-react"' has no exported member named 'GithubIcon'. Did you mean 'GiftIcon'? (1): bento-6
+- teal gradient illustration cards (1): bento-7
+- soft neumorphic gradients over a light panel that ignores the dark theme (1): bento-8
+- does not type-check: error TS2322: Type '{ children: Element; asChild: true; variant: "ghost"; className: string; }' is not assignable to type 'IntrinsicAttributes & ButtonProps & V (1): blog-4
+- Watermelon's copy of the shadcn primitive « breadcrumb »: the items that use it get Dahomey's own (1): shadcn-breadcrumb
+- duplicates hairline-breadcrumb (a plain chevron trail) (2): breadcrumb-01, breadcrumb-04
+- an empty black frame (1): browser
+- needs @radix-ui/react-avatar, which the site does not carry (11): business-management, e-commerce-dashboard, hrm, incident-management, invoice-manager-dashboard, issue-tracking, mail-dashboard, meetings-dashboard, payment-operations-dashboard, project-management-dashboard, sales-dashboard
+- Watermelon's copy of the shadcn primitive « button »: the items that use it get Dahomey's own (1): shadcn-button
+- duplicates Dahomey's button (its variants and sizes side by side) (1): button-01
+- liquid glass (glassmorphism) (1): button-05
+- a soft glow (1): button-06
+- rotating gradient fills (1): button-07
+- a rotating gradient border (1): button-08
+- Watermelon's copy of the shadcn primitive « calendar »: the items that use it get Dahomey's own (1): shadcn-calendar
+- Watermelon's copy of the shadcn primitive « card »: the items that use it get Dahomey's own (1): shadcn-card
+- does not type-check: error TS2322: Type '{ children: Element; variant: "link"; asChild: true; className: string; }' is not assignable to type 'IntrinsicAttributes & ButtonProps & Va (1): career-3
+- does not type-check: error TS2345: Argument of type 'string | null' is not assignable to parameter of type 'string'. (3): career-4, contact-3, contact-4
+- Watermelon's copy of the shadcn primitive « chart »: the items that use it get Dahomey's own (1): shadcn-chart
+- Watermelon's copy of the shadcn primitive « checkbox »: the items that use it get Dahomey's own (1): shadcn-checkbox
+- Animate UI's component or hook (animate-ui.com): credited to another library (27): code, code-tabs, copy, cursor, files, flip, flip-card, get-strict-context, github-stars, github-stars-wheel, icon, liquid, management-bar, motion-carousel, notification-list, pin-list, playful-todolist, radial-intro, radial-nav, ripple, share-button, theme-toggler, use-auto-height, use-controlled-state, use-data-state, use-is-in-view, user-presence-avatar
+- needs @radix-ui/react-collapsible, which the site does not carry (2): code-block, terminal
+- Watermelon's copy of the shadcn primitive « collapsible »: the items that use it get Dahomey's own (1): shadcn-collapsible
+- needs @radix-ui/react-radio-group, which the site does not carry (2): color-watch-selector, label-selector
+- does not type-check: error TS2322: Type '{ children: Element; className: string; asChild: true; }' is not assignable to type 'IntrinsicAttributes & ButtonProps & VariantProps<(props (1): contact-1
+- does not type-check: error TS2322: Type '{ children: Element; asChild: true; size: "lg"; className: string; }' is not assignable to type 'IntrinsicAttributes & ButtonProps & Variant (2): cta-1, faq-4
+- does not type-check: error TS2322: Type '{ children: Element; size: "lg"; className: string; onClick: (() => void) | undefined; asChild: boolean; }' is not assignable to type 'Intri (1): cta-2
+- does not type-check: error TS2322: Type '{ children: Element; className: string; onClick: (() => void) | undefined; asChild: boolean; }' is not assignable to type 'IntrinsicAttribut (1): cta-3
+- an empty white laptop frame (1): device
+- Watermelon's copy of the shadcn primitive « dialog »: the items that use it get Dahomey's own (1): shadcn-dialog
+- Watermelon's copy of the shadcn primitive « drawer »: the items that use it get Dahomey's own (1): shadcn-drawer
+- Watermelon's copy of the shadcn primitive « dropdown-menu »: the items that use it get Dahomey's own (1): shadcn-dropdown-menu
+- needs @radix-ui/react-checkbox, which the site does not carry (1): erp-dashboard
+- does not type-check: error-1.tsx(67,15): error TS2322: Type '{ children: Element; asChild: true; className: string; }' is not assignable to type 'IntrinsicAttributes & ButtonProps & (1): error-1
+- a light panel that ignores the dark theme, gimmicky copy (1): error-3
+- does not type-check: error-5.tsx(27,13): error TS2322: Type '{ children: Element; asChild: true; className: string; }' is not assignable to type 'IntrinsicAttributes & ButtonProps & (1): error-5
+- does not type-check: error-7.tsx(42,13): error TS2322: Type '{ children: Element; asChild: true; className: string; }' is not assignable to type 'IntrinsicAttributes & ButtonProps & (1): error-7
+- credited to another library: SkiperUI (the family-receive-button component) (1): family-receive-component-base
+- does not type-check: error TS2322: Type '{ children: Element[]; type: string; collapsible: true; className: string; }' is not assignable to type 'IntrinsicAttributes & Props<any>'. (6): faq-1, faq-2, faq-3, faq-5, faq-6, feature-2
+- does not type-check: error TS2307: Cannot find module 'iconsax-react' or its corresponding type declarations. (1): file-upload
+- does not type-check: error TS2305: Module '"lucide-react"' has no exported member 'Facebook'. (1): footer-29
+- does not type-check: error TS2322: Type '{ children: Element; key: number; variant: "outline"; size: "icon"; asChild: true; className: string; }' is not assignable to type 'Intrinsi (1): footer-3
+- does not type-check: error TS2322: Type '{ children: Element; key: number; size: "icon"; variant: "outline"; asChild: true; className: string; }' is not assignable to type 'Intrinsi (1): footer-5
+- renders empty in a preview (2): footer-8, footer-9
+- Watermelon's copy of the shadcn primitive « hover-card »: the items that use it get Dahomey's own (1): shadcn-hover-card
+- Watermelon's copy of the shadcn primitive « input »: the items that use it get Dahomey's own (1): shadcn-input
+- needs @radix-ui/react-dialog, which the site does not carry (1): invoice-generator-dashboard
+- Watermelon's copy of the shadcn primitive « label »: the items that use it get Dahomey's own (1): shadcn-label
+- does not type-check: error TS2307: Cannot find module '@/components/ui/chart' or its corresponding type declarations. (1): library-dashboard
+- needs react-slick, which the site does not carry (1): luminia-luxe-realestate
+- needs @fontsource/geist, which the site does not carry (2): medesk-dashboard, tallie-dashboard
+- credited to another library: AlignUI Pro, a paid library (7): navigation-1, navigation-2, navigation-3, navigation-4, navigation-5, navigation-6, navigation-7
+- a full orange gradient panel (1): newsletter-2
+- a radial glow behind the grid (1): newsletter-3
+- needs @radix-ui/react-separator, which the site does not carry (1): option-list
+- a glowing ring (1): pagination-animated
+- Watermelon's copy of the shadcn primitive « popover »: the items that use it get Dahomey's own (1): shadcn-popover
+- Watermelon's copy of the shadcn primitive « progress »: the items that use it get Dahomey's own (1): shadcn-progress
+- Watermelon's copy of the shadcn primitive « radio-group »: the items that use it get Dahomey's own (1): shadcn-radio-group
+- duplicates radio-group-1 (Watermelon ships the same component twice) (1): radiogroup-1
+- duplicates radio-group-10 (Watermelon ships the same component twice) (1): radiogroup-10
+- duplicates radio-group-11 (Watermelon ships the same component twice) (1): radiogroup-11
+- duplicates radio-group-12 (Watermelon ships the same component twice) (1): radiogroup-12
+- duplicates radio-group-13 (Watermelon ships the same component twice) (1): radiogroup-13
+- duplicates radio-group-2 (Watermelon ships the same component twice) (1): radiogroup-2
+- duplicates radio-group-3 (Watermelon ships the same component twice) (1): radiogroup-3
+- duplicates radio-group-4 (Watermelon ships the same component twice) (1): radiogroup-4
+- duplicates radio-group-5 (Watermelon ships the same component twice) (1): radiogroup-5
+- duplicates radio-group-6 (Watermelon ships the same component twice) (1): radiogroup-6
+- duplicates radio-group-7 (Watermelon ships the same component twice) (1): radiogroup-7
+- duplicates radio-group-8 (Watermelon ships the same component twice) (1): radiogroup-8
+- duplicates radio-group-9 (Watermelon ships the same component twice) (1): radiogroup-9
+- Watermelon's copy of the shadcn primitive « select »: the items that use it get Dahomey's own (1): shadcn-select
+- Watermelon's copy of the shadcn primitive « separator »: the items that use it get Dahomey's own (1): shadcn-separator
+- Watermelon's copy of the shadcn primitive « sheet »: the items that use it get Dahomey's own (1): shadcn-sheet
+- Watermelon's copy of the shadcn primitive « sidebar »: the items that use it get Dahomey's own (1): shadcn-sidebar
+- Watermelon's copy of the shadcn primitive « skeleton »: the items that use it get Dahomey's own (1): shadcn-skeleton
+- a base primitive (shadcn style): Dahomey ships its own (2): spinner, tooltip-radix
+- a gradient headline (1): stats-2
+- Watermelon's copy of the shadcn primitive « switch »: the items that use it get Dahomey's own (1): shadcn-switch
+- Watermelon's copy of the shadcn primitive « table »: the items that use it get Dahomey's own (1): shadcn-table
+- Watermelon's copy of the shadcn primitive « tabs »: the items that use it get Dahomey's own (1): shadcn-tabs
+- three of four team photos are missing (1): team-3
+- Watermelon's copy of the shadcn primitive « textarea »: the items that use it get Dahomey's own (1): shadcn-textarea
+- Watermelon's copy of the shadcn primitive « toggle »: the items that use it get Dahomey's own (1): shadcn-toggle
+- Watermelon's copy of the shadcn primitive « toggle-group »: the items that use it get Dahomey's own (1): shadcn-toggle-group
+- Watermelon's copy of the shadcn primitive « tooltip »: the items that use it get Dahomey's own (1): shadcn-tooltip
+- the cn() helper every shadcn project has (1): shadcn-utils
+- needs @radix-ui/react-slot, which the site does not carry (1): x-post
+- shows brand logo icons (FaMeta, GoogleGeminiIcon, QwenFreeIcons, SiClaude): trademarks (1): dropdown-disclosure-base
+- uses Watermelon's own pictures or logo (assets.watermelon.sh) (90): expandable-event-card-base, avatar-1, avatar-2, avatar-3, avatar-4, avatar-7, avatar-8, avatar-9, avatar-10, avatar-11, avatar-12, avatar-13, avatar-14, avatar-15, avatar-16, avatar-17, avatar-18, avatar-19, avatar-20, avatar-21, dropdown-menu-2, dropdown-menu-7, dropdown-menu-12, dropdown-menu-13, auth-07, auth-08, auth-09, auth-10, auth-11, auth-12, auth-13, bento-10, bento-13, bento-14, bento-16, bento-17, bento-3, bento-4, bento-5, bento-9, cta-5, demostack-dashboard, footer-11, footer-15, footer-23, footer-25, footer-28, gridline-dashboard, hero-1, hero-10, hero-11, hero-12, hero-13, hero-15, hero-16, hero-17, hero-18, hero-19, hero-2, hero-21, hero-22, hero-23, hero-24, hero-25, hero-26, hero-27, hero-28, hero-29, hero-3, hero-31, hero-32, hero-33, hero-34, hero-35, hero-36, hero-37, hero-38, hero-39, hero-4, hero-43, hero-5, hero-6, hero-7, hero-8, hero-9, notification-2, notification-3, notification-4, bento-01, bento-02
+- shows brand logo icons (RiClaudeFill): trademarks (1): profile-card-base
+- shows brand logo icons (ChatGptIcon, ClaudeIcon, GoogleGeminiIcon): trademarks (1): select-ai-agent-base
+- shows brand logo icons (FaGoogle, FaApple): trademarks (2): swap-form-base, auth-02
+- not distinct: Dahomey's accordion with the chevron on the left (1): accordion-1
+- not distinct: a near-twin of accordion-2 (accordion in cards) (1): accordion-4
+- sample copy uses real people (well-known developers' names and GitHub avatars) (28): alert-2, alert-9, badge-16, badge-24, button-24, dropdown-menu-6, table-15, accordion-04, alert-01, alert-02, alert-03, alert-04, alert-05, alert-06, avatar-01, avatar-02, avatar-03, avatar-04, avatar-06, badge-02, badge-05, breadcrumb-03, button-02, button-03, testimonials-1, testimonials-2, testimonials-3, testimonials-4
+- not distinct: a near-twin of alert-5 (an icon tile alert) (1): alert-6
+- not distinct: a near-twin of alert-3 (a dismissible alert) (1): alert-10
+- not distinct: a near-twin of alert-11 (an accent-bar alert) (1): alert-12
+- not distinct: a near-twin of alert-4 (an alert with an action) (1): alert-13
+- not distinct: a near-twin of alert-1 (a simple alert) (1): alert-14
+- not distinct: a near-twin of alert-19 (an outlined status alert) (3): alert-15, alert-18, alert-20
+- not distinct: a near-twin of alert-3 (an alert with a description) (1): alert-17
+- not distinct: a near-twin of alert-23 (a tinted status alert) (4): alert-21, alert-22, alert-24, alert-25
+- not distinct: a near-twin of alert-27 (a filled status alert) (4): alert-26, alert-28, alert-29, alert-30
+- not distinct: a near-twin of badge-12 (a dot status badge) (3): badge-7, badge-13, badge-15
+- not distinct: a near-twin of badge-17 (an icon status badge) (2): badge-18, badge-19
+- not distinct: a near-twin of button-23 (a count bubble on an icon) (1): badge-23
+- not distinct: a near-twin of breadcrumb-1 (2): breadcrumb-2, breadcrumb-4
+- not distinct: a near-twin of breadcrumb-3 (icons in the trail) (1): breadcrumb-7
+- not distinct: a near-twin of breadcrumb-1 (a trail in a capsule) (1): breadcrumb-8
+- not distinct: two buttons with an icon (Dahomey's button) (1): button-2
+- not distinct: a destructive button with an icon (Dahomey's button) (1): button-11
+- not distinct: a button with an icon (Dahomey's button) (2): button-12, button-14
+- not distinct: a tonal button with an icon (Dahomey's button) (3): button-13, button-16, button-17
+- not distinct: a ghost button with an icon (Dahomey's button) (1): button-19
+- not distinct: a link button (Dahomey's button, link variant) (2): button-20, button-25
+- shows brand logo icons (FcGoogle, FaXTwitter, FaGithub, FaFacebook): trademarks (2): button-21, button-22
+- not distinct: an icon button (Dahomey's button, icon variant) (4): button-26, button-27, button-29, button-37
+- not distinct: an icon button on a gradient fill (1): button-30
+- sample copy carries the Watermelon brand (13): button-34, dropdown-menu-14, accordion-03, footer-10, footer-17, footer-18, footer-19, footer-21, footer-22, footer-31, footer-6, footer-7, primary-button
+- not distinct: a near-twin of button-23 (a count bubble on an icon button) (1): button-36
+- not distinct: a near-twin of button-group-1 (1): button-group-2
+- not distinct: a near-twin of button-group-3 (an icon toolbar) (1): button-group-5
+- not distinct: a near-twin of button-group-6 (a quantity stepper) (1): button-group-7
+- not distinct: a button with an external-link icon (1): button-group-8
+- not distinct: a near-twin of button-group-9 (a labelled toolbar) (1): button-group-12
+- not distinct: a near-twin of card-5 (a media card) (1): card-4
+- not distinct: a near-twin of checkbox-16 (a consent checkbox) (1): checkbox-7
+- not distinct: a near-twin of checkbox-9 (a group of checkboxes) (1): checkbox-8
+- not distinct: a near-twin of checkbox-12 (coloured checkboxes) (1): checkbox-10
+- not distinct: a near-twin of collapsible-3 (a list that expands) (1): collapsible-4
+- not distinct: a near-twin of collapsible-6 (a hidden answer) (1): collapsible-7
+- not distinct: a near-twin of collapsible-5 (stacked collapsibles) (1): collapsible-9
+- not distinct: a near-twin of data-table-1 (a selectable table) (2): data-table-2, table-13
+- not distinct: a plain table (Dahomey's table) (1): data-table-6
+- not distinct: Dahomey's input with type time (1): date-picker-8
+- not distinct: Dahomey's input with type time and an icon (1): date-picker-9
+- not distinct: a near-twin of dropdown-menu-4 (items with descriptions) (1): dropdown-menu-3
+- not distinct: a near-twin of dropdown-menu-1 (an account menu) (1): dropdown-menu-8
+- not distinct: a near-twin of dropdown-menu-9 (a single-choice menu) (1): dropdown-menu-11
+- not distinct: a near-twin of pagination-1 (3): pagination-2, pagination-3, pagination-4
+- not distinct: a near-twin of pagination-12 (a page counter) (1): pagination-13
+- not distinct: its popover is held closed by the app: the preview is a lone icon (1): popover-6
+- not distinct: a 3D picture on a gradient panel (1): popover-12
+- not distinct: a near-twin of radio-group-4 (plans as cards) (3): radio-group-5, radio-group-6, radio-group-11
+- not distinct: Dahomey's radio group, laid out in a row (1): radio-group-9
+- not distinct: Dahomey's select with an icon (2): select-3, select-12
+- not distinct: Dahomey's select with helper text (2): select-4, select-13
+- not distinct: a near-twin of select-8 (a label inside the field) (1): select-9
+- not distinct: a near-twin of select-5 (an error state) (1): select-14
+- not distinct: Dahomey's select, three times (1): select-15
+- not distinct: its native list overflows the preview, and its options name brands (1): select-33
+- not distinct: Dahomey's switch, repeated (2): switch-3, switch-7
+- not distinct: Dahomey's switch in red (1): switch-4
+- not distinct: its thumb icon renders off-centre (3): switch-8, switch-9, switch-10
+- not distinct: a near-twin of switch-11 (a switch in a card) (3): switch-13, switch-14, switch-19
+- not distinct: a near-twin of switch-16 (a day/night switch) (1): switch-17
+- not distinct: a near-twin of table-1 (a table with a total row) (4): table-2, table-4, table-5, table-6
+- not distinct: a near-twin of table-10 (a sticky header) (1): table-9
+- not distinct: a near-twin of data-table-10 (a paginated table) (1): table-16
+- not distinct: a near-twin of tabs-4 (tabs with counters) (1): tabs-6
+- not distinct: Dahomey's tabs with a decorative headline (1): tabs-8
+- not distinct: Dahomey's tabs in capitals (1): tabs-10
+- not distinct: a near-twin of tabs-18 (vertical tabs) (6): tabs-16, tabs-17, tabs-19, tabs-20, tabs-23, tabs-24
+- not distinct: Dahomey's textarea with helper text (1): textarea-3
+- not distinct: Dahomey's textarea with a required mark (1): textarea-4
+- not distinct: Dahomey's textarea with an icon (2): textarea-6, textarea-7
+- not distinct: Dahomey's textarea with an « optional » tag (1): textarea-9
+- not distinct: a near-twin of textarea-16 (a label inside the field) (1): textarea-10
+- not distinct: a near-twin of textarea-13 (a read-only field) (1): textarea-12
+- not distinct: Dahomey's textarea at three heights (1): textarea-19
+- shows brand logos (Google, GitHub, Facebook…) as sign-in buttons: trademarks (1): alphine-login-form
+- shows brand logo icons (FaGithub, FaMicrosoft, FaSlack): trademarks (1): auth-01
+- shows brand logo icons (FaGithub, FaGoogle): trademarks (1): auth-03
+- shows brand logo icons (FcGoogle): trademarks (1): auth-04
+- shows brand logo icons (FaGithub, FcGoogle): trademarks (1): auth-05
+- a grid of brand names (Slack, Stripe, Notion, Figma…): trademarks (3): bento-1, integrations-1, integrations-2
+- shows brand logo icons (FaFacebookF, FaInstagram, FaLinkedinIn, FaXTwitter): trademarks (4): footer-12, footer-13, footer-14, footer-16
+- shows brand logo icons (Facebook02Icon, NewTwitterIcon): trademarks (1): footer-20
+- shows brand logo icons (Facebook01Icon, NewTwitterIcon, InstagramIcon, Linkedin01Icon): trademarks (2): footer-24, footer-27
+- shows brand logo icons (Facebook01Icon, TwitterIcon, InstagramIcon, Linkedin01Icon): trademarks (1): footer-26
+- shows brand logo icons (FaGithub, FaFigma, FaSlack, FaTwitch, SiFramer): trademarks (1): hero-14
+- shows brand logo icons (FaGithub, FaFigma, FaSlack, SiFramer): trademarks (1): hero-20
+- shows brand logo icons (InstagramIcon, YoutubeIcon, NewTwitterIcon): trademarks (1): hero-30
+- shows brand logo icons (FaGoogle, AdobeXdIcon, MicrosoftIcon, StripeIcon): trademarks (3): hero-40, hero-41, hero-42
+- shows brand logo icons (FaSlack): trademarks (3): integrations-3, integrations-4, integrations-5
+- shows brand logo icons (SiImdb, SiRottentomatoes, SiMetacritic): trademarks (1): stats-1
+- shows brand logo icons (SiVercel, SiProducthunt): trademarks (1): stats-3
+- shows brand logo icons (FaXTwitter, FaLinkedin, FaGithub, FaDribbble): trademarks (1): team-1
+- shows brand logo icons (FaLinkedinIn, FaGithub, FaDribbble, FaXTwitter, FaInstagram): trademarks (1): team-2
+- shows brand logo icons (FaFacebook, FaInstagram, FaXTwitter): trademarks (1): team-4
+- shows brand logo icons (FaLinkedinIn, FaGithub, FaDribbble, FaXTwitter): trademarks (1): team-5
+- no working demo to preview it (45): use-mobile, transcribe-voice-message, timed-undo-action-base, text-gradient, status-indicator, scroll-fade, pricing-5, pricing-3, pricing-1, newsletter-1, mobile-video-player, marquee, license-key-base, hero1, gauge, footer-4, footer-30, footer-2, footer-1, file-upload-3, error-4, error-2, cta-4, contact-7, contact-2, chart-2, card-split-accordion-base, book, blog-3, blog-2, blog-1, award, audio-player, animated-button, animate-button, ai-input-004, transaction-list-base, subscription-calendar-base, step-indicator-base, quick-switcher-base, integration-card-base, inline-action-base, feature-tour-base, contextual-ai-bar-base, activities-card-base
+
+## Notes per item
+
+- wm-activities-card: demo does not compile, left out
+- wm-contextual-ai-bar: demo does not compile, left out
+- wm-feature-tour: demo does not compile, left out
+- wm-inline-action: demo does not compile, left out
+- wm-integration-card: demo does not compile, left out
+- wm-quick-switcher: demo does not compile, left out
+- wm-step-indicator: demo does not compile, left out
+- wm-subscription-calendar: demo does not compile, left out
+- wm-transaction-list: demo does not compile, left out
+- wm-ai-input-004: demo does not compile, left out
+- wm-audio-player: demo does not compile, left out
+- wm-award: demo does not compile, left out
+- wm-blog-1: demo does not compile, left out
+- wm-blog-2: demo does not compile, left out
+- wm-blog-3: demo does not compile, left out
+- wm-book: demo does not compile, left out
+- wm-chart-2: demo does not compile, left out
+- wm-contact-2: demo does not compile, left out
+- wm-contact-7: demo does not compile, left out
+- wm-cta-4: demo does not compile, left out
+- wm-error-2: demo does not compile, left out
+- wm-file-upload-3: demo does not compile, left out
+- wm-footer-1: demo does not compile, left out
+- wm-footer-2: demo does not compile, left out
+- wm-footer-30: demo does not compile, left out
+- wm-footer-4: demo does not compile, left out
+- wm-gauge: demo does not compile, left out
+- wm-hero1: demo left out, it imports @/components/blocks/sfHerodemo/Hero1
+- wm-marquee: demo does not compile, left out
+- wm-mobile-video-player: demo does not compile, left out
+- wm-newsletter-1: demo does not compile, left out
+- wm-pricing-1: demo does not compile, left out
+- wm-pricing-3: demo does not compile, left out
+- wm-pricing-5: demo does not compile, left out
+- wm-scroll-fade: demo does not compile, left out
+- wm-status-indicator: demo does not compile, left out
+- wm-text-gradient: demo does not compile, left out
+- wm-transcribe-voice-message: demo does not compile, left out
+

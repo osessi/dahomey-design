@@ -1,0 +1,124 @@
+---
+title: Utiliser avec une IA
+description: Ouvre ton outil d'IA avec un prompt déjà écrit, ou branche-lui le serveur MCP de shadcn pour qu'il installe lui-même les éléments @dahomey.
+icon: spark
+---
+
+import { AiToolGrid, CursorMcpInstall } from "@/components/ai/ai-guide";
+import { McpClient, McpClients } from "@/components/ai/mcp-clients";
+
+Deux façons de faire : un prompt à ouvrir dans l'outil de ton choix, ou le serveur MCP de shadcn, qui laisse ton agent de code chercher et installer les éléments lui-même.
+
+## Par un prompt [#prompt]
+
+Le prompt déclare le registre, indique où trouver la liste des éléments et reprend les couleurs du thème actif : change de thème dans la barre latérale, il suit.
+Un clic ouvre l'outil avec le prompt déjà écrit. Windsurf n'a pas de lien pour ça : le clic copie le prompt et ouvre son site.
+
+<AiToolGrid />
+
+## Par le serveur MCP [#mcp]
+
+La CLI shadcn embarque un serveur MCP. Il lit les registres déclarés dans le `components.json` de ton projet : une fois `@dahomey` ajouté, ton agent peut lister les éléments, lire leur description et les installer.
+
+Déclare d'abord le registre :
+
+```json title="components.json"
+{
+  "registries": {
+    "@dahomey": "{{SITE_URL}}/r/{name}.json"
+  }
+}
+```
+
+## Brancher ton client [#mcp-clients]
+
+Choisis ton client : chacun a sa propre configuration.
+
+<McpClients>
+<McpClient id="claude-code" title="Claude Code">
+
+À lancer à la racine du projet. `--scope project` écrit la configuration dans `.mcp.json`, à partager avec ton équipe :
+
+```bash
+claude mcp add --scope project shadcn -- npx shadcn@latest mcp
+```
+
+Relance Claude Code, puis tape `/mcp` : le serveur `shadcn` doit apparaître comme connecté. La CLI shadcn peut aussi écrire ce fichier : `npx shadcn@latest mcp init --client claude`.
+
+</McpClient>
+<McpClient id="cursor" title="Cursor">
+
+<CursorMcpInstall />
+
+Ou ajoute-le à la main dans `.cursor/mcp.json`, puis active-le dans les réglages de Cursor :
+
+```json title=".cursor/mcp.json"
+{
+  "mcpServers": {
+    "shadcn": {
+      "command": "npx",
+      "args": ["shadcn@latest", "mcp"]
+    }
+  }
+}
+```
+
+</McpClient>
+<McpClient id="vscode" title="VS Code (GitHub Copilot)">
+
+Dans `.vscode/mcp.json` (la clé est `servers`, pas `mcpServers`), ou avec `npx shadcn@latest mcp init --client vscode`. Ouvre ensuite le fichier et clique sur **Start** à côté du serveur `shadcn` :
+
+```json title=".vscode/mcp.json"
+{
+  "servers": {
+    "shadcn": {
+      "command": "npx",
+      "args": ["shadcn@latest", "mcp"]
+    }
+  }
+}
+```
+
+</McpClient>
+<McpClient id="windsurf" title="Windsurf (Devin Desktop)">
+
+Dans Cascade, ouvre le fichier de configuration MCP (« Open MCP config file » ; son emplacement change selon la version, `~/.codeium/windsurf/mcp_config.json` sur les versions stables), ajoute le serveur, puis rafraîchis la liste :
+
+```json title="mcp_config.json"
+{
+  "mcpServers": {
+    "shadcn": {
+      "command": "npx",
+      "args": ["shadcn@latest", "mcp"]
+    }
+  }
+}
+```
+
+</McpClient>
+<McpClient id="codex" title="Codex">
+
+`npx shadcn@latest mcp init --client codex` existe, mais la CLI ne modifie pas `~/.codex/config.toml` : ajoute le serveur à la main, puis relance Codex.
+
+```toml title="~/.codex/config.toml"
+[mcp_servers.shadcn]
+command = "npx"
+args = ["shadcn@latest", "mcp"]
+```
+
+</McpClient>
+</McpClients>
+
+OpenCode est aussi pris en charge : `npx shadcn@latest mcp init --client opencode`.
+
+## Demander [#mcp-demandes]
+
+- « Montre-moi les éléments du registre @dahomey. »
+- « Installe l'orbe Ifa en état d'écoute. »
+- « Remplace les avatars de la liste des membres par Avatar Dù. »
+
+La documentation du serveur est sur [ui.shadcn.com/docs/mcp](https://ui.shadcn.com/docs/mcp). Un exemple de demande testé de bout en bout est dans [MCP et agents IA](/docs/mcp).
+
+## Par llms.txt [#llms]
+
+Pour un outil sans MCP, donne-lui [`{{SITE_URL}}/llms.txt`]({{SITE_URL}}/llms.txt) : le registre en une page, avec l'installation et une ligne par section du catalogue. [`{{SITE_URL}}/llms-full.txt`]({{SITE_URL}}/llms-full.txt) liste tous les éléments, un par ligne.

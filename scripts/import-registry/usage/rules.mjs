@@ -1,0 +1,222 @@
+// Keyword rules for mixed sub-categories, first match wins. NAME rules read the item's slug and
+// title (French or English); DESC rules read the first sentence of its description, for sources
+// whose names are poetic (« adhesive-squeeze-bead »). Order: structural words first (404, empty,
+// loader, avatar…), then charts (only when the name says it is a chart), then by domain.
+
+const r = (sub, re) => [sub, re];
+
+/** Checked before everything: these words decide the usage whatever the rest of the name says. */
+export const TOP_RULES = [
+  r("blocs-erreurs", /404|not.?found|introuvable|error.?(pages?|6)|pages? d'erreur/),
+  r("blocs-heros", /^hero\b|\bhero\b|héros/),
+  r("m-jeux", /casino|knockout|card.dealer|prediction.market|\bpari\b/),
+  r("f-fichiers", /upload|drop.?zone/),
+  r("r-vides", /\bempty|état vide|états vides|no.results/),
+  r("ch-squelettes", /skeleton|squelette/),
+  r("ch-interface", /loader|spinner|loading|preloader/),
+  r("av-composants", /avatar/),
+  r("geo-composants", /\bglobe|(?<!seat.)\bmaps?\b|carte du monde/),
+  r("doc-signature", /signature.pad|sign-01|signature d'un document/),
+  r("ecrans-connexion", /\bauth|login|sign.?in\b|sign.?up|signup|connexion|verify-01|reset-01|mot de passe oublié/),
+  r("ecrans-accueil", /first.run|setup|onboarding|premiers pas|getting.started|démarrage|mise en route|launch.list/),
+  r("blocs-cadres", /divider|separator|séparateur/),
+  r("d-journaux", /\baudit|\blogs?\b|log.(stream|explorer)|journal des requêtes|event.stream/),
+  r("d-tableaux", /csv|\bimport\b|data.?(table|grid)|grille de données|tableau (avancé|modifiable|à chargement)|\btables?\b|table-|tableaux?\b(?! de bord)|mini.sheet/),
+];
+
+/** Only for names that say they are a chart. */
+export const CHART_GATE = /\bchart|\bgraph\b|graphique|plot|histogram|heat.?map|sankey|treemap|candlestick|funnel|sparkline|donut|radar|cohort|leaderboard|bump|order.book|volume.profile|stage.bars|ridgeline|kymograph|helicorder/;
+export const CHART_RULES = [
+  r("g-finance", /candlestick|chandelier|order.book|carnet d'ordres|volume.profile|price.target|liquidity|returns.calendar/),
+  r("g-flux", /sankey|flow.?chart|network|réseau|branch.graph|graphe|agent.graph|flame/),
+  r("g-chaleur", /heat.?map|chaleur|contribution|treemap|carte proportionnelle|cohort|scatter/),
+  r("g-distributions", /funnel|entonnoir|histogram|distribution|leaderboard|classement|bump|stage.bars|ridgeline/),
+  r("g-radial", /radial|gauge|jauge|goal/),
+  r("g-radar", /radar/),
+  r("g-secteurs", /\bpie\b|donut|secteur|composition/),
+  r("g-aires", /\barea\b|aires?\b/),
+  r("g-barres", /\bbars?\b|barres?\b|waterfall|earnings/),
+  r("g-mini", /sparkline|mini.courbe/),
+  r("g-base", /tooltip|legend|axis|crosshair/),
+  r("g-courbes", /./),
+];
+
+export const NAME_RULES = [
+  // Whole screens and app frames first: their names also contain component words.
+  r("ecrans-coques", /\b(app.?shell|shell|coque|cadre d'application|cadre de travail)\b/),
+  r("ecrans-tableaux-de-bord", /dashboard|tableau de bord|observabilit|status.?(page|console)|page (de statut|d'état)|console d'exploitation|revenue|sales.overview|vue des ventes|performance.report|billing.overview|finances personnelles/),
+  r("ecrans-reglages", /settings|réglages|appearance-01|security-01|billing-01|api.keys|clés d'api|profil social|edit.profile/),
+  r("ecrans-aide", /help.?cent|centre d'aide|docs.?site|site de documentation/),
+  r("ia-pages", /assistant.?(app|start)|application d'assistant|chat-app|accueil d'un assistant|ai.?search|prompt.test/),
+  r("col-messagerie", /\binbox\b|\bmail\b|messagerie|team.chat|compose.email|email|draft.review/),
+    r("col-projets", /kanban|\bissues?\b|ticket|\bprojects?\b|projet|task.?(card|widget)|carte de tâche|habits|\bnotes\b|application de notes/),
+  r("n-arbres", /\btree\b|arborescence/),
+  r("col-fichiers", /drive|folder.view|file.?manager|files-01|gestionnaire de fichiers|file.share|project.folder|dossier de projet/),
+  r("col-crm", /crm|\bdeal|customers|fiches clients|record.?(header|timeline)/),
+  r("col-membres", /admin.users|members|membres|team-01|access|permission|\broles?\b|invite|delegat/),
+  r("col-historique", /version.history|history|historique|rewind|growth.ring|vellum/),
+  r("col-partage", /\bshare|partag/),
+  r("col-commentaires", /comment|presence|présence|read.receipt|accusés|quote.reply|reaction.picker|live.poll|sondage|mention/),
+
+  // Site blocks.
+  r("blocs-tarifs", /pricing|tarif|price.toggle|formule tarifaire/),
+  r("blocs-temoignages", /testimonial|témoignage|reviews.carousel|quote.wall|reply.wall|mur de/),
+  r("blocs-faq", /\bfaq\b|questions? fréquentes/),
+  r("blocs-pieds", /footer|pied de page/),
+  r("blocs-en-tetes", /header|navbar|nav.?bar|en-tête de site|site.header|nav.site|nav.condense|navigation.flow|flex.navbar/),
+  r("blocs-menus", /mega.?menu|mobile.menu|menu burger|globe.menu|nav.dropdown|drop.nav|navigation.menu/),
+  r("blocs-heros", /\bhero|héros|accueil centrée|display.heading|grand titre/),
+  r("blocs-logos", /logo.?cloud|wordmark|logotypes|logo.stepper|integrations?.section|nuage de logos/),
+  r("blocs-newsletter", /newsletter|waitlist|liste d'attente|lettre d'information|inscription à la lettre/),
+  r("blocs-contact", /contact.(form|section|\d)|contact-0|contacter|section contact/),
+  r("blocs-blog", /\bblog|\barticles?\b/),
+  r("blocs-changelog", /changelog|nouveautés|journal des versions|roadmap|feuille de route/),
+  r("blocs-equipe", /\bteam\b|équipe/),
+  r("blocs-appels", /\bcta\b|appel à l'action|announcement|annonce|career/),
+  r("blocs-chiffres", /\bstats?\b|chiffres clés|counter.section|metric.bento|stats-band|bande de chiffres/),
+  r("blocs-fonctionnalites", /feature|fonctionnalit|about|impact|customer.experience|showcase|vitrine/),
+
+  // AI.
+  r("ia-orbes", /\borb\b|ai.core|agent.avatar|glint.bot/),
+  r("ia-voix", /\bvoice|voix|vocal|transcri|audio.record|speech|à voix haute/),
+  r("ia-validation", /approval|approbation|accord d'agent|permission|go.no.go|plan.review|backseat|triage.desk|access.pass|guardrail|refusal/),
+  r("ia-citations", /citation|\bsources?\b|grounding|retrieval/),
+  r("ia-artefacts", /artifact|artefact|image.generation|génération d'image|file.result|fichier produit|inline.rewrite|redline|corrections suggérées/),
+  r("ia-saisie", /prompt|composer|zone de saisie d'agent|ask.box|model.picker|mode.switcher|context.(window|meter|compaction|prompt)|fenêtre de contexte|jauge de contexte|suggestion|ghost.text|magnet.chips|predictive|nudge/),
+  r("ia-raisonnement", /reason|raisonnement|tool.(call|receipt)|appel d'outil|thinking|réflexion|\btraces?\b|agent.plan|\bplan\b|task.(list|log)|todo|étapes d'un agent|agent.steps|clarif|streaming|streamed|\bresponse|réponse en flux|token.budget|memory/),
+  r("ia-agents", /agent|conductor|chef d'orchestre|fleet|flotte|ghostwriter|recall|mémoire|swarm|essaim|conveyor|tapis roulant|constellation|spawn/),
+  r("ia-conversation", /\bchat\b|conversation|messages?\b|bubble|bulle|thread|marker|branch.navigator/),
+
+  // Calendars.
+  r("c-reservation", /booking|réservation|rendez-vous|availability|disponibilit|\bslots?\b|créneau|time.slots|seat.map|\btrip\b|séjour/),
+  r("c-selecteurs", /date|time.?(picker|field|range|wheel)|month.picker|duration.picker|cron|calendar.widget|\bcalendar\b(?!.app)/),
+  r("c-evenements", /\bevents?\b|meeting|reminder|rappel|countdown|compte à rebours|timer|clock|horloge|heure locale|city.time|time.overlap|time.ago|focus.session/),
+  r("c-vues", /calendrier|agenda/),
+
+  // Commerce.
+  r("co-portefeuille", /wallet|portefeuille|send.money|swap.currency|\bfund|transfer.money|add.cash|account.balance|solde|convert/),
+  r("co-abonnements", /subscription|abonnement|credit.usage|\busage\b|proration|dunning|spend.cap|licen[cs]e.key|clés de licence|billing|limit.reached/),
+  r("co-factures", /invoice|facture|receipt|reçu|transaction|ledger|refund|payment.history|budget/),
+  r("co-paiement", /checkout|payment|paiement|pay.button|card.input|card.number|carte bancaire|order.summary|récapitulatif|coupon/),
+  r("co-produits", /\bproducts?\b|produit|\bcart\b|panier|\borders?\b|commandes?\b|catalog/),
+
+  // Animated numbers before number fields.
+  r("an-chiffres", /animated.number|number.(flow|roll)|odometer|digit.roll|price.flow|count.?up|stats.count/),
+
+  // Forms.
+  r("f-code", /otp|password|\bpass\b|mot de passe|passkey|\bpin\b|secret|api.key|code.input|code.entry/),
+  r("f-fichiers", /upload|drop.?zone|dépôt|file.drop|attachment|pièces jointes|file.pocket|file.lift/),
+  r("f-couleurs", /colou?r|swatch|couleur|theme.studio|atelier de thème/),
+  r("f-notation", /rating|étoiles|\blike|upvote|\bvote|reaction.bar|emoji/),
+  r("f-confirmation", /hold.to|confirm(?!ation)|à maintenir|slide.to|power.off|delete|supprimer|destructive/),
+  r("f-etiquettes", /tag.?(input|group)|chip.input|editable.chip|étiquettes|\btags\b|pill.picker|pastilles de propriétés/),
+  r("f-segmentes", /segment|toggle.group|frequency.selector|view.toggle|model.switcher/),
+  r("f-curseurs", /slider|\brange\b|range.|curseur à goutte|scrub|ruler|ratio.balancer/),
+  r("f-nombres", /number|numérique|stepper.input|quantity|fraction|measure|\bdial\b/),
+  r("f-interrupteurs", /switch|toggle|bascule|interrupteur|ring.(pill|switch)/),
+  r("f-cases", /checkbox|radio|case à cocher/),
+  r("m-images", /image|photo|gallery|galerie|mosaïque|masonry/),
+  r("f-listes", /select|combo.?box|listbox|list.box|picker|dropdown(?!.menu)|wheel|picks/),
+  r("f-zones", /textarea|zone de texte|editor|éditeur|markdown|writing/),
+  r("f-formulaires", /\bform\b|formulaire|wizard|questionnaire|survey|validation|\bfeedback|\bterms\b|username/),
+  r("f-champs", /input|champ|field|search.cell|\bsearch\b|\blabel\b|inline.edit/),
+
+  // Navigation.
+  r("n-etapes", /step|étape|\btour\b|visite|progress.steps/),
+  r("n-commandes", /command|palette de commandes|spotlight|quick.paste/),
+  r("n-onglets", /tabs?\b|onglet|segue|level.switcher|journal.navigation/),
+  r("n-accordeons", /accordion|accordéon|collapsible|disclosure|expand.details|repliable/),
+  r("n-fil", /breadcrumb|fil d'ariane/),
+  r("n-pagination", /pagination|pager/),
+  r("n-laterales", /sidebar|barre latérale/),
+  r("n-docks", /\bdock|toolbar|barre d'outils|action.bar|barre d'actions|menubar|floating.button|split.actions|overflow.actions|actions supplémentaires|expandable.control/),
+  r("n-menus", /menu|popover|context|dropdown|radial.socials/),
+  r("n-sommaires", /\btoc\b|outline|sommaire|reading.trail|living.link|hyperlink|\blink\b|related.links|liens|scroll.progress|table.of.contents/),
+
+  // Feedback.
+  r("r-notifications", /toast|notification|notif|\bbell\b|cloche|snackbar|undo|card.pile/),
+  r("r-alertes", /alert|banner|bannière|cookie|consent/),
+  r("r-fenetres", /dialog|modal|drawer|\bsheet\b|tiroir|fenêtre|lightbox|visionneuse/),
+  r("r-infobulles", /tooltip|infobulle|hover.card|preview.card|aperçu/),
+  r("r-progression", /progress|progression|meter|quota|capacity|dot.meter/),
+  r("r-badges", /badge|pastille|\bchip\b|\bpills?\b/),
+  r("r-statuts", /status|statut|save.state|indicator|\blive\b|typing/),
+  r("r-succes", /success|succès/),
+
+  // Display.
+  r("a-code", /\bcode|terminal|json|\bdiff\b|snippet/),
+  r("a-clavier", /\bkbd\b|keyboard|clavier|shortcut|raccourci/),
+  r("a-chronologies", /timeline|chronolog|frise|milestone/),
+  r("a-maquettes", /mockup|iphone|mac.terminal|widget|dynamic.island/),
+  r("a-typographie", /typograph|heading|\btitre|\bmeta\b|calligram|figure|\bnote\b/),
+  r("a-indicateurs", /\bstat\b|kpi|metric|indicateur|counter|tally|compteur|total|since.you.left|split.card|spending.ring/),
+  r("a-bento", /bento|\bgrid\b|grille|layout|resizable|split.pane|splitter|aspect.ratio|tiling|\brows\b|swapy|direction|corners|mise en page|scroll.?(area|bar|fade)|scrollbar|squircle/),
+  r("a-cartes", /\bcards?\b|carte|social.post/),
+  r("a-listes", /\blist\b|liste|\bitems?\b|ligne|feed|fil d'|pin.item|swipe.row|pull.to.refresh|refresh/),
+
+  // Media.
+  r("m-lecteurs", /video|vidéo|music|musique|player|lecteur|audio|vinyl|now.playing|piano|\breel\b/),
+  r("m-carrousels", /carousel|carrousel|coverflow|slides|radial.carousel/),
+  r("m-masques", /mask|masque|clip.?path|crop|recadr|vignette/),
+
+  // Motion.
+  r("an-ascii", /ascii/),
+  r("an-celebrations", /confetti|celebrat|célébration|fireworks|party|burst|click.spark/),
+  r("an-curseurs", /cursor|curseur|pointer|mouse.?trail|image.trail|follow|\btrail\b|lock.on/),
+  r("an-transitions", /transition|curtain|rideau|\bwipe\b|page.transition/),
+  r("an-defilement", /scroll|défilement|parallax|marquee|sticky/),
+  r("an-apparitions", /reveal|enter.view|fade|appear|apparition|blur.in|stagger|scale.in/),
+  r("an-arriere-plans", /background|backdrop|\bfond|aurora|grain|noise|meteors?/),
+  r("an-texte", /\btext|texte|\btype\b|typewriter|\bwords?\b|letter|\bmot\b|ransom|swap.title|ticker/),
+  r("an-survol", /hover|survol|tilt|sheen|spotlight|glow|torch|magnetic|\blean/),
+  r("blocs-boutons", /button|bouton|\bbtn\b|copy/),
+  r("blocs-cadres", /frame|cadre|border|\bedge/),
+  r("an-micro", /micro|interaction|morph|gooey|\bpop\b|squash|wiggl/),
+];
+
+export const DESC_RULES = [
+  r("blocs-erreurs", /\b404\b|not.found page/),
+  r("ch-interface", /\bloader\b|loading (state|indicator)|still working|spinner|processing (loader|indicator|status)|ambient (loader|processing)/),
+  r("r-vides", /empty.state/),
+  r("blocs-tarifs", /pricing/),
+  r("blocs-temoignages", /testimonial|quote rotator|pull.quote/),
+  r("blocs-faq", /\bfaq\b/),
+  r("blocs-pieds", /\bfooter\b/),
+  r("blocs-heros", /\bhero\b|headline/),
+  r("blocs-logos", /logo (ribbon|cloud|wall)/),
+  r("blocs-cadres", /divider|section separator/),
+  r("blocs-appels", /announcement|cta band|call.to.action/),
+  r("an-arriere-plans", /full.bleed|backdrop|background|ambient .*texture|backing texture|fireflies|colony/),
+  r("blocs-fonctionnalites", /feature grid|bento grid|feature/),
+  r("blocs-newsletter", /newsletter|waitlist/),
+  r("blocs-contact", /contact form/),
+  r("n-commandes", /search overlay|command palette/),
+  r("n-menus", /navigation overlay|menu/),
+  r("an-transitions", /route curtain|page transition|full.viewport/),
+  r("ia-validation", /human.in.the.loop|approval/),
+  r("ia-raisonnement", /agent|tool.call|reasoning|llm|prompt|token/),
+  r("col-commentaires", /collaborator|presence|comment thread|mention/),
+  r("col-membres", /permission|role|sessions? list|sign.in.methods|admin|grants|step.up auth|tenant/),
+  r("col-historique", /version history|audit log|merge resolution|unsynced/),
+  r("co-factures", /invoice|refund|ledger|payment history|order line/),
+  r("co-abonnements", /subscription|proration|billing|spend.cap|dunning|prepaid wallet/),
+  r("co-paiement", /checkout|payment|paying|amount field|currency/),
+  r("d-dev", /deploy|rollout|feature.flag|cache|api key|slo|error.budget|burn.rate|pipeline|rate limit|environments/),
+  r("d-journaux", /activity feed|live feed|event stream|log\b|events as they happen/),
+  r("f-fichiers", /file.upload|dropzone|upload/),
+  r("f-confirmation", /destructive|confirm|consequential action/),
+  r("f-code", /api key|recovery code|secret|passkey/),
+  r("geo-composants", /\bmap\b|geofence|route elevation|directions/),
+  r("f-listes", /picker|switcher/),
+  r("f-champs", /\binput\b|text field/),
+  r("m-images", /image|thumbnail|photo|film.strip|media scrubber/),
+  r("m-lecteurs", /media|buffer|streaming media/),
+  r("n-etapes", /step indicator|stepper|cyclic.position/),
+  r("n-onglets", /\bnav\b|active.item indicator|level switcher|view switcher/),
+  r("a-listes", /list row|\blist\b|queue|drill.down|card.stack navigator/),
+  r("a-cartes", /\bcard\b/),
+  r("r-notifications", /notice|toast|digest/),
+  r("r-progression", /progress|fill.progress|capacity|gauge|meter/),
+  r("r-statuts", /status|sync|indicator|badge|glyph|health/),
+  r("a-indicateurs", /stat readout|counter|amount|readout/),
+];

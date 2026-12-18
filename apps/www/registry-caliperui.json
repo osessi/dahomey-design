@@ -1,0 +1,2192 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dahomey",
+  "homepage": "https://design.dahomey.dev",
+  "items": [
+    {
+      "name": "caliperui-avatar",
+      "type": "registry:ui",
+      "title": "Avatar",
+      "description": "A person's photo, falling back to initials when there is no image.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/caliperui/avatar.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/avatar.tsx"
+        },
+        {
+          "path": "registry/dahomey/caliperui/lib/cn.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/lib/cn.ts"
+        },
+        {
+          "path": "registry/dahomey/caliperui/avatar.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/avatar.css"
+        },
+        {
+          "path": "registry/dahomey/caliperui/styles/caliper.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/styles/caliper.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Caliper UI parts read their tokens from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/caliperui/styles/caliper.css\";",
+      "meta": {
+        "title": "Avatar",
+        "description": "A person's photo, falling back to initials when there is no image.",
+        "category": "composants",
+        "source": "caliperui",
+        "family": "instruments",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Caliper UI",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "caliperui-badge",
+      "type": "registry:ui",
+      "title": "Badge",
+      "description": "A small label for status, category or count.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/caliperui/badge.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/badge.tsx"
+        },
+        {
+          "path": "registry/dahomey/caliperui/lib/cn.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/lib/cn.ts"
+        },
+        {
+          "path": "registry/dahomey/caliperui/styles/caliper.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/styles/caliper.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Caliper UI parts read their tokens from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/caliperui/styles/caliper.css\";",
+      "meta": {
+        "title": "Badge",
+        "description": "A small label for status, category or count.",
+        "category": "composants",
+        "source": "caliperui",
+        "family": "instruments",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Caliper UI"
+      }
+    },
+    {
+      "name": "caliperui-balance-meter",
+      "type": "registry:ui",
+      "title": "Niveau à bulle",
+      "description": "Une bulle glisse sur une échelle fine et revient au centre sur un ressort : inclinaison, équilibre ou dérive.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/caliperui-button.json",
+        "https://design.dahomey.dev/r/caliperui-slider.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/caliperui/balance-meter.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/balance-meter.tsx"
+        },
+        {
+          "path": "registry/dahomey/caliperui/lib/cn.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/lib/cn.ts"
+        },
+        {
+          "path": "registry/dahomey/caliperui/balance-meter.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/balance-meter.css"
+        },
+        {
+          "path": "registry/dahomey/caliperui/styles/caliper.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/styles/caliper.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Caliper UI parts read their tokens from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/caliperui/styles/caliper.css\";",
+      "meta": {
+        "title": "Niveau à bulle",
+        "description": "Une bulle glisse sur une échelle fine et revient au centre sur un ressort : inclinaison, équilibre ou dérive.",
+        "category": "composants",
+        "source": "caliperui",
+        "family": "instruments",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Caliper UI"
+      }
+    },
+    {
+      "name": "caliperui-battery-meter",
+      "type": "registry:ui",
+      "title": "Jauge de batterie",
+      "description": "La cellule se remplit et se vide avec le niveau ; elle change de couleur sous 20 % puis sous 10 %.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/caliperui-button.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/caliperui/battery-meter.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/battery-meter.tsx"
+        },
+        {
+          "path": "registry/dahomey/caliperui/lib/cn.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/lib/cn.ts"
+        },
+        {
+          "path": "registry/dahomey/caliperui/battery-meter.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/battery-meter.css"
+        },
+        {
+          "path": "registry/dahomey/caliperui/styles/caliper.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/styles/caliper.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Caliper UI parts read their tokens from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/caliperui/styles/caliper.css\";",
+      "meta": {
+        "title": "Jauge de batterie",
+        "description": "La cellule se remplit et se vide avec le niveau ; elle change de couleur sous 20 % puis sous 10 %.",
+        "category": "composants",
+        "source": "caliperui",
+        "family": "instruments",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Caliper UI",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "caliperui-bead-counter",
+      "type": "registry:ui",
+      "title": "Compteur boulier",
+      "description": "Le compte est le nombre de perles poussées à droite ; une perle pressée glisse et emmène celles d'à côté.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/caliperui/bead-counter.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/bead-counter.tsx"
+        },
+        {
+          "path": "registry/dahomey/caliperui/lib/cn.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/lib/cn.ts"
+        },
+        {
+          "path": "registry/dahomey/caliperui/bead-counter.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/bead-counter.css"
+        },
+        {
+          "path": "registry/dahomey/caliperui/styles/caliper.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/styles/caliper.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Caliper UI parts read their tokens from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/caliperui/styles/caliper.css\";",
+      "meta": {
+        "title": "Compteur boulier",
+        "description": "Le compte est le nombre de perles poussées à droite ; une perle pressée glisse et emmène celles d'à côté.",
+        "category": "composants",
+        "source": "caliperui",
+        "family": "compteurs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Caliper UI"
+      }
+    },
+    {
+      "name": "caliperui-boop",
+      "type": "registry:ui",
+      "title": "Icône qui sursaute au survol",
+      "description": "L'icône d'un bouton fait un petit bond élastique au survol ou au focus, puis revient.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/caliperui-button.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/caliperui/boop.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/boop.tsx"
+        },
+        {
+          "path": "registry/dahomey/caliperui/lib/cn.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/lib/cn.ts"
+        },
+        {
+          "path": "registry/dahomey/caliperui/boop.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/boop.css"
+        },
+        {
+          "path": "registry/dahomey/caliperui/styles/caliper.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/styles/caliper.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Caliper UI parts read their tokens from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/caliperui/styles/caliper.css\";",
+      "meta": {
+        "title": "Icône qui sursaute au survol",
+        "description": "L'icône d'un bouton fait un petit bond élastique au survol ou au focus, puis revient.",
+        "category": "composants",
+        "source": "caliperui",
+        "family": "interactions",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Caliper UI"
+      }
+    },
+    {
+      "name": "caliperui-button",
+      "type": "registry:ui",
+      "title": "Button",
+      "description": "A familiar action with immediate focus, a tactile press, and optional pending or label feedback that stays on the button itself.",
+      "dependencies": [
+        "@radix-ui/react-slot",
+        "clsx",
+        "lucide-react",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/caliperui/button.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/button.tsx"
+        },
+        {
+          "path": "registry/dahomey/caliperui/lib/cn.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/lib/cn.ts"
+        },
+        {
+          "path": "registry/dahomey/caliperui/shared/loading-indicator.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/shared/loading-indicator.css"
+        },
+        {
+          "path": "registry/dahomey/caliperui/button.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/button.css"
+        },
+        {
+          "path": "registry/dahomey/caliperui/styles/caliper.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/styles/caliper.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Caliper UI parts read their tokens from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/caliperui/styles/caliper.css\";",
+      "meta": {
+        "title": "Button",
+        "description": "A familiar action with immediate focus, a tactile press, and optional pending or label feedback that stays on the button itself.",
+        "category": "composants",
+        "source": "caliperui",
+        "family": "instruments",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Caliper UI"
+      }
+    },
+    {
+      "name": "caliperui-char-counter",
+      "type": "registry:ui",
+      "title": "Compteur de caractères en anneau",
+      "description": "L'anneau se remplit à la frappe, discret jusqu'à l'approche de la limite où il change de couleur et affiche le reste.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/caliperui-textarea.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/caliperui/char-counter.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/char-counter.tsx"
+        },
+        {
+          "path": "registry/dahomey/caliperui/lib/cn.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/lib/cn.ts"
+        },
+        {
+          "path": "registry/dahomey/caliperui/char-counter.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/char-counter.css"
+        },
+        {
+          "path": "registry/dahomey/caliperui/styles/caliper.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/styles/caliper.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Caliper UI parts read their tokens from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/caliperui/styles/caliper.css\";",
+      "meta": {
+        "title": "Compteur de caractères en anneau",
+        "description": "L'anneau se remplit à la frappe, discret jusqu'à l'approche de la limite où il change de couleur et affiche le reste.",
+        "category": "composants",
+        "source": "caliperui",
+        "family": "compteurs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Caliper UI"
+      }
+    },
+    {
+      "name": "caliperui-cycling-placeholder",
+      "type": "registry:ui",
+      "title": "Champ à exemples qui défilent",
+      "description": "L'indication du champ de recherche fait défiler des exemples de ce qu'on peut chercher.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/caliperui/cycling-placeholder.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/cycling-placeholder.tsx"
+        },
+        {
+          "path": "registry/dahomey/caliperui/lib/cn.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/lib/cn.ts"
+        },
+        {
+          "path": "registry/dahomey/caliperui/cycling-placeholder.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/cycling-placeholder.css"
+        },
+        {
+          "path": "registry/dahomey/caliperui/styles/caliper.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/styles/caliper.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Caliper UI parts read their tokens from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/caliperui/styles/caliper.css\";",
+      "meta": {
+        "title": "Champ à exemples qui défilent",
+        "description": "L'indication du champ de recherche fait défiler des exemples de ce qu'on peut chercher.",
+        "category": "composants",
+        "source": "caliperui",
+        "family": "compteurs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Caliper UI"
+      }
+    },
+    {
+      "name": "caliperui-diff-text",
+      "type": "registry:ui",
+      "title": "Texte qui montre ses modifications",
+      "description": "Les mots retirés sont barrés et se resserrent, les mots ajoutés apparaissent surlignés.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/caliperui-button.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/caliperui/diff-text.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/diff-text.tsx"
+        },
+        {
+          "path": "registry/dahomey/caliperui/lib/cn.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/lib/cn.ts"
+        },
+        {
+          "path": "registry/dahomey/caliperui/lib/diff-lines.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/lib/diff-lines.ts"
+        },
+        {
+          "path": "registry/dahomey/caliperui/diff-text.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/diff-text.css"
+        },
+        {
+          "path": "registry/dahomey/caliperui/styles/caliper.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/styles/caliper.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Caliper UI parts read their tokens from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/caliperui/styles/caliper.css\";",
+      "meta": {
+        "title": "Texte qui montre ses modifications",
+        "description": "Les mots retirés sont barrés et se resserrent, les mots ajoutés apparaissent surlignés.",
+        "category": "composants",
+        "source": "caliperui",
+        "family": "texte",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Caliper UI"
+      }
+    },
+    {
+      "name": "caliperui-equalizer-bars",
+      "type": "registry:ui",
+      "title": "Barres d'égaliseur",
+      "description": "Les petites barres qui marquent la piste en cours ; chacune garde son tempo et elles s'arrêtent en pause.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/caliperui/equalizer-bars.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/equalizer-bars.tsx"
+        },
+        {
+          "path": "registry/dahomey/caliperui/lib/cn.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/lib/cn.ts"
+        },
+        {
+          "path": "registry/dahomey/caliperui/equalizer-bars.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/equalizer-bars.css"
+        },
+        {
+          "path": "registry/dahomey/caliperui/styles/caliper.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/styles/caliper.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Caliper UI parts read their tokens from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/caliperui/styles/caliper.css\";",
+      "meta": {
+        "title": "Barres d'égaliseur",
+        "description": "Les petites barres qui marquent la piste en cours ; chacune garde son tempo et elles s'arrêtent en pause.",
+        "category": "composants",
+        "source": "caliperui",
+        "family": "instruments",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Caliper UI"
+      }
+    },
+    {
+      "name": "caliperui-focus-dim",
+      "type": "registry:ui",
+      "title": "Groupe qui met en avant l'élément actif",
+      "description": "Les autres éléments s'effacent quand on en survole ou focalise un.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/caliperui/focus-dim.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/focus-dim.tsx"
+        },
+        {
+          "path": "registry/dahomey/caliperui/lib/cn.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/lib/cn.ts"
+        },
+        {
+          "path": "registry/dahomey/caliperui/focus-dim.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/focus-dim.css"
+        },
+        {
+          "path": "registry/dahomey/caliperui/styles/caliper.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/styles/caliper.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Caliper UI parts read their tokens from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/caliperui/styles/caliper.css\";",
+      "meta": {
+        "title": "Groupe qui met en avant l'élément actif",
+        "description": "Les autres éléments s'effacent quand on en survole ou focalise un.",
+        "category": "composants",
+        "source": "caliperui",
+        "family": "interactions",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Caliper UI"
+      }
+    },
+    {
+      "name": "caliperui-gesture-hint",
+      "type": "registry:ui",
+      "title": "Indication de geste",
+      "description": "Un doigt fantôme montre le geste à faire, à la place d'un bloc d'instructions.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/caliperui-button.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/caliperui/gesture-hint.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/gesture-hint.tsx"
+        },
+        {
+          "path": "registry/dahomey/caliperui/lib/cn.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/lib/cn.ts"
+        },
+        {
+          "path": "registry/dahomey/caliperui/gesture-hint.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/gesture-hint.css"
+        },
+        {
+          "path": "registry/dahomey/caliperui/styles/caliper.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/styles/caliper.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Caliper UI parts read their tokens from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/caliperui/styles/caliper.css\";",
+      "meta": {
+        "title": "Indication de geste",
+        "description": "Un doigt fantôme montre le geste à faire, à la place d'un bloc d'instructions.",
+        "category": "composants",
+        "source": "caliperui",
+        "family": "interactions",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Caliper UI"
+      }
+    },
+    {
+      "name": "caliperui-key-echo",
+      "type": "registry:ui",
+      "title": "Touches pressées affichées",
+      "description": "Les touches pressées apparaissent en capuchons qui s'empilent et s'effacent, pour les vidéos et démonstrations.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/caliperui/kbd.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/kbd.tsx"
+        },
+        {
+          "path": "registry/dahomey/caliperui/key-echo.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/key-echo.tsx"
+        },
+        {
+          "path": "registry/dahomey/caliperui/lib/cn.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/lib/cn.ts"
+        },
+        {
+          "path": "registry/dahomey/caliperui/kbd.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/kbd.css"
+        },
+        {
+          "path": "registry/dahomey/caliperui/key-echo.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/key-echo.css"
+        },
+        {
+          "path": "registry/dahomey/caliperui/styles/caliper.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/styles/caliper.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Caliper UI parts read their tokens from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/caliperui/styles/caliper.css\";",
+      "meta": {
+        "title": "Touches pressées affichées",
+        "description": "Les touches pressées apparaissent en capuchons qui s'empilent et s'effacent, pour les vidéos et démonstrations.",
+        "category": "composants",
+        "source": "caliperui",
+        "family": "interactions",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Caliper UI"
+      }
+    },
+    {
+      "name": "caliperui-marquee-select",
+      "type": "registry:ui",
+      "title": "Sélection au lasso",
+      "description": "On sélectionne plusieurs éléments en traçant un rectangle, comme sur un bureau ; Maj garde la sélection.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/caliperui/lib/cn.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/lib/cn.ts"
+        },
+        {
+          "path": "registry/dahomey/caliperui/marquee-select.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/marquee-select.tsx"
+        },
+        {
+          "path": "registry/dahomey/caliperui/marquee-select.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/marquee-select.css"
+        },
+        {
+          "path": "registry/dahomey/caliperui/styles/caliper.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/styles/caliper.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Caliper UI parts read their tokens from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/caliperui/styles/caliper.css\";",
+      "meta": {
+        "title": "Sélection au lasso",
+        "description": "On sélectionne plusieurs éléments en traçant un rectangle, comme sur un bureau ; Maj garde la sélection.",
+        "category": "composants",
+        "source": "caliperui",
+        "family": "interactions",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Caliper UI"
+      }
+    },
+    {
+      "name": "caliperui-mood-slider",
+      "type": "registry:ui",
+      "title": "Curseur d'humeur",
+      "description": "Un visage suit le curseur : la bouche passe de la moue au sourire et les yeux s'adoucissent.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/caliperui-badge.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/caliperui/lib/cn.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/lib/cn.ts"
+        },
+        {
+          "path": "registry/dahomey/caliperui/mood-slider.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/mood-slider.tsx"
+        },
+        {
+          "path": "registry/dahomey/caliperui/mood-slider.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/mood-slider.css"
+        },
+        {
+          "path": "registry/dahomey/caliperui/styles/caliper.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/styles/caliper.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Caliper UI parts read their tokens from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/caliperui/styles/caliper.css\";",
+      "meta": {
+        "title": "Curseur d'humeur",
+        "description": "Un visage suit le curseur : la bouche passe de la moue au sourire et les yeux s'adoucissent.",
+        "category": "composants",
+        "source": "caliperui",
+        "family": "compteurs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Caliper UI"
+      }
+    },
+    {
+      "name": "caliperui-moon-phase",
+      "type": "registry:ui",
+      "title": "Phase de lune",
+      "description": "La lune d'une date, avec son nom de phase et sa part éclairée ; elle tourne quand la date change.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/caliperui-button.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/caliperui/lib/cn.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/lib/cn.ts"
+        },
+        {
+          "path": "registry/dahomey/caliperui/moon-phase.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/moon-phase.tsx"
+        },
+        {
+          "path": "registry/dahomey/caliperui/moon-phase.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/moon-phase.css"
+        },
+        {
+          "path": "registry/dahomey/caliperui/styles/caliper.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/styles/caliper.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Caliper UI parts read their tokens from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/caliperui/styles/caliper.css\";",
+      "meta": {
+        "title": "Phase de lune",
+        "description": "La lune d'une date, avec son nom de phase et sa part éclairée ; elle tourne quand la date change.",
+        "category": "composants",
+        "source": "caliperui",
+        "family": "instruments",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Caliper UI"
+      }
+    },
+    {
+      "name": "caliperui-pin-drop",
+      "type": "registry:ui",
+      "title": "Épingle qui tombe",
+      "description": "Au clic, l'épingle tombe sur le point choisi, s'écrase à l'atterrissage et envoie une onde.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/caliperui-button.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/caliperui/lib/cn.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/lib/cn.ts"
+        },
+        {
+          "path": "registry/dahomey/caliperui/pin-drop.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/pin-drop.tsx"
+        },
+        {
+          "path": "registry/dahomey/caliperui/pin-drop.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/pin-drop.css"
+        },
+        {
+          "path": "registry/dahomey/caliperui/styles/caliper.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/styles/caliper.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Caliper UI parts read their tokens from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/caliperui/styles/caliper.css\";",
+      "meta": {
+        "title": "Épingle qui tombe",
+        "description": "Au clic, l'épingle tombe sur le point choisi, s'écrase à l'atterrissage et envoie une onde.",
+        "category": "composants",
+        "source": "caliperui",
+        "family": "interactions",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Caliper UI"
+      }
+    },
+    {
+      "name": "caliperui-push-button",
+      "type": "registry:ui",
+      "title": "Bouton à enfoncer en relief",
+      "description": "La face du bouton repose sur sa tranche, se soulève au survol et descend dessus quand on appuie.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/caliperui/lib/cn.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/lib/cn.ts"
+        },
+        {
+          "path": "registry/dahomey/caliperui/push-button.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/push-button.tsx"
+        },
+        {
+          "path": "registry/dahomey/caliperui/push-button.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/push-button.css"
+        },
+        {
+          "path": "registry/dahomey/caliperui/styles/caliper.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/styles/caliper.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Caliper UI parts read their tokens from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/caliperui/styles/caliper.css\";",
+      "meta": {
+        "title": "Bouton à enfoncer en relief",
+        "description": "La face du bouton repose sur sa tranche, se soulève au survol et descend dessus quand on appuie.",
+        "category": "composants",
+        "source": "caliperui",
+        "family": "interactions",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Caliper UI"
+      }
+    },
+    {
+      "name": "caliperui-scroll-cue",
+      "type": "registry:ui",
+      "title": "Invitation à défiler",
+      "description": "Au pied du premier écran, un point descend dans une souris ou des chevrons coulent vers le bas.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/caliperui/lib/cn.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/lib/cn.ts"
+        },
+        {
+          "path": "registry/dahomey/caliperui/lib/scroll-view.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/lib/scroll-view.ts"
+        },
+        {
+          "path": "registry/dahomey/caliperui/scroll-cue.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/scroll-cue.tsx"
+        },
+        {
+          "path": "registry/dahomey/caliperui/scroll-cue.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/scroll-cue.css"
+        },
+        {
+          "path": "registry/dahomey/caliperui/styles/caliper.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/styles/caliper.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Caliper UI parts read their tokens from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/caliperui/styles/caliper.css\";",
+      "meta": {
+        "title": "Invitation à défiler",
+        "description": "Au pied du premier écran, un point descend dans une souris ou des chevrons coulent vers le bas.",
+        "category": "composants",
+        "source": "caliperui",
+        "family": "texte",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Caliper UI"
+      }
+    },
+    {
+      "name": "caliperui-scroll-top-ring",
+      "type": "registry:ui",
+      "title": "Bouton retour en haut à anneau",
+      "description": "L'anneau se remplit à la lecture ; le bouton apparaît passé un seuil et remonte en haut de page.",
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/caliperui/lib/cn.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/lib/cn.ts"
+        },
+        {
+          "path": "registry/dahomey/caliperui/lib/scroll-view.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/lib/scroll-view.ts"
+        },
+        {
+          "path": "registry/dahomey/caliperui/scroll-top-ring.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/scroll-top-ring.tsx"
+        },
+        {
+          "path": "registry/dahomey/caliperui/scroll-top-ring.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/scroll-top-ring.css"
+        },
+        {
+          "path": "registry/dahomey/caliperui/styles/caliper.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/styles/caliper.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Caliper UI parts read their tokens from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/caliperui/styles/caliper.css\";",
+      "meta": {
+        "title": "Bouton retour en haut à anneau",
+        "description": "L'anneau se remplit à la lecture ; le bouton apparaît passé un seuil et remonte en haut de page.",
+        "category": "composants",
+        "source": "caliperui",
+        "family": "texte",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Caliper UI"
+      }
+    },
+    {
+      "name": "caliperui-segmented-control",
+      "type": "registry:ui",
+      "title": "Segmented control",
+      "description": "Segmented control, part of the Blocks family.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/caliperui/lib/cn.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/lib/cn.ts"
+        },
+        {
+          "path": "registry/dahomey/caliperui/segmented-control.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/segmented-control.tsx"
+        },
+        {
+          "path": "registry/dahomey/caliperui/shared/segmented-plate.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/shared/segmented-plate.css"
+        },
+        {
+          "path": "registry/dahomey/caliperui/segmented-control.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/segmented-control.css"
+        },
+        {
+          "path": "registry/dahomey/caliperui/styles/caliper.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/styles/caliper.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Caliper UI parts read their tokens from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/caliperui/styles/caliper.css\";",
+      "meta": {
+        "title": "Segmented control",
+        "description": "Segmented control, part of the Blocks family.",
+        "category": "composants",
+        "source": "caliperui",
+        "family": "instruments",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Caliper UI",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "caliperui-signal-strength",
+      "type": "registry:ui",
+      "title": "Force du signal en quatre barres",
+      "description": "Les barres montent et descendent l'une après l'autre et prennent la couleur de la qualité de connexion.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/caliperui-button.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/caliperui/lib/cn.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/lib/cn.ts"
+        },
+        {
+          "path": "registry/dahomey/caliperui/signal-strength.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/signal-strength.tsx"
+        },
+        {
+          "path": "registry/dahomey/caliperui/signal-strength.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/signal-strength.css"
+        },
+        {
+          "path": "registry/dahomey/caliperui/styles/caliper.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/styles/caliper.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Caliper UI parts read their tokens from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/caliperui/styles/caliper.css\";",
+      "meta": {
+        "title": "Force du signal en quatre barres",
+        "description": "Les barres montent et descendent l'une après l'autre et prennent la couleur de la qualité de connexion.",
+        "category": "composants",
+        "source": "caliperui",
+        "family": "instruments",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Caliper UI"
+      }
+    },
+    {
+      "name": "caliperui-skeleton-morph",
+      "type": "registry:ui",
+      "title": "Squelette qui devient contenu",
+      "description": "Les blocs de chargement se transforment un à un en vrai contenu au lieu d'être remplacés.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/caliperui-avatar.json",
+        "https://design.dahomey.dev/r/caliperui-button.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/caliperui/lib/cn.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/lib/cn.ts"
+        },
+        {
+          "path": "registry/dahomey/caliperui/skeleton-morph.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/skeleton-morph.tsx"
+        },
+        {
+          "path": "registry/dahomey/caliperui/skeleton-morph.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/skeleton-morph.css"
+        },
+        {
+          "path": "registry/dahomey/caliperui/styles/caliper.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/styles/caliper.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Caliper UI parts read their tokens from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/caliperui/styles/caliper.css\";",
+      "meta": {
+        "title": "Squelette qui devient contenu",
+        "description": "Les blocs de chargement se transforment un à un en vrai contenu au lieu d'être remplacés.",
+        "category": "composants",
+        "source": "caliperui",
+        "family": "texte",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Caliper UI",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "caliperui-slider",
+      "type": "registry:ui",
+      "title": "Slider",
+      "description": "A native range input styled to match, with accessible value text.",
+      "files": [
+        {
+          "path": "registry/dahomey/caliperui/slider.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/slider.tsx"
+        },
+        {
+          "path": "registry/dahomey/caliperui/slider.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/slider.css"
+        },
+        {
+          "path": "registry/dahomey/caliperui/styles/caliper.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/styles/caliper.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Caliper UI parts read their tokens from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/caliperui/styles/caliper.css\";",
+      "meta": {
+        "title": "Slider",
+        "description": "A native range input styled to match, with accessible value text.",
+        "category": "composants",
+        "source": "caliperui",
+        "family": "instruments",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Caliper UI",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "caliperui-status-icon",
+      "type": "registry:ui",
+      "title": "Icône d'état de tâche",
+      "description": "Anneau en tirets pour à faire plus tard, anneau ouvert, anneau qui se remplit en cours, coche quand c'est fait.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/caliperui/lib/cn.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/lib/cn.ts"
+        },
+        {
+          "path": "registry/dahomey/caliperui/status-icon.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/status-icon.tsx"
+        },
+        {
+          "path": "registry/dahomey/caliperui/status-icon.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/status-icon.css"
+        },
+        {
+          "path": "registry/dahomey/caliperui/styles/caliper.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/styles/caliper.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Caliper UI parts read their tokens from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/caliperui/styles/caliper.css\";",
+      "meta": {
+        "title": "Icône d'état de tâche",
+        "description": "Anneau en tirets pour à faire plus tard, anneau ouvert, anneau qui se remplit en cours, coche quand c'est fait.",
+        "category": "composants",
+        "source": "caliperui",
+        "family": "instruments",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Caliper UI"
+      }
+    },
+    {
+      "name": "caliperui-status-signal",
+      "type": "registry:ui",
+      "title": "Voyants d'état de service",
+      "description": "Trois voyants, en panne, dégradé, en bon état : seul celui qui s'applique est allumé.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/caliperui-segmented-control.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/caliperui/lib/cn.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/lib/cn.ts"
+        },
+        {
+          "path": "registry/dahomey/caliperui/status-signal.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/status-signal.tsx"
+        },
+        {
+          "path": "registry/dahomey/caliperui/status-signal.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/status-signal.css"
+        },
+        {
+          "path": "registry/dahomey/caliperui/styles/caliper.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/styles/caliper.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Caliper UI parts read their tokens from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/caliperui/styles/caliper.css\";",
+      "meta": {
+        "title": "Voyants d'état de service",
+        "description": "Trois voyants, en panne, dégradé, en bon état : seul celui qui s'applique est allumé.",
+        "category": "composants",
+        "source": "caliperui",
+        "family": "instruments",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Caliper UI"
+      }
+    },
+    {
+      "name": "caliperui-tag-overflow",
+      "type": "registry:ui",
+      "title": "Étiquettes repliées en « +N »",
+      "description": "Les premières étiquettes restent visibles, le reste se range dans un compteur qui les ouvre une à une.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/caliperui/badge.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/badge.tsx"
+        },
+        {
+          "path": "registry/dahomey/caliperui/lib/cn.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/lib/cn.ts"
+        },
+        {
+          "path": "registry/dahomey/caliperui/tag-overflow.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/tag-overflow.tsx"
+        },
+        {
+          "path": "registry/dahomey/caliperui/tag-overflow.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/tag-overflow.css"
+        },
+        {
+          "path": "registry/dahomey/caliperui/styles/caliper.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/styles/caliper.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Caliper UI parts read their tokens from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/caliperui/styles/caliper.css\";",
+      "meta": {
+        "title": "Étiquettes repliées en « +N »",
+        "description": "Les premières étiquettes restent visibles, le reste se range dans un compteur qui les ouvre une à une.",
+        "category": "composants",
+        "source": "caliperui",
+        "family": "interactions",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Caliper UI"
+      }
+    },
+    {
+      "name": "caliperui-tally-count",
+      "type": "registry:ui",
+      "title": "Compte en bâtons",
+      "description": "Le compte tracé en bâtons : quatre traits et un barré font cinq, chaque trait se dessine à son tour.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/caliperui-button.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/caliperui/lib/cn.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/lib/cn.ts"
+        },
+        {
+          "path": "registry/dahomey/caliperui/tally-count.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/tally-count.tsx"
+        },
+        {
+          "path": "registry/dahomey/caliperui/tally-count.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/tally-count.css"
+        },
+        {
+          "path": "registry/dahomey/caliperui/styles/caliper.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/styles/caliper.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Caliper UI parts read their tokens from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/caliperui/styles/caliper.css\";",
+      "meta": {
+        "title": "Compte en bâtons",
+        "description": "Le compte tracé en bâtons : quatre traits et un barré font cinq, chaque trait se dessine à son tour.",
+        "category": "composants",
+        "source": "caliperui",
+        "family": "compteurs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Caliper UI"
+      }
+    },
+    {
+      "name": "caliperui-textarea",
+      "type": "registry:ui",
+      "title": "Textarea",
+      "description": "A recessed multi-line field that grows with the draft from 3 to 8 lines.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/caliperui/lib/cn.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/lib/cn.ts"
+        },
+        {
+          "path": "registry/dahomey/caliperui/textarea.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/textarea.tsx"
+        },
+        {
+          "path": "registry/dahomey/caliperui/shared/input-2.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/shared/input-2.css"
+        },
+        {
+          "path": "registry/dahomey/caliperui/textarea.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/textarea.css"
+        },
+        {
+          "path": "registry/dahomey/caliperui/styles/caliper.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/styles/caliper.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Caliper UI parts read their tokens from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/caliperui/styles/caliper.css\";",
+      "meta": {
+        "title": "Textarea",
+        "description": "A recessed multi-line field that grows with the draft from 3 to 8 lines.",
+        "category": "composants",
+        "source": "caliperui",
+        "family": "instruments",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Caliper UI"
+      }
+    },
+    {
+      "name": "caliperui-unit-field",
+      "type": "registry:ui",
+      "title": "Champ de nombre avec unité",
+      "description": "Changer d'unité convertit la valeur, et le chiffre défile jusqu'au nouveau montant.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/caliperui/lib/cn.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/lib/cn.ts"
+        },
+        {
+          "path": "registry/dahomey/caliperui/segmented-control.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/segmented-control.tsx"
+        },
+        {
+          "path": "registry/dahomey/caliperui/unit-field.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/caliperui/unit-field.tsx"
+        },
+        {
+          "path": "registry/dahomey/caliperui/shared/segmented-plate.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/shared/segmented-plate.css"
+        },
+        {
+          "path": "registry/dahomey/caliperui/segmented-control.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/segmented-control.css"
+        },
+        {
+          "path": "registry/dahomey/caliperui/unit-field.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/unit-field.css"
+        },
+        {
+          "path": "registry/dahomey/caliperui/styles/caliper.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/caliperui/styles/caliper.css"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "docs": "Caliper UI parts read their tokens from one stylesheet: import it once in your global CSS, after Tailwind (path relative to app/globals.css): @import \"../components/dahomey/caliperui/styles/caliper.css\";",
+      "meta": {
+        "title": "Champ de nombre avec unité",
+        "description": "Changer d'unité convertit la valeur, et le chiffre défile jusqu'au nouveau montant.",
+        "category": "composants",
+        "source": "caliperui",
+        "family": "compteurs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 Caliper UI",
+        "review": [
+          "gradient"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+/*
+ * Docs shell: the sidebar panel, the floating top bar and the guide pages.
+ * Colours come from the theme tokens; two shell-only tones are added here.
+ */
+.dh-shell {
+  --panel: #111209;
+  --soft: color-mix(in srgb, var(--primary) 14%, transparent);
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+[data-theme="light"] .dh-shell {
+  --panel: #f3f2ed;
+}
+
+/* The CTA ring is white on a coloured button, dark on the pale Encre primary. */
+.dh-cta {
+  --dahomey-silver-hi: rgb(255 255 255 / 0.95);
+  --dahomey-silver-mid: rgb(255 255 255 / 0.45);
+  --dahomey-silver-lo: rgb(255 255 255 / 0.12);
+}
+[data-theme="dark"][data-preset="encre"] .dh-cta {
+  --dahomey-silver-hi: rgb(0 0 0 / 0.55);
+  --dahomey-silver-mid: rgb(0 0 0 / 0.3);
+  --dahomey-silver-lo: rgb(0 0 0 / 0.08);
+}
+
+/* Sidebar: a floating panel on wide screens, a drawer below 1024px. */
+/* Hiding waits for the slide to end; showing is immediate, so focus can move in at once. */
+.dh-side {
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), visibility 0s linear 0.35s;
+}
+.dh-side[data-open] {
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), visibility 0s;
+}
+@media (min-width: 1024px) {
+  .dh-side:not([data-collapsed]) {
+    transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), visibility 0s;
+  }
+}
+@media (max-width: 1023.98px) {
+  .dh-side:not([data-open]) {
+    transform: translateX(calc(-100% - 12px));
+    visibility: hidden;
+  }
+}
+@media (min-width: 1024px) {
+  .dh-side[data-collapsed] {
+    transform: translateX(calc(-100% - 12px));
+    visibility: hidden;
+  }
+}
+/* Right-to-left languages: the sidebar sits on the right and slides out to the right. */
+@media (max-width: 1023.98px) {
+  [dir="rtl"] .dh-side:not([data-open]) {
+    transform: translateX(calc(100% + 12px));
+  }
+}
+@media (min-width: 1024px) {
+  [dir="rtl"] .dh-side[data-collapsed] {
+    transform: translateX(calc(100% + 12px));
+  }
+}
+.dh-nav {
+  scrollbar-width: none;
+}
+.dh-nav::-webkit-scrollbar {
+  display: none;
+}
+
+.dh-scrim {
+  transition: opacity 0.3s;
+}
+
+/* Search dialog (native <dialog>). */
+.dh-search::backdrop {
+  background: rgb(13 14 11 / 0.55);
+}
+[data-theme="light"] .dh-search::backdrop {
+  background: rgb(23 23 20 / 0.3);
+}
+.dh-search[open] {
+  animation: dh-pop 0.18s cubic-bezier(0.22, 1, 0.36, 1);
+}
+@keyframes dh-pop {
+  from {
+    opacity: 0;
+    transform: translateY(-6px) scale(0.98);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dh-side,
+  .dh-scrim {
+    transition: none;
+  }
+  .dh-search[open] {
+    animation: none;
+  }
+}
+
+/*
+ * Code colours (shiki CSS-variables theme, see source.config.ts). Brand
+ * colours are mixed half and half with the text colour: 4.5:1 on surface 2
+ * for every theme, in both modes.
+ */
+.dh-shell {
+  --code-foreground: var(--foreground);
+  --code-background: var(--surface-2);
+  --code-token-constant: color-mix(in srgb, var(--brand-3) 50%, var(--foreground));
+  --code-token-string: color-mix(in srgb, var(--brand-3) 50%, var(--foreground));
+  --code-token-string-expression: color-mix(in srgb, var(--brand-3) 50%, var(--foreground));
+  --code-token-comment: var(--faint);
+  --code-token-keyword: color-mix(in srgb, var(--brand-2) 50%, var(--foreground));
+  --code-token-parameter: var(--foreground);
+  --code-token-function: color-mix(in srgb, var(--primary) 50%, var(--foreground));
+  --code-token-punctuation: var(--muted-foreground);
+  --code-token-link: color-mix(in srgb, var(--primary) 50%, var(--foreground));
+}
+[data-preset="encre"] .dh-shell,
+[data-preset="nuit"] .dh-shell {
+  /* Brand-2 is too pale or too close to the background for small text here. */
+  --code-token-keyword: color-mix(in srgb, var(--primary) 50%, var(--foreground));
+}
+
+/* Guide pages. */
+.dh-prose {
+  color: var(--muted-foreground);
+  font-size: 15px;
+  line-height: 1.7;
+}
+.dh-prose > * + * {
+  margin-top: 1rem;
+}
+.dh-prose h2 {
+  margin-top: 2.75rem;
+  margin-bottom: 0.25rem;
+  color: var(--foreground);
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.3;
+  scroll-margin-top: 80px;
+}
+.dh-prose h3 {
+  margin-top: 2rem;
+  color: var(--foreground);
+  font-size: 16px;
+  font-weight: 600;
+  scroll-margin-top: 80px;
+}
+.dh-prose strong {
+  color: var(--foreground);
+  font-weight: 600;
+}
+.dh-prose a {
+  color: var(--foreground);
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--primary) 60%, transparent);
+  text-underline-offset: 3px;
+  transition: text-decoration-color 0.2s;
+}
+.dh-prose a:hover {
+  text-decoration-color: var(--primary);
+}
+.dh-prose ul,
+.dh-prose ol {
+  display: grid;
+  gap: 0.4rem;
+  padding-left: 1.25rem;
+}
+.dh-prose ul {
+  list-style: disc;
+}
+.dh-prose ol {
+  list-style: decimal;
+}
+.dh-prose li::marker {
+  color: var(--faint);
+}
+.dh-prose :not(pre) > code {
+  padding: 0.1rem 0.35rem;
+  border-radius: 5px;
+  background: var(--surface-2);
+  color: var(--foreground);
+  font-family: var(--font-geist-mono), ui-monospace, monospace;
+  font-size: 0.85em;
+}
+.dh-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+.dh-prose th {
+  color: var(--foreground);
+  font-weight: 600;
+  text-align: left;
+}
+.dh-prose th,
+.dh-prose td {
+  padding: 0.55rem 0.75rem;
+  border-bottom: 1px solid var(--border);
+}
+.dh-prose tr:last-child td {
+  border-bottom: 0;
+}

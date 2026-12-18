@@ -1,0 +1,413 @@
+{
+  "categories": {
+    "actions": "Boutons et bascules",
+    "formulaires": "Champs et contrôles",
+    "navigation": "Navigation et menus",
+    "fenetres": "Fenêtres et superpositions",
+    "affichage": "Affichage et retours",
+    "graphiques": "Graphiques",
+    "pages": "Pages modèles"
+  },
+  "listed": {
+    "button": "actions",
+    "badge": "actions",
+    "toggle": "actions",
+    "toggle-group": "actions",
+    "toolbar": "actions",
+    "input": "formulaires",
+    "input-group": "formulaires",
+    "input-otp": "formulaires",
+    "textarea": "formulaires",
+    "checkbox": "formulaires",
+    "radio-group": "formulaires",
+    "switch": "formulaires",
+    "slider": "formulaires",
+    "select": "formulaires",
+    "combobox": "formulaires",
+    "number-field": "formulaires",
+    "field": "formulaires",
+    "fieldset": "formulaires",
+    "form": "formulaires",
+    "tabs": "navigation",
+    "breadcrumb": "navigation",
+    "pagination": "navigation",
+    "dropdown-menu": "navigation",
+    "context-menu": "navigation",
+    "menubar": "navigation",
+    "navigation-menu": "navigation",
+    "command": "navigation",
+    "accordion": "navigation",
+    "collapsible": "navigation",
+    "dialog": "fenetres",
+    "alert-dialog": "fenetres",
+    "sheet": "fenetres",
+    "drawer": "fenetres",
+    "popover": "fenetres",
+    "hover-card": "fenetres",
+    "tooltip": "fenetres",
+    "toast": "fenetres",
+    "card": "affichage",
+    "alert": "affichage",
+    "avatar": "affichage",
+    "progress": "affichage",
+    "meter": "affichage",
+    "skeleton": "affichage",
+    "table": "affichage",
+    "image-card": "affichage",
+    "marquee": "affichage",
+    "carousel": "affichage",
+    "resizable": "affichage",
+    "chart-build-duration": "graphiques",
+    "chart-service-latency": "graphiques",
+    "chart-release-activity": "graphiques",
+    "chart-delivery-capacity": "graphiques",
+    "chart-install-diagnostics": "graphiques",
+    "template-analytics": "pages",
+    "template-settings": "pages",
+    "template-link-hub": "pages",
+    "template-portfolio": "pages",
+    "template-blog": "pages",
+    "template-blog-post": "pages",
+    "template-cms": "pages"
+  },
+  "parts": [
+    "utils",
+    "label",
+    "separator",
+    "scroll-area",
+    "chart",
+    "analytics-model",
+    "chart-revenue",
+    "chart-channel",
+    "chart-conversion"
+  ],
+  "excludeReasons": {
+    "tokens": "replaced by Dahomey's tokens",
+    "deps": "needs a package the site does not have",
+    "shell": "application shell"
+  },
+  "exclude": {
+    "neumorphism-ui": [
+      "tokens",
+      "the style base is drawn from Dahomey's tokens (styles/neumorphism.css)"
+    ],
+    "calendar": [
+      "deps",
+      "@daypicker/react (Dahomey's calendars use react-day-picker)"
+    ],
+    "date-picker": [
+      "deps",
+      "@daypicker/react"
+    ],
+    "data-table": [
+      "deps",
+      "written for @tanstack/react-table 9; the site has version 8"
+    ],
+    "template-data-manager": [
+      "deps",
+      "@tanstack/react-table 9 and @daypicker/react"
+    ],
+    "sidebar": [
+      "shell",
+      "a whole page layout with a viewport hook; Dahomey ships its app shells"
+    ]
+  },
+  "fr": {
+    "button": [
+      "Bouton en relief doux",
+      "Bouton qui sort de la surface par une ombre douce et s'enfonce au clic ; variantes et tailles."
+    ],
+    "badge": [
+      "Badge en relief doux",
+      "Petite étiquette de statut posée sur la surface, en relief léger."
+    ],
+    "toggle": [
+      "Bouton bascule enfoncé",
+      "Un bouton qui reste enfoncé dans la surface tant qu'il est actif."
+    ],
+    "toggle-group": [
+      "Groupe de bascules",
+      "Choix unique ou multiple dans une rangée de boutons qui s'enfoncent."
+    ],
+    "toolbar": [
+      "Barre d'outils",
+      "Actions d'un document dans une barre creusée, parcourue aux flèches du clavier."
+    ],
+    "input": [
+      "Champ de texte creusé",
+      "Champ de saisie creusé dans la surface, avec états de focus et d'erreur."
+    ],
+    "input-group": [
+      "Groupe de saisie creusé",
+      "Un seul champ creusé avec icônes, textes et actions en ligne."
+    ],
+    "input-otp": [
+      "Code à usage unique en alvéoles",
+      "Saisie d'un code de vérification, un chiffre par alvéole creusée, collage accepté."
+    ],
+    "textarea": [
+      "Zone de texte creusée",
+      "Champ multiligne creusé, redimensionnable, avec validation."
+    ],
+    "checkbox": [
+      "Case à cocher en relief doux",
+      "Case qui s'enfonce une fois cochée, avec état intermédiaire."
+    ],
+    "radio-group": [
+      "Boutons radio en relief doux",
+      "Un choix parmi plusieurs, pastilles creusées, en ligne ou en colonne."
+    ],
+    "switch": [
+      "Interrupteur à profondeur douce",
+      "Réglage marche ou arrêt : le curseur en relief glisse dans une piste creusée."
+    ],
+    "slider": [
+      "Curseur à poignée en relief",
+      "Choix d'une valeur sur une piste creusée, poignée qui sort de la surface."
+    ],
+    "select": [
+      "Liste déroulante creusée",
+      "Choix d'une valeur dans un champ natif creusé."
+    ],
+    "combobox": [
+      "Liste à recherche",
+      "Choix filtré au clavier dans une liste flottante, avec état vide."
+    ],
+    "number-field": [
+      "Champ numérique à boutons",
+      "Saisie d'un nombre avec bornes, pas et boutons plus et moins."
+    ],
+    "field": [
+      "Champ avec libellé et erreur",
+      "Relie un contrôle à son libellé, son aide et ses messages de validation."
+    ],
+    "fieldset": [
+      "Groupe de champs",
+      "Rassemble des contrôles liés sous une légende commune."
+    ],
+    "form": [
+      "Formulaire avec validation",
+      "Formulaire natif qui coordonne la validation des champs et l'envoi."
+    ],
+    "tabs": [
+      "Onglets en relief doux",
+      "Onglet actif en relief dans une liste creusée, navigation au clavier."
+    ],
+    "breadcrumb": [
+      "Fil d'Ariane",
+      "Le chemin de la page, qui passe à la ligne sans séparer un lien de son séparateur."
+    ],
+    "pagination": [
+      "Pagination en relief doux",
+      "Pages précédente, suivante et numérotées, libellés réduits quand la place manque."
+    ],
+    "dropdown-menu": [
+      "Menu déroulant",
+      "Actions, cases, choix radio et sous-menus dans un panneau flottant."
+    ],
+    "context-menu": [
+      "Menu contextuel",
+      "Menu au clic droit avec cases, choix radio, sous-menus et action destructive."
+    ],
+    "menubar": [
+      "Barre de menus d'application",
+      "Menus de commandes d'application, focus qui circule au clavier."
+    ],
+    "navigation-menu": [
+      "Menu de navigation de site",
+      "Liens de premier niveau qui ouvrent des panneaux flottants."
+    ],
+    "command": [
+      "Palette de commandes",
+      "Recherche d'actions au clavier, groupes et état vide."
+    ],
+    "accordion": [
+      "Accordéon creusé",
+      "Sections qui se déplient, la section ouverte creusée dans la surface."
+    ],
+    "collapsible": [
+      "Section repliable",
+      "Montre ou cache un groupe de réglages facultatifs."
+    ],
+    "dialog": [
+      "Fenêtre modale en relief",
+      "Panneau modal en relief doux, focus piégé et fermeture."
+    ],
+    "alert-dialog": [
+      "Fenêtre de confirmation",
+      "Confirmation explicite avant une action irréversible."
+    ],
+    "sheet": [
+      "Panneau latéral",
+      "Panneau de tâche qui défile, attaché à un bord de l'écran."
+    ],
+    "drawer": [
+      "Tiroir glissant",
+      "Panneau du bas ou du côté que l'on ferme d'un geste."
+    ],
+    "popover": [
+      "Bulle de réglages",
+      "Panneau ancré pour quelques réglages contextuels."
+    ],
+    "hover-card": [
+      "Carte d'aperçu au survol",
+      "Aperçu de la destination d'un lien au survol."
+    ],
+    "tooltip": [
+      "Infobulle",
+      "Indication au survol, avec délai et fermeture par Échap."
+    ],
+    "toast": [
+      "Notifications avec annulation",
+      "Messages qui se ferment seuls ou à la main, avec une action d'annulation."
+    ],
+    "card": [
+      "Carte en relief, à plat ou creusée",
+      "Surface composable : en relief, à plat ou creusée dans le fond."
+    ],
+    "alert": [
+      "Message d'alerte",
+      "Message en relief : information, succès ou erreur."
+    ],
+    "avatar": [
+      "Avatar en relief",
+      "Photo ou initiales avec pastille de statut et groupe d'avatars."
+    ],
+    "progress": [
+      "Barre de progression creusée",
+      "Piste creusée remplie de la couleur du thème."
+    ],
+    "meter": [
+      "Jauge de mesure",
+      "Une mesure dans un intervalle connu, piste creusée."
+    ],
+    "skeleton": [
+      "Squelette de chargement creusé",
+      "Blocs de remplacement légèrement creusés pendant le chargement."
+    ],
+    "table": [
+      "Tableau à défilement",
+      "Tableau sémantique qui défile horizontalement avec repères de bord."
+    ],
+    "image-card": [
+      "Carte image avec légende",
+      "Une image et sa légende sur une surface en relief."
+    ],
+    "marquee": [
+      "Bandeau défilant",
+      "Contenu qui défile, avec un bouton pause ; tout s'affiche sous mouvement réduit."
+    ],
+    "carousel": [
+      "Carrousel",
+      "Diapositives parcourues au toucher, au clavier ou aux flèches."
+    ],
+    "resizable": [
+      "Panneaux redimensionnables",
+      "Panneaux séparés par des poignées que l'on fait glisser."
+    ],
+    "chart-build-duration": [
+      "Durée des compilations",
+      "Compilations à froid et en cache côte à côte, avec un budget de référence."
+    ],
+    "chart-service-latency": [
+      "Latence d'un service, p50 et p95",
+      "Deux courbes de latence face à un budget p95 explicite."
+    ],
+    "chart-release-activity": [
+      "Installations et mises à jour",
+      "Nouvelles installations et mises à jour par version, en nombre ou en part."
+    ],
+    "chart-delivery-capacity": [
+      "Capacité prévue et livrée",
+      "Travail prévu et livré, avec l'écart signé."
+    ],
+    "chart-install-diagnostics": [
+      "Étapes d'une installation",
+      "Durée de chaque étape d'installation, unité au choix."
+    ],
+    "template-analytics": [
+      "Tableau de bord d'analyse",
+      "Périodes, canaux, trois graphiques, indicateurs et export CSV."
+    ],
+    "template-settings": [
+      "Page de réglages du profil",
+      "Édition du profil, validation, enregistrement avec reprise et annulation."
+    ],
+    "template-link-hub": [
+      "Page de liens de profil",
+      "Profil et destinations groupées, filtre et adresse à copier."
+    ],
+    "template-portfolio": [
+      "Page portfolio",
+      "Études de cas de projets, résultats et liens de contact."
+    ],
+    "template-blog": [
+      "Page de blog avec filtres",
+      "Archive d'articles : recherche, thèmes, tri et état vide."
+    ],
+    "template-blog-post": [
+      "Page d'article",
+      "Un article avec sections, métadonnées, listes et lien retour."
+    ],
+    "template-cms": [
+      "Espace d'édition de contenu",
+      "Éditeur local : recherche, filtres, modifications non enregistrées, aperçu."
+    ]
+  },
+  "people": {
+    "Sora Han": "Mariam Sanni",
+    "\"Seoul\"": "\"Cotonou\"",
+    "Alex Kim": "Aïcha Bello",
+    "\"Alex\"": "\"Aïcha\"",
+    ">AK<": ">AB<",
+    "alex@example.com": "aicha@example.com",
+    "/team/alex": "#"
+  },
+  "categoryWidth": {
+    "actions": 460,
+    "formulaires": 420,
+    "navigation": 460,
+    "fenetres": 420,
+    "affichage": 460,
+    "graphiques": 640,
+    "pages": 1200
+  },
+  "categorySize": {
+    "graphiques": "lg",
+    "pages": "lg"
+  },
+  "demoPatches": {
+    "image-card": [
+      [
+        "src=\"/workspace.jpg\" alt=\"A shared workspace\" caption=\"Our design studio\"",
+        "src=\"/demo-media/photos/ganvie-maison.webp\" alt=\"A stilt house on Lake Nokoué\" caption=\"Ganvié, Lake Nokoué\""
+      ]
+    ],
+    "marquee": [
+      [
+        "items={[\"React\", \"Base UI\", \"Tailwind CSS\"]} label=\"Supported technologies\"",
+        "items={[\"Raised surfaces\", \"Inset fields\", \"Soft shadows\"]} label=\"Style features\""
+      ]
+    ]
+  },
+  "filePatches": {
+    "blocks/link-hub.tsx": [
+      [
+        "const homepage = \"https://neumorphism-ui.andongmin.com\";",
+        "const homepage = \"https://lagune.example\";"
+      ],
+      [
+        "const repository = \"https://github.com/andongmin94/neumorphism-ui\";",
+        "const repository = \"https://code.example/lagune/ui\";"
+      ],
+      [
+        "title: \"GitHub\",",
+        "title: \"Code repository\","
+      ],
+      [
+        "profile={{ name: \"Neumorphism UI\", bio: t.bio, initials: \"N\" }}",
+        "profile={{ name: \"Lagune UI\", bio: t.bio, initials: \"L\" }}"
+      ]
+    ]
+  }
+}

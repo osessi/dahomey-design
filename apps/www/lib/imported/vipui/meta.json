@@ -1,0 +1,2913 @@
+{
+ "id": "vipui",
+ "name": "vip/ui",
+ "homepage": "https://vip-ui.dev",
+ "licence": {
+  "spdx": "MIT",
+  "copyright": "Copyright (c) 2026 vip/ui contributors",
+  "url": "https://github.com/thevipinmishra/vip-ui"
+ },
+ "page": {
+  "route": "vip-ui",
+  "title": "vip/ui",
+  "section": "composants",
+  "icon": "vipui",
+  "lead": "composants accessibles sur React Aria (couleurs, dates, listes, arbres, visite guidée, interfaces IA) et pages d'application complètes : tableaux de bord, réglages, commerce, agenda. Chaque bloc installe les composants dont il est fait et suit les jetons du thème."
+ },
+ "preview": {
+  "size": "md",
+  "interactive": true,
+  "categorySize": {
+   "tableaux": "lg",
+   "pages-ia": "lg",
+   "connexion": "lg",
+   "accueil": "lg",
+   "reglages": "lg",
+   "marketing": "lg",
+   "commerce": "lg",
+   "agenda": "lg",
+   "espace": "lg"
+  },
+  "categoryFrame": {
+   "tableaux": [
+    1280,
+    820
+   ],
+   "pages-ia": [
+    1280,
+    820
+   ],
+   "connexion": [
+    1280,
+    820
+   ],
+   "accueil": [
+    1280,
+    820
+   ],
+   "reglages": [
+    1280,
+    820
+   ],
+   "marketing": [
+    1280,
+    820
+   ],
+   "commerce": [
+    1280,
+    820
+   ],
+   "agenda": [
+    1280,
+    820
+   ],
+   "espace": [
+    1280,
+    820
+   ]
+  },
+  "categoryWidth": {
+   "formulaires": 340,
+   "dates": 360,
+   "couleurs": 320,
+   "listes": 360,
+   "etats": 420,
+   "ia": 520,
+   "affichage": 480,
+   "animations": 420,
+   "fenetres": 480,
+   "actions": 420
+  }
+ },
+ "count": 84,
+ "categories": [
+  {
+   "id": "couleurs",
+   "label": "Couleurs",
+   "count": 4
+  },
+  {
+   "id": "dates",
+   "label": "Dates et heures",
+   "count": 2
+  },
+  {
+   "id": "formulaires",
+   "label": "Formulaires",
+   "count": 8
+  },
+  {
+   "id": "listes",
+   "label": "Listes et arbres",
+   "count": 4
+  },
+  {
+   "id": "actions",
+   "label": "Actions et barres d'outils",
+   "count": 1
+  },
+  {
+   "id": "affichage",
+   "label": "Affichage",
+   "count": 3
+  },
+  {
+   "id": "etats",
+   "label": "États et progression",
+   "count": 4
+  },
+  {
+   "id": "fenetres",
+   "label": "Visites guidées",
+   "count": 2
+  },
+  {
+   "id": "ia",
+   "label": "Interfaces IA",
+   "count": 4
+  },
+  {
+   "id": "animations",
+   "label": "Effets animés",
+   "count": 6
+  },
+  {
+   "id": "tableaux",
+   "label": "Tableaux de bord",
+   "count": 8
+  },
+  {
+   "id": "pages-ia",
+   "label": "Pages IA",
+   "count": 3
+  },
+  {
+   "id": "connexion",
+   "label": "Connexion et inscription",
+   "count": 3
+  },
+  {
+   "id": "accueil",
+   "label": "Premiers pas",
+   "count": 2
+  },
+  {
+   "id": "reglages",
+   "label": "Réglages",
+   "count": 6
+  },
+  {
+   "id": "marketing",
+   "label": "Pages marketing",
+   "count": 7
+  },
+  {
+   "id": "commerce",
+   "label": "Commerce et finance",
+   "count": 4
+  },
+  {
+   "id": "agenda",
+   "label": "Agenda et réservations",
+   "count": 4
+  },
+  {
+   "id": "espace",
+   "label": "Espace de travail",
+   "count": 9
+  }
+ ],
+ "items": [
+  {
+   "slug": "agent-steps",
+   "name": "vip-agent-steps",
+   "title": "Étapes d'un agent",
+   "description": "Les étapes d'un agent IA, celle en cours animée, les autres cochées.",
+   "category": "ia",
+   "file": "ui/agent-steps.tsx",
+   "files": [
+    "ui/agent-steps.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "AgentSteps",
+   "dependencies": [
+    "react-aria-components",
+    "tailwindcss-react-aria-components",
+    "lucide-react"
+   ],
+   "needs": [
+    "collapsible-panel",
+    "disclosure",
+    "spinner",
+    "text-shimmer",
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-raisonnement"
+  },
+  {
+   "slug": "attachment",
+   "name": "vip-attachment",
+   "title": "Pièces jointes",
+   "description": "Une zone qui reçoit des fichiers et les liste avec leur progression.",
+   "category": "formulaires",
+   "file": "ui/attachment.tsx",
+   "files": [
+    "ui/attachment.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "Attachment",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [
+    "button",
+    "motion",
+    "progress-bar",
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-fichiers"
+  },
+  {
+   "slug": "code-block",
+   "name": "vip-code-block",
+   "title": "Bloc de code",
+   "description": "Du code avec numéros de ligne, retour à la ligne et bouton de copie.",
+   "category": "affichage",
+   "file": "ui/code-block.tsx",
+   "files": [
+    "ui/code-block.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "CodeBlock",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [
+    "button",
+    "copy-button",
+    "icon-swap",
+    "motion",
+    "toggle-button",
+    "utils"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-code"
+  },
+  {
+   "slug": "color-field",
+   "name": "vip-color-field",
+   "title": "Champ de couleur",
+   "description": "Un champ qui accepte un code hexadécimal et le corrige à la sortie du champ.",
+   "category": "couleurs",
+   "file": "ui/color-field.tsx",
+   "files": [
+    "ui/color-field.tsx"
+   ],
+   "exportName": "ColorField",
+   "dependencies": [
+    "react-aria-components",
+    "tailwindcss-react-aria-components"
+   ],
+   "needs": [
+    "field-styles",
+    "size",
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-couleurs"
+  },
+  {
+   "slug": "color-picker",
+   "name": "vip-color-picker",
+   "title": "Sélecteur de couleur",
+   "description": "Une zone saturation et luminosité, un curseur de teinte et le code hexadécimal, au clavier comme à la souris.",
+   "category": "couleurs",
+   "file": "ui/color-picker.tsx",
+   "files": [
+    "ui/color-picker.tsx"
+   ],
+   "exportName": "ColorPicker",
+   "dependencies": [
+    "react-aria-components",
+    "tailwindcss-react-aria-components"
+   ],
+   "needs": [
+    "button",
+    "color-field",
+    "color-swatch",
+    "color-thumb",
+    "input-group",
+    "popover",
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-couleurs"
+  },
+  {
+   "slug": "color-swatch-picker",
+   "name": "vip-color-swatch-picker",
+   "title": "Choix parmi des pastilles",
+   "description": "Une rangée de pastilles de couleur, une seule choisie, navigable au clavier.",
+   "category": "couleurs",
+   "file": "ui/color-swatch-picker.tsx",
+   "files": [
+    "ui/color-swatch-picker.tsx"
+   ],
+   "exportName": "ColorSwatchPicker",
+   "dependencies": [
+    "react-aria-components",
+    "tailwindcss-react-aria-components"
+   ],
+   "needs": [
+    "color-swatch",
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-couleurs"
+  },
+  {
+   "slug": "color-wheel",
+   "name": "vip-color-wheel",
+   "title": "Roue chromatique",
+   "description": "Une roue de teinte qu'on fait tourner à la souris ou aux flèches du clavier.",
+   "category": "couleurs",
+   "file": "ui/color-wheel.tsx",
+   "files": [
+    "ui/color-wheel.tsx"
+   ],
+   "exportName": "ColorWheel",
+   "dependencies": [
+    "react-aria-components",
+    "tailwindcss-react-aria-components"
+   ],
+   "needs": [
+    "color-thumb",
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-couleurs"
+  },
+  {
+   "slug": "combo-box",
+   "name": "vip-combo-box",
+   "title": "Liste avec recherche",
+   "description": "Un champ qui filtre la liste pendant la frappe, puis sélectionne.",
+   "category": "formulaires",
+   "file": "ui/combo-box.tsx",
+   "files": [
+    "ui/combo-box.tsx"
+   ],
+   "exportName": "ComboBox",
+   "dependencies": [
+    "react-aria-components",
+    "tailwindcss-react-aria-components",
+    "lucide-react"
+   ],
+   "needs": [
+    "field-styles",
+    "item-highlight",
+    "list-box",
+    "popover",
+    "size",
+    "tag-group",
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-listes"
+  },
+  {
+   "slug": "copy-button",
+   "name": "vip-copy-button",
+   "title": "Copier une référence",
+   "description": "Une valeur et son bouton de copie, qui confirme la copie.",
+   "category": "actions",
+   "file": "ui/copy-button.tsx",
+   "files": [
+    "ui/copy-button.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "CopyButton",
+   "dependencies": [
+    "motion",
+    "react-aria-components",
+    "tailwindcss-react-aria-components",
+    "lucide-react"
+   ],
+   "needs": [
+    "button",
+    "button-styles",
+    "motion",
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-code"
+  },
+  {
+   "slug": "date-field",
+   "name": "vip-date-field",
+   "title": "Date segmentée",
+   "description": "Jour, mois et année en segments qu'on règle au clavier, sans calendrier.",
+   "category": "dates",
+   "file": "ui/date-field.tsx",
+   "files": [
+    "ui/date-field.tsx"
+   ],
+   "exportName": "DateField",
+   "dependencies": [
+    "@internationalized/date",
+    "react-aria-components",
+    "tailwindcss-react-aria-components"
+   ],
+   "needs": [
+    "date-segment",
+    "field-styles",
+    "size",
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "c-selecteurs"
+  },
+  {
+   "slug": "drop-zone",
+   "name": "vip-drop-zone",
+   "title": "Zone de dépôt",
+   "description": "Glisser des fichiers ou les choisir, avec les types acceptés.",
+   "category": "formulaires",
+   "file": "ui/drop-zone.tsx",
+   "files": [
+    "ui/drop-zone.tsx"
+   ],
+   "exportName": "DropZone",
+   "dependencies": [
+    "react-aria",
+    "react-aria-components",
+    "tailwindcss-react-aria-components",
+    "lucide-react"
+   ],
+   "needs": [
+    "button",
+    "file-trigger",
+    "motion",
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-fichiers"
+  },
+  {
+   "slug": "empty-state",
+   "name": "vip-empty-state",
+   "title": "État vide",
+   "description": "Un message, son icône et l'action qui remplit la page.",
+   "category": "etats",
+   "file": "ui/empty-state.tsx",
+   "files": [
+    "ui/empty-state.tsx"
+   ],
+   "exportName": "EmptyState",
+   "dependencies": [],
+   "needs": [
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-vides"
+  },
+  {
+   "slug": "grid-list",
+   "name": "vip-grid-list",
+   "title": "Liste à cartes sélectionnables",
+   "description": "Des lignes qu'on sélectionne, qu'on parcourt aux flèches et qui portent une action.",
+   "category": "listes",
+   "file": "ui/grid-list.tsx",
+   "files": [
+    "ui/grid-list.tsx"
+   ],
+   "exportName": "GridList",
+   "dependencies": [
+    "react-aria-components",
+    "tailwindcss-react-aria-components"
+   ],
+   "needs": [
+    "item-highlight",
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-bento"
+  },
+  {
+   "slug": "highlighter",
+   "name": "vip-highlighter",
+   "title": "Surligneur animé",
+   "description": "Un passage de texte surligné d'un trait qui se dessine.",
+   "category": "animations",
+   "file": "ui/highlighter.tsx",
+   "files": [
+    "ui/highlighter.tsx"
+   ],
+   "exportName": "Highlighter",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "hooks",
+    "utils"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-listes"
+  },
+  {
+   "slug": "layout-morph",
+   "name": "vip-layout-morph",
+   "title": "Panneau qui se déploie",
+   "description": "Un bouton qui devient un panneau, et revient, en un seul mouvement.",
+   "category": "animations",
+   "file": "ui/layout-morph.tsx",
+   "files": [
+    "ui/layout-morph.tsx"
+   ],
+   "exportName": "LayoutMorph",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "motion",
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-bento"
+  },
+  {
+   "slug": "lightbox",
+   "name": "vip-lightbox",
+   "title": "Visionneuse d'images",
+   "description": "Une grille de vignettes qui s'ouvre en grand, avec légendes, flèches du clavier et fermeture à Échap.",
+   "category": "fenetres",
+   "file": "ui/lightbox.tsx",
+   "files": [
+    "ui/lightbox.tsx"
+   ],
+   "exportName": "Lightbox",
+   "dependencies": [
+    "react-aria",
+    "react-aria-components",
+    "tailwindcss-react-aria-components",
+    "lucide-react"
+   ],
+   "needs": [
+    "button",
+    "carousel",
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "m-images"
+  },
+  {
+   "slug": "list-box",
+   "name": "vip-list-box",
+   "title": "Liste de choix",
+   "description": "Une liste où l'on choisit une ou plusieurs options, au clavier.",
+   "category": "listes",
+   "file": "ui/list-box.tsx",
+   "files": [
+    "ui/list-box.tsx"
+   ],
+   "exportName": "ListBox",
+   "dependencies": [
+    "react-aria-components",
+    "tailwindcss-react-aria-components"
+   ],
+   "needs": [
+    "item-highlight",
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-listes"
+  },
+  {
+   "slug": "meter",
+   "name": "vip-meter",
+   "title": "Jauge de quota",
+   "description": "Une quantité utilisée sur un total, et son réglage.",
+   "category": "etats",
+   "file": "ui/meter.tsx",
+   "files": [
+    "ui/meter.tsx"
+   ],
+   "exportName": "Meter",
+   "dependencies": [
+    "react-aria-components",
+    "tailwindcss-react-aria-components"
+   ],
+   "needs": [
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-progression"
+  },
+  {
+   "slug": "number-field",
+   "name": "vip-number-field",
+   "title": "Champ numérique à pas",
+   "description": "Un nombre borné qu'on change avec les boutons, les flèches ou la molette.",
+   "category": "formulaires",
+   "file": "ui/number-field.tsx",
+   "files": [
+    "ui/number-field.tsx"
+   ],
+   "exportName": "NumberField",
+   "dependencies": [
+    "react-aria-components",
+    "tailwindcss-react-aria-components",
+    "lucide-react"
+   ],
+   "needs": [
+    "field-styles",
+    "size",
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-nombres"
+  },
+  {
+   "slug": "password-field",
+   "name": "vip-password-field",
+   "title": "Mot de passe à afficher",
+   "description": "Un champ de mot de passe avec un bouton pour montrer ou cacher la saisie.",
+   "category": "formulaires",
+   "file": "ui/password-field.tsx",
+   "files": [
+    "ui/password-field.tsx"
+   ],
+   "exportName": "PasswordField",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "input-group",
+    "text-field",
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-code"
+  },
+  {
+   "slug": "presence-list",
+   "name": "vip-presence-list",
+   "title": "Liste qui se réordonne",
+   "description": "Des lignes qui montent ou descendent en glissant à leur nouvelle place.",
+   "category": "animations",
+   "file": "ui/presence-list.tsx",
+   "files": [
+    "ui/presence-list.tsx"
+   ],
+   "exportName": "PresenceList",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "motion",
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "col-commentaires"
+  },
+  {
+   "slug": "progress-bar",
+   "name": "vip-progress-bar",
+   "title": "Barres de progression",
+   "description": "Une progression mesurée et une progression indéterminée.",
+   "category": "etats",
+   "file": "ui/progress-bar.tsx",
+   "files": [
+    "ui/progress-bar.tsx"
+   ],
+   "exportName": "ProgressBar",
+   "dependencies": [
+    "react-aria-components",
+    "tailwindcss-react-aria-components"
+   ],
+   "needs": [
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-progression"
+  },
+  {
+   "slug": "rating-input",
+   "name": "vip-rating-input",
+   "title": "Note en étoiles",
+   "description": "Une note de une à cinq étoiles, au clavier comme à la souris.",
+   "category": "formulaires",
+   "file": "ui/rating-input.tsx",
+   "files": [
+    "ui/rating-input.tsx"
+   ],
+   "exportName": "RatingInput",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [
+    "motion",
+    "radio-group",
+    "size",
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-notation"
+  },
+  {
+   "slug": "reasoning",
+   "name": "vip-reasoning",
+   "title": "Raisonnement repliable",
+   "description": "Le raisonnement d'un modèle, déroulé en direct puis replié.",
+   "category": "ia",
+   "file": "ui/reasoning.tsx",
+   "files": [
+    "ui/reasoning.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "Reasoning",
+   "dependencies": [
+    "react-aria-components",
+    "tailwindcss-react-aria-components",
+    "lucide-react"
+   ],
+   "needs": [
+    "collapsible-panel",
+    "disclosure",
+    "text-shimmer",
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-raisonnement"
+  },
+  {
+   "slug": "response",
+   "name": "vip-response",
+   "title": "Réponse en flux",
+   "description": "Une réponse qui s'écrit mot à mot, avec copier et relancer.",
+   "category": "ia",
+   "file": "ui/response.tsx",
+   "files": [
+    "ui/response.tsx"
+   ],
+   "exportName": "Response",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-raisonnement"
+  },
+  {
+   "slug": "scroll-fade",
+   "name": "vip-scroll-fade",
+   "title": "Fondu au défilement",
+   "description": "Les bords d'une liste s'estompent tant qu'il reste du contenu à voir.",
+   "category": "affichage",
+   "file": "ui/scroll-fade.tsx",
+   "files": [
+    "ui/scroll-fade.tsx"
+   ],
+   "exportName": "ScrollFade",
+   "dependencies": [],
+   "needs": [
+    "utils"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-bento"
+  },
+  {
+   "slug": "segmented-control",
+   "name": "vip-segmented-control",
+   "title": "Contrôle segmenté",
+   "description": "Trois choix exclusifs, la pastille glisse vers celui qu'on choisit.",
+   "category": "formulaires",
+   "file": "ui/segmented-control.tsx",
+   "files": [
+    "ui/segmented-control.tsx",
+    "kit/tv.ts"
+   ],
+   "exportName": "SegmentedControl",
+   "dependencies": [
+    "react-aria-components",
+    "tailwindcss-react-aria-components",
+    "motion",
+    "class-variance-authority",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "button-styles",
+    "motion",
+    "size"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-segmentes"
+  },
+  {
+   "slug": "slider",
+   "name": "vip-slider",
+   "title": "Curseur",
+   "description": "Une valeur choisie sur une piste, affichée à côté de son libellé.",
+   "category": "formulaires",
+   "file": "ui/slider.tsx",
+   "files": [
+    "ui/slider.tsx"
+   ],
+   "exportName": "Slider",
+   "dependencies": [
+    "react-aria-components",
+    "tailwindcss-react-aria-components"
+   ],
+   "needs": [
+    "field-styles",
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-curseurs"
+  },
+  {
+   "slug": "stepper",
+   "name": "vip-stepper",
+   "title": "Étapes d'un formulaire",
+   "description": "Les étapes numérotées d'un parcours, avec précédent et suivant.",
+   "category": "etats",
+   "file": "ui/stepper.tsx",
+   "files": [
+    "ui/stepper.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "Stepper",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [
+    "motion",
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-formulaires"
+  },
+  {
+   "slug": "tag-group",
+   "name": "vip-tag-group",
+   "title": "Étiquettes amovibles",
+   "description": "Des étiquettes qu'on retire une à une, à la souris ou au clavier.",
+   "category": "listes",
+   "file": "ui/tag-group.tsx",
+   "files": [
+    "ui/tag-group.tsx"
+   ],
+   "exportName": "TagGroup",
+   "dependencies": [
+    "motion",
+    "react-aria-components",
+    "tailwindcss-react-aria-components",
+    "lucide-react"
+   ],
+   "needs": [
+    "field-styles",
+    "hooks",
+    "motion",
+    "size",
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-etiquettes"
+  },
+  {
+   "slug": "text-loop",
+   "name": "vip-text-loop",
+   "title": "Mot qui défile",
+   "description": "Un mot qui change en boucle dans une phrase.",
+   "category": "animations",
+   "file": "ui/text-loop.tsx",
+   "files": [
+    "ui/text-loop.tsx"
+   ],
+   "exportName": "TextLoop",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "text-swap"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "text-shimmer",
+   "name": "vip-text-shimmer",
+   "title": "Texte en attente",
+   "description": "Un reflet passe sur le texte pendant qu'une tâche tourne.",
+   "category": "animations",
+   "file": "ui/text-shimmer.tsx",
+   "files": [
+    "ui/text-shimmer.tsx"
+   ],
+   "exportName": "TextShimmer",
+   "dependencies": [],
+   "needs": [
+    "motion",
+    "utils"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "text-swap",
+   "name": "vip-text-swap",
+   "title": "Titre qui change",
+   "description": "Un titre remplacé par le suivant au clic, lettre par lettre.",
+   "category": "animations",
+   "file": "ui/text-swap.tsx",
+   "files": [
+    "ui/text-swap.tsx"
+   ],
+   "exportName": "TextSwap",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "motion",
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "time-field",
+   "name": "vip-time-field",
+   "title": "Heure segmentée",
+   "description": "Heures et minutes en segments, au format de la langue de l'utilisateur.",
+   "category": "dates",
+   "file": "ui/time-field.tsx",
+   "files": [
+    "ui/time-field.tsx"
+   ],
+   "exportName": "TimeField",
+   "dependencies": [
+    "@internationalized/date",
+    "react-aria-components",
+    "tailwindcss-react-aria-components"
+   ],
+   "needs": [
+    "date-segment",
+    "field-styles",
+    "size",
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "c-selecteurs"
+  },
+  {
+   "slug": "timeline",
+   "name": "vip-timeline",
+   "title": "Chronologie",
+   "description": "Des étapes datées, chacune avec son état.",
+   "category": "affichage",
+   "file": "ui/timeline.tsx",
+   "files": [
+    "ui/timeline.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "Timeline",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-chronologies"
+  },
+  {
+   "slug": "tool-call",
+   "name": "vip-tool-call",
+   "title": "Appel d'outil",
+   "description": "Le nom de l'outil, son entrée et sa sortie, dans un bloc repliable.",
+   "category": "ia",
+   "file": "ui/tool-call.tsx",
+   "files": [
+    "ui/tool-call.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "ToolCall",
+   "dependencies": [
+    "motion",
+    "react-aria-components",
+    "tailwindcss-react-aria-components",
+    "lucide-react"
+   ],
+   "needs": [
+    "collapsible-panel",
+    "disclosure",
+    "motion",
+    "spinner",
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-raisonnement"
+  },
+  {
+   "slug": "tour",
+   "name": "vip-tour",
+   "title": "Visite guidée",
+   "description": "Des bulles qui présentent l'interface étape par étape, en éclairant chaque zone.",
+   "category": "fenetres",
+   "file": "ui/tour.tsx",
+   "files": [
+    "ui/tour.tsx"
+   ],
+   "exportName": "Tour",
+   "dependencies": [
+    "motion",
+    "react-aria",
+    "react-aria-components",
+    "tailwindcss-react-aria-components"
+   ],
+   "needs": [
+    "button",
+    "layout-morph",
+    "motion",
+    "popover",
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-etapes"
+  },
+  {
+   "slug": "tree",
+   "name": "vip-tree",
+   "title": "Arborescence",
+   "description": "Dossiers et fichiers qu'on déplie, parcourt aux flèches et sélectionne.",
+   "category": "listes",
+   "file": "ui/tree.tsx",
+   "files": [
+    "ui/tree.tsx"
+   ],
+   "exportName": "Tree",
+   "dependencies": [
+    "motion",
+    "react-aria-components",
+    "tailwindcss-react-aria-components",
+    "lucide-react"
+   ],
+   "needs": [
+    "checkbox",
+    "hooks",
+    "item-highlight",
+    "motion",
+    "spinner",
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-arbres"
+  },
+  {
+   "slug": "dashboard-01",
+   "name": "vip-dashboard-01",
+   "title": "Tableau de bord boutique",
+   "description": "Ventes, commandes, panier moyen, ventes du mois et canaux, avec barre latérale.",
+   "category": "tableaux",
+   "file": "blocks/dashboard-01/app-sidebar.tsx",
+   "files": [
+    "blocks/dashboard-01/app-sidebar.tsx",
+    "blocks/dashboard-01/dashboard.tsx",
+    "blocks/dashboard-01/data.ts",
+    "blocks/dashboard-01/notifications.tsx",
+    "blocks/dashboard-01/recent-orders.tsx",
+    "blocks/dashboard-01/revenue-chart.tsx",
+    "blocks/dashboard-01/search-command.tsx",
+    "blocks/dashboard-01/side-panels.tsx",
+    "blocks/dashboard-01/top-products.tsx"
+   ],
+   "exportName": "AppSidebar",
+   "dependencies": [
+    "@tanstack/charts",
+    "lucide-react"
+   ],
+   "needs": [
+    "alert",
+    "avatar",
+    "badge",
+    "button",
+    "card",
+    "chart",
+    "command-palette",
+    "data-table",
+    "kbd-code",
+    "menu",
+    "meter",
+    "popover",
+    "progress-bar",
+    "separator",
+    "sidebar",
+    "stat",
+    "table",
+    "toast",
+    "toggle-button",
+    "toggle-button-group",
+    "tooltip",
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-tableaux-de-bord"
+  },
+  {
+   "slug": "stats-01",
+   "name": "vip-stats-01",
+   "title": "Indicateurs avec courbes",
+   "description": "Quatre indicateurs, leur évolution et une courbe chacun, sur 7, 30 ou 90 jours.",
+   "category": "tableaux",
+   "file": "blocks/stats-01/stats-cards.tsx",
+   "files": [
+    "blocks/stats-01/data.ts",
+    "blocks/stats-01/stats-cards.tsx",
+    "blocks/stats-01/stats-page.tsx"
+   ],
+   "exportName": "StatsCards",
+   "dependencies": [
+    "@tanstack/charts"
+   ],
+   "needs": [
+    "animated-number",
+    "chart",
+    "stat",
+    "toggle-button",
+    "toggle-button-group"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-chiffres"
+  },
+  {
+   "slug": "dashboard-02",
+   "name": "vip-dashboard-02",
+   "title": "Tableau de bord SaaS",
+   "description": "Revenu récurrent, nouveaux clients, conversion, courbe de revenu et objectif du trimestre.",
+   "category": "tableaux",
+   "file": "blocks/dashboard-02/accounts-table.tsx",
+   "files": [
+    "blocks/dashboard-02/accounts-table.tsx",
+    "blocks/dashboard-02/analytics-charts.tsx",
+    "blocks/dashboard-02/dashboard.tsx",
+    "blocks/dashboard-02/data.ts"
+   ],
+   "exportName": "AccountsTable",
+   "dependencies": [
+    "@internationalized/date",
+    "@tanstack/charts",
+    "react-aria-components",
+    "tailwindcss-react-aria-components",
+    "lucide-react"
+   ],
+   "needs": [
+    "animated-number",
+    "avatar",
+    "badge",
+    "button",
+    "card",
+    "chart",
+    "data-table",
+    "date-range-picker",
+    "progress-ring",
+    "select",
+    "separator",
+    "skeleton",
+    "stat",
+    "tabs",
+    "toast"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-tableaux-de-bord"
+  },
+  {
+   "slug": "status-01",
+   "name": "vip-status-01",
+   "title": "Page d'état des services",
+   "description": "Incident en cours, maintenance prévue et disponibilité de chaque service sur 90 jours.",
+   "category": "tableaux",
+   "file": "blocks/status-01/service-uptime.tsx",
+   "files": [
+    "blocks/status-01/data.ts",
+    "blocks/status-01/service-uptime.tsx",
+    "blocks/status-01/status-page.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "ServiceUptime",
+   "dependencies": [
+    "@tanstack/charts",
+    "lucide-react"
+   ],
+   "needs": [
+    "alert",
+    "badge",
+    "button",
+    "card",
+    "chart",
+    "disclosure",
+    "form",
+    "text-field",
+    "timeline",
+    "toast",
+    "toggle-button",
+    "toggle-button-group"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-tableaux-de-bord"
+  },
+  {
+   "slug": "dashboard-03",
+   "name": "vip-dashboard-03",
+   "title": "Observabilité",
+   "description": "Requêtes, erreurs, latence, alertes et changements récents d'une plateforme.",
+   "category": "tableaux",
+   "file": "blocks/dashboard-03/activity-panels.tsx",
+   "files": [
+    "blocks/dashboard-03/activity-panels.tsx",
+    "blocks/dashboard-03/data.ts",
+    "blocks/dashboard-03/observability.tsx",
+    "blocks/dashboard-03/services-table.tsx",
+    "blocks/dashboard-03/time-chart.tsx"
+   ],
+   "exportName": "AlertsCard",
+   "dependencies": [
+    "@tanstack/charts",
+    "lucide-react"
+   ],
+   "needs": [
+    "alert",
+    "avatar",
+    "badge",
+    "button",
+    "card",
+    "chart",
+    "data-table",
+    "segmented-control",
+    "stat",
+    "switch",
+    "timeline"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-tableaux-de-bord"
+  },
+  {
+   "slug": "orders-01",
+   "name": "vip-orders-01",
+   "title": "Commandes d'une boutique",
+   "description": "Indicateurs, filtres par date, paiement et livraison, et la liste paginée des commandes.",
+   "category": "tableaux",
+   "file": "blocks/orders-01/order-details-sheet.tsx",
+   "files": [
+    "blocks/orders-01/data.ts",
+    "blocks/orders-01/order-details-sheet.tsx",
+    "blocks/orders-01/order-status.tsx",
+    "blocks/orders-01/orders-page.tsx"
+   ],
+   "exportName": "OrderDetailsSheet",
+   "dependencies": [
+    "@internationalized/date",
+    "react-aria-components",
+    "tailwindcss-react-aria-components",
+    "lucide-react"
+   ],
+   "needs": [
+    "avatar",
+    "badge",
+    "button",
+    "card",
+    "copy-button",
+    "data-table",
+    "date-range-picker",
+    "description-list",
+    "dialog",
+    "empty-state",
+    "link",
+    "menu",
+    "pagination",
+    "presence",
+    "search-field",
+    "select",
+    "sheet",
+    "stat",
+    "tag-group",
+    "toast",
+    "toolbar"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "co-produits"
+  },
+  {
+   "slug": "order-01",
+   "name": "vip-order-01",
+   "title": "Détail de commande",
+   "description": "Articles, totaux, livraison et fiche client d'une commande.",
+   "category": "tableaux",
+   "file": "blocks/order-01/order-detail.tsx",
+   "files": [
+    "blocks/order-01/data.ts",
+    "blocks/order-01/order-detail.tsx",
+    "blocks/order-01/refund-dialog.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "OrderDetail",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "alert",
+    "avatar",
+    "badge",
+    "breadcrumbs",
+    "button",
+    "button-group",
+    "button-link",
+    "card",
+    "copy-button",
+    "description-list",
+    "dialog",
+    "form",
+    "link",
+    "menu",
+    "meter",
+    "number-field",
+    "select",
+    "separator",
+    "table",
+    "text-area",
+    "timeline",
+    "toast"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "co-produits"
+  },
+  {
+   "slug": "logs-01",
+   "name": "vip-logs-01",
+   "title": "Journal des requêtes",
+   "description": "Requêtes par minute, erreurs et latence, avec le détail d'une requête dans un panneau redimensionnable.",
+   "category": "tableaux",
+   "file": "blocks/logs-01/log-explorer.tsx",
+   "files": [
+    "blocks/logs-01/data.ts",
+    "blocks/logs-01/log-explorer.tsx",
+    "blocks/logs-01/log-histogram.tsx"
+   ],
+   "exportName": "LogExplorer",
+   "dependencies": [
+    "@tanstack/charts",
+    "lucide-react"
+   ],
+   "needs": [
+    "badge",
+    "button",
+    "chart",
+    "code-block",
+    "copy-button",
+    "description-list",
+    "grid-list",
+    "hooks",
+    "resizable",
+    "scroll-area",
+    "search-field",
+    "sheet",
+    "stat",
+    "switch",
+    "toggle-button",
+    "toggle-button-group",
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "d-journaux"
+  },
+  {
+   "slug": "chat-01",
+   "name": "vip-chat-01",
+   "title": "Assistant avec sources",
+   "description": "Une conversation avec un assistant qui cite ses sources et propose la suite.",
+   "category": "pages-ia",
+   "file": "blocks/chat-01/chat.tsx",
+   "files": [
+    "blocks/chat-01/chat.tsx",
+    "blocks/chat-01/data.ts"
+   ],
+   "exportName": "AssistantChat",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "agent-steps",
+    "attachment",
+    "badge",
+    "button",
+    "conversation",
+    "copy-button",
+    "file-trigger",
+    "link",
+    "message",
+    "prompt-input",
+    "reasoning",
+    "response",
+    "select",
+    "skeleton",
+    "toast",
+    "tool-call"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-pages"
+  },
+  {
+   "slug": "agent-01",
+   "name": "vip-agent-01",
+   "title": "Exécution d'un agent",
+   "description": "Les étapes, les appels d'outils et le résultat d'un agent qui rapproche une facture.",
+   "category": "pages-ia",
+   "file": "blocks/agent-01/agent-run.tsx",
+   "files": [
+    "blocks/agent-01/agent-run.tsx",
+    "blocks/agent-01/data.ts"
+   ],
+   "exportName": "AgentRun",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "agent-steps",
+    "alert",
+    "badge",
+    "button",
+    "card",
+    "copy-button",
+    "description-list",
+    "disclosure",
+    "kbd-code",
+    "progress-ring",
+    "toast",
+    "tool-call"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-pages"
+  },
+  {
+   "slug": "ai-search-01",
+   "name": "vip-ai-search-01",
+   "title": "Recherche avec réponse",
+   "description": "Une recherche dans la documentation qui répond directement, avec la commande à lancer.",
+   "category": "pages-ia",
+   "file": "blocks/ai-search-01/ai-search.tsx",
+   "files": [
+    "blocks/ai-search-01/ai-search.tsx",
+    "blocks/ai-search-01/data.ts"
+   ],
+   "exportName": "AiSearch",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "autocomplete",
+    "badge",
+    "button",
+    "card",
+    "code-block",
+    "copy-button",
+    "link",
+    "list-box",
+    "response",
+    "search-field",
+    "skeleton",
+    "text-scramble"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-pages"
+  },
+  {
+   "slug": "signup-01",
+   "name": "vip-signup-01",
+   "title": "Création de compte",
+   "description": "Nom, e-mail, mot de passe, taille d'équipe et conditions.",
+   "category": "connexion",
+   "file": "blocks/signup-01/signup-form.tsx",
+   "files": [
+    "blocks/signup-01/signup-form.tsx",
+    "blocks/signup-01/signup-page.tsx"
+   ],
+   "exportName": "SignupForm",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "button",
+    "card",
+    "checkbox",
+    "form",
+    "layout-morph",
+    "link",
+    "meter",
+    "password-field",
+    "presence",
+    "select",
+    "spinner",
+    "text-field",
+    "text-swap",
+    "toast"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-connexion"
+  },
+  {
+   "slug": "verify-01",
+   "name": "vip-verify-01",
+   "title": "Code de vérification",
+   "description": "Six chiffres reçus par e-mail, collés ou tapés, avec le renvoi du code.",
+   "category": "connexion",
+   "file": "blocks/verify-01/verify-screen.tsx",
+   "files": [
+    "blocks/verify-01/verify-screen.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "VerifyScreen",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "alert",
+    "avatar",
+    "button",
+    "checkbox",
+    "form",
+    "layout-morph",
+    "link",
+    "otp-input",
+    "spinner",
+    "text-field",
+    "text-swap",
+    "toast"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-connexion"
+  },
+  {
+   "slug": "reset-01",
+   "name": "vip-reset-01",
+   "title": "Mot de passe oublié",
+   "description": "Demande de lien de réinitialisation, avec les étapes à côté.",
+   "category": "connexion",
+   "file": "blocks/reset-01/reset-screen.tsx",
+   "files": [
+    "blocks/reset-01/reset-screen.tsx"
+   ],
+   "exportName": "ResetScreen",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "button",
+    "form",
+    "layout-morph",
+    "link",
+    "spinner",
+    "text-field",
+    "text-swap",
+    "timeline",
+    "toast"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-connexion"
+  },
+  {
+   "slug": "onboarding-01",
+   "name": "vip-onboarding-01",
+   "title": "Configuration d'un espace",
+   "description": "Trois étapes pour nommer l'espace, inviter l'équipe et choisir ses sujets.",
+   "category": "accueil",
+   "file": "blocks/onboarding-01/setup-flow.tsx",
+   "files": [
+    "blocks/onboarding-01/setup-flow.tsx",
+    "blocks/onboarding-01/workspace-preview.tsx",
+    "blocks/onboarding-01/workspace.ts",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "SetupFlow",
+   "dependencies": [
+    "react-aria-components",
+    "tailwindcss-react-aria-components",
+    "lucide-react"
+   ],
+   "needs": [
+    "button",
+    "button-link",
+    "card",
+    "checkbox",
+    "checkbox-group",
+    "color-swatch-picker",
+    "form",
+    "input-group",
+    "layout-morph",
+    "stepper",
+    "text-field",
+    "toast",
+    "token-field",
+    "tour",
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-accueil"
+  },
+  {
+   "slug": "checklist-01",
+   "name": "vip-checklist-01",
+   "title": "Liste de démarrage",
+   "description": "Les premières tâches à faire, dépliables, avec leur état.",
+   "category": "accueil",
+   "file": "blocks/checklist-01/getting-started.tsx",
+   "files": [
+    "blocks/checklist-01/getting-started.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "GettingStarted",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "alert",
+    "avatar",
+    "badge",
+    "button",
+    "button-link",
+    "card",
+    "checkbox",
+    "disclosure",
+    "link",
+    "progress-ring",
+    "spinner",
+    "stagger-group",
+    "text-field",
+    "toast",
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-accueil"
+  },
+  {
+   "slug": "settings-01",
+   "name": "vip-settings-01",
+   "title": "Réglages du profil",
+   "description": "Photo, nom, poste, identifiant, bio et e-mail.",
+   "category": "reglages",
+   "file": "blocks/settings-01/profile-form.tsx",
+   "files": [
+    "blocks/settings-01/profile-form.tsx",
+    "blocks/settings-01/settings-page.tsx",
+    "blocks/settings-01/settings-shell.tsx",
+    "blocks/settings-01/timezones.ts",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "ProfileForm",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "avatar",
+    "badge",
+    "button",
+    "card",
+    "combo-box",
+    "file-trigger",
+    "form",
+    "icon-swap",
+    "input-group",
+    "presence",
+    "scroll-fade",
+    "select",
+    "spinner",
+    "text-area",
+    "text-field",
+    "text-swap",
+    "toggle-button",
+    "toggle-button-group",
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-reglages"
+  },
+  {
+   "slug": "settings-02",
+   "name": "vip-settings-02",
+   "title": "Réglages des notifications",
+   "description": "Chaque événement par canal, une pause générale et l'envoi par e-mail.",
+   "category": "reglages",
+   "file": "blocks/settings-02/notification-settings.tsx",
+   "files": [
+    "blocks/settings-02/notification-settings.tsx",
+    "blocks/settings-02/notifications-page.tsx",
+    "blocks/settings-02/settings-shell.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "NotificationSettings",
+   "dependencies": [
+    "@internationalized/date",
+    "lucide-react"
+   ],
+   "needs": [
+    "avatar",
+    "badge",
+    "card",
+    "checkbox",
+    "icon-swap",
+    "presence",
+    "radio-group",
+    "scroll-fade",
+    "spinner",
+    "switch",
+    "text-swap",
+    "time-field",
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-reglages"
+  },
+  {
+   "slug": "billing-01",
+   "name": "vip-billing-01",
+   "title": "Facturation",
+   "description": "Formule, consommation, moyen de paiement et événements par jour.",
+   "category": "reglages",
+   "file": "blocks/billing-01/billing-page.tsx",
+   "files": [
+    "blocks/billing-01/billing-page.tsx",
+    "blocks/billing-01/billing-settings.tsx",
+    "blocks/billing-01/confirm-plan-dialog.tsx",
+    "blocks/billing-01/payment-method-dialog.tsx",
+    "blocks/billing-01/settings-shell.tsx",
+    "blocks/billing-01/usage-chart.tsx"
+   ],
+   "exportName": "BillingPage",
+   "dependencies": [
+    "@tanstack/charts",
+    "lucide-react"
+   ],
+   "needs": [
+    "alert",
+    "animated-number",
+    "avatar",
+    "badge",
+    "button",
+    "card",
+    "chart",
+    "dialog",
+    "form",
+    "meter",
+    "presence",
+    "radio-group",
+    "scroll-fade",
+    "table",
+    "text-field",
+    "toast",
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-reglages"
+  },
+  {
+   "slug": "security-01",
+   "name": "vip-security-01",
+   "title": "Sécurité du compte",
+   "description": "Mot de passe, double authentification par QR code et code, sessions ouvertes et clés de secours.",
+   "category": "reglages",
+   "file": "blocks/security-01/password-card.tsx",
+   "files": [
+    "blocks/security-01/password-card.tsx",
+    "blocks/security-01/security-settings.tsx",
+    "blocks/security-01/sessions-card.tsx",
+    "blocks/security-01/settings-shell.tsx",
+    "blocks/security-01/two-step-card.tsx"
+   ],
+   "exportName": "PasswordCard",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "alert",
+    "animated-number",
+    "avatar",
+    "badge",
+    "button",
+    "card",
+    "checkbox",
+    "copy-button",
+    "dialog",
+    "form",
+    "kbd-code",
+    "layout-morph",
+    "menu",
+    "meter",
+    "otp-input",
+    "password-field",
+    "presence",
+    "qr-code",
+    "scroll-fade",
+    "spinner",
+    "switch",
+    "table",
+    "text-field",
+    "text-swap",
+    "toast",
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-reglages"
+  },
+  {
+   "slug": "appearance-01",
+   "name": "vip-appearance-01",
+   "title": "Apparence",
+   "description": "Thème clair, sombre ou système, couleur d'accent et taille du texte.",
+   "category": "reglages",
+   "file": "blocks/appearance-01/appearance-settings.tsx",
+   "files": [
+    "blocks/appearance-01/appearance-settings.tsx",
+    "blocks/appearance-01/settings-shell.tsx",
+    "blocks/appearance-01/site-theme.ts"
+   ],
+   "exportName": "AppearanceSettings",
+   "dependencies": [
+    "react-aria-components",
+    "tailwindcss-react-aria-components",
+    "lucide-react"
+   ],
+   "needs": [
+    "avatar",
+    "badge",
+    "button",
+    "card",
+    "color-field",
+    "color-picker",
+    "color-swatch",
+    "color-swatch-picker",
+    "color-wheel",
+    "radio-group",
+    "scroll-fade",
+    "size",
+    "slider",
+    "switch",
+    "toast",
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-reglages"
+  },
+  {
+   "slug": "api-keys-01",
+   "name": "vip-api-keys-01",
+   "title": "Clés d'API",
+   "description": "Les clés, leurs droits, leur usage et leur expiration, avec recherche.",
+   "category": "reglages",
+   "file": "blocks/api-keys-01/api-keys-settings.tsx",
+   "files": [
+    "blocks/api-keys-01/api-keys-settings.tsx",
+    "blocks/api-keys-01/settings-shell.tsx"
+   ],
+   "exportName": "ApiKeysSettings",
+   "dependencies": [
+    "@internationalized/date",
+    "lucide-react"
+   ],
+   "needs": [
+    "alert",
+    "avatar",
+    "badge",
+    "button",
+    "checkbox",
+    "checkbox-group",
+    "copy-button",
+    "date-picker",
+    "dialog",
+    "empty-state",
+    "form",
+    "kbd-code",
+    "menu",
+    "scroll-fade",
+    "search-field",
+    "select",
+    "spinner",
+    "table",
+    "text-field",
+    "toast",
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-reglages"
+  },
+  {
+   "slug": "landing-01",
+   "name": "vip-landing-01",
+   "title": "Page d'accueil produit",
+   "description": "Titre, aperçu du produit, défilé de clients, fonctionnalités et appel à l'action.",
+   "category": "marketing",
+   "file": "blocks/landing-01/feature-tabs.tsx",
+   "files": [
+    "blocks/landing-01/data.ts",
+    "blocks/landing-01/feature-tabs.tsx",
+    "blocks/landing-01/landing-page.tsx",
+    "blocks/landing-01/site-chrome.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "FeatureTabs",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "accordion",
+    "avatar",
+    "badge",
+    "button",
+    "button-link",
+    "form",
+    "link",
+    "marquee",
+    "menu",
+    "spinner",
+    "stagger-group",
+    "tabs",
+    "text-field",
+    "text-reveal",
+    "text-swap",
+    "toast",
+    "utils"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "co-produits"
+  },
+  {
+   "slug": "pricing-01",
+   "name": "vip-pricing-01",
+   "title": "Tarifs en trois formules",
+   "description": "Trois formules, au mois ou à l'année, avec leurs avantages.",
+   "category": "marketing",
+   "file": "blocks/pricing-01/pricing-page.tsx",
+   "files": [
+    "blocks/pricing-01/pricing-page.tsx",
+    "blocks/pricing-01/pricing-plans.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "PricingPage",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "animated-number",
+    "badge",
+    "button",
+    "toggle-button",
+    "toggle-button-group",
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-tarifs"
+  },
+  {
+   "slug": "changelog-01",
+   "name": "vip-changelog-01",
+   "title": "Journal des versions",
+   "description": "Les versions, leurs nouveautés, et un filtre par type.",
+   "category": "marketing",
+   "file": "blocks/changelog-01/changelog-page.tsx",
+   "files": [
+    "blocks/changelog-01/changelog-page.tsx",
+    "blocks/changelog-01/data.ts",
+    "blocks/changelog-01/site-chrome.tsx"
+   ],
+   "exportName": "ChangelogPage",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "badge",
+    "button",
+    "button-link",
+    "card",
+    "empty-state",
+    "menu",
+    "search-field",
+    "tag-group",
+    "timeline"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-changelog"
+  },
+  {
+   "slug": "contact-01",
+   "name": "vip-contact-01",
+   "title": "Contacter l'équipe",
+   "description": "Un formulaire de projet, les étapes de la réponse et les contacts directs.",
+   "category": "marketing",
+   "file": "blocks/contact-01/contact-page.tsx",
+   "files": [
+    "blocks/contact-01/contact-page.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "ContactPage",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "alert",
+    "avatar",
+    "badge",
+    "button",
+    "button-link",
+    "card",
+    "checkbox",
+    "description-list",
+    "fieldset",
+    "form",
+    "native-select",
+    "radio-group",
+    "spinner",
+    "text-area",
+    "text-field",
+    "toast"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-contact"
+  },
+  {
+   "slug": "not-found-01",
+   "name": "vip-not-found-01",
+   "title": "Page introuvable",
+   "description": "Une page 404 avec recherche, liens utiles et articles populaires.",
+   "category": "marketing",
+   "file": "blocks/not-found-01/not-found-page.tsx",
+   "files": [
+    "blocks/not-found-01/articles.ts",
+    "blocks/not-found-01/not-found-page.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "NotFoundPage",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "button",
+    "button-link",
+    "card",
+    "dialog",
+    "empty-state",
+    "search-field",
+    "text-scramble",
+    "toast"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-erreurs"
+  },
+  {
+   "slug": "help-01",
+   "name": "vip-help-01",
+   "title": "Centre d'aide",
+   "description": "Recherche, catégories et un article mis en forme par la feuille typographie.",
+   "category": "marketing",
+   "file": "blocks/help-01/article-sheet.tsx",
+   "files": [
+    "blocks/help-01/article-sheet.tsx",
+    "blocks/help-01/contact-dialog.tsx",
+    "blocks/help-01/data.ts",
+    "blocks/help-01/help-center.tsx"
+   ],
+   "exportName": "ArticleSheet",
+   "dependencies": [
+    "react-aria-components",
+    "tailwindcss-react-aria-components",
+    "lucide-react"
+   ],
+   "needs": [
+    "accordion",
+    "button",
+    "button-link",
+    "dialog",
+    "empty-state",
+    "form",
+    "search-field",
+    "select",
+    "sheet",
+    "text-area",
+    "text-field",
+    "toast"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-aide"
+  },
+  {
+   "slug": "article-01",
+   "name": "vip-article-01",
+   "title": "Article de blog",
+   "description": "Un article long avec sommaire, graphique et la feuille typographie.",
+   "category": "marketing",
+   "file": "blocks/article-01/blog-article.tsx",
+   "files": [
+    "blocks/article-01/blog-article.tsx",
+    "blocks/article-01/latency-chart.tsx"
+   ],
+   "exportName": "BlogArticle",
+   "dependencies": [
+    "@tanstack/charts",
+    "lucide-react"
+   ],
+   "needs": [
+    "alert",
+    "avatar",
+    "badge",
+    "button",
+    "button-link",
+    "chart",
+    "code-block",
+    "copy-button",
+    "form",
+    "text-field",
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-blog"
+  },
+  {
+   "slug": "product-01",
+   "name": "vip-product-01",
+   "title": "Fiche produit",
+   "description": "Galerie d'images, variantes, quantité et ajout au panier.",
+   "category": "commerce",
+   "file": "blocks/product-01/cart-sheet.tsx",
+   "files": [
+    "blocks/product-01/cart-sheet.tsx",
+    "blocks/product-01/data.ts",
+    "blocks/product-01/product-art.tsx",
+    "blocks/product-01/product-page.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "CartSheet",
+   "dependencies": [
+    "react-aria-components",
+    "tailwindcss-react-aria-components",
+    "lucide-react"
+   ],
+   "needs": [
+    "accordion",
+    "avatar",
+    "badge",
+    "breadcrumbs",
+    "button",
+    "button-link",
+    "carousel",
+    "color-swatch-picker",
+    "description-list",
+    "empty-state",
+    "lightbox",
+    "number-field",
+    "rating-input",
+    "sheet",
+    "tabs",
+    "toast",
+    "toggle-button",
+    "toggle-button-group",
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "co-produits"
+  },
+  {
+   "slug": "checkout-01",
+   "name": "vip-checkout-01",
+   "title": "Paiement en étapes",
+   "description": "Panier, contact, livraison et paiement, une étape à la fois.",
+   "category": "commerce",
+   "file": "blocks/checkout-01/checkout-page.tsx",
+   "files": [
+    "blocks/checkout-01/checkout-page.tsx",
+    "blocks/checkout-01/data.ts",
+    "blocks/checkout-01/line-mark.tsx",
+    "blocks/checkout-01/order-summary.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "CheckoutPage",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "alert",
+    "breadcrumbs",
+    "button",
+    "button-link",
+    "checkbox",
+    "combo-box",
+    "copy-button",
+    "description-list",
+    "fieldset",
+    "form",
+    "input-group",
+    "radio-group",
+    "select",
+    "spinner",
+    "stepper",
+    "text-field",
+    "toast",
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "co-paiement"
+  },
+  {
+   "slug": "invoice-01",
+   "name": "vip-invoice-01",
+   "title": "Éditeur de facture",
+   "description": "Client, dates, lignes, remise, taxe et notes, avec l'aperçu.",
+   "category": "commerce",
+   "file": "blocks/invoice-01/invoice-editor.tsx",
+   "files": [
+    "blocks/invoice-01/data.ts",
+    "blocks/invoice-01/invoice-editor.tsx",
+    "blocks/invoice-01/invoice-preview.tsx"
+   ],
+   "exportName": "InvoiceEditor",
+   "dependencies": [
+    "@internationalized/date",
+    "lucide-react"
+   ],
+   "needs": [
+    "alert",
+    "badge",
+    "button",
+    "checkbox",
+    "combo-box",
+    "date-picker",
+    "dialog",
+    "form",
+    "number-field",
+    "segmented-control",
+    "select",
+    "text-area",
+    "text-field",
+    "toast",
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "co-factures"
+  },
+  {
+   "slug": "customers-01",
+   "name": "vip-customers-01",
+   "title": "Fiches clients",
+   "description": "La liste des clients et une fiche aux champs modifiables sur place.",
+   "category": "commerce",
+   "file": "blocks/customers-01/activity-feed.tsx",
+   "files": [
+    "blocks/customers-01/activity-feed.tsx",
+    "blocks/customers-01/customer-profile.tsx",
+    "blocks/customers-01/data.ts",
+    "blocks/customers-01/email-dialog.tsx"
+   ],
+   "exportName": "ActivityFeed",
+   "dependencies": [
+    "react-aria-components",
+    "tailwindcss-react-aria-components",
+    "lucide-react"
+   ],
+   "needs": [
+    "avatar",
+    "badge",
+    "button",
+    "card",
+    "combo-box",
+    "description-list",
+    "dialog",
+    "empty-state",
+    "form",
+    "inline-edit",
+    "menu",
+    "meter",
+    "stat",
+    "switch",
+    "table",
+    "tag-group",
+    "text-area",
+    "text-field",
+    "toast",
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "col-crm"
+  },
+  {
+   "slug": "booking-01",
+   "name": "vip-booking-01",
+   "title": "Prise de rendez-vous",
+   "description": "Un jour, un créneau, un fuseau horaire, puis la confirmation.",
+   "category": "agenda",
+   "file": "blocks/booking-01/booking-page.tsx",
+   "files": [
+    "blocks/booking-01/booking-page.tsx",
+    "blocks/booking-01/data.ts",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "BookingPage",
+   "dependencies": [
+    "@internationalized/date",
+    "react-aria-components",
+    "tailwindcss-react-aria-components",
+    "lucide-react"
+   ],
+   "needs": [
+    "avatar",
+    "badge",
+    "button",
+    "calendar",
+    "card",
+    "combo-box",
+    "form",
+    "presence",
+    "separator",
+    "text-area",
+    "text-field",
+    "toast",
+    "toggle-button",
+    "toggle-button-group"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "c-reservation"
+  },
+  {
+   "slug": "availability-01",
+   "name": "vip-availability-01",
+   "title": "Disponibilités",
+   "description": "Horaires de chaque jour de la semaine et jours de fermeture.",
+   "category": "agenda",
+   "file": "blocks/availability-01/availability-page.tsx",
+   "files": [
+    "blocks/availability-01/availability-page.tsx",
+    "blocks/availability-01/data.ts",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "AvailabilityPage",
+   "dependencies": [
+    "@internationalized/date",
+    "react-aria-components",
+    "tailwindcss-react-aria-components",
+    "lucide-react"
+   ],
+   "needs": [
+    "alert",
+    "avatar",
+    "badge",
+    "button",
+    "card",
+    "date-field",
+    "empty-state",
+    "presence",
+    "presence-list",
+    "range-calendar",
+    "separator",
+    "switch",
+    "text-field",
+    "time-field",
+    "toast"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "c-reservation"
+  },
+  {
+   "slug": "calendar-01",
+   "name": "vip-calendar-01",
+   "title": "Agenda de la semaine",
+   "description": "Mini-calendrier, agendas à afficher et semaine heure par heure.",
+   "category": "agenda",
+   "file": "blocks/calendar-01/event-editor.tsx",
+   "files": [
+    "blocks/calendar-01/data.ts",
+    "blocks/calendar-01/event-editor.tsx",
+    "blocks/calendar-01/team-calendar.tsx"
+   ],
+   "exportName": "EventEditor",
+   "dependencies": [
+    "@internationalized/date",
+    "react-aria-components",
+    "tailwindcss-react-aria-components",
+    "lucide-react"
+   ],
+   "needs": [
+    "avatar",
+    "button",
+    "calendar",
+    "checkbox",
+    "checkbox-group",
+    "combo-box",
+    "date-picker",
+    "dialog",
+    "event-calendar",
+    "form",
+    "menu",
+    "segmented-control",
+    "select",
+    "text-field",
+    "time-field",
+    "toast",
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "c-selecteurs"
+  },
+  {
+   "slug": "team-01",
+   "name": "vip-team-01",
+   "title": "Membres de l'équipe",
+   "description": "Invitations, rôles, double authentification et liste des membres.",
+   "category": "espace",
+   "file": "blocks/team-01/team-members.tsx",
+   "files": [
+    "blocks/team-01/team-members.tsx",
+    "blocks/team-01/team-page.tsx"
+   ],
+   "exportName": "TeamMembers",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "avatar",
+    "badge",
+    "button",
+    "card",
+    "dialog",
+    "menu",
+    "presence-list",
+    "search-field",
+    "select",
+    "toast",
+    "token-field",
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "col-membres"
+  },
+  {
+   "slug": "upload-01",
+   "name": "vip-upload-01",
+   "title": "Envoi de fichiers",
+   "description": "Une zone de dépôt et la file des fichiers envoyés, avec reprise en cas d'erreur.",
+   "category": "espace",
+   "file": "blocks/upload-01/file-upload.tsx",
+   "files": [
+    "blocks/upload-01/file-upload.tsx",
+    "blocks/upload-01/upload-page.tsx"
+   ],
+   "exportName": "FileUpload",
+   "dependencies": [
+    "react-aria-components",
+    "tailwindcss-react-aria-components",
+    "lucide-react"
+   ],
+   "needs": [
+    "attachment",
+    "button",
+    "card",
+    "drop-zone",
+    "progress-bar",
+    "select",
+    "toast"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-fichiers"
+  },
+  {
+   "slug": "files-01",
+   "name": "vip-files-01",
+   "title": "Gestionnaire de fichiers",
+   "description": "Dossiers, fichiers en grille ou en liste, aperçu en visionneuse et détails.",
+   "category": "espace",
+   "file": "blocks/files-01/file-art.tsx",
+   "files": [
+    "blocks/files-01/data.ts",
+    "blocks/files-01/file-art.tsx",
+    "blocks/files-01/file-details-sheet.tsx",
+    "blocks/files-01/file-glyph.tsx",
+    "blocks/files-01/file-manager.tsx",
+    "blocks/files-01/name-dialog.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "FileArt",
+   "dependencies": [
+    "react-aria-components",
+    "tailwindcss-react-aria-components",
+    "lucide-react"
+   ],
+   "needs": [
+    "avatar",
+    "breadcrumbs",
+    "button",
+    "carousel",
+    "context-menu",
+    "description-list",
+    "dialog",
+    "drop-zone",
+    "empty-state",
+    "file-trigger",
+    "form",
+    "grid-list",
+    "lightbox",
+    "menu",
+    "progress-bar",
+    "search-field",
+    "select",
+    "sheet",
+    "text-field",
+    "toast",
+    "toggle-button",
+    "toggle-button-group",
+    "toolbar",
+    "tree",
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "col-fichiers"
+  },
+  {
+   "slug": "projects-01",
+   "name": "vip-projects-01",
+   "title": "Liste de projets",
+   "description": "Des projets en grille ou en liste, filtrés, triés et suivis.",
+   "category": "espace",
+   "file": "blocks/projects-01/project-dialog.tsx",
+   "files": [
+    "blocks/projects-01/data.ts",
+    "blocks/projects-01/project-dialog.tsx",
+    "blocks/projects-01/projects-page.tsx"
+   ],
+   "exportName": "CreateProjectDialog",
+   "dependencies": [
+    "@internationalized/date",
+    "lucide-react"
+   ],
+   "needs": [
+    "avatar",
+    "badge",
+    "button",
+    "combo-box",
+    "date-picker",
+    "dialog",
+    "empty-state",
+    "form",
+    "menu",
+    "progress-bar",
+    "radio-group",
+    "search-field",
+    "segmented-control",
+    "select",
+    "table",
+    "text-field",
+    "toast",
+    "toggle-button",
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "col-projets"
+  },
+  {
+   "slug": "kanban-01",
+   "name": "vip-kanban-01",
+   "title": "Tableau kanban",
+   "description": "Les tâches d'un sprint en colonnes, qu'on fait glisser de l'une à l'autre.",
+   "category": "espace",
+   "file": "blocks/kanban-01/board-column.tsx",
+   "files": [
+    "blocks/kanban-01/board-column.tsx",
+    "blocks/kanban-01/data.ts",
+    "blocks/kanban-01/project-board.tsx",
+    "blocks/kanban-01/task-parts.tsx",
+    "blocks/kanban-01/task-sheet.tsx"
+   ],
+   "exportName": "BoardColumn",
+   "dependencies": [
+    "@internationalized/date",
+    "react-aria-components",
+    "tailwindcss-react-aria-components",
+    "lucide-react"
+   ],
+   "needs": [
+    "avatar",
+    "badge",
+    "button",
+    "date-picker",
+    "form",
+    "grid-list",
+    "progress-bar",
+    "search-field",
+    "select",
+    "sheet",
+    "tag-group",
+    "text-area",
+    "text-field",
+    "toast",
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "col-projets"
+  },
+  {
+   "slug": "share-01",
+   "name": "vip-share-01",
+   "title": "Partage d'un document",
+   "description": "Inviter par e-mail, régler les droits, copier le lien ou le QR code.",
+   "category": "espace",
+   "file": "blocks/share-01/share-page.tsx",
+   "files": [
+    "blocks/share-01/data.ts",
+    "blocks/share-01/share-page.tsx"
+   ],
+   "exportName": "SharePage",
+   "dependencies": [
+    "react-aria-components",
+    "tailwindcss-react-aria-components",
+    "lucide-react"
+   ],
+   "needs": [
+    "avatar",
+    "badge",
+    "button",
+    "copy-button",
+    "dialog",
+    "menu",
+    "popover",
+    "qr-code",
+    "select",
+    "toast",
+    "token-field",
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "col-partage"
+  },
+  {
+   "slug": "sign-01",
+   "name": "vip-sign-01",
+   "title": "Signature d'un document",
+   "description": "Lire le document, signer à la main dans le cadre, puis valider.",
+   "category": "espace",
+   "file": "blocks/sign-01/sign-document.tsx",
+   "files": [
+    "blocks/sign-01/data.ts",
+    "blocks/sign-01/sign-document.tsx",
+    "blocks/sign-01/signature-dialog.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "SignDocument",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "badge",
+    "button",
+    "card",
+    "checkbox",
+    "description-list",
+    "dialog",
+    "menu",
+    "progress-bar",
+    "signature-pad",
+    "tabs",
+    "text-area",
+    "text-field",
+    "toast",
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "doc-signature"
+  },
+  {
+   "slug": "issue-01",
+   "name": "vip-issue-01",
+   "title": "Ticket de suivi",
+   "description": "Un ticket au titre modifiable sur place, son fil d'activité et ses propriétés.",
+   "category": "espace",
+   "file": "blocks/issue-01/issue-detail.tsx",
+   "files": [
+    "blocks/issue-01/data.ts",
+    "blocks/issue-01/issue-detail.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "IssueDetail",
+   "dependencies": [
+    "@internationalized/date",
+    "react-aria-components",
+    "tailwindcss-react-aria-components",
+    "lucide-react"
+   ],
+   "needs": [
+    "avatar",
+    "badge",
+    "button",
+    "button-group",
+    "card",
+    "combo-box",
+    "date-picker",
+    "dialog",
+    "inline-edit",
+    "kbd-code",
+    "menu",
+    "presence-list",
+    "select",
+    "text-area",
+    "timeline",
+    "toast",
+    "token-field",
+    "tooltip"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "col-projets"
+  },
+  {
+   "slug": "inbox-01",
+   "name": "vip-inbox-01",
+   "title": "Boîte de réception support",
+   "description": "Les conversations, leur filtre et le fil de la conversation ouverte.",
+   "category": "espace",
+   "file": "blocks/inbox-01/brand-marks.tsx",
+   "files": [
+    "blocks/inbox-01/brand-marks.tsx",
+    "blocks/inbox-01/data.ts",
+    "blocks/inbox-01/support-inbox.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "WhatsAppMark",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "avatar",
+    "badge",
+    "button",
+    "empty-state",
+    "kbd-code",
+    "link",
+    "list-box",
+    "popover",
+    "search-field",
+    "skeleton",
+    "spinner",
+    "text-area",
+    "toast",
+    "toggle-button",
+    "toggle-button-group",
+    "toolbar",
+    "tooltip",
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "col-messagerie"
+  },
+  {
+   "slug": "trip-01",
+   "name": "vip-trip-01",
+   "title": "Carnet de voyage",
+   "description": "Les jours d'un voyage, les étapes de chacun et le résumé.",
+   "category": "agenda",
+   "file": "blocks/trip-01/trip-page.tsx",
+   "files": [
+    "blocks/trip-01/data.ts",
+    "blocks/trip-01/trip-page.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "TripPage",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "avatar",
+    "badge",
+    "button",
+    "button-link",
+    "card",
+    "checkbox",
+    "description-list",
+    "dialog",
+    "number-field",
+    "progress-bar",
+    "select",
+    "tabs",
+    "text-area",
+    "text-field",
+    "toast",
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "c-reservation"
+  }
+ ]
+}

@@ -1,0 +1,544 @@
+{
+ "id": "filtersui",
+ "name": "FiltersUI",
+ "homepage": "https://filtersui.com",
+ "licence": {
+  "spdx": "MIT",
+  "copyright": "Copyright (c) 2026 Eugen Eşanu",
+  "url": "https://github.com/eugenesanu/filters-ui/blob/db70dd92dcc271ea31cdc498991c82b9675ce6b4/LICENSE"
+ },
+ "page": {
+  "route": "filtersui",
+  "title": "FiltersUI",
+  "section": "composants",
+  "icon": "filtersui",
+  "lead": "des cartes de filtres pour les pages de recherche : prix sur histogramme, couleurs, tuiles à icônes, recherche tapée en phrase, pastilles qui s'ouvrent en panneau, tableau complet. Chaque carte compte ses résultats, se pilote au clavier et se lit au lecteur d'écran."
+ },
+ "preview": {
+  "size": "md",
+  "interactive": true,
+  "categoryWidth": {
+   "plages": 340,
+   "choix": 340,
+   "listes": 340,
+   "recherche": 600,
+   "actifs": 600,
+   "panneaux": 760
+  },
+  "categorySize": {
+   "listes": "lg",
+   "recherche": "lg",
+   "actifs": "lg",
+   "panneaux": "lg"
+  }
+ },
+ "count": 16,
+ "categories": [
+  {
+   "id": "plages",
+   "label": "Prix et plages",
+   "count": 2
+  },
+  {
+   "id": "choix",
+   "label": "Choix à compteurs",
+   "count": 4
+  },
+  {
+   "id": "listes",
+   "label": "Listes, calendrier et budget",
+   "count": 3
+  },
+  {
+   "id": "recherche",
+   "label": "Recherche",
+   "count": 2
+  },
+  {
+   "id": "actifs",
+   "label": "Filtres actifs",
+   "count": 2
+  },
+  {
+   "id": "panneaux",
+   "label": "Panneaux complets",
+   "count": 3
+  }
+ ],
+ "items": [
+  {
+   "slug": "icon-tiles",
+   "name": "filtersui-icon-tiles",
+   "title": "Tuiles à icônes",
+   "description": "Des types choisis par leur pictogramme, ici les carrosseries, plusieurs à la fois.",
+   "category": "listes",
+   "file": "filters/icon-tiles.tsx",
+   "files": [
+    "filters/icon-tiles.tsx",
+    "lib/cn.ts",
+    "lib/format.ts",
+    "ui/count-pill.tsx",
+    "ui/skeleton.tsx",
+    "ui/show-all.tsx",
+    "ui/status-frame.tsx",
+    "ui/art-search.ts",
+    "ui/empty-note.tsx",
+    "ui/empty-state.tsx",
+    "ui/inline-error.tsx",
+    "ui/button-classes.ts",
+    "ui/icons.tsx",
+    "demo/body-icons.tsx",
+    "ui/filter-card.tsx"
+   ],
+   "exportName": "IconTiles",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-filtres"
+  },
+  {
+   "slug": "color-swatches",
+   "name": "filtersui-color-swatches",
+   "title": "Couleurs à cocher",
+   "description": "Des pastilles de couleur nommées, plusieurs à la fois, chacune avec son compteur.",
+   "category": "choix",
+   "file": "filters/color-swatches.tsx",
+   "files": [
+    "filters/color-swatches.tsx",
+    "lib/cn.ts",
+    "lib/format.ts",
+    "ui/show-all.tsx",
+    "ui/skeleton.tsx",
+    "ui/status-frame.tsx",
+    "ui/art-search.ts",
+    "ui/empty-note.tsx",
+    "ui/empty-state.tsx",
+    "ui/inline-error.tsx",
+    "ui/button-classes.ts",
+    "ui/icons.tsx",
+    "ui/filter-card.tsx"
+   ],
+   "exportName": "ColorSwatches",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-filtres"
+  },
+  {
+   "slug": "sentence-search",
+   "name": "filtersui-sentence-search",
+   "title": "Recherche en une phrase",
+   "description": "On tape « suv bleu à moins de 30k » et la phrase devient des filtres, fautes de frappe comprises.",
+   "category": "recherche",
+   "file": "filters/sentence-search.tsx",
+   "files": [
+    "filters/sentence-search.tsx",
+    "lib/cn.ts",
+    "lib/format.ts",
+    "lib/scroll.ts",
+    "lib/sentence.ts",
+    "ui/count-pill.tsx",
+    "ui/skeleton.tsx",
+    "ui/icons.tsx",
+    "ui/status-frame.tsx",
+    "ui/art-search.ts",
+    "ui/empty-note.tsx",
+    "ui/empty-state.tsx",
+    "ui/inline-error.tsx",
+    "ui/button-classes.ts"
+   ],
+   "exportName": "SentenceSearch",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-filtres"
+  },
+  {
+   "slug": "chip-group",
+   "name": "filtersui-chip-group",
+   "title": "Pastilles à compteur",
+   "description": "Des pastilles à cocher, chacune avec son nombre de résultats ; celle qui n'en a pas reste grisée.",
+   "category": "choix",
+   "file": "filters/chip-group.tsx",
+   "files": [
+    "filters/chip-group.tsx",
+    "lib/cn.ts",
+    "lib/format.ts",
+    "ui/count-pill.tsx",
+    "ui/skeleton.tsx",
+    "ui/show-all.tsx",
+    "ui/status-frame.tsx",
+    "ui/art-search.ts",
+    "ui/empty-note.tsx",
+    "ui/empty-state.tsx",
+    "ui/inline-error.tsx",
+    "ui/button-classes.ts",
+    "ui/icons.tsx",
+    "ui/filter-card.tsx"
+   ],
+   "exportName": "ChipGroup",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-filtres"
+  },
+  {
+   "slug": "range-select",
+   "name": "filtersui-range-select",
+   "title": "Plage d'années en deux listes",
+   "description": "Une année de début et une de fin choisies parmi quelques valeurs, avec le nombre de résultats.",
+   "category": "plages",
+   "file": "filters/range-select.tsx",
+   "files": [
+    "filters/range-select.tsx",
+    "ui/range-chart.tsx",
+    "ui/filter-card.tsx"
+   ],
+   "exportName": "RangeSelect",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "select"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "d-filtres"
+  },
+  {
+   "slug": "upper-limit",
+   "name": "filtersui-upper-limit",
+   "title": "Limite haute sur histogramme",
+   "description": "Une seule poignée pour fixer un plafond, ici le kilométrage, sur l'histogramme des valeurs.",
+   "category": "plages",
+   "file": "filters/upper-limit.tsx",
+   "files": [
+    "filters/upper-limit.tsx"
+   ],
+   "exportName": "UpperLimit",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "range-histogram"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "d-filtres"
+  },
+  {
+   "slug": "segmented-choice",
+   "name": "filtersui-segmented-choice",
+   "title": "Choix segmenté avec compteurs",
+   "description": "Une seule option ou « Tous », chaque segment avec son nombre de résultats, ici les places.",
+   "category": "choix",
+   "file": "filters/segmented-choice.tsx",
+   "files": [
+    "filters/segmented-choice.tsx",
+    "ui/segmented.tsx",
+    "lib/cn.ts",
+    "lib/direction.ts",
+    "lib/format.ts",
+    "ui/count-pill.tsx",
+    "ui/skeleton.tsx",
+    "ui/status-frame.tsx",
+    "ui/art-search.ts",
+    "ui/empty-note.tsx",
+    "ui/empty-state.tsx",
+    "ui/inline-error.tsx",
+    "ui/button-classes.ts",
+    "ui/icons.tsx",
+    "ui/filter-card.tsx"
+   ],
+   "exportName": "SegmentedChoice",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-filtres"
+  },
+  {
+   "slug": "cascading-dropdown",
+   "name": "filtersui-cascading-dropdown",
+   "title": "Listes liées marque puis modèle",
+   "description": "Deux listes enchaînées : le choix de la première ouvre la seconde, chaque option avec son compteur.",
+   "category": "choix",
+   "file": "filters/cascading-dropdown.tsx",
+   "files": [
+    "filters/cascading-dropdown.tsx",
+    "ui/filter-card.tsx"
+   ],
+   "exportName": "CascadingDropdown",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "select"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "d-filtres"
+  },
+  {
+   "slug": "bar-list",
+   "name": "filtersui-bar-list",
+   "title": "Liste à barres de volume",
+   "description": "Des lignes à cocher derrière lesquelles une barre douce montre le volume de chacune.",
+   "category": "listes",
+   "file": "filters/bar-list.tsx",
+   "files": [
+    "filters/bar-list.tsx",
+    "lib/cn.ts",
+    "lib/format.ts",
+    "lib/overflow.ts",
+    "lib/scroll.ts",
+    "ui/icons.tsx",
+    "ui/skeleton.tsx",
+    "ui/status-frame.tsx",
+    "ui/art-search.ts",
+    "ui/empty-note.tsx",
+    "ui/empty-state.tsx",
+    "ui/inline-error.tsx",
+    "ui/button-classes.ts",
+    "ui/text-swap.tsx",
+    "ui/filter-card.tsx",
+    "ui/segmented.tsx",
+    "lib/direction.ts",
+    "ui/count-pill.tsx"
+   ],
+   "exportName": "BarList",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-filtres"
+  },
+  {
+   "slug": "budget",
+   "name": "filtersui-budget",
+   "title": "Budget total ou mensualité",
+   "description": "Un prix total sur histogramme, ou une mensualité avec durée et apport qui devient un prix maximal.",
+   "category": "listes",
+   "file": "filters/budget.tsx",
+   "files": [
+    "filters/budget.tsx",
+    "ui/segmented.tsx",
+    "ui/count-pill.tsx",
+    "ui/text-swap.tsx"
+   ],
+   "exportName": "Budget",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "range-histogram"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "d-filtres"
+  },
+  {
+   "slug": "applied-filters",
+   "name": "filtersui-applied-filters",
+   "title": "Filtres appliqués en pastilles",
+   "description": "Les filtres en cours en une rangée de pastilles avec valeur et croix, et « Tout effacer » au bout.",
+   "category": "actifs",
+   "file": "filters/applied-filters.tsx",
+   "files": [
+    "filters/applied-filters.tsx",
+    "lib/cn.ts",
+    "lib/direction.ts",
+    "ui/empty-note.tsx",
+    "ui/icons.tsx",
+    "ui/status-frame.tsx",
+    "ui/art-search.ts",
+    "ui/empty-state.tsx",
+    "ui/inline-error.tsx",
+    "ui/button-classes.ts",
+    "ui/skeleton.tsx",
+    "ui/text-swap.tsx"
+   ],
+   "exportName": "AppliedFilters",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-filtres"
+  },
+  {
+   "slug": "recent-searches",
+   "name": "filtersui-recent-searches",
+   "title": "Recherches récentes et enregistrées",
+   "description": "Sous le champ, les dernières recherches et celles qu'on a gardées, chacune avec ses filtres et son compteur.",
+   "category": "recherche",
+   "file": "filters/recent-searches.tsx",
+   "files": [
+    "filters/recent-searches.tsx"
+   ],
+   "exportName": "RecentSearches",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "sentence-search"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "d-filtres"
+  },
+  {
+   "slug": "filter-pills",
+   "name": "filtersui-filter-pills",
+   "title": "Pastilles qui s'ouvrent en panneau",
+   "description": "Une pastille par filtre ; chacune déplie son réglage dans un panneau qui sort de la pastille.",
+   "category": "actifs",
+   "file": "filters/filter-pills.tsx",
+   "files": [
+    "filters/filter-pills.tsx",
+    "lib/overflow.ts",
+    "lib/scroll.ts",
+    "ui/filters-head.tsx",
+    "ui/text-swap.tsx"
+   ],
+   "exportName": "FilterPills",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "range-histogram",
+    "chip-group",
+    "segmented-choice"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "d-filtres"
+  },
+  {
+   "slug": "all-filters",
+   "name": "filtersui-all-filters",
+   "title": "Tous les filtres en deux volets",
+   "description": "La liste des filtres avec leurs valeurs à gauche, le filtre choisi ouvert à droite.",
+   "category": "panneaux",
+   "file": "filters/all-filters.tsx",
+   "files": [
+    "filters/all-filters.tsx",
+    "lib/overflow.ts",
+    "lib/scroll.ts",
+    "ui/filters-head.tsx",
+    "ui/text-swap.tsx"
+   ],
+   "exportName": "AllFilters",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "range-histogram",
+    "chip-group",
+    "segmented-choice"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "d-filtres"
+  },
+  {
+   "slug": "cars-board",
+   "name": "filtersui-cars-board",
+   "title": "Tableau de filtres complet",
+   "description": "Tous les filtres sur un même tableau, avec « Tout effacer » et un bouton qui annonce le nombre de résultats.",
+   "category": "panneaux",
+   "file": "blocks/cars-board.tsx",
+   "files": [
+    "blocks/cars-board.tsx",
+    "demo/cars.ts",
+    "demo/cars-facets.ts",
+    "lib/facets.ts",
+    "ui/filters-head.tsx"
+   ],
+   "exportName": "CarsBoard",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "icon-tiles",
+    "color-swatches",
+    "searchable-list",
+    "range-histogram",
+    "chip-group",
+    "range-select",
+    "upper-limit",
+    "segmented-choice",
+    "select"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "d-filtres"
+  },
+  {
+   "slug": "filter-panel",
+   "name": "filtersui-filter-panel",
+   "title": "Panneau de filtres repliables",
+   "description": "Tous les filtres dans un grand panneau, en lignes qui s'ouvrent et se ferment, avec « Tout effacer » et « Afficher ».",
+   "category": "panneaux",
+   "file": "blocks/filter-panel.tsx",
+   "files": [
+    "blocks/filter-panel.tsx",
+    "demo/cars.ts",
+    "demo/cars-facets.ts",
+    "lib/facets.ts",
+    "ui/filters-head.tsx"
+   ],
+   "exportName": "FilterPanel",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "icon-tiles",
+    "color-swatches",
+    "searchable-list",
+    "range-histogram",
+    "chip-group",
+    "range-select",
+    "upper-limit",
+    "segmented-choice",
+    "select"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "d-filtres"
+  }
+ ]
+}

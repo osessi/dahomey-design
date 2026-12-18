@@ -1,0 +1,225 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dahomey",
+  "homepage": "https://design.dahomey.dev",
+  "items": [
+    {
+      "name": "fluid-springs",
+      "type": "registry:lib",
+      "title": "Spring Animations",
+      "description": "Spring animation token presets for Motion (fast, moderate, slow).",
+      "files": [
+        {
+          "path": "registry/dahomey/fluidfunctionalism/lib/springs.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/fluidfunctionalism/lib/springs.ts"
+        }
+      ],
+      "meta": {
+        "title": "Spring Animations",
+        "description": "Spring animation token presets for Motion (fast, moderate, slow).",
+        "category": "composants",
+        "source": "fluidfunctionalism",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Micka Touillaud"
+      }
+    },
+    {
+      "name": "fluid-font-weight",
+      "type": "registry:lib",
+      "title": "Font Weight Tokens",
+      "description": "Variable font weight tokens for Inter (normal, medium, semibold, bold) using font-variation-settings.",
+      "files": [
+        {
+          "path": "registry/dahomey/fluidfunctionalism/lib/font-weight.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/fluidfunctionalism/lib/font-weight.ts"
+        }
+      ],
+      "meta": {
+        "title": "Font Weight Tokens",
+        "description": "Variable font weight tokens for Inter (normal, medium, semibold, bold) using font-variation-settings.",
+        "category": "composants",
+        "source": "fluidfunctionalism",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Micka Touillaud"
+      }
+    },
+    {
+      "name": "fluid-omit",
+      "type": "registry:lib",
+      "title": "Omit",
+      "description": "Copies an object without the given keys. Components use it to drop props before spreading the rest onto an element, without leaving unused bindings behind.",
+      "files": [
+        {
+          "path": "registry/dahomey/fluidfunctionalism/lib/omit.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/fluidfunctionalism/lib/omit.ts"
+        }
+      ],
+      "meta": {
+        "title": "Omit",
+        "description": "Copies an object without the given keys. Components use it to drop props before spreading the rest onto an element, without leaving unused bindings behind.",
+        "category": "composants",
+        "source": "fluidfunctionalism",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Micka Touillaud"
+      }
+    },
+    {
+      "name": "fluid-shape-context",
+      "type": "registry:lib",
+      "title": "Shape Context",
+      "description": "React context provider for runtime shape variant switching (rounded, pill or sharp). Controls border-radius across all Fluid Functionalism components.",
+      "files": [
+        {
+          "path": "registry/dahomey/fluidfunctionalism/lib/shape-context.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/fluidfunctionalism/lib/shape-context.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Shape Context",
+        "description": "React context provider for runtime shape variant switching (rounded, pill or sharp). Controls border-radius across all Fluid Functionalism components.",
+        "category": "composants",
+        "source": "fluidfunctionalism",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Micka Touillaud"
+      }
+    },
+    {
+      "name": "fluid-size-context",
+      "type": "registry:lib",
+      "title": "Size Context",
+      "description": "React context provider for the two-step size ladder (36px default, 28px compact). Controls control heights, text, icon, and padding scale across all Fluid Functionalism components, and ships the six-role type scale (size + leading per role) with its class map.",
+      "files": [
+        {
+          "path": "registry/dahomey/fluidfunctionalism/lib/size-context.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/fluidfunctionalism/lib/size-context.tsx"
+        },
+        {
+          "path": "registry/dahomey/fluidfunctionalism/lib/type-scale.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/fluidfunctionalism/lib/type-scale.ts"
+        }
+      ],
+      "meta": {
+        "title": "Size Context",
+        "description": "React context provider for the two-step size ladder (36px default, 28px compact). Controls control heights, text, icon, and padding scale across all Fluid Functionalism components, and ships the six-role type scale (size + leading per role) with its class map.",
+        "category": "composants",
+        "source": "fluidfunctionalism",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Micka Touillaud"
+      }
+    },
+    {
+      "name": "fluid-use-fluid-hover",
+      "type": "registry:hook",
+      "title": "useFluidHover + FluidHoverHighlight",
+      "description": "Fluid hover: the hook that tracks the item nearest the cursor within a container, and the one highlight component that springs between the rects it measures.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/fluid-springs.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/fluidfunctionalism/hooks/use-fluid-hover.ts",
+          "type": "registry:hook",
+          "target": "@components/dahomey/fluidfunctionalism/hooks/use-fluid-hover.ts"
+        },
+        {
+          "path": "registry/dahomey/fluidfunctionalism/fluid-hover-highlight.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/fluidfunctionalism/fluid-hover-highlight.tsx"
+        }
+      ],
+      "meta": {
+        "title": "useFluidHover + FluidHoverHighlight",
+        "description": "Fluid hover: the hook that tracks the item nearest the cursor within a container, and the one highlight component that springs between the rects it measures.",
+        "category": "composants",
+        "source": "fluidfunctionalism",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Micka Touillaud"
+      }
+    },
+    {
+      "name": "fluid-use-merge-split",
+      "type": "registry:hook",
+      "title": "useMergeSplitBlocks",
+      "description": "React hook + renderer for the selected-background merge/split animation. When one row bridges or splits two contiguous selected runs, their inner edges glide together (or apart) and swap to a single block, instead of one block spring-growing over the union.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/fluid-springs.json",
+        "https://design.dahomey.dev/r/fluid-use-fluid-hover.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/fluidfunctionalism/hooks/use-merge-split.tsx",
+          "type": "registry:hook",
+          "target": "@components/dahomey/fluidfunctionalism/hooks/use-merge-split.tsx"
+        }
+      ],
+      "meta": {
+        "title": "useMergeSplitBlocks",
+        "description": "React hook + renderer for the selected-background merge/split animation. When one row bridges or splits two contiguous selected runs, their inner edges glide together (or apart) and swap to a single block, instead of one block spring-growing over the union.",
+        "category": "composants",
+        "source": "fluidfunctionalism",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Micka Touillaud"
+      }
+    },
+    {
+      "name": "fluid-checkbox-group",
+      "type": "registry:ui",
+      "title": "Cases à cocher dont la sélection se fond en un bloc",
+      "description": "Une liste de cases où les lignes cochées voisines partagent un seul fond, qui s'étire, se coupe et se ressoude à chaque clic ; un surlignage glisse d'une ligne à l'autre sous le pointeur.",
+      "dependencies": [
+        "motion",
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/fluid-springs.json",
+        "https://design.dahomey.dev/r/fluid-omit.json",
+        "https://design.dahomey.dev/r/fluid-font-weight.json",
+        "https://design.dahomey.dev/r/fluid-shape-context.json",
+        "https://design.dahomey.dev/r/fluid-use-fluid-hover.json",
+        "https://design.dahomey.dev/r/fluid-use-merge-split.json",
+        "https://design.dahomey.dev/r/fluid-size-context.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/fluidfunctionalism/checkbox-group.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/fluidfunctionalism/checkbox-group.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Cases à cocher dont la sélection se fond en un bloc",
+        "description": "Une liste de cases où les lignes cochées voisines partagent un seul fond, qui s'étire, se coupe et se ressoude à chaque clic ; un surlignage glisse d'une ligne à l'autre sous le pointeur.",
+        "category": "composants",
+        "source": "fluidfunctionalism",
+        "family": "cases",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Micka Touillaud"
+      }
+    }
+  ]
+}

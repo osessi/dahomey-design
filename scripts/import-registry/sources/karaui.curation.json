@@ -1,0 +1,588 @@
+{
+  "include": {
+    "inbox-app": "blocs-app",
+    "file-manager": "blocs-app",
+    "dashboard-shell": "blocs-app",
+    "music-player": "blocs-app",
+    "invoice": "blocs-app",
+    "checkout": "blocs-app",
+    "audit-trail": "blocs-pilotage",
+    "approval-queue": "blocs-pilotage",
+    "log-explorer": "blocs-pilotage",
+    "performance-report": "blocs-pilotage",
+    "roadmap": "blocs-pilotage",
+    "integrations-section": "blocs-marketing",
+    "conversation-history": "agents",
+    "artifact-panel": "agents",
+    "branch-navigator": "agents",
+    "markdown-editor": "saisie",
+    "month-picker": "dates",
+    "booking-calendar": "dates"
+  },
+  "categories": {
+    "blocs-app": "Blocs d'application",
+    "blocs-pilotage": "Suivi et pilotage",
+    "blocs-marketing": "Sections de site",
+    "agents": "Agents IA",
+    "saisie": "Saisie",
+    "dates": "Dates et réservations"
+  },
+  "categorySize": {
+    "blocs-app": "lg",
+    "blocs-pilotage": "lg",
+    "blocs-marketing": "lg",
+    "agents": "lg",
+    "dates": "md",
+    "saisie": "lg"
+  },
+  "categoryWidth": {
+    "blocs-app": 720,
+    "blocs-pilotage": 720,
+    "blocs-marketing": 760,
+    "agents": 720,
+    "saisie": 640,
+    "dates": 560
+  },
+  "categoryFrame": {},
+  "duplicates": {
+    "toast-promise": "duplicate: Dahomey Toast (and beUI's toast stack, of which it is a variant)",
+    "chart-area": "duplicate: Dahomey charts (Graphiques, Evil Charts, vip/ui, Kind UI area charts)",
+    "chart-bar": "duplicate: Dahomey bar charts (Graphiques, Evil Charts, vip/ui)",
+    "chart-line": "duplicate: Dahomey line charts (Graphiques, Evil Charts, vip/ui)",
+    "chart-donut": "duplicate: Dahomey Donut chart (and Hairline, Evil Charts)",
+    "chart-radial": "duplicate: radial charts of Cojeev and Evil Charts",
+    "chart-heatmap": "duplicate: contribution calendar: Dahomey calendar heatmap, Evil Charts heatmaps",
+    "chart-gauge": "duplicate: Dahomey Gauge chart",
+    "chart-funnel": "duplicate: funnel charts of beUI, devl, Knowns UI and vip/ui",
+    "sortable-list": "duplicate: beUI Sortable stack (same drag handle list)",
+    "tree-view": "duplicate: tree views of Hairline, Glint, Cojeev, vip/ui",
+    "resizable-panels": "duplicate: Cojeev Resizable",
+    "image-compare": "duplicate: Hairline Image compare",
+    "tag-input": "duplicate: Dahomey tag input and Hairline Tag input",
+    "rating": "duplicate: devl star rating and vip/ui Rating input",
+    "number-stepper": "duplicate: number fields of Cojeev, SmoothUI, vip/ui",
+    "carousel": "duplicate: carousels of Cojeev, SmoothUI, Watermelon, vip/ui (Embla)",
+    "tour": "duplicate: vip/ui Tour",
+    "hover-card": "duplicate: hover cards of Cojeev and Glint",
+    "kbd": "duplicate: Dahomey Kbd",
+    "dialog": "duplicate: Dahomey Dialog",
+    "progress": "duplicate: progress bars of Cojeev, Glint, SmoothUI, vip/ui",
+    "skeleton": "duplicate: Dahomey Skeleton",
+    "empty-state": "duplicate: empty states of Hairline, vip/ui, Knowns UI, devl",
+    "segmented-control": "duplicate: segmented controls of Hairline and vip/ui",
+    "phone-input": "duplicate: Hairline Phone input and devl phone field",
+    "password-input": "duplicate: Hairline Password input and vip/ui password field",
+    "textarea": "duplicate: Dahomey Textarea",
+    "inline-edit": "duplicate: Hairline Inline edit",
+    "toggle-group": "duplicate: toggle groups of Cojeev and SmoothUI",
+    "scroll-area": "duplicate: scroll areas of Cojeev, Glint, SmoothUI",
+    "accordion": "duplicate: Dahomey Accordion",
+    "menubar": "duplicate: menubars of Cojeev and SmoothUI",
+    "badge": "duplicate: Dahomey Badge",
+    "stepper": "duplicate: steppers of vip/ui, Watermelon, SmoothUI",
+    "date-picker": "duplicate: Dahomey Date picker",
+    "calendar": "duplicate: Dahomey mini calendar",
+    "time-picker": "duplicate: wheel pickers: devl time wheel, vip/ui time field (beUI's wheel picker was a duplicate too)",
+    "table-advanced": "duplicate: data tables of Dahomey Données, Cojeev and Watermelon",
+    "voice-input": "duplicate: Dahomey Voice input (IA)",
+    "model-selector": "duplicate: Hairline Model picker and devl model switcher",
+    "prompt-suggestions": "duplicate: SmoothUI AI suggestions",
+    "message-actions": "duplicate: Knowns UI Message actions",
+    "blog-list": "duplicate: Knowns UI Blog grid (featured post and filterable grid)",
+    "status-page": "duplicate: devl Status page and vip/ui status page",
+    "changelog": "duplicate: changelogs of devl, Knowns UI, Hairline and vip/ui",
+    "login-form": "duplicate: Glint Login form and devl sign-in card",
+    "settings-page": "duplicate: settings screens of devl, Knowns UI and vip/ui",
+    "contact-form": "duplicate: Knowns UI Contact section and vip/ui contact block",
+    "onboarding-checklist": "duplicate: onboarding checklists of Hairline, Knowns UI and Watermelon",
+    "cta-section": "duplicate: CTA sections of Knowns UI and SmoothUI",
+    "logo-cloud": "duplicate: Knowns UI Logo cloud (and its sample is brand logos)",
+    "image-gallery": "duplicate: beUI Infinite masonry and Glint Brick gallery",
+    "newsletter-section": "duplicate: newsletter blocks of Knowns UI, devl, Hairline, Watermelon",
+    "team-section": "duplicate: devl Team grid (cards whose bio slides up on hover) and Knowns UI team grid",
+    "cookie-consent": "duplicate: cookie consents of Hairline and Knowns UI",
+    "bento-grid": "duplicate: bento grids of Glint, Cojeev, Knowns UI, UI Layouts",
+    "stat-card": "duplicate: Dahomey metric card (KPI tiles with rolling numbers)",
+    "notification-center": "duplicate: notification centres of devl and Knowns UI",
+    "faq-section": "duplicate: FAQ sections of Knowns UI, SmoothUI, devl, Hairline",
+    "testimonial-wall": "duplicate: testimonial walls of Knowns UI, SmoothUI, Hairline",
+    "hero-section": "duplicate: hero sections of Knowns UI, devl, UI Layouts",
+    "footer-section": "duplicate: footers of Knowns UI, devl, Hairline, SmoothUI",
+    "event-calendar": "duplicate: Dahomey Event calendar (Calendrier)",
+    "pricing-table": "duplicate: pricing tables of devl, Hairline, SmoothUI, vip/ui",
+    "kanban-board": "duplicate: kanban boards of devl and vip/ui",
+    "comparison-table": "duplicate: Hairline Comparison table (column that glides to the plan under the pointer, prices that roll)",
+    "content-section": "quality 3: a generic long-form marketing block whose picture is a placeholder; Knowns UI and SmoothUI cover it",
+    "navigation-menu": "quality 3: at rest the preview is a navbar above empty placeholder bars; Cojeev already ships a navigation menu",
+    "date-time-picker": "quality 3: the scene is a post composer around an empty tinted box, the picker only shows once opened; Dahomey date picker and vip/ui time field cover it",
+    "feature-section": "quality 3: its visual panel is a sketch of skeleton bars and dots; feature sections of Knowns UI, SmoothUI and devl cover it",
+    "how-it-works": "quality 3: below the steps, the demo strip is three blank tiles; step sections of Knowns UI and SmoothUI cover it"
+  },
+  "beuiNames": [
+    "action-swap-blur",
+    "action-swap-cascade",
+    "action-swap-roll",
+    "agent-activity",
+    "agent-progress",
+    "ai-sidebar",
+    "alert",
+    "animated-badge",
+    "animated-number",
+    "animated-sidebar",
+    "animated-toast-stack",
+    "approval-card",
+    "attachment-upload",
+    "availability-scheduler",
+    "avatar-group",
+    "bloom-menu",
+    "bottom-sheet",
+    "bounce-sidebar",
+    "bouncy-accordion",
+    "breadcrumb",
+    "button-base",
+    "button-magnetic",
+    "button-stateful",
+    "card",
+    "center-morph-modal",
+    "chat-app",
+    "checkbox",
+    "chromatic-text-reveal",
+    "citations",
+    "code-block",
+    "collapsible",
+    "color-picker",
+    "combobox",
+    "command-palette",
+    "context-menu",
+    "context-meter",
+    "copy-button",
+    "cylinder-carousel",
+    "date-range-picker",
+    "dock",
+    "drawer",
+    "dropdown-menu",
+    "dynamic-island",
+    "expandable-action-bar",
+    "expandable-tabs",
+    "expanding-arrow-button",
+    "feedback-widget",
+    "file-diff",
+    "file-upload",
+    "hold-action-button",
+    "image-generation",
+    "infinite-masonry",
+    "input",
+    "knockout-bracket",
+    "knockout-wheel",
+    "loader",
+    "marquee",
+    "message",
+    "message-bubble",
+    "message-scroller",
+    "morphing-modal",
+    "morphing-search",
+    "morphing-tabs",
+    "multi-select",
+    "not-found-glitch",
+    "not-found-magnetic",
+    "not-found-spotlight",
+    "not-found-stacked",
+    "not-found-terminal",
+    "notification-stack",
+    "number-ticker",
+    "otp-input",
+    "overflow-actions",
+    "pagination",
+    "parallax",
+    "popover",
+    "popover-morph",
+    "prediction-market",
+    "preview-rail",
+    "project-folder",
+    "prompt-input",
+    "pull-to-refresh",
+    "radio",
+    "range-slider",
+    "range-slider-bubble",
+    "range-slider-fluid",
+    "range-slider-ruler",
+    "range-slider-wave",
+    "reasoning-text",
+    "scroll-progress",
+    "scroll-reveal",
+    "scroll-to",
+    "select",
+    "select-morph",
+    "shader-background",
+    "shared-layout-bg",
+    "signup-form",
+    "slide-action-button",
+    "smooth-scroll",
+    "sparkline",
+    "streaming-response",
+    "swap",
+    "swipeable-list",
+    "switch",
+    "table",
+    "table-async",
+    "table-editable",
+    "tabs",
+    "text-cascade",
+    "text-reveal",
+    "text-scramble",
+    "text-shimmer",
+    "theme-toggle",
+    "thinking-shimmer",
+    "tilt-card",
+    "timeline",
+    "todo-list",
+    "tool-approval",
+    "tool-result",
+    "tooltip",
+    "voice-orb",
+    "wallet-card",
+    "wheel-picker"
+  ],
+  "fr": {
+    "inbox-app": [
+      "Messagerie avec balayage",
+      "Dossiers et non-lus, liste filtrable avec étoiles et cases, volet de lecture en fondu, et lignes qu'on balaie pour archiver ou supprimer, avec annulation."
+    ],
+    "file-manager": [
+      "Gestionnaire de fichiers",
+      "Fil d'Ariane, dossiers qui glissent dans le sens du parcours, grille ou liste, tri par nom, taille ou date, et jauge de stockage."
+    ],
+    "dashboard-shell": [
+      "Coquille de tableau de bord",
+      "Barre latérale qui se replie en icônes avec infobulles, repère actif qui glisse, recherche et indicateurs ; la mise en page suit la largeur du cadre."
+    ],
+    "music-player": [
+      "Lecteur en cours d'écoute",
+      "Titre et artiste qui changent dans le sens du saut, barre de lecture avec mémoire tampon, aléatoire, répétition, volume et file d'attente."
+    ],
+    "invoice": [
+      "Facture imprimable",
+      "Numéro, dates, statut Payée / À payer / En retard animé, lignes, taxe et total, avec envoi, téléchargement et marquage payé."
+    ],
+    "checkout": [
+      "Paiement en trois étapes",
+      "Livraison avec choix de vitesse qui glisse, paiement et récapitulatif ; quantités, code promo et total qui se recalculent."
+    ],
+    "audit-trail": [
+      "Journal d'audit",
+      "Activité groupée par jour avec avatars, gravité, filtres par type et par personne, recherche, et détail des champs modifiés à déplier."
+    ],
+    "approval-queue": [
+      "File d'approbations",
+      "Dépenses, accès, déploiements et congés en attente : approuver ou refuser une ligne ou une sélection, raccourcis clavier et annulation."
+    ],
+    "log-explorer": [
+      "Explorateur de journaux",
+      "Histogramme du volume à cliquer ou balayer pour cibler une période, filtres par niveau, recherche et flux en direct des lignes."
+    ],
+    "performance-report": [
+      "Rapport de performance",
+      "Période et comparaison à la précédente, indicateurs qui roulent, courbe des sessions, répartition par canal et faits marquants."
+    ],
+    "roadmap": [
+      "Feuille de route publique",
+      "Colonnes Prévu, En cours et Livré ou frise par trimestre, avec étiquettes et votes qui comptent vraiment."
+    ],
+    "integrations-section": [
+      "Section des intégrations",
+      "Orbite d'icônes autour de votre logo à côté d'une liste filtrable par catégorie, avec recherche et pastilles Nouveau ou Bêta."
+    ],
+    "conversation-history": [
+      "Historique des conversations",
+      "Conversations groupées en Épinglées, Aujourd'hui, Hier, 7 derniers jours ; recherche, et titre d'une nouvelle conversation qui s'écrit."
+    ],
+    "artifact-panel": [
+      "Panneau d'artefact",
+      "Un panneau qui s'ouvre à côté de la conversation : aperçu ou code, versions à parcourir, copie, téléchargement et plein écran."
+    ],
+    "branch-navigator": [
+      "Versions d'une réponse",
+      "Parcourir les réponses régénérées d'un message (1 / 3), avec copie, régénération et avis sous la réponse."
+    ],
+    "markdown-editor": [
+      "Éditeur Markdown",
+      "Écriture, aperçu ou vue partagée, barre de mise en forme et raccourcis, listes qui se continuent, et compte de mots."
+    ],
+    "month-picker": [
+      "Sélecteur de mois",
+      "Grille de douze mois avec pastille qui glisse, changement d'année et vue des années ; aussi en champ d'expiration MM / AA."
+    ],
+    "booking-calendar": [
+      "Calendrier de séjour avec prix",
+      "Deux mois côte à côte, prix de chaque nuit sous le jour et jours les moins chers teintés, séjour minimum et réservation."
+    ]
+  },
+  "sourcePatches": {
+    "components/previews/blocks/approval-queue.preview.tsx": [
+      [
+        "\"Maya Chen\"",
+        "\"Aïcha Bello\""
+      ],
+      [
+        "\"Theo Okafor\"",
+        "\"Koffi Mensah\""
+      ],
+      [
+        "\"Priya Raman\"",
+        "\"Nadia Houngbo\""
+      ],
+      [
+        "\"Jonas Weber\"",
+        "\"Yao Adjovi\""
+      ],
+      [
+        "\"Ana Souza\"",
+        "\"Fifamè Dossou\""
+      ],
+      [
+        "\"Leo Martin\"",
+        "\"Kossi Agbo\""
+      ],
+      [
+        "Stripe dashboard",
+        "Payments dashboard"
+      ],
+      [
+        "Figma seats ×5",
+        "Design tool seats ×5"
+      ],
+      [
+        "React Summit",
+        "Design summit"
+      ]
+    ],
+    "components/previews/blocks/audit-trail.preview.tsx": [
+      [
+        "\"Maya Chen\"",
+        "\"Aïcha Bello\""
+      ],
+      [
+        "\"Theo Okafor\"",
+        "\"Koffi Mensah\""
+      ],
+      [
+        "\"Priya Raman\"",
+        "\"Nadia Houngbo\""
+      ],
+      [
+        "\"Jonas Weber\"",
+        "\"Yao Adjovi\""
+      ],
+      [
+        "jonas@acme.dev",
+        "yao@atlantique.example"
+      ],
+      [
+        "sam@acme.dev",
+        "kossi@atlantique.example"
+      ],
+      [
+        "\"api.acme.dev\"",
+        "\"api.atlantique.example\""
+      ],
+      [
+        "\"api.eu.acme.dev\"",
+        "\"api.eu.atlantique.example\""
+      ],
+      [
+        "webhook/slack-alerts",
+        "webhook/chat-alerts"
+      ]
+    ],
+    "components/previews/blocks/inbox-app.preview.tsx": [
+      [
+        "Maya Chen",
+        "Aïcha Bello"
+      ],
+      [
+        "\\n\\nMaya\"",
+        "\\n\\nAïcha\""
+      ],
+      [
+        "Leo Park",
+        "Kossi Agbo"
+      ],
+      [
+        "\\n\\nLeo\"",
+        "\\n\\nKossi\""
+      ],
+      [
+        "Ava Rossi",
+        "Nadia Houngbo"
+      ],
+      [
+        "Sam Okafor",
+        "Yao Adjovi"
+      ],
+      [
+        "maya@northwind.dev",
+        "aicha@atlantique.example"
+      ],
+      [
+        "leo@northwind.dev",
+        "kossi@atlantique.example"
+      ],
+      [
+        "ava@studio.co",
+        "nadia@lagune.example"
+      ],
+      [
+        "billing@cloudhost.io",
+        "billing@hebergeur.example"
+      ],
+      [
+        "sam@northwind.dev",
+        "yao@atlantique.example"
+      ]
+    ],
+    "components/previews/blocks/dashboard-shell.preview.tsx": [
+      [
+        "\"Northwind\"",
+        "\"Atlantique Fret\""
+      ],
+      [
+        "\"Maya Chen\"",
+        "\"Aïcha Bello\""
+      ],
+      [
+        "maya@northwind.dev",
+        "aicha@atlantique.example"
+      ]
+    ],
+    "components/previews/blocks/integrations-section.preview.tsx": [
+      [
+        "name: \"Chatter\"",
+        "name: \"Team chat\""
+      ],
+      [
+        "name: \"Forkly\"",
+        "name: \"Code host\""
+      ],
+      [
+        "name: \"Ledgerly\"",
+        "name: \"Billing\""
+      ],
+      [
+        "name: \"Inkwell\"",
+        "name: \"Notes\""
+      ],
+      [
+        "name: \"Postbird\"",
+        "name: \"Mail\""
+      ],
+      [
+        "name: \"Tablet\"",
+        "name: \"Sheets\""
+      ],
+      [
+        "name: \"Stratus\"",
+        "name: \"Warehouse\""
+      ],
+      [
+        "name: \"Hookline\"",
+        "name: \"Webhooks\""
+      ],
+      [
+        "name: \"Datebook\"",
+        "name: \"Calendar\""
+      ],
+      [
+        "name: \"Pingly\"",
+        "name: \"Push\""
+      ],
+      [
+        "name: \"VaultDB\"",
+        "name: \"Database\""
+      ],
+      [
+        "name: \"Dialtone\"",
+        "name: \"Phone\""
+      ],
+      [
+        "centerLabel=\"Fieldnote\"",
+        "centerLabel=\"Lagune\""
+      ]
+    ],
+    "components/previews/blocks/invoice.preview.tsx": [
+      [
+        "\"Kara Studio\"",
+        "\"Atelier Lagune\""
+      ],
+      [
+        "\"Northwind Labs\"",
+        "\"Atlantique Fret\""
+      ],
+      [
+        "            k\n",
+        "            A\n"
+      ]
+    ],
+    "components/previews/blocks/music-player.preview.tsx": [
+      [
+        "\"Mira Vale\"",
+        "\"Nadia Houngbo\""
+      ],
+      [
+        "\"Kito & Sable\"",
+        "\"Koffi & Yao\""
+      ],
+      [
+        "\"Ada Wren\"",
+        "\"Fifamè Dossou\""
+      ]
+    ],
+    "components/previews/blocks/roadmap.preview.tsx": [
+      [
+        "Okta, Azure AD and Google Workspace.",
+        "Any identity provider, set up once."
+      ]
+    ],
+    "components/previews/motion/markdown-editor.preview.tsx": [
+      [
+        "https://karaui.kamisama-v0.my.id",
+        "https://example.com"
+      ]
+    ],
+    "components/previews/agents/conversation-history.preview.tsx": [
+      [
+        "Explain React server actions",
+        "Explain server actions"
+      ]
+    ],
+    "components/motion/music-player.tsx": [
+      [
+        "return `radial-gradient(circle at 25% 20%, color-mix(in oklab, var(--chart-${b}) 70%, transparent), transparent 60%), linear-gradient(135deg, var(--chart-${a}), var(--chart-${b}))`;",
+        "return `var(--chart-${a})`;"
+      ],
+      [
+        "  const b = ((i + 2) % 5) + 1;\n",
+        ""
+      ],
+      [
+        "{ backgroundImage: coverGradient(",
+        "{ backgroundColor: coverGradient("
+      ]
+    ],
+    "components/motion/integrations-section.tsx": [
+      [
+        "bg-[radial-gradient(circle,color-mix(in_oklab,var(--chart-1)_22%,transparent),transparent_70%)]",
+        "bg-[color-mix(in_oklab,var(--chart-1)_8%,transparent)]"
+      ]
+    ],
+    "components/previews/blocks/log-explorer.preview.tsx": [
+      [
+        "tenant acme\", { tenant: \"acme\"",
+        "tenant atlantique\", { tenant: \"atlantique\""
+      ]
+    ]
+  },
+  "patches": {},
+  "filePatches": {},
+  "keepColours": [],
+  "previewWidth": {}
+}

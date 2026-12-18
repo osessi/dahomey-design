@@ -1,0 +1,241 @@
+{
+ "id": "evilbuttons",
+ "name": "Evil Buttons",
+ "homepage": "https://www.evilbuttons.com",
+ "licence": {
+  "spdx": "Apache-2.0",
+  "copyright": "Evil Buttons by radiumcoders (Shadcn Labs)",
+  "url": "https://github.com/shadcn-labs/evil-buttons/blob/c5486012deb9f646c7aabbba94d84a3ee357425a/LICENSE"
+ },
+ "page": {
+  "route": "evilbuttons",
+  "title": "Evil Buttons",
+  "section": "composants",
+  "icon": "evilbuttons",
+  "lead": "boutons espiègles et très animés : un bouton qui décolle jusqu'au curseur, un billet qui se déchire, des cendres qui s'entassent, des confirmations qui font douter. Seuls ceux que Dahomey n'avait pas encore."
+ },
+ "preview": {
+  "size": "md",
+  "interactive": true
+ },
+ "count": 10,
+ "categories": [
+  {
+   "id": "effets",
+   "label": "Boutons à effets",
+   "count": 5
+  },
+  {
+   "id": "gardes",
+   "label": "Garde-fous et confirmations",
+   "count": 2
+  },
+  {
+   "id": "raccourcis",
+   "label": "Raccourcis et minuteries",
+   "count": 2
+  },
+  {
+   "id": "secrets",
+   "label": "Valeurs secrètes",
+   "count": 1
+  }
+ ],
+ "items": [
+  {
+   "slug": "click-powerup",
+   "name": "evil-click-powerup",
+   "title": "Bouton qui se charge entre crochets",
+   "description": "Des crochets s'arment au survol ; chaque clic déclenche un éclair de la couleur du thème et fait sauter les crochets.",
+   "category": "effets",
+   "file": "click-powerup.tsx",
+   "files": [
+    "click-powerup.tsx"
+   ],
+   "exportName": "ClickPowerUp",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-boutons"
+  },
+  {
+   "slug": "thruster-button",
+   "name": "evil-thruster-button",
+   "title": "Bouton propulsé jusqu'au curseur",
+   "description": "Posé au sol de son cadre, il décolle sur des jets d'air comprimé jusqu'au curseur, laisse une traînée de fumée et se repose quand on s'en va.",
+   "category": "effets",
+   "file": "thruster-button.tsx",
+   "files": [
+    "thruster-button.tsx"
+   ],
+   "exportName": "ThrusterButton",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-boutons"
+  },
+  {
+   "slug": "movie-pass",
+   "name": "evil-movie-pass",
+   "title": "Bouton billet de cinéma",
+   "description": "Un billet à souche qui se déchire le long de sa perforation au clic, en pivotant ou en se séparant.",
+   "category": "effets",
+   "file": "movie-pass.tsx",
+   "files": [
+    "movie-pass.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-boutons"
+  },
+  {
+   "slug": "dither-button",
+   "name": "evil-dither-button",
+   "title": "Bouton à trame tramée animée",
+   "description": "Une vague de tramage ordonné 4 × 4 parcourt le fond ; le libellé se détache en réserve.",
+   "category": "effets",
+   "file": "dither-button.tsx",
+   "files": [
+    "dither-button.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-boutons"
+  },
+  {
+   "slug": "command-button",
+   "name": "evil-command-button",
+   "title": "Bouton à raccourci clavier",
+   "description": "Un bouton relié à un raccourci global ; ses touches s'enfoncent à mesure qu'on les maintient.",
+   "category": "raccourcis",
+   "file": "command-button.tsx",
+   "files": [
+    "command-button.tsx"
+   ],
+   "exportName": "CommandButton",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-boutons"
+  },
+  {
+   "slug": "reveal-button",
+   "name": "evil-reveal-button",
+   "title": "Bouton qui révèle un secret",
+   "description": "Maintenir ou basculer pour afficher une valeur masquée (clé, jeton), avec une apparition floutée et un œil comme témoin.",
+   "category": "secrets",
+   "file": "reveal-button.tsx",
+   "files": [
+    "reveal-button.tsx"
+   ],
+   "exportName": "RevealButton",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-code"
+  },
+  {
+   "slug": "doubt-button",
+   "name": "evil-doubt-button",
+   "title": "Bouton qui fait douter",
+   "description": "Une confirmation en escalade : il faut traverser des questions de plus en plus insistantes avant que l'action parte vraiment.",
+   "category": "gardes",
+   "file": "doubt-button.tsx",
+   "files": [
+    "doubt-button.tsx"
+   ],
+   "exportName": "DoubtButton",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-confirmation"
+  },
+  {
+   "slug": "slide-to-detonate",
+   "name": "evil-slide-to-detonate",
+   "title": "Glisser pour déclencher",
+   "description": "Une sécurité à faire glisser : on tire la poignée le long d'une mèche jusqu'au bout pour lancer l'action.",
+   "category": "gardes",
+   "file": "slide-to-detonate.tsx",
+   "files": [
+    "slide-to-detonate.tsx"
+   ],
+   "exportName": "SlideToDetonate",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-confirmation"
+  },
+  {
+   "slug": "cooldown-button",
+   "name": "evil-cooldown-button",
+   "title": "Bouton à temps de recharge",
+   "description": "Après chaque clic, il se verrouille derrière une minuterie circulaire pour éviter les doubles envois, avec un petit mot pour patienter.",
+   "category": "raccourcis",
+   "file": "cooldown-button.tsx",
+   "files": [
+    "cooldown-button.tsx"
+   ],
+   "exportName": "CooldownButton",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-boutons"
+  },
+  {
+   "slug": "ash-burst-button",
+   "name": "evil-ash-burst-button",
+   "title": "Bouton qui part en cendres",
+   "description": "Au clic, le bouton projette des cendres qui retombent et s'entassent sur lui grâce à un moteur physique.",
+   "category": "effets",
+   "file": "ash-burst-button.tsx",
+   "files": [
+    "ash-burst-button.tsx"
+   ],
+   "exportName": "AshBurstButton",
+   "dependencies": [
+    "matter-js"
+   ],
+   "needs": [],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-boutons"
+  }
+ ]
+}

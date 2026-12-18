@@ -1,0 +1,188 @@
+{
+ "id": "reactaria",
+ "name": "React Aria",
+ "homepage": "https://react-aria.adobe.com",
+ "licence": {
+  "spdx": "Apache-2.0",
+  "copyright": "Copyright 2019 Adobe",
+  "url": "https://github.com/adobe/react-spectrum/blob/04dc5c366c3015488f26852a005f1dc3bcc58bae/LICENSE"
+ },
+ "page": {
+  "route": "react-aria",
+  "title": "React Aria",
+  "section": "composants",
+  "icon": "reactaria",
+  "lead": "ce que la bibliothèque accessible d'Adobe apporte et que Dahomey n'avait pas : calendriers du monde et calendrier fiscal, champ qui transforme #mots-clés et @mentions en jetons, onglets à balayer et une photothèque complète. Ses autres composants doublent nos primitives : ils s'installent avec ces éléments sans être listés."
+ },
+ "preview": {
+  "size": "md",
+  "interactive": true,
+  "categorySize": {
+   "applications": "lg"
+  },
+  "categoryFrame": {
+   "applications": [
+    960,
+    860
+   ]
+  },
+  "categoryWidth": {
+   "dates": 360,
+   "formulaires": 420,
+   "navigation": 420
+  }
+ },
+ "count": 5,
+ "categories": [
+  {
+   "id": "dates",
+   "label": "Dates et calendriers",
+   "count": 2
+  },
+  {
+   "id": "formulaires",
+   "label": "Formulaires",
+   "count": 1
+  },
+  {
+   "id": "navigation",
+   "label": "Navigation",
+   "count": 1
+  },
+  {
+   "id": "applications",
+   "label": "Applications",
+   "count": 1
+  }
+ ],
+ "items": [
+  {
+   "slug": "range-calendar",
+   "name": "ra-range-calendar",
+   "title": "Plage de dates dans les calendriers du monde",
+   "description": "Une période choisie en calendrier grégorien, indien, hégirien, hébraïque, persan, japonais, bouddhiste, éthiopien ou de la République de Chine, de droite à gauche en arabe, en hébreu et en persan.",
+   "category": "dates",
+   "file": "ui/range-calendar.tsx",
+   "files": [
+    "ui/range-calendar.tsx"
+   ],
+   "exportName": "RangeCalendar",
+   "dependencies": [
+    "react-aria-components",
+    "tailwindcss-react-aria-components",
+    "lucide-react",
+    "@internationalized/date"
+   ],
+   "needs": [
+    "button",
+    "calendar",
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "c-selecteurs"
+  },
+  {
+   "slug": "fiscal-calendar",
+   "name": "ra-fiscal-calendar",
+   "title": "Calendrier fiscal 4-5-4",
+   "description": "Un calendrier de commerce dont les mois comptent quatre, cinq puis quatre semaines : un système de calendrier sur mesure, avec la même navigation au clavier.",
+   "category": "dates",
+   "file": "fiscal-calendar.tsx",
+   "files": [
+    "fiscal-calendar.tsx"
+   ],
+   "exportName": "FiscalCalendar",
+   "dependencies": [
+    "react-aria-components",
+    "tailwindcss-react-aria-components",
+    "@internationalized/date"
+   ],
+   "needs": [
+    "calendar"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "c-selecteurs"
+  },
+  {
+   "slug": "auto-token-field",
+   "name": "ra-auto-token-field",
+   "title": "Message à jetons automatiques",
+   "description": "Un champ de texte où les #mots-clés et les @mentions deviennent des jetons pendant la frappe ; un jeton se sélectionne et s'efface d'un bloc.",
+   "category": "formulaires",
+   "file": "auto-token-field.tsx",
+   "files": [
+    "auto-token-field.tsx"
+   ],
+   "exportName": "AutoTokenField",
+   "dependencies": [
+    "react-aria-components",
+    "tailwindcss-react-aria-components"
+   ],
+   "needs": [
+    "token-field"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-etiquettes"
+  },
+  {
+   "slug": "swipeable-tabs",
+   "name": "ra-swipeable-tabs",
+   "title": "Onglets à balayer",
+   "description": "Des panneaux qu'on fait glisser, calés par le défilement ; la pastille suit le geste au pixel près et inverse le texte qu'elle couvre.",
+   "category": "navigation",
+   "file": "swipeable-tabs/tabs.tsx",
+   "files": [
+    "swipeable-tabs/tabs.tsx",
+    "swipeable-tabs/tab-list.tsx",
+    "swipeable-tabs/tab.tsx",
+    "swipeable-tabs/tab-panel.tsx",
+    "swipeable-tabs/tab-selection-indicator.tsx",
+    "swipeable-tabs/tab-panel-carousel.tsx"
+   ],
+   "exportName": "Tabs",
+   "dependencies": [
+    "react-aria-components",
+    "tailwindcss-react-aria-components"
+   ],
+   "needs": [
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-onglets"
+  },
+  {
+   "slug": "photo-library",
+   "name": "ra-photo-library",
+   "title": "Photothèque",
+   "description": "Une grille en cascade virtualisée, des albums en arborescence, des photos à glisser vers un album, une recherche, un curseur de taille et une transition vers la photo en grand.",
+   "category": "applications",
+   "file": "photo-library/app.tsx",
+   "files": [
+    "photo-library/app.tsx",
+    "photo-library/app.css",
+    "photo-library/photo-grid.tsx",
+    "photo-library/photo-grid.css",
+    "photo-library/photo-detail.tsx",
+    "photo-library/photo-detail.css",
+    "photo-library/sidebar.tsx",
+    "photo-library/sidebar.css",
+    "photo-library/albums.json",
+    "photo-library/photos.json"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "react-aria-components",
+    "tailwindcss-react-aria-components",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "m-images"
+  }
+ ]
+}

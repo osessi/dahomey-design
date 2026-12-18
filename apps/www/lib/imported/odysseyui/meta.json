@@ -1,0 +1,170 @@
+{
+ "id": "odysseyui",
+ "name": "Odyssey UI",
+ "homepage": "https://odysseyui.com",
+ "licence": {
+  "spdx": "none",
+  "copyright": "Shr3kx (Odyssey UI)",
+  "url": "https://github.com/shr3kx/odysseyUI"
+ },
+ "page": {
+  "route": "odysseyui",
+  "title": "Odyssey UI",
+  "section": "composants",
+  "icon": "odysseyui",
+  "lead": "des blocs de tarifs animés, une chaîne de réflexion d'agent, une carte de consommation de jetons et un filtre arborescent. Les primitives d'Animate UI que la bibliothèque reprend ne sont pas importées."
+ },
+ "preview": {
+  "size": "lg",
+  "interactive": true
+ },
+ "count": 6,
+ "categories": [
+  {
+   "id": "tarifs",
+   "label": "Tarifs",
+   "count": 3
+  },
+  {
+   "id": "ia",
+   "label": "Éléments d'IA",
+   "count": 2
+  },
+  {
+   "id": "filtres",
+   "label": "Filtres",
+   "count": 1
+  }
+ ],
+ "items": [
+  {
+   "slug": "thought-chain",
+   "name": "odyssey-thought-chain",
+   "title": "Chaîne de réflexion",
+   "description": "Les étapes d'un raisonnement d'agent, faites, en cours ou à venir, chacune repliable avec ses sous-points, la ligne de progression et un titre qui scintille pendant le travail.",
+   "category": "ia",
+   "file": "ai/thought-chain.tsx",
+   "files": [
+    "ai/thought-chain.tsx"
+   ],
+   "exportName": "ThoughtChain",
+   "dependencies": [
+    "motion",
+    "lucide-react",
+    "@radix-ui/react-collapsible"
+   ],
+   "needs": [
+    "badge",
+    "text-shimmer"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-raisonnement"
+  },
+  {
+   "slug": "token-usage",
+   "name": "odyssey-token-usage",
+   "title": "Consommation de jetons",
+   "description": "Une carte qui détaille les jetons d'entrée et de sortie, leur coût, la part de chacun sur une barre, et le découpage de la consigne en jetons, avec une infobulle par type.",
+   "category": "ia",
+   "file": "ai/token-usage.tsx",
+   "files": [
+    "ai/token-usage.tsx"
+   ],
+   "exportName": "TokenUsage",
+   "dependencies": [
+    "lucide-react",
+    "class-variance-authority"
+   ],
+   "needs": [
+    "badge"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-raisonnement"
+  },
+  {
+   "slug": "pricing-1",
+   "name": "odyssey-pricing-1",
+   "title": "Tarifs à chiffres roulants",
+   "description": "Trois formules dans une grille à filets, repères en croix autour de la formule mise en avant, et des prix dont les chiffres roulent au passage à la facturation annuelle.",
+   "category": "tarifs",
+   "file": "pricings/pricing-1.tsx",
+   "files": [
+    "pricings/pricing-1.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-tarifs"
+  },
+  {
+   "slug": "pricing-3",
+   "name": "odyssey-pricing-3",
+   "title": "Tarifs à formule surélevée",
+   "description": "Trois colonnes asymétriques : la formule conseillée posée dans un encart surélevé avec son badge, l'offre entreprise sur devis.",
+   "category": "tarifs",
+   "file": "pricings/pricing-3.tsx",
+   "files": [
+    "pricings/pricing-3.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "badge"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-tarifs"
+  },
+  {
+   "slug": "pricing-4",
+   "name": "odyssey-pricing-4",
+   "title": "Tarifs en cartes teintées",
+   "description": "Trois cartes teintées aux couleurs du thème, étiquettes, lignes d'informations en pointillés et prix qui roulent au changement de facturation.",
+   "category": "tarifs",
+   "file": "pricings/pricing-4.tsx",
+   "files": [
+    "pricings/pricing-4.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "badge"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-tarifs"
+  },
+  {
+   "slug": "tree-filter",
+   "name": "odyssey-tree-filter",
+   "title": "Filtre arborescent",
+   "description": "Un filtre en arbre avec recherche en direct, groupes qui se déplient, cases à trois états (cochée, partielle, vide) et compteurs.",
+   "category": "filtres",
+   "file": "primitives/tree-filter.tsx",
+   "files": [
+    "primitives/tree-filter.tsx"
+   ],
+   "exportName": "TreeFilter",
+   "dependencies": [
+    "motion",
+    "lucide-react",
+    "@radix-ui/react-collapsible"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-filtres"
+  }
+ ]
+}

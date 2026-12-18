@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vérifier un lien</title>
+<link rel="stylesheet" href="course.css">
+<script src="course.js"></script>
+</head>
+<body>
+<main>
+  <p class="eyebrow">Chapitre 2 · Vérifier</p>
+  <h1>Vérifier un lien</h1>
+  <p class="lead">Le domaine se lit de droite à gauche, juste avant le premier « / ». Lequel de ces liens mène vraiment au portail de l'entreprise, atelier-nokoue.example ?</p>
+  <div class="grid" role="group" aria-label="Trois liens">
+    <button class="option" type="button" data-ok="0"><code>https://atelier-nokoue.example.verif-compte.example/portail</code><small>Le portail est un sous-domaine d'un autre site.</small></button>
+    <button class="option" type="button" data-ok="1"><code>https://portail.atelier-nokoue.example/connexion</code><small>Le domaine est bien atelier-nokoue.example.</small></button>
+    <button class="option" type="button" data-ok="0"><code>https://atelier-nokoue-example.portail-securise.example</code><small>Un tiret remplace le point : c'est un autre domaine.</small></button>
+  </div>
+  <p class="tip" id="tip" aria-live="polite" style="margin-top:14px"></p>
+  <div class="foot">
+    <span class="tip">Astuce : sur ordinateur, survole un lien pour lire sa vraie adresse en bas de la fenêtre.</span>
+    <button class="btn" id="next" type="button" disabled>Chapitre suivant</button>
+  </div>
+</main>
+<script>
+  course.start();
+  var state = course.state();
+  var opts = document.querySelectorAll(".option");
+  opts.forEach(function (o) { o.querySelector("small").hidden = true; });
+  function reveal(i) {
+    opts.forEach(function (o, j) {
+      o.querySelector("small").hidden = false;
+      o.classList.toggle("good", o.getAttribute("data-ok") === "1");
+      o.classList.toggle("bad", j === i && o.getAttribute("data-ok") !== "1");
+    });
+    var ok = opts[i].getAttribute("data-ok") === "1";
+    document.getElementById("tip").textContent = ok ? "Exact : seul ce lien reste chez l'entreprise." : "Pas celui-ci. La bonne adresse est surlignée.";
+    document.getElementById("next").disabled = false;
+  }
+  opts.forEach(function (o, i) {
+    o.addEventListener("click", function () {
+      if (state.picked !== undefined) return;
+      state.picked = i;
+      course.keep(state);
+      course.set("cmi.progress_measure", "1");
+      course.set("cmi.completion_status", "completed");
+      course.save();
+      reveal(i);
+    });
+  });
+  if (state.picked !== undefined) reveal(state.picked);
+  document.getElementById("next").addEventListener("click", course.next);
+</script>
+</body>
+</html>

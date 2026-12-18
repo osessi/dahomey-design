@@ -1,0 +1,299 @@
+{
+ "id": "uiception",
+ "name": "uiception",
+ "homepage": "https://uiception.com",
+ "licence": {
+  "spdx": "MIT",
+  "copyright": "Copyright (c) 2026 Jeffery Pippitt",
+  "url": "https://github.com/jefferypippitt/uiception/blob/13d4b24d3513df2befebe3c8b9ecb42647a5bf9b/LICENSE"
+ },
+ "page": {
+  "route": "uiception",
+  "title": "uiception",
+  "section": "blocs",
+  "icon": "uiception",
+  "lead": "des sections de page : héros vivants, fonctionnalités illustrées, chiffres en gaufres, tarifs comparés, questions fréquentes, nouveautés et appel à l'action tramé."
+ },
+ "preview": {
+  "size": "lg",
+  "interactive": true,
+  "frame": [
+   1280,
+   800
+  ]
+ },
+ "count": 11,
+ "categories": [
+  {
+   "id": "heros",
+   "label": "Héros",
+   "count": 2
+  },
+  {
+   "id": "fonctionnalites",
+   "label": "Fonctionnalités",
+   "count": 4
+  },
+  {
+   "id": "chiffres",
+   "label": "Chiffres clés",
+   "count": 2
+  },
+  {
+   "id": "tarifs",
+   "label": "Tarifs",
+   "count": 1
+  },
+  {
+   "id": "faq",
+   "label": "Questions fréquentes",
+   "count": 1
+  },
+  {
+   "id": "nouveautes",
+   "label": "Nouveautés",
+   "count": 1
+  }
+ ],
+ "items": [
+  {
+   "slug": "hero-section-v3",
+   "name": "uiception-hero-section-v3",
+   "title": "Héros avec assistant qui répond en direct",
+   "description": "Un titre centré, un badge et un bouton, au-dessus d'une conversation simulée avec un assistant qui tape ses réponses.",
+   "category": "heros",
+   "file": "hero-section-v3/components/hero-section-v3.tsx",
+   "files": [
+    "hero-section-v3/components/hero-section-v3.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [
+    "chat-bot"
+   ],
+   "preview": true,
+   "usage": "blocs-heros"
+  },
+  {
+   "slug": "how-it-works-section-v1",
+   "name": "uiception-how-it-works-section-v1",
+   "title": "Fonctionnement en trois étapes",
+   "description": "Trois étapes numérotées sous un titre au préfixe coloré, chacune avec son filet supérieur et sa description.",
+   "category": "fonctionnalites",
+   "file": "how-it-works-section-v1/components/how-it-works-section-v1.tsx",
+   "files": [
+    "how-it-works-section-v1/components/how-it-works-section-v1.tsx",
+    "how-it-works-section-v1/components/steps-grid.tsx",
+    "how-it-works-section-v1/components/step-card.tsx",
+    "how-it-works-section-v1/lib/steps.ts",
+    "how-it-works-section-v1/styles/how-it-works-section-v1.css"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "preview": true,
+   "usage": "blocs-fonctionnalites"
+  },
+  {
+   "slug": "feature-section-v1",
+   "name": "uiception-feature-section-v1",
+   "title": "Grille de fonctionnalités numérotées",
+   "description": "Six cases à icônes au trait, titres en chasse fixe et numéros « NO. », sur une grille à filets.",
+   "category": "fonctionnalites",
+   "file": "feature-section-v1/components/feature-section-v1.tsx",
+   "files": [
+    "feature-section-v1/components/feature-section-v1.tsx",
+    "feature-section-v1/components/feature-grid.tsx",
+    "feature-section-v1/styles/feature-grid.css",
+    "feature-section-v1/components/feature-icons.tsx",
+    "feature-section-v1/lib/features.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-fonctionnalites"
+  },
+  {
+   "slug": "feature-section-v2",
+   "name": "uiception-feature-section-v2",
+   "title": "Fonctionnalités illustrées en cartes",
+   "description": "Quatre cartes avec titre en capitales, description et illustration animée propre à chaque fonctionnalité.",
+   "category": "fonctionnalites",
+   "file": "feature-section-v2/components/feature-section-v2.tsx",
+   "files": [
+    "feature-section-v2/components/feature-section-v2.tsx",
+    "feature-section-v2/components/feature-showcase.tsx",
+    "feature-section-v2/components/feature-card-media.tsx",
+    "feature-section-v2/components/feature-illustration.tsx",
+    "feature-section-v2/components/workflow-automation-illustration.tsx",
+    "feature-section-v2/components/real-time-analytics-illustration.tsx",
+    "feature-section-v2/components/access-control-illustration.tsx",
+    "feature-section-v2/components/integrations-illustration.tsx",
+    "feature-section-v2/lib/use-in-view-once.ts",
+    "feature-section-v2/lib/features.ts",
+    "feature-section-v2/styles/feature-section-v2.css"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "preview": true,
+   "usage": "blocs-fonctionnalites"
+  },
+  {
+   "slug": "hero-section-v9",
+   "name": "uiception-hero-section-v9",
+   "title": "Héros avec tableau de bord vivant",
+   "description": "Un titre et deux appels à l'action au-dessus d'un aperçu de produit dont les indicateurs, l'activité et les tâches évoluent en direct.",
+   "category": "heros",
+   "file": "hero-section-v9/components/hero-section-v9.tsx",
+   "files": [
+    "hero-section-v9/components/hero-section-v9.tsx",
+    "hero-section-v9/components/hero-content.tsx",
+    "hero-section-v9/components/cta-buttons.tsx",
+    "hero-section-v9/components/product-preview-shell.tsx",
+    "hero-section-v9/components/metrics-row.tsx",
+    "hero-section-v9/components/metric-card.tsx",
+    "hero-section-v9/components/activity-panel.tsx",
+    "hero-section-v9/components/tasks-panel.tsx",
+    "hero-section-v9/components/status-chip.tsx",
+    "hero-section-v9/hooks/use-live-dashboard-preview.ts",
+    "hero-section-v9/lib/config.ts",
+    "hero-section-v9/styles/hero-section-v9.css"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-heros"
+  },
+  {
+   "slug": "stats-section-v3",
+   "name": "uiception-stats-section-v3",
+   "title": "Chiffres en lignes pleine largeur",
+   "description": "Une étiquette, un grand titre, puis des lignes de chiffres clés sur toute la largeur.",
+   "category": "chiffres",
+   "file": "stats-section-v3/components/stats-section-v3.tsx",
+   "files": [
+    "stats-section-v3/components/stats-section-v3.tsx",
+    "stats-section-v3/lib/config.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-chiffres"
+  },
+  {
+   "slug": "stats-section-v6",
+   "name": "uiception-stats-section-v6",
+   "title": "Chiffres d'assistance en gaufres",
+   "description": "Une grille bento de graphiques en gaufre qui montrent la part des demandes traitées à chaque niveau d'assistance.",
+   "category": "chiffres",
+   "file": "stats-section-v6/components/stats-section-v6.tsx",
+   "files": [
+    "stats-section-v6/components/stats-section-v6.tsx",
+    "stats-section-v6/components/tier-tile.tsx",
+    "stats-section-v6/components/mini-waffle.tsx",
+    "stats-section-v6/lib/config.ts",
+    "stats-section-v6/styles/stats-section-v6.css"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-chiffres"
+  },
+  {
+   "slug": "changelog-section-v1",
+   "name": "uiception-changelog-section-v1",
+   "title": "Nouveautés en trois colonnes",
+   "description": "Trois entrées datées en chasse fixe, chacune avec un titre et un extrait, et un lien vers toutes les nouveautés.",
+   "category": "nouveautes",
+   "file": "changelog-section-v1/components/changelog-section-v1.tsx",
+   "files": [
+    "changelog-section-v1/components/changelog-section-v1.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-changelog"
+  },
+  {
+   "slug": "faq-section-v6",
+   "name": "uiception-faq-section-v6",
+   "title": "Questions fréquentes à filets pointillés",
+   "description": "Deux colonnes : un grand titre à gauche, un accordéon à filets pointillés à droite.",
+   "category": "faq",
+   "file": "faq-section-v6/components/faq-section-v6.tsx",
+   "files": [
+    "faq-section-v6/components/faq-section-v6.tsx",
+    "faq-section-v6/components/faq-accordion.tsx",
+    "faq-section-v6/lib/faq-content.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@radix-ui/react-accordion"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-faq"
+  },
+  {
+   "slug": "feature-section-v3",
+   "name": "uiception-feature-section-v3",
+   "title": "Fonctionnalités à repères numérotés",
+   "description": "Un grand titre dont les mots clés portent un numéro, puis trois illustrations de produit (entonnoir, abandons, expériences).",
+   "category": "fonctionnalites",
+   "file": "feature-section-v3/components/feature-section-v3.tsx",
+   "files": [
+    "feature-section-v3/components/feature-section-v3.tsx",
+    "feature-section-v3/components/feature-showcase.tsx",
+    "feature-section-v3/components/feature-illustration.tsx",
+    "feature-section-v3/components/feature-card-media.tsx",
+    "feature-section-v3/components/funnel-illustration.tsx",
+    "feature-section-v3/components/dropoff-illustration.tsx",
+    "feature-section-v3/components/experiment-illustration.tsx",
+    "feature-section-v3/components/mock-screen.tsx",
+    "feature-section-v3/lib/use-in-view-once.ts",
+    "feature-section-v3/lib/features.ts",
+    "feature-section-v3/styles/feature-section-v3.css"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-fonctionnalites"
+  },
+  {
+   "slug": "pricing-section-v6",
+   "name": "uiception-pricing-section-v6",
+   "title": "Tarifs avec tableau comparatif rayé",
+   "description": "Trois offres pleine largeur dont une en couleurs inversées, au-dessus d'un tableau de comparaison à rayures.",
+   "category": "tarifs",
+   "file": "pricing-section-v6/components/pricing-section-v6.tsx",
+   "files": [
+    "pricing-section-v6/components/pricing-section-v6.tsx",
+    "pricing-section-v6/components/pricing-card.tsx",
+    "pricing-section-v6/components/pricing-table.tsx",
+    "pricing-section-v6/components/feature-value.tsx",
+    "pricing-section-v6/lib/pricing-plans.ts",
+    "pricing-section-v6/lib/layout.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "preview": true,
+   "usage": "blocs-tarifs"
+  }
+ ]
+}

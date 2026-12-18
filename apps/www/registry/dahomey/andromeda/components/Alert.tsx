@@ -1,0 +1,177 @@
+'use client';
+
+/**
+ * Alert, from Andromeda Legacy (https://aicanvas.me/design-systems/andromeda).
+ * Copyright (c) 2026 AI Canvas. MIT licence.
+ * Adapted for Dahomey Design: Dahomey tokens and paths. See THIRD_PARTY.md.
+ */
+
+import { forwardRef } from 'react';
+import type { ComponentPropsWithoutRef, ReactNode } from 'react';
+import { cva } from 'class-variance-authority';
+import type { VariantProps } from 'class-variance-authority';
+import { cn, andromedaVars } from './lib/utils';
+
+const alertVariants = cva(
+  [
+    'relative flex items-start gap-[var(--andromeda-3)]',
+    'p-[var(--andromeda-3)]',
+    'border-[length:var(--andromeda-border-width,1px)] border-solid',
+    'rounded-[var(--andromeda-radius-frame,0px)]',
+    '[backdrop-filter:blur(var(--andromeda-blur-sm,2px))] [-webkit-backdrop-filter:blur(var(--andromeda-blur-sm,2px))]',
+  ],
+  {
+    variants: {
+      variant: {
+        default: [
+          'bg-[color:var(--andromeda-surface-raised)]',
+          'border-[color:var(--andromeda-border-base)]',
+          '[--alert-icon-color:var(--andromeda-text-secondary)]',
+          '[--alert-title-color:var(--andromeda-text-primary)]',
+          '[--alert-description-color:var(--andromeda-text-secondary)]',
+        ],
+        // Colored variants: 100/200 text on the 500 fill passes WCAG AA in both themes.
+        accent: [
+          'bg-[color:var(--andromeda-accent-500)]',
+          'border-[color:var(--andromeda-accent-400)]',
+          '[--alert-icon-color:var(--andromeda-accent-300)]',
+          '[--alert-title-color:var(--andromeda-accent-100)]',
+          '[--alert-description-color:var(--andromeda-accent-200)]',
+        ],
+        warning: [
+          'bg-[color:var(--andromeda-orange-500)]',
+          'border-[color:var(--andromeda-orange-400)]',
+          '[--alert-icon-color:var(--andromeda-orange-300)]',
+          '[--alert-title-color:var(--andromeda-orange-100)]',
+          '[--alert-description-color:var(--andromeda-orange-200)]',
+        ],
+        fault: [
+          'bg-[color:var(--andromeda-red-500)]',
+          'border-[color:var(--andromeda-red-400)]',
+          '[--alert-icon-color:var(--andromeda-red-300)]',
+          '[--alert-title-color:var(--andromeda-red-100)]',
+          '[--alert-description-color:var(--andromeda-red-200)]',
+        ],
+      },
+    },
+    defaultVariants: { variant: 'default' },
+  },
+);
+
+/**
+ * @typedef {object} AlertProps
+ * @property {'default'|'accent'|'warning'|'fault'} [variant='default']
+ * @property {React.ReactNode} [children]
+ * @property {string} [className]
+ * @property {React.CSSProperties} [style]
+ */
+
+export type AlertProps = ComponentPropsWithoutRef<'div'> &
+  VariantProps<typeof alertVariants> & {
+    children?: ReactNode;
+  };
+
+export const Alert = forwardRef<HTMLDivElement, AlertProps>(function Alert(
+  { className, variant = 'default', children, style, ...props },
+  ref,
+) {
+  // role="alert" interrupts screen readers; keep it for warning and fault only.
+  const role = variant === 'warning' || variant === 'fault' ? 'alert' : 'status';
+  return (
+    <div
+      ref={ref}
+      role={role}
+      data-slot="alert"
+      className={cn(alertVariants({ variant }), className)}
+      style={{ ...andromedaVars(), ...style }}
+      {...props}
+    >
+      {children}
+    </div>
+  );
+});
+
+export const AlertIcon = forwardRef<HTMLSpanElement, ComponentPropsWithoutRef<'span'>>(function AlertIcon(
+  { className, children, ...props },
+  ref,
+) {
+  return (
+    <span
+      ref={ref}
+      data-slot="alert-icon"
+      aria-hidden="true"
+      className={cn(
+        'flex shrink-0 items-center justify-center mt-[1px]',
+        '[&>svg]:w-[var(--andromeda-icon-sm,16px)] [&>svg]:h-[var(--andromeda-icon-sm,16px)]',
+        'text-[color:var(--alert-icon-color)] [&>svg]:stroke-current',
+        className,
+      )}
+      {...props}
+    >
+      {children}
+    </span>
+  );
+});
+
+export const AlertContent = forwardRef<HTMLDivElement, ComponentPropsWithoutRef<'div'>>(function AlertContent(
+  { className, children, ...props },
+  ref,
+) {
+  return (
+    <div
+      ref={ref}
+      data-slot="alert-content"
+      className={cn('flex flex-col gap-[2px] min-w-0', className)}
+      {...props}
+    >
+      {children}
+    </div>
+  );
+});
+
+export const AlertTitle = forwardRef<HTMLDivElement, ComponentPropsWithoutRef<'div'>>(function AlertTitle(
+  { className, children, ...props },
+  ref,
+) {
+  return (
+    <div
+      ref={ref}
+      data-slot="alert-title"
+      className={cn(
+        '[font-family:var(--andromeda-font-mono)]',
+        'text-[length:var(--andromeda-text-sm)]',
+        'font-[number:var(--andromeda-weight-medium)]',
+        'uppercase [letter-spacing:var(--andromeda-tracking-wider)]',
+        'text-[color:var(--alert-title-color)]',
+        className,
+      )}
+      {...props}
+    >
+      {children}
+    </div>
+  );
+});
+
+export const AlertDescription = forwardRef<HTMLDivElement, ComponentPropsWithoutRef<'div'>>(function AlertDescription(
+  { className, children, ...props },
+  ref,
+) {
+  return (
+    <div
+      ref={ref}
+      data-slot="alert-description"
+      className={cn(
+        '[font-family:var(--andromeda-font-sans)]',
+        'text-[length:var(--andromeda-text-xs)]',
+        'text-[color:var(--alert-description-color)]',
+        '[line-height:var(--andromeda-leading-relaxed)]',
+        className,
+      )}
+      {...props}
+    >
+      {children}
+    </div>
+  );
+});
+
+export { alertVariants };

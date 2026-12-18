@@ -1,0 +1,610 @@
+{
+ "include": {
+  "block-agent-chat": "agents",
+  "block-agent-code": "agents",
+  "block-agent-research": "agents",
+  "block-agent-sessions": "agents",
+  "block-agent-states": "agents",
+  "block-assistant": "agents",
+  "block-accept-invite": "connexion",
+  "block-signed-out": "connexion",
+  "block-choose-workspace": "connexion",
+  "block-cancel-subscription": "commerce",
+  "block-product-form": "commerce",
+  "block-reviews": "commerce",
+  "block-goals": "travail",
+  "block-event-detail": "travail",
+  "block-code-editor": "travail",
+  "block-gallery": "travail",
+  "block-lesson": "contenus",
+  "block-recording": "contenus",
+  "block-page-states": "fenetres",
+  "block-modal-details": "fenetres",
+  "block-report-dialog": "fenetres",
+  "block-move-dialog": "fenetres",
+  "block-export-dialog": "fenetres"
+ },
+ "categories": {
+  "agents": "Agents et assistants",
+  "connexion": "Connexion et espaces",
+  "commerce": "Commerce et abonnement",
+  "travail": "Travail en équipe",
+  "contenus": "Contenus et apprentissage",
+  "fenetres": "Fenêtres et états"
+ },
+ "categorySize": {
+  "agents": "lg",
+  "connexion": "lg",
+  "commerce": "lg",
+  "travail": "lg",
+  "contenus": "lg",
+  "fenetres": "lg"
+ },
+ "categoryWidth": {},
+ "categoryFrame": {
+  "agents": [
+   1280,
+   800
+  ],
+  "connexion": [
+   1280,
+   800
+  ],
+  "commerce": [
+   1280,
+   800
+  ],
+  "travail": [
+   1280,
+   800
+  ],
+  "contenus": [
+   1280,
+   800
+  ],
+  "fenetres": [
+   1280,
+   800
+  ]
+ },
+ "duplicates": {
+  "block-kanban": "devl « Tableau kanban d'équipe », vip/ui « Tableau kanban »",
+  "block-finance-dashboard": "devl « Finances personnelles », vip/ui and Avara dashboards",
+  "block-spreadsheet": "devl « Mini tableur », Avara « Grille de données modifiable »",
+  "block-gantt": "Chartory « Diagramme de Gantt »",
+  "block-ai-chat": "devl « Accueil d'un assistant d'IA », BJORK « Application de discussion avec un assistant »",
+  "block-communication": "Avara « Messagerie complète », devl « Messagerie trois panneaux »",
+  "block-calendar": "Avara « Calendrier mensuel avec événements », vip/ui « Agenda de la semaine »",
+  "block-sign-in": "Knowns « Page de connexion en deux panneaux », devl « Inscription en deux panneaux »",
+  "block-sign-in-card": "devl « Carte de connexion », Calm UI « Carte de connexion »",
+  "block-sign-up": "devl « Inscription centrée », vip/ui « Création de compte »",
+  "block-analytics": "vip/ui « Tableau de bord SaaS », Hairline « Metric bento »",
+  "block-sales-overview": "devl « Vue des ventes sur un an »",
+  "block-customers": "vip/ui « Fiches clients », ReactFrame customer tables",
+  "block-customer-detail": "ReactFrame « Fiche client complète », Knowns « En-tête de fiche contact »",
+  "block-billing": "devl « Page de facturation d'un coup d'œil », vip/ui « Facturation »",
+  "block-invoice": "Avara « Facture », karaUI « Facture imprimable »",
+  "block-settings": "devl « Réglages de l'espace et formules », Knowns and vip/ui settings pages",
+  "block-team": "vip/ui « Membres de l'équipe », devl « Administration des membres »",
+  "block-onboarding": "Calm UI « Guide de mise en route », vip/ui « Liste de démarrage »",
+  "block-empty-list": "Calm UI empty states, devl « Aucun résultat »",
+  "block-no-access": "devl « Demande d'accès à un document »",
+  "block-not-found": "Calm UI, beUI, devl and Avara 404 pages",
+  "block-forgot-password": "devl and vip/ui « Mot de passe oublié »",
+  "block-check-email": "Calm UI « Vérification de l'adresse e-mail »",
+  "block-two-factor": "devl « Activation de la double authentification », ReactFrame « Vérification en deux étapes »",
+  "block-integrations": "devl « Catalogue d'intégrations », karaUI integrations section",
+  "block-plans": "pricing tables already listed (Hairline, BJORK, devl, ReactFrame)",
+  "block-notifications": "notification centres already listed (beUI, ReactFrame, Knowns)",
+  "block-report": "dashboards already listed (vip/ui, karaUI « Rapport de performance »)",
+  "block-dashboard": "devl « Récit du chiffre d'affaires », vip/ui dashboards",
+  "block-order-confirmation": "Calm UI « Commande confirmée »",
+  "block-checkout": "devl « Paiement en une page », vip/ui « Paiement en étapes », Knowns « Formulaire de paiement »",
+  "block-send-payment": "ReactFrame « Virement en trois étapes »",
+  "block-orders": "vip/ui « Commandes d'une boutique »",
+  "block-order-detail": "vip/ui « Détail de commande »",
+  "block-referrals": "devl referral gift box",
+  "block-inbox": "vip/ui « Boîte de réception support », Avara « Client de messagerie »",
+  "block-chat": "devl « Messagerie d'équipe »",
+  "block-activity-feed": "activity feeds already listed (Knowns, Cojeev, devl « Fil des commentaires »)",
+  "block-profile": "devl « Profil social »",
+  "block-access-requests": "devl « Administration des membres », BJORK « Matrice de rôles et permissions »",
+  "block-account-settings": "Knowns and vip/ui profile settings",
+  "block-help-center": "devl « Centre d'aide », vip/ui « Centre d'aide »",
+  "block-article": "devl « Site de documentation », Knowns documentation template",
+  "block-files": "devl « Accueil d'un drive », vip/ui « Gestionnaire de fichiers »",
+  "block-import": "Hairline « CSV import »",
+  "block-booking": "vip/ui « Prise de rendez-vous », Avara « Page de prise de rendez-vous »",
+  "block-call": "devl « Appel vidéo »",
+  "block-workflow-builder": "Hairline « Workflow canvas »",
+  "block-pipeline": "Knowns « Pipeline de ventes », devl « Pipeline commercial du jour »",
+  "block-new-password": "ReactFrame « Nouveau mot de passe »",
+  "block-verify-email": "devl « Vérification de l'e-mail », vip/ui « Code de vérification »",
+  "block-agent-context": "devl « Budget de contexte en jetons »",
+  "block-task-sidepanel": "ReactFrame « Tableau de comptes avec tiroir de fiche », vip/ui « Ticket de suivi »",
+  "block-modal-form": "payment forms already listed (Knowns « Formulaire de paiement »)",
+  "block-modal-stepper": "Avara « Étapes en deux colonnes », Knowns « Assistant de configuration »",
+  "block-modal-task": "vip/ui « Ticket de suivi », ReactFrame task panels",
+  "block-modal-search": "command palettes already listed (Dahomey « Command palette »)",
+  "block-modal-access": "vip/ui « Partage d'un document »",
+  "block-media-viewer": "lightboxes already listed (vip/ui image viewer)",
+  "block-command-palette": "Dahomey « Command palette »",
+  "block-account-menu": "Avara « Menu de compte morphé »",
+  "block-notifications-popover": "notification centres already listed (beUI, ReactFrame)",
+  "block-coach-marks": "vip/ui « Visite guidée »",
+  "block-whats-new": "changelog feeds already listed (Knowns, devl)",
+  "block-filter-popover": "devl « Constructeur de requêtes imbriquées », Dahomey filter builder",
+  "block-confirm-delete": "confirmations already listed (Glint « Alert Dialog », f-confirmation)",
+  "block-context-menu": "Dahomey « Context menu »",
+  "block-home": "workspace home dashboards already listed (Knowns « Modèle de tableau de bord », devl « Récit du chiffre d'affaires »)",
+  "block-feedback-dialog": "beUI « Widget de retour »"
+ },
+ "excluded": {
+  "block-crypto": "a cryptocurrency wallet and swap (BTC, ETH): crypto is left out of Dahomey",
+  "block-sso-sign-in": "Google and Microsoft sign-in buttons (other companies' marks); the sign-in cards are duplicates anyway",
+  "block-process": "quality: at rest an empty creation step (three blank type cards under a heading), and its sample workspaces carry the source's own name"
+ },
+ "fr": {
+  "block-agent-chat": [
+   "Espace d'agent en mode discussion",
+   "Conversations rangées par projet avec leur état, et le fil d'un agent qui réfléchit, agit, demande une validation et rédige un document à côté."
+  ],
+  "block-agent-code": [
+   "Session d'agent de code",
+   "Sessions par dépôt, le plan et les étapes de l'agent, une commande en attente d'accord, et à côté les changements en diff avec commentaires, terminal et vérifications."
+  ],
+  "block-agent-research": [
+   "Recherche menée par un agent",
+   "Le plan suivi, les étapes repliées en quelques lignes et le rapport avec tableau comparatif et citations numérotées, les sources à côté."
+  ],
+  "block-agent-sessions": [
+   "Liste des sessions d'agents",
+   "Toutes les sessions de code par dépôt : recherche, filtre par état, branche, demande de fusion et vérifications, et les sessions qui attendent une réponse."
+  ],
+  "block-agent-states": [
+   "États d'une session d'agent",
+   "Les moments qu'une session doit gérer, choisis dans la barre du haut : limite d'usage atteinte, étape en échec, connecteur à reconnecter, question de l'agent."
+  ],
+  "block-assistant": [
+   "Assistant à côté d'une fiche",
+   "Une affaire à gauche et à droite une conversation qui cite ses sources et propose une modification, appliquée à la fiche d'un clic."
+  ],
+  "block-accept-invite": [
+   "Rejoindre un espace sur invitation",
+   "La carte de connexion après une invitation : qui vous invite, l'espace, et la création du compte avec mot de passe et conditions."
+  ],
+  "block-signed-out": [
+   "Après la déconnexion",
+   "Les comptes encore connectés sur cet appareil pour reprendre, ou se connecter avec un autre compte."
+  ],
+  "block-choose-workspace": [
+   "Choix de l'espace de travail",
+   "Les espaces du compte avec le dernier utilisé, les invitations à accepter ou refuser, et la création d'un nouvel espace."
+  ],
+  "block-cancel-subscription": [
+   "Résiliation d'un abonnement",
+   "Ce qui change et ce qui se perd, une raison facultative, une alternative adaptée et un seul bouton rouge, puis le récapitulatif."
+  ],
+  "block-product-form": [
+   "Ajout d'un produit au catalogue",
+   "Détails, photos avec couverture, prix avec marge calculée en direct, options qui créent des variantes et stock, avec un aperçu de la fiche."
+  ],
+  "block-reviews": [
+   "Avis clients d'une entreprise",
+   "La note moyenne et sa répartition, les avis à filtrer, trier et auxquels répondre, et une fenêtre pour demander un avis."
+  ],
+  "block-goals": [
+   "Objectifs d'équipe",
+   "Chaque objectif face à sa cible avec une barre et un état, les résultats clés à cocher, puis le classement du trimestre et les jalons."
+  ],
+  "block-event-detail": [
+   "Fiche d'un évènement",
+   "La date à côté du nom, les infos en une ligne, la réponse à l'invitation, l'ordre du jour, les participants et les hôtes."
+  ],
+  "block-code-editor": [
+   "Éditeur de script",
+   "Les fichiers à côté de l'éditeur avec numéros de ligne et coloration, un test avec sa sortie et ses problèmes, et l'historique des versions."
+  ],
+  "block-gallery": [
+   "Bibliothèque de modèles",
+   "Catégories en onglets, collections mises en avant, modèles en cartes avec aperçu dessiné et favori, et un panneau de détail."
+  ],
+  "block-lesson": [
+   "Leçon d'un cours",
+   "La vidéo et ses chapitres, le plan du cours avec la progression, et un petit quiz qui termine la leçon."
+  ],
+  "block-recording": [
+   "Enregistrement d'un appel",
+   "Qui parle quand, la transcription qui suit la lecture, les moments forts et les commentaires horodatés."
+  ],
+  "block-page-states": [
+   "États d'une page",
+   "Une fiche client dont les quatre modules montrent les quatre états possibles : chargé, en chargement, vide et en échec avec un bouton Réessayer."
+  ],
+  "block-modal-details": [
+   "Fiche dans une fenêtre",
+   "Une commande lue dans une fenêtre : infos clés et actions, onglets sur son historique, et passage à la précédente ou à la suivante."
+  ],
+  "block-report-dialog": [
+   "Signalement d'un commentaire",
+   "Le commentaire cité, une raison, des détails facultatifs et le blocage de l'auteur, puis les remerciements et la suite."
+  ],
+  "block-move-dialog": [
+   "Déplacement de fichiers",
+   "Une arborescence de dossiers avec recherche, le dossier actuel marqué, le chemin choisi et un nouveau dossier créé sur place."
+  ],
+  "block-export-dialog": [
+   "Export de clients",
+   "Tous, les filtrés ou les sélectionnés avec leurs nombres, la période d'ajout, les colonnes et le format, puis le fichier préparé."
+  ]
+ },
+ "names": [
+  [
+   "Maya Kowalski",
+   "Mariam Kouyaté"
+  ],
+  [
+   "Priya Lindqvist",
+   "Prisca Lokossou"
+  ],
+  [
+   "Ines Duarte",
+   "Inès Dah"
+  ],
+  [
+   "Daniel Ortiz",
+   "Didier Odjo"
+  ],
+  [
+   "daniel.ortiz",
+   "didier.odjo"
+  ],
+  [
+   "Maya Okafor",
+   "Mariam Ouédraogo"
+  ],
+  [
+   "Priya Raman",
+   "Pélagie Rabo"
+  ],
+  [
+   "Tom Becker",
+   "Tidjani Bello"
+  ],
+  [
+   "Jonas Weber",
+   "Josué Wabi"
+  ],
+  [
+   "Ines Navarro",
+   "Inès Nonvignon"
+  ],
+  [
+   "Leo Marchetti",
+   "Léon Mensah"
+  ],
+  [
+   "Elena Silva",
+   "Edwige Sossa"
+  ],
+  [
+   "Daniel Reyes",
+   "Didier Raimi"
+  ],
+  [
+   "Nina Alvarez",
+   "Nafissa Adjovi"
+  ],
+  [
+   "Dana Whitfield",
+   "Dorcas Wémè"
+  ],
+  [
+   "Oskar Lindqvist",
+   "Omar Lawani"
+  ],
+  [
+   "Ingrid Solberg",
+   "Irène Sagbo"
+  ],
+  [
+   "Yusuf Demir",
+   "Yacouba Diarra"
+  ],
+  [
+   "Tobias Brandt",
+   "Toussaint Badou"
+  ],
+  [
+   "Theo Marlow",
+   "Théo Mêdé"
+  ],
+  [
+   "Tariq Mansour",
+   "Tariq Mama"
+  ],
+  [
+   "Sofia Lindgren",
+   "Sofia Loko"
+  ],
+  [
+   "Samir Khan",
+   "Samir Kouton"
+  ],
+  [
+   "Rhys Morgan",
+   "Rachid Moussa"
+  ],
+  [
+   "Ravi Menon",
+   "Raoul Mensah"
+  ],
+  [
+   "Owen Hughes",
+   "Ozias Hounkpè"
+  ],
+  [
+   "Nadia Petrova",
+   "Nadia Padonou"
+  ],
+  [
+   "Mirela Costin",
+   "Mireille Codjia"
+  ],
+  [
+   "Marcus Bell",
+   "Marc Bio"
+  ],
+  [
+   "Lena Voss",
+   "Léna Vodounou"
+  ],
+  [
+   "Leila Navarro",
+   "Leïla Noudéhou"
+  ],
+  [
+   "Kenji Arata",
+   "Kevin Ahouansou"
+  ],
+  [
+   "Julia Romano",
+   "Julia Roko"
+  ],
+  [
+   "Jonah Reyes",
+   "Josias Radji"
+  ],
+  [
+   "Isla McKenzie",
+   "Iris Mensah"
+  ],
+  [
+   "Hugo Marlow",
+   "Hugues Mêdé"
+  ],
+  [
+   "Henrik Lund",
+   "Henri Lalèyè"
+  ],
+  [
+   "Hannah Kowalczyk",
+   "Hanane Kpadé"
+  ],
+  [
+   "Grace Whitfield",
+   "Grâce Wanou"
+  ],
+  [
+   "Grace Okonkwo",
+   "Grâce Okoumassoun"
+  ],
+  [
+   "Felix Wagner",
+   "Félix Wassi"
+  ],
+  [
+   "Farah Qureshi",
+   "Farida Quenum"
+  ],
+  [
+   "Farah Haddad",
+   "Farida Houngbo"
+  ],
+  [
+   "Eva Novak",
+   "Eva Noudogbé"
+  ],
+  [
+   "Colm Brennan",
+   "Côme Bocovo"
+  ],
+  [
+   "Claire Monroe",
+   "Claire Montcho"
+  ],
+  [
+   "Claire Dubois",
+   "Claire Dossa"
+  ],
+  [
+   "Chloe Martin",
+   "Chloé Mito"
+  ],
+  [
+   "Beatrice Finch",
+   "Béatrice Fagla"
+  ],
+  [
+   "Andre Baptiste",
+   "André Biaou"
+  ],
+  [
+   "Amara Osei",
+   "Amara Ouinsou"
+  ],
+  [
+   "Maya Chen",
+   "Mariam Chabi"
+  ],
+  [
+   "Kofi Mensah",
+   "Koffi Mensah"
+  ],
+  [
+   "Maya",
+   "Mariam"
+  ],
+  [
+   "Priya",
+   "Pélagie"
+  ],
+  [
+   "Tom",
+   "Tidjani"
+  ],
+  [
+   "Jonas",
+   "Josué"
+  ],
+  [
+   "Ines",
+   "Inès"
+  ],
+  [
+   "Leo",
+   "Léon"
+  ],
+  [
+   "Elena",
+   "Edwige"
+  ],
+  [
+   "Nina",
+   "Nafissa"
+  ],
+  [
+   "Dana",
+   "Dorcas"
+  ],
+  [
+   "Oskar",
+   "Omar"
+  ],
+  [
+   "Ingrid",
+   "Irène"
+  ],
+  [
+   "Daniel",
+   "Didier"
+  ],
+  [
+   "Theo",
+   "Théo"
+  ],
+  [
+   "Grace",
+   "Grâce"
+  ],
+  [
+   "Farah",
+   "Farida"
+  ],
+  [
+   "Beatrice",
+   "Béatrice"
+  ],
+  [
+   "Mirela",
+   "Mireille"
+  ],
+  [
+   "Colm",
+   "Côme"
+  ],
+  [
+   "maya",
+   "mariam"
+  ],
+  [
+   "priya",
+   "pelagie"
+  ],
+  [
+   "tom",
+   "tidjani"
+  ],
+  [
+   "jonas",
+   "josue"
+  ],
+  [
+   "leo",
+   "leon"
+  ],
+  [
+   "elena",
+   "edwige"
+  ],
+  [
+   "nina",
+   "nafissa"
+  ],
+  [
+   "dana",
+   "dorcas"
+  ],
+  [
+   "oskar",
+   "omar"
+  ],
+  [
+   "ingrid",
+   "irene"
+  ],
+  [
+   "daniel",
+   "didier"
+  ],
+  [
+   "Lumen Studio",
+   "Lagune Studio"
+  ],
+  [
+   "Northwind Health",
+   "Nokoué Health"
+  ],
+  [
+   "Northwind",
+   "Nokoué"
+  ],
+  [
+   "northwind",
+   "nokoue"
+  ],
+  [
+   "Next.js",
+   "Kora"
+  ],
+  [
+   "Google Calendar",
+   "Web calendar"
+  ],
+  [
+   "Outlook",
+   "Desktop calendar"
+  ],
+  [
+   "Excel",
+   "XLSX"
+  ]
+ ],
+ "filePatches": {},
+ "rawNames": [
+  [
+   "lumenstudio.co",
+   "lagunestudio.example"
+  ]
+ ]
+}

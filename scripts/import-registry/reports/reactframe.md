@@ -1,0 +1,252 @@
+# ReactFrame import
+
+Source: https://reactframe.com (https://reactframe.com/r/registry.json). Licence: MIT, Copyright (c) 2026 ReactFrame.
+
+| | count |
+| --- | --- |
+| items in the source registry | 584 |
+| imported | 144 |
+| flagged for review | 33 |
+| excluded | 440 |
+
+## Categories
+
+- Assistants IA: 3
+- Écrans d'assistant IA: 6
+- Pilotage d'agents: 24
+- Écrans d'application: 18
+- Connexion: 3
+- Boutique en ligne: 39
+- Tableaux de données: 6
+- Graphiques: 11
+- Tarifs: 6
+- Héros: 3
+- Sections de site: 3
+- Collaboration: 7
+- Images et effets photo: 7
+- Éléments d'interface: 8
+
+## Notes
+
+- Index: https://reactframe.com/r/registry.json, the site's public registry, which lists the free items only; licence read at commit 6c64ef60fe035543ef53d64aa580c790dc2e5f26 of https://github.com/AhmetLoca/reactframe-public.
+- No premium (All-Access) item was listed, fetched or read.
+- `theme` follows the page's mode (kit/use-mode.ts); both palettes are mapped onto Dahomey tokens in their own scheme. Canvas palettes stay as drawn (flagged « canvas colours »).
+- Demo photographs (reactframe.com/demo/…) are replaced: products by Dahomey's product renders, people by bot avatars, other pictures by Dahomey's photographs. Items that play demo videos are excluded.
+
+## Flagged for review
+
+Effects the house style forbids, kept as the source draws them until reviewed.
+
+- reactframe-knowledge-source-map: gradient
+- reactframe-next-best-action-card: gradient
+- reactframe-ai-mail-composer: gradient
+- reactframe-incident-cause-tracer: gradient
+- reactframe-insight-digest-card: gradient
+- reactframe-trust-level-slider: gradient
+- reactframe-cylinder-gallery: gradient
+- reactframe-photo-album: gradient
+- reactframe-image-box: gradient
+- reactframe-pixelate-hover-card: gradient, canvas colours
+- reactframe-distorted-photo-card: gradient, canvas colours
+- reactframe-color-reveal-grid: gradient
+- reactframe-split-screen-hero: gradient
+- reactframe-tile-flip-hero: gradient
+- reactframe-portfolio-grid-block: gradient
+- reactframe-customer-snapshot-panel: gradient
+- reactframe-operations-command-deck: gradient
+- reactframe-launch-phase-timeline: gradient
+- reactframe-page-heading: gradient
+- reactframe-split-sign-in-testimonial: gradient
+- reactframe-usage-limit-slider-card: gradient
+- reactframe-time-off-request-panel: gradient
+- reactframe-gift-card-block: gradient
+- reactframe-free-shipping-progress-bar: gradient
+- reactframe-newsletter-discount-modal: gradient
+- reactframe-category-carousel: gradient
+- reactframe-featured-categories-banner: gradient
+- reactframe-tabbed-product-list: gradient
+- reactframe-product-list-rows: gradient
+- reactframe-rating-summary-breakdown: gradient
+- reactframe-photo-review-gallery: gradient
+- reactframe-aurora-area-chart: gradient
+- reactframe-sticky-notes-wall: gradient
+
+## Excluded
+
+- does not type-check: error TS2307: Cannot find module 'radix-ui' or its corresponding type declarations. (1): saved-facts-drawer
+- duplicate: devl « Barre d'actions sous une réponse d'IA » (1): hover-reply-toolbar
+- duplicate: devl « Budget de contexte en jetons » (1): token-budget-bar
+- duplicate: Hairline « Inline rewrite » (1): inline-rewrite-helper
+- duplicate: loaders already listed (AtomLoader and others) (2): neural-pulse-loader, animated-loader
+- duplicate: reasoning steps already listed (vip/ui, SmoothUI, Glint) (1): reasoning-indicator
+- duplicate: text effects already listed (Glint, Knowns, SmoothUI, Dahomey motion…) (20): countdown-timer, infinite-marquee, text-scramble-pro, liquid-text, word-reveal, animated-heading, text-on-path, word-rotator, typewriter-text, shimmer-text, color-sweep-heading, signal-glitch-title, gravity-letters, focus-sweep-text, velocity-marquee-text, proximity-weight-text, ascii-art-title, flip-board-text, curved-text-marquee, odometer-counter
+- fixed to the window or opened by a timer/scroll: an empty card in a preview (8): countdown-sale-banner, smart-app-banner, corner-ribbon, floating-promo-pill, new-feature-spotlight-bar, language-suggestion-banner, sales-ticket-popup, exit-intent-popup
+- duplicate: devl « Bandeau d'incident » (1): incident-status-banner
+- duplicate: Hairline « Approval card » (1): sign-off-request-card
+- duplicate: devl access requests, Knowns permission request (1): scoped-access-prompt
+- duplicate: devl « Bureau de tri des sorties d'agent » (1): human-review-desk
+- duplicate: devl « Rejouer l'exécution d'un agent » (1): run-snapshot-timeline
+- duplicate: devl « Reçus des appels d'outils » (1): function-call-receipt
+- duplicate: BJORK « Matrice de rôles et permissions » (1): capability-matrix
+- duplicate: devl « Relecture du plan d'un agent », Knowns agent plan (1): step-plan-outline
+- duplicate: primitive already listed (Dahomey and imported variants) (103): toggle-pro, badges-kit, rating-stars, progress-circle-bars, linear-progress-bars, animated-checkbox, radio-button, select, slider, search-bar, tag, tooltip, skeleton, tabs, breadcrumb, pagination, stepper, modal, popover, drawer, avatar, avatar-group, divider, card, kbd, empty-state, tag-input, combobox, multi-select, time-picker, input-otp, number-input, password-input, phone-input, credit-card-input, segmented-control, color-picker, signature-pad, image-cropper, callout, meter, menubar, dock, confirm-dialog, hover-card, context-menu, timeline, tree-view, stat-card, code-block, splitter, back-to-top, copy-button, terminal, inline-edit, aspect-ratio, scroll-area, toolbar, panel, button, input, textarea, form-field, status-dot, inline-validation-message, dropdown-menu, mobile-tab-bar, table-of-contents, checkbox-group, bottom-sheet, lightbox, cookie-consent-banner, product-tour, basic-carousel, sparkline-stat, icon-list, icon-box, sortable-list, chat-bubble, blockquote, bento-grid, section-container, theme-toggle, scroll-progress-bar, payment-button, focus-trap, icon-swap-toggle, toggle-price-counter, animated-underline-link, variant-swatches, content-switch, floating-label-input, input-group, listbox, toggle-button, button-group, filter-chips, icon-action-button, inline-link-button, emoji-rating-scale, side-tab-menu, dot-pager-indicator, vertical-progress-steps
+- fills the whole window: an empty card in a preview (4): image-deck-3d, warp-speed-tunnel, electric-storm, cinematic-stacked-gallery
+- duplicate: tilt cards already listed (Glint, SmoothUI) (1): glare-card
+- imitates a real platform (Discord, Telegram, Messenger, X) with its marks (4): discord-chat-widget, telegram-widget, messenger-widget, x-twitter-widget
+- duplicate: footers already listed (2): footer-premium, footer-section
+- duplicate: image compares already listed (Hairline) (1): compare-slider
+- decorative glow (rotating conic glow, glowing borders) (7): glow-card, neon-pulse-line-chart, orbiting-border-glow, glow-jump-widget, glossy-gradient-button, cta-banner-section, premium-upgrade-upsell-card
+- duplicate: expanding galleries already listed (3): image-showcase, expand-card-grid, product-grid-section
+- does not type-check: error TS7053: Element implicitly has an 'any' type because expression of type '"navy" | "rose" | "warm" | Mode' can't be used to index type 'Record<"dark" | "na (1): eternal-glow-card
+- quality: closed menus show an empty card or unreadable bars (5): fullscreen-overlay-menu, pop-out-circle-menu, expanding-card-navbar, gooey-tab-bar, mega-menu
+- duplicate: Dahomey « Mobile menu » (1): burger-menu
+- duplicate: Glint « Globe Menu » (1): globe-menu
+- glassmorphism: belongs in a « Verre » sub-section, which this branch does not have yet (4): glass-navigation, frosted-app-icons, motion-gallery-grid, bubble-cursor
+- duplicate: site headers already listed (4): header-simple, transparent-header, multi-row-header, sticky-header
+- duplicate: app sidebars already listed (3): vertical-sidebar-header, sidebar, vertical-navigation
+- duplicate: pill navigations already listed (1): morphing-pill-nav
+- duplicate: testimonial carousels already listed (3): testimonial-spotlight, testimonial-pills, review-card-portrait
+- duplicate: profile cards already listed (BJORK, Cojeev, Avara) (2): profile-flip-card, member-profile-card
+- quality: an empty window frame with a drop shadow and system window buttons (1): browser-mockup
+- imitates a real platform post (Instagram, X, TikTok, LinkedIn) (4): instagram-post-mockup, x-post-mockup, tiktok-post-mockup, linkedin-post-mockup
+- duplicate: Avara « Galerie en flux isométrique » (1): gallery-flow
+- duplicate: masonry galleries already listed (2): masonry-photo-gallery, masonry-grid
+- duplicate: Glint « Panorama Sphere » (1): dome-photo-sphere
+- duplicate: Glint « Helix Cards » (1): spiral-gallery
+- quality: bot avatars and photos thrown together behind a vignette (1): floating-photo-wall
+- duplicate: Glint « Poster Stream » (1): poster-tunnel
+- a 360° view needs one product photographed from every angle: Dahomey has no such sequence (1): product-spin-viewer
+- stock photographs of real landmarks, no Dahomey stand-in that keeps the layout (2): tilted-carousel, glide-carousel
+- quality: captions no longer match the pictures (1): diagonal-carousel
+- duplicate: devl « Mini tableur » (1): spreadsheet-grid
+- duplicate: BJORK « Tableau de rétention par cohorte », devl cohort grid (2): heatmap-table, cohort-retention-heatmap
+- duplicate: devl « Tableau à mini-courbes » (1): sparkline-table
+- stock-market watchlist with ticker symbols (one is a real ticker) (1): live-ticker-table
+- quality: text effects too small to read in a card; Dahomey already has the families (4): tilt-text, text-stroke, extruded-depth-text, paper-fold-heading
+- glow of blurred colour blobs (forbidden outside a glass section) (3): noise-background, northern-lights, plasma-cloud
+- duplicate: Glint « Satin Folds » (1): satin-waves
+- duplicate: Glint « Haze Shafts » (1): spotlight-shafts
+- duplicate: Helpmarq halftone card (2): dot-image-slider, dot-screen-reveal
+- duplicate: FAQ sections already listed (2): accordion, faq-section
+- duplicate: date range pickers already listed (Dahomey, Hairline, Andromeda, Avara) (2): date-picker, date-range-picker-presets
+- quality: a bare field in a card, plain next to Dahomey's inputs (1): currency-input
+- duplicate: upload trays already listed (AI Canvas, devl) (2): file-upload, upload-queue-panel
+- duplicate: command palettes already listed (2): command-palette, spotlight-search-panel
+- quality: shows nothing without app data (« Aperçu indisponible ») (2): description-list, scrollspy-anchor-links
+- duplicate: carts and checkouts already listed (Avara, devl, vip/ui, karaUI) (7): your-cart-page, checkout-form-block, mini-cart-drawer, mini-cart-dropdown, cart-modal, multi-step-checkout-block, accordion-checkout
+- shows nothing on its own (« Aperçu indisponible ») (1): stat-feature
+- duplicate: same pattern as the filter sidebar kept (1): product-list
+- duplicate: vip/ui « Fiche produit » (1): product-detail
+- quality: an empty toolbar and text area: too plain next to Dahomey's editors (1): rich-text-editor
+- duplicate: Dahomey kanban and devl kanban (2): kanban-board, swimlane-board
+- duplicate: data tables already listed (2): data-table, basic-table
+- duplicate: standard charts already listed (Evil Charts, vip/ui charts, Kind UI, Dahomey) (22): line-chart, bar-chart, range-area-chart, radar-chart, pie-chart, stacked-area-chart, combo-chart, scatter-plot, bubble-chart, candlestick-chart, funnel-chart, waterfall-chart, treemap-chart, sankey-diagram, contribution-heatmap, radial-bar-chart, streamgraph, ribbon-flow-sankey-chart, calendar-pulse-heatmap, correlation-matrix-chart, ridgeline-density-chart, revenue-bridge-chart
+- duplicate: motion effects already listed (Glint, Cojeev, SmoothUI, beUI, Dahomey motion…) (20): tearable-reveal, parallax-section, scroll-snap-sections, entrance-reveal, image-mask-reveal, click-burst, magnetic-button, target-lock-cursor, fluid-ink-cursor, photo-trail-cursor, pixel-dissolve-transition, edge-fade-blur, peel-off-sticker, chrome-liquid-logo, magnetic-field-lines, gooey-blob-merge, cursor-ribbons, reactive-cube-grid, animate-on-scroll, ripple-click-effect
+- quality: monitor shown as a speck, the carousel needs a product video (1): desktop-mockup-carousel
+- duplicate: BJORK « Graphiques à puce d'objectifs » (1): bullet-chart
+- duplicate: BJORK « Courbe en temps réel » (1): realtime-line-chart
+- duplicate: forecast fans already listed (vip/ui, beUI) (1): forecast-ribbon-chart
+- duplicate: Chartory « Graphique en sucettes » (1): lollipop-ranking-chart
+- duplicate: Chartory « Échelle de Likert » (1): diverging-sentiment-chart
+- duplicate: Chartory « Spirale de l'année » (1): spiral-progress-chart
+- duplicate: Knowns « Trace en cascade » (1): span-timeline-chart
+- duplicate: Hairline « Share bar » (1): share-of-total-bar
+- duplicate: logo clouds already listed (3): logo-marquee, testimonial-logos, logo-cloud
+- duplicate: beUI « Pile de notifications » (4): alert-toast, stacked-alerts-tray, toast-stack, notification-center
+- duplicate: flip cards already listed (Glint) (1): flip-box
+- duplicate: AI Canvas « Pile de photos à balayer » (1): card-shuffle-stack
+- duplicate: Glint « Photo Fan » (1): bouncing-card-fan
+- duplicate: Glint « Badge Strap » (1): swinging-id-badge
+- duplicate: SmoothUI « Folder Reveal » (1): document-folder-stack
+- quality: renders nothing on its own (an empty status light) (1): ai-asistant
+- quality: plain voice pill, below the bar; Dahomey's voice orb covers the use (2): ai-voice-01, ai-voice-05
+- quality: the image strip renders squashed at any card size (1): ai-image-loader-03
+- duplicate: beUI « Île dynamique » (1): ai-dynamic-island-01
+- duplicate: Knowns « Réponse IA avec sources » (1): ai-answer-03
+- duplicate: Hairline « Diff review » (1): ai-edit-review
+- the frame plays a video (1): video-glow-lightbox
+- older light-only game look with a serif title (1): dice-discount-popup
+- scratch-off gold foil (gold is forbidden) (1): scratch-card-popup
+- duplicate: newsletter sections already listed (2): newsletter-popup, newsletter-signup-section
+- quality: glow around the card or window (forbidden) (3): business-hours, qr-code-widget, window-frame-mockup
+- Google Maps embed (a third-party service and mark) (1): google-maps-embed
+- brand marks and names of real platforms (Airbnb, eBay, Etsy) (3): airbnb-reviews, ebay-reviews, etsy-reviews
+- quality: older light-only game look (serif titles, cream paper), boards that do not follow the theme (10): coin-flip-game, tic-tac-toe-game, 2048-game, snake-game, minesweeper-game, memory-match-game, pong-game, dino-runner-game, space-invaders-game, spin-to-win-wheel
+- does not type-check: error TS1117: An object literal cannot have multiple properties with the same name. (1): memory-cards-widget
+- duplicate: dice popup kept (1): dice-roll-discount-popup
+- duplicate: Avara « Calendrier des encaissements » (1): payment-calendar
+- duplicate: 404 pages already listed (1): error-404-page-section
+- quality: a single closed button, plain next to Dahomey's menus (1): language-switcher
+- duplicate: Dahomey event calendar (2): calendar, event-calendar
+- duplicate: onboarding checklists already listed (Hairline, Knowns, Watermelon, vip/ui) (2): checklist, onboarding-checklist-widget
+- duplicate: Dahomey « View switcher » (2): data-view, multi-view-switcher
+- quality: plain against the quality bar (a bare field or wave) (3): shape-divider, fieldset, masked-input
+- share and social links are other companies' logos (2): share-buttons, social-links
+- quality: fixed to the window corner: nothing shows in a card (1): speed-dial
+- duplicate: auth cards already listed (Hairline, Knowns, devl) (1): auth-card
+- duplicate: pricing tables already listed (Hairline, BJORK, devl) (2): pricing-table, pricing-cards-section
+- quality: every price set in the accent colour, hard to read (1): price-list-menu
+- duplicate: Hairline « Pricing calculator » (1): usage-price-calculator
+- glow around the active card (forbidden) (1): pricing-spotlight-carousel
+- duplicate: contact sections already listed (1): contact-section
+- duplicate: hero sections already listed (1): simple-hero-section
+- decorative gradient sky and glowing sun (1): parallax-layers-hero
+- the effect is a glow that follows the pointer (forbidden) (1): spotlight-cursor-hero
+- phone screens painted with decorative gradients; names real phone platforms (1): phone-fan-hero
+- duplicate: Avara « Héros en bento qui défile » (1): bento-hero
+- duplicate: karaUI « Section des intégrations » (2): integrations-grid, connected-apps-toggle-list
+- duplicate: bookings already listed (Dahomey, vip/ui, Knowns) (1): booking-reservation-form
+- duplicate: blog sections already listed (1): blog-section
+- duplicate: waitlists already listed (Hairline) (1): waitlist-form-block
+- duplicate: Knowns « Liste de transactions » (1): transactions-table
+- duplicate: devl « Classement qui se réordonne » (1): leaderboard
+- duplicate: karaUI « Gestionnaire de fichiers » (1): file-manager
+- duplicate: karaUI « Journal d'audit » (1): audit-log-table
+- duplicate: karaUI « Facture imprimable », vip/ui invoice editor (1): invoice-document-viewer
+- duplicate: Knowns search results, vip/ui answer search (1): ai-search-results
+- duplicate: beUI « Progression d'agent » (1): agent-task-progress
+- duplicate: model pickers already listed (Hairline, devl) (1): model-picker
+- quality: a page skeleton behind a launcher bubble with a gradient ring: reads as a placeholder (1): ai-chat-bubble-launcher
+- duplicate: image generation panels already listed (beUI, SmoothUI) (1): ai-image-generation-grid
+- duplicate: KPI dashboards already listed (vip/ui SaaS dashboard, Dahomey KPI tile) (1): kpi-dashboard-grid
+- duplicate: activity feeds already listed (Knowns, 0nlyType, Cojeev) (2): activity-feed, workspace-pulse-feed
+- duplicate: vip/ui « Commandes d'une boutique » (1): recent-orders-table
+- duplicate: billing pages already listed (vip/ui, Knowns, devl) (1): billing-summary-card
+- duplicate: member lists already listed (Knowns team settings, Calm UI members) (2): team-members-list, people-directory-table
+- duplicate: workspace set-up wizards already listed (Knowns, vip/ui) (2): multi-step-form, account-setup-sections
+- duplicate: inboxes already listed (BJORK, vip/ui, karaUI) (1): inbox-message-list
+- duplicate: Hairline « Workflow canvas » (1): workflow-builder
+- duplicate: devl « Suivi de livraison sur carte », Hairline « Live map » (1): map-block
+- duplicate: changelog feeds already listed (Knowns, devl) (1): whats-new-widget
+- duplicate: devl referral gift box (1): referral-widget
+- duplicate: application shells already listed (Knowns, BJORK, devl) (2): app-shell-sidebar, app-shell-stacked
+- quality: a shell around skeleton placeholders (1): app-shell-multi-column
+- duplicate: settings pages already listed (Hairline, devl, Knowns, BJORK) (3): settings-screen, form-layout, settings-toggle-list
+- duplicate: vip/ui « Liste à cartes sélectionnables » (1): grid-list
+- duplicate: radio cards already listed (Taut, Watermelon, Hairline) (2): radio-group-cards, checkbox-selection-cards
+- duplicate: Chartory « Diagramme de Gantt » (1): gantt-chart
+- duplicate: devl « En-tête de tableau de bord » (1): dashboard-header
+- duplicate: Knowns « Pied de page avec état du service » (1): dashboard-footer
+- duplicate: devl « Appel vidéo » (1): video-call-ui
+- duplicate: availability editors already listed (beUI, vip/ui) (1): user-schedule
+- duplicate: devl « Atelier de thème » (1): brand-color-settings-panel
+- duplicate: password strength meters already listed (Knowns, devl, Glint, Helpmarq) (1): password-strength-meter
+- duplicate: devl « Vérification de l'e-mail » (1): verify-email-card
+- duplicate: Avara « Menu de compte morphé » (1): account-menu-dropdown
+- duplicate: filter and rule builders already listed (Dahomey, devl) (1): advanced-filter-builder
+- duplicate: invite and share dialogs already listed (vip/ui, Watermelon) (2): invite-members-modal, share-settings-modal
+- duplicate: notification settings already listed (devl, Knowns) (1): notification-preferences-panel
+- duplicate: security settings already listed (Knowns, devl, vip/ui) (2): privacy-security-settings-panel, change-password-settings-card
+- duplicate: wallet cards already listed (SmoothUI, beUI, Avara) (1): card-wallet-panel
+- duplicate: spending breakdowns already listed (Hairline, Knowns) (1): spending-by-category-chart
+- duplicate: karaUI « Rapport de performance » (1): campaign-performance-overview
+- duplicate: deal pipelines already listed (Knowns, Chartory) (2): deals-pipeline-board, lead-profile-panel
+- duplicate: Knowns « Récapitulatif de commande » (1): order-summary-block
+- duplicate: devl « Champ de code promo » (1): coupon-code-block
+- duplicate: Calm UI order confirmations (1): order-confirmation-block
+- decorative gradient on the card face (gift-card-block kept) (1): gift-card-designer
+- shoe sizes on a product that has no Dahomey stand-in (shoes) (2): size-guide-modal, back-in-stock-notify
+- duplicate: karaUI « Feuille de route publique » (1): roadmap-board
+- duplicate: devl « Annotations dessinées dans la marge » (1): margin-notes-panel
+- plays stock video footage from the source's demo set (2): phone-mockup, video-text-mask-hero
+

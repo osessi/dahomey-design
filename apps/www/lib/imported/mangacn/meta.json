@@ -1,0 +1,924 @@
+{
+ "id": "mangacn",
+ "name": "mangacn",
+ "homepage": "https://mangacn.romain-sonnet.fr",
+ "licence": {
+  "spdx": "MIT",
+  "copyright": "Copyright (c) 2026 Romcharted",
+  "url": "https://github.com/Romcharted/mangacn/blob/7b482e7df4f3cb93089ca9706f3f5401d56961b3/LICENSE"
+ },
+ "page": {
+  "route": "mangacn",
+  "title": "mangacn",
+  "section": "composants",
+  "icon": "mangacn",
+  "lead": "l'interface dessinée comme un manga : encre et papier, trames, lignes de vitesse, bulles, onomatopées et mouvements par images. Encre, papier et accent suivent les couleurs du thème."
+ },
+ "preview": {
+  "size": "md",
+  "interactive": true,
+  "categoryWidth": {
+   "bulles": 480,
+   "effets": 440,
+   "planches": 640,
+   "lecture": 720,
+   "series": 720,
+   "interface": 420,
+   "pages": 960
+  },
+  "categorySize": {
+   "lecture": "lg",
+   "pages": "lg",
+   "planches": "lg",
+   "series": "lg"
+  },
+  "categoryFrame": {}
+ },
+ "count": 41,
+ "categories": [
+  {
+   "id": "bulles",
+   "label": "Bulles et dialogues",
+   "count": 5
+  },
+  {
+   "id": "effets",
+   "label": "Trames et effets",
+   "count": 8
+  },
+  {
+   "id": "planches",
+   "label": "Cases et lettrage",
+   "count": 6
+  },
+  {
+   "id": "lecture",
+   "label": "Lecture",
+   "count": 8
+  },
+  {
+   "id": "series",
+   "label": "Séries et volumes",
+   "count": 8
+  },
+  {
+   "id": "interface",
+   "label": "Interface",
+   "count": 5
+  },
+  {
+   "id": "pages",
+   "label": "Pages",
+   "count": 1
+  }
+ ],
+ "items": [
+  {
+   "slug": "speech-bubble",
+   "name": "mangacn-speech-bubble",
+   "title": "Bulles de manga en sept formes",
+   "description": "Bulles dessinées en SVG à leur vraie taille autour d'un vrai texte : parole, pensée en nuage, cri à pointes, murmure en pointillés, récitatif, voix électronique et voix tremblante, avec une queue orientable.",
+   "category": "bulles",
+   "file": "signature/speech-bubble.tsx",
+   "files": [
+    "signature/speech-bubble.tsx"
+   ],
+   "exportName": "SpeechBubble",
+   "dependencies": [],
+   "needs": [
+    "base"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-typographie"
+  },
+  {
+   "slug": "screentone",
+   "name": "mangacn-screentone",
+   "title": "Trames de points, de lignes et de hachures",
+   "description": "Trame de manga en composant : points, lignes, hachures croisées ou bruit, avec densité, angle et taille de cellule, et un dégradé par paliers francs vers n'importe quel côté.",
+   "category": "effets",
+   "file": "signature/screentone.tsx",
+   "files": [
+    "signature/screentone.tsx"
+   ],
+   "exportName": "Screentone",
+   "dependencies": [],
+   "needs": [
+    "base"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-fonds-motifs"
+  },
+  {
+   "slug": "speed-lines",
+   "name": "mangacn-speed-lines",
+   "title": "Lignes de vitesse et de concentration",
+   "description": "Lignes de concentration rayonnantes autour d'un centre vide, ou lignes de mouvement effilées dans n'importe quelle direction, animées par paliers.",
+   "category": "effets",
+   "file": "signature/speed-lines.tsx",
+   "files": [
+    "signature/speed-lines.tsx"
+   ],
+   "exportName": "SpeedLines",
+   "dependencies": [],
+   "needs": [
+    "base"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-fonds-motifs"
+  },
+  {
+   "slug": "panel",
+   "name": "mangacn-panel",
+   "title": "Planche de manga à cases",
+   "description": "Le modèle de page de manga : format fixe, bandes de cases, coupes en biais, gabarits prêts, bulles et onomatopées qui visent un point de la case et suivent l'échelle de la page.",
+   "category": "planches",
+   "file": "signature/panel.tsx",
+   "files": [
+    "signature/panel.tsx",
+    "signature/page-geometry.ts"
+   ],
+   "exportName": "Panel",
+   "dependencies": [],
+   "needs": [
+    "base",
+    "speech-bubble",
+    "sfx",
+    "toned-image"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-bento"
+  },
+  {
+   "slug": "sfx",
+   "name": "mangacn-sfx",
+   "title": "Onomatopées en lettrage épais",
+   "description": "Onomatopées en lettres lourdes détourées de papier, inclinées, qui surgissent par paliers ; pleines ou au trait.",
+   "category": "effets",
+   "file": "signature/sfx.tsx",
+   "files": [
+    "signature/sfx.tsx"
+   ],
+   "exportName": "Sfx",
+   "dependencies": [],
+   "needs": [
+    "base"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "manpu",
+   "name": "mangacn-manpu",
+   "title": "Signes d'émotion de manga",
+   "description": "Veine de colère, goutte de sueur, traits de surprise, point d'interrogation, étincelle, lignes de déprime, cœur et soupir, tracés à l'encre qui apparaissent d'un coup.",
+   "category": "bulles",
+   "file": "signature/manpu.tsx",
+   "files": [
+    "signature/manpu.tsx"
+   ],
+   "exportName": "Manpu",
+   "dependencies": [],
+   "needs": [
+    "base"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-icones"
+  },
+  {
+   "slug": "burst",
+   "name": "mangacn-burst",
+   "title": "Éclat en étoile pour annonces",
+   "description": "Une étoile à pointes irrégulières tracée en SVG, contenu centré sur l'aplat ; elle s'agite par paliers au survol ou en continu.",
+   "category": "effets",
+   "file": "signature/burst.tsx",
+   "files": [
+    "signature/burst.tsx"
+   ],
+   "exportName": "Burst",
+   "dependencies": [],
+   "needs": [
+    "base"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-badges"
+  },
+  {
+   "slug": "stamp",
+   "name": "mangacn-stamp",
+   "title": "Tampon qui s'abat",
+   "description": "Un sceau à double cadre carré dans la couleur d'accent, lettrage épais et encre légèrement inégale, posé de travers avec un choc ; horizontal ou vertical.",
+   "category": "effets",
+   "file": "signature/stamp.tsx",
+   "files": [
+    "signature/stamp.tsx"
+   ],
+   "exportName": "Stamp",
+   "dependencies": [],
+   "needs": [
+    "base"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-badges"
+  },
+  {
+   "slug": "banner",
+   "name": "mangacn-banner",
+   "title": "Ruban de titre et d'annonce",
+   "description": "Un ruban d'encre, de papier ou d'accent, à queues d'aronde ou droites, avec des lignes de vitesse qui partent des deux bouts.",
+   "category": "interface",
+   "file": "signature/banner.tsx",
+   "files": [
+    "signature/banner.tsx"
+   ],
+   "exportName": "Banner",
+   "dependencies": [],
+   "needs": [
+    "base"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-alertes"
+  },
+  {
+   "slug": "stepper",
+   "name": "mangacn-stepper",
+   "title": "Étapes en marques de chapitre",
+   "description": "Les étapes faites cochées au pinceau, l'étape en cours en aplat d'encre, le rail entre les étapes faites parcouru de lignes de vitesse.",
+   "category": "interface",
+   "file": "signature/stepper.tsx",
+   "files": [
+    "signature/stepper.tsx"
+   ],
+   "exportName": "Stepper",
+   "dependencies": [],
+   "needs": [
+    "base"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-etapes"
+  },
+  {
+   "slug": "stat",
+   "name": "mangacn-stat",
+   "title": "Chiffre clé en lettrage lourd",
+   "description": "Un libellé en lettrage, le nombre en caractères d'onomatopée et une flèche au pinceau pour la tendance, avec des lignes de concentration en option.",
+   "category": "interface",
+   "file": "signature/stat.tsx",
+   "files": [
+    "signature/stat.tsx"
+   ],
+   "exportName": "Stat",
+   "dependencies": [],
+   "needs": [
+    "base"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-indicateurs"
+  },
+  {
+   "slug": "toned-image",
+   "name": "mangacn-toned-image",
+   "title": "Photo convertie en trame de manga",
+   "description": "N'importe quelle image passée en noir et blanc tramé dans le navigateur : les zones sombres en points ou en lignes denses, les claires en papier, avec densité, contraste et seuil.",
+   "category": "effets",
+   "file": "signature/toned-image.tsx",
+   "files": [
+    "signature/toned-image.tsx"
+   ],
+   "exportName": "TonedImage",
+   "dependencies": [],
+   "needs": [
+    "base"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "m-images"
+  },
+  {
+   "slug": "character-card",
+   "name": "mangacn-character-card",
+   "title": "Fiche de personnage",
+   "description": "Portrait tramé, nom en lettrage, rôle, statistiques en barres de lignes de vitesse, étiquettes et une courte réplique dans une bulle.",
+   "category": "series",
+   "file": "signature/character-card.tsx",
+   "files": [
+    "signature/character-card.tsx"
+   ],
+   "exportName": "CharacterCard",
+   "dependencies": [],
+   "needs": [
+    "base",
+    "badge",
+    "speech-bubble",
+    "toned-image"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-cartes"
+  },
+  {
+   "slug": "impact-counter",
+   "name": "mangacn-impact-counter",
+   "title": "Score qui encaisse chaque coup",
+   "description": "Un nombre qui prend un choc en trois images à chaque changement, avec des lignes de vitesse de chaque côté et un éclat « +n » quand il monte.",
+   "category": "effets",
+   "file": "signature/impact-counter.tsx",
+   "files": [
+    "signature/impact-counter.tsx"
+   ],
+   "exportName": "ImpactCounter",
+   "dependencies": [],
+   "needs": [
+    "gestures",
+    "base"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-chiffres"
+  },
+  {
+   "slug": "versus-panel",
+   "name": "mangacn-versus-panel",
+   "title": "Comparaison en face-à-face",
+   "description": "Deux options séparées par une diagonale d'encre avec un éclat « VS » au croisement ; les moitiés s'empilent sur un écran étroit.",
+   "category": "planches",
+   "file": "signature/versus-panel.tsx",
+   "files": [
+    "signature/versus-panel.tsx"
+   ],
+   "exportName": "VersusPanel",
+   "dependencies": [],
+   "needs": [
+    "base"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-bento"
+  },
+  {
+   "slug": "loading-screen",
+   "name": "mangacn-loading-screen",
+   "title": "Écran d'attente à lignes de concentration",
+   "description": "Des lignes de concentration qui tournent derrière une plaque de papier, une onomatopée au centre et une barre ou un indicateur de progression.",
+   "category": "interface",
+   "file": "signature/loading-screen.tsx",
+   "files": [
+    "signature/loading-screen.tsx"
+   ],
+   "exportName": "LoadingScreen",
+   "dependencies": [],
+   "needs": [
+    "base",
+    "speed-lines",
+    "sfx",
+    "spinner"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ch-interface"
+  },
+  {
+   "slug": "volume-card",
+   "name": "mangacn-volume-card",
+   "title": "Carte de volume avec progression",
+   "description": "Un volume avec sa couverture, son numéro en étiquette, l'auteur, son statut (nouveau, en cours, terminé, en pause) et la progression de lecture.",
+   "category": "series",
+   "file": "signature/volume-card.tsx",
+   "files": [
+    "signature/volume-card.tsx"
+   ],
+   "exportName": "VolumeCard",
+   "dependencies": [],
+   "needs": [
+    "base"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-cartes"
+  },
+  {
+   "slug": "typing-bubble",
+   "name": "mangacn-typing-bubble",
+   "title": "Bulle qui attend puis écrit",
+   "description": "Trois petits carrés d'encre montent l'un après l'autre, puis la réplique s'écrit quelques lettres par image derrière un curseur en bloc.",
+   "category": "bulles",
+   "file": "signature/typing-bubble.tsx",
+   "files": [
+    "signature/typing-bubble.tsx"
+   ],
+   "exportName": "TypingBubble",
+   "dependencies": [],
+   "needs": [
+    "speech-bubble",
+    "base"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "col-messagerie"
+  },
+  {
+   "slug": "reader-strip",
+   "name": "mangacn-reader-strip",
+   "title": "Lecture en bande verticale",
+   "description": "Les pages empilées en une bande verticale pour lire au défilement, centrée et à pleine largeur sur téléphone.",
+   "category": "lecture",
+   "file": "signature/reader-strip.tsx",
+   "files": [
+    "signature/reader-strip.tsx"
+   ],
+   "exportName": "ReaderStrip",
+   "dependencies": [],
+   "needs": [
+    "base",
+    "button",
+    "spinner",
+    "sfx",
+    "reading-progress"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "doc-documents"
+  },
+  {
+   "slug": "reading-progress",
+   "name": "mangacn-reading-progress",
+   "title": "Progression de lecture en lignes de vitesse",
+   "description": "Une barre fine qui indique jusqu'où le lecteur est allé, traversée d'une ligne de vitesse pendant le défilement.",
+   "category": "lecture",
+   "file": "signature/reading-progress.tsx",
+   "files": [
+    "signature/reading-progress.tsx"
+   ],
+   "exportName": "ReadingProgress",
+   "dependencies": [],
+   "needs": [
+    "base"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-progression"
+  },
+  {
+   "slug": "page-reader",
+   "name": "mangacn-page-reader",
+   "title": "Liseuse de manga page par page",
+   "description": "Lecture page par page avec doubles pages, sens de lecture du manga, glissement, zoom et plein écran.",
+   "category": "lecture",
+   "file": "signature/page-reader.tsx",
+   "files": [
+    "signature/page-reader.tsx"
+   ],
+   "exportName": "PageReader",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "panel",
+    "reader-strip",
+    "reading-progress",
+    "button",
+    "base"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "doc-documents"
+  },
+  {
+   "slug": "page-thumbnails",
+   "name": "mangacn-page-thumbnails",
+   "title": "Vignettes de toutes les pages",
+   "description": "Toutes les pages d'un chapitre en grille numérotée pour sauter n'importe où ; la page lue est marquée.",
+   "category": "lecture",
+   "file": "signature/page-thumbnails.tsx",
+   "files": [
+    "signature/page-thumbnails.tsx"
+   ],
+   "exportName": "PageThumbnails",
+   "dependencies": [],
+   "needs": [
+    "panel",
+    "reader-strip",
+    "base"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "m-images"
+  },
+  {
+   "slug": "guided-view",
+   "name": "mangacn-guided-view",
+   "title": "Lecture guidée case par case",
+   "description": "Pensée pour le téléphone : l'écran zoome d'une case à la suivante en lisant la géométrie de la planche.",
+   "category": "lecture",
+   "file": "signature/guided-view.tsx",
+   "files": [
+    "signature/guided-view.tsx"
+   ],
+   "exportName": "GuidedView",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "panel",
+    "reader-strip",
+    "reading-progress",
+    "button",
+    "base"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "doc-documents"
+  },
+  {
+   "slug": "reader-settings",
+   "name": "mangacn-reader-settings",
+   "title": "Réglages de lecture",
+   "description": "Sens de lecture, mode page, double page ou bande, ajustement et fond de la liseuse, chacun en onglets encadrés.",
+   "category": "lecture",
+   "file": "signature/reader-settings.tsx",
+   "files": [
+    "signature/reader-settings.tsx"
+   ],
+   "exportName": "ReaderSettings",
+   "dependencies": [],
+   "needs": [
+    "base"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-reglages"
+  },
+  {
+   "slug": "chapter-end",
+   "name": "mangacn-chapter-end",
+   "title": "Carte de fin de chapitre",
+   "description": "« À suivre » en grand lettrage au centre de lignes de concentration, avec le chapitre suivant et une flèche au pinceau.",
+   "category": "lecture",
+   "file": "signature/chapter-end.tsx",
+   "files": [
+    "signature/chapter-end.tsx"
+   ],
+   "exportName": "ChapterEnd",
+   "dependencies": [],
+   "needs": [
+    "base",
+    "button",
+    "sfx",
+    "stamp"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-cartes"
+  },
+  {
+   "slug": "shelf",
+   "name": "mangacn-shelf",
+   "title": "Étagère de volumes vus par la tranche",
+   "description": "Des volumes debout sur une étagère, tranche visible ; on en tire un pour l'ouvrir.",
+   "category": "series",
+   "file": "signature/shelf.tsx",
+   "files": [
+    "signature/shelf.tsx"
+   ],
+   "exportName": "Shelf",
+   "dependencies": [],
+   "needs": [
+    "volume-card",
+    "button",
+    "base"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "m-carrousels"
+  },
+  {
+   "slug": "series-header",
+   "name": "mangacn-series-header",
+   "title": "En-tête de page de série",
+   "description": "Couverture, statut tamponné, titre, genres, résumé repliable et actions d'une série.",
+   "category": "series",
+   "file": "signature/series-header.tsx",
+   "files": [
+    "signature/series-header.tsx"
+   ],
+   "exportName": "SeriesHeader",
+   "dependencies": [],
+   "needs": [
+    "stamp",
+    "badge",
+    "button",
+    "base"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-heros"
+  },
+  {
+   "slug": "obi-band",
+   "name": "mangacn-obi-band",
+   "title": "Bandeau promotionnel de volume",
+   "description": "Le bandeau de papier enroulé autour du bas d'un volume, qui dépasse légèrement de la couverture, avec une accroche.",
+   "category": "series",
+   "file": "signature/obi-band.tsx",
+   "files": [
+    "signature/obi-band.tsx"
+   ],
+   "exportName": "ObiBand",
+   "dependencies": [],
+   "needs": [
+    "base"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-maquettes"
+  },
+  {
+   "slug": "spoiler",
+   "name": "mangacn-spoiler",
+   "title": "Contenu caché sous une trame",
+   "description": "Un passage recouvert d'une trame avec une plaque qui nomme ce qui est caché ; un clic le révèle.",
+   "category": "lecture",
+   "file": "signature/spoiler.tsx",
+   "files": [
+    "signature/spoiler.tsx"
+   ],
+   "exportName": "Spoiler",
+   "dependencies": [],
+   "needs": [
+    "base",
+    "button"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "m-masques"
+  },
+  {
+   "slug": "ranking-list",
+   "name": "mangacn-ranking-list",
+   "title": "Classement hebdomadaire",
+   "description": "Grands numéros de rang, couvertures, titres, scores et flèches de montée ou de descente ; le premier dans la couleur d'accent.",
+   "category": "series",
+   "file": "signature/ranking-list.tsx",
+   "files": [
+    "signature/ranking-list.tsx"
+   ],
+   "exportName": "RankingList",
+   "dependencies": [],
+   "needs": [
+    "base"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-listes"
+  },
+  {
+   "slug": "release-calendar",
+   "name": "mangacn-release-calendar",
+   "title": "Calendrier des sorties de la semaine",
+   "description": "Les sorties par jour : une bande de jours sur téléphone, sept colonnes sur grand écran.",
+   "category": "series",
+   "file": "signature/release-calendar.tsx",
+   "files": [
+    "signature/release-calendar.tsx"
+   ],
+   "exportName": "ReleaseCalendar",
+   "dependencies": [],
+   "needs": [
+    "base",
+    "stamp",
+    "gestures"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "c-vues"
+  },
+  {
+   "slug": "password-strength",
+   "name": "mangacn-password-strength",
+   "title": "Jauge de robustesse du mot de passe",
+   "description": "Quatre segments encadrés qui se remplissent de lignes de vitesse l'un après l'autre ; le niveau est annoncé poliment.",
+   "category": "interface",
+   "file": "signature/password-strength.tsx",
+   "files": [
+    "signature/password-strength.tsx"
+   ],
+   "exportName": "PasswordStrength",
+   "dependencies": [],
+   "needs": [
+    "base"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-code"
+  },
+  {
+   "slug": "yonkoma",
+   "name": "mangacn-yonkoma",
+   "title": "Strip en quatre cases",
+   "description": "Quatre cases lues de haut en bas pour expliquer quelque chose en quatre temps, ou alignées dans le sens de lecture du manga.",
+   "category": "planches",
+   "file": "signature/yonkoma.tsx",
+   "files": [
+    "signature/yonkoma.tsx"
+   ],
+   "exportName": "Yonkoma",
+   "dependencies": [],
+   "needs": [
+    "panel",
+    "base"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-bento"
+  },
+  {
+   "slug": "dialogue-box",
+   "name": "mangacn-dialogue-box",
+   "title": "Boîte de dialogue de personnage",
+   "description": "Un portrait encadré, le nom du personnage sur une plaque d'encre et la réplique qui s'écrit à 12 images par seconde, avec une flèche pour passer à la suivante.",
+   "category": "bulles",
+   "file": "signature/dialogue-box.tsx",
+   "files": [
+    "signature/dialogue-box.tsx"
+   ],
+   "exportName": "DialogueBox",
+   "dependencies": [],
+   "needs": [
+    "gestures",
+    "base"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "chapter-title",
+   "name": "mangacn-chapter-title",
+   "title": "Page de titre de chapitre",
+   "description": "Un grand numéro de chapitre, le titre en lettrage, un filet d'encre, un sous-titre et une colonne de texte vertical en option.",
+   "category": "planches",
+   "file": "signature/chapter-title.tsx",
+   "files": [
+    "signature/chapter-title.tsx"
+   ],
+   "exportName": "ChapterTitle",
+   "dependencies": [],
+   "needs": [
+    "vertical-text",
+    "base"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-typographie"
+  },
+  {
+   "slug": "magazine-cover",
+   "name": "mangacn-magazine-cover",
+   "title": "Couverture de magazine de prépublication",
+   "description": "Titre du magazine sur un bandeau d'encre, numéro et date, accroches réparties autour de l'illustration.",
+   "category": "series",
+   "file": "signature/magazine-cover.tsx",
+   "files": [
+    "signature/magazine-cover.tsx"
+   ],
+   "exportName": "MagazineCover",
+   "dependencies": [],
+   "needs": [
+    "base"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-maquettes"
+  },
+  {
+   "slug": "scene-transition",
+   "name": "mangacn-scene-transition",
+   "title": "Volet par paliers entre deux scènes",
+   "description": "Un volet balaie l'écran ou un bloc en quatre images, marque une pause, puis découvre la scène suivante, dans le sens de lecture.",
+   "category": "effets",
+   "file": "signature/scene-transition.tsx",
+   "files": [
+    "signature/scene-transition.tsx"
+   ],
+   "exportName": "SceneTransition",
+   "dependencies": [],
+   "needs": [
+    "gestures",
+    "base"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-transitions"
+  },
+  {
+   "slug": "ruby",
+   "name": "mangacn-ruby",
+   "title": "Lectures au-dessus des caractères",
+   "description": "Des furigana au-dessus, en dessous ou à côté des caractères qu'ils lisent, en balises ruby natives : le texte se copie et se lit à voix haute.",
+   "category": "planches",
+   "file": "signature/ruby.tsx",
+   "files": [
+    "signature/ruby.tsx"
+   ],
+   "exportName": "Ruby",
+   "dependencies": [],
+   "needs": [
+    "base"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-typographie"
+  },
+  {
+   "slug": "vertical-text",
+   "name": "mangacn-vertical-text",
+   "title": "Texte vertical en colonnes",
+   "description": "L'écriture verticale japonaise : les caractères descendent et les colonnes vont de droite à gauche, en vrai texte sélectionnable.",
+   "category": "planches",
+   "file": "signature/vertical-text.tsx",
+   "files": [
+    "signature/vertical-text.tsx"
+   ],
+   "exportName": "VerticalText",
+   "dependencies": [],
+   "needs": [
+    "base"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-typographie"
+  },
+  {
+   "slug": "bilingual-bubble",
+   "name": "mangacn-bilingual-bubble",
+   "title": "Bulle qui bascule entre original et traduction",
+   "description": "Une bulle de parole qui passe de la réplique originale à sa traduction sans changer de taille ; chaque texte garde sa langue.",
+   "category": "bulles",
+   "file": "signature/bilingual-bubble.tsx",
+   "files": [
+    "signature/bilingual-bubble.tsx"
+   ],
+   "exportName": "BilingualBubble",
+   "dependencies": [],
+   "needs": [
+    "speech-bubble",
+    "gestures",
+    "base"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-typographie"
+  },
+  {
+   "slug": "story-landing",
+   "name": "mangacn-story-landing",
+   "title": "Page produit racontée en manga",
+   "description": "Une page de lancement racontée comme un court manga : couverture de magazine, strip en quatre cases, un guide qui parle et des chapitres.",
+   "category": "pages",
+   "file": "blocks/story-landing/story-landing.tsx",
+   "files": [
+    "blocks/story-landing/story-landing.tsx"
+   ],
+   "exportName": "StoryLanding",
+   "dependencies": [],
+   "needs": [
+    "magazine-cover",
+    "chapter-title",
+    "yonkoma",
+    "panel",
+    "dialogue-box",
+    "scene-transition",
+    "speech-bubble",
+    "sfx",
+    "button",
+    "base"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-heros"
+  }
+ ]
+}

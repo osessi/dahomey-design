@@ -1,0 +1,689 @@
+{
+ "categories": {
+  "texte": "Titres et texte",
+  "sous-titres": "Sous-titres",
+  "ia": "Consignes et réponses d'IA",
+  "curseur": "Curseur et clics",
+  "logos": "Génériques de logo",
+  "scenes": "Scènes et lancements",
+  "ecrans": "Écrans et appareils",
+  "social": "Réseaux et messagerie",
+  "transitions": "Transitions",
+  "outils": "Outils"
+ },
+ "parts": {
+  "snap-cn-ui": "Le socle des compositions snapcn : thème, couleurs, mouvement, chronologie et polices.",
+  "caret": "Le curseur de saisie qui clignote dans les compositions.",
+  "input": "Le champ de saisie animé des compositions de consigne."
+ },
+ "excluded": {
+  "pulsing-border": "glow: a pulsing glowing frame (the whole point), and needs @paper-design/shaders-react",
+  "title-sweep": "decorative gradient travelling through the letters (the whole point)",
+  "orb-swarm": "glass orbs (glass is excluded outside its own section)",
+  "block-wordmark": "quality: built on the Ultra display face; set in Geist the blocks and letters collide",
+  "logo-collapse": "quality: a speck of a logo after the photo stack, too slight for a preview",
+  "logo-drift": "brand marks of real tools (Tailwind, TypeScript, React, Figma…) drifting as the content",
+  "brand-wheel": "names real platforms (X, YouTube, LinkedIn, TikTok…) as brand pills; text too small to read in a card",
+  "check-cycle": "quality: a one-line sentence too small to read at any card size",
+  "follower-rush": "imitates a social platform's follower notification",
+  "wordmark-cut": "glow: the wordmark is lit with a halo",
+  "prompt-mark": "glow: a blurred orange halo is the backdrop",
+  "card-rail": "content is snapcn's own scene posters, on a decorative purple gradient",
+  "roster-grant": "content is snapcn's own component names; glow under the rows",
+  "status-cycle": "content is snapcn's own component names as chips",
+  "reel-wall": "needs a set of vertical clips; Dahomey has one video, the ring repeats it",
+  "phone-stack": "needs a set of vertical clips; Dahomey has one video",
+  "prompt-zoom": "the orange sparkle greeting imitates a real assistant's mark",
+  "announce-title": "neon green glow and a blooming gradient mark are the look",
+  "terminal-simulator": "decorative purple gradient and a glow on the caret; terminal animations already listed (Glint, devl, Helpmarq)",
+  "laptop-frame": "its built-in screen uses decorative gradients and a coloured shadow; names a real product in its notch",
+  "phone-frame": "its built-in screen paints decorative colour blooms; white glow bezel",
+  "prompt-send": "decorative accent gradient wash as the scene backdrop",
+  "click-type": "decorative accent gradient wash as the scene backdrop; near-twin of prompt-send",
+  "font-shuffle": "the effect is a shuffle through typefaces fetched from a CDN at run time (Source Serif, script faces), ending off the platform's Geist",
+  "cut-lockup": "quality: the scene is built for a mark and its wordmark drawn as outlines; with any other mark it lands as a bare shape on white paper"
+ },
+ "items": {
+  "agent-steps": {
+   "title": "Étapes d'un agent qui travaille",
+   "description": "Un journal de tâches en direct : chaque étape tourne, puis se coche, jusqu'au résultat.",
+   "category": "ia",
+   "props": {
+    "query": "Une vidéo de lancement de 30 secondes pour un tableau de bord de ventes",
+    "result": "900 images rendues",
+    "steps": [
+     {
+      "running": "Recherche dans le registre…",
+      "done": "Registre parcouru",
+      "icon": "globe",
+      "hold": 0.67
+     },
+     {
+      "running": "Composants « tableau de bord » en cours…",
+      "done": "6 composants trouvés",
+      "hold": 0.52
+     },
+     {
+      "running": "Lecture de la documentation…",
+      "done": "4 fiches lues",
+      "icon": "globe",
+      "hold": 0.4
+     },
+     {
+      "running": "Vérification des réglages…",
+      "done": "Réglages vérifiés",
+      "hold": 0.27
+     },
+     {
+      "running": "Montage de la chronologie…",
+      "done": "9 scènes calées",
+      "hold": 0.35
+     },
+     {
+      "running": "Rendu des images…",
+      "done": "Images rendues"
+     }
+    ]
+   },
+   "themeProps": {
+    "glowColor": "background"
+   },
+   "code": [
+    [
+     "  const glow = glowColor ?? mixOklch(paper, accent, 0.17);",
+     "  // Dahomey: no glow behind the log; the page stays flat unless a glow colour is given.\n  const glow = glowColor ?? paper;"
+    ],
+    [
+     "background: `radial-gradient(circle ${GLINT_R * height}px at ${glint * 130 - 15}% 50%, ${accent} 0%, transparent 100%)`,",
+     "// Dahomey: a flat tint passes over the finished step (no radial glint).\n                  background: accent,"
+    ]
+   ]
+  },
+  "answer-highlight": {
+   "title": "Réponse d'assistant surlignée",
+   "description": "Une question, une réponse qui s'écrit, puis une phrase sélectionnée et un mot mis en avant.",
+   "category": "ia",
+   "props": {
+    "question": "Comment structurer la vidéo de démonstration ?",
+    "answer": "Créez une composition par scène et gardez une chronologie déclarative : les mêmes réglages donnent toujours les mêmes images. Tout ce qui lit l'horloge pendant le rendu est un défaut que vous trouverez à l'export.",
+    "statement": "gardez une chronologie déclarative",
+    "word": "déclarative"
+   }
+  },
+  "answer-stream": {
+   "title": "Réponse d'IA qui s'écrit",
+   "description": "De l'envoi de la question à la réponse qui arrive mot à mot, avec son titre.",
+   "category": "ia",
+   "props": {
+    "question": "Comment mieux apparaître dans les réponses des assistants ?",
+    "headline": "Votre score de visibilité : 34 %. Voici comment je l'améliorerais :",
+    "answer": "J'analyse les questions où vous manquez…\nJ'ai trouvé 27 questions où vous devriez apparaître et où ce n'est pas encore le cas.",
+    "model": "Auto"
+   }
+  },
+  "bloom-lockup": {
+   "title": "Logo sur un mur de réalisations",
+   "description": "Un mur d'images s'ouvre autour du logo, puis le nom et l'adresse se posent.",
+   "category": "scenes",
+   "props": {
+    "wordmark": "Lagune",
+    "tagline": "lagune.example",
+    "logo": "$ROSETTE_LOGO"
+   }
+  },
+  "button-press": {
+   "title": "Curseur qui clique un bouton d'action",
+   "description": "Un curseur rejoint un bouton partagé, clique, et le bouton passe d'en cours à terminé.",
+   "category": "curseur",
+   "props": {
+    "label": "Déployer",
+    "pending": "Déploiement…",
+    "done": "Déployé"
+   }
+  },
+  "capture-reveal": {
+   "title": "Capture d'écran révélée",
+   "description": "Un titre, puis une notification compte la capture jusqu'à 100 % et dévoile la fenêtre.",
+   "category": "ecrans",
+   "props": {
+    "headline": "fini les | images clés",
+    "capturing": "Capture de la sélection…",
+    "copied": "Copié dans le presse-papiers.",
+    "src": "/demo-media/photos/kente-motifs.webp"
+   }
+  },
+  "channel-thread": {
+   "title": "Fil d'équipe qui se remplit",
+   "description": "Une messagerie d'équipe : les messages arrivent un à un, précédés des points de saisie.",
+   "category": "social",
+   "props": {
+    "messages": [
+     {
+      "author": "Aïcha",
+      "time": "9:41",
+      "avatar": "/demo-media/avatars/bot-orb.webp",
+      "text": "Le film pour jeudi ?"
+     },
+     {
+      "author": "Aïcha",
+      "time": "9:41",
+      "avatar": "/demo-media/avatars/bot-orb.webp",
+      "text": "Rien n'est tourné."
+     },
+     {
+      "author": "Koffi",
+      "time": "9:42",
+      "avatar": "/demo-media/avatars/bot-cube.webp",
+      "text": "C'est déjà fait."
+     },
+     {
+      "author": "Koffi",
+      "time": "9:42",
+      "avatar": "/demo-media/avatars/bot-cube.webp",
+      "text": "Monté ce matin."
+     }
+    ]
+   }
+  },
+  "count-grid": {
+   "title": "Grille de vignettes et compteur",
+   "description": "Les vignettes se multiplient pendant que le compteur saute d'un nombre à l'autre.",
+   "category": "scenes",
+   "props": {
+    "from": "5",
+    "to": "500",
+    "noun": "films",
+    "cards": [
+     "/demo-media/photos/ganvie-lac.webp",
+     "/demo-media/photos/ouidah-fresque.webp",
+     "/demo-media/photos/kente-motifs.webp",
+     "/demo-media/photos/cotonou-plage.webp",
+     "/demo-media/photos/abomey-bougainvillier.webp",
+     "/demo-media/photos/ganvie-pirogue.webp",
+     "/demo-media/photos/kente-metier.webp",
+     "/demo-media/photos/ouidah-tata.webp",
+     "/demo-media/photos/cotonou-fleurs.webp",
+     "/demo-media/photos/ganvie-maison.webp",
+     "/demo-media/photos/kente-bandes.webp",
+     "/demo-media/photos/ouidah-boutique.webp"
+    ]
+   },
+   "themeProps": {
+    "background": "background",
+    "inkFrom": "primary",
+    "inkTo": "primary"
+   },
+   "code": [
+    [
+     "  const ink0 = inkFrom ?? mixOklch(t.primary, t.foreground, 0.5);",
+     "  // Dahomey: the count is set in one flat colour (no gradient text).\n  const ink0 = inkFrom ?? t.primary;"
+    ]
+   ]
+  },
+  "dot-bloom": {
+   "title": "Transition en trame de points",
+   "description": "Des points blancs éclatent sur le plan sortant pendant qu'il se lave vers le suivant.",
+   "category": "transitions",
+   "props": {}
+  },
+  "drop-line": {
+   "title": "Mots coupés puis chute du dernier",
+   "description": "Les mots passent carte par carte, puis le dernier s'enfonce sous son point.",
+   "category": "texte",
+   "props": {
+    "words": "puis, sort, le, film"
+   }
+  },
+  "gather-lockup": {
+   "title": "Logo qui rassemble un mur d'images",
+   "description": "Un mur d'images sous une ligne de texte se rassemble vers le logo.",
+   "category": "scenes",
+   "props": {
+    "wordmark": "Lagune",
+    "lines": [
+     [
+      "Tournez"
+     ],
+     [
+      "votre",
+      "démo"
+     ],
+     [
+      "en",
+      "code"
+     ]
+    ],
+    "captions": [
+     "Film de lancement",
+     "Démo produit",
+     "Nouveauté",
+     "Journal",
+     "Tarifs",
+     "Fondatrice",
+     "Générique"
+    ],
+    "logo": "$ROSETTE_LOGO",
+    "images": [
+     "/demo-media/photos/ganvie-lac.webp",
+     "/demo-media/photos/ouidah-fresque.webp",
+     "/demo-media/photos/kente-motifs.webp",
+     "/demo-media/photos/cotonou-plage.webp",
+     "/demo-media/photos/abomey-bougainvillier.webp",
+     "/demo-media/photos/ganvie-pirogue.webp",
+     "/demo-media/photos/kente-metier.webp",
+     "/demo-media/photos/ouidah-tata.webp",
+     "/demo-media/photos/cotonou-fleurs.webp",
+     "/demo-media/photos/ganvie-maison.webp",
+     "/demo-media/photos/kente-bandes.webp",
+     "/demo-media/photos/ouidah-boutique.webp",
+     "/demo-media/photos/ganvie-mangrove.webp",
+     "/demo-media/photos/kente-palmier.webp",
+     "/demo-media/photos/pervenche.webp"
+    ]
+   }
+  },
+  "hello-zoom": {
+   "title": "Bonjour, puis plongée dans les lettres",
+   "description": "Des mots clignotent, une ligne s'écrit, puis la caméra plonge à travers ses lettres.",
+   "category": "texte",
+   "props": {
+    "words": [
+     "Cotonou",
+     "Ouidah",
+     "Abomey",
+     "Porto-Novo",
+     "Ganvié",
+     "Parakou",
+     "Bohicon"
+    ],
+    "lead": "Bonjour",
+    "rest": "Lagune.",
+    "nextWord": "bienvenue"
+   },
+   "themeProps": {
+    "inkColor": "foreground",
+    "paperColor": "background"
+   }
+  },
+  "hero-launch": {
+   "title": "Héros de lancement de produit",
+   "description": "Une scène de lancement : la commande d'installation, puis les vidéos du produit.",
+   "category": "scenes",
+   "props": {
+    "heading": "npx shadcn add @dahomey"
+   }
+  },
+  "karaoke-captions": {
+   "title": "Sous-titres karaoké",
+   "description": "Une ligne de sous-titres où chaque mot s'allume au moment où il est dit.",
+   "category": "sous-titres",
+   "props": {
+    "text": "Lagune rapproche chaque transaction automatiquement",
+    "emphasize": "automatiquement"
+   }
+  },
+  "logo-assemble": {
+   "title": "Logo assemblé par des images en orbite",
+   "description": "Des cartes d'images tournent puis se referment sur le logo et le nom.",
+   "category": "logos",
+   "props": {
+    "logoSrc": "/brand/ifa-96.png",
+    "brandName": "Lagune",
+    "middleText": "Des composants pour vos films",
+    "images": [
+     "/demo-media/photos/ganvie-lac.webp",
+     "/demo-media/photos/ouidah-fresque.webp",
+     "/demo-media/photos/kente-motifs.webp",
+     "/demo-media/photos/cotonou-plage.webp",
+     "/demo-media/photos/abomey-bougainvillier.webp",
+     "/demo-media/photos/ganvie-pirogue.webp",
+     "/demo-media/photos/kente-metier.webp",
+     "/demo-media/photos/ouidah-tata.webp"
+    ]
+   },
+   "themeProps": {
+    "background": "background"
+   }
+  },
+  "logo-flicker": {
+   "title": "Logo révélé par un défilé d'images",
+   "description": "Des images défilent très vite au centre puis s'arrêtent sur le logo.",
+   "category": "logos",
+   "props": {
+    "logoSrc": "/brand/ifa-96.png",
+    "brandName": "Lagune",
+    "images": [
+     "/demo-media/photos/ganvie-lac.webp",
+     "/demo-media/photos/ouidah-fresque.webp",
+     "/demo-media/photos/kente-motifs.webp",
+     "/demo-media/photos/cotonou-plage.webp",
+     "/demo-media/photos/abomey-bougainvillier.webp",
+     "/demo-media/photos/ganvie-pirogue.webp",
+     "/demo-media/photos/kente-metier.webp",
+     "/demo-media/photos/ouidah-tata.webp"
+    ]
+   },
+   "themeProps": {
+    "background": "background"
+   }
+  },
+  "moodboard-reveal": {
+   "title": "Planche d'inspiration traversée",
+   "description": "Un titre animé, puis un vol à travers une planche d'images jusqu'à la photo principale.",
+   "category": "scenes",
+   "props": {
+    "leadIn": "qui vous laisse",
+    "emphasis": "choisir",
+    "tailIn": "vos images.",
+    "images": [
+     "/demo-media/photos/ganvie-lac.webp",
+     "/demo-media/photos/ouidah-fresque.webp",
+     "/demo-media/photos/kente-motifs.webp",
+     "/demo-media/photos/cotonou-plage.webp",
+     "/demo-media/photos/abomey-bougainvillier.webp",
+     "/demo-media/photos/ganvie-pirogue.webp",
+     "/demo-media/photos/kente-metier.webp",
+     "/demo-media/photos/ouidah-tata.webp"
+    ],
+    "heroImage": "/demo-media/photos/ganvie-pirogue.webp"
+   }
+  },
+  "orbit-gallery": {
+   "title": "Galerie en spirale autour d'un titre",
+   "description": "Des photos s'enroulent vers le centre autour d'un titre et d'un bouton.",
+   "category": "scenes",
+   "props": {
+    "title": "Un tout nouvel univers",
+    "subtitle": "Article · La démarche de conception",
+    "buttonLabel": "Explorer",
+    "images": [
+     "/demo-media/photos/ganvie-lac.webp",
+     "/demo-media/photos/ouidah-fresque.webp",
+     "/demo-media/photos/kente-motifs.webp",
+     "/demo-media/photos/cotonou-plage.webp",
+     "/demo-media/photos/abomey-bougainvillier.webp",
+     "/demo-media/photos/ganvie-pirogue.webp",
+     "/demo-media/photos/kente-metier.webp",
+     "/demo-media/photos/ouidah-tata.webp",
+     "/demo-media/photos/cotonou-fleurs.webp",
+     "/demo-media/photos/ganvie-maison.webp",
+     "/demo-media/photos/kente-bandes.webp",
+     "/demo-media/photos/ouidah-boutique.webp"
+    ]
+   },
+   "themeProps": {
+    "background": "background",
+    "textColor": "foreground"
+   }
+  },
+  "portal-intro": {
+   "title": "Phrase qui s'ouvre sur une image",
+   "description": "Les mots montent un à un, puis la ligne s'ouvre sur une image et le nom.",
+   "category": "scenes",
+   "props": {
+    "lead": "votre film de lancement",
+    "trail": "en code",
+    "title": "Voici",
+    "brand": "Lagune",
+    "image": "/demo-media/photos/ganvie-lac.webp",
+    "chipImage": "/demo-media/photos/kente-motifs.webp",
+    "logoSrc": "/brand/ifa-96.png"
+   }
+  },
+  "punch-lines": {
+   "title": "Phrases chocs en cartons",
+   "description": "Des affirmations en grand qui se coupent net d'un temps à l'autre.",
+   "category": "texte",
+   "props": {
+    "script": "Des scènes prêtes / pour vos vidéos. | Une commande. Elle est à vous. | Lagune."
+   },
+   "themeProps": {
+    "ground": "background",
+    "ink": "foreground",
+    "accentColor": "primary"
+   },
+   "code": [
+    [
+     "  accentColor = \"#ff1c8e\",",
+     "  accentColor = \"#c4521a\","
+    ]
+   ]
+  },
+  "reel-collage": {
+   "title": "Bobine de photos qui se ferme en collage",
+   "description": "Une image passe dans une bobine rapide entre deux légendes puis forme un collage.",
+   "category": "scenes",
+   "props": {
+    "topLine": "Les vidéos",
+    "bottomLine": "que vous publiez",
+    "swapTop": "Surtout le",
+    "swapBottom": "jour du lancement",
+    "slides": [
+     "/demo-media/photos/ganvie-lac.webp",
+     "/demo-media/photos/ouidah-fresque.webp",
+     "/demo-media/photos/kente-motifs.webp",
+     "/demo-media/photos/cotonou-plage.webp",
+     "/demo-media/photos/abomey-bougainvillier.webp"
+    ],
+    "collage": [
+     "/demo-media/photos/ganvie-pirogue.webp",
+     "/demo-media/photos/kente-metier.webp",
+     "/demo-media/photos/ouidah-tata.webp",
+     "/demo-media/photos/cotonou-fleurs.webp",
+     "/demo-media/photos/ganvie-maison.webp"
+    ]
+   },
+   "themeProps": {
+    "background": "background",
+    "glowColor": "background",
+    "textColor": "foreground",
+    "flushColor": "background"
+   },
+   "code": [
+    [
+     "  glowColor = \"#dfe7e3\",",
+     "  glowColor = \"#f5f4f2\","
+    ]
+   ]
+  },
+  "screen-recording": {
+   "title": "Enregistrement d'écran recadré et zoomé",
+   "description": "Une capture de démonstration recadrée, avec des zooms automatiques.",
+   "category": "ecrans",
+   "props": {
+    "src": "/demo-media/video/ganvie.mp4"
+   }
+  },
+  "search-typing": {
+   "title": "Recherche qui s'écrit",
+   "description": "Un champ de recherche large où la question se tape lettre à lettre.",
+   "category": "ia",
+   "props": {
+    "text": "Comment rendre ma démo de produit vraiment soignée ?"
+   }
+  },
+  "sky-lockup": {
+   "title": "Promesse qui se défait en logo",
+   "description": "Une promesse se défait mot à mot, puis le nom se pose.",
+   "category": "scenes",
+   "props": {
+    "before": "vos animations",
+    "after": "en une installation",
+    "wordmark": "Lagune",
+    "logo": "$ROSETTE_LOGO"
+   }
+  },
+  "spec-sweep": {
+   "title": "Promesse soulignée en balayage",
+   "description": "Une ligne arrive mot à mot pendant qu'un surlignage la parcourt.",
+   "category": "texte",
+   "props": {
+    "lead": "Tournez",
+    "highlight": "un film de lancement",
+    "connector": "en",
+    "tail": "20 minutes"
+   }
+  },
+  "text-build": {
+   "title": "Phrase construite mot à mot",
+   "description": "Les mots entrent un par un et la ligne reste centrée.",
+   "category": "texte",
+   "props": {
+    "text": "Concevoir. Tester. Livrer. Recommencer."
+   },
+   "themeProps": {
+    "color": "foreground"
+   }
+  },
+  "text-highlight": {
+   "title": "Mot surligné, souligné ou barré",
+   "description": "Un surligneur, un soulignement ou une rature passent sur un mot.",
+   "category": "texte",
+   "props": {
+    "before": "Propulsé par ",
+    "highlight": "Lagune",
+    "after": "",
+    "preset": "marker"
+   },
+   "code": [
+    [
+     "  preset = \"logo-wipe\",",
+     "  preset = \"marker\","
+    ]
+   ]
+  },
+  "text-reveal": {
+   "title": "Texte révélé mot à mot",
+   "description": "Révélation mot par mot ou lettre par lettre, avec flou, glissement ou rebond.",
+   "category": "texte",
+   "props": {
+    "text": "Découvrez la facturation Lagune"
+   },
+   "themeProps": {
+    "color": "foreground"
+   }
+  },
+  "text-rewrite": {
+   "title": "Ligne qui se réécrit",
+   "description": "Une ligne tapée efface sa fin et la réécrit.",
+   "category": "texte",
+   "props": {
+    "headline": "Ou ajoutez simplement le registre",
+    "append": "Dahomey",
+    "glow": false,
+    "markPath": "$ROSETTE_PATH"
+   },
+   "code": [
+    [
+     "  glow = true,",
+     "  glow = false,"
+    ]
+   ]
+  },
+  "text-select": {
+   "title": "Ligne tapée puis sélectionnée",
+   "description": "Une ligne s'écrit mot par mot, puis se fait sélectionner.",
+   "category": "texte",
+   "props": {
+    "headline": "Une commande dans votre projet.",
+    "glow": false
+   },
+   "code": [
+    [
+     "  glow = true,",
+     "  glow = false,"
+    ]
+   ]
+  },
+  "text-swap": {
+   "title": "Titre qui remplace une ligne",
+   "description": "Un titre tournant qui remplace une ligne par une autre.",
+   "category": "texte",
+   "props": {
+    "fromText": "Facturation à la main",
+    "toText": "Automatisée avec Lagune"
+   },
+   "themeProps": {
+    "color": "foreground"
+   }
+  },
+  "text-swell": {
+   "title": "Titre en vague de lettres",
+   "description": "Le premier mot rebondit en vague de lettres, le reste suit.",
+   "category": "texte",
+   "props": {
+    "text": "Sans frais en plus"
+   },
+   "themeProps": {
+    "color": "foreground"
+   }
+  },
+  "type-morph": {
+   "title": "Machine à écrire qui se transforme",
+   "description": "Un titre se tape avec son curseur, puis se transforme lettre par lettre.",
+   "category": "texte",
+   "props": {
+    "lead": "Pas seulement ",
+    "emphasis": "un messager.",
+    "morphTo": "bien plus.",
+    "finally_": "plus."
+   }
+  },
+  "word-captions": {
+   "title": "Sous-titres mot par mot",
+   "description": "Des sous-titres animés où chaque mot surgit, en boîte ou en pilule.",
+   "category": "sous-titres",
+   "props": {
+    "words": "Vous perdez trois heures chaque semaine sur des factures à la main sans même le voir"
+   }
+  },
+  "word-flip": {
+   "title": "Mot qui pivote en 3D",
+   "description": "Un titre se tape, puis un mot pivote en 3D pour en montrer un autre.",
+   "category": "texte",
+   "props": {
+    "prefix": "Vous cherchez un",
+    "words": [
+     "portfolio",
+     "site",
+     "catalogue",
+     "blog"
+    ],
+    "suffix": "moderne"
+   },
+   "themeProps": {
+    "color": "foreground"
+   },
+   "code": [
+    [
+     "  const stops = gradient ?? [\n    t.primary,\n    mixOklch(t.primary, t.destructive, 0.45),\n  ];",
+     "  // Dahomey: the turning word is set in one flat colour (no gradient text).\n  const stops = gradient ?? [t.primary, t.primary];"
+    ]
+   ]
+  },
+  "word-gather": {
+   "title": "Mots qui se rassemblent en phrase",
+   "description": "Les mots arrivent dans le désordre puis se rangent dans la ligne.",
+   "category": "texte",
+   "props": {
+    "text": "Chaque scène vous appartient."
+   }
+  },
+  "word-wheel": {
+   "title": "Roue de mots à rouleau",
+   "description": "Une colonne de mots tourne comme un rouleau de machine à sous et s'arrête sur un mot.",
+   "category": "texte",
+   "props": {
+    "headline": "Lagune pour",
+    "words": "Lancements, Fondateurs, Indépendants, Agences, Designers, Jeunes pousses, Outils, Artisans, Nouveautés"
+   }
+  },
+  "cursor-track": {
+   "title": "Curseur qui se déplace et clique",
+   "description": "Un pointeur de souris synthétique qui parcourt une interface et clique. Installé avec « Curseur qui clique un bouton d'action ».",
+   "category": "curseur",
+   "props": {},
+   "unlisted": "shows nothing on its own (a pointer over an empty frame); installed with button-press"
+  }
+ }
+}

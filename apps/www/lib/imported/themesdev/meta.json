@@ -1,0 +1,636 @@
+{
+ "id": "themesdev",
+ "name": "themes.dev UI",
+ "homepage": "https://www.themes.dev/ui",
+ "licence": {
+  "spdx": "MIT",
+  "copyright": "Copyright (c) 2026 themes.dev",
+  "url": "https://github.com/themesdev/ui/blob/3e2155b9553b20bd7b49877f318f82ae024ab8e6/LICENSE"
+ },
+ "page": {
+  "route": "themesdev",
+  "title": "themes.dev UI",
+  "section": "composants",
+  "icon": "themesdev",
+  "lead": "sections de site éditoriales (héros, tarifs, questions fréquentes, en-têtes, pieds de page, formulaires, cartes, chiffres, actualités…), une page de connexion et quelques composants. Chaque bloc garde son contenu d'exemple et suit les jetons du thème."
+ },
+ "preview": {
+  "size": "md",
+  "interactive": true,
+  "width": 560,
+  "categorySize": {
+   "heros": "lg",
+   "en-tetes": "lg",
+   "documentation": "lg",
+   "boutique": "lg",
+   "presentation": "lg",
+   "tarifs": "lg",
+   "chiffres": "lg",
+   "temoignages": "lg",
+   "faq": "lg",
+   "appels": "lg",
+   "logos": "lg",
+   "newsletter": "lg",
+   "contact": "lg",
+   "actualites": "lg",
+   "nouveautes": "lg",
+   "pieds": "lg",
+   "connexion": "lg"
+  },
+  "categoryWidth": {
+   "heros": 1280,
+   "en-tetes": 1280,
+   "documentation": 1280,
+   "boutique": 1280,
+   "presentation": 1280,
+   "tarifs": 1280,
+   "chiffres": 1280,
+   "temoignages": 1280,
+   "faq": 1280,
+   "appels": 1280,
+   "logos": 1280,
+   "newsletter": 1280,
+   "contact": 1280,
+   "actualites": 1280,
+   "nouveautes": 1280,
+   "pieds": 1280,
+   "connexion": 1280
+  },
+  "categoryFrame": {}
+ },
+ "count": 24,
+ "categories": [
+  {
+   "id": "heros",
+   "label": "Héros",
+   "count": 1
+  },
+  {
+   "id": "en-tetes",
+   "label": "En-têtes de site",
+   "count": 1
+  },
+  {
+   "id": "documentation",
+   "label": "Pages de documentation",
+   "count": 1
+  },
+  {
+   "id": "boutique",
+   "label": "Pages de boutique",
+   "count": 2
+  },
+  {
+   "id": "presentation",
+   "label": "Sections de présentation",
+   "count": 5
+  },
+  {
+   "id": "tarifs",
+   "label": "Tarifs et comparatifs",
+   "count": 2
+  },
+  {
+   "id": "chiffres",
+   "label": "Chiffres clés",
+   "count": 1
+  },
+  {
+   "id": "temoignages",
+   "label": "Témoignages",
+   "count": 1
+  },
+  {
+   "id": "faq",
+   "label": "Questions fréquentes",
+   "count": 1
+  },
+  {
+   "id": "appels",
+   "label": "Appels à l'action",
+   "count": 1
+  },
+  {
+   "id": "logos",
+   "label": "Logos de clients",
+   "count": 1
+  },
+  {
+   "id": "newsletter",
+   "label": "Newsletter",
+   "count": 1
+  },
+  {
+   "id": "contact",
+   "label": "Contact",
+   "count": 1
+  },
+  {
+   "id": "actualites",
+   "label": "Actualités et articles",
+   "count": 1
+  },
+  {
+   "id": "nouveautes",
+   "label": "Nouveautés",
+   "count": 1
+  },
+  {
+   "id": "pieds",
+   "label": "Pieds de page",
+   "count": 1
+  },
+  {
+   "id": "connexion",
+   "label": "Connexion",
+   "count": 1
+  },
+  {
+   "id": "lecture",
+   "label": "Lecture à voix haute",
+   "count": 1
+  }
+ ],
+ "items": [
+  {
+   "slug": "read-aloud",
+   "name": "themesdev-read-aloud",
+   "title": "Lecture d'article à voix haute",
+   "description": "Bouton « Écouter » qui fait lire l'article par la synthèse vocale du navigateur, avec pause, reprise et arrêt ; rien ne quitte la page.",
+   "category": "lecture",
+   "file": "ui/read-aloud.tsx",
+   "files": [
+    "ui/read-aloud.tsx"
+   ],
+   "exportName": "ReadAloud",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "m-lecteurs"
+  },
+  {
+   "slug": "hero",
+   "name": "themesdev-hero",
+   "title": "Héros avec planificateur de trajet",
+   "description": "Ouverture de site pour un service de transport : carte de recherche départ / arrivée avec onglets « partir à » / « arriver avant », carte photo d'idée de sortie et quatre tuiles de tâches rapides.",
+   "category": "heros",
+   "file": "blocks/hero.tsx",
+   "files": [
+    "blocks/hero.tsx"
+   ],
+   "exportName": "Hero",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "blocs-heros"
+  },
+  {
+   "slug": "pricing",
+   "name": "themesdev-pricing",
+   "title": "Tarifs avec formule mise en avant",
+   "description": "Trois formules côte à côte avec bascule mensuel / annuel ; la formule préférée est inversée, une carte photo à part propose l'offre aux écoles.",
+   "category": "tarifs",
+   "file": "blocks/pricing.tsx",
+   "files": [
+    "blocks/pricing.tsx",
+    "primitives/separator.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "Pricing",
+   "dependencies": [
+    "@base-ui/react",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "blocs-tarifs"
+  },
+  {
+   "slug": "faq",
+   "name": "themesdev-faq",
+   "title": "Questions fréquentes avec accueil",
+   "description": "Questions en éléments details natifs (clavier, recherche dans la page, sans JavaScript), à côté d'une carte d'accueil avec photo, téléphone, horaires et bouton de message.",
+   "category": "faq",
+   "file": "blocks/faq.tsx",
+   "files": [
+    "blocks/faq.tsx"
+   ],
+   "exportName": "Faq",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "blocs-faq"
+  },
+  {
+   "slug": "site-header",
+   "name": "themesdev-site-header",
+   "title": "En-tête de boutique avec photo de une",
+   "description": "En-tête collant : bandeau de service, marque, liens, recherche, compte, favoris et panier ; sous 1 024 px, tout se replie dans un panneau Menu. Montré au-dessus d'une photo de une.",
+   "category": "en-tetes",
+   "file": "blocks/site-header.tsx",
+   "files": [
+    "blocks/site-header.tsx",
+    "primitives/separator.tsx"
+   ],
+   "exportName": "SiteHeader",
+   "dependencies": [
+    "@base-ui/react",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-en-tetes"
+  },
+  {
+   "slug": "site-footer",
+   "name": "themesdev-site-footer",
+   "title": "Pied de page de boutique complet",
+   "description": "Marque et contact mis en avant, quatre colonnes de liens, une rangée de garanties (paiement, avis, prix) avec la mention d'âge, puis la ligne légale.",
+   "category": "pieds",
+   "file": "blocks/site-footer.tsx",
+   "files": [
+    "blocks/site-footer.tsx",
+    "primitives/separator.tsx"
+   ],
+   "exportName": "SiteFooter",
+   "dependencies": [
+    "@base-ui/react",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "blocs-pieds"
+  },
+  {
+   "slug": "newsletter",
+   "name": "themesdev-newsletter",
+   "title": "Inscription à la lettre hebdomadaire",
+   "description": "Photo, accroche et texte, champ e-mail avec son bouton accolé, note sur la fréquence d'envoi, puis trois repères : jour d'envoi, nombre de lecteurs et bon de bienvenue.",
+   "category": "newsletter",
+   "file": "blocks/newsletter.tsx",
+   "files": [
+    "blocks/newsletter.tsx"
+   ],
+   "exportName": "Newsletter",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "blocs-newsletter"
+  },
+  {
+   "slug": "contact-form",
+   "name": "themesdev-contact-form",
+   "title": "Formulaire de contact avec témoignage",
+   "description": "Formulaire de message (e-mail, nom, société, sujet en pastilles, demande) à côté d'une présentation de l'équipe, de ses délais de réponse et d'une citation de client.",
+   "category": "contact",
+   "file": "blocks/contact-form.tsx",
+   "files": [
+    "blocks/contact-form.tsx"
+   ],
+   "exportName": "ContactForm",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "blocs-contact"
+  },
+  {
+   "slug": "logo-strip",
+   "name": "themesdev-logo-strip",
+   "title": "Bandeau de logos de clients",
+   "description": "Une phrase sur les clients, une rangée de logos typographiques fictifs et un lien vers une étude de cas.",
+   "category": "logos",
+   "file": "blocks/logo-strip.tsx",
+   "files": [
+    "blocks/logo-strip.tsx"
+   ],
+   "exportName": "LogoStrip",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "blocs-logos"
+  },
+  {
+   "slug": "login-form",
+   "name": "themesdev-login-form",
+   "title": "Connexion avec autres accès",
+   "description": "Carte de connexion (e-mail, mot de passe, rester connecté, créer un compte) avec, à côté, les autres façons d'entrer et le service client ; état du service en pied.",
+   "category": "connexion",
+   "file": "blocks/login-form.tsx",
+   "files": [
+    "blocks/login-form.tsx"
+   ],
+   "exportName": "LoginForm",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "ecrans-connexion"
+  },
+  {
+   "slug": "breadcrumb-trail",
+   "name": "themesdev-breadcrumb-trail",
+   "title": "Page de rayon avec fil d'Ariane",
+   "description": "Tête de rayon d'une boutique : fil d'Ariane, titre et nombre de produits, pastilles de sous-rayons, filtres en listes, tri, puis la grille de produits avec notes et prix.",
+   "category": "boutique",
+   "file": "blocks/breadcrumb-trail.tsx",
+   "files": [
+    "blocks/breadcrumb-trail.tsx",
+    "primitives/breadcrumb.tsx"
+   ],
+   "exportName": "BreadcrumbTrail",
+   "dependencies": [
+    "@base-ui/react",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "co-produits"
+  },
+  {
+   "slug": "card-carousel",
+   "name": "themesdev-card-carousel",
+   "title": "Carrousel d'offres de la semaine",
+   "description": "Carrousel horizontal d'offres : une carte photo qui mène à toutes les offres, puis des fiches produit avec remise, prix barré et bouton d'ajout, flèches précédent / suivant.",
+   "category": "boutique",
+   "file": "blocks/card-carousel.tsx",
+   "files": [
+    "blocks/card-carousel.tsx"
+   ],
+   "exportName": "CardCarousel",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": false,
+   "preview": true,
+   "usage": "co-produits"
+  },
+  {
+   "slug": "comparison-table",
+   "name": "themesdev-comparison-table",
+   "title": "Comparatif face aux concurrents",
+   "description": "Points forts et points faibles en deux colonnes, puis un tableau qui compare l'offre aux grands fournisseurs et aux applications à prix dynamique, ligne par ligne.",
+   "category": "tarifs",
+   "file": "blocks/comparison-table.tsx",
+   "files": [
+    "blocks/comparison-table.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "ComparisonTable",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "blocs-tarifs"
+  },
+  {
+   "slug": "header-bar",
+   "name": "themesdev-header-bar",
+   "title": "En-tête de documentation avec barre latérale",
+   "description": "Page de documentation complète : barre du haut (documentation, API, nouveautés, console), barre latérale de recherche et de rubriques, démarrage rapide et onglets d'exemples de code.",
+   "category": "documentation",
+   "file": "blocks/header-bar.tsx",
+   "files": [
+    "blocks/header-bar.tsx"
+   ],
+   "exportName": "HeaderBar",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-aide"
+  },
+  {
+   "slug": "lift-card",
+   "name": "themesdev-lift-card",
+   "title": "Cartes d'offres en ligne",
+   "description": "Une carte photo de mise en avant suivie de quatre cartes d'offre (location, essai, stock, reprise), chacune avec son chiffre clé, sa phrase et son lien.",
+   "category": "presentation",
+   "file": "blocks/lift-card.tsx",
+   "files": [
+    "blocks/lift-card.tsx"
+   ],
+   "exportName": "LiftCard",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": false,
+   "preview": true,
+   "usage": "blocs-fonctionnalites"
+  },
+  {
+   "slug": "link-card",
+   "name": "themesdev-link-card",
+   "title": "Cartes de villes cliquables",
+   "description": "Grille de cartes photo cliquables, une par ville, avec son nom et le nombre d'annonces, et un lien vers toutes les villes.",
+   "category": "presentation",
+   "file": "blocks/link-card.tsx",
+   "files": [
+    "blocks/link-card.tsx"
+   ],
+   "exportName": "LinkCard",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "blocs-fonctionnalites"
+  },
+  {
+   "slug": "plain-tiles",
+   "name": "themesdev-plain-tiles",
+   "title": "Étapes en trois tuiles",
+   "description": "Section « comment ça marche » : trois étapes numérotées avec photo, titre et texte, puis un bouton principal et un lien secondaire.",
+   "category": "presentation",
+   "file": "blocks/plain-tiles.tsx",
+   "files": [
+    "blocks/plain-tiles.tsx"
+   ],
+   "exportName": "PlainTiles",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "blocs-fonctionnalites"
+  },
+  {
+   "slug": "split-card",
+   "name": "themesdev-split-card",
+   "title": "Carte partagée photo et arguments",
+   "description": "Grande carte en deux parties : une photo d'un côté, de l'autre une accroche, un paragraphe, trois arguments à rosette et un appel à l'action avec son prix d'appel.",
+   "category": "presentation",
+   "file": "blocks/split-card.tsx",
+   "files": [
+    "blocks/split-card.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "SplitCard",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "blocs-fonctionnalites"
+  },
+  {
+   "slug": "feature-grid",
+   "name": "themesdev-feature-grid",
+   "title": "Grille de fonctionnalités en mosaïque",
+   "description": "Mosaïque de fonctionnalités d'un logiciel : transcription, motifs repérés, langues, étiquettes, photo, confidentialité, résumé hebdomadaire, recherche et export, chaque tuile avec sa petite démonstration.",
+   "category": "presentation",
+   "file": "blocks/feature-grid.tsx",
+   "files": [
+    "blocks/feature-grid.tsx",
+    "primitives/progress.tsx"
+   ],
+   "exportName": "FeatureGrid",
+   "dependencies": [
+    "@base-ui/react",
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": false,
+   "preview": true,
+   "usage": "blocs-fonctionnalites"
+  },
+  {
+   "slug": "call-to-action",
+   "name": "themesdev-call-to-action",
+   "title": "Appel à l'action centré avec contacts",
+   "description": "Grand titre centré, une phrase, trois façons de prendre contact (téléphone, e-mail, rendez-vous) et deux portraits qui disent qui répond.",
+   "category": "appels",
+   "file": "blocks/call-to-action.tsx",
+   "files": [
+    "blocks/call-to-action.tsx"
+   ],
+   "exportName": "CallToAction",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "blocs-appels"
+  },
+  {
+   "slug": "stats-row",
+   "name": "themesdev-stats-row",
+   "title": "Chiffres clés avec bandeau de photos",
+   "description": "Accroche et texte d'introduction, un bandeau de quatre photos de tailles différentes, puis trois grands chiffres avec leur légende.",
+   "category": "chiffres",
+   "file": "blocks/stats-row.tsx",
+   "files": [
+    "blocks/stats-row.tsx"
+   ],
+   "exportName": "StatsRow",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "blocs-chiffres"
+  },
+  {
+   "slug": "testimonial",
+   "name": "themesdev-testimonial",
+   "title": "Témoignage client avec résultats",
+   "description": "Grande citation d'un client, son nom et son rôle, puis trois chiffres qui mesurent le résultat et un lien vers l'étude de cas.",
+   "category": "temoignages",
+   "file": "blocks/testimonial.tsx",
+   "files": [
+    "blocks/testimonial.tsx",
+    "primitives/separator.tsx"
+   ],
+   "exportName": "Testimonial",
+   "dependencies": [
+    "@base-ui/react",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "blocs-temoignages"
+  },
+  {
+   "slug": "post-grid",
+   "name": "themesdev-post-grid",
+   "title": "Grille d'actualités",
+   "description": "Titre de rubrique et lien presse, puis une grille d'articles avec photo, catégorie, date et titre, et un bouton pour charger la suite.",
+   "category": "actualites",
+   "file": "blocks/post-grid.tsx",
+   "files": [
+    "blocks/post-grid.tsx"
+   ],
+   "exportName": "PostGrid",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "blocs-blog"
+  },
+  {
+   "slug": "changelog-list",
+   "name": "themesdev-changelog-list",
+   "title": "Journal des nouveautés",
+   "description": "Les quatre dernières versions en colonnes avec numéro, date, texte et étiquette (nouveau, amélioré), puis la liste des versions précédentes et un lien RSS.",
+   "category": "nouveautes",
+   "file": "blocks/changelog-list.tsx",
+   "files": [
+    "blocks/changelog-list.tsx"
+   ],
+   "exportName": "ChangelogList",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "blocs-changelog"
+  }
+ ]
+}

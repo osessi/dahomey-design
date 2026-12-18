@@ -1,0 +1,4743 @@
+{
+ "id": "watermelon",
+ "name": "Watermelon UI",
+ "homepage": "https://ui.watermelon.sh",
+ "licence": {
+  "spdx": "MIT",
+  "copyright": "Copyright (c) 2025-present Watermelon Contributors",
+  "url": "https://github.com/WatermelonCorp/watermellon-registry"
+ },
+ "page": {
+  "route": "watermelon",
+  "title": "Watermelon",
+  "section": "composants",
+  "icon": "watermelon",
+  "lead": "composants animés au ressort, variantes de formulaires, de boutons et de fenêtres sur les primitives Dahomey, et sections de page. Chaque élément joue sa propre démo et suit les jetons du thème."
+ },
+ "preview": {
+  "size": "md",
+  "interactive": true,
+  "categorySize": {
+   "sections": "lg",
+   "applications": "lg",
+   "menus": "lg"
+  },
+  "categoryFrame": {
+   "animes": [
+    720,
+    480
+   ],
+   "widgets": [
+    720,
+    480
+   ],
+   "menus": [
+    680,
+    520
+   ],
+   "sections": [
+    1280,
+    800
+   ],
+   "applications": [
+    1280,
+    800
+   ]
+  },
+  "categoryWidth": {
+   "alertes": 440,
+   "accordeons": 400,
+   "cartes": 380,
+   "tableaux": 640,
+   "textes": 320,
+   "selects": 300,
+   "onglets": 440,
+   "radios": 360,
+   "cases": 340,
+   "interrupteurs": 340,
+   "calendriers": 300
+  }
+ },
+ "count": 230,
+ "categories": [
+  {
+   "id": "animes",
+   "label": "Composants animés",
+   "count": 72
+  },
+  {
+   "id": "widgets",
+   "label": "Widgets",
+   "count": 10
+  },
+  {
+   "id": "accordeons",
+   "label": "Accordéons",
+   "count": 11
+  },
+  {
+   "id": "alertes",
+   "label": "Alertes",
+   "count": 10
+  },
+  {
+   "id": "badges",
+   "label": "Badges",
+   "count": 6
+  },
+  {
+   "id": "fils",
+   "label": "Fils d'Ariane",
+   "count": 5
+  },
+  {
+   "id": "boutons",
+   "label": "Boutons",
+   "count": 6
+  },
+  {
+   "id": "groupes",
+   "label": "Groupes de boutons",
+   "count": 6
+  },
+  {
+   "id": "cartes",
+   "label": "Cartes",
+   "count": 11
+  },
+  {
+   "id": "cases",
+   "label": "Cases à cocher",
+   "count": 9
+  },
+  {
+   "id": "tableaux",
+   "label": "Tableaux",
+   "count": 12
+  },
+  {
+   "id": "menus",
+   "label": "Menus et popovers",
+   "count": 11
+  },
+  {
+   "id": "pagination",
+   "label": "Pagination",
+   "count": 7
+  },
+  {
+   "id": "radios",
+   "label": "Boutons radio",
+   "count": 7
+  },
+  {
+   "id": "selects",
+   "label": "Listes déroulantes",
+   "count": 4
+  },
+  {
+   "id": "interrupteurs",
+   "label": "Interrupteurs",
+   "count": 6
+  },
+  {
+   "id": "onglets",
+   "label": "Onglets",
+   "count": 4
+  },
+  {
+   "id": "textes",
+   "label": "Zones de texte",
+   "count": 7
+  },
+  {
+   "id": "sections",
+   "label": "Sections",
+   "count": 26
+  }
+ ],
+ "items": [
+  {
+   "slug": "inline-disclosure-menu",
+   "name": "wm-inline-disclosure-menu",
+   "title": "Inline Disclosure Menu",
+   "description": "An animated inline action menu with contextul Options and a two-step delete confirmation flow.",
+   "category": "animes",
+   "file": "inline-disclosure-menu.tsx",
+   "files": [
+    "inline-disclosure-menu.tsx"
+   ],
+   "exportName": "InlineDisclosureMenu",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-accordeons"
+  },
+  {
+   "slug": "adaptive-slider",
+   "name": "wm-adaptive-slider",
+   "title": "Adaptive Slider",
+   "description": "A smooth, color-shifting slider with caloric value tracking.",
+   "category": "animes",
+   "file": "adaptive-slider.tsx",
+   "files": [
+    "adaptive-slider.tsx"
+   ],
+   "exportName": "AdaptiveSlider",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-curseurs"
+  },
+  {
+   "slug": "add-cash-disclosure",
+   "name": "wm-add-cash-disclosure",
+   "title": "Add Cash Disclosure",
+   "description": "Disclosure panel explaining add-cash details, limits, fees, and confirmation.",
+   "category": "animes",
+   "file": "add-cash-disclosure.tsx",
+   "files": [
+    "add-cash-disclosure.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "AddCashDisclosure",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "co-portefeuille"
+  },
+  {
+   "slug": "calendar-widget",
+   "name": "wm-calendar-widget",
+   "title": "Calendar Widget",
+   "description": "An animated calendar widget featuring progressive blur effects that enhance depth and focus during interaction.",
+   "category": "animes",
+   "file": "calendar-widget.tsx",
+   "files": [
+    "calendar-widget.tsx"
+   ],
+   "exportName": "CalendarWidget",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "c-selecteurs"
+  },
+  {
+   "slug": "card-cue",
+   "name": "wm-card-cue",
+   "title": "Card Cue",
+   "description": "Interactive micro-interaction component.",
+   "category": "animes",
+   "file": "card-cue.tsx",
+   "files": [
+    "card-cue.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-cartes"
+  },
+  {
+   "slug": "card-split-accordian",
+   "name": "wm-card-split-accordian",
+   "title": "Card Split Accordian",
+   "description": "An animated card split accordion that smoothly expands to reveal detailed information.",
+   "category": "animes",
+   "file": "card-split-accordian.tsx",
+   "files": [
+    "card-split-accordian.tsx",
+    "kit/use-measure.ts"
+   ],
+   "exportName": "AccordionApp",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-cartes"
+  },
+  {
+   "slug": "carousel-navigator",
+   "name": "wm-carousel-navigator",
+   "title": "Carousel Navigator",
+   "description": "A dynamic carousel navigator with theme-adaptive background transitions and progress-syncing indicators.",
+   "category": "animes",
+   "file": "carousel-navigator.tsx",
+   "files": [
+    "carousel-navigator.tsx"
+   ],
+   "exportName": "CarouselNavigator",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "m-carrousels"
+  },
+  {
+   "slug": "compose-email-card",
+   "name": "wm-compose-email-card",
+   "title": "Compose Email Card",
+   "description": "Compact card interface for composing emails with recipient, subject, actions.",
+   "category": "animes",
+   "file": "compose-email-card.tsx",
+   "files": [
+    "compose-email-card.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "col-messagerie"
+  },
+  {
+   "slug": "continuous-tabs",
+   "name": "wm-continuous-tabs",
+   "title": "Continuous Tabs",
+   "description": "Button-like tabs with a smooth sliding background pill.",
+   "category": "animes",
+   "file": "continuous-tabs.tsx",
+   "files": [
+    "continuous-tabs.tsx"
+   ],
+   "exportName": "ContinuousTabs",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-onglets"
+  },
+  {
+   "slug": "copy-confirm",
+   "name": "wm-copy-confirm",
+   "title": "Copy Confirm",
+   "description": "Interactive micro-interaction component for copy confirm.",
+   "category": "animes",
+   "file": "copy-confirm.tsx",
+   "files": [
+    "copy-confirm.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-confirmation"
+  },
+  {
+   "slug": "create-new-disclosure",
+   "name": "wm-create-new-disclosure",
+   "title": "Create New Disclosure",
+   "description": "A stylish \"Create New\" disclosure component that expands from a pill-shaped button into a rich grid of actions.",
+   "category": "animes",
+   "file": "create-new-disclosure.tsx",
+   "files": [
+    "create-new-disclosure.tsx"
+   ],
+   "exportName": "CreateNewDisclosure",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-accordeons"
+  },
+  {
+   "slug": "credit-usage-card",
+   "name": "wm-credit-usage-card",
+   "title": "Credit Usage Card",
+   "description": "Displays credit consumption progress with clear limits and usage breakdown.",
+   "category": "animes",
+   "file": "credit-usage-card.tsx",
+   "files": [
+    "credit-usage-card.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "CreditUsageCard",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "co-abonnements"
+  },
+  {
+   "slug": "deployment-card",
+   "name": "wm-deployment-card",
+   "title": "Deployment Card",
+   "description": "Deployment card showing environment, progress, logs, duration, and commit details.",
+   "category": "animes",
+   "file": "deployment-card.tsx",
+   "files": [
+    "deployment-card.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "DeploymentCard",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-cartes"
+  },
+  {
+   "slug": "discrete-tabs",
+   "name": "wm-discrete-tabs",
+   "title": "Discrete Tabs",
+   "description": "Animated tabs component with smooth morphing transitions between active states.",
+   "category": "animes",
+   "file": "discrete-tabs.tsx",
+   "files": [
+    "discrete-tabs.tsx"
+   ],
+   "exportName": "DiscreteTabs",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-onglets"
+  },
+  {
+   "slug": "dock",
+   "name": "wm-dock",
+   "title": "Dock Component",
+   "description": "An animated dock component inspired by the macOS dock with smooth scaling and hover interactions. Icons respond dynamically to cursor movement, creating a lively and responsive feel.",
+   "category": "animes",
+   "file": "dock.tsx",
+   "files": [
+    "dock.tsx"
+   ],
+   "exportName": "Dock",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-docks"
+  },
+  {
+   "slug": "edit-profile",
+   "name": "wm-edit-profile",
+   "title": "Edit Profile",
+   "description": "Profile editing dialog with fields, validation, and save actions.",
+   "category": "animes",
+   "file": "edit-profile.tsx",
+   "files": [
+    "edit-profile.tsx"
+   ],
+   "exportName": "EditProfile",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-reglages"
+  },
+  {
+   "slug": "editable-chip",
+   "name": "wm-editable-chip",
+   "title": "Editable Chip",
+   "description": "An interactive editable chip component with smooth animations for editing.",
+   "category": "animes",
+   "file": "editable-chip.tsx",
+   "files": [
+    "editable-chip.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "EditableChip",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-etiquettes"
+  },
+  {
+   "slug": "event-reminders",
+   "name": "wm-event-reminders",
+   "title": "Event Reminders",
+   "description": "Set and manage event reminders with lightweight interactive scheduling controls.",
+   "category": "animes",
+   "file": "event-reminders.tsx",
+   "files": [
+    "event-reminders.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "EventReminders",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "c-evenements"
+  },
+  {
+   "slug": "expand-details",
+   "name": "wm-expand-details",
+   "title": "Expand Details",
+   "description": "Interactive micro-interaction component for expanding details.",
+   "category": "animes",
+   "file": "expand-details.tsx",
+   "files": [
+    "expand-details.tsx",
+    "kit/use-measure.ts"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-accordeons"
+  },
+  {
+   "slug": "extended-toolbar",
+   "name": "wm-extended-toolbar",
+   "title": "Extended Toolbar",
+   "description": "A responsive extended toolbar component that enhances usability with smooth micro-interactions, contextual actions, and instant visual feedback for quick and confident user interactions.",
+   "category": "animes",
+   "file": "extended-toolbar.tsx",
+   "files": [
+    "extended-toolbar.tsx",
+    "kit/use-measure.ts"
+   ],
+   "exportName": "ExtendedToolbar",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-docks"
+  },
+  {
+   "slug": "feedback-action",
+   "name": "wm-feedback-action",
+   "title": "Feedback Action",
+   "description": "Trigger quick user feedback actions through subtle animated interaction buttons.",
+   "category": "animes",
+   "file": "feedback-action.tsx",
+   "files": [
+    "feedback-action.tsx"
+   ],
+   "exportName": "FeedbackAction",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-formulaires"
+  },
+  {
+   "slug": "feedback",
+   "name": "wm-feedback",
+   "title": "Feedback",
+   "description": "A premium feedback component with morphing icons, smooth transitions, and a refined dark mode experience.",
+   "category": "animes",
+   "file": "feedback.tsx",
+   "files": [
+    "feedback.tsx"
+   ],
+   "exportName": "FeedbackComponent",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-formulaires"
+  },
+  {
+   "slug": "filter-disclosure",
+   "name": "wm-filter-disclosure",
+   "title": "Filter Disclosure",
+   "description": "A smooth expanding filter component with active state indicators.",
+   "category": "animes",
+   "file": "filter-disclosure.tsx",
+   "files": [
+    "filter-disclosure.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "FilterDisclosure",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-accordeons"
+  },
+  {
+   "slug": "fluid-tabs",
+   "name": "wm-fluid-tabs",
+   "title": "Fluid Tabs",
+   "description": "A fluid, spring-animated tab component with floating active indicator and icon scaling.",
+   "category": "animes",
+   "file": "fluid-tabs.tsx",
+   "files": [
+    "fluid-tabs.tsx"
+   ],
+   "exportName": "FluidTabs",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-onglets"
+  },
+  {
+   "slug": "fractional-picker",
+   "name": "wm-fractional-picker",
+   "title": "Fractional Picker",
+   "description": "A smooth draggable ruler-style picker for selecting numeric values with spring snapping.",
+   "category": "animes",
+   "file": "fractional-picker.tsx",
+   "files": [
+    "fractional-picker.tsx"
+   ],
+   "exportName": "FractionalPicker",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-nombres"
+  },
+  {
+   "slug": "frequency-selector",
+   "name": "wm-frequency-selector",
+   "title": "Frequency Selector",
+   "description": "Select recurring time intervals using animated tabs and contextual sub options.",
+   "category": "animes",
+   "file": "frequency-selector.tsx",
+   "files": [
+    "frequency-selector.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "FrequencySelector",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-segmentes"
+  },
+  {
+   "slug": "fund-widget",
+   "name": "wm-fund-widget",
+   "title": "Fund Widget",
+   "description": "An animated fund widget featuring smooth 3D transforms and progressive blur effects.",
+   "category": "animes",
+   "file": "fund-widget.tsx",
+   "files": [
+    "fund-widget.tsx"
+   ],
+   "exportName": "FundWidget",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "co-portefeuille"
+  },
+  {
+   "slug": "inline-overflow",
+   "name": "wm-inline-overflow",
+   "title": "Inline Overflow",
+   "description": "An interactive inline overflow menu that reveals additional actions with spring animations.",
+   "category": "animes",
+   "file": "inline-overflow.tsx",
+   "files": [
+    "inline-overflow.tsx"
+   ],
+   "exportName": "InlineOverflow",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-menus"
+  },
+  {
+   "slug": "inline-table-control",
+   "name": "wm-inline-table-control",
+   "title": "Inline Table Control",
+   "description": "Inline controls for editing table rows without breaking user focus.",
+   "category": "animes",
+   "file": "inline-table-control.tsx",
+   "files": [
+    "inline-table-control.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "InlineTableControl",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-tableaux"
+  },
+  {
+   "slug": "inline-toast",
+   "name": "wm-inline-toast",
+   "title": "Inline Toast",
+   "description": "An animated inline toast that provides instant feedback with a built-in copy action.",
+   "category": "animes",
+   "file": "inline-toast.tsx",
+   "files": [
+    "inline-toast.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "InlineToast",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-notifications"
+  },
+  {
+   "slug": "invite-disclosure",
+   "name": "wm-invite-disclosure",
+   "title": "Invite Disclosure",
+   "description": "A sleek, morphing disclosure component for managing invitations with interactive badge counts and spring animations.",
+   "category": "animes",
+   "file": "invite-disclosure.tsx",
+   "files": [
+    "invite-disclosure.tsx"
+   ],
+   "exportName": "InviteDisclosure",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "col-membres"
+  },
+  {
+   "slug": "journal-navigation",
+   "name": "wm-journal-navigation",
+   "title": "Journal Navigation",
+   "description": "Organized journal navigation enabling quick section switching with smooth animated transitions.",
+   "category": "animes",
+   "file": "journal-navigation.tsx",
+   "files": [
+    "journal-navigation.tsx"
+   ],
+   "exportName": "JournalNavigation",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient",
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-onglets"
+  },
+  {
+   "slug": "labeled-progress-indicator",
+   "name": "wm-labeled-progress-indicator",
+   "title": "Labeled Progress Indicator",
+   "description": "An animated progress indicator with dynamic labels that update smoothly.",
+   "category": "animes",
+   "file": "labeled-progress-indicator.tsx",
+   "files": [
+    "labeled-progress-indicator.tsx"
+   ],
+   "exportName": "LabeledProgressIndicator",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-progression"
+  },
+  {
+   "slug": "layered-progressive-disclosure",
+   "name": "wm-layered-progressive-disclosure",
+   "title": "Layered Progressive Disclosure",
+   "description": "A premium layered progressive disclosure panel with animated feature toggles, asymmetric controls, and tabbed micro-interactions for advanced configuration workflows.",
+   "category": "animes",
+   "file": "layered-progressive-disclosure.tsx",
+   "files": [
+    "layered-progressive-disclosure.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-accordeons"
+  },
+  {
+   "slug": "licence-key",
+   "name": "wm-licence-key",
+   "title": "Licence Key",
+   "description": "Interactive micro-interaction component for licence keys.",
+   "category": "animes",
+   "file": "licence-key.tsx",
+   "files": [
+    "licence-key.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "co-abonnements"
+  },
+  {
+   "slug": "macos-sidebar",
+   "name": "wm-macos-sidebar",
+   "title": "macOS Sidebar",
+   "description": "A premium macOS-style collapsible sidebar with smooth spring-driven width transitions, hover morphing, and tactile selection feedback.",
+   "category": "animes",
+   "file": "macos-sidebar.tsx",
+   "files": [
+    "macos-sidebar.tsx"
+   ],
+   "exportName": "MacOSSidebar",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-laterales"
+  },
+  {
+   "slug": "meeting-card",
+   "name": "wm-meeting-card",
+   "title": "Meeting Card",
+   "description": "Summarize meeting details with time, participants, and quick action controls.",
+   "category": "animes",
+   "file": "meeting-card.tsx",
+   "files": [
+    "meeting-card.tsx"
+   ],
+   "exportName": "MeetingCard",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "c-evenements"
+  },
+  {
+   "slug": "morphing-button",
+   "name": "wm-morphing-button",
+   "title": "Morphing Button",
+   "description": "An animated button that smoothly morphs into an expanded interactive state.",
+   "category": "animes",
+   "file": "morphing-button.tsx",
+   "files": [
+    "morphing-button.tsx"
+   ],
+   "exportName": "MorphingButton",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-boutons"
+  },
+  {
+   "slug": "morphing-discovery-bar",
+   "name": "wm-morphing-discovery-bar",
+   "title": "Morphing Discovery Bar",
+   "description": "A category tab bar that morphs into a search field, with a sliding active indicator and smooth layout animations.",
+   "category": "animes",
+   "file": "morphing-discovery-bar.tsx",
+   "files": [
+    "morphing-discovery-bar.tsx"
+   ],
+   "exportName": "MorphingDiscoveryBar",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-micro"
+  },
+  {
+   "slug": "morphing-sidebar-controls",
+   "name": "wm-morphing-sidebar-controls",
+   "title": "Morphing Sidebar Controls",
+   "description": "A premium morphing sidebar control panel with progressive configuration, motion presets, and animated layout transitions for advanced animation workflows.",
+   "category": "animes",
+   "file": "morphing-sidebar-controls.tsx",
+   "files": [
+    "morphing-sidebar-controls.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-laterales"
+  },
+  {
+   "slug": "onboarding-checklist",
+   "name": "wm-onboarding-checklist",
+   "title": "Onboarding Checklist",
+   "description": "Step-by-step onboarding checklist with progress tracking and completion feedback.",
+   "category": "animes",
+   "file": "onboarding-checklist.tsx",
+   "files": [
+    "onboarding-checklist.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "OnboardingChecklist",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-accueil"
+  },
+  {
+   "slug": "onboarding-screen",
+   "name": "wm-onboarding-screen",
+   "title": "Onboarding Screen",
+   "description": "Clean onboarding screen guiding users through setup with visual steps.",
+   "category": "animes",
+   "file": "onboarding-screen.tsx",
+   "files": [
+    "onboarding-screen.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "OnboardingScreen",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-accueil"
+  },
+  {
+   "slug": "onboarding-setup",
+   "name": "wm-onboarding-setup",
+   "title": "Onboarding Setup",
+   "description": "Onboarding setup card guiding users through initial configuration steps.",
+   "category": "animes",
+   "file": "onboarding-setup.tsx",
+   "files": [
+    "onboarding-setup.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "OnboardingSetup",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-accueil"
+  },
+  {
+   "slug": "pagination",
+   "name": "wm-pagination",
+   "title": "Pagination",
+   "description": "An animated pagination control with previous and next arrows, where the page number rolls digit by digit as you move between pages.",
+   "category": "animes",
+   "file": "pagination.tsx",
+   "files": [
+    "pagination.tsx"
+   ],
+   "exportName": "Pagination",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-pagination"
+  },
+  {
+   "slug": "pin-item",
+   "name": "wm-pin-item",
+   "title": "Pin Item",
+   "description": "A sleek list component with shared-layout transitions for pinning items and managing priority views.",
+   "category": "animes",
+   "file": "pin-item.tsx",
+   "files": [
+    "pin-item.tsx"
+   ],
+   "exportName": "PinItemComponent",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-listes"
+  },
+  {
+   "slug": "predictive-text",
+   "name": "wm-predictive-text",
+   "title": "Predictive Text",
+   "description": "Suggests next words in real time while users type naturally.",
+   "category": "animes",
+   "file": "predictive-text.tsx",
+   "files": [
+    "predictive-text.tsx"
+   ],
+   "exportName": "PredictiveText",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-saisie"
+  },
+  {
+   "slug": "progressive-input-stack",
+   "name": "wm-progressive-input-stack",
+   "title": "Progressive Input Stack",
+   "description": "An animated input stack that progressively layers form fields as users complete each step.",
+   "category": "animes",
+   "file": "progressive-input-stack.tsx",
+   "files": [
+    "progressive-input-stack.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "ProgressiveInputStack",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-champs"
+  },
+  {
+   "slug": "quick-option-picker",
+   "name": "wm-quick-option-picker",
+   "title": "Quick Option Picker",
+   "description": "A sleek, interactive option picker with smooth roll animations and a premium feel.",
+   "category": "animes",
+   "file": "quick-option-picker.tsx",
+   "files": [
+    "quick-option-picker.tsx"
+   ],
+   "exportName": "OptionPicker",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-listes"
+  },
+  {
+   "slug": "quick-paste",
+   "name": "wm-quick-paste",
+   "title": "Quick Paste",
+   "description": "Instantly paste copied content using shortcut-triggered micro interaction panel.",
+   "category": "animes",
+   "file": "quick-paste.tsx",
+   "files": [
+    "quick-paste.tsx"
+   ],
+   "exportName": "QuickPaste",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-commandes"
+  },
+  {
+   "slug": "radial-carousel",
+   "name": "wm-radial-carousel",
+   "title": "Radial Carousel",
+   "description": "A stunning radial carousel component with spring animations, drag-to-rotate interaction, and adaptive layout.",
+   "category": "animes",
+   "file": "radial-carousel.tsx",
+   "files": [
+    "radial-carousel.tsx"
+   ],
+   "exportName": "RadialCarousel",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "m-carrousels"
+  },
+  {
+   "slug": "range-selection-slider",
+   "name": "wm-range-selection-slider",
+   "title": "Range Selection Slider",
+   "description": "A responsive range selection slider widget that allows users to precisely choose values, enhanced with smooth interactions and immediate visual feedback for accurate control.",
+   "category": "animes",
+   "file": "range-selection-slider.tsx",
+   "files": [
+    "range-selection-slider.tsx"
+   ],
+   "exportName": "RollingNumber",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-curseurs"
+  },
+  {
+   "slug": "reveal-copy",
+   "name": "wm-reveal-copy",
+   "title": "Reveal Copy",
+   "description": "An animated reveal copy component that smoothly uncovers content with interactive motion.",
+   "category": "animes",
+   "file": "reveal-copy.tsx",
+   "files": [
+    "reveal-copy.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "RevealAndCopy",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-apparitions"
+  },
+  {
+   "slug": "run-action-button",
+   "name": "wm-run-action-button",
+   "title": "Run Action Button",
+   "description": "An animated action button that executes a sequence of steps with smooth visual transitions.",
+   "category": "animes",
+   "file": "run-action-button.tsx",
+   "files": [
+    "run-action-button.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "RunActionButton",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-boutons"
+  },
+  {
+   "slug": "schedule-button",
+   "name": "wm-schedule-button",
+   "title": "Schedule Button",
+   "description": "A tactile, interactive button for scheduling posts with date and time selection.",
+   "category": "animes",
+   "file": "schedule-button.tsx",
+   "files": [
+    "schedule-button.tsx"
+   ],
+   "exportName": "ScheduleButton",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-boutons"
+  },
+  {
+   "slug": "scrub-slider",
+   "name": "wm-scrub-slider",
+   "title": "Scrub Slider",
+   "description": "An animated scrub slider that responds smoothly to drag and scrub interactions.",
+   "category": "animes",
+   "file": "scrub-slider.tsx",
+   "files": [
+    "scrub-slider.tsx"
+   ],
+   "exportName": "ScrubSlider",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-curseurs"
+  },
+  {
+   "slug": "send-money",
+   "name": "wm-send-money",
+   "title": "Send Money",
+   "description": "Quick send money interaction with confirmation, status, and feedback states.",
+   "category": "animes",
+   "file": "send-money.tsx",
+   "files": [
+    "send-money.tsx"
+   ],
+   "exportName": "SendMoney",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "co-portefeuille"
+  },
+  {
+   "slug": "share-sheet",
+   "name": "wm-share-sheet",
+   "title": "share sheet",
+   "description": "An animated share sheet widget that smoothly expands to reveal a list of users for quick link sharing.",
+   "category": "animes",
+   "file": "share-sheet.tsx",
+   "files": [
+    "share-sheet.tsx"
+   ],
+   "exportName": "ShareSheet",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "col-partage"
+  },
+  {
+   "slug": "shuffle-pinned-item",
+   "name": "wm-shuffle-pinned-item",
+   "title": "Shuffle Pinned List",
+   "description": "A dynamic list that promotes pinned items to a shuffleable hero header with spring animations and interactive pin toggles.",
+   "category": "animes",
+   "file": "shuffle-pinned-item.tsx",
+   "files": [
+    "shuffle-pinned-item.tsx"
+   ],
+   "exportName": "ShufflePinnedList",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient",
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-listes"
+  },
+  {
+   "slug": "slot-picker",
+   "name": "wm-slot-picker",
+   "title": "Slot Picker",
+   "description": "A premium scheduling component for managing time slots with fluid spring animations and tactile toggles.",
+   "category": "animes",
+   "file": "slot-picker.tsx",
+   "files": [
+    "slot-picker.tsx"
+   ],
+   "exportName": "SlotPicker",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "c-reservation"
+  },
+  {
+   "slug": "split-actions",
+   "name": "wm-split-actions",
+   "title": "Split Actions",
+   "description": "Interactive micro-interaction component for split actions.",
+   "category": "animes",
+   "file": "split-actions.tsx",
+   "files": [
+    "split-actions.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-docks"
+  },
+  {
+   "slug": "step-pager",
+   "name": "wm-step-pager",
+   "title": "Step Pager",
+   "description": "An animated step pager that visually highlights the current step with smooth icon transitions.",
+   "category": "animes",
+   "file": "step-pager.tsx",
+   "files": [
+    "step-pager.tsx"
+   ],
+   "exportName": "StepPager",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-etapes"
+  },
+  {
+   "slug": "stepper",
+   "name": "wm-stepper",
+   "title": "Stepper",
+   "description": "An animated numeric stepper with plu and minus controls and spring-based roling digit transitions.",
+   "category": "animes",
+   "file": "stepper.tsx",
+   "files": [
+    "stepper.tsx"
+   ],
+   "exportName": "Stepper",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-etapes"
+  },
+  {
+   "slug": "swap-currency-card",
+   "name": "wm-swap-currency-card",
+   "title": "Swap Currency Card",
+   "description": "A responsive interface component designed for instant user sentiment, featuring snappy visual cues that provide immediate confirmation upon interaction.",
+   "category": "animes",
+   "file": "swap-currency-card.tsx",
+   "files": [
+    "swap-currency-card.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "SwapCurrencyCard",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "co-portefeuille"
+  },
+  {
+   "slug": "switch-disclosure",
+   "name": "wm-switch-disclosure",
+   "title": "Switch Disclosure",
+   "description": "A premium interactive disclosure component that pairs a primary switch with nested behavioral sub-options.",
+   "category": "animes",
+   "file": "switch-disclosure.tsx",
+   "files": [
+    "switch-disclosure.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "SwitchDisclosure",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-interrupteurs"
+  },
+  {
+   "slug": "tags",
+   "name": "wm-tags",
+   "title": "Tags",
+   "description": "A dynamic tag management component with smooth shared-layout transitions and auto-scrolling.",
+   "category": "animes",
+   "file": "tags.tsx",
+   "files": [
+    "tags.tsx"
+   ],
+   "exportName": "Tags",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-etiquettes"
+  },
+  {
+   "slug": "task-widget-disclosure",
+   "name": "wm-task-widget-disclosure",
+   "title": "Task Widget Disclosure",
+   "description": "An interactive task widget with smooth disclosure animations and detailed progress tracking.",
+   "category": "animes",
+   "file": "task-widget-disclosure.tsx",
+   "files": [
+    "task-widget-disclosure.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "TaskWidget",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "col-projets"
+  },
+  {
+   "slug": "trade-summary",
+   "name": "wm-trade-summary",
+   "title": "Trade Summary",
+   "description": "Concise trade summary card showing positions, performance, and key metrics.",
+   "category": "animes",
+   "file": "trade-summary.tsx",
+   "files": [
+    "trade-summary.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "TradeSummary",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-cartes"
+  },
+  {
+   "slug": "tree-menu",
+   "name": "wm-tree-menu",
+   "title": "Tree-menu",
+   "description": "A nested tree navigation menu with animated level transitions and breadcrumb navigation.",
+   "category": "animes",
+   "file": "tree-menu.tsx",
+   "files": [
+    "tree-menu.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-arbres"
+  },
+  {
+   "slug": "voice-chat-disclosure",
+   "name": "wm-voice-chat-disclosure",
+   "title": "Voice Chat Disclosure",
+   "description": "An interactive, expandable voice chat pill with avatar stacking and animated voice indicators.",
+   "category": "animes",
+   "file": "voice-chat-disclosure.tsx",
+   "files": [
+    "voice-chat-disclosure.tsx"
+   ],
+   "exportName": "VoiceChatDisclosure",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-voix"
+  },
+  {
+   "slug": "voice-note",
+   "name": "wm-voice-note",
+   "title": "Voice Note",
+   "description": "Voice note interaction for recording, previewing, and managing audio snippets.",
+   "category": "animes",
+   "file": "voice-note.tsx",
+   "files": [
+    "voice-note.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "RecorderState",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-voix"
+  },
+  {
+   "slug": "voice-transcribe",
+   "name": "wm-voice-transcribe",
+   "title": "Voice Transcribe",
+   "description": "Convert speech into text instantly with smooth, responsive Voice Transcribe.",
+   "category": "animes",
+   "file": "voice-transcribe.tsx",
+   "files": [
+    "voice-transcribe.tsx"
+   ],
+   "exportName": "TranscribeVoiceMessage",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-voix"
+  },
+  {
+   "slug": "wiggling-cards",
+   "name": "wm-wiggling-cards",
+   "title": "Wiggling Cards",
+   "description": "An animated card carousel with a playful wiggling effect during navigation.",
+   "category": "animes",
+   "file": "wiggling-cards.tsx",
+   "files": [
+    "wiggling-cards.tsx"
+   ],
+   "exportName": "WigglingCards",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-cartes"
+  },
+  {
+   "slug": "accordion-2",
+   "name": "wm-accordion-2",
+   "title": "Accordéon en cartes",
+   "description": "Chaque question vit dans sa propre carte teintée ; la réponse se déplie sous le titre.",
+   "category": "accordeons",
+   "file": "accordion-2.tsx",
+   "files": [
+    "accordion-2.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-accordeons"
+  },
+  {
+   "slug": "accordion-3",
+   "name": "wm-accordion-3",
+   "title": "Accordéon à icônes",
+   "description": "Une icône devant chaque question pour repérer le sujet d'un coup d'œil.",
+   "category": "accordeons",
+   "file": "accordion-3.tsx",
+   "files": [
+    "accordion-3.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-accordeons"
+  },
+  {
+   "slug": "accordion-5",
+   "name": "wm-accordion-5",
+   "title": "Accordéon à question active soulignée",
+   "description": "La question ouverte passe à la couleur du thème et reçoit un trait sous la réponse.",
+   "category": "accordeons",
+   "file": "accordion-5.tsx",
+   "files": [
+    "accordion-5.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-accordeons"
+  },
+  {
+   "slug": "accordion-7",
+   "name": "wm-accordion-7",
+   "title": "Accordéon de profils",
+   "description": "Un membre par ligne, avatar, nom et rôle ; la biographie se déplie.",
+   "category": "accordeons",
+   "file": "accordion-7.tsx",
+   "files": [
+    "accordion-7.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-accordeons"
+  },
+  {
+   "slug": "accordion-13",
+   "name": "wm-accordion-13",
+   "title": "Accordéon illustré",
+   "description": "La réponse ouverte montre une image au-dessus de son texte.",
+   "category": "accordeons",
+   "file": "accordion-13.tsx",
+   "files": [
+    "accordion-13.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-accordeons"
+  },
+  {
+   "slug": "alert-1",
+   "name": "wm-alert-1",
+   "title": "Alerte simple",
+   "description": "Un message court précédé de son icône, sur une surface teintée.",
+   "category": "alertes",
+   "file": "alert-1.tsx",
+   "files": [
+    "alert-1.tsx",
+    "primitives/alert.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "r-alertes"
+  },
+  {
+   "slug": "alert-3",
+   "name": "wm-alert-3",
+   "title": "Alerte refermable",
+   "description": "Titre, détail et croix pour la fermer.",
+   "category": "alertes",
+   "file": "alert-3.tsx",
+   "files": [
+    "alert-3.tsx",
+    "primitives/alert.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "r-alertes"
+  },
+  {
+   "slug": "alert-4",
+   "name": "wm-alert-4",
+   "title": "Alerte avec lien",
+   "description": "Un message d'état et un lien d'action aligné à droite.",
+   "category": "alertes",
+   "file": "alert-4.tsx",
+   "files": [
+    "alert-4.tsx",
+    "primitives/alert.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "r-alertes"
+  },
+  {
+   "slug": "alert-5",
+   "name": "wm-alert-5",
+   "title": "Alerte à vignette d'icône",
+   "description": "L'icône posée dans une vignette colorée devant le message.",
+   "category": "alertes",
+   "file": "alert-5.tsx",
+   "files": [
+    "alert-5.tsx",
+    "primitives/alert.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "r-alertes"
+  },
+  {
+   "slug": "alert-7",
+   "name": "wm-alert-7",
+   "title": "Alerte de téléversement",
+   "description": "Le fichier en cours, sa barre de progression et deux actions.",
+   "category": "alertes",
+   "file": "alert-7.tsx",
+   "files": [
+    "alert-7.tsx",
+    "primitives/alert.tsx",
+    "primitives/progress.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "r-alertes"
+  },
+  {
+   "slug": "alert-8",
+   "name": "wm-alert-8",
+   "title": "Alerte de mise à jour",
+   "description": "Une annonce pleine avec deux boutons : plus tard ou maintenant.",
+   "category": "alertes",
+   "file": "alert-8.tsx",
+   "files": [
+    "alert-8.tsx",
+    "primitives/alert.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "r-alertes"
+  },
+  {
+   "slug": "alert-11",
+   "name": "wm-alert-11",
+   "title": "Alerte à liseré",
+   "description": "Un trait de couleur sur le bord gauche porte le ton du message.",
+   "category": "alertes",
+   "file": "alert-11.tsx",
+   "files": [
+    "alert-11.tsx",
+    "primitives/alert.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "r-alertes"
+  },
+  {
+   "slug": "alert-19",
+   "name": "wm-alert-19",
+   "title": "Alerte d'état à contour",
+   "description": "Succès, avertissement ou erreur dessinés par un contour coloré.",
+   "category": "alertes",
+   "file": "alert-19.tsx",
+   "files": [
+    "alert-19.tsx",
+    "kit/rosette.tsx",
+    "primitives/alert.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "r-alertes"
+  },
+  {
+   "slug": "alert-23",
+   "name": "wm-alert-23",
+   "title": "Alerte d'état teintée",
+   "description": "Le ton du message en fond doux, sans contour.",
+   "category": "alertes",
+   "file": "alert-23.tsx",
+   "files": [
+    "alert-23.tsx",
+    "kit/rosette.tsx",
+    "primitives/alert.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "r-alertes"
+  },
+  {
+   "slug": "alert-27",
+   "name": "wm-alert-27",
+   "title": "Alerte d'état pleine",
+   "description": "Une alerte en aplat de couleur, pour les messages qui doivent se voir.",
+   "category": "alertes",
+   "file": "alert-27.tsx",
+   "files": [
+    "alert-27.tsx",
+    "kit/rosette.tsx",
+    "primitives/alert.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "r-alertes"
+  },
+  {
+   "slug": "badge-9",
+   "name": "wm-badge-9",
+   "title": "Badge compteur",
+   "description": "Un nombre dans une pastille pleine.",
+   "category": "badges",
+   "file": "badge-9.tsx",
+   "files": [
+    "badge-9.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "r-badges"
+  },
+  {
+   "slug": "badge-11",
+   "name": "wm-badge-11",
+   "title": "Badge à fermer",
+   "description": "Une étiquette pleine avec sa croix pour la retirer.",
+   "category": "badges",
+   "file": "badge-11.tsx",
+   "files": [
+    "badge-11.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "r-badges"
+  },
+  {
+   "slug": "badge-12",
+   "name": "wm-badge-12",
+   "title": "Badge d'état à pastille",
+   "description": "Un point coloré devant l'état (en cours, terminé, annulé).",
+   "category": "badges",
+   "file": "badge-12.tsx",
+   "files": [
+    "badge-12.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "r-badges"
+  },
+  {
+   "slug": "badge-17",
+   "name": "wm-badge-17",
+   "title": "Badge d'état à icône",
+   "description": "L'icône de l'état dans le badge (en attente, fait, erreur).",
+   "category": "badges",
+   "file": "badge-17.tsx",
+   "files": [
+    "badge-17.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "r-badges"
+  },
+  {
+   "slug": "badge-22",
+   "name": "wm-badge-22",
+   "title": "Badge sélectionnable",
+   "description": "Une étiquette qui s'allume et s'éteint au clic.",
+   "category": "badges",
+   "file": "badge-22.tsx",
+   "files": [
+    "badge-22.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "r-badges"
+  },
+  {
+   "slug": "breadcrumb-1",
+   "name": "wm-breadcrumb-1",
+   "title": "Fil d'Ariane en capsule",
+   "description": "Le chemin posé dans une capsule teintée.",
+   "category": "fils",
+   "file": "breadcrumb-1.tsx",
+   "files": [
+    "breadcrumb-1.tsx",
+    "primitives/breadcrumb.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-fil"
+  },
+  {
+   "slug": "breadcrumb-3",
+   "name": "wm-breadcrumb-3",
+   "title": "Fil d'Ariane à icônes",
+   "description": "Une icône devant chaque étape du chemin.",
+   "category": "fils",
+   "file": "breadcrumb-3.tsx",
+   "files": [
+    "breadcrumb-3.tsx",
+    "primitives/breadcrumb.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-fil"
+  },
+  {
+   "slug": "breadcrumb-5",
+   "name": "wm-breadcrumb-5",
+   "title": "Fil d'Ariane en étiquettes",
+   "description": "Chaque étape dans sa petite étiquette, reliées par des flèches.",
+   "category": "fils",
+   "file": "breadcrumb-5.tsx",
+   "files": [
+    "breadcrumb-5.tsx",
+    "primitives/breadcrumb.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-fil"
+  },
+  {
+   "slug": "breadcrumb-6",
+   "name": "wm-breadcrumb-6",
+   "title": "Fil d'Ariane avec menu",
+   "description": "La dernière étape ouvre un menu pour passer à une page voisine.",
+   "category": "fils",
+   "file": "breadcrumb-6.tsx",
+   "files": [
+    "breadcrumb-6.tsx",
+    "kit/preview-open.tsx",
+    "kit/rosette.tsx",
+    "primitives/breadcrumb.tsx",
+    "primitives/dropdown-menu.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-fil"
+  },
+  {
+   "slug": "button-15",
+   "name": "wm-button-15",
+   "title": "Bouton copier l'URL",
+   "description": "L'adresse dans un champ et le bouton pour la copier collé à droite.",
+   "category": "boutons",
+   "file": "button-15.tsx",
+   "files": [
+    "button-15.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-boutons"
+  },
+  {
+   "slug": "button-18",
+   "name": "wm-button-18",
+   "title": "Paire annuler / confirmer",
+   "description": "Deux boutons teintés, rouge et vert, chacun avec son icône.",
+   "category": "boutons",
+   "file": "button-18.tsx",
+   "files": [
+    "button-18.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-boutons"
+  },
+  {
+   "slug": "button-23",
+   "name": "wm-button-23",
+   "title": "Bouton avec badge de notification",
+   "description": "Un nombre en pastille sur le coin du bouton.",
+   "category": "boutons",
+   "file": "button-23.tsx",
+   "files": [
+    "button-23.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-boutons"
+  },
+  {
+   "slug": "button-32",
+   "name": "wm-button-32",
+   "title": "Bouton à pastille d'icône",
+   "description": "L'icône posée dans un carré plein, collé au libellé.",
+   "category": "boutons",
+   "file": "button-32.tsx",
+   "files": [
+    "button-32.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-boutons"
+  },
+  {
+   "slug": "button-33",
+   "name": "wm-button-33",
+   "title": "Bouton avec compteur",
+   "description": "Le libellé et un compteur intégré (99+) dans le même bouton.",
+   "category": "boutons",
+   "file": "button-33.tsx",
+   "files": [
+    "button-33.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-boutons"
+  },
+  {
+   "slug": "button-38",
+   "name": "wm-button-38",
+   "title": "Bouton cloche à pastille",
+   "description": "Un bouton d'icône avec un point qui signale du nouveau.",
+   "category": "boutons",
+   "file": "button-38.tsx",
+   "files": [
+    "button-38.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-boutons"
+  },
+  {
+   "slug": "button-group-1",
+   "name": "wm-button-group-1",
+   "title": "Bouton et compteur accolés",
+   "description": "Une action et son nombre réunis dans un même groupe.",
+   "category": "groupes",
+   "file": "button-group-1.tsx",
+   "files": [
+    "button-group-1.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-boutons"
+  },
+  {
+   "slug": "button-group-3",
+   "name": "wm-button-group-3",
+   "title": "Barre d'outils à icônes",
+   "description": "Une rangée d'actions en icônes, d'un seul tenant.",
+   "category": "groupes",
+   "file": "button-group-3.tsx",
+   "files": [
+    "button-group-3.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-boutons"
+  },
+  {
+   "slug": "button-group-4",
+   "name": "wm-button-group-4",
+   "title": "Commandes de lecture",
+   "description": "Lecture, pause et piste suivante dans un groupe plein.",
+   "category": "groupes",
+   "file": "button-group-4.tsx",
+   "files": [
+    "button-group-4.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-boutons"
+  },
+  {
+   "slug": "button-group-6",
+   "name": "wm-button-group-6",
+   "title": "Sélecteur de quantité",
+   "description": "Moins, la valeur, plus, dans un même groupe.",
+   "category": "groupes",
+   "file": "button-group-6.tsx",
+   "files": [
+    "button-group-6.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-boutons"
+  },
+  {
+   "slug": "button-group-9",
+   "name": "wm-button-group-9",
+   "title": "Barre d'actions libellées",
+   "description": "Des actions avec icône et libellé, réunies en barre.",
+   "category": "groupes",
+   "file": "button-group-9.tsx",
+   "files": [
+    "button-group-9.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-boutons"
+  },
+  {
+   "slug": "button-group-11",
+   "name": "wm-button-group-11",
+   "title": "Bouton divisé avec menu",
+   "description": "L'action principale et une flèche qui ouvre les variantes.",
+   "category": "groupes",
+   "file": "button-group-11.tsx",
+   "files": [
+    "button-group-11.tsx",
+    "kit/preview-open.tsx",
+    "kit/rosette.tsx",
+    "primitives/dropdown-menu.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-boutons"
+  },
+  {
+   "slug": "card-1",
+   "name": "wm-card-1",
+   "title": "Carte de connexion",
+   "description": "Formulaire d'accès à un espace de travail dans une carte.",
+   "category": "cartes",
+   "file": "card-1.tsx",
+   "files": [
+    "card-1.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-cartes"
+  },
+  {
+   "slug": "card-2",
+   "name": "wm-card-2",
+   "title": "Carte de récapitulatif",
+   "description": "Une liste numérotée et les avatars de l'équipe qui l'a relue.",
+   "category": "cartes",
+   "file": "card-2.tsx",
+   "files": [
+    "card-2.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-cartes"
+  },
+  {
+   "slug": "card-3",
+   "name": "wm-card-3",
+   "title": "Carte d'équipe",
+   "description": "Les membres en grille et une case pour inviter.",
+   "category": "cartes",
+   "file": "card-3.tsx",
+   "files": [
+    "card-3.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-cartes"
+  },
+  {
+   "slug": "card-5",
+   "name": "wm-card-5",
+   "title": "Carte média verticale",
+   "description": "Image en tête, titre, texte et deux actions.",
+   "category": "cartes",
+   "file": "card-5.tsx",
+   "files": [
+    "card-5.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-cartes"
+  },
+  {
+   "slug": "card-6",
+   "name": "wm-card-6",
+   "title": "Carte média horizontale",
+   "description": "Image à gauche, contenu et action à droite.",
+   "category": "cartes",
+   "file": "card-6.tsx",
+   "files": [
+    "card-6.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-cartes"
+  },
+  {
+   "slug": "card-10",
+   "name": "wm-card-10",
+   "title": "Carte à onglets",
+   "description": "Une carte qui change de contenu par onglets.",
+   "category": "cartes",
+   "file": "card-10.tsx",
+   "files": [
+    "card-10.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-cartes"
+  },
+  {
+   "slug": "card-11",
+   "name": "wm-card-11",
+   "title": "Carte de publication",
+   "description": "Auteur, image, réactions et légende, comme un réseau social.",
+   "category": "cartes",
+   "file": "card-11.tsx",
+   "files": [
+    "card-11.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-cartes"
+  },
+  {
+   "slug": "card-12",
+   "name": "wm-card-12",
+   "title": "Carte produit",
+   "description": "Image, nom, caractéristiques, prix et ajout au panier.",
+   "category": "cartes",
+   "file": "card-12.tsx",
+   "files": [
+    "card-12.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "gradient",
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-cartes"
+  },
+  {
+   "slug": "card-13",
+   "name": "wm-card-13",
+   "title": "Carte témoignage",
+   "description": "Une citation, son auteur et une note en étoiles.",
+   "category": "cartes",
+   "file": "card-13.tsx",
+   "files": [
+    "card-13.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-cartes"
+  },
+  {
+   "slug": "card-14",
+   "name": "wm-card-14",
+   "title": "Carte de sollicitation",
+   "description": "Une demande d'avis avec son bouton et sa croix.",
+   "category": "cartes",
+   "file": "card-14.tsx",
+   "files": [
+    "card-14.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-cartes"
+  },
+  {
+   "slug": "card-15",
+   "name": "wm-card-15",
+   "title": "Rangée de cartes galerie",
+   "description": "Trois cartes côte à côte, image, texte et actions.",
+   "category": "cartes",
+   "file": "card-15.tsx",
+   "files": [
+    "card-15.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-cartes"
+  },
+  {
+   "slug": "checkbox-4",
+   "name": "wm-checkbox-4",
+   "title": "Case à tâche barrée",
+   "description": "Cochée, la tâche se barre.",
+   "category": "cases",
+   "file": "checkbox-4.tsx",
+   "files": [
+    "checkbox-4.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-cases"
+  },
+  {
+   "slug": "checkbox-6",
+   "name": "wm-checkbox-6",
+   "title": "Cases en étiquettes",
+   "description": "Des choix à cocher présentés comme des étiquettes.",
+   "category": "cases",
+   "file": "checkbox-6.tsx",
+   "files": [
+    "checkbox-6.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-cases"
+  },
+  {
+   "slug": "checkbox-9",
+   "name": "wm-checkbox-9",
+   "title": "Cases à icônes",
+   "description": "Une liste de choix, chacun avec son icône.",
+   "category": "cases",
+   "file": "checkbox-9.tsx",
+   "files": [
+    "checkbox-9.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-cases"
+  },
+  {
+   "slug": "checkbox-11",
+   "name": "wm-checkbox-11",
+   "title": "Cases en formes",
+   "description": "Des cases dessinées en triangle, losange et hexagone.",
+   "category": "cases",
+   "file": "checkbox-11.tsx",
+   "files": [
+    "checkbox-11.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-cases"
+  },
+  {
+   "slug": "checkbox-12",
+   "name": "wm-checkbox-12",
+   "title": "Cases à rosette",
+   "description": "Des cases rondes qui se cochent d'une rosette colorée.",
+   "category": "cases",
+   "file": "checkbox-12.tsx",
+   "files": [
+    "checkbox-12.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-cases"
+  },
+  {
+   "slug": "checkbox-13",
+   "name": "wm-checkbox-13",
+   "title": "Cases en cartes",
+   "description": "Chaque option dans sa carte, avec titre et détail.",
+   "category": "cases",
+   "file": "checkbox-13.tsx",
+   "files": [
+    "checkbox-13.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-cases"
+  },
+  {
+   "slug": "checkbox-14",
+   "name": "wm-checkbox-14",
+   "title": "Liste à cases alignées à droite",
+   "description": "Des options avec icône, la case au bout de la ligne.",
+   "category": "cases",
+   "file": "checkbox-14.tsx",
+   "files": [
+    "checkbox-14.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-cases"
+  },
+  {
+   "slug": "checkbox-15",
+   "name": "wm-checkbox-15",
+   "title": "Case « tout sélectionner »",
+   "description": "Une case parente qui coche ou décoche ses enfants, avec l'état intermédiaire.",
+   "category": "cases",
+   "file": "checkbox-15.tsx",
+   "files": [
+    "checkbox-15.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "@base-ui/react",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-cases"
+  },
+  {
+   "slug": "checkbox-16",
+   "name": "wm-checkbox-16",
+   "title": "Case de consentement",
+   "description": "Accord, explication et deux boutons pour valider.",
+   "category": "cases",
+   "file": "checkbox-16.tsx",
+   "files": [
+    "checkbox-16.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-cases"
+  },
+  {
+   "slug": "collapsible-1",
+   "name": "wm-collapsible-1",
+   "title": "Note repliable",
+   "description": "Un en-tête résume ce qui est partagé ; le contenu apparaît d'un clic.",
+   "category": "accordeons",
+   "file": "collapsible-1.tsx",
+   "files": [
+    "collapsible-1.tsx",
+    "primitives/collapsible.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-accordeons"
+  },
+  {
+   "slug": "collapsible-2",
+   "name": "wm-collapsible-2",
+   "title": "Arborescence de fichiers",
+   "description": "Dossiers qui se déplient et se replient, fichiers au bout des branches.",
+   "category": "accordeons",
+   "file": "collapsible-2.tsx",
+   "files": [
+    "collapsible-2.tsx",
+    "primitives/collapsible.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-accordeons"
+  },
+  {
+   "slug": "collapsible-3",
+   "name": "wm-collapsible-3",
+   "title": "Liste « afficher plus »",
+   "description": "Les premiers éléments restent visibles, le reste se déplie sous un bouton.",
+   "category": "accordeons",
+   "file": "collapsible-3.tsx",
+   "files": [
+    "collapsible-3.tsx",
+    "primitives/collapsible.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-accordeons"
+  },
+  {
+   "slug": "collapsible-5",
+   "name": "wm-collapsible-5",
+   "title": "Filtres repliables",
+   "description": "Une pile de filtres (prix, avis, marque) qui s'ouvrent chacun sur leur réglage.",
+   "category": "accordeons",
+   "file": "collapsible-5.tsx",
+   "files": [
+    "collapsible-5.tsx",
+    "primitives/collapsible.tsx",
+    "primitives/separator.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-accordeons"
+  },
+  {
+   "slug": "collapsible-6",
+   "name": "wm-collapsible-6",
+   "title": "FAQ à réponse masquée",
+   "description": "La question reste lisible, la réponse s'affiche ou se masque par un lien discret.",
+   "category": "accordeons",
+   "file": "collapsible-6.tsx",
+   "files": [
+    "collapsible-6.tsx",
+    "primitives/collapsible.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-accordeons"
+  },
+  {
+   "slug": "collapsible-8",
+   "name": "wm-collapsible-8",
+   "title": "Menu d'espace de travail",
+   "description": "Un bouton d'espace qui ouvre ses actions et sous-menus.",
+   "category": "accordeons",
+   "file": "collapsible-8.tsx",
+   "files": [
+    "collapsible-8.tsx",
+    "kit/preview-open.tsx",
+    "kit/rosette.tsx",
+    "primitives/collapsible.tsx",
+    "primitives/dropdown-menu.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-accordeons"
+  },
+  {
+   "slug": "data-table-1",
+   "name": "wm-data-table-1",
+   "title": "Tableau avec sélection",
+   "description": "Des lignes à cocher une à une ou toutes à la fois.",
+   "category": "tableaux",
+   "file": "data-table-1.tsx",
+   "files": [
+    "data-table-1.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-tableaux"
+  },
+  {
+   "slug": "data-table-3",
+   "name": "wm-data-table-3",
+   "title": "Tableau à colonnes choisies",
+   "description": "Un menu pour afficher ou masquer chaque colonne.",
+   "category": "tableaux",
+   "file": "data-table-3.tsx",
+   "files": [
+    "data-table-3.tsx",
+    "kit/preview-open.tsx",
+    "kit/rosette.tsx",
+    "primitives/dropdown-menu.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-tableaux"
+  },
+  {
+   "slug": "data-table-4",
+   "name": "wm-data-table-4",
+   "title": "Tableau filtrable par colonne",
+   "description": "Un champ de filtre sous chaque en-tête.",
+   "category": "tableaux",
+   "file": "data-table-4.tsx",
+   "files": [
+    "data-table-4.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-tableaux"
+  },
+  {
+   "slug": "data-table-9",
+   "name": "wm-data-table-9",
+   "title": "Tableau à lignes dépliables",
+   "description": "Chaque ligne s'ouvre sur son détail.",
+   "category": "tableaux",
+   "file": "data-table-9.tsx",
+   "files": [
+    "data-table-9.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-tableaux"
+  },
+  {
+   "slug": "data-table-10",
+   "name": "wm-data-table-10",
+   "title": "Tableau paginé",
+   "description": "Lignes par page et navigation sous le tableau.",
+   "category": "tableaux",
+   "file": "data-table-10.tsx",
+   "files": [
+    "data-table-10.tsx",
+    "primitives/pagination.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-tableaux"
+  },
+  {
+   "slug": "data-table-13",
+   "name": "wm-data-table-13",
+   "title": "Tableau éditable",
+   "description": "Statut et valeur modifiables dans la cellule même.",
+   "category": "tableaux",
+   "file": "data-table-13.tsx",
+   "files": [
+    "data-table-13.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-tableaux"
+  },
+  {
+   "slug": "dropdown-menu-1",
+   "name": "wm-dropdown-menu-1",
+   "title": "Menu de compte",
+   "description": "En-tête, entrées à icône et déconnexion séparée.",
+   "category": "menus",
+   "file": "dropdown-menu-1.tsx",
+   "files": [
+    "dropdown-menu-1.tsx",
+    "kit/preview-open.tsx",
+    "kit/rosette.tsx",
+    "primitives/dropdown-menu.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-menus"
+  },
+  {
+   "slug": "dropdown-menu-4",
+   "name": "wm-dropdown-menu-4",
+   "title": "Menu d'actions détaillées",
+   "description": "Chaque action avec sa description, la suppression à part.",
+   "category": "menus",
+   "file": "dropdown-menu-4.tsx",
+   "files": [
+    "dropdown-menu-4.tsx",
+    "kit/preview-open.tsx",
+    "kit/rosette.tsx",
+    "primitives/dropdown-menu.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-menus"
+  },
+  {
+   "slug": "dropdown-menu-5",
+   "name": "wm-dropdown-menu-5",
+   "title": "Menu avec raccourcis",
+   "description": "Les raccourcis clavier alignés à droite des entrées.",
+   "category": "menus",
+   "file": "dropdown-menu-5.tsx",
+   "files": [
+    "dropdown-menu-5.tsx",
+    "kit/preview-open.tsx",
+    "kit/rosette.tsx",
+    "primitives/dropdown-menu.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-menus"
+  },
+  {
+   "slug": "dropdown-menu-9",
+   "name": "wm-dropdown-menu-9",
+   "title": "Menu de thème",
+   "description": "Un choix unique entre clair, sombre et système.",
+   "category": "menus",
+   "file": "dropdown-menu-9.tsx",
+   "files": [
+    "dropdown-menu-9.tsx",
+    "kit/preview-open.tsx",
+    "kit/rosette.tsx",
+    "primitives/dropdown-menu.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-menus"
+  },
+  {
+   "slug": "dropdown-menu-10",
+   "name": "wm-dropdown-menu-10",
+   "title": "Menu de préférences à cocher",
+   "description": "Des réglages qui se cochent d'une rosette.",
+   "category": "menus",
+   "file": "dropdown-menu-10.tsx",
+   "files": [
+    "dropdown-menu-10.tsx",
+    "kit/preview-open.tsx",
+    "kit/rosette.tsx",
+    "primitives/dropdown-menu.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-menus"
+  },
+  {
+   "slug": "pagination-1",
+   "name": "wm-pagination-1",
+   "title": "Pagination à page douce",
+   "description": "La page courante en fond teinté.",
+   "category": "pagination",
+   "file": "pagination-1.tsx",
+   "files": [
+    "pagination-1.tsx",
+    "primitives/pagination.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-pagination"
+  },
+  {
+   "slug": "pagination-5",
+   "name": "wm-pagination-5",
+   "title": "Pagination en barre",
+   "description": "Toutes les pages réunies dans une barre segmentée.",
+   "category": "pagination",
+   "file": "pagination-5.tsx",
+   "files": [
+    "pagination-5.tsx",
+    "primitives/pagination.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-pagination"
+  },
+  {
+   "slug": "pagination-7",
+   "name": "wm-pagination-7",
+   "title": "Pagination avec extrémités",
+   "description": "Des flèches pour aller à la première et à la dernière page.",
+   "category": "pagination",
+   "file": "pagination-7.tsx",
+   "files": [
+    "pagination-7.tsx",
+    "primitives/pagination.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-pagination"
+  },
+  {
+   "slug": "pagination-9",
+   "name": "wm-pagination-9",
+   "title": "Pagination soulignée",
+   "description": "Un trait sous la page courante.",
+   "category": "pagination",
+   "file": "pagination-9.tsx",
+   "files": [
+    "pagination-9.tsx",
+    "primitives/pagination.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-pagination"
+  },
+  {
+   "slug": "pagination-11",
+   "name": "wm-pagination-11",
+   "title": "Précédent / suivant",
+   "description": "Deux boutons pour avancer pas à pas.",
+   "category": "pagination",
+   "file": "pagination-11.tsx",
+   "files": [
+    "pagination-11.tsx",
+    "primitives/pagination.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-pagination"
+  },
+  {
+   "slug": "pagination-12",
+   "name": "wm-pagination-12",
+   "title": "Compteur de pages",
+   "description": "Précédent, « page 2 / 5 » et suivant.",
+   "category": "pagination",
+   "file": "pagination-12.tsx",
+   "files": [
+    "pagination-12.tsx",
+    "primitives/pagination.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-pagination"
+  },
+  {
+   "slug": "pagination-14",
+   "name": "wm-pagination-14",
+   "title": "Pagination avec choix de page",
+   "description": "Un sélecteur pour sauter à une page précise.",
+   "category": "pagination",
+   "file": "pagination-14.tsx",
+   "files": [
+    "pagination-14.tsx",
+    "primitives/pagination.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-pagination"
+  },
+  {
+   "slug": "popover-2",
+   "name": "wm-popover-2",
+   "title": "Popover de dimensions",
+   "description": "Les contraintes d'un bloc listées dans une bulle.",
+   "category": "menus",
+   "file": "popover-2.tsx",
+   "files": [
+    "popover-2.tsx",
+    "kit/preview-open.tsx",
+    "primitives/popover.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-menus"
+  },
+  {
+   "slug": "popover-3",
+   "name": "wm-popover-3",
+   "title": "Popover d'offre",
+   "description": "Le détail d'un abonnement, son prix et son avantage.",
+   "category": "menus",
+   "file": "popover-3.tsx",
+   "files": [
+    "popover-3.tsx",
+    "kit/preview-open.tsx",
+    "primitives/popover.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-menus"
+  },
+  {
+   "slug": "popover-7",
+   "name": "wm-popover-7",
+   "title": "Popover de confirmation",
+   "description": "Une question, sa conséquence et deux boutons, à côté de l'action.",
+   "category": "menus",
+   "file": "popover-7.tsx",
+   "files": [
+    "popover-7.tsx",
+    "kit/preview-open.tsx",
+    "primitives/popover.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "glow",
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-menus"
+  },
+  {
+   "slug": "popover-8",
+   "name": "wm-popover-8",
+   "title": "Popover de note",
+   "description": "Un champ pour attacher une note et deux boutons.",
+   "category": "menus",
+   "file": "popover-8.tsx",
+   "files": [
+    "popover-8.tsx",
+    "kit/preview-open.tsx",
+    "primitives/popover.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "glow",
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-menus"
+  },
+  {
+   "slug": "popover-10",
+   "name": "wm-popover-10",
+   "title": "Popover de recherche",
+   "description": "Un champ de recherche et ses résultats, ou un état vide.",
+   "category": "menus",
+   "file": "popover-10.tsx",
+   "files": [
+    "popover-10.tsx",
+    "kit/preview-open.tsx",
+    "primitives/popover.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-menus"
+  },
+  {
+   "slug": "popover-11",
+   "name": "wm-popover-11",
+   "title": "Popover d'alertes",
+   "description": "Les dernières alertes et un lien vers toutes.",
+   "category": "menus",
+   "file": "popover-11.tsx",
+   "files": [
+    "popover-11.tsx",
+    "kit/preview-open.tsx",
+    "primitives/popover.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-menus"
+  },
+  {
+   "slug": "radio-group-3",
+   "name": "wm-radio-group-3",
+   "title": "Choix de thème",
+   "description": "Clair, sombre ou système, chacun avec son icône.",
+   "category": "radios",
+   "file": "radio-group-3.tsx",
+   "files": [
+    "radio-group-3.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-cases"
+  },
+  {
+   "slug": "radio-group-4",
+   "name": "wm-radio-group-4",
+   "title": "Formules en cartes",
+   "description": "Chaque formule dans sa carte avec icône et prix.",
+   "category": "radios",
+   "file": "radio-group-4.tsx",
+   "files": [
+    "radio-group-4.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-cases"
+  },
+  {
+   "slug": "radio-group-7",
+   "name": "wm-radio-group-7",
+   "title": "Choix en étiquettes",
+   "description": "Deux options présentées comme des étiquettes.",
+   "category": "radios",
+   "file": "radio-group-7.tsx",
+   "files": [
+    "radio-group-7.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-cases"
+  },
+  {
+   "slug": "radio-group-8",
+   "name": "wm-radio-group-8",
+   "title": "Choix de taille",
+   "description": "Les boutons radio grandissent avec l'option.",
+   "category": "radios",
+   "file": "radio-group-8.tsx",
+   "files": [
+    "radio-group-8.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-cases"
+  },
+  {
+   "slug": "radio-group-10",
+   "name": "wm-radio-group-10",
+   "title": "Formules en lignes",
+   "description": "Des lignes arrondies, prix à droite et badge « populaire ».",
+   "category": "radios",
+   "file": "radio-group-10.tsx",
+   "files": [
+    "radio-group-10.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-cases"
+  },
+  {
+   "slug": "radio-group-12",
+   "name": "wm-radio-group-12",
+   "title": "Formules en tuiles",
+   "description": "Deux tuiles verticales, le bouton radio en bas.",
+   "category": "radios",
+   "file": "radio-group-12.tsx",
+   "files": [
+    "radio-group-12.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-cases"
+  },
+  {
+   "slug": "radio-group-13",
+   "name": "wm-radio-group-13",
+   "title": "Choix d'appareil",
+   "description": "Une grille de tuiles à icône ; une option peut être indisponible.",
+   "category": "radios",
+   "file": "radio-group-13.tsx",
+   "files": [
+    "radio-group-13.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-cases"
+  },
+  {
+   "slug": "select-5",
+   "name": "wm-select-5",
+   "title": "Liste en erreur",
+   "description": "Le champ et son message signalent un choix invalide.",
+   "category": "selects",
+   "file": "select-5.tsx",
+   "files": [
+    "select-5.tsx",
+    "primitives/native-select.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-listes"
+  },
+  {
+   "slug": "select-8",
+   "name": "wm-select-8",
+   "title": "Liste à libellé incrusté",
+   "description": "Le libellé posé sur le bord du champ.",
+   "category": "selects",
+   "file": "select-8.tsx",
+   "files": [
+    "select-8.tsx",
+    "primitives/native-select.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-listes"
+  },
+  {
+   "slug": "select-19",
+   "name": "wm-select-19",
+   "title": "Liste verrouillée",
+   "description": "Un choix visible mais impossible à modifier.",
+   "category": "selects",
+   "file": "select-19.tsx",
+   "files": [
+    "select-19.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-listes"
+  },
+  {
+   "slug": "select-34",
+   "name": "wm-select-34",
+   "title": "Liste à sélection multiple",
+   "description": "Plusieurs options choisies dans une liste ouverte.",
+   "category": "selects",
+   "file": "select-34.tsx",
+   "files": [
+    "select-34.tsx",
+    "primitives/native-select.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-listes"
+  },
+  {
+   "slug": "switch-2",
+   "name": "wm-switch-2",
+   "title": "Interrupteur carré",
+   "description": "Un curseur carré au lieu du rond.",
+   "category": "interrupteurs",
+   "file": "switch-2.tsx",
+   "files": [
+    "switch-2.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-interrupteurs"
+  },
+  {
+   "slug": "switch-11",
+   "name": "wm-switch-11",
+   "title": "Interrupteur en carte",
+   "description": "Le réglage, son explication et l'interrupteur dans une carte.",
+   "category": "interrupteurs",
+   "file": "switch-11.tsx",
+   "files": [
+    "switch-11.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-interrupteurs"
+  },
+  {
+   "slug": "switch-12",
+   "name": "wm-switch-12",
+   "title": "Liste de préférences",
+   "description": "Plusieurs réglages à icône, chacun avec son interrupteur.",
+   "category": "interrupteurs",
+   "file": "switch-12.tsx",
+   "files": [
+    "switch-12.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-interrupteurs"
+  },
+  {
+   "slug": "switch-16",
+   "name": "wm-switch-16",
+   "title": "Interrupteur jour / nuit",
+   "description": "Un soleil et une lune de part et d'autre.",
+   "category": "interrupteurs",
+   "file": "switch-16.tsx",
+   "files": [
+    "switch-16.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-interrupteurs"
+  },
+  {
+   "slug": "switch-18",
+   "name": "wm-switch-18",
+   "title": "Interrupteur oui / non",
+   "description": "Les deux réponses écrites de chaque côté.",
+   "category": "interrupteurs",
+   "file": "switch-18.tsx",
+   "files": [
+    "switch-18.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-interrupteurs"
+  },
+  {
+   "slug": "switch-20",
+   "name": "wm-switch-20",
+   "title": "Interrupteur en capsule",
+   "description": "Icône, libellé et interrupteur dans une capsule.",
+   "category": "interrupteurs",
+   "file": "switch-20.tsx",
+   "files": [
+    "switch-20.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-interrupteurs"
+  },
+  {
+   "slug": "table-1",
+   "name": "wm-table-1",
+   "title": "Tableau avec total",
+   "description": "Statuts à icône et ligne de total en pied.",
+   "category": "tableaux",
+   "file": "table-1.tsx",
+   "files": [
+    "table-1.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-tableaux"
+  },
+  {
+   "slug": "table-7",
+   "name": "wm-table-7",
+   "title": "Tableau à ligne surlignée",
+   "description": "Un clic sur une ligne la met en évidence.",
+   "category": "tableaux",
+   "file": "table-7.tsx",
+   "files": [
+    "table-7.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-tableaux"
+  },
+  {
+   "slug": "table-8",
+   "name": "wm-table-8",
+   "title": "Tableau à colonnes zébrées",
+   "description": "Une colonne sur deux légèrement teintée.",
+   "category": "tableaux",
+   "file": "table-8.tsx",
+   "files": [
+    "table-8.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-tableaux"
+  },
+  {
+   "slug": "table-10",
+   "name": "wm-table-10",
+   "title": "Tableau à en-tête et pied fixes",
+   "description": "Le corps défile, l'en-tête et le total restent.",
+   "category": "tableaux",
+   "file": "table-10.tsx",
+   "files": [
+    "table-10.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-tableaux"
+  },
+  {
+   "slug": "table-12",
+   "name": "wm-table-12",
+   "title": "Tableau à colonne figée",
+   "description": "La première colonne reste en place pendant le défilement horizontal.",
+   "category": "tableaux",
+   "file": "table-12.tsx",
+   "files": [
+    "table-12.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-tableaux"
+  },
+  {
+   "slug": "table-14",
+   "name": "wm-table-14",
+   "title": "Tableau de projets",
+   "description": "Projets, responsables, statuts et actions par ligne.",
+   "category": "tableaux",
+   "file": "table-14.tsx",
+   "files": [
+    "table-14.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-tableaux"
+  },
+  {
+   "slug": "tabs-4",
+   "name": "wm-tabs-4",
+   "title": "Onglets avec compteurs",
+   "description": "Un nombre en pastille sur chaque onglet.",
+   "category": "onglets",
+   "file": "tabs-4.tsx",
+   "files": [
+    "tabs-4.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-onglets"
+  },
+  {
+   "slug": "tabs-9",
+   "name": "wm-tabs-9",
+   "title": "Onglets de formules",
+   "description": "Chaque formule dévoile sa description dans un cadre pointillé.",
+   "category": "onglets",
+   "file": "tabs-9.tsx",
+   "files": [
+    "tabs-9.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-onglets"
+  },
+  {
+   "slug": "tabs-18",
+   "name": "wm-tabs-18",
+   "title": "Onglets verticaux à compteurs",
+   "description": "Les onglets en colonne, leur nombre et un panneau de contenu.",
+   "category": "onglets",
+   "file": "tabs-18.tsx",
+   "files": [
+    "tabs-18.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-onglets"
+  },
+  {
+   "slug": "tabs-25",
+   "name": "wm-tabs-25",
+   "title": "Onglets d'équipe",
+   "description": "Chaque onglet liste les membres d'un service.",
+   "category": "onglets",
+   "file": "tabs-25.tsx",
+   "files": [
+    "tabs-25.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-onglets"
+  },
+  {
+   "slug": "textarea-8",
+   "name": "wm-textarea-8",
+   "title": "Zone de texte en erreur",
+   "description": "Le contour et le message signalent un champ vide.",
+   "category": "textes",
+   "file": "textarea-8.tsx",
+   "files": [
+    "textarea-8.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-zones"
+  },
+  {
+   "slug": "textarea-13",
+   "name": "wm-textarea-13",
+   "title": "Zone de texte en lecture seule",
+   "description": "Un texte généré, affiché mais non modifiable.",
+   "category": "textes",
+   "file": "textarea-13.tsx",
+   "files": [
+    "textarea-13.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-zones"
+  },
+  {
+   "slug": "textarea-14",
+   "name": "wm-textarea-14",
+   "title": "Zone de texte extensible",
+   "description": "Elle grandit à mesure qu'on écrit.",
+   "category": "textes",
+   "file": "textarea-14.tsx",
+   "files": [
+    "textarea-14.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-zones"
+  },
+  {
+   "slug": "textarea-16",
+   "name": "wm-textarea-16",
+   "title": "Libellé intégré",
+   "description": "Le libellé posé dans le champ, au-dessus du texte.",
+   "category": "textes",
+   "file": "textarea-16.tsx",
+   "files": [
+    "textarea-16.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-zones"
+  },
+  {
+   "slug": "textarea-17",
+   "name": "wm-textarea-17",
+   "title": "Zone de réponse",
+   "description": "Le champ et son bouton pour publier.",
+   "category": "textes",
+   "file": "textarea-17.tsx",
+   "files": [
+    "textarea-17.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-zones"
+  },
+  {
+   "slug": "textarea-18",
+   "name": "wm-textarea-18",
+   "title": "Zone de texte avec compteur",
+   "description": "Le nombre de caractères restants sous le champ.",
+   "category": "textes",
+   "file": "textarea-18.tsx",
+   "files": [
+    "textarea-18.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-zones"
+  },
+  {
+   "slug": "textarea-21",
+   "name": "wm-textarea-21",
+   "title": "Zone de texte sans cadre",
+   "description": "Un champ qui se fond dans la page.",
+   "category": "textes",
+   "file": "textarea-21.tsx",
+   "files": [
+    "textarea-21.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-zones"
+  },
+  {
+   "slug": "announcement-1",
+   "name": "wm-announcement-1",
+   "title": "Announcement 1",
+   "description": "",
+   "category": "sections",
+   "file": "ui/announcement-1.tsx",
+   "files": [
+    "ui/announcement-1.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-appels"
+  },
+  {
+   "slug": "announcement-2",
+   "name": "wm-announcement-2",
+   "title": "Announcement 2",
+   "description": "",
+   "category": "sections",
+   "file": "ui/announcement-2.tsx",
+   "files": [
+    "ui/announcement-2.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-appels"
+  },
+  {
+   "slug": "announcement-3",
+   "name": "wm-announcement-3",
+   "title": "Announcement 3",
+   "description": "",
+   "category": "sections",
+   "file": "ui/announcement-3.tsx",
+   "files": [
+    "ui/announcement-3.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-appels"
+  },
+  {
+   "slug": "announcement-6",
+   "name": "wm-announcement-6",
+   "title": "Cookie consent banner",
+   "description": "",
+   "category": "sections",
+   "file": "ui/announcement-6.tsx",
+   "files": [
+    "ui/announcement-6.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-appels"
+  },
+  {
+   "slug": "announcement-7",
+   "name": "wm-announcement-7",
+   "title": "Announcement 7",
+   "description": "",
+   "category": "sections",
+   "file": "ui/announcement-7.tsx",
+   "files": [
+    "ui/announcement-7.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-appels"
+  },
+  {
+   "slug": "announcement-8",
+   "name": "wm-announcement-8",
+   "title": "Announcement 8",
+   "description": "",
+   "category": "sections",
+   "file": "ui/announcement-8.tsx",
+   "files": [
+    "ui/announcement-8.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-appels"
+  },
+  {
+   "slug": "announcement-9",
+   "name": "wm-announcement-9",
+   "title": "Announcement 9",
+   "description": "",
+   "category": "sections",
+   "file": "ui/announcement-9.tsx",
+   "files": [
+    "ui/announcement-9.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-appels"
+  },
+  {
+   "slug": "auth-06",
+   "name": "wm-auth-06",
+   "title": "Auth 06",
+   "description": "",
+   "category": "sections",
+   "file": "ui/auth-06.tsx",
+   "files": [
+    "ui/auth-06.tsx",
+    "primitives/separator.tsx"
+   ],
+   "exportName": "Auth6",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-connexion"
+  },
+  {
+   "slug": "badge-04",
+   "name": "wm-badge-04",
+   "title": "Liste d'étiquettes",
+   "description": "Une rangée d'étiquettes de compétences ou de catégories.",
+   "category": "badges",
+   "file": "ui/badge-04.tsx",
+   "files": [
+    "ui/badge-04.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "r-badges"
+  },
+  {
+   "slug": "breadcrumb-02",
+   "name": "wm-breadcrumb-02",
+   "title": "Fil d'Ariane replié",
+   "description": "Les étapes du milieu se replient derrière des points de suspension.",
+   "category": "fils",
+   "file": "ui/breadcrumb-02.tsx",
+   "files": [
+    "ui/breadcrumb-02.tsx",
+    "primitives/breadcrumb.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "n-fil"
+  },
+  {
+   "slug": "career-1",
+   "name": "wm-career-1",
+   "title": "Career 1",
+   "description": "",
+   "category": "sections",
+   "file": "ui/career-1.tsx",
+   "files": [
+    "ui/career-1.tsx"
+   ],
+   "exportName": "Career1",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-appels"
+  },
+  {
+   "slug": "career-2",
+   "name": "wm-career-2",
+   "title": "Career 2",
+   "description": "",
+   "category": "sections",
+   "file": "ui/career-2.tsx",
+   "files": [
+    "ui/career-2.tsx"
+   ],
+   "exportName": "Career2",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-appels"
+  },
+  {
+   "slug": "contact-6",
+   "name": "wm-contact-6",
+   "title": "Contact 6",
+   "description": "",
+   "category": "sections",
+   "file": "ui/contact-6.tsx",
+   "files": [
+    "ui/contact-6.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-contact"
+  },
+  {
+   "slug": "error-6",
+   "name": "wm-error-6",
+   "title": "System error panel",
+   "description": "",
+   "category": "sections",
+   "file": "ui/error-6.tsx",
+   "files": [
+    "ui/error-6.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-erreurs"
+  },
+  {
+   "slug": "feature-1",
+   "name": "wm-feature-1",
+   "title": "Feature 1",
+   "description": "",
+   "category": "sections",
+   "file": "ui/feature-1.tsx",
+   "files": [
+    "ui/feature-1.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-fonctionnalites"
+  },
+  {
+   "slug": "feature-3",
+   "name": "wm-feature-3",
+   "title": "Feature with insight panels",
+   "description": "",
+   "category": "sections",
+   "file": "ui/feature-3.tsx",
+   "files": [
+    "ui/feature-3.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-fonctionnalites"
+  },
+  {
+   "slug": "feature-4",
+   "name": "wm-feature-4",
+   "title": "Feature 4",
+   "description": "",
+   "category": "sections",
+   "file": "ui/feature-4.tsx",
+   "files": [
+    "ui/feature-4.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-fonctionnalites"
+  },
+  {
+   "slug": "feature-5",
+   "name": "wm-feature-5",
+   "title": "Feature 5",
+   "description": "",
+   "category": "sections",
+   "file": "ui/feature-5.tsx",
+   "files": [
+    "ui/feature-5.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-fonctionnalites"
+  },
+  {
+   "slug": "file-upload-1",
+   "name": "wm-file-upload-1",
+   "title": "File uploader",
+   "description": "",
+   "category": "sections",
+   "file": "ui/file-upload-1.tsx",
+   "files": [
+    "ui/file-upload-1.tsx",
+    "kit/rosette.tsx",
+    "primitives/progress.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-fichiers"
+  },
+  {
+   "slug": "file-upload-2",
+   "name": "wm-file-upload-2",
+   "title": "File upload",
+   "description": "",
+   "category": "sections",
+   "file": "ui/file-upload-2.tsx",
+   "files": [
+    "ui/file-upload-2.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "FileUpload",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "gradient",
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-fichiers"
+  },
+  {
+   "slug": "file-upload-4",
+   "name": "wm-file-upload-4",
+   "title": "Document uploader",
+   "description": "",
+   "category": "sections",
+   "file": "ui/file-upload-4.tsx",
+   "files": [
+    "ui/file-upload-4.tsx",
+    "primitives/progress.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-fichiers"
+  },
+  {
+   "slug": "file-upload-5",
+   "name": "wm-file-upload-5",
+   "title": "Document uploader",
+   "description": "",
+   "category": "sections",
+   "file": "ui/file-upload-5.tsx",
+   "files": [
+    "ui/file-upload-5.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-fichiers"
+  },
+  {
+   "slug": "flip-clock",
+   "name": "wm-flip-clock",
+   "title": "Flip clock",
+   "description": "",
+   "category": "widgets",
+   "file": "ui/flip-clock.tsx",
+   "files": [
+    "ui/flip-clock.tsx"
+   ],
+   "exportName": "FlipClock",
+   "dependencies": [
+    "class-variance-authority"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "c-evenements"
+  },
+  {
+   "slug": "newsletter-4",
+   "name": "wm-newsletter-4",
+   "title": "Newsletter 4",
+   "description": "",
+   "category": "sections",
+   "file": "ui/newsletter-4.tsx",
+   "files": [
+    "ui/newsletter-4.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-newsletter"
+  },
+  {
+   "slug": "newsletter-5",
+   "name": "wm-newsletter-5",
+   "title": "Newsletter 5",
+   "description": "",
+   "category": "sections",
+   "file": "ui/newsletter-5.tsx",
+   "files": [
+    "ui/newsletter-5.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-newsletter"
+  },
+  {
+   "slug": "notification-1",
+   "name": "wm-notification-1",
+   "title": "Notification 1",
+   "description": "",
+   "category": "sections",
+   "file": "ui/notification-1.tsx",
+   "files": [
+    "ui/notification-1.tsx",
+    "kit/rosette.tsx",
+    "primitives/scroll-area.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "r-notifications"
+  },
+  {
+   "slug": "pricing-2",
+   "name": "wm-pricing-2",
+   "title": "Pricing 2",
+   "description": "",
+   "category": "sections",
+   "file": "ui/pricing-2.tsx",
+   "files": [
+    "ui/pricing-2.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-tarifs"
+  },
+  {
+   "slug": "pricing-4",
+   "name": "wm-pricing-4",
+   "title": "Pricing 4",
+   "description": "",
+   "category": "sections",
+   "file": "ui/pricing-4.tsx",
+   "files": [
+    "ui/pricing-4.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-tarifs"
+  },
+  {
+   "slug": "stats-4",
+   "name": "wm-stats-4",
+   "title": "Finance split section",
+   "description": "",
+   "category": "sections",
+   "file": "ui/stats-4.tsx",
+   "files": [
+    "ui/stats-4.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-chiffres"
+  },
+  {
+   "slug": "widget-1",
+   "name": "wm-widget-1",
+   "title": "Api usage widget",
+   "description": "",
+   "category": "widgets",
+   "file": "ui/widget-1.tsx",
+   "files": [
+    "ui/widget-1.tsx",
+    "kit/preview-open.tsx",
+    "kit/rosette.tsx",
+    "primitives/progress.tsx",
+    "primitives/dropdown-menu.tsx"
+   ],
+   "exportName": "ApiUsageWidget",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "co-abonnements"
+  },
+  {
+   "slug": "widget-2",
+   "name": "wm-widget-2",
+   "title": "Storage widget",
+   "description": "",
+   "category": "widgets",
+   "file": "ui/widget-2.tsx",
+   "files": [
+    "ui/widget-2.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "glow"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-maquettes"
+  },
+  {
+   "slug": "widget-3",
+   "name": "wm-widget-3",
+   "title": "Sales breakdown widget",
+   "description": "",
+   "category": "widgets",
+   "file": "ui/widget-3.tsx",
+   "files": [
+    "ui/widget-3.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react",
+    "recharts"
+   ],
+   "needs": [],
+   "review": [
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-maquettes"
+  },
+  {
+   "slug": "widget-4",
+   "name": "wm-widget-4",
+   "title": "Revenue widget",
+   "description": "",
+   "category": "widgets",
+   "file": "ui/widget-4.tsx",
+   "files": [
+    "ui/widget-4.tsx"
+   ],
+   "exportName": "RevenueWidget",
+   "dependencies": [
+    "lucide-react",
+    "recharts"
+   ],
+   "needs": [],
+   "review": [
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-tableaux-de-bord"
+  },
+  {
+   "slug": "widget-5",
+   "name": "wm-widget-5",
+   "title": "Revenue overview widget",
+   "description": "",
+   "category": "widgets",
+   "file": "ui/widget-5.tsx",
+   "files": [
+    "ui/widget-5.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react",
+    "recharts"
+   ],
+   "needs": [],
+   "review": [
+    "gradient",
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ecrans-tableaux-de-bord"
+  },
+  {
+   "slug": "widget-6",
+   "name": "wm-widget-6",
+   "title": "Progress tracker widget",
+   "description": "",
+   "category": "widgets",
+   "file": "ui/widget-6.tsx",
+   "files": [
+    "ui/widget-6.tsx"
+   ],
+   "exportName": "ProgressTrackerWidget",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "r-progression"
+  },
+  {
+   "slug": "widget-7",
+   "name": "wm-widget-7",
+   "title": "Account balance widget",
+   "description": "",
+   "category": "widgets",
+   "file": "ui/widget-7.tsx",
+   "files": [
+    "ui/widget-7.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "AccountBalanceWidget",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "co-portefeuille"
+  },
+  {
+   "slug": "widget-8",
+   "name": "wm-widget-8",
+   "title": "Portfolio performance widget",
+   "description": "",
+   "category": "widgets",
+   "file": "ui/widget-8.tsx",
+   "files": [
+    "ui/widget-8.tsx"
+   ],
+   "exportName": "PortfolioPerformanceWidget",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-maquettes"
+  },
+  {
+   "slug": "widget-9",
+   "name": "wm-widget-9",
+   "title": "Engagements widget",
+   "description": "",
+   "category": "widgets",
+   "file": "ui/widget-9.tsx",
+   "files": [
+    "ui/widget-9.tsx"
+   ],
+   "exportName": "EngagementsWidget",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-maquettes"
+  }
+ ]
+}

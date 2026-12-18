@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Repérer un message piégé</title>
+<link rel="stylesheet" href="course.css">
+<script src="course.js"></script>
+</head>
+<body>
+<main>
+  <p class="eyebrow">Chapitre 1 · Repérer</p>
+  <h1 id="title">Repérer un message piégé</h1>
+  <p class="lead" id="lead">Ce courriel est arrivé ce matin. Trois détails trahissent une tentative d'hameçonnage : clique sur chacun d'eux.</p>
+
+  <article class="mail" aria-labelledby="subject">
+    <div class="mail-head">
+      <span>De : <button class="spot" data-id="sender" type="button">Service informatique &lt;support@atelier-nokoue-securite.example&gt;</button></span>
+      <span>À : toi</span>
+      <b id="subject">Votre accès sera suspendu</b>
+    </div>
+    <div class="mail-body">
+      <p style="margin:0">Bonjour,</p>
+      <p style="margin:0">Nous avons relevé une connexion inhabituelle sur votre compte. <button class="spot" data-id="urgency" type="button">Sans confirmation de votre mot de passe sous 2 heures, votre accès sera définitivement supprimé.</button></p>
+      <p style="margin:0">Confirmez votre identité ici : <button class="spot" data-id="link" type="button" title="http://atelier-nokoue.verif-acces.example/login">Accéder à mon espace sécurisé</button></p>
+      <p style="margin:0">L'équipe informatique</p>
+    </div>
+  </article>
+
+  <ul class="found-list" id="found" aria-live="polite"></ul>
+
+  <div class="foot">
+    <div class="meter" aria-hidden="true"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span id="count">0 sur 3</span></div>
+    <button class="btn" id="next" type="button" disabled>Chapitre suivant</button>
+  </div>
+</main>
+<script>
+  var CLUES = {
+    sender: "<b>L'expéditeur</b> imite le nom de l'entreprise, mais le domaine n'est pas le sien.",
+    urgency: "<b>L'urgence</b> et la menace poussent à agir sans réfléchir.",
+    link: "<b>Le lien</b> annonce l'espace interne mais mène vers un autre site : survole-le avant de cliquer."
+  };
+  course.start();
+  var state = course.state();
+  var found = state.found || [];
+  var name = course.learner();
+  if (name) document.getElementById("lead").textContent = name + ", ce courriel est arrivé ce matin. Trois détails trahissent une tentative d'hameçonnage : clique sur chacun d'eux.";
+  function draw() {
+    var list = document.getElementById("found");
+    list.innerHTML = "";
+    found.forEach(function (id) {
+      var li = document.createElement("li"); li.innerHTML = CLUES[id]; list.appendChild(li);
+      document.querySelector('[data-id="' + id + '"]').classList.add("found");
+    });
+    document.querySelectorAll(".dot").forEach(function (d, i) { d.classList.toggle("on", i < found.length); });
+    document.getElementById("count").textContent = found.length + " sur 3";
+    document.getElementById("next").disabled = found.length < 3;
+  }
+  document.querySelectorAll(".spot").forEach(function (el) {
+    el.addEventListener("click", function () {
+      var id = el.getAttribute("data-id");
+      if (found.indexOf(id) >= 0) return;
+      found.push(id);
+      course.keep({ found: found });
+      course.set("cmi.location", id);
+      course.set("cmi.progress_measure", (found.length / 3).toFixed(2));
+      if (found.length === 3) course.set("cmi.completion_status", "completed");
+      course.save();
+      draw();
+    });
+  });
+  document.getElementById("next").addEventListener("click", course.next);
+  draw();
+</script>
+</body>
+</html>

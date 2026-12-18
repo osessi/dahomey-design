@@ -1,0 +1,1092 @@
+{
+ "id": "pdfcn",
+ "name": "pdfcn",
+ "homepage": "https://pdfcn.dev",
+ "licence": {
+  "spdx": "MIT",
+  "copyright": "Copyright (c) 2026 Shadcn Labs",
+  "url": "https://github.com/shadcn-labs/pdfcn/blob/0a169c96667b1dadb9f951f308b6cd9bd0d96e84/LICENSE"
+ },
+ "page": {
+  "route": "pdfcn",
+  "title": "pdfcn",
+  "section": "composants",
+  "icon": "pdfcn",
+  "lead": "des documents PDF écrits en composants React : factures, rapports, billets, bons de commande, formulaires, avec leurs briques (tableaux, graphiques, signatures, codes QR) et neuf thèmes d'impression. Chaque aperçu est le document lui-même, mis en page sur sa feuille."
+ },
+ "preview": {
+  "size": "md",
+  "categorySize": {
+   "documents": "lg",
+   "factures": "lg",
+   "rapports": "lg",
+   "themes": "lg"
+  },
+  "detailProps": {
+   "full": true
+  }
+ },
+ "count": 40,
+ "categories": [
+  {
+   "id": "factures",
+   "label": "Factures",
+   "count": 6
+  },
+  {
+   "id": "rapports",
+   "label": "Rapports",
+   "count": 4
+  },
+  {
+   "id": "documents",
+   "label": "Documents",
+   "count": 10
+  },
+  {
+   "id": "composants",
+   "label": "Composants PDF",
+   "count": 11
+  },
+  {
+   "id": "themes",
+   "label": "Thèmes d'impression",
+   "count": 9
+  }
+ ],
+ "items": [
+  {
+   "slug": "alert",
+   "name": "pdf-alert",
+   "title": "Alertes de document",
+   "description": "Encadrés d'information, de succès, d'avertissement et d'erreur pour un PDF.",
+   "category": "composants",
+   "file": "pdf/alert/alert.tsx",
+   "files": [
+    "pdf/alert/alert.tsx"
+   ],
+   "exportName": "PdfAlert",
+   "dependencies": [
+    "takumi-pdf",
+    "@takumi-rs/helpers"
+   ],
+   "needs": [
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "doc-documents"
+  },
+  {
+   "slug": "data-table",
+   "name": "pdf-data-table",
+   "title": "Tableau de données PDF",
+   "description": "Tableau à colonnes typées, statuts et lignes alternées, pour un PDF.",
+   "category": "composants",
+   "file": "pdf/data-table/data-table.tsx",
+   "files": [
+    "pdf/data-table/data-table.styles.ts",
+    "pdf/data-table/data-table.tsx",
+    "pdf/data-table/data-table.types.ts"
+   ],
+   "exportName": "DataTable",
+   "dependencies": [
+    "takumi-pdf",
+    "@takumi-rs/helpers"
+   ],
+   "needs": [
+    "utils",
+    "table"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "doc-documents"
+  },
+  {
+   "slug": "form",
+   "name": "pdf-form",
+   "title": "Formulaire imprimable",
+   "description": "Formulaire à remplir à la main : champs, cases et zones de texte.",
+   "category": "composants",
+   "file": "pdf/form/form.tsx",
+   "files": [
+    "pdf/form/form.styles.ts",
+    "pdf/form/form.tsx",
+    "pdf/form/form.types.ts"
+   ],
+   "exportName": "PdfForm",
+   "dependencies": [
+    "takumi-pdf",
+    "@takumi-rs/helpers"
+   ],
+   "needs": [
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "doc-documents"
+  },
+  {
+   "slug": "graph",
+   "name": "pdf-graph",
+   "title": "Graphique PDF",
+   "description": "Graphique en barres, courbes ou secteurs tracé en vectoriel dans le PDF.",
+   "category": "composants",
+   "file": "pdf/graph/graph.tsx",
+   "files": [
+    "pdf/graph/graph.styles.ts",
+    "pdf/graph/graph.tsx",
+    "pdf/graph/graph.types.ts",
+    "pdf/graph/graph.utils.ts"
+   ],
+   "exportName": "PdfGraph",
+   "dependencies": [
+    "takumi-pdf",
+    "@takumi-rs/helpers"
+   ],
+   "needs": [
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "doc-documents"
+  },
+  {
+   "slug": "key-value",
+   "name": "pdf-key-value",
+   "title": "Paires clé-valeur",
+   "description": "Liste de libellés et valeurs alignés, pour les récapitulatifs.",
+   "category": "composants",
+   "file": "pdf/key-value/key-value.tsx",
+   "files": [
+    "pdf/key-value/key-value.tsx"
+   ],
+   "exportName": "KeyValue",
+   "dependencies": [
+    "takumi-pdf",
+    "@takumi-rs/helpers"
+   ],
+   "needs": [
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "doc-documents"
+  },
+  {
+   "slug": "list",
+   "name": "pdf-list",
+   "title": "Liste de document",
+   "description": "Listes à puces et numérotées avec titres et descriptions.",
+   "category": "composants",
+   "file": "pdf/list/list.tsx",
+   "files": [
+    "pdf/list/list.styles.ts",
+    "pdf/list/list.tsx",
+    "pdf/list/list.types.ts"
+   ],
+   "exportName": "PdfList",
+   "dependencies": [
+    "takumi-pdf",
+    "@takumi-rs/helpers"
+   ],
+   "needs": [
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "doc-documents"
+  },
+  {
+   "slug": "page-footer",
+   "name": "pdf-page-footer",
+   "title": "Pied de page",
+   "description": "Pied de page à trois zones : mentions, référence, pagination.",
+   "category": "composants",
+   "file": "pdf/page-footer/page-footer.tsx",
+   "files": [
+    "pdf/page-footer/page-footer.tsx"
+   ],
+   "exportName": "PageFooter",
+   "dependencies": [
+    "takumi-pdf",
+    "@takumi-rs/helpers"
+   ],
+   "needs": [
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "doc-documents"
+  },
+  {
+   "slug": "page-header",
+   "name": "pdf-page-header",
+   "title": "En-tête de page",
+   "description": "En-tête de document : titre, sous-titre, référence et date.",
+   "category": "composants",
+   "file": "pdf/page-header/page-header.tsx",
+   "files": [
+    "pdf/page-header/page-header.tsx"
+   ],
+   "exportName": "PageHeader",
+   "dependencies": [
+    "takumi-pdf",
+    "@takumi-rs/helpers"
+   ],
+   "needs": [
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "doc-documents"
+  },
+  {
+   "slug": "qrcode",
+   "name": "pdf-qrcode",
+   "title": "Code QR",
+   "description": "Code QR vectoriel avec légende, pour payer ou vérifier un document.",
+   "category": "composants",
+   "file": "pdf/qrcode/qrcode.tsx",
+   "files": [
+    "pdf/qrcode/qrcode.tsx"
+   ],
+   "exportName": "PdfQRCode",
+   "dependencies": [
+    "takumi-pdf",
+    "@takumi-rs/helpers",
+    "qrcode"
+   ],
+   "needs": [
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "doc-documents"
+  },
+  {
+   "slug": "signature",
+   "name": "pdf-signature",
+   "title": "Bloc de signature",
+   "description": "Ligne de signature avec nom, fonction et date.",
+   "category": "composants",
+   "file": "pdf/signature/signature.tsx",
+   "files": [
+    "pdf/signature/signature.tsx"
+   ],
+   "exportName": "PdfSignatureBlock",
+   "dependencies": [
+    "takumi-pdf",
+    "@takumi-rs/helpers"
+   ],
+   "needs": [
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "doc-signature"
+  },
+  {
+   "slug": "table",
+   "name": "pdf-table",
+   "title": "Tableau PDF",
+   "description": "Tableau simple à en-tête, en grille ou à lignes alternées.",
+   "category": "composants",
+   "file": "pdf/table/table.tsx",
+   "files": [
+    "pdf/table/table.styles.ts",
+    "pdf/table/table.tsx",
+    "pdf/table/table.types.ts"
+   ],
+   "exportName": "TableHeader",
+   "dependencies": [
+    "takumi-pdf",
+    "@takumi-rs/helpers"
+   ],
+   "needs": [
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "doc-documents"
+  },
+  {
+   "slug": "event-ticket",
+   "name": "pdf-event-ticket",
+   "title": "Billet d'évènement",
+   "description": "Billet au format ticket : date, heure, place, code QR et talon détachable.",
+   "category": "documents",
+   "file": "pdf/blocks/event-ticket/event-ticket.tsx",
+   "files": [
+    "pdf/blocks/event-ticket/event-ticket.tsx",
+    "pdf/blocks/event-ticket/event-ticket.types.ts"
+   ],
+   "exportName": "EventTicketDocument",
+   "dependencies": [
+    "takumi-pdf",
+    "@takumi-rs/helpers",
+    "qrcode"
+   ],
+   "needs": [
+    "pdf-image",
+    "qrcode",
+    "text",
+    "utils"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "doc-documents"
+  },
+  {
+   "slug": "event-agenda",
+   "name": "pdf-event-agenda",
+   "title": "Programme d'évènement",
+   "description": "Programme de conférence sur deux jours, par créneau, salle, intervenant et parcours.",
+   "category": "documents",
+   "file": "pdf/blocks/event-agenda/event-agenda.tsx",
+   "files": [
+    "pdf/blocks/event-agenda/event-agenda.tsx",
+    "pdf/blocks/event-agenda/event-agenda.types.ts"
+   ],
+   "exportName": "EventAgendaContent",
+   "dependencies": [
+    "takumi-pdf",
+    "@takumi-rs/helpers"
+   ],
+   "needs": [
+    "utils",
+    "badge",
+    "page-footer",
+    "section",
+    "text"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "doc-documents"
+  },
+  {
+   "slug": "invoice-classic",
+   "name": "pdf-invoice-classic",
+   "title": "Facture classique",
+   "description": "Facture A4 avec logo, émetteur, client, conditions de paiement, tableau des prestations et totaux.",
+   "category": "factures",
+   "file": "pdf/blocks/invoice-classic/invoice-classic.tsx",
+   "files": [
+    "pdf/blocks/invoice-classic/invoice-classic.tsx",
+    "pdf/blocks/invoice-classic/invoice-classic.types.ts"
+   ],
+   "exportName": "InvoiceClassicDocument",
+   "dependencies": [
+    "takumi-pdf",
+    "@takumi-rs/helpers"
+   ],
+   "needs": [
+    "utils",
+    "key-value",
+    "page-footer",
+    "page-header",
+    "pdf-image",
+    "section",
+    "table",
+    "text"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "co-factures"
+  },
+  {
+   "slug": "invoice-consultant",
+   "name": "pdf-invoice-consultant",
+   "title": "Facture de consultant",
+   "description": "Facture de prestations au temps passé : référence projet, heures, taux horaire et montant dû.",
+   "category": "factures",
+   "file": "pdf/blocks/invoice-consultant/invoice-consultant.tsx",
+   "files": [
+    "pdf/blocks/invoice-consultant/invoice-consultant.tsx",
+    "pdf/blocks/invoice-consultant/invoice-consultant.types.ts"
+   ],
+   "exportName": "InvoiceConsultantDocument",
+   "dependencies": [
+    "takumi-pdf",
+    "@takumi-rs/helpers"
+   ],
+   "needs": [
+    "utils",
+    "key-value",
+    "page-footer",
+    "section",
+    "table",
+    "text"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "co-factures"
+  },
+  {
+   "slug": "invoice-corporate",
+   "name": "pdf-invoice-corporate",
+   "title": "Facture entreprise",
+   "description": "Facture d'entreprise à bandeau, encart de détails, conditions à 30 jours et total dû.",
+   "category": "factures",
+   "file": "pdf/blocks/invoice-corporate/invoice-corporate.tsx",
+   "files": [
+    "pdf/blocks/invoice-corporate/invoice-corporate.tsx",
+    "pdf/blocks/invoice-corporate/invoice-corporate.types.ts"
+   ],
+   "exportName": "InvoiceCorporateDocument",
+   "dependencies": [
+    "takumi-pdf",
+    "@takumi-rs/helpers"
+   ],
+   "needs": [
+    "utils",
+    "key-value",
+    "page-footer",
+    "page-header",
+    "pdf-image",
+    "table",
+    "text"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "co-factures"
+  },
+  {
+   "slug": "invoice-creative",
+   "name": "pdf-invoice-creative",
+   "title": "Facture d'agence créative",
+   "description": "Facture d'agence aux livrables créatifs, cartouches colorés et notes sur les droits d'usage.",
+   "category": "factures",
+   "file": "pdf/blocks/invoice-creative/invoice-creative.tsx",
+   "files": [
+    "pdf/blocks/invoice-creative/invoice-creative.tsx",
+    "pdf/blocks/invoice-creative/invoice-creative.types.ts"
+   ],
+   "exportName": "InvoiceCreativeDocument",
+   "dependencies": [
+    "takumi-pdf",
+    "@takumi-rs/helpers"
+   ],
+   "needs": [
+    "utils",
+    "key-value",
+    "page-footer",
+    "page-header",
+    "section",
+    "table",
+    "text"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "co-factures"
+  },
+  {
+   "slug": "invoice-minimal",
+   "name": "pdf-invoice-minimal",
+   "title": "Facture minimaliste",
+   "description": "Facture épurée en typographie seule : détails, lignes, solde dû.",
+   "category": "factures",
+   "file": "pdf/blocks/invoice-minimal/invoice-minimal.tsx",
+   "files": [
+    "pdf/blocks/invoice-minimal/invoice-minimal.tsx",
+    "pdf/blocks/invoice-minimal/invoice-minimal.types.ts"
+   ],
+   "exportName": "InvoiceMinimalDocument",
+   "dependencies": [
+    "takumi-pdf",
+    "@takumi-rs/helpers"
+   ],
+   "needs": [
+    "utils",
+    "key-value",
+    "page-footer",
+    "page-header",
+    "section",
+    "table",
+    "text"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "co-factures"
+  },
+  {
+   "slug": "invoice-modern",
+   "name": "pdf-invoice-modern",
+   "title": "Facture moderne",
+   "description": "Facture moderne à en-tête en trois colonnes, mode de paiement et total mis en avant.",
+   "category": "factures",
+   "file": "pdf/blocks/invoice-modern/invoice-modern.tsx",
+   "files": [
+    "pdf/blocks/invoice-modern/invoice-modern.tsx",
+    "pdf/blocks/invoice-modern/invoice-modern.types.ts"
+   ],
+   "exportName": "InvoiceModernDocument",
+   "dependencies": [
+    "takumi-pdf",
+    "@takumi-rs/helpers"
+   ],
+   "needs": [
+    "utils",
+    "key-value",
+    "page-footer",
+    "page-header",
+    "section",
+    "table",
+    "text"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "co-factures"
+  },
+  {
+   "slug": "gift-certificate",
+   "name": "pdf-gift-certificate",
+   "title": "Chèque cadeau",
+   "description": "Chèque cadeau à montant, message, code et date de validité.",
+   "category": "documents",
+   "file": "pdf/blocks/gift-certificate/gift-certificate.tsx",
+   "files": [
+    "pdf/blocks/gift-certificate/gift-certificate.tsx",
+    "pdf/blocks/gift-certificate/gift-certificate.types.ts"
+   ],
+   "exportName": "GiftCertificateDocument",
+   "dependencies": [
+    "takumi-pdf",
+    "@takumi-rs/helpers"
+   ],
+   "needs": [
+    "utils",
+    "page-footer",
+    "pdf-image",
+    "section",
+    "text"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "doc-documents"
+  },
+  {
+   "slug": "packing-slip",
+   "name": "pdf-packing-slip",
+   "title": "Bon de livraison",
+   "description": "Bon de livraison : expéditeur, destinataire, articles emballés, colis et suivi.",
+   "category": "documents",
+   "file": "pdf/blocks/packing-slip/packing-slip.tsx",
+   "files": [
+    "pdf/blocks/packing-slip/packing-slip.tsx",
+    "pdf/blocks/packing-slip/packing-slip.types.ts"
+   ],
+   "exportName": "PackingSlipDocument",
+   "dependencies": [
+    "takumi-pdf",
+    "@takumi-rs/helpers"
+   ],
+   "needs": [
+    "utils",
+    "key-value",
+    "page-footer",
+    "page-header",
+    "pdf-image",
+    "section",
+    "table",
+    "text"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "doc-documents"
+  },
+  {
+   "slug": "meeting-minutes",
+   "name": "pdf-meeting-minutes",
+   "title": "Compte rendu de réunion",
+   "description": "Compte rendu : présents, ordre du jour, échanges, décisions, actions et prochaine réunion.",
+   "category": "documents",
+   "file": "pdf/blocks/meeting-minutes/meeting-minutes.tsx",
+   "files": [
+    "pdf/blocks/meeting-minutes/meeting-minutes.tsx",
+    "pdf/blocks/meeting-minutes/meeting-minutes.types.ts"
+   ],
+   "exportName": "MeetingMinutesDocument",
+   "dependencies": [
+    "takumi-pdf",
+    "@takumi-rs/helpers"
+   ],
+   "needs": [
+    "utils",
+    "badge",
+    "list",
+    "page-footer",
+    "page-header",
+    "section",
+    "table",
+    "text"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "doc-documents"
+  },
+  {
+   "slug": "press-release",
+   "name": "pdf-press-release",
+   "title": "Communiqué de presse",
+   "description": "Communiqué : titre, chapeau, corps, citation, à propos et contact presse.",
+   "category": "documents",
+   "file": "pdf/blocks/press-release/press-release.tsx",
+   "files": [
+    "pdf/blocks/press-release/press-release.tsx",
+    "pdf/blocks/press-release/press-release.types.ts"
+   ],
+   "exportName": "PressReleaseDocument",
+   "dependencies": [
+    "takumi-pdf",
+    "@takumi-rs/helpers"
+   ],
+   "needs": [
+    "utils",
+    "page-footer",
+    "page-header",
+    "pdf-image",
+    "section",
+    "text"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "doc-documents"
+  },
+  {
+   "slug": "report-financial",
+   "name": "pdf-report-financial",
+   "title": "Rapport financier trimestriel",
+   "description": "Rapport de deux pages : indicateurs, synthèse, courbe de tendance, tableau des chantiers et risques.",
+   "category": "rapports",
+   "file": "pdf/blocks/report-financial/report-financial.tsx",
+   "files": [
+    "pdf/blocks/report-financial/report-financial.tsx",
+    "pdf/blocks/report-financial/report-layout.tsx",
+    "pdf/blocks/report-financial/report.types.ts"
+   ],
+   "exportName": "FinancialReportDocument",
+   "dependencies": [
+    "takumi-pdf",
+    "@takumi-rs/helpers"
+   ],
+   "needs": [
+    "utils",
+    "badge",
+    "data-table",
+    "key-value",
+    "page-footer",
+    "page-header",
+    "page-number",
+    "graph",
+    "list",
+    "section",
+    "text"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "doc-documents"
+  },
+  {
+   "slug": "report-marketing",
+   "name": "pdf-report-marketing",
+   "title": "Rapport marketing",
+   "description": "Rapport de campagne : contacts qualifiés, coût d'acquisition, taux de gain et canaux.",
+   "category": "rapports",
+   "file": "pdf/blocks/report-marketing/report-layout.tsx",
+   "files": [
+    "pdf/blocks/report-marketing/report-layout.tsx",
+    "pdf/blocks/report-marketing/report-marketing.tsx",
+    "pdf/blocks/report-marketing/report.types.ts"
+   ],
+   "exportName": "ReportLayout",
+   "dependencies": [
+    "takumi-pdf",
+    "@takumi-rs/helpers"
+   ],
+   "needs": [
+    "utils",
+    "badge",
+    "data-table",
+    "key-value",
+    "page-footer",
+    "page-header",
+    "page-number",
+    "graph",
+    "list",
+    "section",
+    "text"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "doc-documents"
+  },
+  {
+   "slug": "report-operations",
+   "name": "pdf-report-operations",
+   "title": "Rapport des opérations",
+   "description": "Rapport mensuel : tickets résolus, délais tenus, stock en attente et volume par semaine.",
+   "category": "rapports",
+   "file": "pdf/blocks/report-operations/report-layout.tsx",
+   "files": [
+    "pdf/blocks/report-operations/report-layout.tsx",
+    "pdf/blocks/report-operations/report-operations.tsx",
+    "pdf/blocks/report-operations/report.types.ts"
+   ],
+   "exportName": "ReportLayout",
+   "dependencies": [
+    "takumi-pdf",
+    "@takumi-rs/helpers"
+   ],
+   "needs": [
+    "utils",
+    "badge",
+    "data-table",
+    "key-value",
+    "page-footer",
+    "page-header",
+    "page-number",
+    "graph",
+    "list",
+    "section",
+    "text"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "doc-documents"
+  },
+  {
+   "slug": "report-security",
+   "name": "pdf-report-security",
+   "title": "Rapport de sécurité",
+   "description": "Rapport de sprint : failles critiques, correctifs, constats ouverts et répartition des risques.",
+   "category": "rapports",
+   "file": "pdf/blocks/report-security/report-layout.tsx",
+   "files": [
+    "pdf/blocks/report-security/report-layout.tsx",
+    "pdf/blocks/report-security/report-security.tsx",
+    "pdf/blocks/report-security/report.types.ts"
+   ],
+   "exportName": "ReportLayout",
+   "dependencies": [
+    "takumi-pdf",
+    "@takumi-rs/helpers"
+   ],
+   "needs": [
+    "utils",
+    "badge",
+    "data-table",
+    "key-value",
+    "page-footer",
+    "page-header",
+    "page-number",
+    "graph",
+    "list",
+    "section",
+    "text"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "doc-documents"
+  },
+  {
+   "slug": "medical-intake-form",
+   "name": "pdf-medical-intake-form",
+   "title": "Fiche d'admission médicale",
+   "description": "Formulaire patient de deux pages : identité, assurance, antécédents, traitements, consentement et signature.",
+   "category": "documents",
+   "file": "pdf/blocks/medical-intake-form/medical-intake-form.tsx",
+   "files": [
+    "pdf/blocks/medical-intake-form/medical-intake-form.tsx",
+    "pdf/blocks/medical-intake-form/medical-intake-form.types.ts"
+   ],
+   "exportName": "MedicalIntakeFormDocument",
+   "dependencies": [
+    "takumi-pdf",
+    "@takumi-rs/helpers"
+   ],
+   "needs": [
+    "utils",
+    "form",
+    "list",
+    "page-footer",
+    "page-header",
+    "pdf-image",
+    "section",
+    "signature",
+    "table",
+    "text"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "doc-documents"
+  },
+  {
+   "slug": "shipping-label",
+   "name": "pdf-shipping-label",
+   "title": "Étiquette d'expédition",
+   "description": "Étiquette de colis 10 × 15 cm : expéditeur, destinataire, poids, code QR de suivi.",
+   "category": "documents",
+   "file": "pdf/blocks/shipping-label/shipping-label.tsx",
+   "files": [
+    "pdf/blocks/shipping-label/shipping-label.tsx",
+    "pdf/blocks/shipping-label/shipping-label.types.ts"
+   ],
+   "exportName": "ShippingLabelDocument",
+   "dependencies": [
+    "takumi-pdf",
+    "@takumi-rs/helpers",
+    "qrcode"
+   ],
+   "needs": [
+    "utils",
+    "pdf-image",
+    "qrcode",
+    "text"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "doc-documents"
+  },
+  {
+   "slug": "work-order",
+   "name": "pdf-work-order",
+   "title": "Ordre de travail",
+   "description": "Ordre d'intervention : client, équipement, pièces, main-d'œuvre, totaux et signatures.",
+   "category": "documents",
+   "file": "pdf/blocks/work-order/work-order.tsx",
+   "files": [
+    "pdf/blocks/work-order/work-order.tsx",
+    "pdf/blocks/work-order/work-order.types.ts"
+   ],
+   "exportName": "WorkOrderDocument",
+   "dependencies": [
+    "takumi-pdf",
+    "@takumi-rs/helpers"
+   ],
+   "needs": [
+    "utils",
+    "badge",
+    "key-value",
+    "page-footer",
+    "page-header",
+    "pdf-image",
+    "section",
+    "signature",
+    "table",
+    "text"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "doc-documents"
+  },
+  {
+   "slug": "lesson-plan",
+   "name": "pdf-lesson-plan",
+   "title": "Fiche de séance",
+   "description": "Fiche pédagogique de deux pages : objectifs, matériel, déroulé minuté, évaluations.",
+   "category": "documents",
+   "file": "pdf/blocks/lesson-plan/lesson-plan.tsx",
+   "files": [
+    "pdf/blocks/lesson-plan/lesson-plan.tsx",
+    "pdf/blocks/lesson-plan/lesson-plan.types.ts"
+   ],
+   "exportName": "LessonPlanDocument",
+   "dependencies": [
+    "takumi-pdf",
+    "@takumi-rs/helpers"
+   ],
+   "needs": [
+    "utils",
+    "page-footer",
+    "page-header",
+    "section",
+    "table",
+    "text"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "doc-documents"
+  },
+  {
+   "slug": "theme-professional",
+   "name": "pdf-theme-professional",
+   "title": "Thème Professionnel",
+   "description": "Thème d'impression sobre : titres à empattement, gris zinc, marges généreuses.",
+   "category": "themes",
+   "file": "lib/pdf-themes/professional.ts",
+   "files": [
+    "lib/pdf-themes/professional.ts",
+    "lib/pdf-themes/primitives.ts",
+    "types/pdf-themes.ts",
+    "types/pdf-components.ts"
+   ],
+   "exportName": null,
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "doc-documents"
+  },
+  {
+   "slug": "theme-modern",
+   "name": "pdf-theme-modern",
+   "title": "Thème Moderne",
+   "description": "Thème d'impression tout en Helvetica, neutres ardoise et accent violet.",
+   "category": "themes",
+   "file": "lib/pdf-themes/modern.ts",
+   "files": [
+    "lib/pdf-themes/modern.ts",
+    "lib/pdf-themes/primitives.ts",
+    "types/pdf-themes.ts",
+    "types/pdf-components.ts"
+   ],
+   "exportName": null,
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "doc-documents"
+  },
+  {
+   "slug": "theme-minimal",
+   "name": "pdf-theme-minimal",
+   "title": "Thème Minimal",
+   "description": "Thème d'impression monochrome, titres en machine à écrire.",
+   "category": "themes",
+   "file": "lib/pdf-themes/minimal.ts",
+   "files": [
+    "lib/pdf-themes/minimal.ts",
+    "lib/pdf-themes/primitives.ts",
+    "types/pdf-themes.ts",
+    "types/pdf-components.ts"
+   ],
+   "exportName": null,
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "doc-documents"
+  },
+  {
+   "slug": "theme-executive",
+   "name": "pdf-theme-executive",
+   "title": "Thème Direction",
+   "description": "Thème d'impression bleu marine, titres à empattement.",
+   "category": "themes",
+   "file": "lib/pdf-themes/executive.ts",
+   "files": [
+    "lib/pdf-themes/executive.ts",
+    "lib/pdf-themes/primitives.ts",
+    "types/pdf-themes.ts",
+    "types/pdf-components.ts"
+   ],
+   "exportName": null,
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "doc-documents"
+  },
+  {
+   "slug": "theme-corporate",
+   "name": "pdf-theme-corporate",
+   "title": "Thème Entreprise",
+   "description": "Thème d'impression bleu acier, accent ciel.",
+   "category": "themes",
+   "file": "lib/pdf-themes/corporate.ts",
+   "files": [
+    "lib/pdf-themes/corporate.ts",
+    "lib/pdf-themes/primitives.ts",
+    "types/pdf-themes.ts",
+    "types/pdf-components.ts"
+   ],
+   "exportName": null,
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "doc-documents"
+  },
+  {
+   "slug": "theme-elegant",
+   "name": "pdf-theme-elegant",
+   "title": "Thème Élégant",
+   "description": "Thème d'impression chaleureux, brun et terre, titres à empattement.",
+   "category": "themes",
+   "file": "lib/pdf-themes/elegant.ts",
+   "files": [
+    "lib/pdf-themes/elegant.ts",
+    "lib/pdf-themes/primitives.ts",
+    "types/pdf-themes.ts",
+    "types/pdf-components.ts"
+   ],
+   "exportName": null,
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "doc-documents"
+  },
+  {
+   "slug": "theme-vivid",
+   "name": "pdf-theme-vivid",
+   "title": "Thème Vif",
+   "description": "Thème d'impression violet, typographie arrondie.",
+   "category": "themes",
+   "file": "lib/pdf-themes/vivid.ts",
+   "files": [
+    "lib/pdf-themes/vivid.ts",
+    "lib/pdf-themes/primitives.ts",
+    "types/pdf-themes.ts",
+    "types/pdf-components.ts"
+   ],
+   "exportName": null,
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "doc-documents"
+  },
+  {
+   "slug": "theme-forest",
+   "name": "pdf-theme-forest",
+   "title": "Thème Forêt",
+   "description": "Thème d'impression vert forêt.",
+   "category": "themes",
+   "file": "lib/pdf-themes/forest.ts",
+   "files": [
+    "lib/pdf-themes/forest.ts",
+    "lib/pdf-themes/primitives.ts",
+    "types/pdf-themes.ts",
+    "types/pdf-components.ts"
+   ],
+   "exportName": null,
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "doc-documents"
+  },
+  {
+   "slug": "theme-blueprint",
+   "name": "pdf-theme-blueprint",
+   "title": "Thème Plan technique",
+   "description": "Thème d'impression ardoise et cyan, titres en chasse fixe.",
+   "category": "themes",
+   "file": "lib/pdf-themes/blueprint.ts",
+   "files": [
+    "lib/pdf-themes/blueprint.ts",
+    "lib/pdf-themes/primitives.ts",
+    "types/pdf-themes.ts",
+    "types/pdf-components.ts"
+   ],
+   "exportName": null,
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "doc-documents"
+  }
+ ]
+}

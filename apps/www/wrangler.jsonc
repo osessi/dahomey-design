@@ -1,0 +1,16 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // The site on Workers, free plan: prerendered pages in R2, served by a small worker (cloudflare/).
+  // Build: node cloudflare/build.mjs; deploy: node cloudflare/deploy.mjs (sets BUILD and PREV_BUILD).
+  "name": "dahomey-design",
+  "main": "cloudflare/worker.ts",
+  "compatibility_date": "2026-12-01",
+  // public/ and _next/static, served before the worker (free requests). Written by cloudflare/pack.mjs.
+  "assets": { "directory": ".cf/assets", "html_handling": "none", "not_found_handling": "none" },
+  "r2_buckets": [{ "binding": "PAGES", "bucket_name": "dahomey-design-pages" }],
+  "routes": [{ "pattern": "design.dahomey.dev", "custom_domain": true }],
+  // lib/site/install.ts (imported by the /r/theme route) reads the registry homepage from the build.
+  "define": { "process.env.REGISTRY_HOMEPAGE": "\"https://design.dahomey.dev\"" },
+  "workers_dev": false,
+  "observability": { "enabled": true }
+}

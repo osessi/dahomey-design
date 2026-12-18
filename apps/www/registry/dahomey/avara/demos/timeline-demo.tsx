@@ -1,0 +1,111 @@
+"use client";
+
+/**
+ * Timeline, from Avara UI (https://avaraui.com).
+ * Copyright (c) 2026 AlgorizeTech. MIT licence.
+ * Adapted for Dahomey Design: Dahomey tokens and paths. See THIRD_PARTY.md.
+ */
+
+import {
+  TimelineBlock,
+  TimelineItemType,
+  TimelineLayout,
+  TimelineVariant,
+} from "../blocks/TimelineBlock";
+import { CheckCircle2, Download, MapPin, Package, Truck } from "lucide-react";
+
+const sampleData: TimelineItemType[] = [
+  {
+    id: "1",
+    title: "Order Placed",
+    date: "Oct 12, 10:24 AM",
+    description: "We have received your order #ORD-4021.",
+    icon: Package,
+    status: "completed",
+    action: (
+      <button className="flex items-center gap-2 text-xs font-semibold px-3 py-1.5 rounded-lg bg-card hover:bg-muted transition-colors">
+        <Download className="w-3 h-3" />
+        Receipt
+      </button>
+    ),
+  },
+  {
+    id: "2",
+    title: "Payment Processed",
+    date: "Oct 12, 10:25 AM",
+    description: "Payment successful via Credit Card.",
+    icon: CheckCircle2,
+    status: "completed",
+  },
+  {
+    id: "3",
+    title: "Out for Delivery",
+    date: "Oct 14, 08:30 AM",
+    description: "Your package is on the way.",
+    icon: Truck,
+    status: "current",
+    content: (
+      <div className="flex flex-col gap-3">
+        <p className="text-sm font-medium opacity-80">
+          Driver is currently 4 stops away. Estimated arrival between 1:00 PM
+          and 3:00 PM.
+        </p>
+        <div className="p-3 rounded-lg border border-dashed border-current opacity-60 text-xs font-mono">
+          Tracking: FX-992184-US
+          <br />
+          Carrier: FedEx Express
+        </div>
+      </div>
+    ),
+  },
+  {
+    id: "4",
+    title: "Delivered",
+    date: "Pending",
+    description: "Package will be left at front porch.",
+    icon: MapPin,
+    status: "upcoming",
+  },
+];
+
+export default function TimelineDemo({
+  variant = "default",
+  layout = "center",
+  color = "primary",
+  animate = true,
+}: {
+  variant?: TimelineVariant;
+  layout?: TimelineLayout;
+  color?: string;
+  animate?: boolean;
+}) {
+  return (
+    <div
+      className={`w-full flex flex-col items-center justify-center min-h-[500px] ${
+        variant === "glass" ? "bg-cover bg-center rounded-xl p-6 sm:p-12" : ""
+      } relative z-10 overflow-hidden`}
+      style={
+        variant === "glass"
+          ? {
+              backgroundImage:
+                'url("/demo-media/render-bot-cube.webp")',
+            }
+          : undefined
+      }
+    >
+      {variant === "glass" && (
+        <div className="absolute inset-0 bg-black/20 rounded-xl pointer-events-none" />
+      )}
+      <div className="w-full max-w-2xl mx-auto">
+        <TimelineBlock
+          key={`${variant}-${layout}-${color}-${animate}`} // Force re-mount to show entry animation repeatedly
+          items={sampleData}
+          variant={variant}
+          layout={layout}
+          color={color}
+          animate={animate}
+        />
+      </div>
+    </div>
+  );
+}

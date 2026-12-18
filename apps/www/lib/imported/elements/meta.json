@@ -1,0 +1,560 @@
+{
+ "id": "elements",
+ "name": "Elements",
+ "homepage": "https://www.tryelements.dev",
+ "licence": {
+  "spdx": "MIT",
+  "copyright": "Copyright (c) 2025 Crafter Station",
+  "url": "https://github.com/crafter-station/elements/blob/cb4d5283443a3b565893821257c886a0b6b6553b/LICENSE"
+ },
+ "page": {
+  "route": "elements",
+  "title": "Elements",
+  "section": "composants",
+  "icon": "elements",
+  "lead": "composants pour interfaces d'IA et outils de développement : agents, plans, pipelines, garde-fous, inspection de requêtes, journaux de terminal, visionneuses JSON, et chargements. Chaque élément garde sa démo d'origine et suit le mode clair ou sombre et les thèmes du site."
+ },
+ "preview": {
+  "size": "md",
+  "interactive": true,
+  "width": 640,
+  "categorySize": {},
+  "categoryWidth": {},
+  "categoryFrame": {}
+ },
+ "count": 27,
+ "categories": [
+  {
+   "id": "ia",
+   "label": "Interfaces d’IA",
+   "count": 13
+  },
+  {
+   "id": "dev",
+   "label": "Outils de développement",
+   "count": 9
+  },
+  {
+   "id": "chargements",
+   "label": "Chargements",
+   "count": 5
+  }
+ ],
+ "items": [
+  {
+   "slug": "agent-context",
+   "name": "elements-agent-context",
+   "title": "Contexte d’un agent",
+   "description": "Ce qu’un agent sait de la personne et de la tâche : profil, préférences, fichiers et instructions, repliables.",
+   "category": "ia",
+   "file": "ai-agent-context.tsx",
+   "files": [
+    "ai-agent-context.tsx"
+   ],
+   "exportName": "AiAgentContext",
+   "dependencies": [
+    "@radix-ui/react-collapsible",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-agents"
+  },
+  {
+   "slug": "agent-roster",
+   "name": "elements-agent-roster",
+   "title": "Équipe d’agents",
+   "description": "Liste des agents d’un système, leur rôle, leur état et leurs outils.",
+   "category": "ia",
+   "file": "ai-agent-roster.tsx",
+   "files": [
+    "ai-agent-roster.tsx"
+   ],
+   "exportName": "AiAgentRoster",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-equipe"
+  },
+  {
+   "slug": "agent-status",
+   "name": "elements-agent-status",
+   "title": "État d’un agent",
+   "description": "Statut en direct d’un agent : en veille, en réflexion, en action, en erreur, avec sa tâche.",
+   "category": "ia",
+   "file": "ai-agent-status.tsx",
+   "files": [
+    "ai-agent-status.tsx"
+   ],
+   "exportName": "AiAgentStatus",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-agents"
+  },
+  {
+   "slug": "api-response-viewer",
+   "name": "elements-api-response-viewer",
+   "title": "Visionneuse de réponse d’API",
+   "description": "Statut, durée, en-têtes et corps d’une réponse d’API, en onglets.",
+   "category": "dev",
+   "file": "api-response-viewer.tsx",
+   "files": [
+    "api-response-viewer.tsx"
+   ],
+   "exportName": "ApiResponseViewer",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-dev"
+  },
+  {
+   "slug": "cli-output",
+   "name": "elements-cli-output",
+   "title": "Sortie de terminal",
+   "description": "Lignes de commande et de sortie colorées par type, avec copie.",
+   "category": "dev",
+   "file": "cli-output.tsx",
+   "files": [
+    "cli-output.tsx"
+   ],
+   "exportName": "CliOutput",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-code"
+  },
+  {
+   "slug": "code-diff-viewer",
+   "name": "elements-code-diff-viewer",
+   "title": "Visionneuse de différences de code",
+   "description": "Avant et après d’un fichier, lignes ajoutées et retirées, coloration syntaxique.",
+   "category": "dev",
+   "file": "code-diff-viewer.tsx",
+   "files": [
+    "code-diff-viewer.tsx"
+   ],
+   "exportName": "CodeDiffViewer",
+   "dependencies": [
+    "shiki"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-dev"
+  },
+  {
+   "slug": "env-editor",
+   "name": "elements-env-editor",
+   "title": "Éditeur de variables d’environnement",
+   "description": "Clés et valeurs masquées, ajout, révélation et copie, détection des secrets.",
+   "category": "dev",
+   "file": "env-editor.tsx",
+   "files": [
+    "env-editor.tsx"
+   ],
+   "exportName": "EnvEditor",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-dev"
+  },
+  {
+   "slug": "error-boundary-ui",
+   "name": "elements-error-boundary-ui",
+   "title": "Écran d’erreur d’application",
+   "description": "Message d’erreur, pile repliable, réessayer et signaler.",
+   "category": "dev",
+   "file": "error-boundary-ui.tsx",
+   "files": [
+    "error-boundary-ui.tsx"
+   ],
+   "exportName": "ErrorBoundaryUi",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-erreurs"
+  },
+  {
+   "slug": "guardrails",
+   "name": "elements-guardrails",
+   "title": "Garde-fous d’un agent",
+   "description": "Règles de sécurité vérifiées sur une réponse : passées, signalées ou bloquées.",
+   "category": "ia",
+   "file": "ai-guardrails.tsx",
+   "files": [
+    "ai-guardrails.tsx"
+   ],
+   "exportName": "AiGuardrails",
+   "dependencies": [
+    "@radix-ui/react-collapsible",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-validation"
+  },
+  {
+   "slug": "handoff-chain",
+   "name": "elements-handoff-chain",
+   "title": "Chaîne de passation entre agents",
+   "description": "Les agents qui se passent une tâche, étape par étape, avec le motif de chaque passage.",
+   "category": "ia",
+   "file": "ai-handoff-chain.tsx",
+   "files": [
+    "ai-handoff-chain.tsx"
+   ],
+   "exportName": "AiHandoffChain",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-agents"
+  },
+  {
+   "slug": "json-viewer",
+   "name": "elements-json-viewer",
+   "title": "Visionneuse JSON",
+   "description": "Arbre JSON repliable avec types colorés, recherche et copie.",
+   "category": "dev",
+   "file": "json-viewer.tsx",
+   "files": [
+    "json-viewer.tsx"
+   ],
+   "exportName": "JsonViewer",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-dev"
+  },
+  {
+   "slug": "latency-meter",
+   "name": "elements-latency-meter",
+   "title": "Mesure de latence d’un modèle",
+   "description": "Temps jusqu’au premier jeton, total et comparaison entre modèles.",
+   "category": "ia",
+   "file": "ai-latency-meter.tsx",
+   "files": [
+    "ai-latency-meter.tsx"
+   ],
+   "exportName": "AiLatencyMeter",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-raisonnement"
+  },
+  {
+   "slug": "loader-cli-spinner",
+   "name": "elements-loader-cli-spinner",
+   "title": "Indicateurs de terminal",
+   "description": "Animations de chargement en caractères de terminal, à plusieurs styles.",
+   "category": "chargements",
+   "file": "loader-cli-spinner.tsx",
+   "files": [
+    "loader-cli-spinner.tsx",
+    "cli-spinner-data.ts"
+   ],
+   "exportName": "LoaderCliSpinner",
+   "dependencies": [],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "ch-interface"
+  },
+  {
+   "slug": "loader-glitch-text",
+   "name": "elements-loader-glitch-text",
+   "title": "Texte de chargement brouillé",
+   "description": "Un mot de chargement qui se brouille et se recompose.",
+   "category": "chargements",
+   "file": "loader-glitch-text.tsx",
+   "files": [
+    "loader-glitch-text.tsx"
+   ],
+   "exportName": "LoaderGlitchText",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": false,
+   "preview": true,
+   "usage": "ch-interface"
+  },
+  {
+   "slug": "loader-helix",
+   "name": "elements-loader-helix",
+   "title": "Chargement en double hélice",
+   "description": "Des points tournent en double hélice.",
+   "category": "chargements",
+   "file": "loader-helix.tsx",
+   "files": [
+    "loader-helix.tsx"
+   ],
+   "exportName": "LoaderHelix",
+   "dependencies": [],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "ch-interface"
+  },
+  {
+   "slug": "loader-morphing-blob",
+   "name": "elements-loader-morphing-blob",
+   "title": "Chargement en forme qui se transforme",
+   "description": "Une forme qui change lentement de contour pendant l’attente.",
+   "category": "chargements",
+   "file": "loader-morphing-blob.tsx",
+   "files": [
+    "loader-morphing-blob.tsx"
+   ],
+   "exportName": "LoaderMorphingBlob",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": false,
+   "preview": true,
+   "usage": "ch-interface"
+  },
+  {
+   "slug": "loader-terminal-decode",
+   "name": "elements-loader-terminal-decode",
+   "title": "Décodage de terminal",
+   "description": "Un texte se décode caractère par caractère pendant le chargement.",
+   "category": "chargements",
+   "file": "loader-terminal-decode.tsx",
+   "files": [
+    "loader-terminal-decode.tsx"
+   ],
+   "exportName": "LoaderTerminalDecode",
+   "dependencies": [],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "ch-interface"
+  },
+  {
+   "slug": "memory-viewer",
+   "name": "elements-memory-viewer",
+   "title": "Mémoire d’un agent",
+   "description": "Souvenirs d’un agent rangés par type, avec date et importance.",
+   "category": "ia",
+   "file": "ai-memory-viewer.tsx",
+   "files": [
+    "ai-memory-viewer.tsx"
+   ],
+   "exportName": "AiMemoryViewer",
+   "dependencies": [
+    "@radix-ui/react-collapsible",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-agents"
+  },
+  {
+   "slug": "og-image-explorer",
+   "name": "elements-og-image-explorer",
+   "title": "Explorateur d’images de partage",
+   "description": "Les images Open Graph d’un site, classées par section, avec leur aperçu.",
+   "category": "dev",
+   "file": "og-image-explorer.tsx",
+   "files": [
+    "og-image-explorer.tsx",
+    "og-category-section.tsx",
+    "og-image-card.tsx"
+   ],
+   "exportName": "OgImageExplorer",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-dev"
+  },
+  {
+   "slug": "pipeline",
+   "name": "elements-pipeline",
+   "title": "Pipeline d’étapes",
+   "description": "Étapes d’un traitement avec leur état, leur durée et leur détail repliable.",
+   "category": "ia",
+   "file": "ai-pipeline.tsx",
+   "files": [
+    "ai-pipeline.tsx"
+   ],
+   "exportName": "AiPipeline",
+   "dependencies": [
+    "@radix-ui/react-collapsible",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-agents"
+  },
+  {
+   "slug": "prompt-diff",
+   "name": "elements-prompt-diff",
+   "title": "Différences entre deux consignes",
+   "description": "Deux versions d’une consigne comparées, mots ajoutés et retirés.",
+   "category": "ia",
+   "file": "ai-prompt-diff.tsx",
+   "files": [
+    "ai-prompt-diff.tsx"
+   ],
+   "exportName": "AiPromptDiff",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-saisie"
+  },
+  {
+   "slug": "request-inspector",
+   "name": "elements-request-inspector",
+   "title": "Inspecteur de requête",
+   "description": "Requête et réponse d’un appel de modèle : paramètres, jetons, durée et contenu.",
+   "category": "ia",
+   "file": "ai-request-inspector.tsx",
+   "files": [
+    "ai-request-inspector.tsx"
+   ],
+   "exportName": "AiRequestInspector",
+   "dependencies": [
+    "@radix-ui/react-collapsible",
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-dev"
+  },
+  {
+   "slug": "routing-indicator",
+   "name": "elements-routing-indicator",
+   "title": "Indicateur de routage",
+   "description": "Vers quel agent ou modèle une demande a été envoyée, et pourquoi.",
+   "category": "ia",
+   "file": "ai-routing-indicator.tsx",
+   "files": [
+    "ai-routing-indicator.tsx"
+   ],
+   "exportName": "AiRoutingIndicator",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-agents"
+  },
+  {
+   "slug": "schema-viewer",
+   "name": "elements-schema-viewer",
+   "title": "Visionneuse de schéma",
+   "description": "Champs d’un schéma avec types, contraintes et imbrication.",
+   "category": "dev",
+   "file": "schema-viewer.tsx",
+   "files": [
+    "schema-viewer.tsx"
+   ],
+   "exportName": "SchemaViewer",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-dev"
+  },
+  {
+   "slug": "stream-debugger",
+   "name": "elements-stream-debugger",
+   "title": "Débogueur de flux",
+   "description": "Les morceaux d’une réponse en flux, horodatés, avec leur débit.",
+   "category": "ia",
+   "file": "ai-stream-debugger.tsx",
+   "files": [
+    "ai-stream-debugger.tsx"
+   ],
+   "exportName": "AiStreamDebugger",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-dev"
+  },
+  {
+   "slug": "tool-inspector",
+   "name": "elements-tool-inspector",
+   "title": "Inspecteur d’outil",
+   "description": "Paramètres, résultat et durée d’un appel d’outil, en détail.",
+   "category": "ia",
+   "file": "ai-tool-inspector.tsx",
+   "files": [
+    "ai-tool-inspector.tsx"
+   ],
+   "exportName": "AiToolInspector",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ia-raisonnement"
+  },
+  {
+   "slug": "webhook-tester",
+   "name": "elements-webhook-tester",
+   "title": "Testeur de webhooks",
+   "description": "Envoyer un webhook, voir les livraisons, leurs en-têtes et leur réponse.",
+   "category": "dev",
+   "file": "webhook-tester.tsx",
+   "files": [
+    "webhook-tester.tsx"
+   ],
+   "exportName": "WebhookTester",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "d-dev"
+  }
+ ]
+}

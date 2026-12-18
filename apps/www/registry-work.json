@@ -1,0 +1,552 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dahomey",
+  "homepage": "https://dahomey-design.vercel.app",
+  "items": [
+    {
+      "name": "kanban",
+      "type": "registry:ui",
+      "title": "Kanban board",
+      "description": "A kanban board: cards move within and across columns by mouse, touch or keyboard, or from a Move to menu; each column says whether it takes the card (drop here, limit reached, refused by your rule); work-in-progress limits, folding columns that still take drops, quick add at the foot, announced moves.",
+      "dependencies": [
+        "@dnd-kit/core",
+        "@dnd-kit/sortable",
+        "@dnd-kit/utilities",
+        "@base-ui/react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/work/work-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/work/work-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/work/work-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/work/work-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/work/kanban.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/work/kanban.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Kanban board",
+        "description": "A kanban board: cards move within and across columns by mouse, touch or keyboard, or from a Move to menu; each column says whether it takes the card (drop here, limit reached, refused by your rule); work-in-progress limits, folding columns that still take drops, quick add at the foot, announced moves.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-14",
+        "tags": [
+          "kanban",
+          "board",
+          "drag and drop",
+          "dnd-kit",
+          "tasks",
+          "project"
+        ]
+      }
+    },
+    {
+      "name": "issue-list",
+      "type": "registry:ui",
+      "title": "Issue list",
+      "description": "A grouped issue list: group by status, priority or assignee, fold groups, change status, priority and assignee in place from menus, quick add at the foot of each group, accent-insensitive filter, arrow-key navigation.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/work/work-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/work/work-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/work/work-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/work/work-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/work/issue-list.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/work/issue-list.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Issue list",
+        "description": "A grouped issue list: group by status, priority or assignee, fold groups, change status, priority and assignee in place from menus, quick add at the foot of each group, accent-insensitive filter, arrow-key navigation.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-14",
+        "tags": [
+          "issues",
+          "tasks",
+          "list",
+          "project",
+          "tracker"
+        ]
+      }
+    },
+    {
+      "name": "invoice-editor",
+      "type": "registry:ui",
+      "title": "Invoice editor",
+      "description": "An invoice edited in place: sender, client, number and dates typed on the document; lines with quantity, unit price and tax rate, reordered by handle; live totals with discount and tax per rate; currency, tax mode and discount settings. Integer minor units throughout.",
+      "dependencies": [
+        "@dnd-kit/core",
+        "@dnd-kit/sortable",
+        "@dnd-kit/utilities",
+        "@number-flow/react",
+        "@base-ui/react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/work/work-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/work/work-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/work/work-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/work/work-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/work/invoice-editor.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/work/invoice-editor.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/work/amount.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/work/amount.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/work/currency-input.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/work/currency-input.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Invoice editor",
+        "description": "An invoice edited in place: sender, client, number and dates typed on the document; lines with quantity, unit price and tax rate, reordered by handle; live totals with discount and tax per rate; currency, tax mode and discount settings. Integer minor units throughout.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-14",
+        "tags": [
+          "invoice",
+          "billing",
+          "finance",
+          "editor",
+          "tax",
+          "vat"
+        ]
+      }
+    },
+    {
+      "name": "invoice-pdf",
+      "type": "registry:ui",
+      "title": "Invoice PDF",
+      "description": "The invoice as a real A4 PDF made in the browser with @react-pdf/renderer, loaded on demand: header, client, lines, totals per tax rate, notes, legal mentions and page numbers; every text sanitised; a download button that names the file safely.",
+      "dependencies": [
+        "@react-pdf/renderer",
+        "@base-ui/react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/work/work-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/work/work-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/work/work-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/work/work-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/work/invoice-pdf.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/work/invoice-pdf.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/work/invoice-pdf-document.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/work/invoice-pdf-document.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Invoice PDF",
+        "description": "The invoice as a real A4 PDF made in the browser with @react-pdf/renderer, loaded on demand: header, client, lines, totals per tax rate, notes, legal mentions and page numbers; every text sanitised; a download button that names the file safely.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-14",
+        "tags": [
+          "invoice",
+          "pdf",
+          "export",
+          "billing",
+          "finance"
+        ]
+      }
+    },
+    {
+      "name": "transactions-table",
+      "type": "registry:ui",
+      "title": "Transactions table",
+      "description": "Bank transactions: search, money in or out, category filter, sort by date or amount, rolling totals of what is shown, category menus per row, bulk categorise and CSV export with formula cells neutralised. Exact to the cent.",
+      "dependencies": [
+        "@number-flow/react",
+        "@base-ui/react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/work/work-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/work/work-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/work/work-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/work/work-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/work/transactions-table.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/work/transactions-table.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/work/amount.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/work/amount.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Transactions table",
+        "description": "Bank transactions: search, money in or out, category filter, sort by date or amount, rolling totals of what is shown, category menus per row, bulk categorise and CSV export with formula cells neutralised. Exact to the cent.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-14",
+        "tags": [
+          "transactions",
+          "bank",
+          "table",
+          "finance",
+          "csv",
+          "export"
+        ]
+      }
+    },
+    {
+      "name": "payment-card",
+      "type": "registry:ui",
+      "title": "Payment card",
+      "description": "A payment card previewed live and the form that fills it: network read from the first digits, number grouped as printed, flips to its back for the security code, Luhn, expiry and code checks with messages, browser card autofill. Nothing stored.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/work/work-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/work/work-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/work/work-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/work/work-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/work/payment-card.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/work/payment-card.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Payment card",
+        "description": "A payment card previewed live and the form that fills it: network read from the first digits, number grouped as printed, flips to its back for the security code, Luhn, expiry and code checks with messages, browser card autofill. Nothing stored.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-14",
+        "tags": [
+          "payment",
+          "card",
+          "credit card",
+          "checkout",
+          "form"
+        ]
+      }
+    },
+    {
+      "name": "currency-input",
+      "type": "registry:ui",
+      "title": "Currency input",
+      "description": "A money field holding integer minor units: reads 1 234,56 or 1,234.56 as typed, shows the amount grouped for the language with the currency where it belongs, optional currency menu, arrow steps, bounds checked and said.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/work/work-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/work/work-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/work/work-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/work/work-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/work/currency-input.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/work/currency-input.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Currency input",
+        "description": "A money field holding integer minor units: reads 1 234,56 or 1,234.56 as typed, shows the amount grouped for the language with the currency where it belongs, optional currency menu, arrow steps, bounds checked and said.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-14",
+        "tags": [
+          "currency",
+          "money",
+          "input",
+          "amount",
+          "form"
+        ]
+      }
+    },
+    {
+      "name": "amount",
+      "type": "registry:ui",
+      "title": "Amount",
+      "description": "An amount of money exact to the minor unit, formatted for the language, its digits rolling to each new value (NumberFlow) and still under reduced motion; signs and a signed tone for money in and out; compact notation.",
+      "dependencies": [
+        "@number-flow/react",
+        "@base-ui/react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/work/work-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/work/work-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/work/work-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/work/work-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/work/amount.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/work/amount.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Amount",
+        "description": "An amount of money exact to the minor unit, formatted for the language, its digits rolling to each new value (NumberFlow) and still under reduced motion; signs and a signed tone for money in and out; compact notation.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-14",
+        "tags": [
+          "amount",
+          "money",
+          "number",
+          "animated",
+          "currency"
+        ]
+      }
+    }
+  ]
+}

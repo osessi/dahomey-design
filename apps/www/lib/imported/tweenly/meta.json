@@ -1,0 +1,121 @@
+{
+ "id": "tweenly",
+ "name": "tweenly",
+ "homepage": "https://trytweenly.vercel.app",
+ "licence": {
+  "spdx": "MIT",
+  "copyright": "Copyright (c) 2026 Manjunath Irukulla",
+  "url": "https://github.com/mirukullacode/tweenly/blob/27689ab5727f50f0270e4ebac3235dbec0571eb8/LICENSE"
+ },
+ "page": {
+  "route": "tweenly",
+  "title": "tweenly",
+  "section": "animations",
+  "icon": "tweenly",
+  "lead": "composants animés au ressort : un bouton qui s'ouvre en champ d'inscription, un interrupteur élastique, un timbre-poste qu'on oblitère, une image qui suit le curseur, un graphique en points. Seuls ceux que Dahomey n'avait pas encore."
+ },
+ "preview": {
+  "size": "md",
+  "interactive": true,
+  "categoryWidth": {
+   "champs": 420,
+   "cartes": 460
+  }
+ },
+ "count": 4,
+ "categories": [
+  {
+   "id": "champs",
+   "label": "Champs et interrupteurs",
+   "count": 2
+  },
+  {
+   "id": "cartes",
+   "label": "Cartes et survols",
+   "count": 2
+  }
+ ],
+ "items": [
+  {
+   "slug": "hover-media",
+   "name": "tweenly-hover-media",
+   "title": "Image qui suit le curseur",
+   "description": "Survoler un mot fait apparaître une image qui suit le curseur en s'inclinant.",
+   "category": "cartes",
+   "file": "hover-media/hover-media.tsx",
+   "files": [
+    "hover-media/hover-media.tsx"
+   ],
+   "exportName": "HoverMedia",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-survol"
+  },
+  {
+   "slug": "elastic-switch",
+   "name": "tweenly-elastic-switch",
+   "title": "Interrupteur élastique",
+   "description": "Le curseur s'étire comme une goutte en glissant d'un bord à l'autre, au ressort.",
+   "category": "champs",
+   "file": "elastic-switch/elastic-switch.tsx",
+   "files": [
+    "elastic-switch/elastic-switch.tsx"
+   ],
+   "exportName": "ElasticSwitch",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "f-interrupteurs"
+  },
+  {
+   "slug": "expand-input",
+   "name": "tweenly-expand-input",
+   "title": "Bouton qui s'ouvre en champ d'inscription",
+   "description": "Le bouton « Subscribe » s'étire en champ d'e-mail, envoie, puis confirme avant de revenir.",
+   "category": "champs",
+   "file": "expand-input/expand-input.tsx",
+   "files": [
+    "expand-input/expand-input.tsx"
+   ],
+   "exportName": "ExpandInput",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": false,
+   "preview": true,
+   "usage": "blocs-newsletter"
+  },
+  {
+   "slug": "stamp-card",
+   "name": "tweenly-stamp-card",
+   "title": "Timbre-poste interactif",
+   "description": "Un timbre dentelé qui s'incline au survol et reçoit un cachet « PAID » au clic.",
+   "category": "cartes",
+   "file": "stamp-card/stamp-card.tsx",
+   "files": [
+    "stamp-card/stamp-card.tsx"
+   ],
+   "exportName": "StampCard",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [
+    "use-reduced-motion"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-cartes"
+  }
+ ]
+}

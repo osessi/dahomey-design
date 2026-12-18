@@ -1,0 +1,877 @@
+{
+  "categories": {
+    "temps": "Évolution dans le temps",
+    "comparaison": "Comparaison",
+    "parts": "Parts d'un tout",
+    "distributions": "Distributions",
+    "flux": "Flux et étapes",
+    "relations": "Relations",
+    "hierarchies": "Hiérarchies",
+    "espace": "Cartes et réseaux",
+    "marches": "Marchés",
+    "statistiques": "Statistiques",
+    "progression": "Progression et jauges",
+    "planning": "Planning et calendriers",
+    "mini": "Mini-graphiques et indicateurs",
+    "tableaux": "Tableaux de bord",
+    "primitives": "Kit"
+  },
+  "kinds": {
+    "time": "temps",
+    "comparison": "comparaison",
+    "part": "parts",
+    "distribution": "distributions",
+    "flow": "flux",
+    "relationship": "relations",
+    "hierarchy": "hierarchies",
+    "space": "espace",
+    "markets": "marches",
+    "stats": "statistiques",
+    "progress": "progression",
+    "schedule": "planning",
+    "micro": "mini"
+  },
+  "duplicates": {
+    "basic-line": "line charts of Evil Charts and Dahomey (g-courbes)",
+    "basic-stacked-area": "stacked and expanded areas of Evil Charts",
+    "basic-step-line": "step curves of Evil Charts (line and area)",
+    "basic-combo": "composed charts of Evil Charts (bars and line)",
+    "basic-grouped-bar": "grouped bars of Evil Charts and Dahomey",
+    "basic-horizontal-bar": "horizontal bars of Evil Charts",
+    "basic-stacked-bar-100": "percent bars of Evil Charts",
+    "basic-pie": "pie and donut charts of Evil Charts and Dahomey",
+    "kit-area": "area charts of Evil Charts and Dahomey",
+    "kit-bar-chart": "bar charts of Evil Charts and Dahomey",
+    "kit-radar": "radar charts of Evil Charts and Dahomey",
+    "kit-donut": "donut charts of Evil Charts and Dahomey",
+    "tech-sankey": "Sankey charts of Evil Charts and Dahomey",
+    "bi-calendar": "calendar heatmaps of Evil Charts and Dahomey",
+    "basic-lollipop": "Chartory's lollipop",
+    "basic-range-bar": "Chartory's floating range bars",
+    "sci-parallel-coordinates": "Chartory's parallel coordinates",
+    "sci-ternary": "Chartory's ternary plot",
+    "bi-horizon": "Chartory's horizon chart",
+    "bi-quadrant": "Chartory's quadrant chart",
+    "bi-population-pyramid": "Chartory's age pyramid",
+    "bi-pictogram": "Chartory's Isotype chart",
+    "bi-circle-packing": "Chartory's packed bubbles",
+    "tech-chord": "Chartory's chord diagram",
+    "tech-arc-diagram": "Chartory's arc diagram",
+    "focus-punchcard": "Chartory's punch card",
+    "fin-candlestick": "candlesticks already listed (BJORK, vip/ui)",
+    "fin-order-book": "BJORK's order-book depth",
+    "fin-drawdown": "BJORK's underwater drawdown",
+    "fin-treemap": "treemaps already listed (vip/ui)",
+    "tech-flame-graph": "devl's flame graph",
+    "tech-network": "network graphs already listed",
+    "basic-waterfall": "waterfalls already listed (vip/ui, Dahomey)",
+    "basic-funnel": "funnels already listed (beUI, vip/ui)",
+    "basic-box-plot": "box plots already listed (vip/ui)",
+    "basic-scatter": "scatter plots already listed (vip/ui)",
+    "basic-beeswarm": "vip/ui's swarm plot",
+    "basic-interval": "vip/ui's error bars",
+    "basic-diverging-bar": "diverging bars already listed (Chartory's Likert, vip/ui)",
+    "basic-polar-area": "vip/ui's rose chart",
+    "bi-bullet": "BJORK's bullet charts",
+    "bi-slope": "BJORK's slope chart",
+    "bi-dumbbell": "BJORK's dumbbell chart",
+    "bi-marimekko": "vip/ui's mosaic chart",
+    "bi-forecast-band": "forecast bands already listed",
+    "cohort-triangle": "cohort grids of BJORK and devl",
+    "streamgraph": "streamgraphs already listed",
+    "kit-gauge": "Dahomey's gauge",
+    "kit-ring": "Dahomey's progress ring",
+    "kit-sparkline": "Dahomey's and Hairline's sparklines",
+    "kit-heatmap": "heatmaps already listed (Evil Charts, vip/ui)"
+  },
+  "excluded": {},
+  "category": {},
+  "fr": {
+    "spend-sankey": [
+      "Sankey dépenses vers revenus",
+      "Le ruban de chaque canal s'affine de sa part des dépenses à sa part des revenus attribués : les canaux efficaces s'évasent."
+    ],
+    "journey-flow": [
+      "Parcours d'activation",
+      "Les utilisateurs traversent les étapes d'activation en un seul flux, les abandons se détachent vers des sorties nommées."
+    ],
+    "hex-funnel": [
+      "Entonnoir de résultats en hexagone",
+      "Six pétales pour six issues de consultation, chacun éclairé de l'intérieur selon son nombre."
+    ],
+    "stage-flow": [
+      "Flux d'étapes commerciales",
+      "La valeur du pipeline se resserre d'étape en étape sur le trimestre, les affaires perdues se détachent par-dessous."
+    ],
+    "mrr-bridge": [
+      "Pont de revenu récurrent",
+      "Le revenu mensuel récurrent d'un mois à l'autre en cascade flottante sur axe brisé, mouvement par mouvement."
+    ],
+    "plan-flow": [
+      "Rubans de passage entre formules",
+      "Les comptes qui changent de formule d'un mois à l'autre, à l'échelle du revenu, avec les départs signalés."
+    ],
+    "hiring-pipeline": [
+      "Pipeline de recrutement",
+      "Les postes ouverts en lignes de candidats en points, rangés par étape d'entretien face aux délais cibles."
+    ],
+    "latency-fan": [
+      "Éventail des percentiles de latence",
+      "La médiane au cœur des bandes p75, p90 et p99, face à l'objectif de service et à une fenêtre d'incident."
+    ],
+    "latency-heat": [
+      "Carte de chaleur des latences",
+      "Six heures de requêtes classées par temps de réponse, avec repères de déploiement et bande d'incident."
+    ],
+    "progress-matrix": [
+      "Progression en matrice de points",
+      "Le revenu quotidien en colonnes de cases, la part influencée dans une seconde teinte, face à un objectif pointillé."
+    ],
+    "kit-dot-matrix": [
+      "Matrice de points",
+      "Des valeurs en points empilés, une colonne par période, avec une plage mise en avant ; ici trente jours de revenu."
+    ],
+    "revenue-spend": [
+      "Revenus face aux dépenses",
+      "Revenu attribué et dépenses quotidiennes sur deux axes, avec évènements de campagne et bande de rendement dessous."
+    ],
+    "savings-projection": [
+      "Projection d'épargne",
+      "L'épargne réalisée puis une prévision pointillée dans une bande de confiance qui s'élargit, avec le moment où l'objectif est atteint."
+    ],
+    "headcount-flow": [
+      "Croissance des effectifs",
+      "Les effectifs face au plan sur douze mois, arrivées au-dessus et départs au-dessous d'un axe commun."
+    ],
+    "retention-curves": [
+      "Courbes de rétention",
+      "Rétention nette moyenne du revenu par mois depuis l'inscription, face aux meilleures et aux plus faibles cohortes."
+    ],
+    "kit-tick-bars": [
+      "Barres en traits fins",
+      "De fins traits pour une longue suite de valeurs, qui s'éclairent à partir d'un point choisi."
+    ],
+    "kit-dot-columns": [
+      "Colonnes de points",
+      "Un point par période à sa valeur, avec une bande qui marque la plage habituelle."
+    ],
+    "deal-swarm": [
+      "Essaim des affaires",
+      "Chaque affaire ouverte en cercle : jours dans l'étape en abscisse, étape par couloir, taille selon le montant, couleur selon le risque."
+    ],
+    "tenure-ridgeline": [
+      "Crêtes d'ancienneté",
+      "La répartition des années d'ancienneté par service, avec la médiane marquée."
+    ],
+    "dwell-ridges": [
+      "Crêtes de temps d'attente",
+      "Pour chaque port, combien de conteneurs ont attendu chaque nombre de jours entre déchargement et sortie."
+    ],
+    "dwell-timeline": [
+      "Chronologie des expéditions",
+      "Les expéditions clés sur quatorze jours, découpées en segments d'étape, avec retards, aujourd'hui et arrivées prévues."
+    ],
+    "cashflow-calendar": [
+      "Calendrier de trésorerie",
+      "Un mois d'entrées et de sorties jour par jour, avec paies, factures et solde de chaque semaine."
+    ],
+    "radial-clock": [
+      "Horloge des commandes sur 24 h",
+      "Les commandes par heure aujourd'hui face à la moyenne des quatre derniers mêmes jours, sur un cadran."
+    ],
+    "trace-waterfall": [
+      "Cascade d'une trace",
+      "Les étapes d'une requête sur un axe en millisecondes, l'appel au modèle séparé entre préremplissage et jetons diffusés."
+    ],
+    "flight-timeline": [
+      "Plan de diffusion des campagnes",
+      "Les campagnes du trimestre en barres remplies selon le rythme de budget, avec aujourd'hui et les temps forts commerciaux."
+    ],
+    "lead-sources": [
+      "Radar des sources de contacts",
+      "D'où viennent les consultations : tableau classé à côté d'une forme radar qui change selon la mesure."
+    ],
+    "kit-hatch-columns": [
+      "Colonnes sur pistes hachurées",
+      "De hautes colonnes sur pistes hachurées avec ligne d'objectif et annotations ; ici la part de chacun dans le sprint."
+    ],
+    "eval-radar": [
+      "Radar d'évaluation d'un modèle",
+      "Les six scores d'évaluation d'un modèle candidat sur ceux de la version en service, avec l'écart par axe."
+    ],
+    "product-grid": [
+      "Grille de produits dessinés",
+      "Les meilleures ventes de céramique, chacune dessinée en SVG, avec unités, revenu, stock et tendance."
+    ],
+    "conversion-columns": [
+      "Colonnes de conversion",
+      "La conversion de la consultation à l'intervention par groupe d'actes, avec le nombre de cas et le taux global."
+    ],
+    "org-sunburst": [
+      "Soleil de l'organisation",
+      "Les services et leurs équipes en deux anneaux à l'échelle des effectifs, avec légende liée."
+    ],
+    "kit-waffle": [
+      "Gaufre de répartition",
+      "Cent carrés colorés selon la part ; ici où se trouve chaque conteneur en ce moment."
+    ],
+    "kit-stack-bar": [
+      "Barre de répartition",
+      "Une seule barre partagée en parts ; ici promoteurs, passifs et détracteurs."
+    ],
+    "usage-heatmap": [
+      "Matrice d'usage",
+      "Les jetons de chaque produit répartis par famille de modèles, avec totaux de lignes et de colonnes."
+    ],
+    "kit-segment-meter": [
+      "Jauge en segments",
+      "Un total partagé en hauts segments nommés, le reste hachuré ; ici la capacité d'une équipe."
+    ],
+    "quota-pacing": [
+      "Cadran de rythme des objectifs",
+      "Un arc par commercial face à une aiguille pour le temps écoulé du trimestre : qui est en avance se voit."
+    ],
+    "spend-rings": [
+      "Anneaux de dépenses",
+      "Un anneau par poste de budget, encoché à sa limite, le dépassement continuant en rouge."
+    ],
+    "error-budget": [
+      "Jauge de budget d'erreurs",
+      "Ce qui reste du budget d'erreurs sur trente jours, et la vitesse à laquelle il se consomme."
+    ],
+    "kit-status-strip": [
+      "Bande d'états quotidiens",
+      "Un bloc par jour coloré selon l'état ; ici quatre-vingt-dix jours de disponibilité par service."
+    ],
+    "kit-pill-meter": [
+      "Jauge en pastilles",
+      "Une rangée de pastilles allumées jusqu'à une part, qui se réchauffent ; ici le revenu par acte."
+    ],
+    "kit-radial-bars": [
+      "Barres radiales",
+      "Des arcs concentriques, un par élément, chacun rempli à sa part ; ici les dépenses face au budget."
+    ],
+    "lane-map": [
+      "Carte des routes maritimes en points",
+      "Un monde dessiné en points avec les routes entre ports, à l'échelle du volume et colorées selon l'état."
+    ],
+    "hex-map": [
+      "Carte en tuiles hexagonales",
+      "Le revenu par État sur des tuiles hexagonales égales : les petits territoires se lisent aussi bien que les grands."
+    ],
+    "topology": [
+      "Topologie des services",
+      "Les services en nœuds et les appels en liens, colorés selon l'état, avec le trafic qui circule sur chaque lien."
+    ],
+    "roas-bubbles": [
+      "Bulles de rendement publicitaire",
+      "Dépense des campagnes face au rendement sur échelle logarithmique, bulles à l'échelle du revenu, séparées par l'objectif."
+    ],
+    "meridian-kpis": [
+      "Bande d'indicateurs logistiques",
+      "Cinq chiffres, chacun sur son micro-graphique : modes, ponctualité, attente, gravité et rythme carbone."
+    ],
+    "kit-pulse": [
+      "Pouls en direct",
+      "Une ligne de battement qui dit qu'un chiffre est en direct."
+    ],
+    "sprint-dial": [
+      "Cadran de sprint",
+      "Un cadran gradué sur 270° qui se remplit à une valeur, assez petit pour tenir à côté d'un chiffre."
+    ],
+    "fieldstone-kpis": [
+      "Rangée d'indicateurs de boutique",
+      "Revenu cumulé, ventes horaires, objectif en barre, histogramme du panier moyen et clients fidèles."
+    ],
+    "synapse-kpis": [
+      "Bande d'indicateurs d'exploitation de modèles",
+      "Jetons par heure, dépense face au budget, règle de latence, taux de réussite des évaluations et part du cache."
+    ],
+    "basic-bubble": [
+      "Graphique à bulles",
+      "Un nuage de points dont l'aire des bulles porte une troisième mesure et la couleur une quatrième, avec légende de taille et étiquettes sans chevauchement."
+    ],
+    "basic-kpi-card": [
+      "Carte d'indicateur avec écart",
+      "Un grand chiffre, une pastille d'écart qui sait si une hausse est bonne ou mauvaise, la période de comparaison et une mini-courbe, des mini-barres ou une progression."
+    ],
+    "basic-data-table": [
+      "Tableau avec graphiques en ligne",
+      "Des lignes avec un graphique par type de colonne : barres en cellule, écarts, mini-courbes, cellules de chaleur, badges et progression, en-têtes triables et total."
+    ],
+    "basic-linear-meter": [
+      "Jauge linéaire à seuils",
+      "La progression vers un objectif sur une piste graduée avec zones de seuil, repère de cible et valeur précédente, assez compacte pour un tableau de scores."
+    ],
+    "basic-timeline": [
+      "Frise d'évènements",
+      "Des évènements sur un axe de temps, étiquettes alternées pour ne jamais se chevaucher, périodes en plages et repère d'aujourd'hui."
+    ],
+    "basic-small-multiples": [
+      "Petits multiples",
+      "Un petit panneau de courbe par série dans une grille, échelle commune ou propre, les autres en contexte, dernière valeur et écart."
+    ],
+    "fin-yield-curve": [
+      "Courbe des taux",
+      "La structure par terme du jour face à il y a un mois et un an, avec l'inversion ombrée et l'écart 2-10 ans signalé."
+    ],
+    "fin-vol-surface": [
+      "Surface de volatilité",
+      "La volatilité implicite par prix d'exercice et échéance en grille de contours, liée au sourire de chaque échéance et à la structure à la monnaie."
+    ],
+    "fin-correlation": [
+      "Matrice de corrélation",
+      "Les corrélations deux à deux de douze actifs, regroupées pour rapprocher les marchés liés, chaque marque à l'échelle de la force du lien."
+    ],
+    "fin-monthly-returns": [
+      "Tableau des rendements mensuels",
+      "Une grille année par mois de rendements en cellules divergentes, avec le cumul de l'année, la référence et un mode d'excédent."
+    ],
+    "fin-option-payoff": [
+      "Diagramme de gain d'options",
+      "Le profit d'une stratégie d'options à plusieurs jambes selon le prix du sous-jacent, à l'échéance et aujourd'hui, avec points morts et gains extrêmes."
+    ],
+    "sci-spectrogram": [
+      "Spectrogramme",
+      "La puissance temps-fréquence en dB, avec harmoniques annotées et bandes de repère, pour repérer tons, balayages et résonances."
+    ],
+    "sci-raincloud": [
+      "Graphique en nuage de pluie",
+      "Demi-violon, boîte à moustaches et points bruts par groupe sur une ligne : la forme, le résumé et chaque observation à la fois."
+    ],
+    "sci-histogram-density": [
+      "Histogramme avec densité",
+      "Un histogramme avec sa densité de noyau, une loi normale ajustée, les queues de quantiles et un encadré de résumé."
+    ],
+    "sci-kaplan-meier": [
+      "Courbes de survie de Kaplan-Meier",
+      "Courbes de survie avec bandes de confiance, censures, médianes, test du log-rank et effectifs à risque sous l'axe."
+    ],
+    "sci-forest-plot": [
+      "Graphique en forêt",
+      "Les estimations des études à l'échelle de leur poids avec le losange combiné, un tableau et une note d'hétérogénéité : le résumé d'une méta-analyse."
+    ],
+    "sci-regression-scatter": [
+      "Nuage avec régression",
+      "Un nuage groupé avec ajustement des moindres carrés, bandes de confiance et de prédiction, densités marginales et équation."
+    ],
+    "sci-hexbin": [
+      "Densité en hexagones",
+      "Des milliers de points regroupés en hexagones sur une rampe de couleur avec contours de densité, quand le nuage est trop dense."
+    ],
+    "sci-qq-plot": [
+      "Diagramme quantile-quantile",
+      "Quantiles de l'échantillon face aux quantiles normaux avec droite de référence, enveloppe à 95 % et tests de normalité."
+    ],
+    "sci-bland-altman": [
+      "Diagramme de Bland-Altman",
+      "L'accord entre deux méthodes de mesure : différence selon la moyenne, biais, limites d'accord et leurs bandes de confiance."
+    ],
+    "sci-dose-response": [
+      "Courbe dose-réponse",
+      "Ajustements logistiques à quatre paramètres sur axe de concentration logarithmique, barres d'erreur, bandes de confiance et CE50."
+    ],
+    "sci-volcano": [
+      "Graphique en volcan",
+      "Le changement d'expression face à la significativité pour chaque gène, avec seuils, nombre de hausses et de baisses et meilleurs résultats nommés."
+    ],
+    "sci-manhattan": [
+      "Graphique de Manhattan",
+      "Les p-valeurs d'association de chaque variant le long du génome, avec seuils de significativité, loci nommés et panneau Q-Q."
+    ],
+    "sci-clustered-heatmap": [
+      "Carte de chaleur regroupée",
+      "Une matrice réordonnée par regroupement hiérarchique des lignes et colonnes, avec dendrogrammes et bandes d'annotation."
+    ],
+    "sci-pca-biplot": [
+      "Biplot d'analyse en composantes principales",
+      "Les scores colorés par groupe avec ellipses à 95 %, flèches des variables et bande des valeurs propres."
+    ],
+    "sci-roc-pr": [
+      "Courbes ROC et précision-rappel",
+      "Courbes ROC ou précision-rappel pour jusqu'à quatre classifieurs, avec aires sous la courbe et seuil déplaçable."
+    ],
+    "sci-confusion-matrix": [
+      "Matrice de confusion",
+      "Matrice annotée en nombres ou en parts, diagonale mise en avant, précision, rappel et F1 par classe en marge."
+    ],
+    "sci-contour-density": [
+      "Densité en courbes de niveau",
+      "Une densité à deux dimensions en bandes de contour, avec contours par groupe et bandes de densité marginales."
+    ],
+    "sci-upset": [
+      "Graphique UpSet",
+      "Les intersections d'ensembles au-delà d'un diagramme de Venn : barres de taille au-dessus d'une matrice de points."
+    ],
+    "bi-bump": [
+      "Graphique de classement",
+      "Les rangs sur huit trimestres en couloirs lissés : qui monte, qui recule et quand l'ordre change."
+    ],
+    "bi-pareto": [
+      "Diagramme de Pareto",
+      "Les causes triées de la plus grande à la plus petite avec la part cumulée sur un second axe, les quelques causes essentielles ombrées."
+    ],
+    "bi-control-chart": [
+      "Carte de contrôle",
+      "Un processus mesuré jour après jour face à sa ligne centrale et à ses limites, avec les violations de règles signalées."
+    ],
+    "bi-variance": [
+      "Graphique d'écarts",
+      "Réalisé et prévision face au plan et à l'année précédente par période, écarts absolus en barres et relatifs en épingles."
+    ],
+    "bi-tornado": [
+      "Graphique en tornade",
+      "Chaque variable d'un modèle déplacée seule de sa valeur basse à haute, en barres de part et d'autre du cas de base, triées par amplitude."
+    ],
+    "bi-decomposition-tree": [
+      "Arbre de décomposition",
+      "Le total d'un indicateur décomposé dimension par dimension, en ouvrant l'élément choisi, avec parts et liens vers le parent."
+    ],
+    "bi-choropleth": [
+      "Carte choroplèthe",
+      "Pays ou régions remplis selon une valeur, en classes par quantiles, intervalles égaux ou continues."
+    ],
+    "bi-symbol-map": [
+      "Carte à symboles proportionnels",
+      "Des cercles à l'échelle de la valeur sur les villes ou les centres de régions, sur un fond de carte discret."
+    ],
+    "tech-gantt": [
+      "Gantt avec dépendances",
+      "Un plan de projet avec flèches de dépendance et chemin critique calculé : quelle tâche en retard décale la livraison."
+    ],
+    "tech-dendrogram": [
+      "Dendrogramme radial",
+      "Une hiérarchie en arbre radial, toutes les feuilles sur l'anneau extérieur, pour les taxonomies trop larges."
+    ],
+    "tech-wind-rose": [
+      "Rose des vents",
+      "La fréquence de chaque direction, empilée par bande de vitesse sur une grille polaire, avec le vent dominant."
+    ],
+    "tech-burndown": [
+      "Graphique d'avancement de sprint",
+      "Le travail restant par jour face à une ligne idéale qui ne descend que les jours ouvrés, avec changements de périmètre et projection."
+    ],
+    "tech-cumulative-flow": [
+      "Diagramme de flux cumulé",
+      "Le nombre d'éléments dans chaque état jour par jour, avec travail en cours, débit et temps de cycle."
+    ],
+    "tech-latency-cdf": [
+      "Fonction de répartition des latences",
+      "Répartition empirique des latences pour jusqu'à quatre séries, ou complémentaire en échelle logarithmique, avec repères p50 à p99,9."
+    ],
+    "tech-adjacency-matrix": [
+      "Matrice d'adjacence",
+      "Chaque nœud en ligne et en colonne, chaque cellule un lien ombré selon son poids, avec plusieurs ordres de tri."
+    ],
+    "dashboard-orbit": [
+      "Espace d'équipe produit",
+      "Capacité du sprint, charge et débit d'une équipe produit : jauge de capacité, colonnes hachurées, avancement."
+    ],
+    "dashboard-lumen": [
+      "Conversion des consultations d'une clinique",
+      "Où une clinique gagne et perd ses patients, par acte et par conseiller : entonnoir hexagonal, radar des sources, colonnes de conversion."
+    ],
+    "dashboard-hearth": [
+      "Budget du foyer",
+      "Un tableau de budget familial partagé avec factures, objectifs et rythme de trésorerie."
+    ],
+    "dashboard-beacon": [
+      "Objectifs d'activation",
+      "Accueil des utilisateurs piloté par le produit : parcours, relances et revenu influencé, avec un agent."
+    ],
+    "dashboard-meridian": [
+      "Tour de contrôle du fret",
+      "Fret maritime et routier en direct : routes, temps d'attente, transporteurs et exceptions."
+    ],
+    "dashboard-recur": [
+      "Indicateurs de revenu récurrent",
+      "Le revenu d'abonnement d'un logiciel B2B : mouvements, cohortes et passages entre formules."
+    ],
+    "dashboard-sentinel": [
+      "Santé des services",
+      "Observabilité d'une plateforme de paiement : latence, budgets d'erreurs et incidents."
+    ],
+    "dashboard-cadence": [
+      "Pipeline commercial",
+      "Le pipeline du trimestre d'une équipe commerciale : flux d'étapes, rythme des objectifs et vitesse des affaires."
+    ],
+    "dashboard-atrium": [
+      "Vue d'ensemble des équipes",
+      "Effectifs, recrutement et engagement d'une entreprise de 400 personnes."
+    ],
+    "dashboard-fieldstone": [
+      "Performance d'une boutique",
+      "La boutique en ligne d'une marque d'objets pour la maison : commandes par heure, produits et régions."
+    ],
+    "dashboard-halo": [
+      "Performance des campagnes",
+      "Marketing payant et propre : dépenses vers revenus par canal, rendement et créations."
+    ],
+    "dashboard-synapse": [
+      "Exploitation des modèles",
+      "L'usage de modèles de langage à travers les produits : jetons, coût, percentiles de latence et évaluations."
+    ]
+  },
+  "names": [],
+  "raw": [
+    [
+      "GithubMark as Github, SlackMark as Slack",
+      "RepoMark as Repo, ChatMark as Chat"
+    ],
+    [
+      "icon={Github}",
+      "icon={Repo}"
+    ],
+    [
+      "icon={Slack}",
+      "icon={Chat}"
+    ],
+    [
+      "\"Connect GitHub\"",
+      "\"Connect repository\""
+    ],
+    [
+      "\"Connect Slack\"",
+      "\"Connect team chat\""
+    ],
+    [
+      "'YouTube pre-roll · Cleanser'",
+      "'Video pre-roll · Cleanser'"
+    ],
+    [
+      "'YouTube pre-roll'",
+      "'Video pre-roll'"
+    ],
+    [
+      "'Mobile app (iOS and Android)'",
+      "'Mobile apps'"
+    ],
+    [
+      "'Integrations: Slack, Jira and Salesforce'",
+      "'Integrations with other tools'"
+    ],
+    [
+      "'Managed Postgres'",
+      "'Managed database'"
+    ],
+    [
+      "Postgres",
+      "Database"
+    ],
+    [
+      "{ id: 'BTC', name: 'Bitcoin' }",
+      "{ id: 'NOVA', name: 'Nova index' }"
+    ],
+    [
+      "{ id: 'ETH', name: 'Ether' }",
+      "{ id: 'ORBA', name: 'Orba index' }"
+    ],
+    [
+      "title=\"ETH-USD depth\"",
+      "title=\"NOVA-XOF depth\""
+    ],
+    [
+      "base=\"ETH\" quote=\"USD\"",
+      "base=\"NOVA\" quote=\"XOF\""
+    ],
+    [
+      "e.g. 'ETH' and 'USD'",
+      "e.g. 'NOVA' and 'XOF'"
+    ],
+    [
+      "a GitHub-style year",
+      "a contribution-style year"
+    ]
+  ],
+  "filePatches": {
+    "dashboards/orbit/index.tsx": [
+      [
+        "'radial-gradient(60% 90% at 15% 20%, var(--destructive) 0%, transparent 60%), radial-gradient(50% 80% at 85% 25%, var(--primary) 0%, transparent 60%), radial-gradient(70% 90% at 60% 90%, var(--brand-2) 0%, transparent 60%), linear-gradient(120deg, var(--brand-2), var(--primary) 55%, var(--primary))',",
+        "'var(--primary)',"
+      ]
+    ]
+  },
+  "categorySize": {
+    "tableaux": "lg"
+  },
+  "categoryWidth": {
+    "tableaux": 1280,
+    "mini": 720
+  },
+  "categoryFrame": {
+    "tableaux": [
+      1280,
+      860
+    ]
+  },
+  "people": {
+    "first": {
+      "Ada": "Adjoa",
+      "Aiko": "Aïcha",
+      "Alex": "Akpé",
+      "Amara": "Alban",
+      "Anouk": "Amélie",
+      "Arjun": "Anani",
+      "Astrid": "Arnaud",
+      "Ben": "Assiba",
+      "Camille": "Aurore",
+      "Chidi": "Basile",
+      "Clara": "Bénédicte",
+      "Dana": "Brice",
+      "Daniel": "Carine",
+      "Diego": "Cédric",
+      "Ebba": "Chimène",
+      "Elena": "Clémence",
+      "Elias": "Coffi",
+      "Elin": "Damien",
+      "Erik": "Delphine",
+      "Ezra": "Dossa",
+      "Freja": "Edwige",
+      "Freya": "Élodie",
+      "Grace": "Émile",
+      "Greta": "Fifamè",
+      "Hana": "Florent",
+      "Hanna": "Gaëlle",
+      "Hannah": "Gildas",
+      "Henrik": "Hermine",
+      "Ingrid": "Hervé",
+      "Inès": "Honorine",
+      "Iris": "Ignace",
+      "Ivy": "Inès",
+      "Jon": "Irène",
+      "Jonas": "Jacob",
+      "Jules": "Jeanne",
+      "Kenji": "Josué",
+      "Kwame": "Judith",
+      "Leah": "Justin",
+      "Lena": "Kafui",
+      "Linnea": "Koffi",
+      "Liv": "Laure",
+      "Lotte": "Léa",
+      "Luca": "Léon",
+      "Lucas": "Lionel",
+      "Lucía": "Lucie",
+      "Lukas": "Mahouna",
+      "Maja": "Marcel",
+      "Marco": "Mariam",
+      "Marcus": "Mathis",
+      "Margot": "Mawuli",
+      "Mateo": "Mélanie",
+      "Maya": "Modeste",
+      "Mikkel": "Nadège",
+      "Mira": "Nafi",
+      "Niko": "Noël",
+      "Olav": "Océane",
+      "Owen": "Odile",
+      "Paul": "Pascal",
+      "Pia": "Pélagie",
+      "Priya": "Prisca",
+      "Rafael": "Rachid",
+      "Ravi": "Rébecca",
+      "Rhea": "Rodrigue",
+      "Rory": "Romaric",
+      "Ruth": "Ruth",
+      "Saga": "Salimata",
+      "Sanna": "Sènami",
+      "Sara": "Sylvie",
+      "Sigrid": "Théo",
+      "Sofia": "Ulrich",
+      "Sofía": "Valère",
+      "Theo": "Victor",
+      "Tobias": "Yannick",
+      "Tom": "Yasmine",
+      "Tomas": "Zinsou",
+      "Tomás": "Adjoa",
+      "Wen": "Aïcha"
+    },
+    "last": {
+      "Aalto": "Adjovi",
+      "Adeyemi": "Ahoyo",
+      "Alvarez": "Akakpo",
+      "Arnaud": "Alapini",
+      "Asante": "Amoussou",
+      "Bauer": "Assogba",
+      "Bellini": "Avocè",
+      "Berg": "Azonhiho",
+      "Brandt": "Bankolé",
+      "Brenner": "Capo",
+      "Callahan": "Chabi",
+      "Chen": "Dagba",
+      "Costa": "Fagla",
+      "Dahl": "Gbaguidi",
+      "Diallo": "Glèlè",
+      "Eklund": "Hounkpè",
+      "Ellis": "Houngbo",
+      "Eriksen": "Kakpo",
+      "Ferreira": "Kiki",
+      "Ferri": "Kossou",
+      "Hadley": "Lalèyè",
+      "Hale": "Lokossou",
+      "Halvorsen": "Mensah",
+      "Holm": "Orou",
+      "Ibsen": "Oké",
+      "Johansson": "Quenum",
+      "Kapoor": "Sagbo",
+      "Kim": "Soglo",
+      "Klein": "Tossou",
+      "Kobayashi": "Wabi",
+      "Koskinen": "Wologuèdè",
+      "Kowal": "Yessoufou",
+      "Kowalski": "Zannou",
+      "Laine": "Zinsou",
+      "Laurent": "Adanlé",
+      "Lind": "Affo",
+      "Lindgren": "Akplogan",
+      "Lindqvist": "Dégbé",
+      "Lund": "Doussou",
+      "Marchetti": "Gnonlonfoun",
+      "Mehta": "Hessou",
+      "Mendel": "Houéto",
+      "Mendes": "Adjovi",
+      "Morel": "Agbo",
+      "Moretti": "Akakpo",
+      "Morita": "Alapini",
+      "Moss": "Amoussou",
+      "Nair": "Assogba",
+      "Natarajan": "Avocè",
+      "Navarro": "Azonhiho",
+      "Novak": "Bankolé",
+      "Nwosu": "Bio",
+      "Nyberg": "Capo",
+      "Obi": "Dagba",
+      "Okafor": "Dossou",
+      "Ortega": "Gbaguidi",
+      "Osei": "Hounkpè",
+      "Park": "Houngbo",
+      "Prado": "Kakpo",
+      "Pryce": "Kiki",
+      "Raman": "Kpadonou",
+      "Reyes": "Lalèyè",
+      "Romero": "Mensah",
+      "Roux": "Noudéhou",
+      "Ruiz": "Oké",
+      "Russo": "Sagbo",
+      "Salvatierra": "Sanni",
+      "Sato": "Tossou",
+      "Solberg": "Wologuèdè",
+      "Strand": "Yessoufou",
+      "Sørensen": "Zannou",
+      "Tanabe": "Adanlé",
+      "Viklund": "Ahouansou",
+      "Visser": "Affo",
+      "Vogel": "Akplogan",
+      "Weber": "Boko",
+      "Whitaker": "Dégbé",
+      "Whitfield": "Doussou",
+      "Whitlock": "Gnonlonfoun",
+      "Zhou": "Hessou"
+    },
+    "pairs": [
+      "Ada Kim",
+      "Ada Ruiz",
+      "Aiko Tanabe",
+      "Alex Kim",
+      "Amara Diallo",
+      "Amara Nwosu",
+      "Amara Okafor",
+      "Amara Osei",
+      "Anouk Visser",
+      "Arjun Mehta",
+      "Astrid Nyberg",
+      "Ben Asante",
+      "Ben Kowalski",
+      "Camille Laurent",
+      "Camille Roux",
+      "Chidi Okafor",
+      "Clara Ibsen",
+      "Clara Johansson",
+      "Dana Whitfield",
+      "Dana Whitlock",
+      "Daniel Okafor",
+      "Diego Alvarez",
+      "Diego Navarro",
+      "Diego Salvatierra",
+      "Ebba Lund",
+      "Elena Russo",
+      "Elias Brandt",
+      "Elin Berg",
+      "Erik Nyberg",
+      "Ezra Mendel",
+      "Freja Lindgren",
+      "Freya Dahl",
+      "Grace Whitaker",
+      "Greta Holm",
+      "Hana Kobayashi",
+      "Hana Sato",
+      "Hanna Viklund",
+      "Hannah Moss",
+      "Hannah Whitlock",
+      "Henrik Dahl",
+      "Ingrid Halvorsen",
+      "Ingrid Solberg",
+      "Ingrid Sørensen",
+      "Inès Laurent",
+      "Inès Morel",
+      "Iris Bauer",
+      "Ivy Chen",
+      "Jon Ortega",
+      "Jonas Eriksen",
+      "Jonas Weber",
+      "Jules Arnaud",
+      "Kenji Morita",
+      "Kwame Asante",
+      "Leah Okafor",
+      "Lena Okafor",
+      "Lena Vogel",
+      "Linnea Nyberg",
+      "Liv Halvorsen",
+      "Lotte Brandt",
+      "Luca Moretti",
+      "Lucas Brandt",
+      "Lucas Ferreira",
+      "Lucía Romero",
+      "Lukas Brandt",
+      "Lukas Brenner",
+      "Maja Nyberg",
+      "Marco Bellini",
+      "Marco Ferri",
+      "Marcus Obi",
+      "Margot Ellis",
+      "Mateo Ruiz",
+      "Maya Chen",
+      "Maya Lindqvist",
+      "Mikkel Strand",
+      "Mira Costa",
+      "Mira Okafor",
+      "Niko Laine",
+      "Olav Nyberg",
+      "Owen Hale",
+      "Owen Park",
+      "Owen Pryce",
+      "Paul Novak",
+      "Pia Kowal",
+      "Priya Nair",
+      "Priya Natarajan",
+      "Priya Raman",
+      "Rafael Prado",
+      "Ravi Kapoor",
+      "Rhea Kapoor",
+      "Rory Callahan",
+      "Ruth Adeyemi",
+      "Saga Eklund",
+      "Sanna Koskinen",
+      "Sara Mendes",
+      "Sigrid Aalto",
+      "Sofia Brandt",
+      "Sofía Mendes",
+      "Theo Laurent",
+      "Theo Marchetti",
+      "Tobias Klein",
+      "Tom Hadley",
+      "Tomas Lind",
+      "Tomás Ferreira",
+      "Tomás Reyes",
+      "Wen Zhou"
+    ]
+  }
+}

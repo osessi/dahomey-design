@@ -1,0 +1,675 @@
+{
+ "id": "caliperui",
+ "name": "Caliper UI",
+ "homepage": "https://caliperui.site",
+ "licence": {
+  "spdx": "MIT",
+  "copyright": "Copyright (c) 2026 Caliper UI",
+  "url": "https://github.com/sarmaasis/caliperui/blob/e1c5dc3ed28e993f4cb187bd6e112076ed1761a2/LICENSE"
+ },
+ "page": {
+  "route": "caliperui",
+  "title": "Caliper UI",
+  "section": "composants",
+  "icon": "caliperui",
+  "lead": "petits instruments animés qui disent un état sans un mot de trop : jauge à bulle, boulier, phase de lune, batterie, signal, bâtons de comptage, touches qui s'affichent. Les éléments gratuits seulement, chacun avec la démo de sa documentation."
+ },
+ "preview": {
+  "size": "md",
+  "interactive": true,
+  "categoryWidth": {
+   "instruments": 420,
+   "compteurs": 420,
+   "interactions": 420,
+   "texte": 460
+  },
+  "categorySize": {}
+ },
+ "count": 25,
+ "categories": [
+  {
+   "id": "instruments",
+   "label": "Jauges et instruments",
+   "count": 7
+  },
+  {
+   "id": "compteurs",
+   "label": "Compteurs et saisie",
+   "count": 6
+  },
+  {
+   "id": "interactions",
+   "label": "Interactions",
+   "count": 8
+  },
+  {
+   "id": "texte",
+   "label": "Texte et défilement",
+   "count": 4
+  }
+ ],
+ "items": [
+  {
+   "slug": "balance-meter",
+   "name": "caliperui-balance-meter",
+   "title": "Niveau à bulle",
+   "description": "Une bulle glisse sur une échelle fine et revient au centre sur un ressort : inclinaison, équilibre ou dérive.",
+   "category": "instruments",
+   "file": "balance-meter.tsx",
+   "files": [
+    "balance-meter.tsx",
+    "lib/cn.ts",
+    "balance-meter.css",
+    "styles/caliper.css"
+   ],
+   "exportName": "BalanceMeter",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "button",
+    "slider"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-indicateurs"
+  },
+  {
+   "slug": "battery-meter",
+   "name": "caliperui-battery-meter",
+   "title": "Jauge de batterie",
+   "description": "La cellule se remplit et se vide avec le niveau ; elle change de couleur sous 20 % puis sous 10 %.",
+   "category": "instruments",
+   "file": "battery-meter.tsx",
+   "files": [
+    "battery-meter.tsx",
+    "lib/cn.ts",
+    "battery-meter.css",
+    "styles/caliper.css"
+   ],
+   "exportName": "BatteryMeter",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "button"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-indicateurs"
+  },
+  {
+   "slug": "bead-counter",
+   "name": "caliperui-bead-counter",
+   "title": "Compteur boulier",
+   "description": "Le compte est le nombre de perles poussées à droite ; une perle pressée glisse et emmène celles d'à côté.",
+   "category": "compteurs",
+   "file": "bead-counter.tsx",
+   "files": [
+    "bead-counter.tsx",
+    "lib/cn.ts",
+    "bead-counter.css",
+    "styles/caliper.css"
+   ],
+   "exportName": "BeadCounter",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-nombres"
+  },
+  {
+   "slug": "boop",
+   "name": "caliperui-boop",
+   "title": "Icône qui sursaute au survol",
+   "description": "L'icône d'un bouton fait un petit bond élastique au survol ou au focus, puis revient.",
+   "category": "interactions",
+   "file": "boop.tsx",
+   "files": [
+    "boop.tsx",
+    "lib/cn.ts",
+    "boop.css",
+    "styles/caliper.css"
+   ],
+   "exportName": "Boop",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "button"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-micro"
+  },
+  {
+   "slug": "char-counter",
+   "name": "caliperui-char-counter",
+   "title": "Compteur de caractères en anneau",
+   "description": "L'anneau se remplit à la frappe, discret jusqu'à l'approche de la limite où il change de couleur et affiche le reste.",
+   "category": "compteurs",
+   "file": "char-counter.tsx",
+   "files": [
+    "char-counter.tsx",
+    "lib/cn.ts",
+    "char-counter.css",
+    "styles/caliper.css"
+   ],
+   "exportName": "CharCounter",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "textarea"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-zones"
+  },
+  {
+   "slug": "cycling-placeholder",
+   "name": "caliperui-cycling-placeholder",
+   "title": "Champ à exemples qui défilent",
+   "description": "L'indication du champ de recherche fait défiler des exemples de ce qu'on peut chercher.",
+   "category": "compteurs",
+   "file": "cycling-placeholder.tsx",
+   "files": [
+    "cycling-placeholder.tsx",
+    "lib/cn.ts",
+    "cycling-placeholder.css",
+    "styles/caliper.css"
+   ],
+   "exportName": "CyclingPlaceholder",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-champs"
+  },
+  {
+   "slug": "diff-text",
+   "name": "caliperui-diff-text",
+   "title": "Texte qui montre ses modifications",
+   "description": "Les mots retirés sont barrés et se resserrent, les mots ajoutés apparaissent surlignés.",
+   "category": "texte",
+   "file": "diff-text.tsx",
+   "files": [
+    "diff-text.tsx",
+    "lib/cn.ts",
+    "lib/diff-lines.ts",
+    "diff-text.css",
+    "styles/caliper.css"
+   ],
+   "exportName": "DiffText",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "button"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "col-historique"
+  },
+  {
+   "slug": "equalizer-bars",
+   "name": "caliperui-equalizer-bars",
+   "title": "Barres d'égaliseur",
+   "description": "Les petites barres qui marquent la piste en cours ; chacune garde son tempo et elles s'arrêtent en pause.",
+   "category": "instruments",
+   "file": "equalizer-bars.tsx",
+   "files": [
+    "equalizer-bars.tsx",
+    "lib/cn.ts",
+    "equalizer-bars.css",
+    "styles/caliper.css"
+   ],
+   "exportName": "EqualizerBars",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "m-lecteurs"
+  },
+  {
+   "slug": "focus-dim",
+   "name": "caliperui-focus-dim",
+   "title": "Groupe qui met en avant l'élément actif",
+   "description": "Les autres éléments s'effacent quand on en survole ou focalise un.",
+   "category": "interactions",
+   "file": "focus-dim.tsx",
+   "files": [
+    "focus-dim.tsx",
+    "lib/cn.ts",
+    "focus-dim.css",
+    "styles/caliper.css"
+   ],
+   "exportName": "FocusDim",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-survol"
+  },
+  {
+   "slug": "gesture-hint",
+   "name": "caliperui-gesture-hint",
+   "title": "Indication de geste",
+   "description": "Un doigt fantôme montre le geste à faire, à la place d'un bloc d'instructions.",
+   "category": "interactions",
+   "file": "gesture-hint.tsx",
+   "files": [
+    "gesture-hint.tsx",
+    "lib/cn.ts",
+    "gesture-hint.css",
+    "styles/caliper.css"
+   ],
+   "exportName": "GestureHint",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "button"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "n-etapes"
+  },
+  {
+   "slug": "key-echo",
+   "name": "caliperui-key-echo",
+   "title": "Touches pressées affichées",
+   "description": "Les touches pressées apparaissent en capuchons qui s'empilent et s'effacent, pour les vidéos et démonstrations.",
+   "category": "interactions",
+   "file": "kbd.tsx",
+   "files": [
+    "kbd.tsx",
+    "key-echo.tsx",
+    "lib/cn.ts",
+    "kbd.css",
+    "key-echo.css",
+    "styles/caliper.css"
+   ],
+   "exportName": "Kbd",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-clavier"
+  },
+  {
+   "slug": "marquee-select",
+   "name": "caliperui-marquee-select",
+   "title": "Sélection au lasso",
+   "description": "On sélectionne plusieurs éléments en traçant un rectangle, comme sur un bureau ; Maj garde la sélection.",
+   "category": "interactions",
+   "file": "marquee-select.tsx",
+   "files": [
+    "lib/cn.ts",
+    "marquee-select.tsx",
+    "marquee-select.css",
+    "styles/caliper.css"
+   ],
+   "exportName": "MarqueeSelect",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-micro"
+  },
+  {
+   "slug": "mood-slider",
+   "name": "caliperui-mood-slider",
+   "title": "Curseur d'humeur",
+   "description": "Un visage suit le curseur : la bouche passe de la moue au sourire et les yeux s'adoucissent.",
+   "category": "compteurs",
+   "file": "mood-slider.tsx",
+   "files": [
+    "lib/cn.ts",
+    "mood-slider.tsx",
+    "mood-slider.css",
+    "styles/caliper.css"
+   ],
+   "exportName": "MoodSlider",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "badge"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-notation"
+  },
+  {
+   "slug": "moon-phase",
+   "name": "caliperui-moon-phase",
+   "title": "Phase de lune",
+   "description": "La lune d'une date, avec son nom de phase et sa part éclairée ; elle tourne quand la date change.",
+   "category": "instruments",
+   "file": "moon-phase.tsx",
+   "files": [
+    "lib/cn.ts",
+    "moon-phase.tsx",
+    "moon-phase.css",
+    "styles/caliper.css"
+   ],
+   "exportName": "MoonPhase",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "button"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-indicateurs"
+  },
+  {
+   "slug": "pin-drop",
+   "name": "caliperui-pin-drop",
+   "title": "Épingle qui tombe",
+   "description": "Au clic, l'épingle tombe sur le point choisi, s'écrase à l'atterrissage et envoie une onde.",
+   "category": "interactions",
+   "file": "pin-drop.tsx",
+   "files": [
+    "lib/cn.ts",
+    "pin-drop.tsx",
+    "pin-drop.css",
+    "styles/caliper.css"
+   ],
+   "exportName": "PinDrop",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "button"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-micro"
+  },
+  {
+   "slug": "push-button",
+   "name": "caliperui-push-button",
+   "title": "Bouton à enfoncer en relief",
+   "description": "La face du bouton repose sur sa tranche, se soulève au survol et descend dessus quand on appuie.",
+   "category": "interactions",
+   "file": "push-button.tsx",
+   "files": [
+    "lib/cn.ts",
+    "push-button.tsx",
+    "push-button.css",
+    "styles/caliper.css"
+   ],
+   "exportName": "PushButton",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-boutons"
+  },
+  {
+   "slug": "scroll-cue",
+   "name": "caliperui-scroll-cue",
+   "title": "Invitation à défiler",
+   "description": "Au pied du premier écran, un point descend dans une souris ou des chevrons coulent vers le bas.",
+   "category": "texte",
+   "file": "scroll-cue.tsx",
+   "files": [
+    "lib/cn.ts",
+    "lib/scroll-view.ts",
+    "scroll-cue.tsx",
+    "scroll-cue.css",
+    "styles/caliper.css"
+   ],
+   "exportName": "ScrollCue",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-defilement"
+  },
+  {
+   "slug": "scroll-top-ring",
+   "name": "caliperui-scroll-top-ring",
+   "title": "Bouton retour en haut à anneau",
+   "description": "L'anneau se remplit à la lecture ; le bouton apparaît passé un seuil et remonte en haut de page.",
+   "category": "texte",
+   "file": "scroll-top-ring.tsx",
+   "files": [
+    "lib/cn.ts",
+    "lib/scroll-view.ts",
+    "scroll-top-ring.tsx",
+    "scroll-top-ring.css",
+    "styles/caliper.css"
+   ],
+   "exportName": "ScrollTopRing",
+   "dependencies": [
+    "clsx",
+    "lucide-react",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "an-defilement"
+  },
+  {
+   "slug": "signal-strength",
+   "name": "caliperui-signal-strength",
+   "title": "Force du signal en quatre barres",
+   "description": "Les barres montent et descendent l'une après l'autre et prennent la couleur de la qualité de connexion.",
+   "category": "instruments",
+   "file": "signal-strength.tsx",
+   "files": [
+    "lib/cn.ts",
+    "signal-strength.tsx",
+    "signal-strength.css",
+    "styles/caliper.css"
+   ],
+   "exportName": "SignalStrength",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "button"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-statuts"
+  },
+  {
+   "slug": "skeleton-morph",
+   "name": "caliperui-skeleton-morph",
+   "title": "Squelette qui devient contenu",
+   "description": "Les blocs de chargement se transforment un à un en vrai contenu au lieu d'être remplacés.",
+   "category": "texte",
+   "file": "skeleton-morph.tsx",
+   "files": [
+    "lib/cn.ts",
+    "skeleton-morph.tsx",
+    "skeleton-morph.css",
+    "styles/caliper.css"
+   ],
+   "exportName": "SkeletonMorph",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "avatar",
+    "button"
+   ],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ch-squelettes"
+  },
+  {
+   "slug": "status-icon",
+   "name": "caliperui-status-icon",
+   "title": "Icône d'état de tâche",
+   "description": "Anneau en tirets pour à faire plus tard, anneau ouvert, anneau qui se remplit en cours, coche quand c'est fait.",
+   "category": "instruments",
+   "file": "status-icon.tsx",
+   "files": [
+    "lib/cn.ts",
+    "status-icon.tsx",
+    "status-icon.css",
+    "styles/caliper.css"
+   ],
+   "exportName": "StatusIcon",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "r-statuts"
+  },
+  {
+   "slug": "status-signal",
+   "name": "caliperui-status-signal",
+   "title": "Voyants d'état de service",
+   "description": "Trois voyants, en panne, dégradé, en bon état : seul celui qui s'applique est allumé.",
+   "category": "instruments",
+   "file": "status-signal.tsx",
+   "files": [
+    "lib/cn.ts",
+    "status-signal.tsx",
+    "status-signal.css",
+    "styles/caliper.css"
+   ],
+   "exportName": "StatusSignal",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "segmented-control"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "r-statuts"
+  },
+  {
+   "slug": "tag-overflow",
+   "name": "caliperui-tag-overflow",
+   "title": "Étiquettes repliées en « +N »",
+   "description": "Les premières étiquettes restent visibles, le reste se range dans un compteur qui les ouvre une à une.",
+   "category": "interactions",
+   "file": "badge.tsx",
+   "files": [
+    "badge.tsx",
+    "lib/cn.ts",
+    "tag-overflow.tsx",
+    "tag-overflow.css",
+    "styles/caliper.css"
+   ],
+   "exportName": "Badge",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "f-etiquettes"
+  },
+  {
+   "slug": "tally-count",
+   "name": "caliperui-tally-count",
+   "title": "Compte en bâtons",
+   "description": "Le compte tracé en bâtons : quatre traits et un barré font cinq, chaque trait se dessine à son tour.",
+   "category": "compteurs",
+   "file": "tally-count.tsx",
+   "files": [
+    "lib/cn.ts",
+    "tally-count.tsx",
+    "tally-count.css",
+    "styles/caliper.css"
+   ],
+   "exportName": "TallyCount",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [
+    "button"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-chiffres"
+  },
+  {
+   "slug": "unit-field",
+   "name": "caliperui-unit-field",
+   "title": "Champ de nombre avec unité",
+   "description": "Changer d'unité convertit la valeur, et le chiffre défile jusqu'au nouveau montant.",
+   "category": "compteurs",
+   "file": "segmented-control.tsx",
+   "files": [
+    "lib/cn.ts",
+    "segmented-control.tsx",
+    "unit-field.tsx",
+    "shared/segmented-plate.css",
+    "segmented-control.css",
+    "unit-field.css",
+    "styles/caliper.css"
+   ],
+   "exportName": "SegmentedControl",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "f-nombres"
+  }
+ ]
+}

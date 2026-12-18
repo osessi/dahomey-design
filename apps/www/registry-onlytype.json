@@ -1,0 +1,3956 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dahomey",
+  "homepage": "https://design.dahomey.dev",
+  "items": [
+    {
+      "name": "ot-core",
+      "type": "registry:ui",
+      "title": "0nlyType core",
+      "description": "0nlyType tokens, the default font pair, the reset and the base pieces, with a Tailwind v4 theme bridge.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/lib/utils.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/lib/utils.ts"
+        },
+        {
+          "path": "registry/dahomey/onlytype/lib/chart-index.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/lib/chart-index.ts"
+        },
+        {
+          "path": "registry/dahomey/onlytype/lib/menu-room.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/lib/menu-room.ts"
+        },
+        {
+          "path": "registry/dahomey/onlytype/lib/number.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/lib/number.ts"
+        },
+        {
+          "path": "registry/dahomey/onlytype/lib/refs.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/lib/refs.ts"
+        },
+        {
+          "path": "registry/dahomey/onlytype/lib/roll.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/lib/roll.ts"
+        },
+        {
+          "path": "registry/dahomey/onlytype/lib/rove.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/lib/rove.ts"
+        },
+        {
+          "path": "registry/dahomey/onlytype/lib/use-digit-roll.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/lib/use-digit-roll.ts"
+        },
+        {
+          "path": "registry/dahomey/onlytype/lib/use-form-presentation.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/lib/use-form-presentation.ts"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/tokens.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/tokens.css"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/fonts.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/fonts.css"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/base.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/base.css"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/FONT-NOTICES.md",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/FONT-NOTICES.md"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/LICENCE-0nlytype.md",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/LICENCE-0nlytype.md"
+        }
+      ],
+      "meta": {
+        "title": "0nlyType core",
+        "description": "0nlyType tokens, the default font pair, the reset and the base pieces, with a Tailwind v4 theme bridge.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "fondations",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "ot-link",
+      "type": "registry:ui",
+      "title": "Link",
+      "description": "One link: a hairline underline at rest, and pointing at it, focusing it or holding its card open draws a highlighter stroke through the whole word, on from the left and off to the right.",
+      "dependencies": [
+        "@radix-ui/react-slot"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/link.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/link.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Link",
+        "description": "One link: a hairline underline at rest, and pointing at it, focusing it or holding its card open draws a highlighter stroke through the whole word, on from the left and off to the right.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "actions",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar"
+      }
+    },
+    {
+      "name": "ot-meta",
+      "type": "registry:ui",
+      "title": "Meta",
+      "description": "A frame row: small words held apart by hairlines that stretch to fill the row.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/meta.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/meta.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Meta",
+        "description": "A frame row: small words held apart by hairlines that stretch to fill the row.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "typographie",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar"
+      }
+    },
+    {
+      "name": "ot-kbd",
+      "type": "registry:ui",
+      "title": "Kbd",
+      "description": "A key, drawn as the corners of its cap. Pressed, the corners close into the whole cap and it goes down a little.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/kbd.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/kbd.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Kbd",
+        "description": "A key, drawn as the corners of its cap. Pressed, the corners close into the whole cap and it goes down a little.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "actions",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar"
+      }
+    },
+    {
+      "name": "ot-corners",
+      "type": "registry:ui",
+      "title": "Corners",
+      "description": "Four corner marks: a frame that doesn't close.",
+      "dependencies": [
+        "@radix-ui/react-slot"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/corners.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/corners.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Corners",
+        "description": "Four corner marks: a frame that doesn't close.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "mise-en-page",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar"
+      }
+    },
+    {
+      "name": "ot-button",
+      "type": "registry:ui",
+      "title": "Button",
+      "description": "One family of three (a statement in an ink block, a bracket that steps apart, a quiet line that redraws), four heroes for the big call to action (overture, crescendo, stave and ink), and two measures: space and repeat. Nothing moves its neighbours.",
+      "dependencies": [
+        "@radix-ui/react-slot"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json",
+        "https://design.dahomey.dev/r/ot-spinner.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/button.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/button.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/button.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/button.css"
+        }
+      ],
+      "meta": {
+        "title": "Button",
+        "description": "One family of three (a statement in an ink block, a bracket that steps apart, a quiet line that redraws), four heroes for the big call to action (overture, crescendo, stave and ink), and two measures: space and repeat. Nothing moves its neighbours.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "actions",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "ot-spinner",
+      "type": "registry:ui",
+      "title": "Spinner",
+      "description": "The wait, written the way a score writes it: periods, a round, a metronome, a fermata, a breath, a rising chord, or the word itself being inked.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/spinner.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/spinner.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/spinner.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/spinner.css"
+        }
+      ],
+      "meta": {
+        "title": "Spinner",
+        "description": "The wait, written the way a score writes it: periods, a round, a metronome, a fermata, a breath, a rising chord, or the word itself being inked.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "retours",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "ot-checkbox",
+      "type": "registry:ui",
+      "title": "Checkbox",
+      "description": "No box. The words are the control, and checking strikes them through in the accent.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json",
+        "https://design.dahomey.dev/r/ot-fraction.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/checkbox.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/checkbox.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/checkbox.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/checkbox.css"
+        }
+      ],
+      "meta": {
+        "title": "Checkbox",
+        "description": "No box. The words are the control, and checking strikes them through in the accent.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "formulaires",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "ot-fraction",
+      "type": "registry:ui",
+      "title": "Fraction",
+      "description": "A count set as a display fraction: yours large in italic, the total small beside it, a pen stroke between. A changed number turns over.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/fraction.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/fraction.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Fraction",
+        "description": "A count set as a display fraction: yours large in italic, the total small beside it, a pen stroke between. A changed number turns over.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "donnees",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar"
+      }
+    },
+    {
+      "name": "ot-radio-group",
+      "type": "registry:ui",
+      "title": "Radio group",
+      "description": "Words in a row. The one you choose turns italic, because it's yours now. One dot glides beneath it along a slur, or the italic itself slides through the words to it and sets a full stop after it. A ballot cross can be written after it, or, in a heavy column, its italic swells.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/radio-group.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/radio-group.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/radio-group.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/radio-group.css"
+        }
+      ],
+      "meta": {
+        "title": "Radio group",
+        "description": "Words in a row. The one you choose turns italic, because it's yours now. One dot glides beneath it along a slur, or the italic itself slides through the words to it and sets a full stop after it. A ballot cross can be written after it, or, in a heavy column, its italic swells.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "formulaires",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "ot-dial",
+      "type": "registry:ui",
+      "title": "Dial",
+      "description": "A number you turn to. The arc sets a few on a half circle and rolls to your choice; the tuner is a long scale on the rim of a wheel you turn by hand, by scroll or by key, and your number reads above it in italic. Dynamics sets the number at the size of its loudness, from niente to fff; the tumbler sets a whole number figure by figure, like the wheels of a lock.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/dial.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/dial.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/dial.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/dial.css"
+        }
+      ],
+      "meta": {
+        "title": "Dial",
+        "description": "A number you turn to. The arc sets a few on a half circle and rolls to your choice; the tuner is a long scale on the rim of a wheel you turn by hand, by scroll or by key, and your number reads above it in italic. Dynamics sets the number at the size of its loudness, from niente to fff; the tumbler sets a whole number figure by figure, like the wheels of a lock.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "formulaires",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "ot-picks",
+      "type": "registry:ui",
+      "title": "Picks",
+      "description": "A list of choices that carry their own content. The one you took turns italic, and either a dot slides to it along a plucked string its initial hangs in the margin like a rubricated capital, its name lies faint behind the list, or two registration crosses mark its corners.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/picks.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/picks.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/picks.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/picks.css"
+        }
+      ],
+      "meta": {
+        "title": "Picks",
+        "description": "A list of choices that carry their own content. The one you took turns italic, and either a dot slides to it along a plucked string its initial hangs in the margin like a rubricated capital, its name lies faint behind the list, or two registration crosses mark its corners.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "formulaires",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "ot-switch",
+      "type": "registry:ui",
+      "title": "Switch",
+      "description": "A sentence whose last word you can change. The state rolls between on and off in italic, and the full stop answers: a dot when on, a ring when off.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/switch.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/switch.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/switch.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/switch.css"
+        }
+      ],
+      "meta": {
+        "title": "Switch",
+        "description": "A sentence whose last word you can change. The state rolls between on and off in italic, and the full stop answers: a dot when on, a ring when off.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "formulaires",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "ot-slider",
+      "type": "registry:ui",
+      "title": "Slider",
+      "description": "A ruler with a hand. The value is drawn as a dimension from zero with your number in italic in the gap, or runs through the label's spread letters, or makes the label as loud as the value.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/slider.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/slider.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/slider.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/slider.css"
+        }
+      ],
+      "meta": {
+        "title": "Slider",
+        "description": "A ruler with a hand. The value is drawn as a dimension from zero with your number in italic in the gap, or runs through the label's spread letters, or makes the label as loud as the value.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "formulaires",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "ot-field",
+      "type": "registry:ui",
+      "title": "Field",
+      "description": "No box, only a baseline. Your words arrive in italic, focus draws the accent from where you touched, and an error hangs from the line as a callout. Or your words are overprinted on a heavy label, or signed on a form's line.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/field.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/field.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/field.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/field.css"
+        }
+      ],
+      "meta": {
+        "title": "Field",
+        "description": "No box, only a baseline. Your words arrive in italic, focus draws the accent from where you touched, and an error hangs from the line as a callout. Or your words are overprinted on a heavy label, or signed on a form's line.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "formulaires",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "ot-select",
+      "type": "registry:ui",
+      "title": "Select",
+      "description": "A choice set inside a sentence: the chosen word is yours, italic over a hairline. It can be reset from the last word's letters, or wear the other choices above it as ruby.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/select.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/select.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/select.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/select.css"
+        }
+      ],
+      "meta": {
+        "title": "Select",
+        "description": "A choice set inside a sentence: the chosen word is yours, italic over a hairline. It can be reset from the last word's letters, or wear the other choices above it as ruby.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "formulaires",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "ot-tabs",
+      "type": "registry:ui",
+      "title": "Tabs",
+      "description": "Words with their counts raised. A line inches to the one in view and the count of what's showing sinks into the rule; or the chosen word takes its width from the others; or the rule beside a stack of words opens onto the panel.",
+      "dependencies": [
+        "@radix-ui/react-tabs"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/tabs.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/tabs.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/tabs.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/tabs.css"
+        }
+      ],
+      "meta": {
+        "title": "Tabs",
+        "description": "Words with their counts raised. A line inches to the one in view and the count of what's showing sinks into the rule; or the chosen word takes its width from the others; or the rule beside a stack of words opens onto the panel.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "navigation",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "ot-pagination",
+      "type": "registry:ui",
+      "title": "Pagination",
+      "description": "Numbers with a dot beneath each, weight falling away from the current page and its accent dot; or a folio, the page over its total; the neighbours, by name; every page as a barcode's line; or an alphabet set as one word.",
+      "dependencies": [
+        "@radix-ui/react-slot"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/pagination.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/pagination.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/ui/pagination-barcode.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/pagination-barcode.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/pagination.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/pagination.css"
+        }
+      ],
+      "meta": {
+        "title": "Pagination",
+        "description": "Numbers with a dot beneath each, weight falling away from the current page and its accent dot; or a folio, the page over its total; the neighbours, by name; every page as a barcode's line; or an alphabet set as one word.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "navigation",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "ot-breadcrumb",
+      "type": "registry:ui",
+      "title": "Breadcrumb",
+      "description": "The path, divided by drawn hairlines leaning like slashes; or a stair that ends in the large italic of where you are; or a long path with a full stop for each step left out.",
+      "dependencies": [
+        "@radix-ui/react-slot"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/breadcrumb.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/breadcrumb.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/breadcrumb.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/breadcrumb.css"
+        }
+      ],
+      "meta": {
+        "title": "Breadcrumb",
+        "description": "The path, divided by drawn hairlines leaning like slashes; or a stair that ends in the large italic of where you are; or a long path with a full stop for each step left out.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "navigation",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar"
+      }
+    },
+    {
+      "name": "ot-accordion",
+      "type": "registry:ui",
+      "title": "Accordion",
+      "description": "Questions you open. Ruled off, with a plus that winds into a cross as the question swells into a heading; or run in with their answers like a book's paragraphs; glossed in the outer column; or stood side by side as columns that widen.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/accordion.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/accordion.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/accordion.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/accordion.css"
+        }
+      ],
+      "meta": {
+        "title": "Accordion",
+        "description": "Questions you open. Ruled off, with a plus that winds into a cross as the question swells into a heading; or run in with their answers like a book's paragraphs; glossed in the outer column; or stood side by side as columns that widen.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "mise-en-page",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "ot-rows",
+      "type": "registry:ui",
+      "title": "Rows",
+      "description": "An index of hairline-separated rows. The one you point at reverses out of ink and steps forward with an arrow; or repeats are set as ditto marks; or a ring before each row fills once you have been there.",
+      "dependencies": [
+        "@radix-ui/react-slot"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/rows.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/rows.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/rows.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/rows.css"
+        }
+      ],
+      "meta": {
+        "title": "Rows",
+        "description": "An index of hairline-separated rows. The one you point at reverses out of ink and steps forward with an arrow; or repeats are set as ditto marks; or a ring before each row fills once you have been there.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "mise-en-page",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar"
+      }
+    },
+    {
+      "name": "ot-calendar",
+      "type": "registry:ui",
+      "title": "Calendar",
+      "description": "A month drawn as time, after the \"28 December\" poster: a huge numeral, then a large disc for every day, ink for the days gone, the accent for today, rings for the days to come, and half-moons for the wait. The ruler draws the same month as one measured line; the ghost sets the days against the date huge and faint behind them; the parenthesis runs the month as a line of figures with the wait in parentheses.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/calendar.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/calendar.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/calendar.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/calendar.css"
+        }
+      ],
+      "meta": {
+        "title": "Calendar",
+        "description": "A month drawn as time, after the \"28 December\" poster: a huge numeral, then a large disc for every day, ink for the days gone, the accent for today, rings for the days to come, and half-moons for the wait. The ruler draws the same month as one measured line; the ghost sets the days against the date huge and faint behind them; the parenthesis runs the month as a line of figures with the wait in parentheses.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "formulaires",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "ot-badge",
+      "type": "registry:ui",
+      "title": "Badge",
+      "description": "The one rounded shape: a hairline pill for a tag or a status; or tags written as one list in the italic; or a seal with its legend set round a ring.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/badge.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/badge.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/badge.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/badge.css"
+        }
+      ],
+      "meta": {
+        "title": "Badge",
+        "description": "The one rounded shape: a hairline pill for a tag or a status; or tags written as one list in the italic; or a seal with its legend set round a ring.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "retours",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "ot-note",
+      "type": "registry:ui",
+      "title": "Note",
+      "description": "Marginalia: a dotted term, and a leader line that draws out to its note; or a gloss set over the word; an abbreviation that opens into its words; or a word struck through and rewritten.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/note.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/note.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/note.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/note.css"
+        }
+      ],
+      "meta": {
+        "title": "Note",
+        "description": "Marginalia: a dotted term, and a leader line that draws out to its note; or a gloss set over the word; an abbreviation that opens into its words; or a word struck through and rewritten.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "retours",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "ot-progress",
+      "type": "registry:ui",
+      "title": "Progress",
+      "description": "How far something you started has got: a hairline and an italic percentage, the words themselves inking in, one ring per item, a pair of parentheses closing on the words, or a tally. Done, a full stop lands.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json",
+        "https://design.dahomey.dev/r/ot-fraction.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/progress.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/progress.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/progress.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/progress.css"
+        }
+      ],
+      "meta": {
+        "title": "Progress",
+        "description": "How far something you started has got: a hairline and an italic percentage, the words themselves inking in, one ring per item, a pair of parentheses closing on the words, or a tally. Done, a full stop lands.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "donnees",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "ot-toast",
+      "type": "registry:ui",
+      "title": "Toast",
+      "description": "One line rises from the bottom-left; a fermata held over its last word empties while it stays.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json",
+        "https://design.dahomey.dev/r/ot-button.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/toast.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/toast.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/toast.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/toast.css"
+        }
+      ],
+      "meta": {
+        "title": "Toast",
+        "description": "One line rises from the bottom-left; a fermata held over its last word empties while it stays.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "retours",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar"
+      }
+    },
+    {
+      "name": "ot-dialog",
+      "type": "registry:ui",
+      "title": "Dialog",
+      "description": "The question, set large, with two plain answers. The page holds still behind it.",
+      "dependencies": [
+        "@radix-ui/react-slot"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json",
+        "https://design.dahomey.dev/r/ot-scrollbar.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/dialog.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/dialog.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/dialog.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/dialog.css"
+        }
+      ],
+      "meta": {
+        "title": "Dialog",
+        "description": "The question, set large, with two plain answers. The page holds still behind it.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "mise-en-page",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar",
+        "review": [
+          "gradient",
+          "glass"
+        ]
+      }
+    },
+    {
+      "name": "ot-empty",
+      "type": "registry:ui",
+      "title": "Empty",
+      "description": "An invitation to act, not an apology: what is missing, and the one thing to do about it. Under half a zero, under the score's tacet, or on a page left blank on purpose.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json",
+        "https://design.dahomey.dev/r/ot-button.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/empty.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/empty.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/empty.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/empty.css"
+        }
+      ],
+      "meta": {
+        "title": "Empty",
+        "description": "An invitation to act, not an apology: what is missing, and the one thing to do about it. Under half a zero, under the score's tacet, or on a page left blank on purpose.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "retours",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar"
+      }
+    },
+    {
+      "name": "ot-toggle",
+      "type": "registry:ui",
+      "title": "Toggle",
+      "description": "A word you can hold down. Held, it's yours and turns italic: under a fermata's arc and dot, behind a pen that inks the tenuto's line, with a small note hung beside it, or set on its drawn guides.",
+      "dependencies": [
+        "@radix-ui/react-toggle"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/toggle.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/toggle.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/toggle.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/toggle.css"
+        }
+      ],
+      "meta": {
+        "title": "Toggle",
+        "description": "A word you can hold down. Held, it's yours and turns italic: under a fermata's arc and dot, behind a pen that inks the tenuto's line, with a small note hung beside it, or set on its drawn guides.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "actions",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "ot-toggle-group",
+      "type": "registry:ui",
+      "title": "Toggle group",
+      "description": "Words in a row you can hold down, one or many; held neighbours are tied under one slur or share one pair of parentheses, held words are numbered in the order you held them, or cross into the margin.",
+      "dependencies": [
+        "@radix-ui/react-toggle-group"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/toggle-group.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/toggle-group.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/toggle-group.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/toggle-group.css"
+        }
+      ],
+      "meta": {
+        "title": "Toggle group",
+        "description": "Words in a row you can hold down, one or many; held neighbours are tied under one slur or share one pair of parentheses, held words are numbered in the order you held them, or cross into the margin.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "actions",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar"
+      }
+    },
+    {
+      "name": "ot-button-group",
+      "type": "registry:ui",
+      "title": "Button group",
+      "description": "A set of actions, drawn three ways: one pair of parentheses with hairlines between, a narrow column with a dash hung in the margin, or a list written into the sentence around it.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json",
+        "https://design.dahomey.dev/r/ot-button.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/button-group.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/button-group.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/button-group.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/button-group.css"
+        }
+      ],
+      "meta": {
+        "title": "Button group",
+        "description": "A set of actions, drawn three ways: one pair of parentheses with hairlines between, a narrow column with a dash hung in the margin, or a list written into the sentence around it.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "actions",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "ot-input-group",
+      "type": "registry:ui",
+      "title": "Input group",
+      "description": "Ours in roman, yours in italic, on one line. The accent draws only under the part you type. Or your figure stands large with our words stacked beside it, or an arrow leads from your words to the action.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json",
+        "https://design.dahomey.dev/r/ot-button.json",
+        "https://design.dahomey.dev/r/ot-field.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/input-group.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/input-group.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/input-group.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/input-group.css"
+        }
+      ],
+      "meta": {
+        "title": "Input group",
+        "description": "Ours in roman, yours in italic, on one line. The accent draws only under the part you type. Or your figure stands large with our words stacked beside it, or an arrow leads from your words to the action.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "formulaires",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "ot-input-otp",
+      "type": "registry:ui",
+      "title": "Input OTP",
+      "description": "A one-time code on short baselines, three and three. Digits drop in as you type; whole, the lines ink in turn. Or the code closes up into one figure, or is read back in words under its digits.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json",
+        "https://design.dahomey.dev/r/ot-field.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/input-otp.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/input-otp.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/input-otp.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/input-otp.css"
+        }
+      ],
+      "meta": {
+        "title": "Input OTP",
+        "description": "A one-time code on short baselines, three and three. Digits drop in as you type; whole, the lines ink in turn. Or the code closes up into one figure, or is read back in words under its digits.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "formulaires",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "ot-combobox",
+      "type": "registry:ui",
+      "title": "Combobox",
+      "description": "A field that suggests. Type and the letters you typed are marked in each match, the suggestions arrive in turn, and what you chose sits on the line in italic; with multiple, your choices are written there as one sentence.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json",
+        "https://design.dahomey.dev/r/ot-badge.json",
+        "https://design.dahomey.dev/r/ot-command.json",
+        "https://design.dahomey.dev/r/ot-field.json",
+        "https://design.dahomey.dev/r/ot-popover.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/combobox.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/combobox.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/combobox.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/combobox.css"
+        }
+      ],
+      "meta": {
+        "title": "Combobox",
+        "description": "A field that suggests. Type and the letters you typed are marked in each match, the suggestions arrive in turn, and what you chose sits on the line in italic; with multiple, your choices are written there as one sentence.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "formulaires",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "ot-popover",
+      "type": "registry:ui",
+      "title": "Popover",
+      "description": "A panel hung from what opened it, on a leader line. Escape or a click elsewhere puts it away.",
+      "dependencies": [
+        "@radix-ui/react-popover"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/popover.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/popover.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/popover.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/popover.css"
+        }
+      ],
+      "meta": {
+        "title": "Popover",
+        "description": "A panel hung from what opened it, on a leader line. Escape or a click elsewhere puts it away.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "mise-en-page",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar"
+      }
+    },
+    {
+      "name": "ot-context-menu",
+      "type": "registry:ui",
+      "title": "Context menu",
+      "description": "The same list of words, opened where you pressed and spreading from that point like ink.",
+      "dependencies": [
+        "@radix-ui/react-context-menu"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json",
+        "https://design.dahomey.dev/r/ot-dropdown-menu.json",
+        "https://design.dahomey.dev/r/ot-popover.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/context-menu.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/context-menu.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/context-menu.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/context-menu.css"
+        }
+      ],
+      "meta": {
+        "title": "Context menu",
+        "description": "The same list of words, opened where you pressed and spreading from that point like ink.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "actions",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "ot-dropdown-menu",
+      "type": "registry:ui",
+      "title": "Dropdown menu",
+      "description": "A list of words on the popover panel; the one you point at is marked with the highlighter.",
+      "dependencies": [
+        "@radix-ui/react-dropdown-menu"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json",
+        "https://design.dahomey.dev/r/ot-kbd.json",
+        "https://design.dahomey.dev/r/ot-popover.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/dropdown-menu.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/dropdown-menu.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/dropdown-menu.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/dropdown-menu.css"
+        }
+      ],
+      "meta": {
+        "title": "Dropdown menu",
+        "description": "A list of words on the popover panel; the one you point at is marked with the highlighter.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "actions",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "ot-menubar",
+      "type": "registry:ui",
+      "title": "Menubar",
+      "description": "A frame row of words on a hairline; opening a word folds the line down into a pocket that holds its menu.",
+      "dependencies": [
+        "@radix-ui/react-menubar"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json",
+        "https://design.dahomey.dev/r/ot-dropdown-menu.json",
+        "https://design.dahomey.dev/r/ot-popover.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/menubar.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/menubar.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/menubar.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/menubar.css"
+        }
+      ],
+      "meta": {
+        "title": "Menubar",
+        "description": "A frame row of words on a hairline; opening a word folds the line down into a pocket that holds its menu.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "actions",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "ot-navigation-menu",
+      "type": "registry:ui",
+      "title": "Navigation menu",
+      "description": "Small words open a panel of large names, the scale contrast of a poster; or a contents page with one name set as the headline; or the names opened into the line itself.",
+      "dependencies": [
+        "@radix-ui/react-navigation-menu"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/navigation-menu.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/navigation-menu.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/navigation-menu.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/navigation-menu.css"
+        }
+      ],
+      "meta": {
+        "title": "Navigation menu",
+        "description": "Small words open a panel of large names, the scale contrast of a poster; or a contents page with one name set as the headline; or the names opened into the line itself.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "navigation",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar"
+      }
+    },
+    {
+      "name": "ot-command",
+      "type": "registry:ui",
+      "title": "Command",
+      "description": "What you type is set as large as a headline, in italic. Matches are marked; the chosen row steps forward. Or every row set on one axis at its match, as a mesostic; or the groups run on, as a book's index.",
+      "dependencies": [
+        "@radix-ui/react-dialog",
+        "cmdk"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json",
+        "https://design.dahomey.dev/r/ot-scrollbar.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/command.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/command.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/command.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/command.css"
+        }
+      ],
+      "meta": {
+        "title": "Command",
+        "description": "What you type is set as large as a headline, in italic. Matches are marked; the chosen row steps forward. Or every row set on one axis at its match, as a mesostic; or the groups run on, as a book's index.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "actions",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar",
+        "review": [
+          "gradient",
+          "glass"
+        ]
+      }
+    },
+    {
+      "name": "ot-sidebar",
+      "type": "registry:ui",
+      "title": "Sidebar",
+      "description": "A column of words beside the work. Folded, it becomes a ruler: a numeral for each group, a tick for each link, and the name comes out into the margin when you point at it.",
+      "dependencies": [
+        "@radix-ui/react-slot"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json",
+        "https://design.dahomey.dev/r/ot-button.json",
+        "https://design.dahomey.dev/r/ot-scrollbar.json",
+        "https://design.dahomey.dev/r/ot-sheet.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/sidebar.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/sidebar.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/sidebar.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/sidebar.css"
+        }
+      ],
+      "meta": {
+        "title": "Sidebar",
+        "description": "A column of words beside the work. Folded, it becomes a ruler: a numeral for each group, a tick for each link, and the name comes out into the margin when you point at it.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "navigation",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar"
+      }
+    },
+    {
+      "name": "ot-card",
+      "type": "registry:ui",
+      "title": "Card",
+      "description": "A column under a rule, not a box. Point at it and an ink stroke passes along the rule.",
+      "dependencies": [
+        "@radix-ui/react-slot"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json",
+        "https://design.dahomey.dev/r/ot-meta.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/card.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/card.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/card.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/card.css"
+        }
+      ],
+      "meta": {
+        "title": "Card",
+        "description": "A column under a rule, not a box. Point at it and an ink stroke passes along the rule.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "mise-en-page",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "ot-hover-card",
+      "type": "registry:ui",
+      "title": "Hover card",
+      "description": "Point at a name and wait a moment: a card opens with the name set large and cropped by its edge.",
+      "dependencies": [
+        "@radix-ui/react-hover-card"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/hover-card.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/hover-card.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/hover-card.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/hover-card.css"
+        }
+      ],
+      "meta": {
+        "title": "Hover card",
+        "description": "Point at a name and wait a moment: a card opens with the name set large and cropped by its edge.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "mise-en-page",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar"
+      }
+    },
+    {
+      "name": "ot-tooltip",
+      "type": "registry:ui",
+      "title": "Tooltip",
+      "description": "A whisper in parentheses above the thing it names.",
+      "dependencies": [
+        "@radix-ui/react-tooltip"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/tooltip.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/tooltip.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/tooltip.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/tooltip.css"
+        }
+      ],
+      "meta": {
+        "title": "Tooltip",
+        "description": "A whisper in parentheses above the thing it names.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "mise-en-page",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar"
+      }
+    },
+    {
+      "name": "ot-sheet",
+      "type": "registry:ui",
+      "title": "Sheet",
+      "description": "A page slid in from the edge, its title running up the spine like a book's; or a row that unfolds into its page.",
+      "dependencies": [
+        "@radix-ui/react-slot"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json",
+        "https://design.dahomey.dev/r/ot-dialog.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/sheet.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/sheet.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/sheet.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/sheet.css"
+        }
+      ],
+      "meta": {
+        "title": "Sheet",
+        "description": "A page slid in from the edge, its title running up the spine like a book's; or a row that unfolds into its page.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "mise-en-page",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar",
+        "review": [
+          "glass"
+        ]
+      }
+    },
+    {
+      "name": "ot-drawer",
+      "type": "registry:ui",
+      "title": "Drawer",
+      "description": "A sheet from below, lifted by the fermata's arc. Drag the arc down to put it away.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json",
+        "https://design.dahomey.dev/r/ot-dialog.json",
+        "https://design.dahomey.dev/r/ot-fraction.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/drawer.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/drawer.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/drawer.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/drawer.css"
+        }
+      ],
+      "meta": {
+        "title": "Drawer",
+        "description": "A sheet from below, lifted by the fermata's arc. Drag the arc down to put it away.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "mise-en-page",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar"
+      }
+    },
+    {
+      "name": "ot-collapsible",
+      "type": "registry:ui",
+      "title": "Collapsible",
+      "description": "A list that ends in the rest of itself: the words \"and 4 more\" are the control.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json",
+        "https://design.dahomey.dev/r/ot-button.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/collapsible.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/collapsible.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/collapsible.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/collapsible.css"
+        }
+      ],
+      "meta": {
+        "title": "Collapsible",
+        "description": "A list that ends in the rest of itself: the words \"and 4 more\" are the control.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "mise-en-page",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar"
+      }
+    },
+    {
+      "name": "ot-resizable",
+      "type": "registry:ui",
+      "title": "Resizable",
+      "description": "Panes and the rule between them. Take the rule and it inks; while you hold it, each pane's share is drawn as a dimension.",
+      "dependencies": [
+        "@chenglou/pretext"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/resizable.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/resizable.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/resizable.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/resizable.css"
+        }
+      ],
+      "meta": {
+        "title": "Resizable",
+        "description": "Panes and the rule between them. Take the rule and it inks; while you hold it, each pane's share is drawn as a dimension.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "mise-en-page",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "ot-scroll-area",
+      "type": "registry:ui",
+      "title": "Scroll area",
+      "description": "A rule appears at an edge only while there's more beyond it, and leaves when you reach the end.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json",
+        "https://design.dahomey.dev/r/ot-scrollbar.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/scroll-area.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/scroll-area.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/scroll-area.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/scroll-area.css"
+        }
+      ],
+      "meta": {
+        "title": "Scroll area",
+        "description": "A rule appears at an edge only while there's more beyond it, and leaves when you reach the end.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "mise-en-page",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "ot-scrollbar",
+      "type": "registry:ui",
+      "title": "Scrollbar",
+      "description": "A scrollbar as a ruler: a hairline, a mark where each section begins, and an ink thumb as long as the view.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/scrollbar.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/scrollbar.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/scrollbar.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/scrollbar.css"
+        }
+      ],
+      "meta": {
+        "title": "Scrollbar",
+        "description": "A scrollbar as a ruler: a hairline, a mark where each section begins, and an ink thumb as long as the view.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "mise-en-page",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar"
+      }
+    },
+    {
+      "name": "ot-aspect-ratio",
+      "type": "registry:ui",
+      "title": "Aspect ratio",
+      "description": "A frame kept to a ratio and marked the way a printer marks a crop: short lines outside each corner, never a border.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/aspect-ratio.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/aspect-ratio.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/aspect-ratio.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/aspect-ratio.css"
+        }
+      ],
+      "meta": {
+        "title": "Aspect ratio",
+        "description": "A frame kept to a ratio and marked the way a printer marks a crop: short lines outside each corner, never a border.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "mise-en-page",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "ot-carousel",
+      "type": "registry:ui",
+      "title": "Carousel",
+      "description": "One poster at a time, each name set so large the frame crops it. The count between the arrows rolls the way you travel.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/carousel.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/carousel.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/carousel.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/carousel.css"
+        }
+      ],
+      "meta": {
+        "title": "Carousel",
+        "description": "One poster at a time, each name set so large the frame crops it. The count between the arrows rolls the way you travel.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "mise-en-page",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar"
+      }
+    },
+    {
+      "name": "ot-table",
+      "type": "registry:ui",
+      "title": "Table",
+      "description": "Hairline rows in tabular figures; the column you sort by is set in ink, or set loud; or the row and column you point at cross in ink.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/table.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/table.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/table.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/table.css"
+        }
+      ],
+      "meta": {
+        "title": "Table",
+        "description": "Hairline rows in tabular figures; the column you sort by is set in ink, or set loud; or the row and column you point at cross in ink.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "donnees",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "ot-chart",
+      "type": "registry:ui",
+      "title": "Chart",
+      "description": "Hairlines and dots against one very large number that rolls to the bar you point at.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/chart.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/chart.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/chart.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/chart.css"
+        }
+      ],
+      "meta": {
+        "title": "Chart",
+        "description": "Hairlines and dots against one very large number that rolls to the bar you point at.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "donnees",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "ot-avatar",
+      "type": "registry:ui",
+      "title": "Avatar",
+      "description": "A person is a ring and their initial, in italic, since a name is theirs; or a monogram of both initials; or the given name set to fill one width.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/avatar.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/avatar.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/avatar.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/avatar.css"
+        }
+      ],
+      "meta": {
+        "title": "Avatar",
+        "description": "A person is a ring and their initial, in italic, since a name is theirs; or a monogram of both initials; or the given name set to fill one width.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "retours",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar",
+        "review": [
+          "canvas colours"
+        ]
+      }
+    },
+    {
+      "name": "ot-item",
+      "type": "registry:ui",
+      "title": "Item",
+      "description": "A ledger line: what it is, a dotted leader, what you can do. Point at it and the leader inks across. Or every fifth line numbered in the margin; or the description running along the leader.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/item.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/item.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/item.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/item.css"
+        }
+      ],
+      "meta": {
+        "title": "Item",
+        "description": "A ledger line: what it is, a dotted leader, what you can do. Point at it and the leader inks across. Or every fifth line numbered in the margin; or the description running along the leader.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "retours",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "ot-typography",
+      "type": "registry:ui",
+      "title": "Typography",
+      "description": "Long text, set to be read: it styles plain HTML by element, and punctuation hangs in the margin.",
+      "dependencies": [
+        "@radix-ui/react-slot"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/typography.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/typography.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/typography.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/typography.css"
+        }
+      ],
+      "meta": {
+        "title": "Typography",
+        "description": "Long text, set to be read: it styles plain HTML by element, and punctuation hangs in the margin.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "typographie",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar"
+      }
+    },
+    {
+      "name": "ot-message",
+      "type": "registry:ui",
+      "title": "Message",
+      "description": "No balloons. Of the speech bubble only its tail is left, a leaning hairline. What they wrote is roman; what you wrote sits on the other side, in italic.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json",
+        "https://design.dahomey.dev/r/ot-avatar.json",
+        "https://design.dahomey.dev/r/ot-badge.json",
+        "https://design.dahomey.dev/r/ot-spinner.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/message.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/message.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/message.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/message.css"
+        }
+      ],
+      "meta": {
+        "title": "Message",
+        "description": "No balloons. Of the speech bubble only its tail is left, a leaning hairline. What they wrote is roman; what you wrote sits on the other side, in italic.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "conversation",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar"
+      }
+    },
+    {
+      "name": "ot-marker",
+      "type": "registry:ui",
+      "title": "Marker",
+      "description": "A quiet line in a conversation: a status, where a day begins, where you left off, or how long it went quiet.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/marker.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/marker.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/marker.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/marker.css"
+        }
+      ],
+      "meta": {
+        "title": "Marker",
+        "description": "A quiet line in a conversation: a status, where a day begins, where you left off, or how long it went quiet.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "conversation",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar"
+      }
+    },
+    {
+      "name": "ot-attachment",
+      "type": "registry:ui",
+      "title": "Attachment",
+      "description": "A file's extension is its picture; a ring counts it in and fills to a dot when it's safe.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json",
+        "https://design.dahomey.dev/r/ot-button.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/attachment.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/attachment.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/attachment.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/attachment.css"
+        }
+      ],
+      "meta": {
+        "title": "Attachment",
+        "description": "A file's extension is its picture; a ring counts it in and fills to a dot when it's safe.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "conversation",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar"
+      }
+    },
+    {
+      "name": "ot-thread",
+      "type": "registry:ui",
+      "title": "Thread",
+      "description": "A message scroller that keeps to the latest while you are at the end. Scrolled back, it stays put and counts what is new in an ink pill.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json",
+        "https://design.dahomey.dev/r/ot-marker.json",
+        "https://design.dahomey.dev/r/ot-scroll-area.json",
+        "https://design.dahomey.dev/r/ot-scrollbar.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/thread.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/thread.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/thread.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/thread.css"
+        }
+      ],
+      "meta": {
+        "title": "Thread",
+        "description": "A message scroller that keeps to the latest while you are at the end. Scrolled back, it stays put and counts what is new in an ink pill.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "conversation",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar"
+      }
+    },
+    {
+      "name": "ot-questionnaire",
+      "type": "registry:ui",
+      "title": "Questionnaire",
+      "description": "Questions one at a time, set large. The count rolls and a hairline fills; each question turns in from the side you're heading. At the end your answers are written into one sentence, in italic, arriving word by word.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json",
+        "https://design.dahomey.dev/r/ot-button.json",
+        "https://design.dahomey.dev/r/ot-field.json",
+        "https://design.dahomey.dev/r/ot-fraction.json",
+        "https://design.dahomey.dev/r/ot-radio-group.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/questionnaire.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/questionnaire.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/questionnaire.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/questionnaire.css"
+        }
+      ],
+      "meta": {
+        "title": "Questionnaire",
+        "description": "Questions one at a time, set large. The count rolls and a hairline fills; each question turns in from the side you're heading. At the end your answers are written into one sentence, in italic, arriving word by word.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "formulaires",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar"
+      }
+    },
+    {
+      "name": "ot-alert",
+      "type": "registry:ui",
+      "title": "Alert",
+      "description": "A double bar: in a score, the sign that something changes here.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json",
+        "https://design.dahomey.dev/r/ot-button.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/alert.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/alert.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/alert.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/alert.css"
+        }
+      ],
+      "meta": {
+        "title": "Alert",
+        "description": "A double bar: in a score, the sign that something changes here.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "retours",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "ot-skeleton",
+      "type": "registry:ui",
+      "title": "Skeleton",
+      "description": "Where the words will be: their baselines, the guides a letterer rules for them, or their rhythm. Still until something is loading, and still when motion is off.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/skeleton.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/skeleton.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/skeleton.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/skeleton.css"
+        }
+      ],
+      "meta": {
+        "title": "Skeleton",
+        "description": "Where the words will be: their baselines, the guides a letterer rules for them, or their rhythm. Still until something is loading, and still when motion is off.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "retours",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "ot-date-picker",
+      "type": "registry:ui",
+      "title": "Date picker",
+      "description": "A date inside a sentence, like the select. It opens the month on a leader line; choose a day and it is written into the sentence in italic.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json",
+        "https://design.dahomey.dev/r/ot-calendar.json",
+        "https://design.dahomey.dev/r/ot-field.json",
+        "https://design.dahomey.dev/r/ot-popover.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/date-picker.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/date-picker.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/date-picker.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/date-picker.css"
+        }
+      ],
+      "meta": {
+        "title": "Date picker",
+        "description": "A date inside a sentence, like the select. It opens the month on a leader line; choose a day and it is written into the sentence in italic.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "formulaires",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "ot-activity-feed",
+      "type": "registry:ui",
+      "title": "Activity feed",
+      "description": "A history of what happened, grouped by day: who, what, and a dotted leader to when, on one hairline down the margin. The newest carries the accent; the rest waits behind \"and 4 more\".",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json",
+        "https://design.dahomey.dev/r/ot-avatar.json",
+        "https://design.dahomey.dev/r/ot-collapsible.json",
+        "https://design.dahomey.dev/r/ot-item.json",
+        "https://design.dahomey.dev/r/ot-marker.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/activity-feed.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/activity-feed.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/activity-feed.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/activity-feed.css"
+        }
+      ],
+      "meta": {
+        "title": "Activity feed",
+        "description": "A history of what happened, grouped by day: who, what, and a dotted leader to when, on one hairline down the margin. The newest carries the accent; the rest waits behind \"and 4 more\".",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "donnees",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar"
+      }
+    },
+    {
+      "name": "ot-agent-chat",
+      "type": "registry:ui",
+      "title": "Agent chat",
+      "description": "Talk to an agent. Its words are roman and yours arrive in italic; it asks before it acts, in a question you must answer, and it tells you what it is doing as a sentence that inks in.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json",
+        "https://design.dahomey.dev/r/ot-agent-state.json",
+        "https://design.dahomey.dev/r/ot-attachment.json",
+        "https://design.dahomey.dev/r/ot-button.json",
+        "https://design.dahomey.dev/r/ot-dialog.json",
+        "https://design.dahomey.dev/r/ot-field.json",
+        "https://design.dahomey.dev/r/ot-kbd.json",
+        "https://design.dahomey.dev/r/ot-marker.json",
+        "https://design.dahomey.dev/r/ot-progress.json",
+        "https://design.dahomey.dev/r/ot-radio-group.json",
+        "https://design.dahomey.dev/r/ot-thread.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/agent-chat.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/agent-chat.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/agent-chat.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/agent-chat.css"
+        }
+      ],
+      "meta": {
+        "title": "Agent chat",
+        "description": "Talk to an agent. Its words are roman and yours arrive in italic; it asks before it acts, in a question you must answer, and it tells you what it is doing as a sentence that inks in.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "conversation",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "ot-agent-state",
+      "type": "registry:ui",
+      "title": "Agent state",
+      "description": "Where an agent is, in one quiet line: a ring, a breath, a round, the accent disc or an ink disc, and the word for it.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json",
+        "https://design.dahomey.dev/r/ot-marker.json",
+        "https://design.dahomey.dev/r/ot-spinner.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/agent-state.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/agent-state.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/agent-state.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/agent-state.css"
+        }
+      ],
+      "meta": {
+        "title": "Agent state",
+        "description": "Where an agent is, in one quiet line: a ring, a breath, a round, the accent disc or an ink disc, and the word for it.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "conversation",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar"
+      }
+    },
+    {
+      "name": "ot-area-chart",
+      "type": "registry:ui",
+      "title": "Area chart",
+      "description": "Volume as a barcode: no fill, only hairlines dropped from the line to the baseline at a close, even rhythm.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json",
+        "https://design.dahomey.dev/r/ot-line-chart.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/area-chart.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/area-chart.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/area-chart.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/area-chart.css"
+        }
+      ],
+      "meta": {
+        "title": "Area chart",
+        "description": "Volume as a barcode: no fill, only hairlines dropped from the line to the baseline at a close, even rhythm.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "donnees",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "ot-calligram",
+      "type": "registry:ui",
+      "title": "Calligram",
+      "description": "A paragraph that fills a shape, as Apollinaire's calligrams did: each line is as wide as the shape is at that height, so the outline is only implied. Or it falls as rain, or runs round a frame about one word.",
+      "dependencies": [
+        "@chenglou/pretext"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/calligram.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/calligram.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/calligram.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/calligram.css"
+        }
+      ],
+      "meta": {
+        "title": "Calligram",
+        "description": "A paragraph that fills a shape, as Apollinaire's calligrams did: each line is as wide as the shape is at that height, so the outline is only implied. Or it falls as rain, or runs round a frame about one word.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "typographie",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar"
+      }
+    },
+    {
+      "name": "ot-command-line",
+      "type": "registry:ui",
+      "title": "Command line",
+      "description": "One line to type, on a baseline like a field already filled in. The address recedes, the part that's yours is italic, and copying draws the line in the accent.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json",
+        "https://design.dahomey.dev/r/ot-radio-group.json",
+        "https://design.dahomey.dev/r/ot-source.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/command-line.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/command-line.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/command-line.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/command-line.css"
+        }
+      ],
+      "meta": {
+        "title": "Command line",
+        "description": "One line to type, on a baseline like a field already filled in. The address recedes, the part that's yours is italic, and copying draws the line in the accent.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "actions",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "ot-contour",
+      "type": "registry:ui",
+      "title": "Contour",
+      "description": "A paragraph set to a contour, the way a score draws a swell: each line laid to its own width, so the words taper, open or swell and close.",
+      "dependencies": [
+        "@chenglou/pretext"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/contour.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/contour.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/contour.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/contour.css"
+        }
+      ],
+      "meta": {
+        "title": "Contour",
+        "description": "A paragraph set to a contour, the way a score draws a swell: each line laid to its own width, so the words taper, open or swell and close.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "typographie",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar"
+      }
+    },
+    {
+      "name": "ot-data-table",
+      "type": "registry:ui",
+      "title": "Data table",
+      "description": "Records you narrow with a sentence, sort by pressing a heading (the column turns ink and the rows glide), and page at a folio, or read on as the table ends in the rest of itself.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json",
+        "https://design.dahomey.dev/r/ot-button.json",
+        "https://design.dahomey.dev/r/ot-pagination.json",
+        "https://design.dahomey.dev/r/ot-select.json",
+        "https://design.dahomey.dev/r/ot-table.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/data-table.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/data-table.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/data-table.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/data-table.css"
+        }
+      ],
+      "meta": {
+        "title": "Data table",
+        "description": "Records you narrow with a sentence, sort by pressing a heading (the column turns ink and the rows glide), and page at a folio, or read on as the table ends in the rest of itself.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "donnees",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar"
+      }
+    },
+    {
+      "name": "ot-dropzone",
+      "type": "registry:ui",
+      "title": "Dropzone",
+      "description": "Files, dropped or chosen. The area is only its corner marks, and files carried over it close them in; the sentence is a real file input, and what you hold is listed as attachments.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json",
+        "https://design.dahomey.dev/r/ot-attachment.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/dropzone.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/dropzone.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/dropzone.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/dropzone.css"
+        }
+      ],
+      "meta": {
+        "title": "Dropzone",
+        "description": "Files, dropped or chosen. The area is only its corner marks, and files carried over it close them in; the sentence is a real file input, and what you hold is listed as attachments.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "formulaires",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar"
+      }
+    },
+    {
+      "name": "ot-figure",
+      "type": "registry:ui",
+      "title": "Figure",
+      "description": "A picture cropped to a ratio and marked like a printer's proof, its number, caption and credit set in type underneath or in the margin beside it.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json",
+        "https://design.dahomey.dev/r/ot-aspect-ratio.json",
+        "https://design.dahomey.dev/r/ot-meta.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/figure.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/figure.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/figure.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/figure.css"
+        }
+      ],
+      "meta": {
+        "title": "Figure",
+        "description": "A picture cropped to a ratio and marked like a printer's proof, its number, caption and credit set in type underneath or in the margin beside it.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "mise-en-page",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar"
+      }
+    },
+    {
+      "name": "ot-form",
+      "type": "registry:ui",
+      "title": "Form",
+      "description": "Fields on the grid and one statement button. A failed send gives each field its callout and focuses the first; while sending, the button says so. Or write it as a letter with a postscript, or have it postmarked when it's sent.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json",
+        "https://design.dahomey.dev/r/ot-button.json",
+        "https://design.dahomey.dev/r/ot-field.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/form.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/form.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/form.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/form.css"
+        }
+      ],
+      "meta": {
+        "title": "Form",
+        "description": "Fields on the grid and one statement button. A failed send gives each field its callout and focuses the first; while sending, the button says so. Or write it as a letter with a postscript, or have it postmarked when it's sent.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "formulaires",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar"
+      }
+    },
+    {
+      "name": "ot-gather",
+      "type": "registry:ui",
+      "title": "Gather",
+      "description": "A line whose letters, words or rows start as dust, as the mirrored forme or wound in a coil, and settle into place as it scrolls into view, or step by step with the scroll, then give way to the real text.",
+      "dependencies": [
+        "@chenglou/pretext"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/gather.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/gather.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/gather.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/gather.css"
+        }
+      ],
+      "meta": {
+        "title": "Gather",
+        "description": "A line whose letters, words or rows start as dust, as the mirrored forme or wound in a coil, and settle into place as it scrolls into view, or step by step with the scroll, then give way to the real text.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "typographie",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar"
+      }
+    },
+    {
+      "name": "ot-grid",
+      "type": "registry:ui",
+      "title": "Grid",
+      "description": "A quiet structure behind a section: a faint square grid, or a fine point at each crossing, with a registration cross on each corner and the columns numbered and the rows lettered along the border, like a drafting sheet. It never moves.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/grid.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/grid.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/grid.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/grid.css"
+        }
+      ],
+      "meta": {
+        "title": "Grid",
+        "description": "A quiet structure behind a section: a faint square grid, or a fine point at each crossing, with a registration cross on each corner and the columns numbered and the rows lettered along the border, like a drafting sheet. It never moves.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "mise-en-page",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "ot-line-chart",
+      "type": "registry:ui",
+      "title": "Line chart",
+      "description": "One hairline through the points, a ring on each, against one very large number that rolls to the point you're on.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json",
+        "https://design.dahomey.dev/r/ot-chart.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/line-chart.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/line-chart.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/line-chart.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/line-chart.css"
+        }
+      ],
+      "meta": {
+        "title": "Line chart",
+        "description": "One hairline through the points, a ring on each, against one very large number that rolls to the point you're on.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "donnees",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar"
+      }
+    },
+    {
+      "name": "ot-marquee",
+      "type": "registry:ui",
+      "title": "Marquee",
+      "description": "A band of words that drifts through a clipped frame. Scroll takes over; a small pause word lets it rest.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/marquee.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/marquee.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/marquee.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/marquee.css"
+        }
+      ],
+      "meta": {
+        "title": "Marquee",
+        "description": "A band of words that drifts through a clipped frame. Scroll takes over; a small pause word lets it rest.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "typographie",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar"
+      }
+    },
+    {
+      "name": "ot-measure",
+      "type": "registry:ui",
+      "title": "Measure",
+      "description": "A paragraph whose measure you set by dragging its right edge, with the number of characters a line and a verdict on it.",
+      "dependencies": [
+        "@chenglou/pretext"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/measure.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/measure.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/measure.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/measure.css"
+        }
+      ],
+      "meta": {
+        "title": "Measure",
+        "description": "A paragraph whose measure you set by dragging its right edge, with the number of characters a line and a verdict on it.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "donnees",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar",
+        "review": [
+          "canvas colours",
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "ot-melody",
+      "type": "registry:ui",
+      "title": "Melody",
+      "description": "A sentence set on a stave, each word a note. Point at one and the phrase plays from it; or sing along discs on the staff; or draw the staff only where there are words.",
+      "dependencies": [
+        "@chenglou/pretext"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/melody.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/melody.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/melody.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/melody.css"
+        }
+      ],
+      "meta": {
+        "title": "Melody",
+        "description": "A sentence set on a stave, each word a note. Point at one and the phrase plays from it; or sing along discs on the staff; or draw the staff only where there are words.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "typographie",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar",
+        "review": [
+          "canvas colours",
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "ot-meter",
+      "type": "registry:ui",
+      "title": "Meter",
+      "description": "A bounded reading: your figure in large italic above a dimension line, one accent index locating it between its limits. Space remains space; nothing fills it in.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/meter.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/meter.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/meter.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/meter.css"
+        }
+      ],
+      "meta": {
+        "title": "Meter",
+        "description": "A bounded reading: your figure in large italic above a dimension line, one accent index locating it between its limits. Space remains space; nothing fills it in.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "donnees",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar"
+      }
+    },
+    {
+      "name": "ot-number-input",
+      "type": "registry:ui",
+      "title": "Number input",
+      "description": "A number on a baseline, yours in italic and formatted; less and more step it, and each step turns the changed figures over like a counter. Or it stands over a small ruler you can drag.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json",
+        "https://design.dahomey.dev/r/ot-button.json",
+        "https://design.dahomey.dev/r/ot-field.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/number-input.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/number-input.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/number-input.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/number-input.css"
+        }
+      ],
+      "meta": {
+        "title": "Number input",
+        "description": "A number on a baseline, yours in italic and formatted; less and more step it, and each step turns the changed figures over like a counter. Or it stands over a small ruler you can drag.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "formulaires",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "ot-pie-chart",
+      "type": "registry:ui",
+      "title": "Pie chart",
+      "description": "Shares of a whole: one hairline ring cut into arcs with paper between them, numbered round the rim, and the total as one very large number inside that rolls to the share of the arc you point at.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json",
+        "https://design.dahomey.dev/r/ot-radial-chart.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/pie-chart.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/pie-chart.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/pie-chart.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/pie-chart.css"
+        }
+      ],
+      "meta": {
+        "title": "Pie chart",
+        "description": "Shares of a whole: one hairline ring cut into arcs with paper between them, numbered round the rim, and the total as one very large number inside that rolls to the share of the arc you point at.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "donnees",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar"
+      }
+    },
+    {
+      "name": "ot-radar-chart",
+      "type": "registry:ui",
+      "title": "Radar chart",
+      "description": "Several measures on one shape: a hairline polygon on a dotted construction sheet, each axis named in small caps at its end, and the axis you point at measured off as a dimension line with its figure on it.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json",
+        "https://design.dahomey.dev/r/ot-grid.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/radar-chart.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/radar-chart.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/radar-chart.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/radar-chart.css"
+        }
+      ],
+      "meta": {
+        "title": "Radar chart",
+        "description": "Several measures on one shape: a hairline polygon on a dotted construction sheet, each axis named in small caps at its end, and the axis you point at measured off as a dimension line with its figure on it.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "donnees",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar"
+      }
+    },
+    {
+      "name": "ot-radial-chart",
+      "type": "registry:ui",
+      "title": "Radial chart",
+      "description": "Progress against one maximum: a hairline ring per series with its arc inked as far as it has got, and one very large number inside that rolls to the ring you point at.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/radial-chart.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/radial-chart.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/radial-chart.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/radial-chart.css"
+        }
+      ],
+      "meta": {
+        "title": "Radial chart",
+        "description": "Progress against one maximum: a hairline ring per series with its arc inked as far as it has got, and one very large number inside that rolls to the ring you point at.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "donnees",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "ot-reading-trail",
+      "type": "registry:ui",
+      "title": "Reading trail",
+      "description": "Keep your place on a long page: its sections by number and name, set as a contents page, the one you are in carrying the accent while its dotted leader inks as you read. Or the page's own rail, with that section running down it like the title on a spine.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json",
+        "https://design.dahomey.dev/r/ot-item.json",
+        "https://design.dahomey.dev/r/ot-scrollbar.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/reading-trail.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/reading-trail.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/reading-trail.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/reading-trail.css"
+        }
+      ],
+      "meta": {
+        "title": "Reading trail",
+        "description": "Keep your place on a long page: its sections by number and name, set as a contents page, the one you are in carrying the accent while its dotted leader inks as you read. Or the page's own rail, with that section running down it like the title on a spine.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "navigation",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar"
+      }
+    },
+    {
+      "name": "ot-reverb",
+      "type": "registry:ui",
+      "title": "Reverb",
+      "description": "A phrase that echoes into silence: each line quieter, more open and a dynamic smaller, drifting right like a canon, answering from either wall, or losing its consonants first; it ends on a rest.",
+      "dependencies": [
+        "@chenglou/pretext"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/reverb.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/reverb.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/reverb.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/reverb.css"
+        }
+      ],
+      "meta": {
+        "title": "Reverb",
+        "description": "A phrase that echoes into silence: each line quieter, more open and a dynamic smaller, drifting right like a canon, answering from either wall, or losing its consonants first; it ends on a rest.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "typographie",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar"
+      }
+    },
+    {
+      "name": "ot-scroll-expand",
+      "type": "registry:ui",
+      "title": "Scroll expand",
+      "description": "A plate cropped by four corner marks that open with the scroll, from a small mark to the full measure, and stop when you stop.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json",
+        "https://design.dahomey.dev/r/ot-corners.json",
+        "https://design.dahomey.dev/r/ot-meta.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/scroll-expand.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/scroll-expand.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/scroll-expand.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/scroll-expand.css"
+        }
+      ],
+      "meta": {
+        "title": "Scroll expand",
+        "description": "A plate cropped by four corner marks that open with the scroll, from a small mark to the full measure, and stop when you stop.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "typographie",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar"
+      }
+    },
+    {
+      "name": "ot-segue",
+      "type": "registry:ui",
+      "title": "Segue",
+      "description": "One scene at a time. When you change it, one hairline crosses the frame carrying the next scene's number and name, and the next scene is already behind it.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/segue.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/segue.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/segue.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/segue.css"
+        }
+      ],
+      "meta": {
+        "title": "Segue",
+        "description": "One scene at a time. When you change it, one hairline crosses the frame carrying the next scene's number and name, and the next scene is already behind it.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "navigation",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar"
+      }
+    },
+    {
+      "name": "ot-sign",
+      "type": "registry:ui",
+      "title": "Sign",
+      "description": "An icon made of its own word with Pretext: ruled in middle-dot leaders, laid along its strokes, or filling its silhouette row by row. Pointed at, it says itself.",
+      "dependencies": [
+        "@chenglou/pretext"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/sign.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/sign.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/sign.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/sign.css"
+        },
+        {
+          "path": "registry/dahomey/onlytype/signs/ICON-NOTICES.md",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/signs/ICON-NOTICES.md"
+        }
+      ],
+      "meta": {
+        "title": "Sign",
+        "description": "An icon made of its own word with Pretext: ruled in middle-dot leaders, laid along its strokes, or filling its silhouette row by row. Pointed at, it says itself.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "signes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar",
+        "review": [
+          "canvas colours"
+        ]
+      }
+    },
+    {
+      "name": "ot-source",
+      "type": "registry:ui",
+      "title": "Source",
+      "description": "Code, set as type. Weight is the only highlighting, what someone wrote is italic, and a bracket joins the lines like a system in a score.",
+      "dependencies": [
+        "sugar-high"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json",
+        "https://design.dahomey.dev/r/ot-button.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/source.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/source.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/source.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/source.css"
+        }
+      ],
+      "meta": {
+        "title": "Source",
+        "description": "Code, set as type. Weight is the only highlighting, what someone wrote is italic, and a bracket joins the lines like a system in a score.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "actions",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar"
+      }
+    },
+    {
+      "name": "ot-stat",
+      "type": "registry:ui",
+      "title": "Stat",
+      "description": "A named value: a giant thin figure whose feet sink under one hairline, the name small beneath; a changed figure turns over like a counter's wheels.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json",
+        "https://design.dahomey.dev/r/ot-fraction.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/stat.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/stat.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/stat.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/stat.css"
+        }
+      ],
+      "meta": {
+        "title": "Stat",
+        "description": "A named value: a giant thin figure whose feet sink under one hairline, the name small beneath; a changed figure turns over like a counter's wheels.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "donnees",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar"
+      }
+    },
+    {
+      "name": "ot-steps",
+      "type": "registry:ui",
+      "title": "Steps",
+      "description": "A real sequence. Numbered in large thin figures in the margin; or the figures stand on one line and rise out of it as you reach them; or the titles step across the page like a broken headline; or, compact, the whole sequence folded into one fraction beside the step you're on.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json",
+        "https://design.dahomey.dev/r/ot-fraction.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/steps.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/steps.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/steps.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/steps.css"
+        }
+      ],
+      "meta": {
+        "title": "Steps",
+        "description": "A real sequence. Numbered in large thin figures in the margin; or the figures stand on one line and rise out of it as you reach them; or the titles step across the page like a broken headline; or, compact, the whole sequence folded into one fraction beside the step you're on.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "navigation",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar"
+      }
+    },
+    {
+      "name": "ot-swapy",
+      "type": "registry:ui",
+      "title": "Swapy",
+      "description": "Rows you put in order by hand. A move word is the handle; the row you hold reverses out of ink and travels with you, or a proofreader's loop marks where it went.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json",
+        "https://design.dahomey.dev/r/ot-rows.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/swapy.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/swapy.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/swapy.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/swapy.css"
+        }
+      ],
+      "meta": {
+        "title": "Swapy",
+        "description": "Rows you put in order by hand. A move word is the handle; the row you hold reverses out of ink and travels with you, or a proofreader's loop marks where it went.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "mise-en-page",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar"
+      }
+    },
+    {
+      "name": "ot-text-ribbon",
+      "type": "registry:ui",
+      "title": "Text ribbon",
+      "description": "A phrase travelling along an arch or a wave, measured by pretext. Drag, keys and scroll take over; pause holds it in place.",
+      "dependencies": [
+        "@chenglou/pretext"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/text-ribbon.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/text-ribbon.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/text-ribbon.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/text-ribbon.css"
+        }
+      ],
+      "meta": {
+        "title": "Text ribbon",
+        "description": "A phrase travelling along an arch or a wave, measured by pretext. Drag, keys and scroll take over; pause holds it in place.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "typographie",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar"
+      }
+    },
+    {
+      "name": "ot-tiling",
+      "type": "registry:ui",
+      "title": "Tiling",
+      "description": "Tiles on the 12-column grid, held apart by space and one hairline, never boxed. Leave the sheet still, or drag a tile and pull its corner: the grid makes room for your arrangement.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/tiling.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/tiling.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/tiling.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/tiling.css"
+        }
+      ],
+      "meta": {
+        "title": "Tiling",
+        "description": "Tiles on the 12-column grid, held apart by space and one hairline, never boxed. Leave the sheet still, or drag a tile and pull its corner: the grid makes room for your arrangement.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "mise-en-page",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "ot-timer",
+      "type": "registry:ui",
+      "title": "Timer",
+      "description": "A countdown the person starts: the time set large inside a hairline ring that empties clockwise behind the accent dot, the figures turning over like a counter's wheels. Done, a full stop lands.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json",
+        "https://design.dahomey.dev/r/ot-button.json",
+        "https://design.dahomey.dev/r/ot-radial-chart.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/timer.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/timer.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/timer.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/timer.css"
+        }
+      ],
+      "meta": {
+        "title": "Timer",
+        "description": "A countdown the person starts: the time set large inside a hairline ring that empties clockwise behind the accent dot, the figures turning over like a counter's wheels. Done, a full stop lands.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "formulaires",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar"
+      }
+    },
+    {
+      "name": "ot-tour",
+      "type": "registry:ui",
+      "title": "Tour",
+      "description": "A tour of callouts: each step an ink callout hung on a leader line that ends in a dot on the thing it is about, one step at a time, only when you press on.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json",
+        "https://design.dahomey.dev/r/ot-dialog.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/tour.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/tour.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/tour.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/tour.css"
+        }
+      ],
+      "meta": {
+        "title": "Tour",
+        "description": "A tour of callouts: each step an ink callout hung on a leader line that ends in a dot on the thing it is about, one step at a time, only when you press on.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "navigation",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar"
+      }
+    },
+    {
+      "name": "ot-tree",
+      "type": "registry:ui",
+      "title": "Tree",
+      "description": "A hierarchy set as a contents page: names on hairline branches, each hanging from under its folder's first letter, a folder opened at a time.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json",
+        "https://design.dahomey.dev/r/ot-collapsible.json",
+        "https://design.dahomey.dev/r/ot-item.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/tree.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/tree.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/tree.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/tree.css"
+        }
+      ],
+      "meta": {
+        "title": "Tree",
+        "description": "A hierarchy set as a contents page: names on hairline branches, each hanging from under its folder's first letter, a folder opened at a time.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "donnees",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar"
+      }
+    },
+    {
+      "name": "ot-wake",
+      "type": "registry:ui",
+      "title": "Wake",
+      "description": "A paragraph that parts around your pointer like water around a hand: the lines it crosses split in two and the words move on.",
+      "dependencies": [
+        "@chenglou/pretext"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/wake.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/wake.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/wake.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/wake.css"
+        }
+      ],
+      "meta": {
+        "title": "Wake",
+        "description": "A paragraph that parts around your pointer like water around a hand: the lines it crosses split in two and the words move on.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "typographie",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar"
+      }
+    },
+    {
+      "name": "ot-waterfall",
+      "type": "registry:ui",
+      "title": "Waterfall",
+      "description": "A type specimen waterfall: one sentence at every dynamic, loudest first, each line filled to the measure with as many whole words as the size holds.",
+      "dependencies": [
+        "@chenglou/pretext"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/waterfall.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/waterfall.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/waterfall.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/waterfall.css"
+        }
+      ],
+      "meta": {
+        "title": "Waterfall",
+        "description": "A type specimen waterfall: one sentence at every dynamic, loudest first, each line filled to the measure with as many whole words as the size holds.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "donnees",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar"
+      }
+    },
+    {
+      "name": "ot-word-relay",
+      "type": "registry:ui",
+      "title": "Word relay",
+      "description": "A sentence whose last word rolls on every 2.4 seconds, in the italic. Press or use the keys to take over, or pause to hold a word.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/ui/word-relay.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/ui/word-relay.tsx"
+        },
+        {
+          "path": "registry/dahomey/onlytype/styles/word-relay.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/onlytype/styles/word-relay.css"
+        }
+      ],
+      "meta": {
+        "title": "Word relay",
+        "description": "A sentence whose last word rolls on every 2.4 seconds, in the italic. Press or use the keys to take over, or pause to hold a word.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "typographie",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "ot-sign-search-dots",
+      "type": "registry:ui",
+      "title": "Sign: search (dots)",
+      "description": "The sign for \"search\": its strokes ruled in middle-dot leaders. Says the word when pointed at.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json",
+        "https://design.dahomey.dev/r/ot-sign.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/signs/sign-search-dots.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/signs/sign-search-dots.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Sign: search (dots)",
+        "description": "The sign for \"search\": its strokes ruled in middle-dot leaders. Says the word when pointed at.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "signes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar"
+      }
+    },
+    {
+      "name": "ot-sign-search-words",
+      "type": "registry:ui",
+      "title": "Sign: search (words)",
+      "description": "The sign for \"search\": the word set along its strokes. Says the word when pointed at.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json",
+        "https://design.dahomey.dev/r/ot-sign.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/signs/sign-search-words.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/signs/sign-search-words.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Sign: search (words)",
+        "description": "The sign for \"search\": the word set along its strokes. Says the word when pointed at.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "signes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar"
+      }
+    },
+    {
+      "name": "ot-sign-search-fill",
+      "type": "registry:ui",
+      "title": "Sign: search (fill)",
+      "description": "The sign for \"search\": the word filling its silhouette row by row. Says the word when pointed at.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json",
+        "https://design.dahomey.dev/r/ot-sign.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/signs/sign-search-fill.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/signs/sign-search-fill.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Sign: search (fill)",
+        "description": "The sign for \"search\": the word filling its silhouette row by row. Says the word when pointed at.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "signes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar"
+      }
+    },
+    {
+      "name": "ot-sign-arrow-right-dots",
+      "type": "registry:ui",
+      "title": "Sign: arrow-right (dots)",
+      "description": "The sign for \"next\": its strokes ruled in middle-dot leaders. Says the word when pointed at.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json",
+        "https://design.dahomey.dev/r/ot-sign.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/signs/sign-arrow-right-dots.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/signs/sign-arrow-right-dots.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Sign: arrow-right (dots)",
+        "description": "The sign for \"next\": its strokes ruled in middle-dot leaders. Says the word when pointed at.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "signes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar"
+      }
+    },
+    {
+      "name": "ot-sign-close-dots",
+      "type": "registry:ui",
+      "title": "Sign: close (dots)",
+      "description": "The sign for \"close\": its strokes ruled in middle-dot leaders. Says the word when pointed at.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json",
+        "https://design.dahomey.dev/r/ot-sign.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/signs/sign-close-dots.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/signs/sign-close-dots.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Sign: close (dots)",
+        "description": "The sign for \"close\": its strokes ruled in middle-dot leaders. Says the word when pointed at.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "signes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar"
+      }
+    },
+    {
+      "name": "ot-sign-mail-dots",
+      "type": "registry:ui",
+      "title": "Sign: mail (dots)",
+      "description": "The sign for \"mail\": its strokes ruled in middle-dot leaders. Says the word when pointed at.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json",
+        "https://design.dahomey.dev/r/ot-sign.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/signs/sign-mail-dots.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/signs/sign-mail-dots.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Sign: mail (dots)",
+        "description": "The sign for \"mail\": its strokes ruled in middle-dot leaders. Says the word when pointed at.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "signes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar"
+      }
+    },
+    {
+      "name": "ot-sign-mail-fill",
+      "type": "registry:ui",
+      "title": "Sign: mail (fill)",
+      "description": "The sign for \"mail\": the word filling its silhouette row by row. Says the word when pointed at.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json",
+        "https://design.dahomey.dev/r/ot-sign.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/signs/sign-mail-fill.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/signs/sign-mail-fill.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Sign: mail (fill)",
+        "description": "The sign for \"mail\": the word filling its silhouette row by row. Says the word when pointed at.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "signes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar"
+      }
+    },
+    {
+      "name": "ot-sign-home-dots",
+      "type": "registry:ui",
+      "title": "Sign: home (dots)",
+      "description": "The sign for \"home\": its strokes ruled in middle-dot leaders. Says the word when pointed at.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ot-core.json",
+        "https://design.dahomey.dev/r/ot-sign.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/onlytype/signs/sign-home-dots.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/onlytype/signs/sign-home-dots.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Sign: home (dots)",
+        "description": "The sign for \"home\": its strokes ruled in middle-dot leaders. Says the word when pointed at.",
+        "category": "composants",
+        "source": "onlytype",
+        "family": "signes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "licence": "MIT, Copyright (c) 2026 Sanjay Kumar"
+      }
+    }
+  ]
+}

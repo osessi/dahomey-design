@@ -1,0 +1,756 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dahomey",
+  "homepage": "https://design.dahomey.dev",
+  "items": [
+    {
+      "name": "ra-utils",
+      "type": "registry:lib",
+      "title": "Utilitaires du kit React Aria",
+      "description": "Anneau de focus, composition des classes et helper tv() sur tailwind-merge.",
+      "dependencies": [
+        "react-aria-components",
+        "tailwindcss-react-aria-components",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/reactaria/ui/utils.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/reactaria/ui/utils.ts"
+        },
+        {
+          "path": "registry/dahomey/reactaria/ui/tv.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/reactaria/ui/tv.ts"
+        }
+      ],
+      "css": {
+        "@plugin tailwindcss-react-aria-components": {}
+      },
+      "meta": {
+        "title": "Utilitaires du kit React Aria",
+        "description": "Anneau de focus, composition des classes et helper tv() sur tailwind-merge.",
+        "category": "composants",
+        "source": "reactaria",
+        "family": "formulaires",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "Apache-2.0, Copyright 2019 Adobe"
+      }
+    },
+    {
+      "name": "ra-button",
+      "type": "registry:ui",
+      "title": "Bouton du kit React Aria",
+      "description": "Le bouton du kit de démarrage, installé avec les éléments qui s'en servent.",
+      "dependencies": [
+        "react-aria-components",
+        "tailwindcss-react-aria-components"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ra-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/reactaria/ui/button.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/reactaria/ui/button.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "css": {
+        "@plugin tailwindcss-react-aria-components": {}
+      },
+      "meta": {
+        "title": "Bouton du kit React Aria",
+        "description": "Le bouton du kit de démarrage, installé avec les éléments qui s'en servent.",
+        "category": "composants",
+        "source": "reactaria",
+        "family": "formulaires",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "Apache-2.0, Copyright 2019 Adobe"
+      }
+    },
+    {
+      "name": "ra-field",
+      "type": "registry:ui",
+      "title": "Champs du kit React Aria",
+      "description": "Libellé, description, erreur, groupe et saisie du kit de démarrage.",
+      "dependencies": [
+        "react-aria-components",
+        "tailwindcss-react-aria-components"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ra-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/reactaria/ui/field.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/reactaria/ui/field.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "css": {
+        "@plugin tailwindcss-react-aria-components": {}
+      },
+      "meta": {
+        "title": "Champs du kit React Aria",
+        "description": "Libellé, description, erreur, groupe et saisie du kit de démarrage.",
+        "category": "composants",
+        "source": "reactaria",
+        "family": "formulaires",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "Apache-2.0, Copyright 2019 Adobe"
+      }
+    },
+    {
+      "name": "ra-popover",
+      "type": "registry:ui",
+      "title": "Fenêtre flottante du kit React Aria",
+      "description": "Le panneau flottant du kit de démarrage, sur la surface des popovers de Dahomey.",
+      "dependencies": [
+        "react-aria-components",
+        "tailwindcss-react-aria-components"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ra-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/reactaria/ui/popover.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/reactaria/ui/popover.tsx"
+        }
+      ],
+      "css": {
+        "@plugin tailwindcss-react-aria-components": {},
+        "@keyframes ra-pop-in": {
+          "from": {
+            "opacity": "0",
+            "transform": "translateY(-2px)"
+          },
+          "to": {
+            "opacity": "1",
+            "transform": "none"
+          }
+        }
+      },
+      "meta": {
+        "title": "Fenêtre flottante du kit React Aria",
+        "description": "Le panneau flottant du kit de démarrage, sur la surface des popovers de Dahomey.",
+        "category": "composants",
+        "source": "reactaria",
+        "family": "formulaires",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "Apache-2.0, Copyright 2019 Adobe"
+      }
+    },
+    {
+      "name": "ra-list-box",
+      "type": "registry:ui",
+      "title": "Liste de choix du kit React Aria",
+      "description": "Liste et éléments déroulants du kit de démarrage, la sélection marquée d'une rosette.",
+      "dependencies": [
+        "react-aria-components",
+        "tailwindcss-react-aria-components",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ra-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/reactaria/ui/list-box.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/reactaria/ui/list-box.tsx"
+        },
+        {
+          "path": "registry/dahomey/reactaria/ui/rosette.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/reactaria/ui/rosette.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "css": {
+        "@plugin tailwindcss-react-aria-components": {}
+      },
+      "meta": {
+        "title": "Liste de choix du kit React Aria",
+        "description": "Liste et éléments déroulants du kit de démarrage, la sélection marquée d'une rosette.",
+        "category": "composants",
+        "source": "reactaria",
+        "family": "formulaires",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "Apache-2.0, Copyright 2019 Adobe"
+      }
+    },
+    {
+      "name": "ra-select",
+      "type": "registry:ui",
+      "title": "Liste déroulante du kit React Aria",
+      "description": "La liste déroulante du kit de démarrage.",
+      "dependencies": [
+        "react-aria-components",
+        "tailwindcss-react-aria-components",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ra-field.json",
+        "https://design.dahomey.dev/r/ra-list-box.json",
+        "https://design.dahomey.dev/r/ra-popover.json",
+        "https://design.dahomey.dev/r/ra-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/reactaria/ui/select.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/reactaria/ui/select.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "css": {
+        "@plugin tailwindcss-react-aria-components": {}
+      },
+      "meta": {
+        "title": "Liste déroulante du kit React Aria",
+        "description": "La liste déroulante du kit de démarrage.",
+        "category": "composants",
+        "source": "reactaria",
+        "family": "formulaires",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "Apache-2.0, Copyright 2019 Adobe"
+      }
+    },
+    {
+      "name": "ra-calendar",
+      "type": "registry:ui",
+      "title": "Calendrier du kit React Aria",
+      "description": "Le calendrier mensuel du kit de démarrage, dans le système de calendrier de la langue.",
+      "dependencies": [
+        "react-aria-components",
+        "tailwindcss-react-aria-components",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ra-button.json",
+        "https://design.dahomey.dev/r/ra-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/reactaria/ui/calendar.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/reactaria/ui/calendar.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "css": {
+        "@plugin tailwindcss-react-aria-components": {}
+      },
+      "meta": {
+        "title": "Calendrier du kit React Aria",
+        "description": "Le calendrier mensuel du kit de démarrage, dans le système de calendrier de la langue.",
+        "category": "composants",
+        "source": "reactaria",
+        "family": "formulaires",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "Apache-2.0, Copyright 2019 Adobe"
+      }
+    },
+    {
+      "name": "ra-token-field",
+      "type": "registry:ui",
+      "title": "Champ à jetons du kit React Aria",
+      "description": "Un champ de texte qui mêle texte libre et jetons.",
+      "dependencies": [
+        "react-aria-components",
+        "tailwindcss-react-aria-components"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ra-field.json",
+        "https://design.dahomey.dev/r/ra-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/reactaria/ui/token-field.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/reactaria/ui/token-field.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "css": {
+        "@plugin tailwindcss-react-aria-components": {}
+      },
+      "meta": {
+        "title": "Champ à jetons du kit React Aria",
+        "description": "Un champ de texte qui mêle texte libre et jetons.",
+        "category": "composants",
+        "source": "reactaria",
+        "family": "formulaires",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "Apache-2.0, Copyright 2019 Adobe"
+      }
+    },
+    {
+      "name": "ra-range-calendar",
+      "type": "registry:ui",
+      "title": "Plage de dates dans les calendriers du monde",
+      "description": "Une période choisie en calendrier grégorien, indien, hégirien, hébraïque, persan, japonais, bouddhiste, éthiopien ou de la République de Chine, de droite à gauche en arabe, en hébreu et en persan.",
+      "dependencies": [
+        "react-aria-components",
+        "tailwindcss-react-aria-components",
+        "lucide-react",
+        "@internationalized/date"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ra-button.json",
+        "https://design.dahomey.dev/r/ra-calendar.json",
+        "https://design.dahomey.dev/r/ra-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/reactaria/ui/range-calendar.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/reactaria/ui/range-calendar.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "css": {
+        "@plugin tailwindcss-react-aria-components": {}
+      },
+      "meta": {
+        "title": "Plage de dates dans les calendriers du monde",
+        "description": "Une période choisie en calendrier grégorien, indien, hégirien, hébraïque, persan, japonais, bouddhiste, éthiopien ou de la République de Chine, de droite à gauche en arabe, en hébreu et en persan.",
+        "category": "composants",
+        "source": "reactaria",
+        "family": "dates",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "Apache-2.0, Copyright 2019 Adobe"
+      }
+    },
+    {
+      "name": "ra-fiscal-calendar",
+      "type": "registry:ui",
+      "title": "Calendrier fiscal 4-5-4",
+      "description": "Un calendrier de commerce dont les mois comptent quatre, cinq puis quatre semaines : un système de calendrier sur mesure, avec la même navigation au clavier.",
+      "dependencies": [
+        "react-aria-components",
+        "tailwindcss-react-aria-components",
+        "@internationalized/date"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ra-calendar.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/reactaria/fiscal-calendar.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/reactaria/fiscal-calendar.tsx"
+        }
+      ],
+      "css": {
+        "@plugin tailwindcss-react-aria-components": {}
+      },
+      "meta": {
+        "title": "Calendrier fiscal 4-5-4",
+        "description": "Un calendrier de commerce dont les mois comptent quatre, cinq puis quatre semaines : un système de calendrier sur mesure, avec la même navigation au clavier.",
+        "category": "composants",
+        "source": "reactaria",
+        "family": "dates",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "Apache-2.0, Copyright 2019 Adobe"
+      }
+    },
+    {
+      "name": "ra-auto-token-field",
+      "type": "registry:ui",
+      "title": "Message à jetons automatiques",
+      "description": "Un champ de texte où les #mots-clés et les @mentions deviennent des jetons pendant la frappe ; un jeton se sélectionne et s'efface d'un bloc.",
+      "dependencies": [
+        "react-aria-components",
+        "tailwindcss-react-aria-components"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ra-token-field.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/reactaria/auto-token-field.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/reactaria/auto-token-field.tsx"
+        }
+      ],
+      "css": {
+        "@plugin tailwindcss-react-aria-components": {}
+      },
+      "meta": {
+        "title": "Message à jetons automatiques",
+        "description": "Un champ de texte où les #mots-clés et les @mentions deviennent des jetons pendant la frappe ; un jeton se sélectionne et s'efface d'un bloc.",
+        "category": "composants",
+        "source": "reactaria",
+        "family": "formulaires",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "Apache-2.0, Copyright 2019 Adobe"
+      }
+    },
+    {
+      "name": "ra-swipeable-tabs",
+      "type": "registry:ui",
+      "title": "Onglets à balayer",
+      "description": "Des panneaux qu'on fait glisser, calés par le défilement ; la pastille suit le geste au pixel près et inverse le texte qu'elle couvre.",
+      "dependencies": [
+        "react-aria-components",
+        "tailwindcss-react-aria-components"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/ra-utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/reactaria/swipeable-tabs/tabs.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/reactaria/swipeable-tabs/tabs.tsx"
+        },
+        {
+          "path": "registry/dahomey/reactaria/swipeable-tabs/tab-list.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/reactaria/swipeable-tabs/tab-list.tsx"
+        },
+        {
+          "path": "registry/dahomey/reactaria/swipeable-tabs/tab.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/reactaria/swipeable-tabs/tab.tsx"
+        },
+        {
+          "path": "registry/dahomey/reactaria/swipeable-tabs/tab-panel.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/reactaria/swipeable-tabs/tab-panel.tsx"
+        },
+        {
+          "path": "registry/dahomey/reactaria/swipeable-tabs/tab-selection-indicator.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/reactaria/swipeable-tabs/tab-selection-indicator.tsx"
+        },
+        {
+          "path": "registry/dahomey/reactaria/swipeable-tabs/tab-panel-carousel.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/reactaria/swipeable-tabs/tab-panel-carousel.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "css": {
+        "@plugin tailwindcss-react-aria-components": {}
+      },
+      "meta": {
+        "title": "Onglets à balayer",
+        "description": "Des panneaux qu'on fait glisser, calés par le défilement ; la pastille suit le geste au pixel près et inverse le texte qu'elle couvre.",
+        "category": "composants",
+        "source": "reactaria",
+        "family": "navigation",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "Apache-2.0, Copyright 2019 Adobe"
+      }
+    },
+    {
+      "name": "ra-photo-library",
+      "type": "registry:block",
+      "title": "Photothèque",
+      "description": "Une grille en cascade virtualisée, des albums en arborescence, des photos à glisser vers un album, une recherche, un curseur de taille et une transition vers la photo en grand.",
+      "dependencies": [
+        "react-aria-components",
+        "tailwindcss-react-aria-components",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/reactaria/photo-library/app.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/reactaria/photo-library/app.tsx"
+        },
+        {
+          "path": "registry/dahomey/reactaria/photo-library/app.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/reactaria/photo-library/app.css"
+        },
+        {
+          "path": "registry/dahomey/reactaria/photo-library/photo-grid.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/reactaria/photo-library/photo-grid.tsx"
+        },
+        {
+          "path": "registry/dahomey/reactaria/photo-library/photo-grid.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/reactaria/photo-library/photo-grid.css"
+        },
+        {
+          "path": "registry/dahomey/reactaria/photo-library/photo-detail.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/reactaria/photo-library/photo-detail.tsx"
+        },
+        {
+          "path": "registry/dahomey/reactaria/photo-library/photo-detail.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/reactaria/photo-library/photo-detail.css"
+        },
+        {
+          "path": "registry/dahomey/reactaria/photo-library/sidebar.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/reactaria/photo-library/sidebar.tsx"
+        },
+        {
+          "path": "registry/dahomey/reactaria/photo-library/sidebar.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/reactaria/photo-library/sidebar.css"
+        },
+        {
+          "path": "registry/dahomey/reactaria/photo-library/albums.json",
+          "type": "registry:lib",
+          "target": "@components/dahomey/reactaria/photo-library/albums.json"
+        },
+        {
+          "path": "registry/dahomey/reactaria/photo-library/photos.json",
+          "type": "registry:lib",
+          "target": "@components/dahomey/reactaria/photo-library/photos.json"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "css": {
+        "@plugin tailwindcss-react-aria-components": {}
+      },
+      "meta": {
+        "title": "Photothèque",
+        "description": "Une grille en cascade virtualisée, des albums en arborescence, des photos à glisser vers un album, une recherche, un curseur de taille et une transition vers la photo en grand.",
+        "category": "composants",
+        "source": "reactaria",
+        "family": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "Apache-2.0, Copyright 2019 Adobe"
+      }
+    }
+  ]
+}

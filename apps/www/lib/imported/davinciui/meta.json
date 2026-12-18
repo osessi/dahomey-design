@@ -1,0 +1,430 @@
+{
+ "id": "davinciui",
+ "name": "DavinciUI",
+ "homepage": "https://www.davinciui.com",
+ "licence": {
+  "spdx": "MIT",
+  "copyright": "Copyright (c) 2026 Manthan Sorkhade",
+  "url": "https://github.com/sorkhademanthan/davinciui/blob/e23a2a1cf864afa6e259ab5c677312ecd7c1d519/LICENSE"
+ },
+ "page": {
+  "route": "davinciui",
+  "title": "DavinciUI",
+  "section": "animations",
+  "icon": "davinciui",
+  "lead": "des effets interactifs soignés : vidéo dans les lettres, bouton à anneaux, photo froissée, traînée de polygones, écrans de préchargement qui se rejouent, galeries de photos en 3D et un dock en verre. Les primitives et les composants déjà présents ailleurs ne sont pas repris."
+ },
+ "preview": {
+  "size": "lg",
+  "interactive": true,
+  "frame": [
+   720,
+   480
+  ],
+  "categoryFrame": {
+   "prechargements": [
+    720,
+    450
+   ],
+   "galeries": [
+    960,
+    560
+   ],
+   "verre": [
+    720,
+    450
+   ]
+  }
+ },
+ "count": 18,
+ "categories": [
+  {
+   "id": "texte",
+   "label": "Texte",
+   "count": 1
+  },
+  {
+   "id": "boutons",
+   "label": "Boutons",
+   "count": 1
+  },
+  {
+   "id": "effets",
+   "label": "Effets",
+   "count": 2
+  },
+  {
+   "id": "prechargements",
+   "label": "Écrans de préchargement",
+   "count": 7
+  },
+  {
+   "id": "galeries",
+   "label": "Galeries d'images",
+   "count": 6
+  },
+  {
+   "id": "verre",
+   "label": "Verre",
+   "count": 1
+  }
+ ],
+ "items": [
+  {
+   "slug": "3d-flow-gallery",
+   "name": "davinci-3d-flow-gallery",
+   "title": "Tunnel de photos en 3D",
+   "description": "Un tunnel sans fin de panneaux de photos sur une grille fine, qui avance vers la caméra à la molette ou au glisser (three.js).",
+   "category": "galeries",
+   "file": "3d-flow-gallery.tsx",
+   "files": [
+    "3d-flow-gallery.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "three"
+   ],
+   "needs": [],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "m-images"
+  },
+  {
+   "slug": "cms-media-bento",
+   "name": "davinci-cms-media-bento",
+   "title": "Bento de médias qui se recompose",
+   "description": "Une mosaïque de photos dont l'arbre de découpe pondéré se recalcule autour de la tuile survolée, avec légendes et visionneuse au clavier.",
+   "category": "galeries",
+   "file": "cms-media-bento.tsx",
+   "files": [
+    "cms-media-bento.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "m-images"
+  },
+  {
+   "slug": "crumpled-paper-reveal",
+   "name": "davinci-crumpled-paper-reveal",
+   "title": "Photo froissée qui se déplie",
+   "description": "Une boule de papier froissé qui se déplie au survol en un tirage à plat, plis compris (WebGL2).",
+   "category": "effets",
+   "file": "crumpled-paper-reveal.tsx",
+   "files": [
+    "crumpled-paper-reveal.tsx"
+   ],
+   "exportName": "CrumpledPaperReveal",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-survol"
+  },
+  {
+   "slug": "editorial-wipe-preloader",
+   "name": "davinci-editorial-wipe-preloader",
+   "title": "Compteur éditorial qui balaie l'écran",
+   "description": "Un grand compteur de 0 à 100 sur fond sombre, puis un volet clair qui balaie l'écran et s'efface pour laisser la page.",
+   "category": "prechargements",
+   "file": "editorial-wipe-preloader.tsx",
+   "files": [
+    "editorial-wipe-preloader.tsx"
+   ],
+   "exportName": "EditorialWipePreloader",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ch-prechargements"
+  },
+  {
+   "slug": "focus-carousel",
+   "name": "davinci-focus-carousel",
+   "title": "Carrousel à mise au point",
+   "description": "Une rangée de photos où une seule reste nette et en couleur au centre ; les voisines se floutent et passent en gris.",
+   "category": "galeries",
+   "file": "focus-carousel.tsx",
+   "files": [
+    "focus-carousel.tsx"
+   ],
+   "exportName": "FocusCarousel",
+   "dependencies": [
+    "motion",
+    "clsx",
+    "tailwind-merge"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "m-carrousels"
+  },
+  {
+   "slug": "geometric-preloader",
+   "name": "davinci-geometric-preloader",
+   "title": "Préchargement géométrique",
+   "description": "Des formes géométriques qui se construisent au rythme du chargement, avec le pourcentage, puis l'écran s'ouvre sur la page.",
+   "category": "prechargements",
+   "file": "geometric-preloader.tsx",
+   "files": [
+    "geometric-preloader.tsx"
+   ],
+   "exportName": "GeometricPreloader",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ch-prechargements"
+  },
+  {
+   "slug": "geometric-trail-cursor",
+   "name": "davinci-geometric-trail-cursor",
+   "title": "Traînée de polygones au curseur",
+   "description": "Le mouvement du pointeur laisse des chaînes de polygones en fil de fer qui tournent puis s'effacent, derrière un titre.",
+   "category": "effets",
+   "file": "geometric-trail-cursor.tsx",
+   "files": [
+    "geometric-trail-cursor.tsx"
+   ],
+   "exportName": "GeometricTrailCursor",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-curseurs"
+  },
+  {
+   "slug": "glass-scene-dock",
+   "name": "davinci-glass-scene-dock",
+   "title": "Dock en verre au-dessus des scènes",
+   "description": "Un dock de navigation en verre posé sur des scènes photo qui se fondent au défilement ; un reflet glisse d'une icône à l'autre.",
+   "category": "verre",
+   "file": "glass-scene-dock.tsx",
+   "files": [
+    "glass-scene-dock.tsx"
+   ],
+   "exportName": "GlassSceneDock",
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "needs": [],
+   "review": [
+    "glass"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-verre"
+  },
+  {
+   "slug": "lens-drift-grid",
+   "name": "davinci-lens-drift-grid",
+   "title": "Mur d'images en lentille",
+   "description": "Un mur de photos qu'on fait glisser, déformé comme une seule surface en fisheye, avec inertie et dérive automatique (WebGL).",
+   "category": "galeries",
+   "file": "lens-drift-grid.tsx",
+   "files": [
+    "lens-drift-grid.tsx"
+   ],
+   "exportName": "LensDriftGrid",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "gradient",
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "m-images"
+  },
+  {
+   "slug": "nudge-button",
+   "name": "davinci-nudge-button",
+   "title": "Bouton à anneaux depuis le pointeur",
+   "description": "Au survol, trois anneaux de couleur s'ouvrent depuis le point d'entrée du pointeur puis laissent place au fond du bouton.",
+   "category": "boutons",
+   "file": "nudge-button.tsx",
+   "files": [
+    "nudge-button.tsx"
+   ],
+   "exportName": "NudgeButton",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "blocs-boutons"
+  },
+  {
+   "slug": "pixel-preloader",
+   "name": "davinci-pixel-preloader",
+   "title": "Préchargement en pixels",
+   "description": "Une grille de pixels qui se remplit de bas en haut au rythme du chargement, avec le pourcentage, puis se défait sur la page.",
+   "category": "prechargements",
+   "file": "pixel-preloader.tsx",
+   "files": [
+    "pixel-preloader.tsx"
+   ],
+   "exportName": "PixelPreloader",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ch-prechargements"
+  },
+  {
+   "slug": "pixel-wipe-carousel",
+   "name": "davinci-pixel-wipe-carousel",
+   "title": "Carrousel à transition en pixels",
+   "description": "Un carrousel de photos dont chaque passage se fait par un balayage de pixels de droite à gauche qui se résout en image nette.",
+   "category": "galeries",
+   "file": "pixel-wipe-carousel.tsx",
+   "files": [
+    "pixel-wipe-carousel.tsx"
+   ],
+   "exportName": "PixelWipeCarousel",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "m-carrousels"
+  },
+  {
+   "slug": "cinematic-panel-preloader",
+   "name": "davinci-cinematic-panel-preloader",
+   "title": "Panneau de cinéma",
+   "description": "Une barre de progression dans un panneau sombre, puis un rideau de cinéma qui s'ouvre sur le mot-symbole.",
+   "category": "prechargements",
+   "file": "preloader-pro.tsx",
+   "files": [
+    "preloader-pro.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "ch-prechargements"
+  },
+  {
+   "slug": "editorial-card-arc-preloader",
+   "name": "davinci-editorial-card-arc-preloader",
+   "title": "Cartes en arc éditoriales",
+   "description": "Des photos posées en arc qui ondulent pendant le décompte, puis la carte mise en avant s'agrandit jusqu'à couvrir l'écran.",
+   "category": "prechargements",
+   "file": "editorial-card-arc-preloader.tsx",
+   "files": [
+    "editorial-card-arc-preloader.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ch-prechargements"
+  },
+  {
+   "slug": "masked-arc-preloader",
+   "name": "davinci-masked-arc-preloader",
+   "title": "Arc de photos masqué",
+   "description": "Un arc de photos qui défile derrière le nom de la marque et une courte phrase, puis s'ouvre en masque sur la page.",
+   "category": "prechargements",
+   "file": "masked-arc-preloader.tsx",
+   "files": [
+    "masked-arc-preloader.tsx"
+   ],
+   "exportName": "DEFAULT_PRELOADER_PRO_V5_IMAGES",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ch-prechargements"
+  },
+  {
+   "slug": "staircase-preloader",
+   "name": "davinci-staircase-preloader",
+   "title": "Rideau en escalier",
+   "description": "Un aplat couvre l'écran puis remonte en bandes verticales décalées de gauche à droite : le bord forme un escalier qui découvre la page et son mot-symbole.",
+   "category": "prechargements",
+   "file": "staircase-preloader.tsx",
+   "files": [
+    "staircase-preloader.tsx"
+   ],
+   "exportName": "StaircasePreloader",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "ch-prechargements"
+  },
+  {
+   "slug": "text-video-mask",
+   "name": "davinci-text-video-mask",
+   "title": "Vidéo dans les lettres",
+   "description": "Un grand titre dont les lettres laissent voir une vidéo qui joue derrière, comme une seule surface découpée dans le texte.",
+   "category": "texte",
+   "file": "text-video-mask.tsx",
+   "files": [
+    "text-video-mask.tsx"
+   ],
+   "exportName": "TextVideoMask",
+   "dependencies": [],
+   "needs": [],
+   "review": [
+    "canvas colours"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "an-texte"
+  },
+  {
+   "slug": "tilt-flip-polaroid",
+   "name": "davinci-tilt-flip-polaroid",
+   "title": "Polaroïd qui s'incline et se retourne",
+   "description": "Un tirage instantané qui s'incline à l'opposé du pointeur avec un ressort amorti, et se retourne au clic sur un mot manuscrit.",
+   "category": "galeries",
+   "file": "tilt-flip-polaroid.tsx",
+   "files": [
+    "tilt-flip-polaroid.tsx"
+   ],
+   "exportName": "TiltFlipPolaroid",
+   "dependencies": [
+    "motion"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "m-images"
+  }
+ ]
+}

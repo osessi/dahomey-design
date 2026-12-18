@@ -1,0 +1,47 @@
+/* The Fa signs page: the same two shell tones as the docs and the isometric catalogue. */
+.fa-page {
+  --panel: #111209;
+  --faint: #7d8075;
+  font-size: 14px;
+  line-height: 1.55;
+}
+[data-theme="light"] .fa-page {
+  --panel: #f3f2ed;
+  --faint: #6e6f66;
+}
+
+/*
+ * Each sign draws itself in when it scrolls into view: the right column first
+ * (Fa reads from right to left), top to bottom, then the left column. A mark
+ * opens from its centre. Signs stay fully drawn until the page is hydrated,
+ * without scripts and under prefers-reduced-motion.
+ */
+.fa-cell .dh-fa-mark {
+  --fa-order: calc(var(--dh-fa-k) - 4);
+  transform-box: fill-box;
+  transform-origin: center;
+}
+.fa-cell .dh-fa-mark:nth-of-type(-n + 4) {
+  --fa-order: calc(var(--dh-fa-k) + 4);
+}
+
+@keyframes fa-draw {
+  from {
+    opacity: 0;
+    transform: scaleX(0.15);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .fa-cell[data-draw="armed"] .dh-fa-mark {
+    opacity: 0;
+  }
+  .fa-cell[data-draw="in"] .dh-fa-mark {
+    animation: fa-draw 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+    animation-delay: calc(var(--fa-cell-delay, 0ms) + var(--fa-order) * 70ms);
+  }
+}

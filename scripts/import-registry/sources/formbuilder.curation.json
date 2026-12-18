@@ -1,0 +1,351 @@
+{
+ "categories": {
+  "envois": "Envois de fichiers ludiques",
+  "champs": "Champs de formulaire"
+ },
+ "category": {
+  "basketball-upload": "envois",
+  "penalty-upload": "envois",
+  "tree-select": "champs",
+  "masked-input": "champs"
+ },
+ "fr": {
+  "basketball-upload": [
+   "Envoi de fichier au basket",
+   "Dépôt de fichier en tir au panier : on tire le fichier en arrière, on vise, et le filet se remplit pendant le téléversement."
+  ],
+  "penalty-upload": [
+   "Envoi de fichier aux tirs au but",
+   "Dépôt de fichier en penalty : on vise un point du but, le gardien plonge, et le but se remplit pendant le téléversement."
+  ],
+  "tree-select": [
+   "Sélecteur arborescent",
+   "Liste déroulante hiérarchique : nœuds dépliables et sélection par cases à cocher."
+  ],
+  "masked-input": [
+   "Champ à masque de saisie",
+   "Champ qui formate la saisie selon un masque (numéros, dates, codes)."
+  ],
+  "popover": [
+   "Popover (Base UI)",
+   ""
+  ],
+  "scroll-area": [
+   "Zone de défilement (Base UI)",
+   ""
+  ]
+ },
+ "exclude": {},
+ "copy": {
+  "components/ui/basketball-upload.tsx": [
+   [
+    "'Upload a file'",
+    "'Téléverser un fichier'"
+   ],
+   [
+    "'Rejected at the rim'",
+    "'Refusé au cercle'"
+   ],
+   [
+    "'The upload failed. Shoot again.'",
+    "'Le téléversement a échoué. Retentez le tir.'"
+   ],
+   [
+    "'Brick!'",
+    "'Brique !'"
+   ],
+   [
+    "'Off the rim'",
+    "'Sur le cercle'"
+   ],
+   [
+    "'Airball!'",
+    "'Air ball !'"
+   ],
+   [
+    "'Not even the rim'",
+    "'Même pas le cercle'"
+   ],
+   [
+    "'Way short'",
+    "'Bien trop court'"
+   ],
+   [
+    "'That barely left the floor'",
+    "'Le ballon a à peine décollé'"
+   ],
+   [
+    "'Grab the rebound and shoot again.'",
+    "'Prenez le rebond et retirez.'"
+   ],
+   [
+    "`is over the ${formatBytes(maxSize)} limit.`",
+    "`dépasse la limite de ${formatBytes(maxSize)}.`"
+   ],
+   [
+    "'is not a file type this hoop takes.'",
+    "\"n'est pas un type de fichier que ce panier accepte.\""
+   ],
+   [
+    "'Not on the roster'",
+    "'Pas dans l\\'effectif'"
+   ],
+   [
+    "'Pull the file back and let go to shoot.'",
+    "'Tirez le fichier en arrière et lâchez pour tirer.'"
+   ],
+   [
+    "'Drop a file on the court, or pick one.'",
+    "'Déposez un fichier sur le terrain, ou choisissez-en un.'"
+   ],
+   [
+    "'The file'",
+    "'Le fichier'"
+   ],
+   [
+    "'Swish!'",
+    "'Panier !'"
+   ],
+   [
+    "`Uploading ${name}`",
+    "`Téléversement de ${name}`"
+   ],
+   [
+    "'Nothing but net'",
+    "'Rien que le filet'"
+   ],
+   [
+    "`${name} went in on attempt ${attempts}.`",
+    "`${name} est rentré à la tentative ${attempts}.`"
+   ],
+   [
+    "`${name} went in on the first try.`",
+    "`${name} est rentré du premier coup.`"
+   ],
+   [
+    "`${name} was dunked. Bold.`",
+    "`${name} a été dunké. Audacieux.`"
+   ],
+   [
+    "'Drop it. You still have to make the shot.'",
+    "'Lâchez-le. Il reste à marquer.'"
+   ],
+   [
+    "'Aim above the rim, then let go.'",
+    "'Visez au-dessus du cercle, puis lâchez.'"
+   ],
+   [
+    "'Pull it back first, like a slingshot.'",
+    "'Tirez-le d\\'abord en arrière, comme un lance-pierre.'"
+   ],
+   [
+    "'Files'",
+    "'Fichiers'"
+   ],
+   [
+    "`Shoot ${active.file.name}. Drag it back and release, or press Enter for an assisted shot.`",
+    "`Tirez ${active.file.name}. Faites-le glisser en arrière et relâchez, ou appuyez sur Entrée pour un tir assisté.`"
+   ],
+   [
+    "` · ${queue.length - 1} more waiting`",
+    "` · ${queue.length - 1} en attente`"
+   ],
+   [
+    ">Pick a file<",
+    ">Choisir un fichier<"
+   ],
+   [
+    "`${tally.made}/${tally.shots} from the field`",
+    "`${tally.made}/${tally.shots} réussis`"
+   ],
+   [
+    "'No shots yet'",
+    "'Aucun tir pour l\\'instant'"
+   ],
+   [
+    "              Let a pro shoot\n",
+    "              Laisser tirer un pro\n"
+   ],
+   [
+    "'Add files'",
+    "'Ajouter des fichiers'"
+   ],
+   [
+    "'Change file'",
+    "'Changer de fichier'"
+   ],
+   [
+    "`Remove ${file.name}`",
+    "`Retirer ${file.name}`"
+   ]
+  ],
+  "components/ui/penalty-upload.tsx": [
+   [
+    "'Saved!'",
+    "'Arrêté !'"
+   ],
+   [
+    "'Denied!'",
+    "'Repoussé !'"
+   ],
+   [
+    "'Not today'",
+    "'Pas aujourd\\'hui'"
+   ],
+   [
+    "'The keeper kept it out. Take it again.'",
+    "'Le gardien l\\'a sorti. Retirez.'"
+   ],
+   [
+    "'Wide!'",
+    "'À côté !'"
+   ],
+   [
+    "'Row Z'",
+    "'Dans les tribunes'"
+   ],
+   [
+    "'That missed the goal. Take it again.'",
+    "'Raté, hors du cadre. Retirez.'"
+   ],
+   [
+    "'Over the bar!'",
+    "'Au-dessus !'"
+   ],
+   [
+    "'Into orbit'",
+    "'En orbite'"
+   ],
+   [
+    "'Keep it down. Take it again.'",
+    "'Plus bas. Retirez.'"
+   ],
+   [
+    "'Off the post!'",
+    "'Sur le poteau !'"
+   ],
+   [
+    "'So close. Take it again.'",
+    "'Si près. Retirez.'"
+   ],
+   [
+    "'Off the bar!'",
+    "'Sur la barre !'"
+   ],
+   [
+    "'Upload a file'",
+    "'Téléverser un fichier'"
+   ],
+   [
+    "'Ruled out by VAR'",
+    "'Refusé par la vidéo'"
+   ],
+   [
+    "'The upload failed. Take it again.'",
+    "'Le téléversement a échoué. Retirez.'"
+   ],
+   [
+    "`is over the ${formatBytes(maxSize)} limit.`",
+    "`dépasse la limite de ${formatBytes(maxSize)}.`"
+   ],
+   [
+    "'is not a file type this goal takes.'",
+    "\"n'est pas un type de fichier que ce but accepte.\""
+   ],
+   [
+    "'Not in the squad'",
+    "'Pas dans le groupe'"
+   ],
+   [
+    "'The file'",
+    "'Le fichier'"
+   ],
+   [
+    "'Click a spot in the goal to shoot.'",
+    "'Cliquez un point du but pour tirer.'"
+   ],
+   [
+    "'Drop a file or pick one.'",
+    "'Déposez un fichier ou choisissez-en un.'"
+   ],
+   [
+    "'GOAL!'",
+    "'BUT !'"
+   ],
+   [
+    "`Uploading ${name}`",
+    "`Téléversement de ${name}`"
+   ],
+   [
+    "'Back of the net'",
+    "'Au fond des filets'"
+   ],
+   [
+    "`${name} went in on kick ${attempts}.`",
+    "`${name} est rentré au tir ${attempts}.`"
+   ],
+   [
+    "`${name} went in with the first kick.`",
+    "`${name} est rentré au premier tir.`"
+   ],
+   [
+    "'Drop it, then beat the keeper.'",
+    "'Déposez-le, puis battez le gardien.'"
+   ],
+   [
+    "'The keeper went home. Open goal.'",
+    "'Le gardien est rentré chez lui. But vide.'"
+   ],
+   [
+    "'Files'",
+    "'Fichiers'"
+   ],
+   [
+    "`${made} of ${results.length} kicks scored`",
+    "`${made} tirs réussis sur ${results.length}`"
+   ],
+   [
+    "` · ${queue.length - 1} more waiting`",
+    "` · ${queue.length - 1} en attente`"
+   ],
+   [
+    "`Take the penalty with ${active.file.name}. Click a spot in the goal to aim, or press Enter to pick a corner at random.`",
+    "`Tirez le penalty avec ${active.file.name}. Cliquez un point du but pour viser, ou appuyez sur Entrée pour un coin au hasard.`"
+   ],
+   [
+    "\"Pick a file\"",
+    "\"Choisir un fichier\""
+   ],
+   [
+    "              Pick a file\n",
+    "              Choisir un fichier\n"
+   ],
+   [
+    "'No kicks yet'",
+    "'Aucun tir pour l\\'instant'"
+   ],
+   [
+    "              Send the keeper home\n",
+    "              Renvoyer le gardien\n"
+   ],
+   [
+    "'Add files'",
+    "'Ajouter des fichiers'"
+   ],
+   [
+    "'Change file'",
+    "'Changer de fichier'"
+   ],
+   [
+    "`Remove ${file.name}`",
+    "`Retirer ${file.name}`"
+   ]
+  ],
+  "components/ui/tree-select.tsx": [
+   [
+    "'Select items'",
+    "'Choisir des éléments'"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,401 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dahomey",
+  "homepage": "https://design.dahomey.dev",
+  "items": [
+    {
+      "name": "mascot",
+      "type": "registry:ui",
+      "title": "Mascot",
+      "description": "Living mascots drawn in real time by WebGL2, without three.js: ray-marched characters in four materials (plush fur from Hairline's free MIT starter, and our own terracotta clay, glazed ceramic and matte felt) with ten moods (idle, happy, thinking, sleepy, surprised, love, sad, excited, waving, grumpy) and their signs (Zzz, hearts, sparkles, a tear, a waving arm). The eyes and head follow the pointer; stroking sweeps the fur and makes it happy; a click squishes and hops; dragging stretches and flings; four pokes in a row make it grumpy. Every mascot on a page shares one WebGL context, created lazily; only on-screen mascots render, smaller ones at a lower resolution and frame rate; a still frame under prefers-reduced-motion; renderMascotPng exports a transparent PNG. Props: `character` (from components/dahomey/mascot/characters), `material` ('plush' | 'clay' | 'ceramic' | 'felt'), `mood`, `color` and `second` (any CSS colour or var(--token)), `size`, `interactive`, `followCursor`, `label`.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/mascot/mascot.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mascot/mascot.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/mascot/stage.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mascot/stage.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/mascot/shader.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mascot/shader.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/mascot/motion.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mascot/motion.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/mascot/noise.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mascot/noise.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/mascot/types.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mascot/types.ts"
+        }
+      ],
+      "meta": {
+        "title": "Mascot",
+        "description": "Living mascots drawn in real time by WebGL2, without three.js: ray-marched characters in four materials (plush fur from Hairline's free MIT starter, and our own terracotta clay, glazed ceramic and matte felt) with ten moods (idle, happy, thinking, sleepy, surprised, love, sad, excited, waving, grumpy) and their signs (Zzz, hearts, sparkles, a tear, a waving arm). The eyes and head follow the pointer; stroking sweeps the fur and makes it happy; a click squishes and hops; dragging stretches and flings; four pokes in a row make it grumpy. Every mascot on a page shares one WebGL context, created lazily; only on-screen mascots render, smaller ones at a lower resolution and frame rate; a still frame under prefers-reduced-motion; renderMascotPng exports a transparent PNG. Props: `character` (from components/dahomey/mascot/characters), `material` ('plush' | 'clay' | 'ceramic' | 'felt'), `mood`, `color` and `second` (any CSS colour or var(--token)), `size`, `interactive`, `followCursor`, `label`.",
+        "category": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "mascot",
+          "character",
+          "webgl",
+          "webgl2",
+          "shader",
+          "sdf",
+          "plush",
+          "clay",
+          "ceramic",
+          "felt",
+          "moods",
+          "animated",
+          "interactive",
+          "pointer",
+          "reduced-motion",
+          "png"
+        ]
+      }
+    },
+    {
+      "name": "mascot-kpo",
+      "type": "registry:ui",
+      "title": "Kpo, léopard",
+      "description": "A leopard cub, the royal emblem of Dahomey: round, sitting, rosettes, a ringed tail wrapped around its paws.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/mascot.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/mascot/characters/kpo.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mascot/characters/kpo.ts"
+        }
+      ],
+      "meta": {
+        "title": "Kpo, léopard",
+        "description": "A leopard cub, the royal emblem of Dahomey: round, sitting, rosettes, a ringed tail wrapped around its paws.",
+        "category": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "mascot",
+          "character",
+          "kpo"
+        ],
+        "mascot": "kpo"
+      }
+    },
+    {
+      "name": "mascot-tumi",
+      "type": "registry:ui",
+      "title": "Tumi, éléphanteau",
+      "description": "A baby elephant: round head, wide soft ears with pink insides, a short trunk curled up to one side.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/mascot.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/mascot/characters/tumi.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mascot/characters/tumi.ts"
+        }
+      ],
+      "meta": {
+        "title": "Tumi, éléphanteau",
+        "description": "A baby elephant: round head, wide soft ears with pink insides, a short trunk curled up to one side.",
+        "category": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "mascot",
+          "character",
+          "tumi"
+        ],
+        "mascot": "tumi"
+      }
+    },
+    {
+      "name": "mascot-hulo",
+      "type": "registry:ui",
+      "title": "Hulo, hibou",
+      "description": "An owlet: a tall egg with ear tufts, folded striped wings, a heart-shaped face disc, amber irises and a chevroned belly.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/mascot.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/mascot/characters/hulo.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mascot/characters/hulo.ts"
+        }
+      ],
+      "meta": {
+        "title": "Hulo, hibou",
+        "description": "An owlet: a tall egg with ear tufts, folded striped wings, a heart-shaped face disc, amber irises and a chevroned belly.",
+        "category": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "mascot",
+          "character",
+          "hulo"
+        ],
+        "mascot": "hulo"
+      }
+    },
+    {
+      "name": "mascot-roux",
+      "type": "registry:ui",
+      "title": "Roux, renard",
+      "description": "A fox cub: tall pointed ears, a white mask and chest, dark socks and a big white-tipped tail.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/mascot.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/mascot/characters/roux.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mascot/characters/roux.ts"
+        }
+      ],
+      "meta": {
+        "title": "Roux, renard",
+        "description": "A fox cub: tall pointed ears, a white mask and chest, dark socks and a big white-tipped tail.",
+        "category": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "mascot",
+          "character",
+          "roux"
+        ],
+        "mascot": "roux"
+      }
+    },
+    {
+      "name": "mascot-plouf",
+      "type": "registry:ui",
+      "title": "Plouf, hippopotame",
+      "description": "A baby hippo: wide and low, a big soft muzzle with nostrils and freckles, eyes on little bumps, tiny ears.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/mascot.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/mascot/characters/plouf.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mascot/characters/plouf.ts"
+        }
+      ],
+      "meta": {
+        "title": "Plouf, hippopotame",
+        "description": "A baby hippo: wide and low, a big soft muzzle with nostrils and freckles, eyes on little bumps, tiny ears.",
+        "category": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "mascot",
+          "character",
+          "plouf"
+        ],
+        "mascot": "plouf"
+      }
+    },
+    {
+      "name": "mascot-lenti",
+      "type": "registry:ui",
+      "title": "Lenti, tortue",
+      "description": "A little tortoise: a big round head out of a domed shell of scutes, on four stubby legs.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/mascot.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/mascot/characters/lenti.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mascot/characters/lenti.ts"
+        }
+      ],
+      "meta": {
+        "title": "Lenti, tortue",
+        "description": "A little tortoise: a big round head out of a domed shell of scutes, on four stubby legs.",
+        "category": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "mascot",
+          "character",
+          "lenti"
+        ],
+        "mascot": "lenti"
+      }
+    },
+    {
+      "name": "mascot-pango",
+      "type": "registry:ui",
+      "title": "Pango, pangolin",
+      "description": "A pangolin: a round body of shingled scales, a pale fluffy face with a pointed snout, a thick tail around its feet.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/mascot.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/mascot/characters/pango.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mascot/characters/pango.ts"
+        }
+      ],
+      "meta": {
+        "title": "Pango, pangolin",
+        "description": "A pangolin: a round body of shingled scales, a pale fluffy face with a pointed snout, a thick tail around its feet.",
+        "category": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "mascot",
+          "character",
+          "pango"
+        ],
+        "mascot": "pango"
+      }
+    },
+    {
+      "name": "mascot-kameo",
+      "type": "registry:ui",
+      "title": "Kaméo, caméléon",
+      "description": "A chameleon: a crested casque, ringed turret eyes, slowly drifting stripes and a spiral tail.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/mascot.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/mascot/characters/kameo.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mascot/characters/kameo.ts"
+        }
+      ],
+      "meta": {
+        "title": "Kaméo, caméléon",
+        "description": "A chameleon: a crested casque, ringed turret eyes, slowly drifting stripes and a spiral tail.",
+        "category": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "mascot",
+          "character",
+          "kameo"
+        ],
+        "mascot": "kameo"
+      }
+    },
+    {
+      "name": "mascot-bip",
+      "type": "registry:ui",
+      "title": "Bip, robot",
+      "description": "A small robot: a rounded box with a screen face drawn in light, ear discs and an antenna with a bead.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/mascot.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/mascot/characters/bip.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mascot/characters/bip.ts"
+        }
+      ],
+      "meta": {
+        "title": "Bip, robot",
+        "description": "A small robot: a rounded box with a screen face drawn in light, ear discs and an antenna with a bead.",
+        "category": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "mascot",
+          "character",
+          "bip"
+        ],
+        "mascot": "bip"
+      }
+    },
+    {
+      "name": "mascot-ife",
+      "type": "registry:ui",
+      "title": "Ifè, orbe d'Ifa",
+      "description": "A little orb of Ifa: a floating sphere with two capsule sprouts and the marks of a Fa sign (Gbe Meji) on its front.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/mascot.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/mascot/characters/ife.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mascot/characters/ife.ts"
+        }
+      ],
+      "meta": {
+        "title": "Ifè, orbe d'Ifa",
+        "description": "A little orb of Ifa: a floating sphere with two capsule sprouts and the marks of a Fa sign (Gbe Meji) on its front.",
+        "category": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "mascot",
+          "character",
+          "ife"
+        ],
+        "mascot": "ife"
+      }
+    },
+    {
+      "name": "mascot-munch",
+      "type": "registry:ui",
+      "title": "Munch, chat",
+      "description": "Munch the cat from Hairline's free starter (MIT): a round plush cat with pointed ears.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/mascot.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/mascot/characters/munch.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/mascot/characters/munch.ts"
+        }
+      ],
+      "meta": {
+        "title": "Munch, chat",
+        "description": "Munch the cat from Hairline's free starter (MIT): a round plush cat with pointed ears.",
+        "category": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-03",
+        "tags": [
+          "mascot",
+          "character",
+          "munch"
+        ],
+        "mascot": "munch"
+      }
+    }
+  ]
+}

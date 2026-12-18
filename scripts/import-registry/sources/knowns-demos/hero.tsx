@@ -1,0 +1,20 @@
+import { HeroCentered } from "@/components/ui/knowns/blocks/marketing/hero";
+import { DotSpotlight } from "@/components/ui/knowns/blocks/backgrounds/dot-spotlight";
+import { face } from "./_kit";
+
+export default function Demo() {
+  return (
+    <div className="w-[1200px]">
+      <HeroCentered
+        as="h2"
+        eyebrow={{ badge: "Nouveau", label: "Rapports multi-entités", href: "#" }}
+        title="Des notes de frais qui se classent seules"
+        lead="Chaque dépense est rapprochée de son reçu, ce qui sort de la politique est signalé, et tout part en comptabilité chaque nuit."
+        primary={{ label: "Essai de 14 jours", href: "#" }}
+        secondary={{ label: "Voir le rapprochement", href: "#" }}
+        proof={{ value: "2 140", label: "équipes finance clôturent le mois avec nous", avatars: ["Koffi", "Aicha", "Nadia", "Yao"].map(face) }}
+        background={<DotSpotlight mask="radial" />}
+      />
+    </div>
+  );
+}

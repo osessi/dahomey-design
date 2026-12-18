@@ -1,0 +1,1104 @@
+{
+ "id": "neobrutal",
+ "name": "neobrutal-ui",
+ "homepage": "https://neobrutal-ui.andongmin.com",
+ "licence": {
+  "spdx": "MIT",
+  "copyright": "Copyright (c) 2023 Samuel Breznjak",
+  "url": "https://github.com/andongmin94/neobrutal-ui/blob/7c8689ed32381039c40e0e40080180089f1cccff/LICENSE"
+ },
+ "page": {
+  "route": "neobrutal",
+  "title": "neobrutal-ui",
+  "section": "composants",
+  "icon": "neobrutal",
+  "lead": "un système complet de style néo-brutaliste : bordures d'encre épaisses, ombres décalées nettes, boutons qui s'enfoncent. Composants, graphiques et pages modèles, sur les couleurs des dix thèmes Dahomey."
+ },
+ "preview": {
+  "size": "md",
+  "interactive": true,
+  "categoryWidth": {
+   "actions": 520,
+   "formulaires": 420,
+   "navigation": 480,
+   "fenetres": 420,
+   "affichage": 480,
+   "graphiques": 640,
+   "pages": 1200
+  },
+  "categorySize": {
+   "graphiques": "lg",
+   "pages": "lg"
+  }
+ },
+ "count": 51,
+ "categories": [
+  {
+   "id": "actions",
+   "label": "Boutons et badges",
+   "count": 2
+  },
+  {
+   "id": "formulaires",
+   "label": "Champs et contrôles",
+   "count": 9
+  },
+  {
+   "id": "navigation",
+   "label": "Navigation et menus",
+   "count": 9
+  },
+  {
+   "id": "fenetres",
+   "label": "Fenêtres et superpositions",
+   "count": 7
+  },
+  {
+   "id": "affichage",
+   "label": "Affichage et retours",
+   "count": 10
+  },
+  {
+   "id": "graphiques",
+   "label": "Graphiques",
+   "count": 8
+  },
+  {
+   "id": "pages",
+   "label": "Pages modèles",
+   "count": 6
+  }
+ ],
+ "items": [
+  {
+   "slug": "accordion",
+   "name": "neobrutal-accordion",
+   "title": "Accordéon à bordure épaisse",
+   "description": "Sections empilées qui se déplient une à une, chacune dans son cadre à ombre portée.",
+   "category": "navigation",
+   "file": "accordion.tsx",
+   "files": [
+    "accordion.tsx"
+   ],
+   "exportName": "Accordion",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neobrutal"
+  },
+  {
+   "slug": "alert",
+   "name": "neobrutal-alert",
+   "title": "Message d'alerte",
+   "description": "Message bien visible pour une information, un avertissement ou une erreur, avec icône.",
+   "category": "affichage",
+   "file": "alert.tsx",
+   "files": [
+    "alert.tsx"
+   ],
+   "exportName": "Alert",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neobrutal"
+  },
+  {
+   "slug": "alert-dialog",
+   "name": "neobrutal-alert-dialog",
+   "title": "Fenêtre de confirmation",
+   "description": "Demande de confirmation avant une action importante ou destructrice.",
+   "category": "fenetres",
+   "file": "alert-dialog.tsx",
+   "files": [
+    "alert-dialog.tsx"
+   ],
+   "exportName": "AlertDialog",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [
+    "button"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neobrutal"
+  },
+  {
+   "slug": "avatar",
+   "name": "neobrutal-avatar",
+   "title": "Avatar cerclé",
+   "description": "Une image ou des initiales qui identifient une personne, en groupe ou seule.",
+   "category": "affichage",
+   "file": "avatar.tsx",
+   "files": [
+    "avatar.tsx"
+   ],
+   "exportName": "Avatar",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neobrutal"
+  },
+  {
+   "slug": "badge",
+   "name": "neobrutal-badge",
+   "title": "Badge à bordure épaisse",
+   "description": "Étiquette compacte pour un statut, une catégorie ou une métadonnée, en aplat de la couleur du thème ou en neutre.",
+   "category": "actions",
+   "file": "badge.tsx",
+   "files": [
+    "badge.tsx"
+   ],
+   "exportName": "Badge",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neobrutal"
+  },
+  {
+   "slug": "breadcrumb",
+   "name": "neobrutal-breadcrumb",
+   "title": "Fil d'Ariane",
+   "description": "La position de la page dans l'arborescence, avec séparateurs et menu des niveaux masqués.",
+   "category": "navigation",
+   "file": "breadcrumb.tsx",
+   "files": [
+    "breadcrumb.tsx"
+   ],
+   "exportName": "Breadcrumb",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neobrutal"
+  },
+  {
+   "slug": "button",
+   "name": "neobrutal-button",
+   "title": "Bouton à ombre portée nette",
+   "description": "Bordure épaisse et ombre décalée à l'encre : le bouton s'enfonce au survol et au clic. Huit variantes, quatre tailles, boutons icône.",
+   "category": "actions",
+   "file": "button.tsx",
+   "files": [
+    "button.tsx",
+    "button-variants.ts"
+   ],
+   "exportName": "Button",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neobrutal"
+  },
+  {
+   "slug": "card",
+   "name": "neobrutal-card",
+   "title": "Carte à ombre portée",
+   "description": "Conteneur cerclé d'encre avec en-tête, contenu et pied ; ici un formulaire de connexion.",
+   "category": "affichage",
+   "file": "card.tsx",
+   "files": [
+    "card.tsx"
+   ],
+   "exportName": "Card",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neobrutal"
+  },
+  {
+   "slug": "carousel",
+   "name": "neobrutal-carousel",
+   "title": "Carrousel à boutons en relief",
+   "description": "Diapositives parcourues avec les flèches précédente et suivante.",
+   "category": "affichage",
+   "file": "carousel.tsx",
+   "files": [
+    "carousel.tsx"
+   ],
+   "exportName": "Carousel",
+   "dependencies": [
+    "embla-carousel-react",
+    "@base-ui/react"
+   ],
+   "needs": [
+    "button"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neobrutal"
+  },
+  {
+   "slug": "checkbox",
+   "name": "neobrutal-checkbox",
+   "title": "Case à cocher à bordure épaisse",
+   "description": "Choix indépendants : la case se remplit de la couleur du thème une fois cochée.",
+   "category": "formulaires",
+   "file": "checkbox.tsx",
+   "files": [
+    "checkbox.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "Checkbox",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neobrutal"
+  },
+  {
+   "slug": "command",
+   "name": "neobrutal-command",
+   "title": "Palette de commandes",
+   "description": "Recherche d'actions et de pages au clavier, groupes, raccourcis et état vide.",
+   "category": "navigation",
+   "file": "command.tsx",
+   "files": [
+    "command.tsx"
+   ],
+   "exportName": "Command",
+   "dependencies": [
+    "cmdk"
+   ],
+   "needs": [
+    "dialog"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neobrutal"
+  },
+  {
+   "slug": "context-menu",
+   "name": "neobrutal-context-menu",
+   "title": "Menu contextuel",
+   "description": "Menu d'actions qui s'ouvre au clic droit sur une zone, avec raccourcis et sous-menus.",
+   "category": "navigation",
+   "file": "context-menu.tsx",
+   "files": [
+    "context-menu.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "ContextMenu",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neobrutal"
+  },
+  {
+   "slug": "dialog",
+   "name": "neobrutal-dialog",
+   "title": "Fenêtre modale",
+   "description": "Panneau au premier plan pour un formulaire court ou une action, fond assombri.",
+   "category": "fenetres",
+   "file": "dialog.tsx",
+   "files": [
+    "dialog.tsx"
+   ],
+   "exportName": "Dialog",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [
+    "button"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neobrutal"
+  },
+  {
+   "slug": "drawer",
+   "name": "neobrutal-drawer",
+   "title": "Tiroir glissant",
+   "description": "Panneau qui glisse depuis le bas de l'écran et se ferme d'un geste.",
+   "category": "fenetres",
+   "file": "drawer.tsx",
+   "files": [
+    "drawer.tsx"
+   ],
+   "exportName": "Drawer",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neobrutal"
+  },
+  {
+   "slug": "dropdown-menu",
+   "name": "neobrutal-dropdown-menu",
+   "title": "Menu déroulant",
+   "description": "Actions, cases à cocher, choix radio et sous-menus dans un panneau cerclé d'encre.",
+   "category": "navigation",
+   "file": "dropdown-menu.tsx",
+   "files": [
+    "dropdown-menu.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "DropdownMenu",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neobrutal"
+  },
+  {
+   "slug": "hover-card",
+   "name": "neobrutal-hover-card",
+   "title": "Carte d'aperçu au survol",
+   "description": "Une carte apparaît au survol d'un lien pour présenter ce qu'il ouvre.",
+   "category": "fenetres",
+   "file": "hover-card.tsx",
+   "files": [
+    "hover-card.tsx"
+   ],
+   "exportName": "HoverCard",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neobrutal"
+  },
+  {
+   "slug": "image-card",
+   "name": "neobrutal-image-card",
+   "title": "Carte image avec légende",
+   "description": "Une image dans un cadre épais et sa légende sous un trait d'encre.",
+   "category": "affichage",
+   "file": "image-card.tsx",
+   "files": [
+    "image-card.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neobrutal"
+  },
+  {
+   "slug": "input",
+   "name": "neobrutal-input",
+   "title": "Champ de texte à bordure épaisse",
+   "description": "Champ de saisie courte cerclé d'encre, avec son libellé et un contour de focus net.",
+   "category": "formulaires",
+   "file": "input.tsx",
+   "files": [
+    "input.tsx"
+   ],
+   "exportName": "Input",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neobrutal"
+  },
+  {
+   "slug": "input-group",
+   "name": "neobrutal-input-group",
+   "title": "Groupe de saisie avec boutons et icônes",
+   "description": "Un champ composé d'icônes, de textes et de boutons placés en ligne ou au-dessus et au-dessous.",
+   "category": "formulaires",
+   "file": "input-group.tsx",
+   "files": [
+    "input-group.tsx"
+   ],
+   "exportName": "InputGroup",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [
+    "button",
+    "input",
+    "textarea"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neobrutal"
+  },
+  {
+   "slug": "input-otp",
+   "name": "neobrutal-input-otp",
+   "title": "Code à usage unique en cases",
+   "description": "Saisie segmentée d'un code de vérification, une case par chiffre, cases reliées par leurs bordures.",
+   "category": "formulaires",
+   "file": "input-otp.tsx",
+   "files": [
+    "input-otp.tsx"
+   ],
+   "exportName": "InputOTP",
+   "dependencies": [
+    "input-otp"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neobrutal"
+  },
+  {
+   "slug": "marquee",
+   "name": "neobrutal-marquee",
+   "title": "Bandeau défilant",
+   "description": "Une bande de mots qui défile en boucle, avec un bouton pour la mettre en pause.",
+   "category": "affichage",
+   "file": "marquee.tsx",
+   "files": [
+    "marquee.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neobrutal"
+  },
+  {
+   "slug": "menubar",
+   "name": "neobrutal-menubar",
+   "title": "Barre de menus d'application",
+   "description": "Menus horizontaux Fichier, Édition, Affichage avec commandes, raccourcis et sous-menus.",
+   "category": "navigation",
+   "file": "menubar.tsx",
+   "files": [
+    "menubar.tsx"
+   ],
+   "exportName": "Menubar",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [
+    "dropdown-menu"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neobrutal"
+  },
+  {
+   "slug": "navigation-menu",
+   "name": "neobrutal-navigation-menu",
+   "title": "Menu de navigation de site",
+   "description": "Liens de premier niveau qui déplient des panneaux de liens détaillés.",
+   "category": "navigation",
+   "file": "navigation-menu.tsx",
+   "files": [
+    "navigation-menu.tsx"
+   ],
+   "exportName": "NavigationMenu",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neobrutal"
+  },
+  {
+   "slug": "pagination",
+   "name": "neobrutal-pagination",
+   "title": "Pagination à boutons en relief",
+   "description": "Pages précédente, suivante et numérotées, la page courante enfoncée.",
+   "category": "navigation",
+   "file": "pagination.tsx",
+   "files": [
+    "pagination.tsx"
+   ],
+   "exportName": "Pagination",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neobrutal"
+  },
+  {
+   "slug": "popover",
+   "name": "neobrutal-popover",
+   "title": "Bulle de contenu",
+   "description": "Panneau flottant ancré à un bouton pour un contenu ou un petit réglage.",
+   "category": "fenetres",
+   "file": "popover.tsx",
+   "files": [
+    "popover.tsx"
+   ],
+   "exportName": "Popover",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neobrutal"
+  },
+  {
+   "slug": "progress",
+   "name": "neobrutal-progress",
+   "title": "Barre de progression",
+   "description": "Avancement d'une tâche dans une piste épaisse, avec libellé et valeur.",
+   "category": "affichage",
+   "file": "progress.tsx",
+   "files": [
+    "progress.tsx"
+   ],
+   "exportName": "Progress",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [],
+   "review": [
+    "gradient"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neobrutal"
+  },
+  {
+   "slug": "radio-group",
+   "name": "neobrutal-radio-group",
+   "title": "Boutons radio à bordure épaisse",
+   "description": "Un choix unique parmi plusieurs options, pastilles cerclées d'encre.",
+   "category": "formulaires",
+   "file": "radio-group.tsx",
+   "files": [
+    "radio-group.tsx"
+   ],
+   "exportName": "RadioGroup",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neobrutal"
+  },
+  {
+   "slug": "resizable",
+   "name": "neobrutal-resizable",
+   "title": "Panneaux redimensionnables",
+   "description": "Des panneaux séparés par des poignées que l'on fait glisser.",
+   "category": "affichage",
+   "file": "resizable.tsx",
+   "files": [
+    "resizable.tsx"
+   ],
+   "exportName": "ResizablePanelGroup",
+   "dependencies": [
+    "react-resizable-panels"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neobrutal"
+  },
+  {
+   "slug": "select",
+   "name": "neobrutal-select",
+   "title": "Liste déroulante à bordure épaisse",
+   "description": "Choix d'une valeur dans une liste qui s'ouvre sous un déclencheur à ombre portée.",
+   "category": "formulaires",
+   "file": "select.tsx",
+   "files": [
+    "select.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "Select",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neobrutal"
+  },
+  {
+   "slug": "sheet",
+   "name": "neobrutal-sheet",
+   "title": "Panneau latéral",
+   "description": "Panneau modal qui entre par un bord de l'écran, au choix haut, bas, gauche ou droite.",
+   "category": "fenetres",
+   "file": "sheet.tsx",
+   "files": [
+    "sheet.tsx"
+   ],
+   "exportName": "Sheet",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [
+    "button"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neobrutal"
+  },
+  {
+   "slug": "skeleton",
+   "name": "neobrutal-skeleton",
+   "title": "Squelette de chargement",
+   "description": "Blocs de remplacement cerclés qui annoncent le contenu en cours de chargement.",
+   "category": "affichage",
+   "file": "skeleton.tsx",
+   "files": [
+    "skeleton.tsx"
+   ],
+   "exportName": "Skeleton",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neobrutal"
+  },
+  {
+   "slug": "slider",
+   "name": "neobrutal-slider",
+   "title": "Curseur à poignée carrée",
+   "description": "Choix d'une valeur ou d'un intervalle sur une piste épaisse, horizontale ou verticale.",
+   "category": "formulaires",
+   "file": "slider.tsx",
+   "files": [
+    "slider.tsx"
+   ],
+   "exportName": "Slider",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neobrutal"
+  },
+  {
+   "slug": "switch",
+   "name": "neobrutal-switch",
+   "title": "Interrupteur à ombre portée",
+   "description": "Réglage marche ou arrêt : le curseur cerclé glisse sur une piste à ombre décalée.",
+   "category": "formulaires",
+   "file": "switch.tsx",
+   "files": [
+    "switch.tsx"
+   ],
+   "exportName": "Switch",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neobrutal"
+  },
+  {
+   "slug": "table",
+   "name": "neobrutal-table",
+   "title": "Tableau à bordure épaisse",
+   "description": "Lignes et colonnes structurées avec en-tête, pied et totaux.",
+   "category": "affichage",
+   "file": "table.tsx",
+   "files": [
+    "table.tsx"
+   ],
+   "exportName": "Table",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neobrutal"
+  },
+  {
+   "slug": "tabs",
+   "name": "neobrutal-tabs",
+   "title": "Onglets à bordure épaisse",
+   "description": "Panneaux de contenu liés, l'onglet actif en aplat de la couleur du thème.",
+   "category": "navigation",
+   "file": "tabs.tsx",
+   "files": [
+    "tabs.tsx"
+   ],
+   "exportName": "Tabs",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neobrutal"
+  },
+  {
+   "slug": "textarea",
+   "name": "neobrutal-textarea",
+   "title": "Zone de texte à bordure épaisse",
+   "description": "Champ multiligne pour un message plus long, même trait d'encre que les autres champs.",
+   "category": "formulaires",
+   "file": "textarea.tsx",
+   "files": [
+    "textarea.tsx"
+   ],
+   "exportName": "Textarea",
+   "dependencies": [],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neobrutal"
+  },
+  {
+   "slug": "tooltip",
+   "name": "neobrutal-tooltip",
+   "title": "Infobulle à bordure épaisse",
+   "description": "Indication courte au survol ou au focus d'un élément.",
+   "category": "fenetres",
+   "file": "tooltip.tsx",
+   "files": [
+    "tooltip.tsx"
+   ],
+   "exportName": "Tooltip",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "needs": [],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neobrutal"
+  },
+  {
+   "slug": "chart-revenue-target",
+   "name": "neobrutal-chart-revenue-target",
+   "title": "Revenu hebdomadaire et objectif",
+   "description": "Barres du revenu par semaine, choix de la période, écart à l'objectif et tableau des valeurs exactes.",
+   "category": "graphiques",
+   "file": "chart-revenue-target.tsx",
+   "files": [
+    "chart-revenue-target.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "recharts"
+   ],
+   "needs": [
+    "chart",
+    "card"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neobrutal"
+  },
+  {
+   "slug": "chart-signup-conversion",
+   "name": "neobrutal-chart-signup-conversion",
+   "title": "Conversion des inscriptions par étape",
+   "description": "Une cohorte étape par étape : pertes, taux de conversion et tableau des valeurs.",
+   "category": "graphiques",
+   "file": "chart-signup-conversion.tsx",
+   "files": [
+    "chart-signup-conversion.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "recharts"
+   ],
+   "needs": [
+    "chart",
+    "card"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neobrutal"
+  },
+  {
+   "slug": "chart-service-latency",
+   "name": "neobrutal-chart-service-latency",
+   "title": "Latence d'un service, p50 et p95",
+   "description": "Deux courbes quotidiennes, choix du service, dépassements du budget et tableau des valeurs.",
+   "category": "graphiques",
+   "file": "chart-service-latency.tsx",
+   "files": [
+    "chart-service-latency.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "recharts"
+   ],
+   "needs": [
+    "chart",
+    "card"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neobrutal"
+  },
+  {
+   "slug": "chart-release-activity",
+   "name": "neobrutal-chart-release-activity",
+   "title": "Installations et mises à jour",
+   "description": "Activité par période, en nombre ou en part, avec les valeurs exactes.",
+   "category": "graphiques",
+   "file": "chart-release-activity.tsx",
+   "files": [
+    "chart-release-activity.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "recharts"
+   ],
+   "needs": [
+    "chart",
+    "card"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neobrutal"
+  },
+  {
+   "slug": "chart-delivery-capacity",
+   "name": "neobrutal-chart-delivery-capacity",
+   "title": "Capacité prévue et livrée",
+   "description": "Travail prévu et livré par équipe, écart signé et valeurs exactes.",
+   "category": "graphiques",
+   "file": "chart-delivery-capacity.tsx",
+   "files": [
+    "chart-delivery-capacity.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "recharts"
+   ],
+   "needs": [
+    "chart",
+    "card"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neobrutal"
+  },
+  {
+   "slug": "chart-build-duration",
+   "name": "neobrutal-chart-build-duration",
+   "title": "Durée des compilations",
+   "description": "Compilations à froid et en cache côte à côte, gain de temps et budget.",
+   "category": "graphiques",
+   "file": "chart-build-duration.tsx",
+   "files": [
+    "chart-build-duration.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "recharts"
+   ],
+   "needs": [
+    "chart",
+    "card"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neobrutal"
+  },
+  {
+   "slug": "chart-work-allocation",
+   "name": "neobrutal-chart-work-allocation",
+   "title": "Répartition des heures prévues",
+   "description": "Heures par chantier, choix de la période, inspecteur du chantier et parts du total.",
+   "category": "graphiques",
+   "file": "chart-work-allocation.tsx",
+   "files": [
+    "chart-work-allocation.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "recharts"
+   ],
+   "needs": [
+    "chart",
+    "card"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neobrutal"
+  },
+  {
+   "slug": "chart-install-diagnostics",
+   "name": "neobrutal-chart-install-diagnostics",
+   "title": "Étapes d'une installation",
+   "description": "Durée de chaque étape d'installation selon l'environnement, unités et parts.",
+   "category": "graphiques",
+   "file": "chart-install-diagnostics.tsx",
+   "files": [
+    "chart-install-diagnostics.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "recharts"
+   ],
+   "needs": [
+    "chart",
+    "card"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neobrutal"
+  },
+  {
+   "slug": "blog-template",
+   "name": "neobrutal-blog-template",
+   "title": "Page de blog avec filtres",
+   "description": "Archive d'articles avec thèmes, recherche, tri et pages de lecture.",
+   "category": "pages",
+   "file": "templates/blog-post-template.tsx",
+   "files": [
+    "lib/blog-posts.ts",
+    "templates/blog-post-template.tsx",
+    "templates/blog-template.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "button",
+    "input"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neobrutal"
+  },
+  {
+   "slug": "portfolio-template",
+   "name": "neobrutal-portfolio-template",
+   "title": "Page portfolio d'atelier",
+   "description": "Services, études de cas qui se déplient et demande de projet.",
+   "category": "pages",
+   "file": "templates/portfolio-template.tsx",
+   "files": [
+    "templates/portfolio-template.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "button"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neobrutal"
+  },
+  {
+   "slug": "cms-template",
+   "name": "neobrutal-cms-template",
+   "title": "Espace d'édition de contenu",
+   "description": "Édition d'un article avec aperçu, enregistrement local et retour en arrière.",
+   "category": "pages",
+   "file": "templates/cms-template.tsx",
+   "files": [
+    "templates/cms-template.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "badge",
+    "button",
+    "input",
+    "switch",
+    "textarea"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neobrutal"
+  },
+  {
+   "slug": "link-hub-template",
+   "name": "neobrutal-link-hub-template",
+   "title": "Page de liens de profil",
+   "description": "Un profil et ses liens classés par groupe, avec une adresse à copier.",
+   "category": "pages",
+   "file": "templates/link-hub-template.tsx",
+   "files": [
+    "lib/link-hub-data.ts",
+    "templates/link-hub-template.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "button"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neobrutal"
+  },
+  {
+   "slug": "dashboard-template",
+   "name": "neobrutal-dashboard-template",
+   "title": "Tableau de bord de projet",
+   "description": "Recherche de tâches, filtres par statut et résumés d'avancement.",
+   "category": "pages",
+   "file": "templates/dashboard-template.tsx",
+   "files": [
+    "templates/dashboard-template.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "badge",
+    "button",
+    "checkbox",
+    "input",
+    "progress"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neobrutal"
+  },
+  {
+   "slug": "landing-template",
+   "name": "neobrutal-landing-template",
+   "title": "Page d'accueil de produit",
+   "description": "Sections de fonctionnalités, facturation mensuelle ou annuelle et choix d'une offre.",
+   "category": "pages",
+   "file": "templates/landing-template.tsx",
+   "files": [
+    "templates/landing-template.tsx",
+    "kit/rosette.tsx"
+   ],
+   "exportName": "default",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "needs": [
+    "badge",
+    "button",
+    "card",
+    "switch"
+   ],
+   "demo": true,
+   "preview": true,
+   "usage": "a-neobrutal"
+  }
+ ]
+}

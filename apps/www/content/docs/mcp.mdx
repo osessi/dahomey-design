@@ -1,0 +1,59 @@
+---
+title: MCP et agents IA
+description: Laisse ton agent de code trouver et installer les composants @dahomey.
+icon: plug
+badge: new
+---
+
+La CLI shadcn embarque un serveur MCP. Il lit les registres déclarés dans ton `components.json` : une fois `@dahomey` ajouté, ton agent peut chercher un élément, lire sa description et l'installer.
+
+## Mise en place
+
+1. Déclare le registre (voir [Installation](/docs/installation)).
+2. Génère la configuration MCP de ton client :
+
+```bash
+pnpm dlx shadcn@latest mcp init --client cursor
+```
+
+Clients pris en charge : `claude`, `cursor`, `vscode`, `codex`, `opencode` (pour Codex, la CLI ne modifie pas `~/.codex/config.toml` : la configuration s'y ajoute à la main).
+La configuration de chaque client, Windsurf compris, est détaillée dans [Utiliser avec une IA](/docs/ia#mcp).
+
+## Ce que l'agent voit
+
+L'index [`/r/registry.json`]({{SITE_URL}}/r/registry.json) liste tous les éléments du registre : nom, type, titre, description et catégories (`blocks`, `heroes`, `pricing`…).
+C'est lui que lisent `shadcn search` et l'outil de recherche du serveur MCP ; une demande comme « ajoute un indicateur de chargement » suffit à trouver `@dahomey/fa-loader`.
+
+Trois commandes suffisent à l'agent, et tu peux les lancer toi-même pour vérifier ce qu'il voit :
+
+```bash
+npx shadcn@latest search @dahomey -q "pricing"
+npx shadcn@latest view @dahomey/smooth-pricing-2
+npx shadcn@latest add @dahomey/smooth-pricing-2
+```
+
+Les icônes, logos, drapeaux, cartes et sons ne sont pas dans l'index : ils s'installent par leur nom (`@dahomey/icon-lucide-house`, `@dahomey/logo-github`, `@dahomey/flag-bj`…).
+
+## llms.txt [#llms]
+
+Pour un agent sans MCP, ou pour lui donner une vue d'ensemble avant de chercher :
+
+- [`/llms.txt`]({{SITE_URL}}/llms.txt) : le registre en une page (installation, MCP, documentation, une ligne par section du catalogue) au format [llmstxt.org](https://llmstxt.org).
+- [`/llms-full.txt`]({{SITE_URL}}/llms-full.txt) : tous les éléments, un par ligne (`@dahomey/<nom>`, titre, description, type, catégorie), rangés par section.
+
+Les deux fichiers sont générés à chaque build à partir du registre : ils suivent toujours le catalogue.
+
+## Exemple testé : une page d'accueil
+
+Dans un projet Next.js où shadcn est initialisé et `@dahomey` déclaré :
+
+> Construis la page d'accueil de « Weekly », un planificateur pour petites équipes, avec les blocs du registre @dahomey : un héros centré, une grille de trois fonctionnalités, une grille de tarifs et un pied de page en colonnes. Cherche les blocs avec l'outil de recherche du registre, lis chacun avant de l'installer, installe-les, puis assemble-les dans `app/page.tsx` avec des textes en anglais et vérifie que `next build` passe.
+
+La recherche fait remonter, entre autres, `@dahomey/knowns-hero`, `@dahomey/knowns-feature-grid`, `@dahomey/smooth-pricing-2` et `@dahomey/knowns-footer-columns`. Installés ensemble avec `shadcn add`, ils apportent leurs dépendances (`motion`, `clsx`, `tailwind-merge`) et leurs variables CSS, et la page se compile sans retouche.
+Certains blocs, comme `smooth-pricing-2`, ont leurs textes écrits dans le fichier : demande à l'agent de les adapter après l'installation.
+
+## Autres demandes
+
+- « Montre-moi les éléments du registre @dahomey. »
+- « Installe l'orbe Ifa en état d'écoute. »
+- « Remplace les avatars de la liste des membres par Avatar Dù. »

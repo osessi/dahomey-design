@@ -1,0 +1,887 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dahomey",
+  "homepage": "https://design.dahomey.dev",
+  "items": [
+    {
+      "name": "themesdev-read-aloud",
+      "type": "registry:ui",
+      "title": "Lecture d'article à voix haute",
+      "description": "Bouton « Écouter » qui fait lire l'article par la synthèse vocale du navigateur, avec pause, reprise et arrêt ; rien ne quitte la page.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/button.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/themesdev/ui/read-aloud.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/themesdev/ui/read-aloud.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Lecture d'article à voix haute",
+        "description": "Bouton « Écouter » qui fait lire l'article par la synthèse vocale du navigateur, avec pause, reprise et arrêt ; rien ne quitte la page.",
+        "category": "composants",
+        "source": "themesdev",
+        "family": "lecture",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 themes.dev"
+      }
+    },
+    {
+      "name": "themesdev-hero",
+      "type": "registry:block",
+      "title": "Héros avec planificateur de trajet",
+      "description": "Ouverture de site pour un service de transport : carte de recherche départ / arrivée avec onglets « partir à » / « arriver avant », carte photo d'idée de sortie et quatre tuiles de tâches rapides.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/badge.json",
+        "https://design.dahomey.dev/r/button.json",
+        "https://design.dahomey.dev/r/input.json",
+        "https://design.dahomey.dev/r/label.json",
+        "https://design.dahomey.dev/r/tabs.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/themesdev/blocks/hero.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/themesdev/blocks/hero.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Héros avec planificateur de trajet",
+        "description": "Ouverture de site pour un service de transport : carte de recherche départ / arrivée avec onglets « partir à » / « arriver avant », carte photo d'idée de sortie et quatre tuiles de tâches rapides.",
+        "category": "composants",
+        "source": "themesdev",
+        "family": "heros",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 themes.dev"
+      }
+    },
+    {
+      "name": "themesdev-pricing",
+      "type": "registry:block",
+      "title": "Tarifs avec formule mise en avant",
+      "description": "Trois formules côte à côte avec bascule mensuel / annuel ; la formule préférée est inversée, une carte photo à part propose l'offre aux écoles.",
+      "dependencies": [
+        "@base-ui/react",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/badge.json",
+        "https://design.dahomey.dev/r/button.json",
+        "https://design.dahomey.dev/r/tabs.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/themesdev/blocks/pricing.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/themesdev/blocks/pricing.tsx"
+        },
+        {
+          "path": "registry/dahomey/themesdev/primitives/separator.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/themesdev/primitives/separator.tsx"
+        },
+        {
+          "path": "registry/dahomey/themesdev/kit/rosette.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/themesdev/kit/rosette.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Tarifs avec formule mise en avant",
+        "description": "Trois formules côte à côte avec bascule mensuel / annuel ; la formule préférée est inversée, une carte photo à part propose l'offre aux écoles.",
+        "category": "composants",
+        "source": "themesdev",
+        "family": "tarifs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 themes.dev"
+      }
+    },
+    {
+      "name": "themesdev-faq",
+      "type": "registry:block",
+      "title": "Questions fréquentes avec accueil",
+      "description": "Questions en éléments details natifs (clavier, recherche dans la page, sans JavaScript), à côté d'une carte d'accueil avec photo, téléphone, horaires et bouton de message.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/button.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/themesdev/blocks/faq.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/themesdev/blocks/faq.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Questions fréquentes avec accueil",
+        "description": "Questions en éléments details natifs (clavier, recherche dans la page, sans JavaScript), à côté d'une carte d'accueil avec photo, téléphone, horaires et bouton de message.",
+        "category": "composants",
+        "source": "themesdev",
+        "family": "faq",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 themes.dev"
+      }
+    },
+    {
+      "name": "themesdev-site-header",
+      "type": "registry:block",
+      "title": "En-tête de boutique avec photo de une",
+      "description": "En-tête collant : bandeau de service, marque, liens, recherche, compte, favoris et panier ; sous 1 024 px, tout se replie dans un panneau Menu. Montré au-dessus d'une photo de une.",
+      "dependencies": [
+        "@base-ui/react",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/button.json",
+        "https://design.dahomey.dev/r/input.json",
+        "https://design.dahomey.dev/r/label.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/themesdev/blocks/site-header.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/themesdev/blocks/site-header.tsx"
+        },
+        {
+          "path": "registry/dahomey/themesdev/primitives/separator.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/themesdev/primitives/separator.tsx"
+        }
+      ],
+      "meta": {
+        "title": "En-tête de boutique avec photo de une",
+        "description": "En-tête collant : bandeau de service, marque, liens, recherche, compte, favoris et panier ; sous 1 024 px, tout se replie dans un panneau Menu. Montré au-dessus d'une photo de une.",
+        "category": "composants",
+        "source": "themesdev",
+        "family": "en-tetes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 themes.dev"
+      }
+    },
+    {
+      "name": "themesdev-site-footer",
+      "type": "registry:block",
+      "title": "Pied de page de boutique complet",
+      "description": "Marque et contact mis en avant, quatre colonnes de liens, une rangée de garanties (paiement, avis, prix) avec la mention d'âge, puis la ligne légale.",
+      "dependencies": [
+        "@base-ui/react",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/button.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/themesdev/blocks/site-footer.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/themesdev/blocks/site-footer.tsx"
+        },
+        {
+          "path": "registry/dahomey/themesdev/primitives/separator.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/themesdev/primitives/separator.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Pied de page de boutique complet",
+        "description": "Marque et contact mis en avant, quatre colonnes de liens, une rangée de garanties (paiement, avis, prix) avec la mention d'âge, puis la ligne légale.",
+        "category": "composants",
+        "source": "themesdev",
+        "family": "pieds",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 themes.dev"
+      }
+    },
+    {
+      "name": "themesdev-newsletter",
+      "type": "registry:block",
+      "title": "Inscription à la lettre hebdomadaire",
+      "description": "Photo, accroche et texte, champ e-mail avec son bouton accolé, note sur la fréquence d'envoi, puis trois repères : jour d'envoi, nombre de lecteurs et bon de bienvenue.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/button.json",
+        "https://design.dahomey.dev/r/input.json",
+        "https://design.dahomey.dev/r/label.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/themesdev/blocks/newsletter.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/themesdev/blocks/newsletter.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Inscription à la lettre hebdomadaire",
+        "description": "Photo, accroche et texte, champ e-mail avec son bouton accolé, note sur la fréquence d'envoi, puis trois repères : jour d'envoi, nombre de lecteurs et bon de bienvenue.",
+        "category": "composants",
+        "source": "themesdev",
+        "family": "newsletter",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 themes.dev"
+      }
+    },
+    {
+      "name": "themesdev-contact-form",
+      "type": "registry:block",
+      "title": "Formulaire de contact avec témoignage",
+      "description": "Formulaire de message (e-mail, nom, société, sujet en pastilles, demande) à côté d'une présentation de l'équipe, de ses délais de réponse et d'une citation de client.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/avatar.json",
+        "https://design.dahomey.dev/r/button.json",
+        "https://design.dahomey.dev/r/input.json",
+        "https://design.dahomey.dev/r/label.json",
+        "https://design.dahomey.dev/r/textarea.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/themesdev/blocks/contact-form.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/themesdev/blocks/contact-form.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Formulaire de contact avec témoignage",
+        "description": "Formulaire de message (e-mail, nom, société, sujet en pastilles, demande) à côté d'une présentation de l'équipe, de ses délais de réponse et d'une citation de client.",
+        "category": "composants",
+        "source": "themesdev",
+        "family": "contact",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 themes.dev"
+      }
+    },
+    {
+      "name": "themesdev-logo-strip",
+      "type": "registry:block",
+      "title": "Bandeau de logos de clients",
+      "description": "Une phrase sur les clients, une rangée de logos typographiques fictifs et un lien vers une étude de cas.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/themesdev/blocks/logo-strip.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/themesdev/blocks/logo-strip.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Bandeau de logos de clients",
+        "description": "Une phrase sur les clients, une rangée de logos typographiques fictifs et un lien vers une étude de cas.",
+        "category": "composants",
+        "source": "themesdev",
+        "family": "logos",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 themes.dev"
+      }
+    },
+    {
+      "name": "themesdev-login-form",
+      "type": "registry:block",
+      "title": "Connexion avec autres accès",
+      "description": "Carte de connexion (e-mail, mot de passe, rester connecté, créer un compte) avec, à côté, les autres façons d'entrer et le service client ; état du service en pied.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/button.json",
+        "https://design.dahomey.dev/r/checkbox.json",
+        "https://design.dahomey.dev/r/input.json",
+        "https://design.dahomey.dev/r/label.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/themesdev/blocks/login-form.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/themesdev/blocks/login-form.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Connexion avec autres accès",
+        "description": "Carte de connexion (e-mail, mot de passe, rester connecté, créer un compte) avec, à côté, les autres façons d'entrer et le service client ; état du service en pied.",
+        "category": "composants",
+        "source": "themesdev",
+        "family": "connexion",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 themes.dev"
+      }
+    },
+    {
+      "name": "themesdev-breadcrumb-trail",
+      "type": "registry:block",
+      "title": "Page de rayon avec fil d'Ariane",
+      "description": "Tête de rayon d'une boutique : fil d'Ariane, titre et nombre de produits, pastilles de sous-rayons, filtres en listes, tri, puis la grille de produits avec notes et prix.",
+      "dependencies": [
+        "@base-ui/react",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/themesdev/blocks/breadcrumb-trail.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/themesdev/blocks/breadcrumb-trail.tsx"
+        },
+        {
+          "path": "registry/dahomey/themesdev/primitives/breadcrumb.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/themesdev/primitives/breadcrumb.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Page de rayon avec fil d'Ariane",
+        "description": "Tête de rayon d'une boutique : fil d'Ariane, titre et nombre de produits, pastilles de sous-rayons, filtres en listes, tri, puis la grille de produits avec notes et prix.",
+        "category": "composants",
+        "source": "themesdev",
+        "family": "boutique",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 themes.dev"
+      }
+    },
+    {
+      "name": "themesdev-card-carousel",
+      "type": "registry:block",
+      "title": "Carrousel d'offres de la semaine",
+      "description": "Carrousel horizontal d'offres : une carte photo qui mène à toutes les offres, puis des fiches produit avec remise, prix barré et bouton d'ajout, flèches précédent / suivant.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/badge.json",
+        "https://design.dahomey.dev/r/button.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/themesdev/blocks/card-carousel.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/themesdev/blocks/card-carousel.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Carrousel d'offres de la semaine",
+        "description": "Carrousel horizontal d'offres : une carte photo qui mène à toutes les offres, puis des fiches produit avec remise, prix barré et bouton d'ajout, flèches précédent / suivant.",
+        "category": "composants",
+        "source": "themesdev",
+        "family": "boutique",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 themes.dev",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "themesdev-comparison-table",
+      "type": "registry:block",
+      "title": "Comparatif face aux concurrents",
+      "description": "Points forts et points faibles en deux colonnes, puis un tableau qui compare l'offre aux grands fournisseurs et aux applications à prix dynamique, ligne par ligne.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/button.json",
+        "https://design.dahomey.dev/r/table.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/themesdev/blocks/comparison-table.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/themesdev/blocks/comparison-table.tsx"
+        },
+        {
+          "path": "registry/dahomey/themesdev/kit/rosette.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/themesdev/kit/rosette.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Comparatif face aux concurrents",
+        "description": "Points forts et points faibles en deux colonnes, puis un tableau qui compare l'offre aux grands fournisseurs et aux applications à prix dynamique, ligne par ligne.",
+        "category": "composants",
+        "source": "themesdev",
+        "family": "tarifs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 themes.dev"
+      }
+    },
+    {
+      "name": "themesdev-header-bar",
+      "type": "registry:block",
+      "title": "En-tête de documentation avec barre latérale",
+      "description": "Page de documentation complète : barre du haut (documentation, API, nouveautés, console), barre latérale de recherche et de rubriques, démarrage rapide et onglets d'exemples de code.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/button.json",
+        "https://design.dahomey.dev/r/badge.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/themesdev/blocks/header-bar.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/themesdev/blocks/header-bar.tsx"
+        }
+      ],
+      "meta": {
+        "title": "En-tête de documentation avec barre latérale",
+        "description": "Page de documentation complète : barre du haut (documentation, API, nouveautés, console), barre latérale de recherche et de rubriques, démarrage rapide et onglets d'exemples de code.",
+        "category": "composants",
+        "source": "themesdev",
+        "family": "documentation",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 themes.dev"
+      }
+    },
+    {
+      "name": "themesdev-lift-card",
+      "type": "registry:block",
+      "title": "Cartes d'offres en ligne",
+      "description": "Une carte photo de mise en avant suivie de quatre cartes d'offre (location, essai, stock, reprise), chacune avec son chiffre clé, sa phrase et son lien.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/themesdev/blocks/lift-card.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/themesdev/blocks/lift-card.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Cartes d'offres en ligne",
+        "description": "Une carte photo de mise en avant suivie de quatre cartes d'offre (location, essai, stock, reprise), chacune avec son chiffre clé, sa phrase et son lien.",
+        "category": "composants",
+        "source": "themesdev",
+        "family": "presentation",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 themes.dev",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "themesdev-link-card",
+      "type": "registry:block",
+      "title": "Cartes de villes cliquables",
+      "description": "Grille de cartes photo cliquables, une par ville, avec son nom et le nombre d'annonces, et un lien vers toutes les villes.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/themesdev/blocks/link-card.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/themesdev/blocks/link-card.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Cartes de villes cliquables",
+        "description": "Grille de cartes photo cliquables, une par ville, avec son nom et le nombre d'annonces, et un lien vers toutes les villes.",
+        "category": "composants",
+        "source": "themesdev",
+        "family": "presentation",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 themes.dev"
+      }
+    },
+    {
+      "name": "themesdev-plain-tiles",
+      "type": "registry:block",
+      "title": "Étapes en trois tuiles",
+      "description": "Section « comment ça marche » : trois étapes numérotées avec photo, titre et texte, puis un bouton principal et un lien secondaire.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/button.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/themesdev/blocks/plain-tiles.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/themesdev/blocks/plain-tiles.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Étapes en trois tuiles",
+        "description": "Section « comment ça marche » : trois étapes numérotées avec photo, titre et texte, puis un bouton principal et un lien secondaire.",
+        "category": "composants",
+        "source": "themesdev",
+        "family": "presentation",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 themes.dev"
+      }
+    },
+    {
+      "name": "themesdev-split-card",
+      "type": "registry:block",
+      "title": "Carte partagée photo et arguments",
+      "description": "Grande carte en deux parties : une photo d'un côté, de l'autre une accroche, un paragraphe, trois arguments à rosette et un appel à l'action avec son prix d'appel.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/button.json",
+        "https://design.dahomey.dev/r/card.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/themesdev/blocks/split-card.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/themesdev/blocks/split-card.tsx"
+        },
+        {
+          "path": "registry/dahomey/themesdev/kit/rosette.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/themesdev/kit/rosette.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Carte partagée photo et arguments",
+        "description": "Grande carte en deux parties : une photo d'un côté, de l'autre une accroche, un paragraphe, trois arguments à rosette et un appel à l'action avec son prix d'appel.",
+        "category": "composants",
+        "source": "themesdev",
+        "family": "presentation",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 themes.dev"
+      }
+    },
+    {
+      "name": "themesdev-feature-grid",
+      "type": "registry:block",
+      "title": "Grille de fonctionnalités en mosaïque",
+      "description": "Mosaïque de fonctionnalités d'un logiciel : transcription, motifs repérés, langues, étiquettes, photo, confidentialité, résumé hebdomadaire, recherche et export, chaque tuile avec sa petite démonstration.",
+      "dependencies": [
+        "@base-ui/react",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/badge.json",
+        "https://design.dahomey.dev/r/button.json",
+        "https://design.dahomey.dev/r/switch.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/themesdev/blocks/feature-grid.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/themesdev/blocks/feature-grid.tsx"
+        },
+        {
+          "path": "registry/dahomey/themesdev/primitives/progress.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/themesdev/primitives/progress.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Grille de fonctionnalités en mosaïque",
+        "description": "Mosaïque de fonctionnalités d'un logiciel : transcription, motifs repérés, langues, étiquettes, photo, confidentialité, résumé hebdomadaire, recherche et export, chaque tuile avec sa petite démonstration.",
+        "category": "composants",
+        "source": "themesdev",
+        "family": "presentation",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 themes.dev",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "themesdev-call-to-action",
+      "type": "registry:block",
+      "title": "Appel à l'action centré avec contacts",
+      "description": "Grand titre centré, une phrase, trois façons de prendre contact (téléphone, e-mail, rendez-vous) et deux portraits qui disent qui répond.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/avatar.json",
+        "https://design.dahomey.dev/r/button.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/themesdev/blocks/call-to-action.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/themesdev/blocks/call-to-action.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Appel à l'action centré avec contacts",
+        "description": "Grand titre centré, une phrase, trois façons de prendre contact (téléphone, e-mail, rendez-vous) et deux portraits qui disent qui répond.",
+        "category": "composants",
+        "source": "themesdev",
+        "family": "appels",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 themes.dev"
+      }
+    },
+    {
+      "name": "themesdev-stats-row",
+      "type": "registry:block",
+      "title": "Chiffres clés avec bandeau de photos",
+      "description": "Accroche et texte d'introduction, un bandeau de quatre photos de tailles différentes, puis trois grands chiffres avec leur légende.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/themesdev/blocks/stats-row.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/themesdev/blocks/stats-row.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Chiffres clés avec bandeau de photos",
+        "description": "Accroche et texte d'introduction, un bandeau de quatre photos de tailles différentes, puis trois grands chiffres avec leur légende.",
+        "category": "composants",
+        "source": "themesdev",
+        "family": "chiffres",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 themes.dev"
+      }
+    },
+    {
+      "name": "themesdev-testimonial",
+      "type": "registry:block",
+      "title": "Témoignage client avec résultats",
+      "description": "Grande citation d'un client, son nom et son rôle, puis trois chiffres qui mesurent le résultat et un lien vers l'étude de cas.",
+      "dependencies": [
+        "@base-ui/react",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/avatar.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/themesdev/blocks/testimonial.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/themesdev/blocks/testimonial.tsx"
+        },
+        {
+          "path": "registry/dahomey/themesdev/primitives/separator.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/themesdev/primitives/separator.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Témoignage client avec résultats",
+        "description": "Grande citation d'un client, son nom et son rôle, puis trois chiffres qui mesurent le résultat et un lien vers l'étude de cas.",
+        "category": "composants",
+        "source": "themesdev",
+        "family": "temoignages",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 themes.dev"
+      }
+    },
+    {
+      "name": "themesdev-post-grid",
+      "type": "registry:block",
+      "title": "Grille d'actualités",
+      "description": "Titre de rubrique et lien presse, puis une grille d'articles avec photo, catégorie, date et titre, et un bouton pour charger la suite.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/button.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/themesdev/blocks/post-grid.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/themesdev/blocks/post-grid.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Grille d'actualités",
+        "description": "Titre de rubrique et lien presse, puis une grille d'articles avec photo, catégorie, date et titre, et un bouton pour charger la suite.",
+        "category": "composants",
+        "source": "themesdev",
+        "family": "actualites",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 themes.dev"
+      }
+    },
+    {
+      "name": "themesdev-changelog-list",
+      "type": "registry:block",
+      "title": "Journal des nouveautés",
+      "description": "Les quatre dernières versions en colonnes avec numéro, date, texte et étiquette (nouveau, amélioré), puis la liste des versions précédentes et un lien RSS.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/badge.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/themesdev/blocks/changelog-list.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/themesdev/blocks/changelog-list.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Journal des nouveautés",
+        "description": "Les quatre dernières versions en colonnes avec numéro, date, texte et étiquette (nouveau, amélioré), puis la liste des versions précédentes et un lien RSS.",
+        "category": "composants",
+        "source": "themesdev",
+        "family": "nouveautes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 themes.dev"
+      }
+    },
+    {
+      "name": "themesdev-free-home",
+      "type": "registry:block",
+      "title": "Page d'accueil complète",
+      "description": "Une page d'accueil entière faite de neuf blocs : en-tête, héros, cartes, tarifs, témoignage, chiffres, questions, newsletter et pied de page.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/themesdev-site-header.json",
+        "https://design.dahomey.dev/r/themesdev-hero.json",
+        "https://design.dahomey.dev/r/themesdev-link-card.json",
+        "https://design.dahomey.dev/r/themesdev-pricing.json",
+        "https://design.dahomey.dev/r/themesdev-testimonial.json",
+        "https://design.dahomey.dev/r/themesdev-stats-row.json",
+        "https://design.dahomey.dev/r/themesdev-faq.json",
+        "https://design.dahomey.dev/r/themesdev-newsletter.json",
+        "https://design.dahomey.dev/r/themesdev-site-footer.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/themesdev/templates/free-home.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/themesdev/templates/free-home.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Page d'accueil complète",
+        "description": "Une page d'accueil entière faite de neuf blocs : en-tête, héros, cartes, tarifs, témoignage, chiffres, questions, newsletter et pied de page.",
+        "category": "composants",
+        "source": "themesdev",
+        "family": "heros",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 themes.dev"
+      }
+    },
+    {
+      "name": "themesdev-free-sign-in",
+      "type": "registry:block",
+      "title": "Page de connexion complète",
+      "description": "La carte de connexion posée dans sa page, avec la marque, le service client et l'état du service.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/themesdev-login-form.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/themesdev/templates/free-sign-in.tsx",
+          "type": "registry:component",
+          "target": "@components/dahomey/themesdev/templates/free-sign-in.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Page de connexion complète",
+        "description": "La carte de connexion posée dans sa page, avec la marque, le service client et l'état du service.",
+        "category": "composants",
+        "source": "themesdev",
+        "family": "connexion",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-07",
+        "licence": "MIT, Copyright (c) 2026 themes.dev"
+      }
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "$schema": "https://turbo.build/schema.json",
+  "globalDependencies": ["scripts/icons/**", "scripts/logos/**", "scripts/flags/**", "scripts/shared/**", "scripts/sounds/**", "scripts/illustrations/**", "apps/www/lib/illustrations/entries.ts"],
+  "tasks": {
+    "dev": { "cache": false, "persistent": true },
+    "build": { "dependsOn": ["^build"], "outputs": [".next/**", "!.next/cache/**", "public/r/**", "public/icons/data/**", "public/logos/data/**", "public/flags/data/**", "public/sons/data/**", "public/illustrations/data/**"] },
+    "lint": {},
+    "typecheck": {},
+    "test": {},
+    "e2e": {
+      "dependsOn": ["build"],
+      "cache": false,
+      "passThroughEnv": ["CI", "E2E_PORT", "PLAYWRIGHT_BROWSERS_PATH"]
+    }
+  }
+}

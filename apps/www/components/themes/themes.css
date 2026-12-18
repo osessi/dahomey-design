@@ -1,0 +1,48 @@
+/*
+ * Themes page. A guide page holding a wide block (the gallery, the palette
+ * studio) grows to the item-page width; its text keeps the reading width.
+ */
+main:has(> .dh-prose > .dh-wide) {
+  max-width: 1180px;
+}
+.dh-prose:has(> .dh-wide) > :not(.dh-wide) {
+  max-width: 760px;
+}
+
+/* Wide blocks set their own type and lists, not the guide's. */
+.dh-prose .dh-wide {
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--foreground);
+}
+.dh-prose .dh-wide ul {
+  display: grid;
+  gap: 12px;
+  padding-left: 0;
+  list-style: none;
+}
+.dh-prose .dh-wide > * + * {
+  margin-top: 0;
+}
+
+/*
+ * Site-mode values rendered for both modes (by-mode.tsx): CSS picks one from
+ * <html data-theme>, so the first paint is already right.
+ */
+html[data-theme="light"] .dh-only-dark,
+html:not([data-theme="light"]) .dh-only-light {
+  display: none;
+}
+.dh-mode-bg {
+  background: var(--mb-d);
+  color: var(--mi-d);
+}
+html[data-theme="light"] .dh-mode-bg {
+  background: var(--mb-l);
+  color: var(--mi-l);
+}
+
+/* The active tile's tag (see GALLERY_CSS in theme-gallery.tsx for which tile is active). */
+.dh-tile .dh-tag-on {
+  display: none;
+}

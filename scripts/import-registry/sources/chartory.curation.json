@@ -1,0 +1,509 @@
+{
+ "categories": {
+  "comparer": "Comparer",
+  "parts": "Parts d'un tout",
+  "distributions": "Distributions",
+  "temps": "Évolution dans le temps",
+  "espace": "Espace et lieux",
+  "relations": "Relations",
+  "flux": "Flux entre étapes",
+  "planning": "Planning et statuts"
+ },
+ "category": {
+  "bars": "comparer",
+  "grouped-bars": "comparer",
+  "stacked-bars": "parts",
+  "diverging-bars": "comparer",
+  "floating-range-bars": "distributions",
+  "histogram": "distributions",
+  "horizontal-bars": "comparer",
+  "bullet": "comparer",
+  "lollipop": "comparer",
+  "line": "temps",
+  "area": "temps",
+  "multi-line": "temps",
+  "overlapping-areas": "temps",
+  "streamgraph": "temps",
+  "forecast-band": "temps",
+  "vertical-profile": "distributions",
+  "donut": "parts",
+  "semi-donut": "parts",
+  "polar-area": "parts",
+  "progress-ring": "parts",
+  "gauge": "comparer",
+  "sunburst": "parts",
+  "radar": "comparer",
+  "heatmap": "espace",
+  "calendar-heatmap": "temps",
+  "cohort": "temps",
+  "cells-matrix": "relations",
+  "hex-grid": "espace",
+  "tile-map": "espace",
+  "treemap": "parts",
+  "sankey": "flux",
+  "funnel": "flux",
+  "dot-strip": "distributions",
+  "scatter": "relations",
+  "packed-bubbles": "parts",
+  "candlestick": "temps",
+  "gantt": "planning",
+  "block-timeline": "planning",
+  "network": "relations",
+  "tree": "relations",
+  "orbit": "relations",
+  "waterfall": "flux",
+  "box-plot": "distributions",
+  "slope": "comparer",
+  "bump": "comparer",
+  "bar-and-line-combo": "temps",
+  "marimekko": "parts",
+  "chord": "flux",
+  "parallel-coordinates": "relations",
+  "dot-plot-with-intervals": "distributions",
+  "spiral-year": "temps",
+  "radial-hour-heatmap": "planning",
+  "order-book-depth": "distributions",
+  "horizon": "temps",
+  "ridgeline": "distributions",
+  "renko": "temps",
+  "route-line": "espace",
+  "yard-map": "espace",
+  "shelf-planogram": "espace",
+  "gains-curve": "distributions",
+  "event-barcode": "planning",
+  "rate-dot-plot": "distributions",
+  "likert": "distributions",
+  "arc-diagram": "relations",
+  "ring-grid": "comparer",
+  "dumbbell": "comparer",
+  "marey-schedule": "planning",
+  "icicle": "parts",
+  "venn": "parts",
+  "uptime-bars": "planning",
+  "volume-profile": "distributions",
+  "quadrant": "relations",
+  "term-cloud": "comparer",
+  "flame-graph": "parts",
+  "reconciliation": "flux",
+  "load-plan": "espace",
+  "lorenz-curve": "distributions",
+  "battery-cells": "comparer",
+  "milestone-track": "planning",
+  "underwater-drawdown": "temps",
+  "context-ruler": "parts",
+  "age-pyramid": "distributions",
+  "deal-pipeline": "flux",
+  "stock-sawtooth": "temps",
+  "correlation-triangle": "relations",
+  "punch-card": "planning",
+  "bowtie": "flux",
+  "isochrone-rings": "espace",
+  "drift-arrows": "espace",
+  "funding-stripes": "temps",
+  "cluster-map": "relations",
+  "tachograph": "planning",
+  "star-ratings": "distributions",
+  "radial-lollipop": "temps",
+  "ternary": "relations",
+  "shipment-journey": "flux",
+  "isotype": "parts",
+  "cash-cycle-ring": "flux",
+  "pass-fail-grid": "planning",
+  "split-calendar": "planning"
+ },
+ "exclude": {
+  "bars": "duplicate of Dahomey's Bar chart and the bar charts of Evil Charts, Kind UI, vip/ui",
+  "grouped-bars": "duplicate of vip/ui's grouped bars",
+  "stacked-bars": "duplicate of vip/ui's stacked bars",
+  "diverging-bars": "duplicate of vip/ui's positive and negative bars",
+  "horizontal-bars": "duplicate of vip/ui's horizontal bars and Dahomey's Bar list",
+  "bullet": "duplicate of BJORK UI's bullet charts (mini/bjork)",
+  "gauge": "duplicate of Dahomey's Gauge",
+  "radar": "duplicate of Dahomey's Radar chart",
+  "slope": "duplicate of BJORK UI's slope chart (mini/bjork)",
+  "bump": "duplicate of beUI's bump chart",
+  "dumbbell": "duplicate of BJORK UI's dumbbell chart (mini/bjork)",
+  "donut": "duplicate of Dahomey's Donut chart",
+  "semi-donut": "duplicate of Evil Charts' semi radial",
+  "polar-area": "duplicate of vip/ui's rose",
+  "progress-ring": "duplicate of Dahomey's Progress ring",
+  "sunburst": "duplicate of vip/ui's sunburst",
+  "treemap": "duplicate of vip/ui's and beUI's treemaps",
+  "marimekko": "duplicate of vip/ui's mosaic",
+  "flame-graph": "duplicate of devl's flame profile",
+  "histogram": "duplicate of Kind UI's histogram",
+  "dot-strip": "duplicate of vip/ui's beeswarm",
+  "box-plot": "duplicate of Kind UI's box plot",
+  "dot-plot-with-intervals": "duplicate of vip/ui's error bars",
+  "order-book-depth": "duplicate of BJORK UI's depth chart (mini/bjork)",
+  "ridgeline": "duplicate of vip/ui's ridgeline",
+  "volume-profile": "duplicate of beUI's volume profile",
+  "line": "duplicate of Dahomey's Line chart",
+  "area": "duplicate of Dahomey's Area chart",
+  "multi-line": "duplicate of vip/ui's multiple lines",
+  "overlapping-areas": "duplicate of Evil Charts' area charts",
+  "streamgraph": "duplicate of vip/ui's streamgraph",
+  "forecast-band": "duplicate of vip/ui's forecast area",
+  "calendar-heatmap": "duplicate of Dahomey's Calendar heatmap",
+  "cohort": "duplicate of BJORK UI's cohort retention (mini/bjork)",
+  "candlestick": "duplicate of vip/ui's and beUI's candlesticks",
+  "bar-and-line-combo": "duplicate of Kind UI's combo chart and Evil Charts' composed charts",
+  "underwater-drawdown": "duplicate of BJORK UI's drawdown chart (mini/bjork)",
+  "heatmap": "duplicate of vip/ui's heatmap matrix",
+  "scatter": "duplicate of Kind UI's and vip/ui's scatter charts",
+  "network": "duplicate of vip/ui's force network",
+  "tree": "duplicate of vip/ui's tree",
+  "correlation-triangle": "duplicate of vip/ui's heatmap matrix",
+  "sankey": "duplicate of Dahomey's Sankey diagram",
+  "funnel": "duplicate of vip/ui's and beUI's funnels",
+  "waterfall": "duplicate of Kind UI's waterfall chart",
+  "uptime-bars": "duplicate of beUI's uptime history",
+  "radial-lollipop": "its sample is crypto mining revenue and hashrate (Dahomey keeps crypto out)"
+ },
+ "fr": {
+  "floating-range-bars": [
+   "Barres de plages flottantes",
+   "Une plage par élément, du début à la fin : créneaux de livraison de huit tournées, dans ou hors délai."
+  ],
+  "lollipop": [
+   "Graphique en sucettes",
+   "Une barre fine terminée par un repère à la valeur : dépôts par région."
+  ],
+  "vertical-profile": [
+   "Profil vertical",
+   "Une valeur lue le long d'une échelle, comme un profil de profondeur : rappel de deux modèles selon la longueur du contexte."
+  ],
+  "cells-matrix": [
+   "Matrice de cellules par groupes",
+   "Des grappes de cellules croisant deux familles de catégories : requêtes par sujet et par équipe."
+  ],
+  "hex-grid": [
+   "Carte de clics en hexagones",
+   "Où les clics s'accumulent sur une page, en hexagones : accueil, produit et paiement."
+  ],
+  "tile-map": [
+   "Carte en tuiles",
+   "Des pays en tuiles égales, teintées selon la valeur : colis livrés dans 16 pays européens."
+  ],
+  "packed-bubbles": [
+   "Bulles groupées",
+   "Des éléments en bulles de taille proportionnelle, colorées par la variation : volume par actif sur 24 h."
+  ],
+  "gantt": [
+   "Diagramme de Gantt",
+   "Qui est occupé quand, ligne par ligne : camions à six quais de 6 h à 14 h, avec le repère « maintenant »."
+  ],
+  "block-timeline": [
+   "Feuille de route en blocs",
+   "Les sujets de chaque équipe et leur état : livré, en cours, bloqué, prévu."
+  ],
+  "orbit": [
+   "Orbites par niveau",
+   "Des niveaux autour d'un centre, avec la part d'actifs de chacun."
+  ],
+  "chord": [
+   "Diagramme en cordes",
+   "Les flux entre pairs, autour d'un cercle : volumes échangés entre cinq régions, entrées et sorties nettes."
+  ],
+  "parallel-coordinates": [
+   "Coordonnées parallèles",
+   "Plusieurs éléments sur plusieurs mesures : cinq modèles sur la précision, la vitesse, le coût, la sûreté et le contexte."
+  ],
+  "spiral-year": [
+   "Spirale de l'année",
+   "Une année de semaines enroulée en spirale : activité hebdomadaire, semaine la plus forte et série en cours."
+  ],
+  "radial-hour-heatmap": [
+   "Carte de chaleur horaire en cadran",
+   "Une semaine d'heures autour d'une horloge : livraisons par jour et par heure, créneau de pointe."
+  ],
+  "horizon": [
+   "Graphique en horizon",
+   "Plusieurs séries repliées en bandes fines : volatilité de quatre paires de devises face à leur moyenne."
+  ],
+  "renko": [
+   "Graphique Renko",
+   "Un prix compté en briques fixes, hausses et baisses de 50 $."
+  ],
+  "route-line": [
+   "Ligne de tournée",
+   "Une tournée arrêt par arrêt, faits et à venir, avec la position actuelle."
+  ],
+  "yard-map": [
+   "Plan de cour de quais",
+   "Chaque porte de quai et ce qui s'y trouve : chargement, chargé, frigorifique, en attente."
+  ],
+  "shelf-planogram": [
+   "Planogramme de rayon",
+   "Des étagères, facing par facing, avec le niveau de stock de chaque produit."
+  ],
+  "gains-curve": [
+   "Courbe de gain",
+   "Ce qu'un modèle trouve dans ses premiers choix face au hasard : 20 % des comptes portent 61 % des départs."
+  ],
+  "event-barcode": [
+   "Code-barres d'évènements",
+   "Chaque évènement en trait fin, par service, sur 24 heures : correct, lent, en erreur."
+  ],
+  "rate-dot-plot": [
+   "Nuage de prévisions par année",
+   "L'avis de chaque membre, année par année, avec la médiane."
+  ],
+  "likert": [
+   "Échelle de Likert",
+   "D'accord ou pas, affirmation par affirmation, centré sur l'avis neutre."
+  ],
+  "arc-diagram": [
+   "Diagramme en arcs",
+   "Les flux entre groupes, en arcs au-dessus d'une ligne."
+  ],
+  "ring-grid": [
+   "Grille d'anneaux par site",
+   "Un petit anneau par site, en grille : taux d'expédition le jour même de huit sites."
+  ],
+  "marey-schedule": [
+   "Horaire de Marey",
+   "Des véhicules qui avancent d'arrêt en arrêt, face au plan prévu."
+  ],
+  "icicle": [
+   "Graphique en stalactites",
+   "Une répartition en rangées empilées : dépenses par équipe puis par usage."
+  ],
+  "venn": [
+   "Diagramme de Venn",
+   "Qui utilise une, deux ou les trois fonctions, avec les effectifs de chaque zone."
+  ],
+  "quadrant": [
+   "Graphique en quadrants",
+   "Des éléments dans quatre zones qui disent quoi faire : croissance et marge des produits."
+  ],
+  "term-cloud": [
+   "Nuage de termes",
+   "Les mots employés, à la taille de leur poids et colorés par le ton : conversations du support."
+  ],
+  "reconciliation": [
+   "Rapprochement bancaire",
+   "Deux listes rapprochées ligne à ligne : relevé et grand livre, écarts et absences signalés."
+  ],
+  "load-plan": [
+   "Plan de chargement",
+   "Le remplissage de chaque camion et sa composition : ambiant, frais, fragile, retours."
+  ],
+  "lorenz-curve": [
+   "Courbe de Lorenz",
+   "La régularité d'une répartition face à l'égalité parfaite."
+  ],
+  "battery-cells": [
+   "Batteries par véhicule",
+   "La charge de chaque unité, en rangée de batteries : huit fourgons, en charge ou non."
+  ],
+  "milestone-track": [
+   "Parcours par étapes clés",
+   "Combien atteignent chaque étape, et quand : de l'inscription au paiement."
+  ],
+  "context-ruler": [
+   "Règle de fenêtre de contexte",
+   "Ce qui remplit la fenêtre de contexte d'un modèle : système, historique, outils, documents, réponse."
+  ],
+  "age-pyramid": [
+   "Pyramide des âges",
+   "Deux groupes par tranche d'âge, dos à dos : nouveaux et fidèles."
+  ],
+  "deal-pipeline": [
+   "Pipeline commercial",
+   "La valeur à chaque étape et son ancienneté : récente, vieillissante, bloquée."
+  ],
+  "stock-sawtooth": [
+   "Stock en dents de scie",
+   "Le stock disponible, consommé puis réapprovisionné, avec le seuil de commande et la rupture."
+  ],
+  "punch-card": [
+   "Carte de perforation",
+   "L'activité par jour et par heure, en points de taille variable."
+  ],
+  "bowtie": [
+   "Nœud papillon client",
+   "Gagner le client, puis faire croître le revenu : des visites aux contrats, puis l'expansion."
+  ],
+  "isochrone-rings": [
+   "Anneaux isochrones",
+   "Jusqu'où l'on va depuis un point en temps fixés : arrêts autour d'un dépôt par tranches de 15 minutes."
+  ],
+  "drift-arrows": [
+   "Flèches d'écart à la cible",
+   "De combien chaque part s'écarte de sa cible : surpondérée ou sous-pondérée."
+  ],
+  "funding-stripes": [
+   "Bandes de financement",
+   "Qui paie qui, une bande par période, avec le prix en surimpression."
+  ],
+  "cluster-map": [
+   "Carte de grappes",
+   "Des éléments semblables groupés en grappes nommées : tickets du support."
+  ],
+  "tachograph": [
+   "Disque de chronotachygraphe",
+   "La journée d'un conducteur : conduite, autre travail, repos et disponibilité."
+  ],
+  "star-ratings": [
+   "Répartition des notes",
+   "La note moyenne et la répartition des étoiles."
+  ],
+  "ternary": [
+   "Diagramme ternaire",
+   "Des éléments placés selon trois mesures qui s'opposent : qualité, vitesse, faible coût."
+  ],
+  "shipment-journey": [
+   "Parcours d'une expédition",
+   "Une expédition étape par étape : enlèvement, mer, douane, route, livraison."
+  ],
+  "isotype": [
+   "Graphique Isotype",
+   "Des quantités dessinées en rangées d'icônes : commandes par canal, une boîte pour 100."
+  ],
+  "cash-cycle-ring": [
+   "Anneau du cycle de trésorerie",
+   "Combien de jours l'argent reste immobilisé : stock, créances et dettes."
+  ],
+  "pass-fail-grid": [
+   "Grille de réussite des tests",
+   "Chaque modèle face à chaque suite de tests : réussi, instable, échoué."
+  ],
+  "split-calendar": [
+   "Calendrier des entrées et sorties",
+   "L'argent entré et sorti jour par jour, chaque case coupée en deux."
+  ]
+ },
+ "tickerFiles": [
+  "charts/types/034-scatter/data.ts",
+  "charts/types/035-packed-bubbles/data.ts",
+  "charts/types/085-correlation-triangle/data.ts",
+  "charts/types/085-correlation-triangle/layout.ts",
+  "charts/types/090-funding-stripes/layout.ts",
+  "charts/types/056-renko/layout.ts",
+  "charts/types/036-candlestick/layout.ts",
+  "charts/types/071-volume-profile/layout.ts",
+  "charts/types/045-bump/data.ts",
+  "charts/types/056-renko/data.ts"
+ ],
+ "tickers": {
+  "BTC": "NOVA",
+  "ETH": "ORBA",
+  "SOL": "LUMA",
+  "XRP": "KORI",
+  "DOGE": "TAKO",
+  "BNB": "VELA",
+  "ADA": "SENA",
+  "AVAX": "MIRA",
+  "Ethereum": "Orbalis",
+  "Solana": "Lumara"
+ },
+ "filePatches": {
+  "charts/types/048-chord/data.ts": [
+   [
+    "\"Ethereum\"",
+    "\"North\""
+   ],
+   [
+    "\"Arbitrum\"",
+    "\"East\""
+   ],
+   [
+    "\"Base\"",
+    "\"South\""
+   ],
+   [
+    "\"Solana\"",
+    "\"West\""
+   ],
+   [
+    "\"Polygon\"",
+    "\"Centre\""
+   ]
+  ],
+  "charts/types/048-chord/layout.ts": [
+   [
+    "Bridge flows between chains",
+    "Flows between regions"
+   ],
+   [
+    "bridged between",
+    "moved between"
+   ],
+   [
+    "chains this week",
+    "regions this week"
+   ]
+  ],
+  "charts/types/064-arc-diagram/data.ts": [
+   [
+    "\"CEX\"",
+    "\"HUB\""
+   ],
+   [
+    "\"MM\"",
+    "\"DESK\""
+   ],
+   [
+    "\"DEFI\"",
+    "\"POOL\""
+   ],
+   [
+    "\"BRIDGE\"",
+    "\"RELAY\""
+   ],
+   [
+    "\"WHALE\"",
+    "\"FUND\""
+   ],
+   [
+    "\"MINER\"",
+    "\"MILL\""
+   ]
+  ],
+  "charts/types/064-arc-diagram/layout.ts": [
+   [
+    "wallet clusters",
+    "clusters"
+   ]
+  ],
+  "charts/types/075-reconciliation/data.ts": [
+   [
+    "STRIPE · $12,400",
+    "CARD PAY · $12,400"
+   ],
+   [
+    "ACME CORP · $4,820",
+    "ATLANTIQUE FRET · $4,820"
+   ],
+   [
+    "\"AWS · $2,310\"",
+    "\"HOSTING · $2,310\""
+   ],
+   [
+    "AWS SEP · $2,310",
+    "HOSTING SEP · $2,310"
+   ]
+  ],
+  "charts/types/073-term-cloud/data.ts": [
+   [
+    "\"Slack\"",
+    "\"chat\""
+   ]
+  ],
+  "charts/types/092-tachograph/data.ts": [
+   [
+    "R. Silva",
+    "K. Mensah"
+   ],
+   [
+    "T. Brandt",
+    "A. Bello"
+   ],
+   [
+    "M. Kaya",
+    "S. Houngbo"
+   ]
+  ]
+ }
+}
