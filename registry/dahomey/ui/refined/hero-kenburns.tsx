@@ -140,13 +140,13 @@ export function HeroKenBurns({
 
           {/* The control line: counter and caption, progress ticks, controls. */}
           <div className="flex flex-wrap items-center gap-x-3 gap-y-2 border-t border-[color-mix(in_srgb,var(--foreground)_10%,transparent)] pt-4">
-            <p className="min-w-0 flex-1 font-mono text-[11px] tracking-[0.04em] text-muted-foreground" aria-live={running ? "off" : "polite"}>
+            <p className="w-full min-w-0 font-mono text-[11px] tracking-[0.04em] text-muted-foreground @[30rem]:w-auto @[30rem]:flex-1" aria-live={running ? "off" : "polite"}>
               <span className="text-foreground tabular-nums">{String(index + 1).padStart(2, "0")}</span>
               <span className="tabular-nums"> / {String(n).padStart(2, "0")}</span>
               {slide.caption ? <span className="ml-2 normal-case">{slide.caption}</span> : null}
               {slide.credit ? <span className="ml-2 text-[var(--faint,var(--muted-foreground))]">© {slide.credit}</span> : null}
             </p>
-            <div className="flex items-center gap-1" aria-hidden="true">
+            <div className="mr-auto flex items-center gap-1 @[30rem]:mr-0" aria-hidden="true">
               {slides.map((s, i) => (
                 <span key={s.src} className={cn("h-[3px] rounded-full transition-all duration-500 motion-reduce:transition-none", i === index ? "w-5 bg-primary" : "w-2 bg-[color-mix(in_srgb,var(--foreground)_22%,transparent)]")} />
               ))}

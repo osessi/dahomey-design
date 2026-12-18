@@ -126,7 +126,7 @@ export function SupportLauncher({
   const found = articles.filter((a) => normalize(`${a.title} ${a.summary ?? ""}`).includes(normalize(query)));
 
   return (
-    <div className={cn(position === "fixed" ? "fixed" : "absolute", "right-4 bottom-4 z-40 flex flex-col items-end gap-3 text-foreground", className)}>
+    <div className={cn(position === "fixed" ? "fixed" : "absolute left-4", "right-4 bottom-4 z-40 flex flex-col items-end gap-3 text-foreground", className)}>
       <AnimatePresence>
         {open ? (
           <motion.div
@@ -142,7 +142,7 @@ export function SupportLauncher({
             transition={{ duration: 0.22, ease: [0.2, 0.8, 0.2, 1] }}
             style={{ transformOrigin: "100% 100%" }}
             onKeyDown={(e) => e.key === "Escape" && (e.stopPropagation(), close())}
-            className="grid h-[min(560px,calc(100dvh-7rem))] w-[min(380px,calc(100vw-2rem))] grid-rows-[auto_auto_minmax(0,1fr)] overflow-hidden rounded-xl bg-background shadow-[0_0_0_1px_color-mix(in_srgb,var(--foreground)_12%,transparent),0_24px_60px_-28px_rgb(0_0_0/0.55)]"
+            className={cn("grid h-[min(560px,calc(100dvh-7rem))] grid-cols-[minmax(0,1fr)] grid-rows-[auto_auto_minmax(0,1fr)] overflow-hidden rounded-xl bg-background shadow-[0_0_0_1px_color-mix(in_srgb,var(--foreground)_12%,transparent),0_24px_60px_-28px_rgb(0_0_0/0.55)]", position === "fixed" ? "w-[min(380px,calc(100vw-2rem))]" : "w-full max-w-[380px]")}
           >
             <div className="grid gap-3 bg-[var(--surface-1,var(--card))] px-4 pt-4 pb-3">
               <div className="flex items-start justify-between gap-3">
@@ -162,8 +162,8 @@ export function SupportLauncher({
                 </button>
               </div>
               {team.length ? (
-                <div className="flex items-center gap-2">
-                  <div className="flex -space-x-1.5">
+                <div className="flex min-w-0 items-center gap-2">
+                  <div className="flex shrink-0 -space-x-1.5">
                     {team.slice(0, 3).map((name) => (
                       <span key={name} className="rounded-full ring-2 ring-[var(--surface-1,var(--card))]">
                         <Initials name={name} size={24} />
@@ -241,7 +241,7 @@ export function SupportLauncher({
                       }
                     }}
                     placeholder={t.placeholder}
-                    className={cn("max-h-28 min-h-10 flex-1 resize-none rounded-lg bg-[var(--surface-1,var(--card))] px-3 py-2.5 text-[13.5px] leading-snug placeholder:text-muted-foreground [field-sizing:content]", FOCUS)}
+                    className={cn("max-h-28 min-h-10 min-w-0 flex-1 resize-none rounded-lg bg-[var(--surface-1,var(--card))] px-3 py-2.5 text-[13.5px] leading-snug placeholder:text-muted-foreground [field-sizing:content]", FOCUS)}
                   />
                   <button type="submit" disabled={!draft.trim() || sending} aria-label={sending ? t.sending : t.send} className={cn("grid size-10 shrink-0 place-items-center rounded-lg bg-primary text-primary-foreground disabled:opacity-40", FOCUS)}>
                     <svg viewBox="0 0 16 16" aria-hidden="true" className="size-4">
