@@ -22,6 +22,7 @@ const SHOWCASE: Record<string, { slugs: string[]; hint: string }> = {
   effets: { slugs: ["text-hover-outline", "cursor-mask-reveal"], hint: "Passe le pointeur sur le mot, puis dans le cadre : une lentille ouvre sur la couche cachée ; le bouton révèle tout." },
   abonnement: { slugs: ["plan-picker", "credit-packs"], hint: "Change la période et les sièges : le récapitulatif suit. Les recharges disent leur prix aux cent et leur économie." },
   ecrans: { slugs: ["file-manager", "org-chart", "public-schedule"], hint: "Tout se pilote au clavier : flèches dans l'arbre et la grille, Entrée pour ouvrir ou modifier une carte." },
+  outils: { slugs: ["gantt", "usage-caps"], hint: "Glisse une barre ou étire-la par un bout ; change un plafond : la projection et le statut suivent." },
 };
 
 export default function VitrinePage() {
@@ -38,7 +39,7 @@ export default function VitrinePage() {
 
       {REFINED_SECTIONS.map((s) => {
         const items = REFINED_ITEMS.filter((i) => i.section === s.id);
-        const show = SHOWCASE[s.id];
+        const show = SHOWCASE[s.id] ?? { slugs: [], hint: "" };
         return (
           <section key={s.id} id={s.id} aria-labelledby={`${s.id}-title`} className="mt-12 scroll-mt-24 first-of-type:mt-8">
             <h2 id={`${s.id}-title`} className="flex items-baseline gap-2 text-lg font-semibold tracking-[-0.02em]">

@@ -40,6 +40,7 @@ const CATALOGUES = [
   { path: "/vitrine", entry: /^Vitrine et navigation/, panel: "Vitrine et navigation", pick: null, picked: null },
   { path: "/vitrine/mega-menu", entry: /^Vitrine et navigation/, panel: "Vitrine et navigation", pick: null, picked: null },
   { path: "/vitrine/file-manager", entry: /^Vitrine et navigation/, panel: "Vitrine et navigation", pick: null, picked: null },
+  { path: "/vitrine/gantt", entry: /^Vitrine et navigation/, crumb: "Diagramme de Gantt", panel: "Vitrine et navigation", pick: null, picked: null },
   { path: "/sons?categorie=jingles", entry: /^Jingles/, crumb: "Sons", panel: "Catégories", pick: "sound-cat-voice", picked: "Voix" },
   { path: "/mascottes", entry: /^Mascottes/, panel: "Mascottes", pick: null, picked: null },
   { path: "/sections", entry: /^Sections marketing/, panel: "Sections marketing", pick: null, picked: null },

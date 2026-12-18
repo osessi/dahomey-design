@@ -7,8 +7,9 @@
 import type { ItemProp } from "@/components/site/item-docs";
 import { SCREEN_ITEMS } from "./items-screens";
 import { REFINED_ITEMS_2 } from "./items-2";
+import { LOT17_1_ITEMS, LOT17_1_SECTIONS } from "./items-lot17-1";
 
-export type RefinedSection = "navigation" | "annonces" | "sections" | "affichage" | "maquettes" | "details" | "effets" | "abonnement" | "ecrans";
+export type RefinedSection = "navigation" | "annonces" | "sections" | "affichage" | "maquettes" | "details" | "effets" | "abonnement" | "ecrans" | "outils";
 
 export const REFINED_SECTIONS: { id: RefinedSection; label: string }[] = [
   { id: "navigation", label: "Navigation" },
@@ -511,6 +512,9 @@ const play = useRef<GlyphHandle>(null)
 ];
 
 REFINED_ITEMS.push(...REFINED_ITEMS_2);
+/* Lot 17, first part. */
+for (const s of LOT17_1_SECTIONS) if (!REFINED_SECTIONS.some((x) => x.id === s.id)) REFINED_SECTIONS.push(s);
+REFINED_ITEMS.push(...LOT17_1_ITEMS);
 
 export const REFINED_COUNT = REFINED_ITEMS.length;
 

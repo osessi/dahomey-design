@@ -49,6 +49,10 @@ import { SCREEN_HEIGHT, ScreenDemo } from "@/components/refined/screen-demos";
 import { SCREEN_ITEMS } from "@/lib/refined/items-screens";
 
 const SCREEN_SLUGS = new Set(SCREEN_ITEMS.map((i) => i.slug));
+import { LOT17_1_HEIGHT, Lot17Part1Demo } from "@/components/refined/refined-demos-lot17-1";
+import { LOT17_1_ITEMS } from "@/lib/refined/items-lot17-1";
+
+const LOT17_1_SLUGS = new Set(LOT17_1_ITEMS.map((i) => i.slug));
 
 const noop = () => () => {};
 const useMounted = () => React.useSyncExternalStore(noop, () => true, () => false);
@@ -76,7 +80,7 @@ const HEIGHT: Record<string, number> = {
 /** A live demo of one item of the showcase family. */
 export function RefinedDemo({ slug }: { slug: string }) {
   const mounted = useMounted();
-  if (!mounted) return <div aria-hidden="true" className="rounded-xl bg-surface-1" style={{ height: HEIGHT[slug] ?? SCREEN_HEIGHT[slug] ?? HEIGHT_2[slug] ?? 320 }} />;
+  if (!mounted) return <div aria-hidden="true" className="rounded-xl bg-surface-1" style={{ height: HEIGHT[slug] ?? SCREEN_HEIGHT[slug] ?? HEIGHT_2[slug] ?? LOT17_1_HEIGHT[slug] ?? 320 }} />;
   return <Demo slug={slug} />;
 }
 
@@ -115,7 +119,9 @@ function Demo({ slug }: { slug: string }) {
     case "mockup-workflow":
       return <WorkflowDemo />;
     default:
-      return SCREEN_SLUGS.has(slug) ? <ScreenDemo slug={slug} /> : <RefinedDemo2 slug={slug} />;
+      if (SCREEN_SLUGS.has(slug)) return <ScreenDemo slug={slug} />;
+      if (LOT17_1_SLUGS.has(slug)) return <Lot17Part1Demo slug={slug} />;
+      return <RefinedDemo2 slug={slug} />;
   }
 }
 
