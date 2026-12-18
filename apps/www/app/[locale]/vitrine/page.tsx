@@ -3,6 +3,7 @@ import { Link } from "@/i18n/navigation";
 import { RefinedDemo } from "@/components/refined/refined-demos";
 import { VitrineShell } from "@/components/refined/vitrine-shell";
 import { REFINED_ITEMS, REFINED_SECTIONS, refinedHref } from "@/lib/refined/items";
+import { SCREEN_SHOWCASE } from "@/lib/refined/items-screens";
 
 export const metadata: Metadata = {
   title: "Vitrine et navigation",
@@ -17,6 +18,7 @@ const SHOWCASE: Record<string, { slugs: string[]; hint: string }> = {
   sections: { slugs: ["hero-3d", "pain-points", "cta-stages"], hint: "Change l'état du robot, survole une corvée, regarde le parcours s'allumer : tout s'arrête hors de l'écran." },
   affichage: { slugs: ["live-card", "step-list"], hint: "La carte se met en pause sous le pointeur et par son bouton ; les étapes se retournent au survol et au clavier." },
   maquettes: { slugs: ["mockup-pipeline", "mockup-invoice"], hint: "Des écrans qui jouent seuls, à l'échelle de leur conteneur, données en props." },
+  ...SCREEN_SHOWCASE,
 };
 
 export default function VitrinePage() {
