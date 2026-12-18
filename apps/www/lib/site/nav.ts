@@ -14,6 +14,7 @@ import { WORK_ITEMS } from "@/lib/work/items";
 import { EDITOR_ITEMS } from "@/lib/editor/items";
 import { COMPLIANCE_LMS_ITEMS } from "@/lib/compliance-lms/items";
 import { REFINED_ITEMS } from "@/lib/refined/items";
+import { LUMIERE_ITEMS } from "@/lib/lumieres/items";
 import { DIAGRAM_FAMILY_LABELS } from "@/registry/dahomey/ui/diagrams/geometry";
 import { MOTION_FAMILY_LABELS, MOTION_ITEMS } from "@/lib/motion/meta";
 import { importedCrumbs } from "@/lib/imported/nav";
@@ -240,9 +241,11 @@ const CATALOGUE_CRUMBS: Record<string, string[]> = {
   "/editeur": ["Par source", "Éditeur et diapositives"],
   "/conformite-formation": ["Par source", "Conformité et formation"],
   "/vitrine": ["Par source", "Vitrine et navigation"],
+  "/lumieres": ["Par source", "Lumières"],
   "/sons": ["Son", "Sons"],
   "/mascottes": ["Avatars", "Mascottes"],
   "/outils/formes": ["Outils", "Studio de formes"],
+  "/outils/lumiere": ["Outils", "Studio de lumière"],
   "/illustrations": ["Illustrations", "Illustrations libres"],
 };
 
@@ -288,6 +291,8 @@ export function crumbsFor(pathname: string, docs: DocLink[], items: ItemMeta[]):
   if (clItem) return ["Par source", "Conformité et formation", clItem.title];
   const refinedItem = REFINED_ITEMS.find((i) => `/vitrine/${i.slug}` === path);
   if (refinedItem) return ["Par source", "Vitrine et navigation", refinedItem.title];
+  const lumiereItem = LUMIERE_ITEMS.find((i) => `/lumieres/${i.slug}` === path);
+  if (lumiereItem) return ["Par source", "Lumières", lumiereItem.title];
   if (path === "/logos") return ["Icônes et logos", "Logos"];
   if (path === "/drapeaux") return ["Icônes et logos", "Drapeaux"];
   const doc = docs.find((d) => trimSlash(d.href) === path);

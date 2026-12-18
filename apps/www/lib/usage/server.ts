@@ -17,6 +17,7 @@ import { MASCOT_NAV_COUNT } from "@/lib/mascots/count";
 import { MODEL_3D_COUNT } from "@/lib/model-3d/count";
 import { readSoundSummary } from "@/lib/sounds/server";
 import { SHAPE_NAMES } from "@/registry/dahomey/ui/shape-art/shapes";
+import { LIGHT_RAILS_PRESETS } from "@/registry/dahomey/ui/lumieres/light-rails-presets";
 import { firstPartyEntries, type FirstPartyEntry } from "./first-party";
 import { SECTIONS, SOURCES_GROUP, SUBS, UNIVERSES, subHref } from "./taxonomy";
 
@@ -73,6 +74,7 @@ function libraryCounts(): Record<string, number> {
     "av-bots": BOT_CURATED_COUNT,
     "av-mascottes": MASCOT_NAV_COUNT,
     "out-formes": SHAPE_NAMES.length,
+    "out-lumiere": LIGHT_RAILS_PRESETS.length,
     // The UI sounds of the sound library join the beUI sound components on one page.
     "son-interface": sound("ui"),
     "son-voix": sound("voice"),
@@ -112,6 +114,7 @@ const HOUSE_COLLECTIONS = [
   { id: "dh-editeur", label: "Éditeur et diapositives", icon: "FilePenLine", href: "/editeur", collection: "Éditeur et diapositives" },
   { id: "dh-conformite-formation", label: "Conformité et formation", icon: "ShieldHalf", href: "/conformite-formation", collection: "Conformité et formation" },
   { id: "dh-vitrine", label: "Vitrine et navigation", icon: "Signpost", href: "/vitrine", collection: "Vitrine et navigation" },
+  { id: "dh-lumieres", label: "Lumières", icon: "SunDim", href: "/lumieres", collection: "Lumières" },
 ] as const;
 
 /** Each imported collection's row icon under « Par source » (lucide, unique in the sidebar). */

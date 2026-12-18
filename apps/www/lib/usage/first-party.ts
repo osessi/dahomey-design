@@ -15,6 +15,7 @@ import { WORK_ITEMS, workHref } from "@/lib/work/items";
 import { EDITOR_ITEMS, editorHref } from "@/lib/editor/items";
 import { COMPLIANCE_LMS_ITEMS, complianceLmsHref } from "@/lib/compliance-lms/items";
 import { REFINED_ITEMS, refinedHref } from "@/lib/refined/items";
+import { LUMIERE_ITEMS, lumiereHref } from "@/lib/lumieres/items";
 
 /** A Dahomey item in a usage sub-section: it keeps its own page, the sub-section links to it. */
 export type FirstPartyEntry = { sub: string; collection: string; slug: string; title: string; lead: string; href: string; /** Its variants' pages (orb-sleeping…), which light the same row. */ also?: string[] };
@@ -91,6 +92,7 @@ export function firstPartyEntries(): FirstPartyEntry[] {
   for (const e of EDITOR_ITEMS) out.push({ sub: must(EDITOR_ITEM, e.slug, "editor item"), collection: "Éditeur et diapositives", slug: e.slug, title: e.title, lead: e.lead, href: editorHref(e.slug) });
   for (const c of COMPLIANCE_LMS_ITEMS) out.push({ sub: must(COMPLIANCE_LMS_ITEM, c.slug, "compliance or learning item"), collection: "Conformité et formation", slug: c.slug, title: c.title, lead: c.lead, href: complianceLmsHref(c.slug) });
   for (const r of REFINED_ITEMS) out.push({ sub: r.sub, collection: "Vitrine et navigation", slug: r.slug, title: r.title, lead: r.lead, href: refinedHref(r.slug) });
+  for (const l of LUMIERE_ITEMS) out.push({ sub: l.sub, collection: "Lumières", slug: l.slug, title: l.title, lead: l.lead, href: lumiereHref(l.slug) });
   for (const m of MAP_COMPONENTS) out.push({ sub: "geo-composants", collection: "Cartes", slug: m.slug, title: m.title, lead: m.lead, href: `/cartes/${m.slug}` });
   return out;
 }
