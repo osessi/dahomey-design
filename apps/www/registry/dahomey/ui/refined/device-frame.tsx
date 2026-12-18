@@ -31,7 +31,7 @@ function useFit(ref: React.RefObject<HTMLElement | null>, width: number) {
 /** The status bar of a phone or tablet: a time, then signal, network and battery marks. */
 function StatusBar({ time, compact }: { time: string; compact?: boolean }) {
   return (
-    <div aria-hidden="true" className={cn("flex items-center justify-between font-semibold text-foreground", compact ? "h-11 px-7 text-[15px]" : "h-8 px-6 text-[13px]")}>
+    <div aria-hidden="true" className={cn("flex items-center justify-between font-semibold text-foreground", compact ? "h-12 px-10 text-[15px]" : "h-8 px-6 text-[13px]")}>
       <span className="tabular-nums">{time}</span>
       <span className="flex items-center gap-1.5">
         <svg viewBox="0 0 18 12" className="h-[11px] w-[17px]">
@@ -116,20 +116,20 @@ export function DeviceFrame({
     switch (device) {
       case "phone":
         return (
-          <div className="relative mx-auto w-full max-w-[340px] rounded-[48px] bg-[var(--surface-3,var(--muted))] p-[10px] shadow-[0_30px_60px_-30px_rgb(0_0_0/0.6),inset_0_0_0_1px_color-mix(in_srgb,var(--foreground)_16%,transparent)]">
+          <div className="relative mx-auto w-full max-w-[340px] rounded-[15%/7%] bg-[var(--surface-3,var(--muted))] p-[3%] shadow-[0_30px_60px_-30px_rgb(0_0_0/0.6),inset_0_0_0_1px_color-mix(in_srgb,var(--foreground)_16%,transparent)]">
             <span
               aria-hidden="true"
-              className="absolute top-[110px] -left-[3px] h-14 w-[3px] rounded-l bg-[var(--surface-3,var(--muted))] shadow-[inset_1px_0_0_color-mix(in_srgb,var(--foreground)_16%,transparent)]"
+              className="absolute top-[14%] -left-[3px] h-[7%] w-[3px] rounded-l bg-[var(--surface-3,var(--muted))] shadow-[inset_1px_0_0_color-mix(in_srgb,var(--foreground)_16%,transparent)]"
             />
             <span
               aria-hidden="true"
-              className="absolute top-[180px] -left-[3px] h-14 w-[3px] rounded-l bg-[var(--surface-3,var(--muted))] shadow-[inset_1px_0_0_color-mix(in_srgb,var(--foreground)_16%,transparent)]"
+              className="absolute top-[23%] -left-[3px] h-[7%] w-[3px] rounded-l bg-[var(--surface-3,var(--muted))] shadow-[inset_1px_0_0_color-mix(in_srgb,var(--foreground)_16%,transparent)]"
             />
             <span
               aria-hidden="true"
-              className="absolute top-[150px] -right-[3px] h-20 w-[3px] rounded-r bg-[var(--surface-3,var(--muted))] shadow-[inset_-1px_0_0_color-mix(in_srgb,var(--foreground)_16%,transparent)]"
+              className="absolute top-[19%] -right-[3px] h-[10%] w-[3px] rounded-r bg-[var(--surface-3,var(--muted))] shadow-[inset_-1px_0_0_color-mix(in_srgb,var(--foreground)_16%,transparent)]"
             />
-            <div className="relative overflow-hidden rounded-[38px]">
+            <div className="relative overflow-hidden rounded-[12.5%/5.8%]">
               {content}
               <span aria-hidden="true" className="absolute top-[2.6%] left-1/2 h-[3.4%] w-[30%] -translate-x-1/2 rounded-full bg-[#0b0b0a]" />
             </div>

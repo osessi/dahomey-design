@@ -505,9 +505,9 @@ function PhoneScreen() {
 
 function DeviceDemo() {
   return (
-    <Stage className="grid items-end gap-8 md:grid-cols-[minmax(0,1fr)_260px]">
-      <DeviceFrame device="browser" url="atelier-nima.bj/journal" label="La page d'accueil du journal dans un navigateur">
-        <div className="grid h-full grid-cols-[1.1fr_1fr] gap-10 p-16">
+    <Stage className="relative grid gap-8 sm:block sm:pt-6 sm:pb-16">
+      <DeviceFrame device="browser" url="atelier-nima.bj/journal" label="La page d'accueil du journal dans un navigateur" className="sm:w-[80%]">
+        <div className="grid h-full grid-cols-[1.1fr_1fr] gap-12 p-16">
           <div className="grid content-center gap-6">
             <p className="font-mono text-[15px] tracking-[0.1em] text-muted-foreground uppercase">Le journal</p>
             <p className="text-[64px] leading-[1.02] font-semibold tracking-[-0.04em]">Ce qu&apos;on apprend en faisant.</p>
@@ -518,7 +518,7 @@ function DeviceDemo() {
           <img src={`${P}/kente-palmier.webp`} alt="" className="h-full w-full rounded-3xl object-cover" />
         </div>
       </DeviceFrame>
-      <DeviceFrame device="phone" label="L'écran des commandes sur un téléphone">
+      <DeviceFrame device="phone" label="L'écran des commandes sur un téléphone" className="mx-auto max-w-[260px] sm:absolute sm:right-6 sm:bottom-5 sm:w-[25%] sm:max-w-[230px]">
         <PhoneScreen />
       </DeviceFrame>
     </Stage>

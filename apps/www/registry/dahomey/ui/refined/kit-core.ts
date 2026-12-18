@@ -68,8 +68,8 @@ export function fanPose(offset: number, { spread = 9, step = 46, reach = 3 } = {
   const d = Math.abs(offset);
   return {
     rotate: offset * spread,
-    x: offset * step,
-    y: d * d * 5 + d * 6,
+    x: offset * step * (1 - 0.12 * Math.max(0, d - 1)),
+    y: d * d * 3 + d * 5,
     scale: 1 - Math.min(d, reach) * 0.06,
     z: 100 - d,
     hidden: d > reach,

@@ -164,113 +164,115 @@ export function ReviewList({ reviews, locale = "fr", className }: { reviews: Rev
   const most = Math.max(1, ...stats.distribution);
 
   return (
-    <div className={cn("grid gap-8 text-foreground md:grid-cols-[240px_minmax(0,1fr)]", className)}>
-      <div className="grid content-start gap-4">
-        <div>
-          <p className="text-[44px] leading-none font-semibold tracking-[-0.04em] tabular-nums">{stats.average.toLocaleString(tag, { minimumFractionDigits: 1 })}</p>
-          <Stars value={stats.average} size={16} locale={locale} className="mt-2" />
-          <p className="mt-1 text-[12.5px] text-muted-foreground">{t.reviews(stats.count)}</p>
-        </div>
-        <div role="group" aria-label={t.filter} className="grid gap-1">
-          {[5, 4, 3, 2, 1].map((s, i) => {
-            const count = stats.distribution[i];
-            const on = filter === s;
-            return (
-              <button
-                key={s}
-                type="button"
-                aria-pressed={on}
-                disabled={count === 0}
-                onClick={() => setFilter(on ? null : s)}
-                className={cn(
-                  "grid grid-cols-[28px_minmax(0,1fr)_28px] items-center gap-2 rounded-md px-1.5 py-1 text-[12px] hover:bg-[var(--surface-2,var(--muted))] disabled:cursor-default disabled:opacity-45 disabled:hover:bg-transparent",
-                  on && "bg-[var(--surface-2,var(--muted))]",
-                  FOCUS,
-                )}
-              >
-                <span className="flex items-center gap-1 font-mono tabular-nums">
-                  {s}
-                  <svg viewBox="0 0 16 16" className="size-2.5" aria-hidden="true">
-                    <path d={STAR} fill="currentColor" />
-                  </svg>
-                  <span className="sr-only">{t.stars(s)}</span>
-                </span>
-                <span aria-hidden="true" className="h-1.5 overflow-hidden rounded-full bg-[color-mix(in_srgb,var(--foreground)_10%,transparent)]">
-                  <span className="block h-full rounded-full bg-primary" style={{ width: `${(count / most) * 100}%` }} />
-                </span>
-                <span className="text-right font-mono text-muted-foreground tabular-nums">{count}</span>
-              </button>
-            );
-          })}
-        </div>
-        {filter !== null ? (
-          <button
-            type="button"
-            onClick={() => setFilter(null)}
-            className={cn("justify-self-start rounded-md px-1.5 py-0.5 font-mono text-[10.5px] tracking-[0.08em] text-muted-foreground uppercase hover:text-foreground", FOCUS)}
-          >
-            {t.all}
-          </button>
-        ) : null}
-      </div>
-      <ul className="grid content-start divide-y divide-[color-mix(in_srgb,var(--foreground)_9%,transparent)]">
-        {shown.length === 0 ? <li className="py-6 text-[13px] text-muted-foreground">{t.empty}</li> : null}
-        {shown.map((r) => {
-          const mine = voted.has(r.id);
-          const helpful = (r.helpful ?? 0) + (mine ? 1 : 0);
-          return (
-            <li key={r.id} className="grid gap-2.5 py-5 first:pt-0">
-              <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
-                <Stars value={r.rating} size={13} locale={locale} />
-                {r.title ? <span className="text-[14px] font-semibold tracking-[-0.01em]">{r.title}</span> : null}
-              </div>
-              <p className="text-[13.5px] leading-relaxed text-pretty">{r.text}</p>
-              <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5 text-[12px] text-muted-foreground">
-                <Initials name={r.author} size={22} />
-                <span className="font-medium text-foreground">{r.author}</span>
-                <time dateTime={r.date} className="font-mono text-[11px]">
-                  {new Date(r.date).toLocaleDateString(tag, {
-                    day: "numeric",
-                    month: "short",
-                    year: "numeric",
-                  })}
-                </time>
-                {r.verified ? (
-                  <span className="flex items-center gap-1">
-                    <Rosette size={12} />
-                    {t.verified}
-                  </span>
-                ) : null}
+    <div className={cn("@container", className)}>
+      <div className="grid gap-8 text-foreground @xl:grid-cols-[210px_minmax(0,1fr)]">
+        <div className="grid content-start gap-4">
+          <div>
+            <p className="text-[44px] leading-none font-semibold tracking-[-0.04em] tabular-nums">{stats.average.toLocaleString(tag, { minimumFractionDigits: 1 })}</p>
+            <Stars value={stats.average} size={16} locale={locale} className="mt-2" />
+            <p className="mt-1 text-[12.5px] text-muted-foreground">{t.reviews(stats.count)}</p>
+          </div>
+          <div role="group" aria-label={t.filter} className="grid gap-1">
+            {[5, 4, 3, 2, 1].map((s, i) => {
+              const count = stats.distribution[i];
+              const on = filter === s;
+              return (
                 <button
+                  key={s}
                   type="button"
-                  aria-pressed={mine}
-                  onClick={() =>
-                    setVoted((v) => {
-                      const next = new Set(v);
-                      if (next.has(r.id)) next.delete(r.id);
-                      else next.add(r.id);
-                      return next;
-                    })
-                  }
+                  aria-pressed={on}
+                  disabled={count === 0}
+                  onClick={() => setFilter(on ? null : s)}
                   className={cn(
-                    "ml-auto h-7 rounded-md px-2.5 text-[12px] shadow-[inset_0_0_0_1px_color-mix(in_srgb,var(--foreground)_14%,transparent)] hover:text-foreground",
-                    mine && "text-foreground shadow-[inset_0_0_0_1.5px_var(--primary)]",
+                    "grid grid-cols-[28px_minmax(0,1fr)_28px] items-center gap-2 rounded-md px-1.5 py-1 text-[12px] hover:bg-[var(--surface-2,var(--muted))] disabled:cursor-default disabled:opacity-45 disabled:hover:bg-transparent",
+                    on && "bg-[var(--surface-2,var(--muted))]",
                     FOCUS,
                   )}
                 >
-                  {helpful ? t.helpfulCount(helpful) : t.helpful}
+                  <span className="flex items-center gap-1 font-mono tabular-nums">
+                    {s}
+                    <svg viewBox="0 0 16 16" className="size-2.5" aria-hidden="true">
+                      <path d={STAR} fill="currentColor" />
+                    </svg>
+                    <span className="sr-only">{t.stars(s)}</span>
+                  </span>
+                  <span aria-hidden="true" className="h-1.5 overflow-hidden rounded-full bg-[color-mix(in_srgb,var(--foreground)_10%,transparent)]">
+                    <span className="block h-full rounded-full bg-primary" style={{ width: `${(count / most) * 100}%` }} />
+                  </span>
+                  <span className="text-right font-mono text-muted-foreground tabular-nums">{count}</span>
                 </button>
-              </div>
-              {r.reply ? (
-                <div className="ml-4 border-l border-[color-mix(in_srgb,var(--foreground)_14%,transparent)] pl-3.5">
-                  <p className="font-mono text-[10px] tracking-[0.1em] text-muted-foreground uppercase">{t.reply}</p>
-                  <p className="mt-1 text-[13px] leading-relaxed text-muted-foreground">{r.reply}</p>
+              );
+            })}
+          </div>
+          {filter !== null ? (
+            <button
+              type="button"
+              onClick={() => setFilter(null)}
+              className={cn("justify-self-start rounded-md px-1.5 py-0.5 font-mono text-[10.5px] tracking-[0.08em] text-muted-foreground uppercase hover:text-foreground", FOCUS)}
+            >
+              {t.all}
+            </button>
+          ) : null}
+        </div>
+        <ul className="grid content-start divide-y divide-[color-mix(in_srgb,var(--foreground)_9%,transparent)]">
+          {shown.length === 0 ? <li className="py-6 text-[13px] text-muted-foreground">{t.empty}</li> : null}
+          {shown.map((r) => {
+            const mine = voted.has(r.id);
+            const helpful = (r.helpful ?? 0) + (mine ? 1 : 0);
+            return (
+              <li key={r.id} className="grid gap-2.5 py-5 first:pt-0">
+                <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
+                  <Stars value={r.rating} size={13} locale={locale} />
+                  {r.title ? <span className="text-[14px] font-semibold tracking-[-0.01em]">{r.title}</span> : null}
                 </div>
-              ) : null}
-            </li>
-          );
-        })}
-      </ul>
+                <p className="text-[13.5px] leading-relaxed text-pretty">{r.text}</p>
+                <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5 text-[12px] text-muted-foreground">
+                  <Initials name={r.author} size={22} />
+                  <span className="font-medium text-foreground">{r.author}</span>
+                  <time dateTime={r.date} className="font-mono text-[11px]">
+                    {new Date(r.date).toLocaleDateString(tag, {
+                      day: "numeric",
+                      month: "short",
+                      year: "numeric",
+                    })}
+                  </time>
+                  {r.verified ? (
+                    <span className="flex items-center gap-1">
+                      <Rosette size={12} />
+                      {t.verified}
+                    </span>
+                  ) : null}
+                  <button
+                    type="button"
+                    aria-pressed={mine}
+                    onClick={() =>
+                      setVoted((v) => {
+                        const next = new Set(v);
+                        if (next.has(r.id)) next.delete(r.id);
+                        else next.add(r.id);
+                        return next;
+                      })
+                    }
+                    className={cn(
+                      "ml-auto h-7 rounded-md px-2.5 text-[12px] shadow-[inset_0_0_0_1px_color-mix(in_srgb,var(--foreground)_14%,transparent)] hover:text-foreground",
+                      mine && "text-foreground shadow-[inset_0_0_0_1.5px_var(--primary)]",
+                      FOCUS,
+                    )}
+                  >
+                    {helpful ? t.helpfulCount(helpful) : t.helpful}
+                  </button>
+                </div>
+                {r.reply ? (
+                  <div className="ml-4 border-l border-[color-mix(in_srgb,var(--foreground)_14%,transparent)] pl-3.5">
+                    <p className="font-mono text-[10px] tracking-[0.1em] text-muted-foreground uppercase">{t.reply}</p>
+                    <p className="mt-1 text-[13px] leading-relaxed text-muted-foreground">{r.reply}</p>
+                  </div>
+                ) : null}
+              </li>
+            );
+          })}
+        </ul>
+      </div>
     </div>
   );
 }

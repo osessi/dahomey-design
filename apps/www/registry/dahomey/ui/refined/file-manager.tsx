@@ -174,7 +174,7 @@ function FolderTree({ root, current, onOpen, label }: { root: FileNode; current:
               onOpen(node.id);
             }}
             className={cn(
-              "flex h-8 cursor-pointer items-center gap-1.5 rounded-md pr-2 text-[13px] text-muted-foreground hover:bg-[var(--surface-2,var(--muted))] hover:text-foreground aria-selected:bg-[var(--surface-2,var(--muted))] aria-selected:font-medium aria-selected:text-foreground",
+              "flex h-8 min-w-0 cursor-pointer items-center gap-1.5 overflow-hidden rounded-md pr-2 text-[13px] text-muted-foreground hover:bg-[var(--surface-2,var(--muted))] hover:text-foreground aria-selected:bg-[var(--surface-2,var(--muted))] aria-selected:font-medium aria-selected:text-foreground",
               FOCUS,
             )}
             style={{ paddingLeft: 6 + depth * 14 }}
@@ -198,7 +198,7 @@ function FolderTree({ root, current, onOpen, label }: { root: FileNode; current:
               </svg>
             </span>
             <FolderGlyph className="h-3.5 w-4 shrink-0" />
-            <span className="truncate">{node.name}</span>
+            <span className="min-w-0 truncate">{node.name}</span>
           </li>
         );
       })}
@@ -287,207 +287,222 @@ export function FileManager({
 
   const bar = "shadow-[inset_0_0_0_1px_color-mix(in_srgb,var(--foreground)_12%,transparent)]";
 
+  // Laid out by the room it is given (container queries), not by the window.
   return (
-    <div
-      className={cn(
-        "grid min-h-[420px] overflow-hidden rounded-xl bg-[var(--surface-1,var(--card))] text-foreground md:grid-cols-[200px_minmax(0,1fr)] xl:grid-cols-[210px_minmax(0,1fr)_230px]",
-        bar,
-        className,
-      )}
-    >
-      <aside className="hidden border-r border-[color-mix(in_srgb,var(--foreground)_9%,transparent)] p-2 md:block">
-        <p className="px-2 pt-1 pb-2 font-mono text-[10px] tracking-[0.1em] text-muted-foreground uppercase">{t.folders}</p>
-        <FolderTree root={root} current={folder} onOpen={openFolder} label={t.folders} />
-      </aside>
+    <div className={cn("@container", className)}>
+      <div
+        className={cn(
+          "grid min-h-[420px] overflow-hidden rounded-xl bg-[var(--surface-1,var(--card))] text-foreground @xl:grid-cols-[180px_minmax(0,1fr)] @4xl:grid-cols-[210px_minmax(0,1fr)_230px]",
+          bar,
+        )}
+      >
+        <aside className="hidden border-r border-[color-mix(in_srgb,var(--foreground)_9%,transparent)] p-2 @xl:block">
+          <p className="px-2 pt-1 pb-2 font-mono text-[10px] tracking-[0.1em] text-muted-foreground uppercase">{t.folders}</p>
+          <FolderTree root={root} current={folder} onOpen={openFolder} label={t.folders} />
+        </aside>
 
-      <div className="flex min-w-0 flex-col">
-        <div className="flex flex-wrap items-center gap-2 border-b border-[color-mix(in_srgb,var(--foreground)_9%,transparent)] p-2.5">
-          <nav aria-label={t.path} className="min-w-0 flex-1">
-            <ol className="flex min-w-0 items-center gap-0.5 text-[13px]">
-              {path.map((n, i) => (
-                <li key={n.id} className={cn("flex min-w-0 items-center gap-0.5", i < path.length - 2 && "hidden sm:flex")}>
-                  {i > 0 ? (
-                    <svg viewBox="0 0 16 16" aria-hidden="true" className="size-3 shrink-0 text-muted-foreground">
-                      <path d="M6 4l4 4-4 4" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-                    </svg>
-                  ) : null}
-                  {i === path.length - 1 ? (
-                    <span aria-current="location" className="truncate px-1.5 font-semibold">
-                      {n.name}
-                    </span>
-                  ) : (
+        <div className="flex min-w-0 flex-col">
+          <div className="flex flex-wrap items-center gap-2 border-b border-[color-mix(in_srgb,var(--foreground)_9%,transparent)] p-2.5">
+            <nav aria-label={t.path} className="min-w-0 flex-1">
+              <ol className="flex min-w-0 items-center gap-0.5 text-[13px]">
+                {path.length > 2 ? (
+                  // Deep paths keep the last two steps; the folder above them is one click away.
+                  <li className="flex shrink-0 items-center">
                     <button
                       type="button"
-                      onClick={() => openFolder(n.id)}
-                      className={cn("truncate rounded px-1.5 py-0.5 text-muted-foreground hover:bg-[var(--surface-2,var(--muted))] hover:text-foreground", FOCUS)}
+                      aria-label={`${t.up} : ${path[path.length - 3].name}`}
+                      onClick={() => openFolder(path[path.length - 3].id)}
+                      className={cn("rounded px-1.5 py-0.5 text-muted-foreground hover:bg-[var(--surface-2,var(--muted))] hover:text-foreground", FOCUS)}
                     >
-                      {n.name}
+                      …
                     </button>
+                  </li>
+                ) : null}
+                {path.map((n, i) => (
+                  <li key={n.id} className={cn("flex min-w-0 items-center gap-0.5", i < path.length - 2 && "hidden", i === path.length - 1 ? "shrink" : "shrink-[2]")}>
+                    {i > 0 && i >= path.length - 2 ? (
+                      <svg viewBox="0 0 16 16" aria-hidden="true" className="size-3 shrink-0 text-muted-foreground">
+                        <path d="M6 4l4 4-4 4" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+                      </svg>
+                    ) : null}
+                    {i === path.length - 1 ? (
+                      <span aria-current="location" className="truncate px-1.5 font-semibold">
+                        {n.name}
+                      </span>
+                    ) : (
+                      <button
+                        type="button"
+                        onClick={() => openFolder(n.id)}
+                        className={cn("truncate rounded px-1.5 py-0.5 text-muted-foreground hover:bg-[var(--surface-2,var(--muted))] hover:text-foreground", FOCUS)}
+                      >
+                        {n.name}
+                      </button>
+                    )}
+                  </li>
+                ))}
+              </ol>
+            </nav>
+            <label htmlFor={`${id}-q`} className="sr-only">
+              {t.search}
+            </label>
+            <input
+              id={`${id}-q`}
+              type="search"
+              value={query}
+              onChange={(e) => {
+                setQuery(e.target.value);
+                setActive(0);
+              }}
+              placeholder={t.search}
+              className="h-8 w-full rounded-md bg-transparent px-2.5 text-[12.5px] shadow-[inset_0_0_0_1px_color-mix(in_srgb,var(--foreground)_14%,transparent)] outline-none placeholder:text-muted-foreground focus-visible:shadow-[inset_0_0_0_1.5px_var(--ring)] @lg:w-48"
+            />
+            <div role="group" aria-label={t.view} className="flex rounded-md bg-[var(--surface-2,var(--muted))] p-0.5">
+              {(["grid", "list"] as const).map((v) => (
+                <button
+                  key={v}
+                  type="button"
+                  aria-pressed={view === v}
+                  aria-label={v === "grid" ? t.grid : t.list}
+                  onClick={() => setView(v)}
+                  className={cn(
+                    "grid size-7 place-items-center rounded text-muted-foreground",
+                    view === v && "bg-[var(--surface-1,var(--card))] text-foreground shadow-[0_1px_2px_rgb(0_0_0/0.12)]",
+                    FOCUS,
                   )}
-                </li>
-              ))}
-            </ol>
-          </nav>
-          <label htmlFor={`${id}-q`} className="sr-only">
-            {t.search}
-          </label>
-          <input
-            id={`${id}-q`}
-            type="search"
-            value={query}
-            onChange={(e) => {
-              setQuery(e.target.value);
-              setActive(0);
-            }}
-            placeholder={t.search}
-            className="h-8 w-full rounded-md bg-transparent px-2.5 text-[12.5px] shadow-[inset_0_0_0_1px_color-mix(in_srgb,var(--foreground)_14%,transparent)] outline-none placeholder:text-muted-foreground focus-visible:shadow-[inset_0_0_0_1.5px_var(--ring)] sm:w-48"
-          />
-          <div role="group" aria-label={t.view} className="flex rounded-md bg-[var(--surface-2,var(--muted))] p-0.5">
-            {(["grid", "list"] as const).map((v) => (
-              <button
-                key={v}
-                type="button"
-                aria-pressed={view === v}
-                aria-label={v === "grid" ? t.grid : t.list}
-                onClick={() => setView(v)}
-                className={cn(
-                  "grid size-7 place-items-center rounded text-muted-foreground",
-                  view === v && "bg-[var(--surface-1,var(--card))] text-foreground shadow-[0_1px_2px_rgb(0_0_0/0.12)]",
-                  FOCUS,
-                )}
-              >
-                <svg viewBox="0 0 16 16" aria-hidden="true" className="size-3.5" fill="none" stroke="currentColor" strokeWidth="1.4">
-                  {v === "grid" ? <path d="M3 3h4v4H3zM9 3h4v4H9zM3 9h4v4H3zM9 9h4v4H9z" /> : <path d="M3 4h10M3 8h10M3 12h10" strokeLinecap="round" />}
-                </svg>
-              </button>
-            ))}
-          </div>
-        </div>
-
-        <div className="min-h-0 flex-1 p-2.5">
-          {items.length === 0 ? (
-            <p className="grid h-full min-h-40 place-items-center text-[13px] text-muted-foreground">{query ? t.noMatch : t.empty}</p>
-          ) : (
-            <>
-              {view === "list" ? (
-                <div
-                  aria-hidden="true"
-                  className="grid grid-cols-[minmax(0,1fr)_90px] gap-3 px-2.5 pb-1 font-mono text-[10px] tracking-[0.08em] text-muted-foreground uppercase sm:grid-cols-[minmax(0,1fr)_110px_90px]"
                 >
-                  <span>{t.name}</span>
-                  <span className="hidden sm:block">{t.modified}</span>
-                  <span className="text-right">{t.size}</span>
-                </div>
-              ) : null}
-              <div
-                ref={listRef}
-                role="listbox"
-                aria-label={here.name}
-                onKeyDown={onListKey}
-                className={cn(view === "grid" ? "grid grid-cols-[repeat(auto-fill,minmax(112px,1fr))] gap-1.5" : "grid gap-px")}
-              >
-                {items.map((n, i) => {
-                  const isSel = n.id === selected;
-                  return (
-                    <div
-                      key={n.id}
-                      role="option"
-                      aria-selected={isSel}
-                      tabIndex={i === Math.min(active, items.length - 1) ? 0 : -1}
-                      onClick={() => {
-                        setActive(i);
-                        setSelected(n.id);
-                      }}
-                      onDoubleClick={() => open(n)}
-                      onFocus={() => setActive(i)}
-                      className={cn(
-                        "cursor-default rounded-lg text-[12.5px] outline-none select-none focus-visible:ring-2 focus-visible:ring-ring",
-                        view === "grid"
-                          ? "grid justify-items-center gap-2 p-3 text-center"
-                          : "grid grid-cols-[minmax(0,1fr)_90px] items-center gap-3 px-2.5 py-1.5 sm:grid-cols-[minmax(0,1fr)_110px_90px]",
-                        isSel ? "bg-[color-mix(in_oklab,var(--primary)_14%,transparent)]" : "hover:bg-[var(--surface-2,var(--muted))]",
-                      )}
-                    >
-                      {view === "grid" ? (
-                        <>
-                          <span className="grid h-14 place-items-center">
-                            <Thumb node={n} size="lg" />
-                          </span>
-                          <span className="line-clamp-2 w-full break-words">{n.name}</span>
-                        </>
-                      ) : (
-                        <>
-                          <span className="flex min-w-0 items-center gap-2.5">
-                            <Thumb node={n} size="sm" />
-                            <span className="truncate">{n.name}</span>
-                          </span>
-                          <span className="hidden font-mono text-[11px] text-muted-foreground sm:block">
-                            {n.modified
-                              ? new Date(n.modified).toLocaleDateString(tag, {
-                                  day: "numeric",
-                                  month: "short",
-                                })
-                              : "—"}
-                          </span>
-                          <span className="text-right font-mono text-[11px] text-muted-foreground">{n.kind === "folder" ? t.items(n.children?.length ?? 0) : formatBytes(n.size ?? 0, locale)}</span>
-                        </>
-                      )}
-                    </div>
-                  );
-                })}
-              </div>
-            </>
-          )}
-        </div>
-        <p className="border-t border-[color-mix(in_srgb,var(--foreground)_9%,transparent)] px-3 py-1.5 font-mono text-[10.5px] text-muted-foreground">
-          {t.items(items.length)} · {formatBytes(folderSize(here), locale)}
-        </p>
-      </div>
-
-      <aside aria-label={t.details} className="hidden border-l border-[color-mix(in_srgb,var(--foreground)_9%,transparent)] p-4 xl:block">
-        {chosen ? (
-          <div className="grid gap-3">
-            <div className="grid aspect-[4/3] place-items-center overflow-hidden rounded-lg bg-[var(--surface-2,var(--muted))]">
-              {chosen.thumb ? (
-                // eslint-disable-next-line @next/next/no-img-element
-                <img src={chosen.thumb} alt="" className="size-full object-cover" />
-              ) : (
-                <Thumb node={chosen} size="lg" />
-              )}
+                  <svg viewBox="0 0 16 16" aria-hidden="true" className="size-3.5" fill="none" stroke="currentColor" strokeWidth="1.4">
+                    {v === "grid" ? <path d="M3 3h4v4H3zM9 3h4v4H9zM3 9h4v4H3zM9 9h4v4H9z" /> : <path d="M3 4h10M3 8h10M3 12h10" strokeLinecap="round" />}
+                  </svg>
+                </button>
+              ))}
             </div>
-            <p className="text-[13.5px] font-semibold break-words">{chosen.name}</p>
-            <dl className="grid grid-cols-[auto_minmax(0,1fr)] gap-x-3 gap-y-1.5 text-[12px]">
-              <dt className="text-muted-foreground">{chosen.kind === "file" ? ext(chosen.name) || t.kind.file : t.kind.folder}</dt>
-              <dd className="text-right font-mono">{chosen.kind === "folder" ? t.items(chosen.children?.length ?? 0) : ""}</dd>
-              <dt className="text-muted-foreground">{t.size}</dt>
-              <dd className="text-right font-mono">{formatBytes(folderSize(chosen), locale)}</dd>
-              {chosen.modified ? (
-                <>
-                  <dt className="text-muted-foreground">{t.modified}</dt>
-                  <dd className="text-right font-mono">
-                    {new Date(chosen.modified).toLocaleDateString(tag, {
-                      day: "numeric",
-                      month: "short",
-                      year: "numeric",
-                    })}
-                  </dd>
-                </>
-              ) : null}
-              {chosen.by ? (
-                <>
-                  <dt className="text-muted-foreground">{t.by}</dt>
-                  <dd className="truncate text-right">{chosen.by}</dd>
-                </>
-              ) : null}
-            </dl>
-            <button type="button" onClick={() => open(chosen)} className={cn("mt-1 h-8 rounded-lg bg-primary text-[12.5px] font-medium text-primary-foreground hover:opacity-90", FOCUS)}>
-              {t.open}
-            </button>
           </div>
-        ) : (
-          <p className="text-[12.5px] leading-relaxed text-muted-foreground">{t.pick}</p>
-        )}
-      </aside>
+
+          <div className="min-h-0 flex-1 p-2.5">
+            {items.length === 0 ? (
+              <p className="grid h-full min-h-40 place-items-center text-[13px] text-muted-foreground">{query ? t.noMatch : t.empty}</p>
+            ) : (
+              <>
+                {view === "list" ? (
+                  <div
+                    aria-hidden="true"
+                    className="grid grid-cols-[minmax(0,1fr)_90px] gap-3 px-2.5 pb-1 font-mono text-[10px] tracking-[0.08em] text-muted-foreground uppercase @lg:grid-cols-[minmax(0,1fr)_110px_90px]"
+                  >
+                    <span>{t.name}</span>
+                    <span className="hidden @lg:block">{t.modified}</span>
+                    <span className="text-right">{t.size}</span>
+                  </div>
+                ) : null}
+                <div
+                  ref={listRef}
+                  role="listbox"
+                  aria-label={here.name}
+                  onKeyDown={onListKey}
+                  className={cn(view === "grid" ? "grid grid-cols-[repeat(auto-fill,minmax(112px,1fr))] gap-1.5" : "grid gap-px")}
+                >
+                  {items.map((n, i) => {
+                    const isSel = n.id === selected;
+                    return (
+                      <div
+                        key={n.id}
+                        role="option"
+                        aria-selected={isSel}
+                        tabIndex={i === Math.min(active, items.length - 1) ? 0 : -1}
+                        onClick={() => {
+                          setActive(i);
+                          setSelected(n.id);
+                        }}
+                        onDoubleClick={() => open(n)}
+                        onFocus={() => setActive(i)}
+                        className={cn(
+                          "cursor-default rounded-lg text-[12.5px] outline-none select-none focus-visible:ring-2 focus-visible:ring-ring",
+                          view === "grid"
+                            ? "grid justify-items-center gap-2 p-3 text-center"
+                            : "grid grid-cols-[minmax(0,1fr)_90px] items-center gap-3 px-2.5 py-1.5 @lg:grid-cols-[minmax(0,1fr)_110px_90px]",
+                          isSel ? "bg-[color-mix(in_oklab,var(--primary)_14%,transparent)]" : "hover:bg-[var(--surface-2,var(--muted))]",
+                        )}
+                      >
+                        {view === "grid" ? (
+                          <>
+                            <span className="grid h-14 place-items-center">
+                              <Thumb node={n} size="lg" />
+                            </span>
+                            <span className="line-clamp-2 w-full break-words">{n.name}</span>
+                          </>
+                        ) : (
+                          <>
+                            <span className="flex min-w-0 items-center gap-2.5">
+                              <Thumb node={n} size="sm" />
+                              <span className="truncate">{n.name}</span>
+                            </span>
+                            <span className="hidden font-mono text-[11px] text-muted-foreground @lg:block">
+                              {n.modified
+                                ? new Date(n.modified).toLocaleDateString(tag, {
+                                    day: "numeric",
+                                    month: "short",
+                                  })
+                                : "—"}
+                            </span>
+                            <span className="text-right font-mono text-[11px] text-muted-foreground">{n.kind === "folder" ? t.items(n.children?.length ?? 0) : formatBytes(n.size ?? 0, locale)}</span>
+                          </>
+                        )}
+                      </div>
+                    );
+                  })}
+                </div>
+              </>
+            )}
+          </div>
+          <p className="border-t border-[color-mix(in_srgb,var(--foreground)_9%,transparent)] px-3 py-1.5 font-mono text-[10.5px] text-muted-foreground">
+            {t.items(items.length)} · {formatBytes(folderSize(here), locale)}
+          </p>
+        </div>
+
+        <aside aria-label={t.details} className="hidden border-l border-[color-mix(in_srgb,var(--foreground)_9%,transparent)] p-4 @4xl:block">
+          {chosen ? (
+            <div className="grid gap-3">
+              <div className="grid aspect-[4/3] place-items-center overflow-hidden rounded-lg bg-[var(--surface-2,var(--muted))]">
+                {chosen.thumb ? (
+                  // eslint-disable-next-line @next/next/no-img-element
+                  <img src={chosen.thumb} alt="" className="size-full object-cover" />
+                ) : (
+                  <Thumb node={chosen} size="lg" />
+                )}
+              </div>
+              <p className="text-[13.5px] font-semibold break-words">{chosen.name}</p>
+              <dl className="grid grid-cols-[auto_minmax(0,1fr)] gap-x-3 gap-y-1.5 text-[12px]">
+                <dt className="text-muted-foreground">{chosen.kind === "file" ? ext(chosen.name) || t.kind.file : t.kind.folder}</dt>
+                <dd className="text-right font-mono">{chosen.kind === "folder" ? t.items(chosen.children?.length ?? 0) : ""}</dd>
+                <dt className="text-muted-foreground">{t.size}</dt>
+                <dd className="text-right font-mono">{formatBytes(folderSize(chosen), locale)}</dd>
+                {chosen.modified ? (
+                  <>
+                    <dt className="text-muted-foreground">{t.modified}</dt>
+                    <dd className="text-right font-mono">
+                      {new Date(chosen.modified).toLocaleDateString(tag, {
+                        day: "numeric",
+                        month: "short",
+                        year: "numeric",
+                      })}
+                    </dd>
+                  </>
+                ) : null}
+                {chosen.by ? (
+                  <>
+                    <dt className="text-muted-foreground">{t.by}</dt>
+                    <dd className="truncate text-right">{chosen.by}</dd>
+                  </>
+                ) : null}
+              </dl>
+              <button type="button" onClick={() => open(chosen)} className={cn("mt-1 h-8 rounded-lg bg-primary text-[12.5px] font-medium text-primary-foreground hover:opacity-90", FOCUS)}>
+                {t.open}
+              </button>
+            </div>
+          ) : (
+            <p className="text-[12.5px] leading-relaxed text-muted-foreground">{t.pick}</p>
+          )}
+        </aside>
+      </div>
     </div>
   );
 }

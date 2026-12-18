@@ -40,11 +40,11 @@ export function ArticleCard({ article, variant = "feature", locale = "fr", class
   const meta = (
     <p className="flex flex-wrap items-center gap-x-2 gap-y-1 font-mono text-[10.5px] tracking-[0.08em] text-muted-foreground uppercase">
       <span className="text-foreground">{article.category}</span>
-      <Mark size={4} outline />
-      <time dateTime={article.date}>{dateLabel(article.date, locale)}</time>
-      <Mark size={4} outline />
-      <span>
-        {minutesOf(article)} {t.min}
+      <span className="flex items-center gap-2 whitespace-nowrap">
+        <Mark size={4} outline />
+        <time dateTime={article.date}>{new Date(article.date).toLocaleDateString(locale === "fr" ? "fr-FR" : "en-GB", { day: "numeric", month: "short" })}</time>
+        <Mark size={4} outline />
+        <span>{minutesOf(article)} min</span>
       </span>
     </p>
   );
@@ -114,7 +114,7 @@ export function BlogIndex({ articles, title, intro, locale = "fr", className }: 
   const rest = others.slice(2);
 
   return (
-    <div className={cn("grid gap-7 text-foreground", className)}>
+    <div className={cn("@container grid gap-7 text-foreground", className)}>
       {title || intro ? (
         <header className="grid max-w-[640px] gap-2">
           {title ? <h2 className="text-[28px] leading-tight font-semibold tracking-[-0.03em]">{title}</h2> : null}
@@ -143,10 +143,10 @@ export function BlogIndex({ articles, title, intro, locale = "fr", className }: 
         <p className="py-10 text-center text-[14px] text-muted-foreground">{t.empty}</p>
       ) : (
         <>
-          <div className="grid gap-8 lg:grid-cols-[minmax(0,1.35fr)_minmax(0,1fr)]">
+          <div className="grid gap-8 @2xl:grid-cols-[minmax(0,1.35fr)_minmax(0,1fr)]">
             <ArticleCard article={lead} locale={locale} />
             {side.length ? (
-              <ul className="grid content-start gap-6 lg:border-l lg:border-[color-mix(in_srgb,var(--foreground)_9%,transparent)] lg:pl-8">
+              <ul className="grid content-start gap-6 @2xl:border-l @2xl:border-[color-mix(in_srgb,var(--foreground)_9%,transparent)] @2xl:pl-8">
                 {side.map((a) => (
                   <li key={a.slug}>
                     <ArticleCard article={{ ...a, image: undefined }} locale={locale} />
@@ -156,7 +156,7 @@ export function BlogIndex({ articles, title, intro, locale = "fr", className }: 
             ) : null}
           </div>
           {rest.length ? (
-            <ul className="grid gap-1 border-t border-[color-mix(in_srgb,var(--foreground)_9%,transparent)] pt-4 md:grid-cols-2">
+            <ul className="grid gap-1 border-t border-[color-mix(in_srgb,var(--foreground)_9%,transparent)] pt-4 @xl:grid-cols-2">
               {rest.map((a) => (
                 <li key={a.slug}>
                   <ArticleCard article={a} variant="row" locale={locale} />
@@ -271,7 +271,7 @@ export function ArticleReader({
   };
 
   return (
-    <article className={cn("relative text-foreground", className)}>
+    <article className={cn("@container relative px-4 pb-10 text-foreground", className)}>
       <div
         className="sticky top-0 z-10 h-[2px] bg-[color-mix(in_srgb,var(--foreground)_8%,transparent)]"
         role="progressbar"
@@ -301,8 +301,8 @@ export function ArticleReader({
         // eslint-disable-next-line @next/next/no-img-element
         <img src={article.image.src} alt={article.image.alt} className="mx-auto aspect-[21/9] w-full max-w-[1040px] rounded-xl object-cover" />
       ) : null}
-      <div className="mx-auto mt-10 grid max-w-[1040px] gap-10 lg:grid-cols-[180px_minmax(0,1fr)]">
-        <nav aria-label={t.contents} className="hidden lg:block">
+      <div className="mx-auto mt-10 grid max-w-[1040px] gap-10 @3xl:grid-cols-[180px_minmax(0,1fr)]">
+        <nav aria-label={t.contents} className="hidden @3xl:block">
           <div className="sticky top-6">
             <p className="mb-2 font-mono text-[10.5px] tracking-[0.1em] text-muted-foreground uppercase">{t.contents}</p>
             <ol className="grid gap-px">

@@ -117,162 +117,164 @@ export function ActivityFeed({
   const groups = groupByDay(list, now ?? clock, locale);
 
   return (
-    <div className={cn("grid gap-6 text-foreground lg:grid-cols-[minmax(0,1fr)_260px]", className)}>
-      <section aria-labelledby={`${id}-a`} className="min-w-0">
-        <h3 id={`${id}-a`} className="font-mono text-[10.5px] tracking-[0.1em] text-muted-foreground uppercase">
-          {t.activity}
-        </h3>
-        <form
-          className="mt-3 flex items-start gap-2.5"
-          onSubmit={(e) => {
-            e.preventDefault();
-            const text = draft.trim();
-            if (!text) return;
-            push({ kind: "comment", text: t.commented, quote: text });
-            onComment?.(text);
-            setDraft("");
-          }}
-        >
-          <Initials name={who} size={28} className="mt-1" />
-          <label htmlFor={`${id}-c`} className="sr-only">
-            {t.comment}
-          </label>
-          <textarea
-            id={`${id}-c`}
-            value={draft}
-            onChange={(e) => setDraft(e.target.value)}
-            onKeyDown={(e) => {
-              if (e.key === "Enter" && (e.metaKey || e.ctrlKey)) e.currentTarget.form?.requestSubmit();
+    <div className={cn("@container", className)}>
+      <div className="grid gap-6 text-foreground @xl:grid-cols-[minmax(0,1fr)_220px]">
+        <section aria-labelledby={`${id}-a`} className="min-w-0">
+          <h3 id={`${id}-a`} className="font-mono text-[10.5px] tracking-[0.1em] text-muted-foreground uppercase">
+            {t.activity}
+          </h3>
+          <form
+            className="mt-3 flex items-start gap-2.5"
+            onSubmit={(e) => {
+              e.preventDefault();
+              const text = draft.trim();
+              if (!text) return;
+              push({ kind: "comment", text: t.commented, quote: text });
+              onComment?.(text);
+              setDraft("");
             }}
-            rows={1}
-            placeholder={t.placeholder}
-            className="min-h-9 flex-1 resize-none rounded-lg bg-transparent px-3 py-2 text-[13px] shadow-[inset_0_0_0_1px_color-mix(in_srgb,var(--foreground)_14%,transparent)] outline-none placeholder:text-muted-foreground focus-visible:shadow-[inset_0_0_0_1.5px_var(--ring)]"
-          />
-          <button type="submit" disabled={!draft.trim()} className={cn("h-9 rounded-lg bg-primary px-3 text-[12.5px] font-medium text-primary-foreground disabled:opacity-40", FOCUS)}>
-            {t.send}
-          </button>
-        </form>
-        <div className="mt-5 grid gap-5">
-          {groups.map((g) => (
-            <div key={g.key}>
-              <p className="mb-2 text-[12px] font-medium text-muted-foreground first-letter:uppercase">{g.label}</p>
-              <ol className="relative grid gap-3.5 before:absolute before:top-2 before:bottom-2 before:left-[13.5px] before:w-px before:bg-[color-mix(in_srgb,var(--foreground)_12%,transparent)]">
-                {g.items.map((e) => {
-                  const final = e.kind === "paid" || e.kind === "signed";
-                  return (
-                    <li key={e.id} className="relative grid grid-cols-[28px_minmax(0,1fr)] gap-3">
-                      <span
-                        aria-hidden="true"
-                        className="relative z-[1] grid size-7 place-items-center rounded-full bg-[var(--surface-1,var(--card))] text-muted-foreground shadow-[inset_0_0_0_1px_color-mix(in_srgb,var(--foreground)_16%,transparent)]"
-                      >
-                        {final ? (
-                          <Rosette size={22} />
-                        ) : (
-                          <svg viewBox="0 0 16 16" className="size-3.5" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round">
-                            {ICONS[e.kind]}
-                          </svg>
-                        )}
-                      </span>
-                      <div className="min-w-0 pt-1">
-                        <p className="text-[13px] leading-snug">
-                          <span className="font-medium">{e.actor}</span> <span className="text-muted-foreground">{e.text}</span>
-                          <time dateTime={e.at} className="ml-2 font-mono text-[10.5px] text-muted-foreground">
-                            {new Date(e.at).toLocaleTimeString(tag, { hour: "2-digit", minute: "2-digit" })}
-                          </time>
-                        </p>
-                        {e.quote ? <p className="mt-1.5 rounded-lg bg-[var(--surface-2,var(--muted))] px-3 py-2 text-[13px] leading-relaxed whitespace-pre-line">{e.quote}</p> : null}
-                      </div>
-                    </li>
-                  );
-                })}
-              </ol>
-            </div>
-          ))}
-        </div>
-      </section>
+          >
+            <Initials name={who} size={28} className="mt-1" />
+            <label htmlFor={`${id}-c`} className="sr-only">
+              {t.comment}
+            </label>
+            <textarea
+              id={`${id}-c`}
+              value={draft}
+              onChange={(e) => setDraft(e.target.value)}
+              onKeyDown={(e) => {
+                if (e.key === "Enter" && (e.metaKey || e.ctrlKey)) e.currentTarget.form?.requestSubmit();
+              }}
+              rows={1}
+              placeholder={t.placeholder}
+              className="min-h-9 flex-1 resize-none rounded-lg bg-transparent px-3 py-2 text-[13px] shadow-[inset_0_0_0_1px_color-mix(in_srgb,var(--foreground)_14%,transparent)] outline-none placeholder:text-muted-foreground focus-visible:shadow-[inset_0_0_0_1.5px_var(--ring)]"
+            />
+            <button type="submit" disabled={!draft.trim()} className={cn("h-9 rounded-lg bg-primary px-3 text-[12.5px] font-medium text-primary-foreground disabled:opacity-40", FOCUS)}>
+              {t.send}
+            </button>
+          </form>
+          <div className="mt-5 grid gap-5">
+            {groups.map((g) => (
+              <div key={g.key}>
+                <p className="mb-2 text-[12px] font-medium text-muted-foreground first-letter:uppercase">{g.label}</p>
+                <ol className="relative grid gap-3.5 before:absolute before:top-2 before:bottom-2 before:left-[13.5px] before:w-px before:bg-[color-mix(in_srgb,var(--foreground)_12%,transparent)]">
+                  {g.items.map((e) => {
+                    const final = e.kind === "paid" || e.kind === "signed";
+                    return (
+                      <li key={e.id} className="relative grid grid-cols-[28px_minmax(0,1fr)] gap-3">
+                        <span
+                          aria-hidden="true"
+                          className="relative z-[1] grid size-7 place-items-center rounded-full bg-[var(--surface-1,var(--card))] text-muted-foreground shadow-[inset_0_0_0_1px_color-mix(in_srgb,var(--foreground)_16%,transparent)]"
+                        >
+                          {final ? (
+                            <Rosette size={22} />
+                          ) : (
+                            <svg viewBox="0 0 16 16" className="size-3.5" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round">
+                              {ICONS[e.kind]}
+                            </svg>
+                          )}
+                        </span>
+                        <div className="min-w-0 pt-1">
+                          <p className="text-[13px] leading-snug">
+                            <span className="font-medium">{e.actor}</span> <span className="text-muted-foreground">{e.text}</span>
+                            <time dateTime={e.at} className="ml-2 font-mono text-[10.5px] text-muted-foreground">
+                              {new Date(e.at).toLocaleTimeString(tag, { hour: "2-digit", minute: "2-digit" })}
+                            </time>
+                          </p>
+                          {e.quote ? <p className="mt-1.5 rounded-lg bg-[var(--surface-2,var(--muted))] px-3 py-2 text-[13px] leading-relaxed whitespace-pre-line">{e.quote}</p> : null}
+                        </div>
+                      </li>
+                    );
+                  })}
+                </ol>
+              </div>
+            ))}
+          </div>
+        </section>
 
-      <section aria-labelledby={`${id}-f`} className="min-w-0 lg:border-l lg:border-[color-mix(in_srgb,var(--foreground)_9%,transparent)] lg:pl-6">
-        <h3 id={`${id}-f`} className="flex items-center justify-between font-mono text-[10.5px] tracking-[0.1em] text-muted-foreground uppercase">
-          {t.attachments}
-          <span>{files.length}</span>
-        </h3>
-        {files.length ? (
-          <ul className="mt-3 grid gap-1.5">
-            {files.map((f) => {
-              const ext = f.name.split(".").pop()?.toUpperCase().slice(0, 4) ?? "";
-              return (
-                <li key={f.id} className="group flex items-center gap-2.5 rounded-lg p-2 shadow-[inset_0_0_0_1px_color-mix(in_srgb,var(--foreground)_10%,transparent)]">
-                  <span
-                    aria-hidden="true"
-                    className="grid h-8 w-7 shrink-0 place-items-end rounded-[3px] bg-[var(--surface-2,var(--muted))] p-0.5 pb-1 font-mono text-[7.5px] font-semibold text-muted-foreground [clip-path:polygon(0_0,72%_0,100%_24%,100%_100%,0_100%)]"
-                  >
-                    {ext}
-                  </span>
-                  <span className="min-w-0 flex-1">
-                    {f.href ? (
-                      <a href={f.href} download className={cn("block truncate rounded text-[12.5px] font-medium hover:underline hover:underline-offset-4", FOCUS)} aria-label={t.download(f.name)}>
-                        {f.name}
-                      </a>
-                    ) : (
-                      <span className="block truncate text-[12.5px] font-medium">{f.name}</span>
-                    )}
-                    <span className="block font-mono text-[10.5px] text-muted-foreground">
-                      {formatBytes(f.size, locale)}
-                      {f.by ? ` · ${f.by}` : ""}
+        <section aria-labelledby={`${id}-f`} className="min-w-0 @xl:border-l @xl:border-[color-mix(in_srgb,var(--foreground)_9%,transparent)] @xl:pl-5">
+          <h3 id={`${id}-f`} className="flex items-center justify-between font-mono text-[10.5px] tracking-[0.1em] text-muted-foreground uppercase">
+            {t.attachments}
+            <span>{files.length}</span>
+          </h3>
+          {files.length ? (
+            <ul className="mt-3 grid gap-1.5">
+              {files.map((f) => {
+                const ext = f.name.split(".").pop()?.toUpperCase().slice(0, 4) ?? "";
+                return (
+                  <li key={f.id} className="group flex items-center gap-2.5 rounded-lg p-2 shadow-[inset_0_0_0_1px_color-mix(in_srgb,var(--foreground)_10%,transparent)]">
+                    <span
+                      aria-hidden="true"
+                      className="grid h-8 w-7 shrink-0 place-items-end rounded-[3px] bg-[var(--surface-2,var(--muted))] p-0.5 pb-1 font-mono text-[7.5px] font-semibold text-muted-foreground [clip-path:polygon(0_0,72%_0,100%_24%,100%_100%,0_100%)]"
+                    >
+                      {ext}
                     </span>
-                  </span>
-                  <button
-                    type="button"
-                    aria-label={t.remove(f.name)}
-                    onClick={() => {
-                      setFiles((l) => l.filter((x) => x.id !== f.id));
-                      setAnnounce(t.removed(f.name));
-                      onRemove?.(f.id);
-                    }}
-                    className={cn("grid size-7 shrink-0 place-items-center rounded-md text-muted-foreground hover:bg-[var(--surface-2,var(--muted))] hover:text-foreground", FOCUS)}
-                  >
-                    <svg viewBox="0 0 16 16" aria-hidden="true" className="size-3.5">
-                      <path d="M4.5 4.5l7 7M11.5 4.5l-7 7" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
-                    </svg>
-                  </button>
-                </li>
-              );
-            })}
-          </ul>
-        ) : (
-          <p className="mt-3 text-[12.5px] text-muted-foreground">{t.none}</p>
-        )}
-        <p className="sr-only" aria-live="polite">
-          {announce}
-        </p>
-        <input
-          ref={picker}
-          type="file"
-          multiple
-          hidden
-          onChange={(e) => {
-            const picked = [...(e.target.files ?? [])];
-            if (!picked.length) return;
-            const added = onAttach?.(picked) ?? picked.map((f, i) => ({ id: `${Date.now()}-${i}`, name: f.name, size: f.size, by: who }));
-            setFiles((l) => [...l, ...added]);
-            for (const a of added) push({ kind: "attachment", text: t.attached(a.name) });
-            e.target.value = "";
-          }}
-        />
-        <button
-          type="button"
-          onClick={() => picker.current?.click()}
-          className={cn(
-            "mt-2 flex h-9 w-full items-center justify-center gap-2 rounded-lg text-[12.5px] font-medium text-muted-foreground shadow-[inset_0_0_0_1px_color-mix(in_srgb,var(--foreground)_14%,transparent)] [background-image:none] hover:text-foreground",
-            FOCUS,
+                    <span className="min-w-0 flex-1">
+                      {f.href ? (
+                        <a href={f.href} download className={cn("block truncate rounded text-[12.5px] font-medium hover:underline hover:underline-offset-4", FOCUS)} aria-label={t.download(f.name)}>
+                          {f.name}
+                        </a>
+                      ) : (
+                        <span className="block truncate text-[12.5px] font-medium">{f.name}</span>
+                      )}
+                      <span className="block font-mono text-[10.5px] text-muted-foreground">
+                        {formatBytes(f.size, locale)}
+                        {f.by ? ` · ${f.by}` : ""}
+                      </span>
+                    </span>
+                    <button
+                      type="button"
+                      aria-label={t.remove(f.name)}
+                      onClick={() => {
+                        setFiles((l) => l.filter((x) => x.id !== f.id));
+                        setAnnounce(t.removed(f.name));
+                        onRemove?.(f.id);
+                      }}
+                      className={cn("grid size-7 shrink-0 place-items-center rounded-md text-muted-foreground hover:bg-[var(--surface-2,var(--muted))] hover:text-foreground", FOCUS)}
+                    >
+                      <svg viewBox="0 0 16 16" aria-hidden="true" className="size-3.5">
+                        <path d="M4.5 4.5l7 7M11.5 4.5l-7 7" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
+                      </svg>
+                    </button>
+                  </li>
+                );
+              })}
+            </ul>
+          ) : (
+            <p className="mt-3 text-[12.5px] text-muted-foreground">{t.none}</p>
           )}
-        >
-          <svg viewBox="0 0 16 16" aria-hidden="true" className="size-3.5">
-            <path d="M8 3.5v9M3.5 8h9" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
-          </svg>
-          {t.add}
-        </button>
-      </section>
+          <p className="sr-only" aria-live="polite">
+            {announce}
+          </p>
+          <input
+            ref={picker}
+            type="file"
+            multiple
+            hidden
+            onChange={(e) => {
+              const picked = [...(e.target.files ?? [])];
+              if (!picked.length) return;
+              const added = onAttach?.(picked) ?? picked.map((f, i) => ({ id: `${Date.now()}-${i}`, name: f.name, size: f.size, by: who }));
+              setFiles((l) => [...l, ...added]);
+              for (const a of added) push({ kind: "attachment", text: t.attached(a.name) });
+              e.target.value = "";
+            }}
+          />
+          <button
+            type="button"
+            onClick={() => picker.current?.click()}
+            className={cn(
+              "mt-2 flex h-9 w-full items-center justify-center gap-2 rounded-lg text-[12.5px] font-medium text-muted-foreground shadow-[inset_0_0_0_1px_color-mix(in_srgb,var(--foreground)_14%,transparent)] [background-image:none] hover:text-foreground",
+              FOCUS,
+            )}
+          >
+            <svg viewBox="0 0 16 16" aria-hidden="true" className="size-3.5">
+              <path d="M8 3.5v9M3.5 8h9" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
+            </svg>
+            {t.add}
+          </button>
+        </section>
+      </div>
     </div>
   );
 }

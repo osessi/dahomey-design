@@ -29,7 +29,7 @@ const TEXT = {
     less: "Retirer un siège",
     more: "Ajouter un siège",
     perSeat: "/ siège / mois",
-    current: "Formule actuelle",
+    current: "Actuelle",
     plans: "Formules",
     upTo: (n: number) => `jusqu'à ${n} sièges`,
     summary: (seats: number, perMonth: string) => `${seats} siège${seats > 1 ? "s" : ""} · ${perMonth} par mois`,
@@ -47,7 +47,7 @@ const TEXT = {
     less: "Remove a seat",
     more: "Add a seat",
     perSeat: "/ seat / month",
-    current: "Current plan",
+    current: "Current",
     plans: "Plans",
     upTo: (n: number) => `up to ${n} seats`,
     summary: (seats: number, perMonth: string) => `${seats} seat${seats > 1 ? "s" : ""} · ${perMonth} a month`,
@@ -180,7 +180,7 @@ export function PlanPicker({
         </div>
       </div>
 
-      <div role="radiogroup" aria-label={t.plans} className="grid gap-3 md:grid-cols-[repeat(auto-fit,minmax(220px,1fr))]">
+      <div role="radiogroup" aria-label={t.plans} className="grid gap-3 sm:grid-cols-[repeat(auto-fit,minmax(176px,1fr))]">
         {plans.map((p, i) => {
           const selected = p.id === plan.id;
           const ok = available(p);
@@ -220,9 +220,9 @@ export function PlanPicker({
                 ) : null}
               </span>
               <span className="text-[12.5px] leading-snug text-muted-foreground">{p.blurb}</span>
-              <span className="flex items-baseline gap-1.5">
-                <span className="text-[26px] font-semibold tracking-[-0.03em] tabular-nums">{money(monthly)}</span>
-                <span className="text-[12px] text-muted-foreground">{t.perSeat}</span>
+              <span className="flex flex-wrap items-baseline gap-x-1.5">
+                <span className="text-[24px] font-semibold tracking-[-0.03em] whitespace-nowrap tabular-nums">{money(monthly)}</span>
+                <span className="text-[12px] whitespace-nowrap text-muted-foreground">{t.perSeat}</span>
               </span>
               {p.maxSeats ? <span className="-mt-2 font-mono text-[10.5px] text-muted-foreground">{t.upTo(p.maxSeats)}</span> : null}
               <span className="grid gap-1.5 border-t border-[color-mix(in_srgb,var(--foreground)_9%,transparent)] pt-3">

@@ -161,7 +161,7 @@ describe("site pieces", () => {
     expect(screen.getByRole("link", { name: /Lire une fresque/ })).toBeTruthy();
     expect(await violations(container)).toEqual([]);
     render(<ArticleCard article={articles[2]} variant="row" />);
-    expect(screen.getAllByText(/9 min de lecture/).length).toBeGreaterThan(0);
+    expect(screen.getAllByText(/9 min/).length).toBeGreaterThan(0);
   });
 
   it("article reader has a progress bar and contents that move the focus", async () => {

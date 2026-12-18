@@ -77,20 +77,20 @@ const TEXT = {
   },
 };
 
-function Tile({ p, speaking, large, t }: { p: RoomParticipant; speaking: boolean; large?: boolean; t: (typeof TEXT)["fr"] }) {
+function Tile({ p, speaking, large, you, t }: { p: RoomParticipant; speaking: boolean; large?: boolean; you?: boolean; t: (typeof TEXT)["fr"] }) {
   return (
     <div
       className={cn(
         "relative grid place-items-center overflow-hidden rounded-lg bg-[#1d1f18] transition-shadow duration-200 motion-reduce:transition-none",
         speaking ? "shadow-[inset_0_0_0_2px_var(--primary)]" : "shadow-[inset_0_0_0_1px_rgb(255_255_255/0.08)]",
-        large ? "size-full" : "aspect-video w-full",
+        large ? "size-full" : "aspect-[4/3] w-full pb-5",
       )}
     >
       {p.picture ? (
         // eslint-disable-next-line @next/next/no-img-element
-        <img src={p.picture} alt="" className={cn("object-contain", large ? "size-2/3" : "size-3/4")} />
+        <img src={p.picture} alt="" className={cn("object-contain", large ? "size-2/3" : "size-14")} />
       ) : (
-        <Initials name={p.name} size={large ? 88 : 40} />
+        <Initials name={p.name} size={large ? 88 : 36} />
       )}
       <span className="absolute bottom-1.5 left-1.5 flex max-w-[calc(100%-12px)] items-center gap-1.5 rounded-md bg-[#0d0e0b]/80 px-1.5 py-0.5 text-[11px] text-[#f5f6f0]">
         {p.muted ? (
@@ -110,7 +110,10 @@ function Tile({ p, speaking, large, t }: { p: RoomParticipant; speaking: boolean
             ))}
           </span>
         ) : null}
-        <span className="truncate">{p.name}</span>
+        <span className="truncate">
+          {p.name}
+          {you ? ` (${t.you})` : ""}
+        </span>
         <span className="sr-only">
           {p.muted ? `, ${t.muted}` : speaking ? `, ${t.speaking}` : ""}
           {p.hand ? `, ${t.handUp}` : ""}
@@ -227,7 +230,12 @@ export function VideoRoom({
   const startLabel = new Date(startedAt).toLocaleTimeString(tag, { hour: "2-digit", minute: "2-digit" });
 
   return (
-    <div ref={ref} className={cn("dark flex min-h-[520px] flex-col overflow-hidden rounded-xl bg-[#0d0e0b] text-[#f5f6f0] [color-scheme:dark]", className)}>
+    <div
+      ref={ref}
+      // A room is dark in either theme: its own tokens, so avatars and hairlines read on it.
+      style={{ "--foreground": "#f5f6f0", "--muted-foreground": "#9da095", "--surface-1": "#151610", "--surface-2": "#1d1f18" } as React.CSSProperties}
+      className={cn("@container flex min-h-[520px] flex-col overflow-hidden rounded-xl bg-[#0d0e0b] text-[#f5f6f0] [color-scheme:dark]", className)}
+    >
       <header className="flex flex-wrap items-center gap-x-4 gap-y-2 border-b border-white/[0.08] px-4 py-2.5">
         <h3 className="min-w-0 flex-1 truncate text-[14px] font-semibold tracking-[-0.01em]">{title}</h3>
         <span className="flex items-center gap-1.5 font-mono text-[11px] text-[#9da095]">
@@ -315,7 +323,7 @@ export function VideoRoom({
         </Dialog.Root>
       </header>
 
-      <div className={cn("grid min-h-0 flex-1 gap-2 p-2", panel ? "lg:grid-cols-[minmax(0,1fr)_180px_280px]" : "lg:grid-cols-[minmax(0,1fr)_200px]")}>
+      <div className={cn("grid min-h-0 flex-1 gap-2 p-2", panel ? "@2xl:grid-cols-[minmax(0,1fr)_260px]" : "@2xl:grid-cols-[minmax(0,1fr)_170px]")}>
         <section aria-label={screen ? t.presenting(screen.by) : stagePerson?.name} className="relative min-h-[240px] overflow-hidden rounded-lg bg-[#151610]">
           {screen ? (
             <>
@@ -327,15 +335,19 @@ export function VideoRoom({
             <Tile p={stagePerson} speaking={stagePerson.id === speaker} large t={t} />
           ) : null}
         </section>
-        <ul aria-label={t.rail} className="flex gap-2 overflow-x-auto lg:grid lg:content-start lg:overflow-y-auto lg:overflow-x-visible">
+        <ul aria-label={t.rail} className={cn("flex gap-2 overflow-x-auto", !panel && "@2xl:grid @2xl:content-start @2xl:overflow-x-visible @2xl:overflow-y-auto")}>
           {people.map((p) => (
-            <li key={p.id} className="w-[132px] shrink-0 lg:w-auto">
-              <Tile p={p.id === me ? { ...p, name: `${p.name} (${t.you})` } : p} speaking={p.id === speaker} t={t} />
+            <li key={p.id} className={cn("w-[124px] shrink-0", !panel && "@2xl:w-auto")}>
+              <Tile p={p} you={p.id === me} speaking={p.id === speaker} t={t} />
             </li>
           ))}
         </ul>
         {panel ? (
-          <aside id={`${id}-panel`} aria-label={panel === "chat" ? t.chat : t.list} className="flex min-h-[260px] flex-col rounded-lg bg-[#151610] shadow-[inset_0_0_0_1px_rgb(255_255_255/0.06)]">
+          <aside
+            id={`${id}-panel`}
+            aria-label={panel === "chat" ? t.chat : t.list}
+            className="flex min-h-[260px] flex-col rounded-lg bg-[#151610] @2xl:col-start-2 @2xl:row-span-2 @2xl:row-start-1 shadow-[inset_0_0_0_1px_rgb(255_255_255/0.06)]"
+          >
             <p className="border-b border-white/[0.08] px-3 py-2 text-[12.5px] font-semibold">{panel === "chat" ? t.chat : t.list}</p>
             {panel === "chat" ? (
               <>

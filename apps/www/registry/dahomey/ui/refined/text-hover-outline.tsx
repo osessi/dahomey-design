@@ -110,7 +110,7 @@ export function TextHoverOutline({
           <rect x={box.x} y={box.y} width={box.w} height={box.h} fill={`url(#${id}-g)`} />
         </mask>
       </defs>
-      <style>{`@keyframes ${id}-draw{from{stroke-dashoffset:520}to{stroke-dashoffset:0}}`}</style>
+      <style>{`@keyframes ${id}-draw{from{stroke-dashoffset:1600}to{stroke-dashoffset:0}}`}</style>
       <text ref={measure} {...shared} fill="none" stroke="transparent" aria-hidden="true">
         {text}
       </text>
@@ -120,7 +120,7 @@ export function TextHoverOutline({
         fill="none"
         stroke="color-mix(in srgb, var(--foreground) 26%, transparent)"
         strokeWidth={strokeWidth}
-        strokeDasharray={reduced ? undefined : 520}
+        strokeDasharray={reduced ? undefined : 1600}
         style={reduced ? undefined : { animation: `${id}-draw 2.4s cubic-bezier(0.4,0,0.2,1) both` }}
       >
         {text}
