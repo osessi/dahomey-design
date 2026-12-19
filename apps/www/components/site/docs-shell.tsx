@@ -30,6 +30,7 @@ export function DocsShell({ docs, items, version, nav, chrome, children }: DocsS
   const [drawerOpen, setDrawerOpen] = useState(false);
   const [collapsed, setCollapsed] = useState(false);
   const [ifaOpen, setIfaOpen] = useState(false);
+  const [ifaQuery, setIfaQuery] = useState<string | undefined>(undefined);
   const site = useSiteSearch();
   const openSearch = useCallback(() => {
     setDrawerOpen(false);
@@ -39,6 +40,19 @@ export function DocsShell({ docs, items, version, nav, chrome, children }: DocsS
   const openIfa = useCallback(() => {
     setDrawerOpen(false);
     setIfaOpen(true);
+  }, []);
+
+  // ?ifa=… (sent by the home page's Ifa field, or a shared link): open the panel and ask it.
+  // The URL keeps the request: rewriting it here makes the router remount the shell.
+  useEffect(() => {
+    const timer = window.setTimeout(() => {
+      const url = new URL(window.location.href);
+      const asked = url.searchParams.get("ifa")?.trim().slice(0, 200);
+      if (!asked) return;
+      setIfaQuery(asked);
+      setIfaOpen(true);
+    }, 0);
+    return () => window.clearTimeout(timer);
   }, []);
 
   // ⌘K / Ctrl+K (the site's search, see SiteProviders) and Escape close the drawer.
@@ -99,7 +113,15 @@ export function DocsShell({ docs, items, version, nav, chrome, children }: DocsS
           {children}
           <SiteFooter data={chrome} className="mt-20 mb-2.5" />
         </div>
-        <IfaPanel open={ifaOpen} onOpenChange={setIfaOpen} items={items} />
+        <IfaPanel
+          open={ifaOpen}
+          onOpenChange={(next) => {
+            setIfaOpen(next);
+            if (!next) setIfaQuery(undefined);
+          }}
+          items={items}
+          initialQuery={ifaQuery}
+        />
       </div>
     </ShellContext.Provider>
   );

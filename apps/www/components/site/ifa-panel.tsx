@@ -76,6 +76,8 @@ export type IfaPanelProps = {
   responder?: IfaResponder;
   /** The library to search, passed down from the server (the registry stays out of the bundle). */
   items: ItemMeta[];
+  /** A request to ask as soon as the panel opens (the home page's Ifa field sends one). */
+  initialQuery?: string;
 };
 
 /**
@@ -83,7 +85,7 @@ export type IfaPanelProps = {
  * library (components, blocks, isometric figures, icons when the build has them) and answers
  * with a card per element: a live mini-preview, its page and its install command.
  */
-export function IfaPanel({ open, onOpenChange, responder = libraryResponder, items }: IfaPanelProps) {
+export function IfaPanel({ open, onOpenChange, responder = libraryResponder, items, initialQuery }: IfaPanelProps) {
   const ref = useRef<HTMLDialogElement>(null);
   const titleId = useId();
   const descriptionId = useId();
@@ -145,6 +147,7 @@ export function IfaPanel({ open, onOpenChange, responder = libraryResponder, ite
           descriptionId={descriptionId}
           responder={responder}
           items={items}
+          initialQuery={initialQuery}
           onClose={() => onOpenChange(false)}
         />
       )}
@@ -162,16 +165,18 @@ function PanelBody({
   descriptionId,
   responder,
   items,
+  initialQuery,
   onClose,
 }: {
   titleId: string;
   descriptionId: string;
   responder: IfaResponder;
   items: ItemMeta[];
+  initialQuery?: string;
   onClose: () => void;
 }) {
   const t = useTranslations("ifaPanel");
-  const [query, setQuery] = useState("");
+  const [query, setQuery] = useState(initialQuery ?? "");
   const [phase, setPhase] = useState<Phase>({ kind: "idle" });
   const [speaking, setSpeaking] = useState(false);
   const compact = useShortViewport();
@@ -191,6 +196,13 @@ function PanelBody({
   useEffect(() => {
     void getLibrary();
     // Once per opening: `items` comes from the server and does not change.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  // A request handed over on opening is asked at once.
+  useEffect(() => {
+    if (initialQuery?.trim()) void ask(initialQuery);
+    // Once per opening.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 

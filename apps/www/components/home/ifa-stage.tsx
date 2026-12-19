@@ -1,7 +1,8 @@
 "use client";
 
-import { useTranslations } from "next-intl";
-import { useEffect, useState } from "react";
+import { useLocale, useTranslations } from "next-intl";
+import { useEffect, useRef, useState, type FormEvent } from "react";
+import { useRouter } from "@/i18n/navigation";
 import { useLocalHref } from "@/i18n/use-local-href";
 import { FaLoader } from "@/registry/dahomey/ui/fa-loader";
 import { LazyOrb } from "@/components/site/lazy-orb";
@@ -39,6 +40,29 @@ export function IfaStage() {
   const [phase, setPhase] = useState<IfaPhase>("speaking");
   const [index, setIndex] = useState(0);
   const [typed, setTyped] = useState(graphemes(questions[0]).length);
+  const fr = useLocale() === "fr";
+  const router = useRouter();
+  // The visitor's own request: the scene stops and the field becomes a real input.
+  const [editing, setEditing] = useState(false);
+  const [draft, setDraft] = useState("");
+  const inputRef = useRef<HTMLInputElement>(null);
+
+  function startEditing() {
+    setDemosPaused(true);
+    setEditing(true);
+    window.requestAnimationFrame(() => inputRef.current?.focus());
+  }
+
+  function onSubmit(event: FormEvent) {
+    event.preventDefault();
+    const asked = draft.trim();
+    if (!asked) {
+      inputRef.current?.focus();
+      return;
+    }
+    // The full « Demande à Ifa » panel lives in the docs: it opens there and asks at once.
+    router.push(`/docs?ifa=${encodeURIComponent(asked.slice(0, 200))}`);
+  }
 
   useEffect(() => {
     if (reduced || paused) return;
@@ -159,9 +183,46 @@ export function IfaStage() {
         </div>
 
         <div className="relative mx-2.5 mb-2.5 grid gap-2.5 rounded-xl bg-surface-1 p-3 transition-colors duration-400">
-          <div className="flex h-10 items-center gap-2.5 rounded-md bg-surface-2 pe-1.5 ps-3 text-[13.5px]">
-            <FaSign sign={150} size={12} className="text-muted-foreground" />
-            <span className="min-w-0 flex-1 truncate" data-testid="ifa-question">
+          {editing ? (
+            <form
+              onSubmit={onSubmit}
+              role="search"
+              className="flex h-10 items-center gap-2.5 rounded-md bg-surface-2 pe-1.5 ps-3 text-[13.5px] focus-within:outline-1 focus-within:outline-ring/70"
+            >
+              <FaSign sign={150} size={12} className="text-muted-foreground" />
+              <input
+                ref={inputRef}
+                value={draft}
+                onChange={(e) => setDraft(e.target.value)}
+                onKeyDown={(e) => {
+                  if (e.key === "Escape" && !draft) {
+                    setEditing(false);
+                    setDemosPaused(false);
+                  }
+                }}
+                maxLength={200}
+                enterKeyHint="send"
+                aria-label={fr ? "Ta demande à Ifa" : "Your request to Ifa"}
+                placeholder={fr ? "Décris ce que tu cherches…" : "Describe what you need…"}
+                className="min-w-0 flex-1 bg-transparent outline-none placeholder:text-muted-foreground"
+              />
+              <button
+                type="submit"
+                aria-label={fr ? "Demander à Ifa" : "Ask Ifa"}
+                className="grid size-[30px] cursor-pointer place-items-center rounded-sm bg-primary text-primary-foreground outline-none transition-colors duration-400 focus-visible:ring-2 focus-visible:ring-ring"
+              >
+                <Icon name="up" className="size-3.5" />
+              </button>
+            </form>
+          ) : (
+            <button
+              type="button"
+              onClick={startEditing}
+              aria-label={fr ? "Écrire ta propre demande à Ifa" : "Write your own request to Ifa"}
+              className="flex h-10 w-full cursor-text items-center gap-2.5 rounded-md bg-surface-2 pe-1.5 ps-3 text-start text-[13.5px] outline-none focus-visible:ring-2 focus-visible:ring-ring"
+            >
+              <FaSign sign={150} size={12} className="text-muted-foreground" />
+              <span className="min-w-0 flex-1 truncate" data-testid="ifa-question">
               <span className="text-muted-foreground">{t("open")}</span>
               {q}
               {shownPhase === "listening" ? (
@@ -170,19 +231,21 @@ export function IfaStage() {
                 <span className="text-muted-foreground">{t("close")}</span>
               )}
             </span>
-            <span aria-hidden="true" className="grid size-[30px] place-items-center rounded-sm bg-primary text-primary-foreground transition-colors duration-400">
-              <Icon name="up" className="size-3.5" />
-            </span>
-          </div>
+              <span aria-hidden="true" className="grid size-[30px] place-items-center rounded-sm bg-primary text-primary-foreground transition-colors duration-400">
+                <Icon name="up" className="size-3.5" />
+              </span>
+            </button>
+          )}
           <div className="flex min-h-7 items-center gap-2.5 text-[13px] text-muted-foreground" data-testid="ifa-answer">
-            {shownPhase === "listening" && <span>{t("listening")}</span>}
-            {shownPhase === "consulting" && (
+            {editing && <span>{fr ? "Entrée pour demander : Ifa cherche dans toute la bibliothèque." : "Press Enter: Ifa searches the whole library."}</span>}
+            {!editing && shownPhase === "listening" && <span>{t("listening")}</span>}
+            {!editing && shownPhase === "consulting" && (
               <>
                 <FaLoader size="sm" label={t("consulting")} className="home-fade" />
                 <span className="home-fade">{t("consultingDots")}</span>
               </>
             )}
-            {shownPhase === "speaking" && (
+            {!editing && shownPhase === "speaking" && (
               <>
                 <span className="home-fade">{t("try")}</span>
                 <a
