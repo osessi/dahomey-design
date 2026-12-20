@@ -68,6 +68,7 @@ export interface SpendingRingProps extends Omit<React.HTMLAttributes<HTMLDivElem
 const GAP = 5; // px between tiles, measured along the middle of the ring
 const CORNER = 7; // px, the tiles' corner radius
 const LIFT = 5; // px a pointed tile moves out
+const AMOUNT_H = 14; // px, the height of an amount on a tile
 const PALETTE = ["var(--brand-2)", "var(--brand-3)", "var(--primary)", "var(--muted-foreground)", "var(--foreground)"];
 // Parts are lighter and darker steps of their category's colour, so they read as one family in light and dark.
 const SHADES = [0, 0.12, -0.12, 0.2, -0.2, 0.06];
@@ -196,7 +197,12 @@ export function SpendingRing({
       const amount = tile.querySelector<SVGTextElement>("[data-amount]");
       if (amount) {
         const room = (to - from) * RAD * R;
-        const fits = room >= Number(amount.dataset.w) + 18 && width > 30;
+        // The amount is drawn level, so it must fit across the band where it sits, not only along it:
+        // on the sides of the ring the band is only as wide as it is thick ("1 450 $US" is longer than "$1,450").
+        const w = (typeof amount.getComputedTextLength === "function" && amount.getComputedTextLength()) || Number(amount.dataset.w);
+        const cos = Math.abs(Math.cos(mid)), sin = Math.abs(Math.sin(mid));
+        const across = w * cos + AMOUNT_H * sin, along = w * sin + AMOUNT_H * cos;
+        const fits = width > 30 && across <= width - 8 && along + 18 <= room;
         amount.setAttribute("x", (C + R * Math.cos(mid)).toFixed(2));
         amount.setAttribute("y", (C + R * Math.sin(mid)).toFixed(2));
         amount.style.fill = inkOn(fill);
@@ -354,6 +360,9 @@ export function SpendingRing({
   ];
   const live_ = new Set(rows.map((r) => r.id));
   const amountText = (n: number) => money(n);
+  // The total shrinks to fit inside the ring, whatever the currency and the locale write around it.
+  const inner = 2 * (size / 2 - thickness - LIFT - 3);
+  const centreSize = Math.round(Math.min(34, Math.max(18, (inner * 0.84) / (money(centre.value).length * 0.58))));
 
   return (
     <div className={`flex w-full flex-col items-center gap-5 ${className}`} {...props}>
@@ -431,7 +440,7 @@ export function SpendingRing({
             All
           </button>
           <TextMorph className="text-[12.5px] text-muted-foreground">{centre.label}</TextMorph>
-          <span className="mt-1 text-[34px] leading-none font-semibold tracking-[-0.04em] tabular-nums text-foreground">
+          <span style={{ fontSize: centreSize }} className="mt-1 leading-none font-semibold tracking-[-0.04em] tabular-nums text-foreground">
             <NumberRoll value={centre.value} format={format} locales={locales} duration={700} />
           </span>
           <span className="mt-2 h-4">
