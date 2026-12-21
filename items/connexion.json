@@ -1,0 +1,588 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dahomey",
+  "homepage": "https://design.dahomey.dev",
+  "items": [
+    {
+      "name": "auth-particle-field",
+      "type": "registry:ui",
+      "title": "Particle islands",
+      "description": "A canvas field of dots gathered into islands drawn from a seed: dense at the heart of each island, thinning to a ragged coast with faint contour bands, a rare dust between them. The dots scatter under the pointer and spring back, shiver when someone types in a form beside them and pulse when it is sent; a new seed or image sends them travelling to the new figure. Or draw your own image (a logo) in dots. Theme text colour with a share in the primary colour, at a low opacity; follows theme and palette switches. One still frame under prefers-reduced-motion, paused off screen and in hidden tabs, device pixel ratio capped at 2, no dependency.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/connexion/particle-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/connexion/particle-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/connexion/particle-field.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/connexion/particle-field.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Particle islands",
+        "description": "A canvas field of dots gathered into islands drawn from a seed: dense at the heart of each island, thinning to a ragged coast with faint contour bands, a rare dust between them. The dots scatter under the pointer and spring back, shiver when someone types in a form beside them and pulse when it is sent; a new seed or image sends them travelling to the new figure. Or draw your own image (a logo) in dots. Theme text colour with a share in the primary colour, at a low opacity; follows theme and palette switches. One still frame under prefers-reduced-motion, paused off screen and in hidden tabs, device pixel ratio capped at 2, no dependency.",
+        "category": "effets",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-21",
+        "tags": [
+          "particles",
+          "canvas",
+          "islands",
+          "background",
+          "auth",
+          "login",
+          "interactive",
+          "reduced motion"
+        ]
+      }
+    },
+    {
+      "name": "auth-layout",
+      "type": "registry:ui",
+      "title": "Auth layout",
+      "description": "The frame of every sign-in screen: split (a panel of particle islands with your brand at the top and one sentence at the bottom, the form beside it, panel on either side) or centred (the islands behind a card). Follows its own width with container queries, full page or inside a box: below 768 px the panel steps aside and the brand moves above the form. Typing in the form makes the dots shiver; screens inside it pulse the field when they send and a wizard sends the dots to a new archipelago at each step (useAuthPulse).",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/auth-particle-field.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/connexion/auth-layout.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/connexion/auth-layout.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/connexion/auth-core.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/connexion/auth-core.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Auth layout",
+        "description": "The frame of every sign-in screen: split (a panel of particle islands with your brand at the top and one sentence at the bottom, the form beside it, panel on either side) or centred (the islands behind a card). Follows its own width with container queries, full page or inside a box: below 768 px the panel steps aside and the brand moves above the form. Typing in the form makes the dots shiver; screens inside it pulse the field when they send and a wizard sends the dots to a new archipelago at each step (useAuthPulse).",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-21",
+        "tags": [
+          "auth",
+          "login",
+          "layout",
+          "split",
+          "particles",
+          "sign in",
+          "frame"
+        ]
+      }
+    },
+    {
+      "name": "auth-form-error",
+      "type": "registry:ui",
+      "title": "Form error",
+      "description": "The message an authentication form shows when sending failed: an icon and one or two short lines in the destructive colour, an optional bold first line, no box and no tint, announced at once (role=\"alert\").",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/connexion/form-error.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/connexion/form-error.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/connexion/auth-core.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/connexion/auth-core.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Form error",
+        "description": "The message an authentication form shows when sending failed: an icon and one or two short lines in the destructive colour, an optional bold first line, no box and no tint, announced at once (role=\"alert\").",
+        "category": "formulaires",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-21",
+        "tags": [
+          "error",
+          "alert",
+          "form",
+          "auth",
+          "validation",
+          "message"
+        ]
+      }
+    },
+    {
+      "name": "auth-submit-button",
+      "type": "registry:ui",
+      "title": "Submit button",
+      "description": "The one primary action of an authentication form, full width and 48 px high: while sending, the Fa loader in place of the label, same width, focus kept, aria-busy, further clicks ignored. Driven by `pending`, or by React's form status inside a form action.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/button.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/connexion/submit-button.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/connexion/submit-button.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/connexion/auth-core.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/connexion/auth-core.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Submit button",
+        "description": "The one primary action of an authentication form, full width and 48 px high: while sending, the Fa loader in place of the label, same width, focus kept, aria-busy, further clicks ignored. Driven by `pending`, or by React's form status inside a form action.",
+        "category": "formulaires",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-21",
+        "tags": [
+          "button",
+          "submit",
+          "loading",
+          "form",
+          "auth",
+          "pending"
+        ]
+      }
+    },
+    {
+      "name": "auth-oauth-buttons",
+      "type": "registry:ui",
+      "title": "Google and GitHub buttons",
+      "description": "Sign in with Google or GitHub with the providers' own marks (Google's four-colour G, GitHub's mark in the text colour): real buttons that call your handler one at a time, the pressed one showing the loader, the handler's error under them, then the « or » rule. Side by side or stacked (« Continue with Google »); a provider can be shown as coming soon, visible and locked.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/button.json",
+        "https://design.dahomey.dev/r/auth-form-error.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/connexion/oauth-buttons.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/connexion/oauth-buttons.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/connexion/auth-core.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/connexion/auth-core.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Google and GitHub buttons",
+        "description": "Sign in with Google or GitHub with the providers' own marks (Google's four-colour G, GitHub's mark in the text colour): real buttons that call your handler one at a time, the pressed one showing the loader, the handler's error under them, then the « or » rule. Side by side or stacked (« Continue with Google »); a provider can be shown as coming soon, visible and locked.",
+        "category": "formulaires",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-21",
+        "tags": [
+          "oauth",
+          "google",
+          "github",
+          "social login",
+          "sign in",
+          "auth",
+          "sso"
+        ]
+      }
+    },
+    {
+      "name": "auth-password-field",
+      "type": "registry:ui",
+      "title": "Password field",
+      "description": "A labelled password field with a button to show or hide what was typed (aria-pressed), and for a new password a four-step strength meter and the four rules it meets (8 characters, both cases, a digit, a symbol), read out politely once typing pauses. An error or a hint under it, a slot on the label's line for a « forgotten? » link; right autocomplete for password managers.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/button.json",
+        "https://design.dahomey.dev/r/input.json",
+        "https://design.dahomey.dev/r/label.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/connexion/password-field.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/connexion/password-field.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/connexion/auth-core.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/connexion/auth-core.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Password field",
+        "description": "A labelled password field with a button to show or hide what was typed (aria-pressed), and for a new password a four-step strength meter and the four rules it meets (8 characters, both cases, a digit, a symbol), read out politely once typing pauses. An error or a hint under it, a slot on the label's line for a « forgotten? » link; right autocomplete for password managers.",
+        "category": "formulaires",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-21",
+        "tags": [
+          "password",
+          "strength",
+          "show password",
+          "input",
+          "auth",
+          "form",
+          "rules"
+        ]
+      }
+    },
+    {
+      "name": "auth-code-input",
+      "type": "registry:ui",
+      "title": "Code input",
+      "description": "A one-time code, one cell per character, on a single real input laid over the cells: paste (« 123 456 » keeps the digits), SMS and e-mail autofill (one-time-code), keyboard and screen readers meet one field. The cell under the caret is framed, a full code calls onComplete; digits or letters, optional groups with a dash, invalid state.",
+      "files": [
+        {
+          "path": "registry/dahomey/ui/connexion/code-input.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/connexion/code-input.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Code input",
+        "description": "A one-time code, one cell per character, on a single real input laid over the cells: paste (« 123 456 » keeps the digits), SMS and e-mail autofill (one-time-code), keyboard and screen readers meet one field. The cell under the caret is framed, a full code calls onComplete; digits or letters, optional groups with a dash, invalid state.",
+        "category": "formulaires",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-21",
+        "tags": [
+          "otp",
+          "one-time code",
+          "verification",
+          "pin",
+          "input",
+          "auth",
+          "2fa"
+        ]
+      }
+    },
+    {
+      "name": "auth-sign-in",
+      "type": "registry:ui",
+      "title": "Sign in",
+      "description": "Sign in with email and password or with Google and GitHub: fields checked before your handler runs (missing or malformed address, empty password), the first wrong field focused, the handler's error above the button, « stay signed in », links to the forgotten password, to a code sign-in and to sign-up. French and English copy.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/checkbox.json",
+        "https://design.dahomey.dev/r/input.json",
+        "https://design.dahomey.dev/r/label.json",
+        "https://design.dahomey.dev/r/auth-form-error.json",
+        "https://design.dahomey.dev/r/auth-oauth-buttons.json",
+        "https://design.dahomey.dev/r/auth-password-field.json",
+        "https://design.dahomey.dev/r/auth-submit-button.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/connexion/sign-in.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/connexion/sign-in.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/connexion/auth-core.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/connexion/auth-core.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Sign in",
+        "description": "Sign in with email and password or with Google and GitHub: fields checked before your handler runs (missing or malformed address, empty password), the first wrong field focused, the handler's error above the button, « stay signed in », links to the forgotten password, to a code sign-in and to sign-up. French and English copy.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-21",
+        "tags": [
+          "sign in",
+          "login",
+          "auth",
+          "form",
+          "password",
+          "oauth",
+          "screen"
+        ]
+      }
+    },
+    {
+      "name": "auth-sign-up",
+      "type": "registry:ui",
+      "title": "Sign-up wizard",
+      "description": "Creating an account in three steps: who you are (name, address, password with strength and rules, terms), the organisation (name, workspace address filled from the name, team size) and the code sent by e-mail, then a welcome. Each step checked before moving on, Back keeps what was typed, focus moves to each step's title, a countdown before the code can be sent again. The organisation step can be left out; the particle layout travels to a new archipelago at each step.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/button.json",
+        "https://design.dahomey.dev/r/checkbox.json",
+        "https://design.dahomey.dev/r/input.json",
+        "https://design.dahomey.dev/r/label.json",
+        "https://design.dahomey.dev/r/auth-code-input.json",
+        "https://design.dahomey.dev/r/auth-form-error.json",
+        "https://design.dahomey.dev/r/auth-oauth-buttons.json",
+        "https://design.dahomey.dev/r/auth-password-field.json",
+        "https://design.dahomey.dev/r/auth-submit-button.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/connexion/sign-up.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/connexion/sign-up.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/connexion/auth-core.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/connexion/auth-core.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Sign-up wizard",
+        "description": "Creating an account in three steps: who you are (name, address, password with strength and rules, terms), the organisation (name, workspace address filled from the name, team size) and the code sent by e-mail, then a welcome. Each step checked before moving on, Back keeps what was typed, focus moves to each step's title, a countdown before the code can be sent again. The organisation step can be left out; the particle layout travels to a new archipelago at each step.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-21",
+        "tags": [
+          "sign up",
+          "register",
+          "wizard",
+          "onboarding",
+          "auth",
+          "steps",
+          "verification"
+        ]
+      }
+    },
+    {
+      "name": "auth-otp-sign-in",
+      "type": "registry:ui",
+      "title": "Sign in with a code",
+      "description": "Sign in without a password: an address, then the code sent to it, checked as soon as its last character lands (typed, pasted or filled by the phone). A wrong code clears the cells and keeps the focus, a new code after a countdown, the address can be changed. Digits or letters, any length.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/button.json",
+        "https://design.dahomey.dev/r/input.json",
+        "https://design.dahomey.dev/r/label.json",
+        "https://design.dahomey.dev/r/auth-code-input.json",
+        "https://design.dahomey.dev/r/auth-form-error.json",
+        "https://design.dahomey.dev/r/auth-submit-button.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/connexion/otp-sign-in.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/connexion/otp-sign-in.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/connexion/auth-core.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/connexion/auth-core.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Sign in with a code",
+        "description": "Sign in without a password: an address, then the code sent to it, checked as soon as its last character lands (typed, pasted or filled by the phone). A wrong code clears the cells and keeps the focus, a new code after a countdown, the address can be changed. Digits or letters, any length.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-21",
+        "tags": [
+          "otp",
+          "passwordless",
+          "magic code",
+          "sign in",
+          "auth",
+          "email code"
+        ]
+      }
+    },
+    {
+      "name": "auth-forgot-password",
+      "type": "registry:ui",
+      "title": "Forgot password",
+      "description": "Asking for a reset link: the address, then a confirmation worded so it never tells whether an account exists, how long the link stays valid, sending again after a countdown, another address, back to sign in.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/button.json",
+        "https://design.dahomey.dev/r/input.json",
+        "https://design.dahomey.dev/r/label.json",
+        "https://design.dahomey.dev/r/auth-form-error.json",
+        "https://design.dahomey.dev/r/auth-submit-button.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/connexion/forgot-password.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/connexion/forgot-password.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/connexion/auth-core.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/connexion/auth-core.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Forgot password",
+        "description": "Asking for a reset link: the address, then a confirmation worded so it never tells whether an account exists, how long the link stays valid, sending again after a countdown, another address, back to sign in.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-21",
+        "tags": [
+          "forgot password",
+          "reset",
+          "auth",
+          "email",
+          "recovery"
+        ]
+      }
+    },
+    {
+      "name": "auth-reset-password",
+      "type": "registry:ui",
+      "title": "Reset password",
+      "description": "Choosing a new password from a reset link: the password with its strength meter and rules, typed twice and compared, then a confirmation with the way to sign in. An expired or used link gets its own screen with the way to ask for a new one.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/auth-form-error.json",
+        "https://design.dahomey.dev/r/auth-password-field.json",
+        "https://design.dahomey.dev/r/auth-submit-button.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/connexion/reset-password.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/connexion/reset-password.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/connexion/auth-core.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/connexion/auth-core.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Reset password",
+        "description": "Choosing a new password from a reset link: the password with its strength meter and rules, typed twice and compared, then a confirmation with the way to sign in. An expired or used link gets its own screen with the way to ask for a new one.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-21",
+        "tags": [
+          "reset password",
+          "new password",
+          "auth",
+          "strength",
+          "recovery"
+        ]
+      }
+    },
+    {
+      "name": "auth-check-email",
+      "type": "registry:ui",
+      "title": "Check your email",
+      "description": "The screens of an e-mail confirmation link: « confirm your address » after sign-up (send again after a countdown, change the address), « address confirmed » with the way on, and « this link has expired » with a new link.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/button.json",
+        "https://design.dahomey.dev/r/auth-form-error.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/connexion/check-email.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/connexion/check-email.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/connexion/auth-core.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/connexion/auth-core.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Check your email",
+        "description": "The screens of an e-mail confirmation link: « confirm your address » after sign-up (send again after a countdown, change the address), « address confirmed » with the way on, and « this link has expired » with a new link.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-21",
+        "tags": [
+          "email verification",
+          "confirm email",
+          "auth",
+          "magic link",
+          "sign up"
+        ]
+      }
+    },
+    {
+      "name": "auth-accept-invite",
+      "type": "registry:ui",
+      "title": "Accept invitation",
+      "description": "Joining an organisation from an invitation: who invites, the organisation (its logo or initials) and the role. Signed in already: accept or decline. New: a name and a password create the account for the invited address. Existing account: the password signs in and joins. Then « you joined » or « declined »; an expired invitation says who to ask.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/button.json",
+        "https://design.dahomey.dev/r/input.json",
+        "https://design.dahomey.dev/r/label.json",
+        "https://design.dahomey.dev/r/auth-form-error.json",
+        "https://design.dahomey.dev/r/auth-password-field.json",
+        "https://design.dahomey.dev/r/auth-submit-button.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/connexion/accept-invite.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/connexion/accept-invite.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/connexion/auth-core.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/connexion/auth-core.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Accept invitation",
+        "description": "Joining an organisation from an invitation: who invites, the organisation (its logo or initials) and the role. Signed in already: accept or decline. New: a name and a password create the account for the invited address. Existing account: the password signs in and joins. Then « you joined » or « declined »; an expired invitation says who to ask.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-21",
+        "tags": [
+          "invitation",
+          "invite",
+          "team",
+          "join",
+          "auth",
+          "organisation"
+        ]
+      }
+    },
+    {
+      "name": "auth-org-picker",
+      "type": "registry:ui",
+      "title": "Organisation picker",
+      "description": "After signing in with an address that belongs to several organisations: the list to choose from (logo or initials, role, a second line), the last one opened first and marked, the row being opened with the loader while the others wait, « create an organisation » and « switch account ».",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/fa-loader.json",
+        "https://design.dahomey.dev/r/auth-form-error.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/connexion/org-picker.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/connexion/org-picker.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/connexion/auth-core.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/connexion/auth-core.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Organisation picker",
+        "description": "After signing in with an address that belongs to several organisations: the list to choose from (logo or initials, role, a second line), the last one opened first and marked, the row being opened with the loader while the others wait, « create an organisation » and « switch account ».",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-21",
+        "tags": [
+          "organisation",
+          "workspace",
+          "switcher",
+          "tenant",
+          "auth",
+          "picker"
+        ]
+      }
+    }
+  ]
+}
