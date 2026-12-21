@@ -33,6 +33,8 @@ export type ParticleFieldProps = {
   islands?: number;
   /** Dot density, 0.4 to 2. */
   density?: number;
+  /** Half-width in px of a column down the middle kept free of islands (for a centred card). */
+  clearCenter?: number;
   /** An image to draw in dots instead of islands (same origin or CORS-enabled). */
   src?: string;
   /** With `src`: read dark pixels instead of light ones (a dark logo on a transparent ground). */
@@ -107,14 +109,15 @@ function sampleImage(img: HTMLImageElement, w: number, h: number, scale: number,
 
 export function ParticleField({
   seed = 7,
-  islands = 5,
+  islands = 6,
   density = 1,
+  clearCenter = 0,
   src,
   invert = false,
   scale = 0.7,
   tone = "foreground",
   accent = 0.14,
-  opacity = 0.55,
+  opacity = 1,
   interactive = true,
   paused = false,
   impulse,
@@ -129,13 +132,13 @@ export function ParticleField({
   // What the loop reads lives in refs, refreshed after each render: a prop change never tears
   // the field down, and the dots can travel from one figure to the next.
   const settings = React.useRef({ reduced, paused, interactive, opacity, energy: impulse ?? ownImpulse });
-  const figure = React.useRef({ seed, islands, density, src, invert, scale, accent });
+  const figure = React.useRef({ seed, islands, density, clearCenter, src, invert, scale, accent });
   /** Set by the setup effect: starts or stops the loop, rebuilds the figure, re-reads colours. */
   const api = React.useRef<{ run: () => void; rebuild: (travel: boolean) => void; recolor: () => void } | null>(null);
 
   React.useLayoutEffect(() => {
     settings.current = { reduced, paused, interactive, opacity, energy: impulse ?? ownImpulse };
-    figure.current = { seed, islands, density, src, invert, scale, accent };
+    figure.current = { seed, islands, density, clearCenter, src, invert, scale, accent };
   });
 
   // Size, visibility, pointer, theme and the loop itself: set up once.
@@ -168,7 +171,7 @@ export function ParticleField({
         ctx.fillStyle = pass ? s.colors.accent : s.colors.main;
         for (const p of s.particles) {
           if (p.accent !== pass) continue;
-          ctx.globalAlpha = Math.min(1, p.alpha * p.appear * base * (0.88 + Math.sin(s.time * 1.4 + p.phase) * 0.12));
+          ctx.globalAlpha = Math.min(1, p.alpha * p.appear * base * (0.9 + Math.sin(s.time * 1.4 + p.phase) * 0.1));
           ctx.beginPath();
           ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
           ctx.fill();
@@ -223,9 +226,9 @@ export function ParticleField({
     /** Builds the figure for the current size and props, gathering in or travelling from the last one. */
     const rebuild = async (travel: boolean) => {
       const f = figure.current;
-      const key = JSON.stringify([f.seed, f.islands, f.density, f.src, f.invert, f.scale, f.accent, s.w, s.h]);
+      const key = JSON.stringify([f.seed, f.islands, f.density, f.clearCenter, f.src, f.invert, f.scale, f.accent, s.w, s.h]);
       s.figureKey = key;
-      const islandsOf = () => islandTargets(s.w, s.h, { seed: f.seed, islands: f.islands, density: f.density, accent: f.accent });
+      const islandsOf = () => islandTargets(s.w, s.h, { seed: f.seed, islands: f.islands, density: f.density, accent: f.accent, clearCenter: f.clearCenter });
       let targets: ParticleTarget[];
       if (f.src) {
         try {
@@ -319,7 +322,7 @@ export function ParticleField({
       return;
     }
     api.current?.rebuild(true);
-  }, [seed, islands, density, src, invert, scale, accent]);
+  }, [seed, islands, density, clearCenter, src, invert, scale, accent]);
 
   // Reduced motion, pause, tone and opacity.
   React.useEffect(() => {

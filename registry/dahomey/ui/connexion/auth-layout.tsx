@@ -46,9 +46,9 @@ export type AuthLayoutProps = {
 /** The soft edge of the islands: a mask, so the dots fade into the panel instead of being cut. */
 const FADE: React.CSSProperties = {
   maskImage:
-    "radial-gradient(ellipse 75% 70% at 50% 50%, #000 55%, transparent 100%)",
+    "radial-gradient(ellipse 100% 100% at 50% 50%, #000 72%, transparent 100%)",
   WebkitMaskImage:
-    "radial-gradient(ellipse 75% 70% at 50% 50%, #000 55%, transparent 100%)",
+    "radial-gradient(ellipse 100% 100% at 50% 50%, #000 72%, transparent 100%)",
 };
 
 export function AuthLayout({
@@ -89,7 +89,7 @@ export function AuthLayout({
             )}
           >
             <div className="absolute inset-0 -z-10" style={FADE}>
-              {particles}
+              <ParticleField {...field} clearCenter={field?.clearCenter ?? 250} seed={seed} impulse={impulse} />
             </div>
             <div className="flex flex-1 flex-col items-center justify-center gap-6 px-4 py-10 @md:px-6">
               {brand && <div className="flex justify-center">{brand}</div>}
@@ -129,30 +129,29 @@ export function AuthLayout({
           >
             <div
               className={cn(
-                "relative hidden overflow-hidden bg-card @3xl:block",
+                "relative hidden min-h-0 flex-col gap-6 overflow-hidden bg-card p-10 @3xl:flex @5xl:p-12",
                 side === "end" && "@3xl:order-2",
               )}
             >
-              <div className="absolute inset-0" style={FADE}>
-                {particles}
+              <div className="w-fit">{brand}</div>
+              {/* The islands take the space between the brand and the statement: never under the text. */}
+              <div className="relative min-h-[240px] flex-1" style={FADE}>
+                <div className="absolute inset-0">{particles}</div>
               </div>
-              <div className="pointer-events-none relative flex h-full flex-col justify-between gap-10 p-10 @5xl:p-12">
-                <div className="pointer-events-auto w-fit">{brand}</div>
-                {(eyebrow || statement) && (
-                  <div className="max-w-[26rem]">
-                    {eyebrow && (
-                      <p className="font-mono text-[11px] tracking-[0.14em] text-muted-foreground uppercase">
-                        {eyebrow}
-                      </p>
-                    )}
-                    {statement && (
-                      <p className="mt-3 text-[17px] leading-relaxed text-pretty text-foreground">
-                        {statement}
-                      </p>
-                    )}
-                  </div>
-                )}
-              </div>
+              {(eyebrow || statement) && (
+                <div className="max-w-[26rem]">
+                  {eyebrow && (
+                    <p className="font-mono text-[11px] tracking-[0.14em] text-muted-foreground uppercase">
+                      {eyebrow}
+                    </p>
+                  )}
+                  {statement && (
+                    <p className="mt-3 text-[17px] leading-relaxed text-pretty text-foreground">
+                      {statement}
+                    </p>
+                  )}
+                </div>
+              )}
             </div>
             <div
               className="flex min-w-0 flex-col overflow-y-auto px-5 py-8 @md:px-10 @3xl:px-12"
