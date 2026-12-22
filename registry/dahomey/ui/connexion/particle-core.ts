@@ -198,6 +198,8 @@ export type ParticleScene = {
   src: string;
   /** The width / height of the field it is made for (see SCENE_ASPECTS). */
   aspect: number;
+  /** The collection it belongs to, for galleries: "benin" (Benin and Vodoun culture) or "general". */
+  group?: "benin" | "general" | (string & {});
   /** A word drawn in dots in the text box (the field's `text` replaces it). */
   text?: string;
   /** Where a word may go; a scene without one draws no word. */
@@ -205,7 +207,7 @@ export type ParticleScene = {
 };
 
 /** The usual formats of a scene, width / height. */
-export const SCENE_ASPECTS = { square: 1, portrait: 4 / 5, story: 9 / 16, landscape: 16 / 9, banner: 3 } as const;
+export const SCENE_ASPECTS = { square: 1, portrait: 4 / 5, tall: 2 / 3, story: 9 / 16, photo: 3 / 2, landscape: 16 / 9, banner: 3 } as const;
 export type SceneFormat = keyof typeof SCENE_ASPECTS;
 
 /** An image address or a scene, read the same way. */

@@ -85,10 +85,11 @@ export function AuthLayout({
   const centered = variant === "centered";
   const shown = (screenScene ?? scene ?? (centered ? dustHorizon : spotlightFigure)) as AuthScene;
   const islands = shown === "islands";
-  // Scenes fill the field and fade at its edges; the horizon rests on the bottom edge.
+  // Scenes fill the field and fade at its edges; the horizon rests on the bottom edge. Behind a
+  // centred card the dots run under the statement and the footer: half opacity keeps them readable.
   const look: ParticleFieldProps = islands
     ? { clearCenter: centered ? 250 : 0 }
-    : { src: shown, text, fit: "cover", fade: 0.55, align: shown === dustHorizon ? "bottom" : "center" };
+    : { src: shown, text, fit: "cover", fade: 0.55, align: shown === dustHorizon ? "bottom" : "center", opacity: centered ? 0.5 : 1 };
   const particles = <ParticleField {...look} {...field} seed={seed} impulse={impulse} />;
   const height = fill === "screen" ? "min-h-svh" : "h-full min-h-0";
 

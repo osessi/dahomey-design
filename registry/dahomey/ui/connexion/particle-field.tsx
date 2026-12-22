@@ -111,11 +111,11 @@ type ImageSettings = { word: string; textBox?: SceneTextBox; fit: ImageFit; alig
 function sampleImage(img: HTMLImageElement, w: number, h: number, o: ImageSettings): ParticleTarget[] {
   if (!img.naturalWidth || !img.naturalHeight) return [];
   const box = fitBox(img.naturalWidth, img.naturalHeight, w, h, o);
-  // About 60 000 samples over the visible part, never closer than 2 px or farther than 5 px
+  // About 60 000 samples over the visible part, never closer than 1.5 px or farther than 5 px
   // (density moves it), so a small panel keeps the figure's detail and a large one its speed.
   const visible = Math.min(box.w, w) * Math.min(box.h, h);
   const density = Math.min(2, Math.max(0.4, o.density));
-  const stepPx = Math.min(5, Math.max(2, Math.sqrt(visible / 60000))) / density;
+  const stepPx = Math.min(5, Math.max(1.5, Math.sqrt(visible / 60000))) / density;
   const sw = Math.max(1, Math.floor(box.w / stepPx));
   const sh = Math.max(1, Math.floor(box.h / stepPx));
   const off = document.createElement("canvas");
@@ -348,7 +348,7 @@ export function ParticleField({
         }
       } else targets = islandsOf();
       if (s.figureKey !== key) return;
-      s.particles = travel && s.particles.length ? morph(s.particles, targets) : spawn(targets, Math.random, settings.current.reduced ? 0 : 24);
+      s.particles = travel && s.particles.length ? morph(s.particles, targets) : spawn(targets, Math.random, settings.current.reduced || settings.current.paused ? 0 : 24);
       run();
     };
 
