@@ -10,7 +10,8 @@ import { Button } from "@/components/dahomey/button";
 import { Input } from "@/components/dahomey/input";
 import { Label } from "@/components/dahomey/label";
 import { cn } from "@/lib/utils";
-import { AuthHeader, AuthIcon, AuthLink, FieldMessage, authCopy, emailError, formatCountdown, runAuth, useAuthPulse, useCountdown, type AuthLocale, type AuthResult } from "./auth-core";
+import { AuthHeader, AuthIcon, AuthLink, FieldMessage, authCopy, emailError, formatCountdown, runAuth, useAuthPulse, useAuthScene, useCountdown, type AuthLocale, type AuthResult, type AuthSceneValue } from "./auth-core";
+import { emptyChair } from "./scene-empty-chair";
 import { FormError } from "./form-error";
 import { SubmitButton } from "./submit-button";
 
@@ -26,6 +27,8 @@ export type ForgotPasswordProps = {
   signInHref?: string;
   onSignIn?: () => void;
   locale?: AuthLocale;
+  /** The scene shown in the AuthLayout around it while it is there; null keeps the layout's. */
+  scene?: AuthSceneValue | null;
   className?: string;
 };
 
@@ -56,10 +59,11 @@ const COPY = {
   },
 };
 
-export function ForgotPassword({ onRequest, expiresIn, resendAfter = 30, defaultEmail = "", signInHref, onSignIn, locale = "fr", className }: ForgotPasswordProps) {
+export function ForgotPassword({ onRequest, expiresIn, resendAfter = 30, defaultEmail = "", signInHref, onSignIn, locale = "fr", scene = emptyChair, className }: ForgotPasswordProps) {
   const t = authCopy(locale);
   const c = COPY[locale === "en" ? "en" : "fr"];
   const { pulse } = useAuthPulse();
+  useAuthScene(scene);
   const id = React.useId();
   const [email, setEmail] = React.useState(defaultEmail);
   const [emailErr, setEmailErr] = React.useState<string | null>(null);

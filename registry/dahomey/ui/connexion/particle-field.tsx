@@ -1,12 +1,13 @@
 "use client";
 
 /*
- * A field of dots gathered into islands that scatter under the pointer and spring back.
+ * A field of dots that scatter under the pointer and spring back.
  *
- * The islands come from a seed (change it and the dots travel to a new archipelago), or from
- * an image of yours (`src`: every opaque pixel becomes a dot, a logo for instance). The dots
- * take the theme's text colour, a few of them its primary colour, at a low opacity. Typing in
- * a form beside it makes them shiver, sending it makes them pulse (`impulse`).
+ * The dots draw a scene (`src`: an image read by brightness, such as the scene-* modules, a
+ * logo or a picture of yours) or islands drawn from a seed. Change the image or the seed and
+ * the dots travel to the new figure. They take the theme's text colour (dark on light, light
+ * on dark), with no glow or blur. Typing in a form beside it makes them shiver, sending it
+ * makes them pulse (`impulse`).
  *
  * Under prefers-reduced-motion one still frame is drawn and nothing moves. The loop stops off
  * screen and in a hidden tab. The canvas is decorative (aria-hidden).
@@ -15,6 +16,9 @@ import * as React from "react";
 import { cn } from "@/lib/utils";
 import {
   IMPULSE_DECAY,
+  asScene,
+  figureKey,
+  fitBox,
   imageTargets,
   islandTargets,
   morph,
@@ -22,8 +26,13 @@ import {
   shouldAnimate,
   spawn,
   step,
+  type ImageAlign,
+  type ImageFit,
   type Particle,
+  type ParticleScene,
   type ParticleTarget,
+  type SceneTextBox,
+  sceneWord,
 } from "./particle-core";
 
 export type ParticleFieldProps = {
@@ -35,15 +44,27 @@ export type ParticleFieldProps = {
   density?: number;
   /** Half-width in px of a column down the middle kept free of islands (for a centred card). */
   clearCenter?: number;
-  /** An image to draw in dots instead of islands (same origin or CORS-enabled). */
-  src?: string;
-  /** With `src`: read dark pixels instead of light ones (a dark logo on a transparent ground). */
+  /** What to draw in dots instead of islands: a scene (the scene-* modules), or an image address (data URI, same origin or CORS). */
+  src?: string | ParticleScene;
+  /** A word drawn in dots in the scene's text box (upper case, letter-spaced); replaces the scene's own word. */
+  text?: string;
+  /** With `src`: read dark pixels instead of light ones (a dark logo on a light ground). */
   invert?: boolean;
-  /** With `src`: the share of the field's width the image may take. */
+  /** With `src`: keep the whole image (a logo) or fill the field and crop (a scene). */
+  fit?: ImageFit;
+  /** With `src`: centre the image, or rest it on the bottom edge (a horizon). */
+  align?: ImageAlign;
+  /** With `src`: the image's size, as a share of the field. */
   scale?: number;
+  /** With `src`: brightness under which a pixel gives no dot, 0 to 255. */
+  threshold?: number;
+  /** With `src`: how far in from the edges the dots fade out, 0 to 1 (the bottom stays sharp with align="bottom"). */
+  fade?: number;
+  /** Dot size multiplier. */
+  dot?: number;
   /** The dots' colour: the text colour or the primary colour of the theme. */
   tone?: "foreground" | "primary";
-  /** Share of dots painted in the primary colour, 0 to 1. */
+  /** Share of dots painted in the primary colour, 0 to 1 (0.14 for islands, 0 for an image). */
   accent?: number;
   /** Overall opacity of the field, 0 to 1. Keep it low behind text. */
   opacity?: number;
@@ -84,39 +105,89 @@ function loadImage(src: string): Promise<HTMLImageElement> {
   });
 }
 
-/** The image's dots, fitted (contain) and centred in the field. */
-function sampleImage(img: HTMLImageElement, w: number, h: number, scale: number, invert: boolean, accent: number): ParticleTarget[] {
+type ImageSettings = { word: string; textBox?: SceneTextBox; fit: ImageFit; align: ImageAlign; scale: number; invert: boolean; threshold: number; fade: number; dot: number; density: number; accent: number };
+
+/** The image's dots, placed in the field (contain or cover, centred or resting on the bottom). */
+function sampleImage(img: HTMLImageElement, w: number, h: number, o: ImageSettings): ParticleTarget[] {
   if (!img.naturalWidth || !img.naturalHeight) return [];
-  const ratio = img.naturalWidth / img.naturalHeight;
-  let bw = w * scale;
-  let bh = bw / ratio;
-  if (bh > h * scale) {
-    bh = h * scale;
-    bw = bh * ratio;
-  }
-  const stepPx = 3;
-  const sw = Math.max(1, Math.floor(bw / stepPx));
-  const sh = Math.max(1, Math.floor(bh / stepPx));
+  const box = fitBox(img.naturalWidth, img.naturalHeight, w, h, o);
+  // About 60 000 samples over the visible part, never closer than 2 px or farther than 5 px
+  // (density moves it), so a small panel keeps the figure's detail and a large one its speed.
+  const visible = Math.min(box.w, w) * Math.min(box.h, h);
+  const density = Math.min(2, Math.max(0.4, o.density));
+  const stepPx = Math.min(5, Math.max(2, Math.sqrt(visible / 60000))) / density;
+  const sw = Math.max(1, Math.floor(box.w / stepPx));
+  const sh = Math.max(1, Math.floor(box.h / stepPx));
   const off = document.createElement("canvas");
   off.width = sw;
   off.height = sh;
   const ctx = off.getContext("2d", { willReadFrequently: true });
   if (!ctx) return [];
+  ctx.imageSmoothingQuality = "high";
   ctx.drawImage(img, 0, 0, sw, sh);
+  if (o.word && o.textBox) drawWord(ctx, o.word, o.textBox, sw, sh, o.invert);
   const data = ctx.getImageData(0, 0, sw, sh).data;
-  return imageTargets(data, sw, sh, { x: (w - bw) / 2, y: (h - bh) / 2, w: bw, h: bh }, { invert, accent });
+  return imageTargets(data, sw, sh, box, {
+    invert: o.invert,
+    accent: o.accent,
+    threshold: o.threshold,
+    // Dots grow with the spacing between them.
+    dot: o.dot * Math.max(0.75, stepPx / 3),
+    field: { w, h },
+    fade: o.fade,
+    keepBottom: o.align === "bottom",
+  });
 }
+
+/** A bold geometric sans: the first one the system has. */
+const WORD_FONT = "Futura, 'Century Gothic', 'Avenir Next', Montserrat, 'Helvetica Neue', Arial, sans-serif";
+
+/** Draws a word into the sample, letter-spaced, centred on the text box, shrunk to fit its width. */
+function drawWord(ctx: CanvasRenderingContext2D, word: string, box: SceneTextBox, sw: number, sh: number, invert: boolean) {
+  const chars = Array.from(word);
+  // Font size from the cap height (caps are about 0.7 of the em).
+  let size = (box.size * sh) / 0.7;
+  const measure = () => {
+    ctx.font = `700 ${size}px ${WORD_FONT}`;
+    const gap = size * 0.28;
+    const widths = chars.map((c) => ctx.measureText(c).width);
+    return { gap, widths, total: widths.reduce((a, b) => a + b, 0) + gap * (chars.length - 1) };
+  };
+  let m = measure();
+  if (m.total > box.width * sw) {
+    size *= (box.width * sw) / m.total;
+    m = measure();
+  }
+  ctx.save();
+  ctx.fillStyle = invert ? "#000" : "#fff";
+  ctx.textBaseline = "middle";
+  let x = box.x * sw - m.total / 2;
+  chars.forEach((c, i) => {
+    ctx.fillText(c, x, box.y * sh);
+    x += m.widths[i] + m.gap;
+  });
+  ctx.restore();
+}
+
+/** Alpha levels the dots are grouped into when painting: one fill per level instead of one per dot. */
+const LEVELS = 24;
 
 export function ParticleField({
   seed = 7,
   islands = 6,
   density = 1,
   clearCenter = 0,
-  src,
+  src: source,
+  text,
   invert = false,
-  scale = 0.7,
+  fit = "contain",
+  align = "center",
+  scale,
+  threshold = 40,
+  fade = 0,
+  dot = 1,
   tone = "foreground",
-  accent = 0.14,
+  accent,
   opacity = 1,
   interactive = true,
   paused = false,
@@ -128,17 +199,22 @@ export function ParticleField({
   const accentRef = React.useRef<HTMLSpanElement>(null);
   const ownImpulse = React.useRef(0);
   const reduced = usePrefersReducedMotion();
+  const scene = asScene(source);
+  const src = scene?.src;
+  const word = scene?.textBox ? sceneWord(text ?? scene.text) : "";
+  const textBox = scene?.textBox;
+  const figureName = React.useMemo(() => figureKey(src), [src]);
 
   // What the loop reads lives in refs, refreshed after each render: a prop change never tears
   // the field down, and the dots can travel from one figure to the next.
   const settings = React.useRef({ reduced, paused, interactive, opacity, energy: impulse ?? ownImpulse });
-  const figure = React.useRef({ seed, islands, density, clearCenter, src, invert, scale, accent });
+  const figure = React.useRef({ seed, islands, density, clearCenter, src, word, textBox, invert, fit, align, scale, threshold, fade, dot, accent });
   /** Set by the setup effect: starts or stops the loop, rebuilds the figure, re-reads colours. */
   const api = React.useRef<{ run: () => void; rebuild: (travel: boolean) => void; recolor: () => void } | null>(null);
 
   React.useLayoutEffect(() => {
     settings.current = { reduced, paused, interactive, opacity, energy: impulse ?? ownImpulse };
-    figure.current = { seed, islands, density, clearCenter, src, invert, scale, accent };
+    figure.current = { seed, islands, density, clearCenter, src, word, textBox, invert, fit, align, scale, threshold, fade, dot, accent };
   });
 
   // Size, visibility, pointer, theme and the loop itself: set up once.
@@ -160,20 +236,39 @@ export function ParticleField({
       figureKey: "",
     };
 
+    // Reused between frames: for each colour pass, the dots of each alpha level.
+    const buckets: Particle[][] = Array.from({ length: LEVELS + 1 }, () => []);
     const draw = () => {
       const ctx = canvas.getContext("2d");
       if (!ctx) return;
       ctx.setTransform(s.dpr, 0, 0, s.dpr, 0, 0);
       ctx.clearRect(0, 0, s.w, s.h);
       const base = settings.current.opacity;
-      // Two passes, one fill colour each: far fewer state changes than per-dot colours.
+      const e = settings.current.energy.current ?? 0;
+      // Typing quickens and deepens the twinkle a little.
+      const speed = 1.4 + e * 2.2;
+      const depth = 0.12 + e * 0.3;
       for (const pass of [false, true]) {
-        ctx.fillStyle = pass ? s.colors.accent : s.colors.main;
+        for (const b of buckets) b.length = 0;
+        let any = false;
         for (const p of s.particles) {
           if (p.accent !== pass) continue;
-          ctx.globalAlpha = Math.min(1, p.alpha * p.appear * base * (0.9 + Math.sin(s.time * 1.4 + p.phase) * 0.1));
+          const a = p.alpha * p.appear * base * (1 - depth + Math.sin(s.time * speed + p.phase) * depth);
+          if (a <= 0.004) continue;
+          buckets[Math.min(LEVELS, Math.round(a * LEVELS))].push(p);
+          any = true;
+        }
+        if (!any) continue;
+        ctx.fillStyle = pass ? s.colors.accent : s.colors.main;
+        for (let level = 1; level <= LEVELS; level++) {
+          const list = buckets[level];
+          if (!list.length) continue;
+          ctx.globalAlpha = level / LEVELS;
           ctx.beginPath();
-          ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+          for (const p of list) {
+            ctx.moveTo(p.x + p.size, p.y);
+            ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+          }
           ctx.fill();
         }
       }
@@ -226,15 +321,27 @@ export function ParticleField({
     /** Builds the figure for the current size and props, gathering in or travelling from the last one. */
     const rebuild = async (travel: boolean) => {
       const f = figure.current;
-      const key = JSON.stringify([f.seed, f.islands, f.density, f.clearCenter, f.src, f.invert, f.scale, f.accent, s.w, s.h]);
+      const key = JSON.stringify([f.seed, f.islands, f.density, f.clearCenter, figureKey(f.src), f.word, JSON.stringify(f.textBox ?? null), f.invert, f.fit, f.align, f.scale, f.threshold, f.fade, f.dot, f.accent, s.w, s.h]);
       s.figureKey = key;
-      const islandsOf = () => islandTargets(s.w, s.h, { seed: f.seed, islands: f.islands, density: f.density, accent: f.accent, clearCenter: f.clearCenter });
+      const islandsOf = () => islandTargets(s.w, s.h, { seed: f.seed, islands: f.islands, density: f.density, accent: f.accent ?? 0.14, clearCenter: f.clearCenter });
       let targets: ParticleTarget[];
       if (f.src) {
         try {
           const img = await loadImage(f.src);
           if (s.figureKey !== key) return;
-          targets = sampleImage(img, s.w, s.h, f.scale, f.invert, f.accent);
+          targets = sampleImage(img, s.w, s.h, {
+            word: f.word,
+            textBox: f.textBox,
+            fit: f.fit,
+            align: f.align,
+            scale: f.scale ?? (f.fit === "cover" ? 1 : 0.7),
+            invert: f.invert,
+            threshold: f.threshold,
+            fade: f.fade,
+            dot: f.dot,
+            density: f.density,
+            accent: f.accent ?? 0,
+          });
         } catch {
           // An image that does not load leaves the islands in its place.
           targets = islandsOf();
@@ -322,7 +429,7 @@ export function ParticleField({
       return;
     }
     api.current?.rebuild(true);
-  }, [seed, islands, density, clearCenter, src, invert, scale, accent]);
+  }, [seed, islands, density, clearCenter, src, word, textBox, invert, fit, align, scale, threshold, fade, dot, accent]);
 
   // Reduced motion, pause, tone and opacity.
   React.useEffect(() => {
@@ -337,6 +444,8 @@ export function ParticleField({
       data-slot="particle-field"
       data-motion={reduced ? "reduced" : "full"}
       data-seed={src ? undefined : seed}
+      data-figure={figureName}
+      data-word={word || undefined}
       className={cn("pointer-events-none relative size-full overflow-hidden", tone === "primary" ? "text-primary" : "text-foreground", className)}
     >
       <canvas ref={canvasRef} className="block size-full" />

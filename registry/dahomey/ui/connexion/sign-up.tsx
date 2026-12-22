@@ -4,7 +4,8 @@
  * Creating an account in three short steps: who you are (name, address, password, terms),
  * your organisation (its name, its address, its size), then the code sent to your address.
  * Each step is checked before moving on, Back keeps what was typed, and the particle field
- * beside it travels to a new archipelago at each step. The organisation step can be left out.
+ * beside it travels to a new scene at each step (a lone figure, then planets, then people
+ * walking together). The organisation step can be left out.
  */
 import * as React from "react";
 import { Button } from "@/components/dahomey/button";
@@ -24,15 +25,22 @@ import {
   slugify,
   AuthTitle,
   useAuthPulse,
+  useAuthScene,
   useCountdown,
   type AuthLocale,
   type AuthResult,
+  type AuthSceneValue,
 } from "./auth-core";
 import { CodeInput } from "./code-input";
 import { FormError } from "./form-error";
 import { OAuthButtons, type OAuthProvider } from "./oauth-buttons";
 import { PasswordField } from "./password-field";
+import { orbitClusters } from "./scene-orbit-clusters";
+import { spotlightFigure } from "./scene-spotlight-figure";
+import { walkingCrowd } from "./scene-walking-crowd";
 import { SubmitButton } from "./submit-button";
+
+const SCENES = { account: spotlightFigure, organisation: orbitClusters, verify: walkingCrowd };
 
 export type TeamSize = "solo" | "small" | "medium" | "large";
 
@@ -69,6 +77,8 @@ export type SignUpProps = {
   codeLength?: number;
   /** Seconds before the code can be sent again. */
   resendAfter?: number;
+  /** The scene of each step in the AuthLayout around it (a lone figure, planets, people walking); false keeps the layout's. */
+  scenes?: Partial<Record<"account" | "organisation" | "verify", AuthSceneValue>> | false;
   locale?: AuthLocale;
   className?: string;
 };
@@ -152,6 +162,7 @@ export function SignUp({
   continueHref,
   codeLength = 6,
   resendAfter = 30,
+  scenes,
   locale = "fr",
   className,
 }: SignUpProps) {
@@ -173,8 +184,9 @@ export function SignUp({
   const [left, restart] = useCountdown(0);
   const headingRef = React.useRef<HTMLHeadingElement>(null);
   const mounted = React.useRef(false);
+  useAuthScene(scenes === false ? null : { ...SCENES, ...scenes }[step === "done" ? "verify" : step]);
 
-  // A new step: the dots travel, and the focus moves to the step's title for screen readers.
+  // A new step: the dots travel (islands), and the focus moves to the step's title for screen readers.
   React.useEffect(() => {
     travel(index < 0 ? steps.length : index);
     if (!mounted.current) {

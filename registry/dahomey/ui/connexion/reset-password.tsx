@@ -7,7 +7,8 @@
  */
 import * as React from "react";
 import { cn } from "@/lib/utils";
-import { AuthHeader, AuthIcon, AuthLink, authCopy, isStrongEnough, runAuth, useAuthPulse, type AuthLocale, type AuthResult } from "./auth-core";
+import { AuthHeader, AuthIcon, AuthLink, authCopy, isStrongEnough, runAuth, useAuthPulse, useAuthScene, type AuthLocale, type AuthResult, type AuthSceneValue } from "./auth-core";
+import { emptyChair } from "./scene-empty-chair";
 import { FormError } from "./form-error";
 import { PasswordField } from "./password-field";
 import { SubmitButton } from "./submit-button";
@@ -27,6 +28,8 @@ export type ResetPasswordProps = {
   email?: string;
   minLength?: number;
   locale?: AuthLocale;
+  /** The scene shown in the AuthLayout around it while it is there; null keeps the layout's. */
+  scene?: AuthSceneValue | null;
   className?: string;
 };
 
@@ -74,10 +77,11 @@ function Action({ href, onClick, children }: { href?: string; onClick?: () => vo
   );
 }
 
-export function ResetPassword({ onReset, expired = false, forgotHref, onForgot, signInHref, onSignIn, email, minLength = 8, locale = "fr", className }: ResetPasswordProps) {
+export function ResetPassword({ onReset, expired = false, forgotHref, onForgot, signInHref, onSignIn, email, minLength = 8, locale = "fr", scene = emptyChair, className }: ResetPasswordProps) {
   const t = authCopy(locale);
   const c = COPY[locale === "en" ? "en" : "fr"];
   const { pulse } = useAuthPulse();
+  useAuthScene(scene);
   const id = React.useId();
   const [password, setPassword] = React.useState("");
   const [confirm, setConfirm] = React.useState("");

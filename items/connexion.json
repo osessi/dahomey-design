@@ -6,8 +6,8 @@
     {
       "name": "auth-particle-field",
       "type": "registry:ui",
-      "title": "Particle islands",
-      "description": "A canvas field of dots gathered into an archipelago drawn from a seed: several islands of different sizes, dense at the heart, thinning to a ragged coast with faint contour bands and a spray of dots offshore. The dots scatter under the pointer and spring back, shiver when someone types in a form beside them and pulse when it is sent; a new seed or image sends them travelling to the new figure. Or draw your own image (a logo) in dots. Theme text colour with a share in the primary colour, no glow or blur; follows theme and palette switches; a middle column can be kept clear for a centred card. One still frame under prefers-reduced-motion, paused off screen and in hidden tabs, device pixel ratio capped at 2, no dependency.",
+      "title": "Particle field",
+      "description": "A canvas field of dots that draws a scene: an image read by brightness, the highlights solid, the mid tones a thinner dust, bright dots larger and more opaque, fitted to contain (a logo) or cover (a scene), centred or resting on the bottom, with dots fading near the edges. Scenes ship as their own items (particle-scene-*): an image, the aspect ratio it is made for and, for some, room for a word of yours drawn in dots (text); a seeded archipelago of islands is still there when no image is given. The dots scatter under the pointer and spring back, shiver when someone types in a form beside them and pulse when it is sent; a new image or seed sends them travelling to the new figure. Theme text colour, dark on light and light on dark, no glow or blur; follows theme and palette switches. One still frame under prefers-reduced-motion, paused off screen and in hidden tabs, device pixel ratio capped at 2, no dependency.",
       "files": [
         {
           "path": "registry/dahomey/ui/connexion/particle-core.ts",
@@ -21,15 +21,16 @@
         }
       ],
       "meta": {
-        "title": "Particle islands",
-        "description": "A canvas field of dots gathered into an archipelago drawn from a seed: several islands of different sizes, dense at the heart, thinning to a ragged coast with faint contour bands and a spray of dots offshore. The dots scatter under the pointer and spring back, shiver when someone types in a form beside them and pulse when it is sent; a new seed or image sends them travelling to the new figure. Or draw your own image (a logo) in dots. Theme text colour with a share in the primary colour, no glow or blur; follows theme and palette switches; a middle column can be kept clear for a centred card. One still frame under prefers-reduced-motion, paused off screen and in hidden tabs, device pixel ratio capped at 2, no dependency.",
+        "title": "Particle field",
+        "description": "A canvas field of dots that draws a scene: an image read by brightness, the highlights solid, the mid tones a thinner dust, bright dots larger and more opaque, fitted to contain (a logo) or cover (a scene), centred or resting on the bottom, with dots fading near the edges. Scenes ship as their own items (particle-scene-*): an image, the aspect ratio it is made for and, for some, room for a word of yours drawn in dots (text); a seeded archipelago of islands is still there when no image is given. The dots scatter under the pointer and spring back, shiver when someone types in a form beside them and pulse when it is sent; a new image or seed sends them travelling to the new figure. Theme text colour, dark on light and light on dark, no glow or blur; follows theme and palette switches. One still frame under prefers-reduced-motion, paused off screen and in hidden tabs, device pixel ratio capped at 2, no dependency.",
         "category": "effets",
         "pro": false,
         "isNew": true,
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-22",
         "tags": [
           "particles",
           "canvas",
+          "scene",
           "islands",
           "background",
           "auth",
@@ -43,9 +44,11 @@
       "name": "auth-layout",
       "type": "registry:ui",
       "title": "Auth layout",
-      "description": "The frame of every sign-in screen: split (your brand at the top of a panel, a particle archipelago in the middle, one sentence at the bottom, the form beside it, panel on either side) or centred (islands on both sides of a card, its column kept clear). Follows its own width with container queries, full page or inside a box: below 768 px the panel steps aside and the brand moves above the form. Typing in the form makes the dots shiver; screens inside it pulse the field when they send and a wizard sends the dots to a new archipelago at each step (useAuthPulse).",
+      "description": "The frame of every sign-in screen: split (your brand at the top of a panel, a particle scene in the middle, one sentence at the bottom, the form beside it, panel on either side) or centred (a horizon of dust resting on the bottom, the form on a card in the middle). The scene is a prop: the lone figure under a beam of light by default, any particle-scene-* or image of yours, or the seeded islands; a word of yours can be drawn in dots above the figure's halo (text). Follows its own width with container queries, full page or inside a box: below 768 px the panel steps aside and the brand moves above the form. Typing in the form makes the dots shiver; screens inside it pulse the field when they send and can show their own scene while they are there (useAuthScene).",
       "registryDependencies": [
-        "https://design.dahomey.dev/r/auth-particle-field.json"
+        "https://design.dahomey.dev/r/auth-particle-field.json",
+        "https://design.dahomey.dev/r/particle-scene-spotlight-figure.json",
+        "https://design.dahomey.dev/r/particle-scene-dust-horizon.json"
       ],
       "files": [
         {
@@ -61,11 +64,11 @@
       ],
       "meta": {
         "title": "Auth layout",
-        "description": "The frame of every sign-in screen: split (your brand at the top of a panel, a particle archipelago in the middle, one sentence at the bottom, the form beside it, panel on either side) or centred (islands on both sides of a card, its column kept clear). Follows its own width with container queries, full page or inside a box: below 768 px the panel steps aside and the brand moves above the form. Typing in the form makes the dots shiver; screens inside it pulse the field when they send and a wizard sends the dots to a new archipelago at each step (useAuthPulse).",
+        "description": "The frame of every sign-in screen: split (your brand at the top of a panel, a particle scene in the middle, one sentence at the bottom, the form beside it, panel on either side) or centred (a horizon of dust resting on the bottom, the form on a card in the middle). The scene is a prop: the lone figure under a beam of light by default, any particle-scene-* or image of yours, or the seeded islands; a word of yours can be drawn in dots above the figure's halo (text). Follows its own width with container queries, full page or inside a box: below 768 px the panel steps aside and the brand moves above the form. Typing in the form makes the dots shiver; screens inside it pulse the field when they send and can show their own scene while they are there (useAuthScene).",
         "category": "applications",
         "pro": false,
         "isNew": true,
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-22",
         "tags": [
           "auth",
           "login",
@@ -74,6 +77,222 @@
           "particles",
           "sign in",
           "frame"
+        ]
+      }
+    },
+    {
+      "name": "particle-scene-spotlight-figure",
+      "type": "registry:ui",
+      "title": "Spotlight figure",
+      "description": "A particle scene for the auth particle field: a lone figure standing under a beam of light, a halo of dots above its head and a pool of light at its feet. The default scene of the auth layout. It has room for a word of yours between the beam and the halo (text). A scene object: a grayscale webp inlined as a data URI (no hosting, no CORS), light where the dots gather, and the aspect ratio of field it is made for. Pass it as src to the particle field or as scene to the auth layout.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/auth-particle-field.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/connexion/scene-spotlight-figure.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/connexion/scene-spotlight-figure.ts"
+        }
+      ],
+      "meta": {
+        "title": "Spotlight figure",
+        "description": "A particle scene for the auth particle field: a lone figure standing under a beam of light, a halo of dots above its head and a pool of light at its feet. The default scene of the auth layout. It has room for a word of yours between the beam and the halo (text). A scene object: a grayscale webp inlined as a data URI (no hosting, no CORS), light where the dots gather, and the aspect ratio of field it is made for. Pass it as src to the particle field or as scene to the auth layout.",
+        "category": "effets",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-22",
+        "tags": [
+          "particles",
+          "scene",
+          "canvas",
+          "auth",
+          "background",
+          "figure",
+          "person",
+          "spotlight",
+          "halo",
+          "welcome"
+        ]
+      }
+    },
+    {
+      "name": "particle-scene-spotlight-word",
+      "type": "registry:ui",
+      "title": "Spotlight word",
+      "description": "A particle scene for the auth particle field: the lone figure under a beam of light, with a word drawn in dots between the beam and the halo, upper case and letter-spaced in a bold geometric sans. White label: pass your own word as text to the particle field or the auth layout (\"TARMAC\" until you do). Reuses the spotlight figure image.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/auth-particle-field.json",
+        "https://design.dahomey.dev/r/particle-scene-spotlight-figure.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/connexion/scene-spotlight-word.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/connexion/scene-spotlight-word.ts"
+        }
+      ],
+      "meta": {
+        "title": "Spotlight word",
+        "description": "A particle scene for the auth particle field: the lone figure under a beam of light, with a word drawn in dots between the beam and the halo, upper case and letter-spaced in a bold geometric sans. White label: pass your own word as text to the particle field or the auth layout (\"TARMAC\" until you do). Reuses the spotlight figure image.",
+        "category": "effets",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-22",
+        "tags": [
+          "particles",
+          "scene",
+          "canvas",
+          "auth",
+          "background",
+          "text",
+          "word",
+          "white label",
+          "spotlight"
+        ]
+      }
+    },
+    {
+      "name": "particle-scene-orbit-clusters",
+      "type": "registry:ui",
+      "title": "Orbit clusters",
+      "description": "A particle scene for the auth particle field: clusters of planets of different sizes crossed by thin orbit lines, with a dust of small dots around them. The organisation step of the sign-up wizard. A scene object: a grayscale webp inlined as a data URI (no hosting, no CORS), light where the dots gather, and the aspect ratio of field it is made for. Pass it as src to the particle field or as scene to the auth layout.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/auth-particle-field.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/connexion/scene-orbit-clusters.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/connexion/scene-orbit-clusters.ts"
+        }
+      ],
+      "meta": {
+        "title": "Orbit clusters",
+        "description": "A particle scene for the auth particle field: clusters of planets of different sizes crossed by thin orbit lines, with a dust of small dots around them. The organisation step of the sign-up wizard. A scene object: a grayscale webp inlined as a data URI (no hosting, no CORS), light where the dots gather, and the aspect ratio of field it is made for. Pass it as src to the particle field or as scene to the auth layout.",
+        "category": "effets",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-22",
+        "tags": [
+          "particles",
+          "scene",
+          "canvas",
+          "auth",
+          "background",
+          "planets",
+          "orbit",
+          "space",
+          "clusters",
+          "organisation"
+        ]
+      }
+    },
+    {
+      "name": "particle-scene-walking-crowd",
+      "type": "registry:ui",
+      "title": "Walking crowd",
+      "description": "A particle scene for the auth particle field: a group of people walking together inside loose orbit rings, their feet in a cloud of dust. The verification step of the sign-up wizard. A scene object: a grayscale webp inlined as a data URI (no hosting, no CORS), light where the dots gather, and the aspect ratio of field it is made for. Pass it as src to the particle field or as scene to the auth layout.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/auth-particle-field.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/connexion/scene-walking-crowd.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/connexion/scene-walking-crowd.ts"
+        }
+      ],
+      "meta": {
+        "title": "Walking crowd",
+        "description": "A particle scene for the auth particle field: a group of people walking together inside loose orbit rings, their feet in a cloud of dust. The verification step of the sign-up wizard. A scene object: a grayscale webp inlined as a data URI (no hosting, no CORS), light where the dots gather, and the aspect ratio of field it is made for. Pass it as src to the particle field or as scene to the auth layout.",
+        "category": "effets",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-22",
+        "tags": [
+          "particles",
+          "scene",
+          "canvas",
+          "auth",
+          "background",
+          "people",
+          "team",
+          "crowd",
+          "orbit",
+          "group"
+        ]
+      }
+    },
+    {
+      "name": "particle-scene-empty-chair",
+      "type": "registry:ui",
+      "title": "Empty chair",
+      "description": "A particle scene for the auth particle field: an empty wooden chair in a dark room, lit from above, dust on the floor. Wide image (16:9). The forgotten and new password screens. A scene object: a grayscale webp inlined as a data URI (no hosting, no CORS), light where the dots gather, and the aspect ratio of field it is made for. Pass it as src to the particle field or as scene to the auth layout.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/auth-particle-field.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/connexion/scene-empty-chair.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/connexion/scene-empty-chair.ts"
+        }
+      ],
+      "meta": {
+        "title": "Empty chair",
+        "description": "A particle scene for the auth particle field: an empty wooden chair in a dark room, lit from above, dust on the floor. Wide image (16:9). The forgotten and new password screens. A scene object: a grayscale webp inlined as a data URI (no hosting, no CORS), light where the dots gather, and the aspect ratio of field it is made for. Pass it as src to the particle field or as scene to the auth layout.",
+        "category": "effets",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-22",
+        "tags": [
+          "particles",
+          "scene",
+          "canvas",
+          "auth",
+          "background",
+          "chair",
+          "room",
+          "empty",
+          "absence",
+          "password"
+        ]
+      }
+    },
+    {
+      "name": "particle-scene-dust-horizon",
+      "type": "registry:ui",
+      "title": "Dust horizon",
+      "description": "A particle scene for the auth particle field: a tiny figure on a bright horizon under a vast curved sky of dust lines, meant to rest on the bottom edge. The centred auth layout and the e-mail confirmation screens. A scene object: a grayscale webp inlined as a data URI (no hosting, no CORS), light where the dots gather, and the aspect ratio of field it is made for. Pass it as src to the particle field or as scene to the auth layout.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/auth-particle-field.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/connexion/scene-dust-horizon.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/connexion/scene-dust-horizon.ts"
+        }
+      ],
+      "meta": {
+        "title": "Dust horizon",
+        "description": "A particle scene for the auth particle field: a tiny figure on a bright horizon under a vast curved sky of dust lines, meant to rest on the bottom edge. The centred auth layout and the e-mail confirmation screens. A scene object: a grayscale webp inlined as a data URI (no hosting, no CORS), light where the dots gather, and the aspect ratio of field it is made for. Pass it as src to the particle field or as scene to the auth layout.",
+        "category": "effets",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-22",
+        "tags": [
+          "particles",
+          "scene",
+          "canvas",
+          "auth",
+          "background",
+          "horizon",
+          "landscape",
+          "figure",
+          "dust",
+          "wide"
         ]
       }
     },
@@ -305,7 +524,7 @@
       "name": "auth-sign-up",
       "type": "registry:ui",
       "title": "Sign-up wizard",
-      "description": "Creating an account in three steps: who you are (name, address, password with strength and rules, terms), the organisation (name, workspace address filled from the name, team size) and the code sent by e-mail, then a welcome. Each step checked before moving on, Back keeps what was typed, focus moves to each step's title, a countdown before the code can be sent again. The organisation step can be left out; the particle layout travels to a new archipelago at each step.",
+      "description": "Creating an account in three steps: who you are (name, address, password with strength and rules, terms), the organisation (name, workspace address filled from the name, team size) and the code sent by e-mail, then a welcome. Each step checked before moving on, Back keeps what was typed, focus moves to each step's title, a countdown before the code can be sent again. The organisation step can be left out; the particle layout travels to a new archipelago at each step. Inside the auth layout, the dots travel to a new scene at each step: a lone figure, then planets, then people walking together.",
       "registryDependencies": [
         "https://design.dahomey.dev/r/button.json",
         "https://design.dahomey.dev/r/checkbox.json",
@@ -315,7 +534,10 @@
         "https://design.dahomey.dev/r/auth-form-error.json",
         "https://design.dahomey.dev/r/auth-oauth-buttons.json",
         "https://design.dahomey.dev/r/auth-password-field.json",
-        "https://design.dahomey.dev/r/auth-submit-button.json"
+        "https://design.dahomey.dev/r/auth-submit-button.json",
+        "https://design.dahomey.dev/r/particle-scene-spotlight-figure.json",
+        "https://design.dahomey.dev/r/particle-scene-orbit-clusters.json",
+        "https://design.dahomey.dev/r/particle-scene-walking-crowd.json"
       ],
       "files": [
         {
@@ -331,11 +553,11 @@
       ],
       "meta": {
         "title": "Sign-up wizard",
-        "description": "Creating an account in three steps: who you are (name, address, password with strength and rules, terms), the organisation (name, workspace address filled from the name, team size) and the code sent by e-mail, then a welcome. Each step checked before moving on, Back keeps what was typed, focus moves to each step's title, a countdown before the code can be sent again. The organisation step can be left out; the particle layout travels to a new archipelago at each step.",
+        "description": "Creating an account in three steps: who you are (name, address, password with strength and rules, terms), the organisation (name, workspace address filled from the name, team size) and the code sent by e-mail, then a welcome. Each step checked before moving on, Back keeps what was typed, focus moves to each step's title, a countdown before the code can be sent again. The organisation step can be left out; the particle layout travels to a new archipelago at each step. Inside the auth layout, the dots travel to a new scene at each step: a lone figure, then planets, then people walking together.",
         "category": "applications",
         "pro": false,
         "isNew": true,
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-22",
         "tags": [
           "sign up",
           "register",
@@ -393,13 +615,14 @@
       "name": "auth-forgot-password",
       "type": "registry:ui",
       "title": "Forgot password",
-      "description": "Asking for a reset link: the address, then a confirmation worded so it never tells whether an account exists, how long the link stays valid, sending again after a countdown, another address, back to sign in.",
+      "description": "Asking for a reset link: the address, then a confirmation worded so it never tells whether an account exists, how long the link stays valid, sending again after a countdown, another address, back to sign in. Inside the auth layout, the dots draw an empty chair.",
       "registryDependencies": [
         "https://design.dahomey.dev/r/button.json",
         "https://design.dahomey.dev/r/input.json",
         "https://design.dahomey.dev/r/label.json",
         "https://design.dahomey.dev/r/auth-form-error.json",
-        "https://design.dahomey.dev/r/auth-submit-button.json"
+        "https://design.dahomey.dev/r/auth-submit-button.json",
+        "https://design.dahomey.dev/r/particle-scene-empty-chair.json"
       ],
       "files": [
         {
@@ -415,11 +638,11 @@
       ],
       "meta": {
         "title": "Forgot password",
-        "description": "Asking for a reset link: the address, then a confirmation worded so it never tells whether an account exists, how long the link stays valid, sending again after a countdown, another address, back to sign in.",
+        "description": "Asking for a reset link: the address, then a confirmation worded so it never tells whether an account exists, how long the link stays valid, sending again after a countdown, another address, back to sign in. Inside the auth layout, the dots draw an empty chair.",
         "category": "applications",
         "pro": false,
         "isNew": true,
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-22",
         "tags": [
           "forgot password",
           "reset",
@@ -433,11 +656,12 @@
       "name": "auth-reset-password",
       "type": "registry:ui",
       "title": "Reset password",
-      "description": "Choosing a new password from a reset link: the password with its strength meter and rules, typed twice and compared, then a confirmation with the way to sign in. An expired or used link gets its own screen with the way to ask for a new one.",
+      "description": "Choosing a new password from a reset link: the password with its strength meter and rules, typed twice and compared, then a confirmation with the way to sign in. An expired or used link gets its own screen with the way to ask for a new one. Inside the auth layout, the dots draw an empty chair.",
       "registryDependencies": [
         "https://design.dahomey.dev/r/auth-form-error.json",
         "https://design.dahomey.dev/r/auth-password-field.json",
-        "https://design.dahomey.dev/r/auth-submit-button.json"
+        "https://design.dahomey.dev/r/auth-submit-button.json",
+        "https://design.dahomey.dev/r/particle-scene-empty-chair.json"
       ],
       "files": [
         {
@@ -453,11 +677,11 @@
       ],
       "meta": {
         "title": "Reset password",
-        "description": "Choosing a new password from a reset link: the password with its strength meter and rules, typed twice and compared, then a confirmation with the way to sign in. An expired or used link gets its own screen with the way to ask for a new one.",
+        "description": "Choosing a new password from a reset link: the password with its strength meter and rules, typed twice and compared, then a confirmation with the way to sign in. An expired or used link gets its own screen with the way to ask for a new one. Inside the auth layout, the dots draw an empty chair.",
         "category": "applications",
         "pro": false,
         "isNew": true,
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-22",
         "tags": [
           "reset password",
           "new password",
@@ -471,10 +695,11 @@
       "name": "auth-check-email",
       "type": "registry:ui",
       "title": "Check your email",
-      "description": "The screens of an e-mail confirmation link: « confirm your address » after sign-up (send again after a countdown, change the address), « address confirmed » with the way on, and « this link has expired » with a new link.",
+      "description": "The screens of an e-mail confirmation link: « confirm your address » after sign-up (send again after a countdown, change the address), « address confirmed » with the way on, and « this link has expired » with a new link. Inside the auth layout, the dots draw a tiny figure under a vast horizon.",
       "registryDependencies": [
         "https://design.dahomey.dev/r/button.json",
-        "https://design.dahomey.dev/r/auth-form-error.json"
+        "https://design.dahomey.dev/r/auth-form-error.json",
+        "https://design.dahomey.dev/r/particle-scene-dust-horizon.json"
       ],
       "files": [
         {
@@ -490,11 +715,11 @@
       ],
       "meta": {
         "title": "Check your email",
-        "description": "The screens of an e-mail confirmation link: « confirm your address » after sign-up (send again after a countdown, change the address), « address confirmed » with the way on, and « this link has expired » with a new link.",
+        "description": "The screens of an e-mail confirmation link: « confirm your address » after sign-up (send again after a countdown, change the address), « address confirmed » with the way on, and « this link has expired » with a new link. Inside the auth layout, the dots draw a tiny figure under a vast horizon.",
         "category": "applications",
         "pro": false,
         "isNew": true,
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-22",
         "tags": [
           "email verification",
           "confirm email",

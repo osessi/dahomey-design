@@ -8,7 +8,8 @@
 import * as React from "react";
 import { Button } from "@/components/dahomey/button";
 import { cn } from "@/lib/utils";
-import { AuthHeader, AuthIcon, AuthLink, authCopy, formatCountdown, runAuth, useAuthPulse, useCountdown, type AuthLocale, type AuthResult } from "./auth-core";
+import { AuthHeader, AuthIcon, AuthLink, authCopy, formatCountdown, runAuth, useAuthPulse, useAuthScene, useCountdown, type AuthLocale, type AuthResult, type AuthSceneValue } from "./auth-core";
+import { dustHorizon } from "./scene-dust-horizon";
 import { FormError } from "./form-error";
 
 export type CheckEmailStatus = "sent" | "verified" | "expired";
@@ -27,6 +28,8 @@ export type CheckEmailProps = {
   /** Seconds before the link can be sent again; the countdown starts on arrival. */
   resendAfter?: number;
   locale?: AuthLocale;
+  /** The scene shown in the AuthLayout around it while it is there; null keeps the layout's. */
+  scene?: AuthSceneValue | null;
   className?: string;
 };
 
@@ -55,10 +58,11 @@ const COPY = {
   },
 };
 
-export function CheckEmail({ status = "sent", email = "", onResend, onChangeEmail, continueHref, onContinue, resendAfter = 30, locale = "fr", className }: CheckEmailProps) {
+export function CheckEmail({ status = "sent", email = "", onResend, onChangeEmail, continueHref, onContinue, resendAfter = 30, locale = "fr", scene = dustHorizon, className }: CheckEmailProps) {
   const t = authCopy(locale);
   const c = COPY[locale === "en" ? "en" : "fr"];
   const { pulse } = useAuthPulse();
+  useAuthScene(scene);
   const [left, restart] = useCountdown(status === "sent" ? resendAfter : 0);
   const [pending, setPending] = React.useState(false);
   const [error, setError] = React.useState<string | null>(null);

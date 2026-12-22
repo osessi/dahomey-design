@@ -1,14 +1,15 @@
 "use client";
 
 /*
- * The frame of every sign-in screen. Split: a panel of particle islands with your brand at
- * the top and one sentence at the bottom, the form beside it. Centred: the islands fill the
- * whole background and the form sits on a card in the middle. The layout follows its own
- * width (container queries), so it works full page or inside a box: below 768 px the panel
- * steps aside and the brand moves above the form.
+ * The frame of every sign-in screen. Split: a panel where dots draw a scene (a lone figure
+ * under a beam of light by default), your brand at the top and one sentence at the bottom,
+ * the form beside it. Centred: a horizon of dust fills the background and the form sits on a
+ * card in the middle. The layout follows its own width (container queries), so it works full
+ * page or inside a box: below 768 px the panel steps aside and the brand moves above the form.
  *
- * Typing in the form makes the dots shiver; a screen that sends its form makes them pulse,
- * and a wizard moving to its next step sends them to another archipelago (useAuthPulse).
+ * Typing in the form makes the dots shiver; a screen that sends its form makes them pulse.
+ * A screen can ask for its own scene (useAuthScene): the dots travel to it, and back when it
+ * leaves. `scene="islands"` draws the seeded archipelago instead.
  */
 import * as React from "react";
 import { cn } from "@/lib/utils";
@@ -16,12 +17,15 @@ import {
   AuthHeadingContext,
   AuthPulseContext,
   type AuthPulse,
+  type AuthSceneValue,
 } from "./auth-core";
 import { ParticleField, type ParticleFieldProps } from "./particle-field";
-import { bumpFromKey, pulseImpulse } from "./particle-core";
+import { bumpFromKey, pulseImpulse, type ParticleScene } from "./particle-core";
+import { dustHorizon } from "./scene-dust-horizon";
+import { spotlightFigure } from "./scene-spotlight-figure";
 
 export type AuthLayoutProps = {
-  /** Panel beside the form, or islands behind a centred card. */
+  /** Panel beside the form, or a scene behind a centred card. */
   variant?: "split" | "centered";
   /** Split: the side of the particle panel. */
   side?: "start" | "end";
@@ -33,8 +37,16 @@ export type AuthLayoutProps = {
   statement?: React.ReactNode;
   /** Under the form: terms, privacy, help. */
   footer?: React.ReactNode;
-  /** The particle field's settings (seed, islands, density, src, tone, accent, opacity…). */
-  field?: Omit<ParticleFieldProps, "impulse" | "className">;
+  /**
+   * The scene the dots draw: a scene-* module, or any image (data URI, same origin or CORS),
+   * or "islands" for the seeded archipelago. A screen inside may show its own for a while.
+   * Default: the spotlight figure (split), the dust horizon resting on the bottom (centred).
+   */
+  scene?: AuthScene;
+  /** A word drawn in dots in scenes that have room for one (the spotlight figure, above the halo). */
+  text?: string;
+  /** The particle field's fine settings (opacity, tone, threshold, fade, dot, seed, islands…). */
+  field?: Omit<ParticleFieldProps, "impulse" | "className" | "src">;
   /** The level of the screens' titles: h2 when the page around already has its h1. */
   headingLevel?: "h1" | "h2";
   /** Fill the viewport, or the parent box (give it a height). */
@@ -43,13 +55,8 @@ export type AuthLayoutProps = {
   children: React.ReactNode;
 };
 
-/** The soft edge of the islands: a mask, so the dots fade into the panel instead of being cut. */
-const FADE: React.CSSProperties = {
-  maskImage:
-    "radial-gradient(ellipse 100% 100% at 50% 50%, #000 72%, transparent 100%)",
-  WebkitMaskImage:
-    "radial-gradient(ellipse 100% 100% at 50% 50%, #000 72%, transparent 100%)",
-};
+/** A scene-* module, an image address (a data URI, a URL) or the seeded islands. */
+export type AuthScene = "islands" | (string & {}) | ParticleScene;
 
 export function AuthLayout({
   variant = "split",
@@ -58,6 +65,8 @@ export function AuthLayout({
   eyebrow,
   statement,
   footer,
+  scene,
+  text,
   field,
   fill = "screen",
   headingLevel = "h1",
@@ -66,13 +75,21 @@ export function AuthLayout({
 }: AuthLayoutProps) {
   const impulse = React.useRef(0);
   const [step, setStep] = React.useState(0);
+  const [screenScene, setScreenScene] = React.useState<AuthSceneValue | null>(null);
   const seed = (field?.seed ?? 7) + step * 13;
   const pulse = React.useMemo<AuthPulse>(
-    () => ({ pulse: () => pulseImpulse(impulse), travel: setStep }),
+    () => ({ pulse: () => pulseImpulse(impulse), travel: setStep, scene: setScreenScene }),
     [],
   );
   const onKeyDown = (e: React.KeyboardEvent) => bumpFromKey(impulse, e);
-  const particles = <ParticleField {...field} seed={seed} impulse={impulse} />;
+  const centered = variant === "centered";
+  const shown = (screenScene ?? scene ?? (centered ? dustHorizon : spotlightFigure)) as AuthScene;
+  const islands = shown === "islands";
+  // Scenes fill the field and fade at its edges; the horizon rests on the bottom edge.
+  const look: ParticleFieldProps = islands
+    ? { clearCenter: centered ? 250 : 0 }
+    : { src: shown, text, fit: "cover", fade: 0.55, align: shown === dustHorizon ? "bottom" : "center" };
+  const particles = <ParticleField {...look} {...field} seed={seed} impulse={impulse} />;
   const height = fill === "screen" ? "min-h-svh" : "h-full min-h-0";
 
   if (variant === "centered") {
@@ -88,9 +105,7 @@ export function AuthLayout({
               className,
             )}
           >
-            <div className="absolute inset-0 -z-10" style={FADE}>
-              <ParticleField {...field} clearCenter={field?.clearCenter ?? 250} seed={seed} impulse={impulse} />
-            </div>
+            <div className="absolute inset-0 -z-10">{particles}</div>
             <div className="flex flex-1 flex-col items-center justify-center gap-6 px-4 py-10 @md:px-6">
               {brand && <div className="flex justify-center">{brand}</div>}
               <div
@@ -134,8 +149,8 @@ export function AuthLayout({
               )}
             >
               <div className="w-fit">{brand}</div>
-              {/* The islands take the space between the brand and the statement: never under the text. */}
-              <div className="relative min-h-[240px] flex-1" style={FADE}>
+              {/* The scene takes the space between the brand and the statement: never under the text. */}
+              <div className="relative min-h-[240px] flex-1">
                 <div className="absolute inset-0">{particles}</div>
               </div>
               {(eyebrow || statement) && (

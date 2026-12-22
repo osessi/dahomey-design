@@ -184,9 +184,14 @@ export function useCountdown(initial = 0): [number, (seconds: number) => void] {
 export type AuthPulse = {
   /** A form was sent: the field pulses. */
   pulse: () => void;
-  /** A new step: the dots travel to another archipelago (the same step, the same islands). */
+  /** A new step: with islands, the dots travel to another archipelago (the same step, the same islands). */
   travel: (step: number) => void;
+  /** A screen asks for its own scene, or gives the layout's back (null). */
+  scene: (scene: AuthSceneValue | null) => void;
 };
+
+/** A scene for the layout's field: a scene-* module ({ src, aspect, text… }) or an image address. */
+export type AuthSceneValue = string | { readonly src: string };
 
 export const AuthPulseContext = React.createContext<AuthPulse | null>(null);
 
@@ -194,7 +199,20 @@ export const AuthPulseContext = React.createContext<AuthPulse | null>(null);
 export function useAuthPulse(): AuthPulse {
   return React.useContext(AuthPulseContext) ?? NO_PULSE;
 }
-const NO_PULSE: AuthPulse = { pulse: () => {}, travel: () => {} };
+const NO_PULSE: AuthPulse = { pulse: () => {}, travel: () => {}, scene: () => {} };
+
+/**
+ * Shows a scene in the AuthLayout around a screen while the screen is there, and gives the
+ * layout's own scene back when it leaves. Nothing happens with null or outside a layout.
+ */
+export function useAuthScene(value: AuthSceneValue | null | undefined): void {
+  const { scene } = useAuthPulse();
+  React.useEffect(() => {
+    if (!value) return;
+    scene(value);
+    return () => scene(null);
+  }, [scene, value]);
+}
 
 /* ---------- heading level ---------- */
 
