@@ -183,6 +183,22 @@ function drawWord(ctx: CanvasRenderingContext2D, word: string, box: SceneTextBox
   ctx.restore();
 }
 
+/** Dark dots on a light ground (fine dots wash out there on 1x screens): smallest radius and opacity. */
+const INK_RADIUS = 0.55;
+const INK_ALPHA = 0.35;
+
+/** Whether a CSS colour is dark, read back from a 1 × 1 canvas (it may be oklch, lab, a name…). */
+function isDark(color: string): boolean {
+  const c = document.createElement("canvas");
+  c.width = c.height = 1;
+  const ctx = c.getContext("2d", { willReadFrequently: true });
+  if (!ctx) return false;
+  ctx.fillStyle = color;
+  ctx.fillRect(0, 0, 1, 1);
+  const [r, g, b] = ctx.getImageData(0, 0, 1, 1).data;
+  return 0.2126 * r + 0.7152 * g + 0.0722 * b < 128;
+}
+
 /** Alpha levels the dots are grouped into when painting: one fill per level instead of one per dot. */
 const LEVELS = 24;
 
@@ -250,6 +266,8 @@ export function ParticleField({
       hidden: document.visibilityState === "hidden",
       pointer: { x: 0, y: 0, active: false },
       colors: { main: "#888", accent: "#888" },
+      /** Dark dots on a light ground: they need a floor of size and opacity to stay visible. */
+      ink: false,
       figureKey: "",
       hole: undefined as (Box & { soft: number }) | undefined,
     };
@@ -281,7 +299,8 @@ export function ParticleField({
         let any = false;
         for (const p of s.particles) {
           if (p.accent !== pass) continue;
-          const a = p.alpha * p.appear * base * (1 - depth + Math.sin(s.time * speed + p.phase) * depth);
+          let a = p.alpha * p.appear * base * (1 - depth + Math.sin(s.time * speed + p.phase) * depth);
+          if (s.ink) a = Math.max(a, INK_ALPHA * p.appear * base);
           if (a <= 0.004) continue;
           buckets[Math.min(LEVELS, Math.round(a * LEVELS))].push(p);
           any = true;
@@ -294,8 +313,9 @@ export function ParticleField({
           ctx.globalAlpha = level / LEVELS;
           ctx.beginPath();
           for (const p of list) {
-            ctx.moveTo(p.x + p.size, p.y);
-            ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+            const r = s.ink ? Math.max(p.size, INK_RADIUS) : p.size;
+            ctx.moveTo(p.x + r, p.y);
+            ctx.arc(p.x, p.y, r, 0, Math.PI * 2);
           }
           ctx.fill();
         }
@@ -308,6 +328,7 @@ export function ParticleField({
         main: getComputedStyle(wrap).color || "#888",
         accent: (accentRef.current && getComputedStyle(accentRef.current).color) || "#888",
       };
+      s.ink = isDark(s.colors.main);
     };
 
     const tick = () => {

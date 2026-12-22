@@ -95,13 +95,15 @@ export function AuthLayout({
     scene ??
     (centered ? dustHorizon : spotlightFigure)) as AuthScene;
   const islands = shown === "islands";
-  // Scenes fill the field and fade at its edges; the horizon rests on the bottom edge.
   const look: ParticleFieldProps = islands
     ? {}
     : {
         src: shown,
         text,
-        fit: "cover",
+        // Scenes are trimmed to their subject: shown whole. The horizon is a landscape and
+        // fills the field instead, resting on its bottom edge.
+        fit: shown === dustHorizon ? "cover" : "contain",
+        scale: shown === dustHorizon ? 1 : 0.94,
         fade: 0.55,
         align: shown === dustHorizon ? "bottom" : "center",
       };

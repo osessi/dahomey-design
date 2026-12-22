@@ -365,13 +365,13 @@ export function holeFade(hole: Box & { soft: number }, x: number, y: number): nu
 
 /**
  * How finely to sample a field: the spacing between samples, the dot radii and a dot budget,
- * from small canvases (under 400 px: 1.5 px apart, 0.45 to 0.8 px dots, 5 000 dots) to large
- * panels (900 px and more: 2.25 px apart, 0.6 to 1.2 px dots, 14 000 dots).
+ * from small canvases (under 400 px, mostly still: 1.2 px apart, 0.4 to 0.7 px dots, 12 000
+ * dots) to large panels (900 px and more: 2.25 px apart, 0.6 to 1.2 px dots, 14 000 dots).
  */
 export function sampling(w: number, h: number): { spacing: number; radius: [number, number]; budget: number } {
   const t = clamp((Math.max(w, h) - 400) / 500, 0, 1);
   const mix = (a: number, b: number) => a + (b - a) * t;
-  return { spacing: mix(1.5, 2.25), radius: [mix(0.45, 0.6), mix(0.8, 1.2)], budget: Math.round(mix(5000, 14000)) };
+  return { spacing: mix(1.2, 2.25), radius: [mix(0.4, 0.6), mix(0.7, 1.2)], budget: Math.round(mix(12000, 14000)) };
 }
 
 /** A short, stable name for a figure (an image's address or the islands), for data attributes. */
