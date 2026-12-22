@@ -277,6 +277,10 @@ export type ImageOptions = {
    * image sampled small averages to grey, and would otherwise lose its dots.
    */
   normalize?: boolean;
+  /** Smallest and largest dot radius in CSS px, for the darkest and the brightest kept pixel. */
+  radius?: [number, number];
+  /** A box of the field kept free of dots (a card laid over it), with a soft edge in px. */
+  hole?: Box & { soft: number };
   /** Lifts the mid tones (below 1) so a dim figure keeps its body: brightness ** gamma. */
   gamma?: number;
   /** How far a dot may stray from its sample, as a share of the spacing: breaks the grid. */
@@ -311,7 +315,7 @@ export function brightPercentile(data: Uint8ClampedArray, share = 0.995, invert 
  * sw × sh sample of the image drawn into `box` (CSS pixels of the field).
  */
 export function imageTargets(data: Uint8ClampedArray, sw: number, sh: number, box: Box, options: ImageOptions = {}): ParticleTarget[] {
-  const { threshold = 40, invert = false, accent = 0, seed = 7, dot = 1, field, fade = 0, keepBottom = false, max = 24000, normalize = true, gamma = 0.55, jitter = 0.7 } = options;
+  const { threshold = 30, invert = false, accent = 0, seed = 7, dot = 1, field, fade = 0, keepBottom = false, max = 24000, normalize = true, gamma = 0.7, jitter = 0.7, radius = [0.6, 1.2], hole } = options;
   const rand = mulberry32(seed);
   const gain = normalize ? 255 / Math.max(64, brightPercentile(data, 0.995, invert)) : 1;
   const cw = box.w / sw;
@@ -325,12 +329,12 @@ export function imageTargets(data: Uint8ClampedArray, sw: number, sh: number, bo
       const raw = (data[i] + data[i + 1] + data[i + 2]) / 3;
       const lum = Math.pow(Math.min(255, (invert ? 255 - raw : raw) * gain) / 255, gamma);
       if (lum * 255 < threshold) continue;
-      // Density falloff: the highlights are solid, the shadows a sparse dust.
-      const keep = lum > 0.8 ? 1 : lum > 0.5 ? 0.85 : lum > 0.25 ? 0.55 : 0.28;
+      // Density follows the light, like a print: the highlights are solid, the shadows thin out.
+      const keep = Math.min(1, 0.35 + lum);
       if (keep < 1 && rand() >= keep) continue;
       const px = box.x + x * cw + cw / 2 + (jitter ? (rand() - 0.5) * cw * jitter : 0);
       const py = box.y + y * ch + ch / 2 + (jitter ? (rand() - 0.5) * ch * jitter : 0);
-      let alpha = 0.35 + lum * 0.6;
+      let alpha = 0.2 + lum * 0.8;
       if (field) {
         if (px < 0 || py < 0 || px > field.w || py > field.h) continue;
         if (margin > 0) {
@@ -339,12 +343,35 @@ export function imageTargets(data: Uint8ClampedArray, sw: number, sh: number, bo
           if (alpha < 0.03) continue;
         }
       }
-      out.push({ x: px, y: py, size: dot * (0.6 + lum * 0.75), alpha, accent: accent > 0 && rand() < accent });
+      if (hole) {
+        alpha *= holeFade(hole, px, py);
+        if (alpha < 0.03) continue;
+      }
+      out.push({ x: px, y: py, size: dot * (radius[0] + lum * (radius[1] - radius[0])), alpha, accent: accent > 0 && rand() < accent });
     }
   }
   if (out.length <= max) return out;
   const k = max / out.length;
   return out.filter((_, i) => Math.floor(i * k) !== Math.floor((i - 1) * k));
+}
+
+/** 0 inside a hole, rising to 1 at `soft` px outside it. */
+export function holeFade(hole: Box & { soft: number }, x: number, y: number): number {
+  const dx = Math.max(hole.x - x, 0, x - (hole.x + hole.w));
+  const dy = Math.max(hole.y - y, 0, y - (hole.y + hole.h));
+  if (hole.soft <= 0) return dx > 0 || dy > 0 ? 1 : 0;
+  return smooth(0, hole.soft, Math.hypot(dx, dy));
+}
+
+/**
+ * How finely to sample a field: the spacing between samples, the dot radii and a dot budget,
+ * from small canvases (under 400 px: 1.5 px apart, 0.45 to 0.8 px dots, 5 000 dots) to large
+ * panels (900 px and more: 2.25 px apart, 0.6 to 1.2 px dots, 14 000 dots).
+ */
+export function sampling(w: number, h: number): { spacing: number; radius: [number, number]; budget: number } {
+  const t = clamp((Math.max(w, h) - 400) / 500, 0, 1);
+  const mix = (a: number, b: number) => a + (b - a) * t;
+  return { spacing: mix(1.5, 2.25), radius: [mix(0.45, 0.6), mix(0.8, 1.2)], budget: Math.round(mix(5000, 14000)) };
 }
 
 /** A short, stable name for a figure (an image's address or the islands), for data attributes. */

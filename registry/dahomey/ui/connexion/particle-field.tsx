@@ -32,7 +32,10 @@ import {
   type ParticleScene,
   type ParticleTarget,
   type SceneTextBox,
+  holeFade,
+  sampling,
   sceneWord,
+  type Box,
 } from "./particle-core";
 
 export type ParticleFieldProps = {
@@ -72,6 +75,8 @@ export type ParticleFieldProps = {
   interactive?: boolean;
   /** Freeze the field on its current frame. */
   paused?: boolean;
+  /** An element laid over the field (a card, a form): no dots under it, a soft edge around it. */
+  exclude?: React.RefObject<HTMLElement | null>;
   /** Typing energy, bumped by a form beside the field (see bumpFromKey and pulseImpulse). */
   impulse?: React.RefObject<number>;
   className?: string;
@@ -108,35 +113,44 @@ function loadImage(src: string): Promise<HTMLImageElement> {
 type ImageSettings = { word: string; textBox?: SceneTextBox; fit: ImageFit; align: ImageAlign; scale: number; invert: boolean; threshold: number; fade: number; dot: number; density: number; accent: number };
 
 /** The image's dots, placed in the field (contain or cover, centred or resting on the bottom). */
-function sampleImage(img: HTMLImageElement, w: number, h: number, o: ImageSettings): ParticleTarget[] {
+function sampleImage(img: HTMLImageElement, w: number, h: number, o: ImageSettings, hole?: Box & { soft: number }): ParticleTarget[] {
   if (!img.naturalWidth || !img.naturalHeight) return [];
   const box = fitBox(img.naturalWidth, img.naturalHeight, w, h, o);
-  // About 60 000 samples over the visible part, never closer than 1.5 px or farther than 5 px
-  // (density moves it), so a small panel keeps the figure's detail and a large one its speed.
-  const visible = Math.min(box.w, w) * Math.min(box.h, h);
+  const { spacing, radius, budget } = sampling(w, h);
   const density = Math.min(2, Math.max(0.4, o.density));
-  const stepPx = Math.min(5, Math.max(1.5, Math.sqrt(visible / 60000))) / density;
-  const sw = Math.max(1, Math.floor(box.w / stepPx));
-  const sh = Math.max(1, Math.floor(box.h / stepPx));
-  const off = document.createElement("canvas");
-  off.width = sw;
-  off.height = sh;
-  const ctx = off.getContext("2d", { willReadFrequently: true });
-  if (!ctx) return [];
-  ctx.imageSmoothingQuality = "high";
-  ctx.drawImage(img, 0, 0, sw, sh);
-  if (o.word && o.textBox) drawWord(ctx, o.word, o.textBox, sw, sh, o.invert);
-  const data = ctx.getImageData(0, 0, sw, sh).data;
-  return imageTargets(data, sw, sh, box, {
-    invert: o.invert,
-    accent: o.accent,
-    threshold: o.threshold,
-    // Dots grow with the spacing between them.
-    dot: o.dot * Math.max(0.75, stepPx / 3),
-    field: { w, h },
-    fade: o.fade,
-    keepBottom: o.align === "bottom",
-  });
+  const read = (step: number) => {
+    const sw = Math.max(1, Math.floor(box.w / step));
+    const sh = Math.max(1, Math.floor(box.h / step));
+    const off = document.createElement("canvas");
+    off.width = sw;
+    off.height = sh;
+    const ctx = off.getContext("2d", { willReadFrequently: true });
+    if (!ctx) return [];
+    ctx.imageSmoothingQuality = "high";
+    ctx.drawImage(img, 0, 0, sw, sh);
+    if (o.word && o.textBox) drawWord(ctx, o.word, o.textBox, sw, sh, o.invert);
+    const data = ctx.getImageData(0, 0, sw, sh).data;
+    return imageTargets(data, sw, sh, box, {
+      invert: o.invert,
+      accent: o.accent,
+      threshold: o.threshold,
+      dot: o.dot,
+      radius,
+      field: { w, h },
+      fade: o.fade,
+      keepBottom: o.align === "bottom",
+      hole,
+      max: Infinity,
+    });
+  };
+  // Over budget: sample farther apart (never thin at random, which erases detail).
+  let step = spacing / density;
+  let targets = read(step);
+  for (let tries = 0; tries < 3 && targets.length > budget; tries++) {
+    step *= Math.sqrt(targets.length / budget) * 1.02;
+    targets = read(step);
+  }
+  return targets;
 }
 
 /** A bold geometric sans: the first one the system has. */
@@ -183,7 +197,7 @@ export function ParticleField({
   fit = "contain",
   align = "center",
   scale,
-  threshold = 40,
+  threshold = 30,
   fade = 0,
   dot = 1,
   tone = "foreground",
@@ -192,12 +206,14 @@ export function ParticleField({
   interactive = true,
   paused = false,
   impulse,
+  exclude,
   className,
 }: ParticleFieldProps) {
   const wrapRef = React.useRef<HTMLDivElement>(null);
   const canvasRef = React.useRef<HTMLCanvasElement>(null);
   const accentRef = React.useRef<HTMLSpanElement>(null);
   const ownImpulse = React.useRef(0);
+  const excludeRef = React.useRef(exclude);
   const reduced = usePrefersReducedMotion();
   const scene = asScene(source);
   const src = scene?.src;
@@ -214,6 +230,7 @@ export function ParticleField({
 
   React.useLayoutEffect(() => {
     settings.current = { reduced, paused, interactive, opacity, energy: impulse ?? ownImpulse };
+    excludeRef.current = exclude;
     figure.current = { seed, islands, density, clearCenter, src, word, textBox, invert, fit, align, scale, threshold, fade, dot, accent };
   });
 
@@ -234,6 +251,17 @@ export function ParticleField({
       pointer: { x: 0, y: 0, active: false },
       colors: { main: "#888", accent: "#888" },
       figureKey: "",
+      hole: undefined as (Box & { soft: number }) | undefined,
+    };
+
+    /** Where the excluded element sits in the field, if it does. */
+    const measureHole = (): (Box & { soft: number }) | undefined => {
+      const el = excludeRef.current?.current;
+      if (!el) return undefined;
+      const r = el.getBoundingClientRect();
+      const o = wrap.getBoundingClientRect();
+      if (!r.width || !r.height) return undefined;
+      return { x: Math.round(r.left - o.left), y: Math.round(r.top - o.top), w: Math.round(r.width), h: Math.round(r.height), soft: 32 };
     };
 
     // Reused between frames: for each colour pass, the dots of each alpha level.
@@ -321,9 +349,17 @@ export function ParticleField({
     /** Builds the figure for the current size and props, gathering in or travelling from the last one. */
     const rebuild = async (travel: boolean) => {
       const f = figure.current;
-      const key = JSON.stringify([f.seed, f.islands, f.density, f.clearCenter, figureKey(f.src), f.word, JSON.stringify(f.textBox ?? null), f.invert, f.fit, f.align, f.scale, f.threshold, f.fade, f.dot, f.accent, s.w, s.h]);
+      const key = JSON.stringify([f.seed, f.islands, f.density, f.clearCenter, figureKey(f.src), f.word, JSON.stringify(f.textBox ?? null), f.invert, f.fit, f.align, f.scale, f.threshold, f.fade, f.dot, f.accent, s.w, s.h, s.hole]);
       s.figureKey = key;
-      const islandsOf = () => islandTargets(s.w, s.h, { seed: f.seed, islands: f.islands, density: f.density, accent: f.accent ?? 0.14, clearCenter: f.clearCenter });
+      const hole = s.hole;
+      const islandsOf = () => {
+        const all = islandTargets(s.w, s.h, { seed: f.seed, islands: f.islands, density: f.density, accent: f.accent ?? 0.14, clearCenter: f.clearCenter });
+        if (!hole) return all;
+        return all.flatMap((t) => {
+          const k = holeFade(hole, t.x, t.y);
+          return k < 0.05 ? [] : [{ ...t, alpha: t.alpha * k }];
+        });
+      };
       let targets: ParticleTarget[];
       if (f.src) {
         try {
@@ -341,7 +377,7 @@ export function ParticleField({
             dot: f.dot,
             density: f.density,
             accent: f.accent ?? 0,
-          });
+          }, hole);
         } catch {
           // An image that does not load leaves the islands in its place.
           targets = islandsOf();
@@ -361,7 +397,13 @@ export function ParticleField({
       const w = Math.max(1, Math.round(rect.width));
       const h = Math.max(1, Math.round(rect.height));
       const dpr = Math.min(window.devicePixelRatio || 1, 2);
-      if (!first && w === s.w && h === s.h && dpr === s.dpr) return;
+      const hole = measureHole();
+      const sameHole = JSON.stringify(hole) === JSON.stringify(s.hole);
+      s.hole = hole;
+      if (!first && w === s.w && h === s.h && dpr === s.dpr) {
+        if (!sameHole) void rebuild(true);
+        return;
+      }
       s.w = w;
       s.h = h;
       s.dpr = dpr;
@@ -376,6 +418,8 @@ export function ParticleField({
       resizeTimer = setTimeout(() => measure(false), 120);
     });
     ro.observe(wrap);
+    const excluded = excludeRef.current?.current;
+    if (excluded) ro.observe(excluded);
 
     const io = new IntersectionObserver(([entry]) => {
       s.inView = entry?.isIntersecting ?? true;

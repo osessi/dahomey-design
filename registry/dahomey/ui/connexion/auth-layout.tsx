@@ -4,8 +4,9 @@
  * The frame of every sign-in screen. Split: a panel where dots draw a scene (a lone figure
  * under a beam of light by default), your brand at the top and one sentence at the bottom,
  * the form beside it. Centred: a horizon of dust fills the background and the form sits on a
- * card in the middle. The layout follows its own width (container queries), so it works full
- * page or inside a box: below 768 px the panel steps aside and the brand moves above the form.
+ * card in the middle, the dots kept clear of the card and its text. The layout follows its own
+ * width (container queries), so it works full page or inside a box: below 768 px the panel
+ * steps aside and the brand moves above the form.
  *
  * Typing in the form makes the dots shiver; a screen that sends its form makes them pulse.
  * A screen can ask for its own scene (useAuthScene): the dots travel to it, and back when it
@@ -75,22 +76,45 @@ export function AuthLayout({
 }: AuthLayoutProps) {
   const impulse = React.useRef(0);
   const [step, setStep] = React.useState(0);
-  const [screenScene, setScreenScene] = React.useState<AuthSceneValue | null>(null);
+  const [screenScene, setScreenScene] = React.useState<AuthSceneValue | null>(
+    null,
+  );
   const seed = (field?.seed ?? 7) + step * 13;
   const pulse = React.useMemo<AuthPulse>(
-    () => ({ pulse: () => pulseImpulse(impulse), travel: setStep, scene: setScreenScene }),
+    () => ({
+      pulse: () => pulseImpulse(impulse),
+      travel: setStep,
+      scene: setScreenScene,
+    }),
     [],
   );
   const onKeyDown = (e: React.KeyboardEvent) => bumpFromKey(impulse, e);
   const centered = variant === "centered";
-  const shown = (screenScene ?? scene ?? (centered ? dustHorizon : spotlightFigure)) as AuthScene;
+  const column = React.useRef<HTMLDivElement>(null);
+  const shown = (screenScene ??
+    scene ??
+    (centered ? dustHorizon : spotlightFigure)) as AuthScene;
   const islands = shown === "islands";
-  // Scenes fill the field and fade at its edges; the horizon rests on the bottom edge. Behind a
-  // centred card the dots run under the statement and the footer: half opacity keeps them readable.
+  // Scenes fill the field and fade at its edges; the horizon rests on the bottom edge.
   const look: ParticleFieldProps = islands
-    ? { clearCenter: centered ? 250 : 0 }
-    : { src: shown, text, fit: "cover", fade: 0.55, align: shown === dustHorizon ? "bottom" : "center", opacity: centered ? 0.5 : 1 };
-  const particles = <ParticleField {...look} {...field} seed={seed} impulse={impulse} />;
+    ? {}
+    : {
+        src: shown,
+        text,
+        fit: "cover",
+        fade: 0.55,
+        align: shown === dustHorizon ? "bottom" : "center",
+      };
+  // Centred: the dots stay around the column of the card, never under its text.
+  const particles = (
+    <ParticleField
+      {...look}
+      {...field}
+      seed={seed}
+      impulse={impulse}
+      exclude={centered ? column : undefined}
+    />
+  );
   const height = fill === "screen" ? "min-h-svh" : "h-full min-h-0";
 
   if (variant === "centered") {
@@ -107,20 +131,27 @@ export function AuthLayout({
             )}
           >
             <div className="absolute inset-0 -z-10">{particles}</div>
-            <div className="flex flex-1 flex-col items-center justify-center gap-6 px-4 py-10 @md:px-6">
-              {brand && <div className="flex justify-center">{brand}</div>}
+            {/* Below 1024 px the column fills the width: room at the bottom keeps a band of the scene. */}
+            <div className="flex flex-1 flex-col items-center justify-center px-4 pt-10 pb-40 @md:px-6 @5xl:pb-10">
+              {/* The column the dots keep clear of: brand, card, statement and footer. */}
               <div
-                className="w-full max-w-[440px] rounded-xl bg-card p-6 @md:p-8"
-                onKeyDown={onKeyDown}
+                ref={column}
+                className="flex w-full max-w-[440px] flex-col items-center gap-6"
               >
-                {children}
-              </div>
-              {(statement || footer) && (
-                <div className="grid max-w-[440px] gap-3 text-center text-[13px] text-muted-foreground">
-                  {statement && <p className="text-pretty">{statement}</p>}
-                  {footer}
+                {brand && <div className="flex justify-center">{brand}</div>}
+                <div
+                  className="w-full max-w-[440px] rounded-xl bg-card p-6 @md:p-8"
+                  onKeyDown={onKeyDown}
+                >
+                  {children}
                 </div>
-              )}
+                {(statement || footer) && (
+                  <div className="grid max-w-[440px] gap-3 text-center text-[13px] text-muted-foreground">
+                    {statement && <p className="text-pretty">{statement}</p>}
+                    {footer}
+                  </div>
+                )}
+              </div>
             </div>
           </div>
         </AuthHeadingContext.Provider>
