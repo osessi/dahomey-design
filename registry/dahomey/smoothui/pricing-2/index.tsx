@@ -158,13 +158,13 @@ export function PricingModern() {
                 value={[isAnnual ? "annually" : "monthly"]}
               >
                 <ToggleGroupItem
-                  className="w-24 rounded-full data-pressed:bg-primary data-pressed:text-background dark:data-pressed:bg-primary"
+                  className="w-24 rounded-full data-pressed:bg-primary data-pressed:text-primary-foreground dark:data-pressed:bg-primary"
                   value="monthly"
                 >
                   Monthly
                 </ToggleGroupItem>
                 <ToggleGroupItem
-                  className="w-24 rounded-full data-pressed:bg-primary data-pressed:text-background dark:data-pressed:bg-primary"
+                  className="w-24 rounded-full data-pressed:bg-primary data-pressed:text-primary-foreground dark:data-pressed:bg-primary"
                   value="annually"
                 >
                   Annually
@@ -279,32 +279,35 @@ export function PricingModern() {
 
                   <div className="card-content relative z-10 flex h-full flex-col">
                     {/* Title */}
-                    <h3 className="mb-4 flex items-center gap-2 font-bold text-2xl text-foreground">
+                    <h3 className="mb-4 flex items-center gap-2 font-bold text-2xl text-primary-foreground">
                       Pro{" "}
-                      <div className="rounded-full bg-primary px-2 py-1 font-bold text-background text-xs">
+                      <div className="rounded-full bg-primary-foreground px-2 py-1 font-bold text-primary text-xs">
                         Most Popular
                       </div>
                     </h3>
                     {/* Price & Duration */}
                     <div className="mb-6">
-                      <span className="font-semibold text-3xl text-foreground">
+                      <span className="font-semibold text-3xl text-primary-foreground">
                         <PriceFlow value={isAnnual ? 25 : 35} />€
                       </span>
-                      <span className="mx-2 text-foreground/70">•</span>
-                      <span className="text-foreground/70">Best for teams</span>
+                      <span className="mx-2 text-primary-foreground">•</span>
+                      <span className="text-primary-foreground">Best for teams</span>
                     </div>
                     {/* CTA Button */}
-                    <SmoothButton className="mb-6 w-full" variant="candy">
+                    <SmoothButton
+                      className="mb-6 w-full [--btn-fg:var(--primary)] [--btn-hover:color-mix(in_oklab,var(--primary-foreground)_92%,var(--primary))] [--btn:var(--primary-foreground)]"
+                      variant="candy"
+                    >
                       Get Started
                     </SmoothButton>
                     {/* Description */}
-                    <p className="mb-6 flex-grow text-foreground/70 text-sm leading-relaxed">
+                    <p className="mb-6 flex-grow text-primary-foreground text-sm leading-relaxed">
                       Advanced features for professional teams. Everything you
                       need to scale your business with confidence.
                     </p>
                     {/* What's Included */}
                     <div className="space-y-4">
-                      <h4 className="font-medium text-foreground/70 text-xs uppercase tracking-wider">
+                      <h4 className="font-medium text-primary-foreground text-xs uppercase tracking-wider">
                         What&apos;s included:
                       </h4>
                       <ul className="space-y-3">
@@ -319,13 +322,13 @@ export function PricingModern() {
                           "Priority Updates",
                         ].map((item) => (
                           <li
-                            className="flex items-center gap-3 text-foreground text-sm"
+                            className="flex items-center gap-3 text-primary-foreground text-sm"
                             key={item}
                           >
-                            <div className="flex h-4 w-4 flex-shrink-0 items-center justify-center rounded-full bg-foreground">
+                            <div className="flex h-4 w-4 flex-shrink-0 items-center justify-center rounded-full bg-primary-foreground">
                               <svg
                                 aria-hidden="true"
-                                className="h-2 w-2 text-background"
+                                className="h-2 w-2 text-primary"
                                 fill="currentColor"
                                 viewBox="0 0 20 20"
                               >
