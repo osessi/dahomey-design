@@ -921,6 +921,1171 @@
           "en"
         ]
       }
+    },
+    {
+      "name": "calendar-year",
+      "type": "registry:ui",
+      "title": "Calendar year",
+      "description": "Year view: twelve month grids (4×3, 3×4, 2×6 or 1×12 with the container), each day tinted or dotted by its event count with a legend, today marked, public holidays shown apart with accessible names. One keyboard grid for the whole year: arrows cross months, Page Up/Down change month (Shift: year). Repeats expanded. fr/en, time zones.",
+      "dependencies": [
+        "date-fns",
+        "@date-fns/tz"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-i18n.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-i18n.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-header.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-header.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-year.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-year.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Calendar year",
+        "description": "Year view: twelve month grids (4×3, 3×4, 2×6 or 1×12 with the container), each day tinted or dotted by its event count with a legend, today marked, public holidays shown apart with accessible names. One keyboard grid for the whole year: arrows cross months, Page Up/Down change month (Shift: year). Repeats expanded. fr/en, time zones.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-23",
+        "tags": [
+          "calendar",
+          "agenda",
+          "schedule",
+          "date",
+          "booking",
+          "timezone",
+          "fr",
+          "en"
+        ]
+      }
+    },
+    {
+      "name": "activity-heatmap",
+      "type": "registry:ui",
+      "title": "Activity heatmap",
+      "description": "A year (or n weeks) of daily values, one column per week, in five steps of the primary colour. Tooltip on hover or focus, keyboard grid navigation, total, best day and streaks for screen readers. fr/en, time zones.",
+      "dependencies": [
+        "date-fns",
+        "@date-fns/tz"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-i18n.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-i18n.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/activity-heatmap.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/activity-heatmap.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Activity heatmap",
+        "description": "A year (or n weeks) of daily values, one column per week, in five steps of the primary colour. Tooltip on hover or focus, keyboard grid navigation, total, best day and streaks for screen readers. fr/en, time zones.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-23",
+        "tags": [
+          "calendar",
+          "agenda",
+          "schedule",
+          "date",
+          "booking",
+          "timezone",
+          "fr",
+          "en"
+        ]
+      }
+    },
+    {
+      "name": "time-picker",
+      "type": "registry:ui",
+      "title": "Time picker",
+      "description": "A segmented time field you type into or adjust with the arrow keys, plus a list of times at the step you choose. Min, max, closed ranges and a 12 or 24-hour clock by locale. Spinbutton segments, listbox, fr/en.",
+      "dependencies": [
+        "@base-ui/react",
+        "date-fns",
+        "@date-fns/tz"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/time-picker.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/time-picker.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Time picker",
+        "description": "A segmented time field you type into or adjust with the arrow keys, plus a list of times at the step you choose. Min, max, closed ranges and a 12 or 24-hour clock by locale. Spinbutton segments, listbox, fr/en.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-23",
+        "tags": [
+          "calendar",
+          "agenda",
+          "schedule",
+          "date",
+          "booking",
+          "timezone",
+          "fr",
+          "en"
+        ]
+      }
+    },
+    {
+      "name": "timezone-picker",
+      "type": "registry:ui",
+      "title": "Time zone picker",
+      "description": "Every IANA time zone, grouped by region, with its current offset and local time, your own first. Search by city, country or offset; the clocks variant shows the time in several cities. Combobox with live result count, fr/en.",
+      "dependencies": [
+        "@base-ui/react",
+        "date-fns",
+        "@date-fns/tz"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-i18n.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-i18n.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/timezone-picker.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/timezone-picker.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Time zone picker",
+        "description": "Every IANA time zone, grouped by region, with its current offset and local time, your own first. Search by city, country or offset; the clocks variant shows the time in several cities. Combobox with live result count, fr/en.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-23",
+        "tags": [
+          "calendar",
+          "agenda",
+          "schedule",
+          "date",
+          "booking",
+          "timezone",
+          "fr",
+          "en"
+        ]
+      }
+    },
+    {
+      "name": "recurrence-editor",
+      "type": "registry:ui",
+      "title": "Recurrence editor",
+      "description": "Builds an event's repeat rule: daily, on chosen weekdays, on a day of the month or its nth or last weekday, yearly; ending never, on a date or after n times. A sentence sums it up, the next dates are listed, and RFC 5545 RRULE strings convert both ways. fr/en.",
+      "dependencies": [
+        "@base-ui/react",
+        "date-fns",
+        "@date-fns/tz"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-i18n.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-i18n.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/date-picker.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/date-picker.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/mini-calendar.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/mini-calendar.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/recurrence-editor.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/recurrence-editor.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Recurrence editor",
+        "description": "Builds an event's repeat rule: daily, on chosen weekdays, on a day of the month or its nth or last weekday, yearly; ending never, on a date or after n times. A sentence sums it up, the next dates are listed, and RFC 5545 RRULE strings convert both ways. fr/en.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-23",
+        "tags": [
+          "calendar",
+          "agenda",
+          "schedule",
+          "date",
+          "booking",
+          "timezone",
+          "fr",
+          "en"
+        ]
+      }
+    },
+    {
+      "name": "availability-editor",
+      "type": "registry:ui",
+      "title": "Availability editor",
+      "description": "Weekly working hours, day by day: an on/off switch, one or several ranges, copy to other days. Date overrides (time off, holidays, special hours) replace the week, and every error (end before start, overlap) shows next to its field. slotsFor turns it into bookable times in any time zone. fr/en.",
+      "dependencies": [
+        "@base-ui/react",
+        "date-fns",
+        "@date-fns/tz"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-i18n.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-i18n.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/booking.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/booking.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/mini-calendar.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/mini-calendar.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/availability-editor.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/availability-editor.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Availability editor",
+        "description": "Weekly working hours, day by day: an on/off switch, one or several ranges, copy to other days. Date overrides (time off, holidays, special hours) replace the week, and every error (end before start, overlap) shows next to its field. slotsFor turns it into bookable times in any time zone. fr/en.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-23",
+        "tags": [
+          "calendar",
+          "agenda",
+          "schedule",
+          "date",
+          "booking",
+          "timezone",
+          "fr",
+          "en"
+        ]
+      }
+    },
+    {
+      "name": "booking-flow",
+      "type": "registry:ui",
+      "title": "Booking flow",
+      "description": "A complete appointment page in steps: service (length, price in CFA francs), a person or no preference, day and time in the visitor's time zone, details with a +229 phone default, review, then a confirmation with an .ics calendar file built in the browser. fr/en.",
+      "dependencies": [
+        "@base-ui/react",
+        "date-fns",
+        "@date-fns/tz"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-i18n.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-i18n.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/availability-editor.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/availability-editor.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/booking.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/booking.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/mini-calendar.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/mini-calendar.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/booking-flow.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/booking-flow.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Booking flow",
+        "description": "A complete appointment page in steps: service (length, price in CFA francs), a person or no preference, day and time in the visitor's time zone, details with a +229 phone default, review, then a confirmation with an .ics calendar file built in the browser. fr/en.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-23",
+        "tags": [
+          "calendar",
+          "agenda",
+          "schedule",
+          "date",
+          "booking",
+          "timezone",
+          "fr",
+          "en"
+        ]
+      }
+    },
+    {
+      "name": "resource-timeline",
+      "type": "registry:ui",
+      "title": "Resource timeline",
+      "description": "Scheduler with people, rooms or vehicles as rows (group headers that fold, avatars or initials) and time across: day view in hours, week view in days. Drag to book, move (between rows too) and resize from either edge; overlaps stack in lanes; now line; sticky resource column and time header. ARIA slot grid, arrow keys move a bar (up/down change row), Shift resizes, live announcements. Controlled or not, fr/en, time zones.",
+      "dependencies": [
+        "date-fns",
+        "@date-fns/tz"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-i18n.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-i18n.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-header.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-header.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/resource-timeline.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/resource-timeline.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Resource timeline",
+        "description": "Scheduler with people, rooms or vehicles as rows (group headers that fold, avatars or initials) and time across: day view in hours, week view in days. Drag to book, move (between rows too) and resize from either edge; overlaps stack in lanes; now line; sticky resource column and time header. ARIA slot grid, arrow keys move a bar (up/down change row), Shift resizes, live announcements. Controlled or not, fr/en, time zones.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-23",
+        "tags": [
+          "calendar",
+          "agenda",
+          "schedule",
+          "date",
+          "booking",
+          "timezone",
+          "fr",
+          "en"
+        ]
+      }
+    },
+    {
+      "name": "project-gantt",
+      "type": "registry:ui",
+      "title": "Project Gantt",
+      "description": "Gantt chart: task list (name, start, end, progress) beside bars at a day, week or month scale; collapsible phases with summary bars, milestones as diamonds, finish-to-start arrows that flag broken order, today line. Drag a bar to move it (a phase moves its tasks), its end to resize, its handle to set progress. ARIA tree grid: arrows move by one scale unit, Shift resizes, +/- progress, live announcements. fr/en, time zones.",
+      "dependencies": [
+        "date-fns",
+        "@date-fns/tz"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-i18n.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-i18n.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-header.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-header.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/project-gantt.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/project-gantt.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Project Gantt",
+        "description": "Gantt chart: task list (name, start, end, progress) beside bars at a day, week or month scale; collapsible phases with summary bars, milestones as diamonds, finish-to-start arrows that flag broken order, today line. Drag a bar to move it (a phase moves its tasks), its end to resize, its handle to set progress. ARIA tree grid: arrows move by one scale unit, Shift resizes, +/- progress, live announcements. fr/en, time zones.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-23",
+        "tags": [
+          "calendar",
+          "agenda",
+          "schedule",
+          "date",
+          "booking",
+          "timezone",
+          "fr",
+          "en"
+        ]
+      }
+    },
+    {
+      "name": "shift-planner",
+      "type": "registry:ui",
+      "title": "Shift planner",
+      "description": "A weekly team roster: one row per person, one column per day, shifts coloured by role. Add and edit in a popover, drag to another day or person, copy the previous week; hours against contract, daily coverage, and conflicts (overlaps, rest under 11 hours) written out. ARIA grid, fr/en.",
+      "dependencies": [
+        "@base-ui/react",
+        "date-fns",
+        "@date-fns/tz"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-i18n.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-i18n.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/availability-editor.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/availability-editor.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/booking.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/booking.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/mini-calendar.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/mini-calendar.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/shift-planner.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/shift-planner.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Shift planner",
+        "description": "A weekly team roster: one row per person, one column per day, shifts coloured by role. Add and edit in a popover, drag to another day or person, copy the previous week; hours against contract, daily coverage, and conflicts (overlaps, rest under 11 hours) written out. ARIA grid, fr/en.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-23",
+        "tags": [
+          "calendar",
+          "agenda",
+          "schedule",
+          "date",
+          "booking",
+          "timezone",
+          "fr",
+          "en"
+        ]
+      }
+    },
+    {
+      "name": "printable-calendar",
+      "type": "registry:ui",
+      "title": "Printable calendar",
+      "description": "A print-ready calendar page: a month (A4 or A3, portrait or landscape) or the full year, with a title, ISO week numbers, holidays written in their day and note lines. The preview follows the theme; printing and the PNG export use black ink on white. Includes beninHolidays(year). fr/en.",
+      "dependencies": [
+        "date-fns",
+        "@date-fns/tz"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-i18n.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-i18n.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/printable-calendar.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/printable-calendar.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Printable calendar",
+        "description": "A print-ready calendar page: a month (A4 or A3, portrait or landscape) or the full year, with a title, ISO week numbers, holidays written in their day and note lines. The preview follows the theme; printing and the PNG export use black ink on white. Includes beninHolidays(year). fr/en.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-23",
+        "tags": [
+          "calendar",
+          "agenda",
+          "schedule",
+          "date",
+          "booking",
+          "timezone",
+          "fr",
+          "en"
+        ]
+      }
+    },
+    {
+      "name": "calendar-sectors",
+      "type": "registry:lib",
+      "title": "Business sectors",
+      "description": "Twelve ready-made dressings for the calendar: hospital, general practice, dentist, pharmacy, hair salon, restaurant, school, gym, garage, law office, hotel and coworking. Each pack brings its French and English vocabulary, colour-coded categories and isometric figure slugs. Data only.",
+      "dependencies": [
+        "date-fns",
+        "@date-fns/tz"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-sectors.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/calendar/calendar-sectors.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Business sectors",
+        "description": "Twelve ready-made dressings for the calendar: hospital, general practice, dentist, pharmacy, hair salon, restaurant, school, gym, garage, law office, hotel and coworking. Each pack brings its French and English vocabulary, colour-coded categories and isometric figure slugs. Data only.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-23",
+        "tags": [
+          "calendar",
+          "agenda",
+          "schedule",
+          "date",
+          "booking",
+          "timezone",
+          "fr",
+          "en"
+        ]
+      }
+    },
+    {
+      "name": "sector-agenda",
+      "type": "registry:ui",
+      "title": "Sector agenda",
+      "description": "A day or week agenda dressed for a trade: the sector's isometric figure, today's summary counted from the real bookings, a legend that filters categories, the calendar grid and the next appointments list. Twelve sector packs, fr/en, time zones.",
+      "dependencies": [
+        "date-fns",
+        "@date-fns/tz"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/isometric.json",
+        "https://design.dahomey.dev/r/iso-afrique-zemidjan.json",
+        "https://design.dahomey.dev/r/iso-armchair.json",
+        "https://design.dahomey.dev/r/iso-attendance-sheet.json",
+        "https://design.dahomey.dev/r/iso-barber-chair.json",
+        "https://design.dahomey.dev/r/iso-communication-headset.json",
+        "https://design.dahomey.dev/r/iso-communication-megaphone.json",
+        "https://design.dahomey.dev/r/iso-djembe.json",
+        "https://design.dahomey.dev/r/iso-education-blackboard.json",
+        "https://design.dahomey.dev/r/iso-education-school-building.json",
+        "https://design.dahomey.dev/r/iso-education-school-bus.json",
+        "https://design.dahomey.dev/r/iso-education-school-desk.json",
+        "https://design.dahomey.dev/r/iso-fichiers-binders.json",
+        "https://design.dahomey.dev/r/iso-gavel.json",
+        "https://design.dahomey.dev/r/iso-gift-box.json",
+        "https://design.dahomey.dev/r/iso-industrie-control-panel.json",
+        "https://design.dahomey.dev/r/iso-industrie-toolbox.json",
+        "https://design.dahomey.dev/r/iso-interface-color-palette.json",
+        "https://design.dahomey.dev/r/iso-laptop.json",
+        "https://design.dahomey.dev/r/iso-maison-bed.json",
+        "https://design.dahomey.dev/r/iso-maison-dining-table.json",
+        "https://design.dahomey.dev/r/iso-planner.json",
+        "https://design.dahomey.dev/r/iso-reception-bell.json",
+        "https://design.dahomey.dev/r/iso-sante-ambulance.json",
+        "https://design.dahomey.dev/r/iso-sante-blood-pressure.json",
+        "https://design.dahomey.dev/r/iso-sante-dental-chair.json",
+        "https://design.dahomey.dev/r/iso-sante-dumbbell-rack.json",
+        "https://design.dahomey.dev/r/iso-sante-first-aid-kit.json",
+        "https://design.dahomey.dev/r/iso-sante-health-post.json",
+        "https://design.dahomey.dev/r/iso-sante-heart-monitor.json",
+        "https://design.dahomey.dev/r/iso-sante-hospital.json",
+        "https://design.dahomey.dev/r/iso-sante-medical-scale.json",
+        "https://design.dahomey.dev/r/iso-sante-pharmacy.json",
+        "https://design.dahomey.dev/r/iso-sante-pill-bottle.json",
+        "https://design.dahomey.dev/r/iso-sante-syringe.json",
+        "https://design.dahomey.dev/r/iso-sante-test-tubes.json",
+        "https://design.dahomey.dev/r/iso-serving-cloche.json",
+        "https://design.dahomey.dev/r/iso-signature.json",
+        "https://design.dahomey.dev/r/iso-transport-car.json",
+        "https://design.dahomey.dev/r/iso-transport-car-lift.json",
+        "https://design.dahomey.dev/r/iso-video-conference.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-i18n.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-i18n.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-header.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-header.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-day.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-day.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-sectors.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/calendar/calendar-sectors.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-week.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-week.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/sector-figures.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/sector-figures.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/time-grid.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/time-grid.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/time-view.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/time-view.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/sector-agenda.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/sector-agenda.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Sector agenda",
+        "description": "A day or week agenda dressed for a trade: the sector's isometric figure, today's summary counted from the real bookings, a legend that filters categories, the calendar grid and the next appointments list. Twelve sector packs, fr/en, time zones.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-23",
+        "tags": [
+          "calendar",
+          "agenda",
+          "schedule",
+          "date",
+          "booking",
+          "timezone",
+          "fr",
+          "en"
+        ]
+      }
+    },
+    {
+      "name": "pharmacy-duty-roster",
+      "type": "registry:ui",
+      "title": "On-duty pharmacies",
+      "description": "A rotating on-duty roster for pharmacies: who is on duty now from the clock and time zone, the month with the day and night group, a district search with the next duty there, and a printable version. ARIA month grid, fr/en.",
+      "dependencies": [
+        "date-fns",
+        "@date-fns/tz"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/isometric.json",
+        "https://design.dahomey.dev/r/iso-sante-pharmacy.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-core.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-core.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-i18n.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-i18n.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-ui.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/calendar-ui.tsx"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/calendar-sectors.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/calendar/calendar-sectors.ts"
+        },
+        {
+          "path": "registry/dahomey/ui/calendar/duty-roster.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/calendar/duty-roster.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "On-duty pharmacies",
+        "description": "A rotating on-duty roster for pharmacies: who is on duty now from the clock and time zone, the month with the day and night group, a district search with the next duty there, and a printable version. ARIA month grid, fr/en.",
+        "category": "applications",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-23",
+        "tags": [
+          "calendar",
+          "agenda",
+          "schedule",
+          "date",
+          "booking",
+          "timezone",
+          "fr",
+          "en"
+        ]
+      }
     }
   ]
 }
