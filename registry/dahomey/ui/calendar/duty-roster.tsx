@@ -108,7 +108,7 @@ const COPY = {
   },
 };
 
-const COLORS: SectorColor[] = ["chart-1", "chart-2", "chart-3", "chart-4", "chart-5"];
+const COLORS: SectorColor[] = ["chart-1", "chart-2", "chart-3", "chart-5", "chart-4"];
 const mod = (a: number, n: number) => ((a % n) + n) % n;
 /** Lowercase, no accents: « Cadjèhoun » matches "cadjehoun". */
 const fold = (s: string) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().trim();
