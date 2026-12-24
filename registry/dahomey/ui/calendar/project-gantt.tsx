@@ -301,7 +301,11 @@ export function ProjectGantt({
     const today = new Date();
     const inside = today >= bounds.from && today < bounds.to;
     const first = list.length ? new Date(Math.min(...list.map((x) => x.start.getTime()))) : bounds.from;
-    scrollToDay(inside ? today : first);
+    const el = scroller.current;
+    const visible = el ? el.clientWidth - tableWidth : 0;
+    // Keep the project's start in view when today fits on the same screen; otherwise centre on today.
+    if (inside && el && xOf(today) - xOf(first) < visible * 0.85) el.scrollLeft = Math.max(0, xOf(first) - px);
+    else scrollToDay(inside ? today : first);
     // On the first draw and when the scale changes, not on each edit.
   }, [zoom, fromKey === "" ? "" : "ready"]); // eslint-disable-line react-hooks/exhaustive-deps
 
@@ -538,7 +542,7 @@ export function ProjectGantt({
       : "");
 
   const stick = (offset: number, width: number): React.CSSProperties => ({ left: offset, width, minWidth: width });
-  const cellBase = "sticky z-10 flex shrink-0 items-center bg-surface-1";
+  const cellBase = "sticky z-20 flex shrink-0 items-center bg-surface-1";
 
   const page = () => (scroller.current ? Math.max(120, (scroller.current.clientWidth - tableWidth) * 0.8) : 300);
   const scrollBy = (dir: number) => {
