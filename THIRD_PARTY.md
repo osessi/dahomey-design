@@ -5,32 +5,32 @@ licence notice is also kept in the file that contains the code.
 
 | Project | Files | Licence |
 | ------- | ----- | ------- |
-| Ifa | `apps/www/registry/dahomey/ui/orb/*` — ported from github.com/osessi/ifa apps/desktop/src/orb (Apache-2.0, © Sêssi) | Apache-2.0 |
+| Ifa | `registry/dahomey/ui/orb/*` — ported from github.com/osessi/ifa apps/desktop/src/orb (Apache-2.0, © Sêssi) | Apache-2.0 |
 | Ifa | `apps/www/app/{icon.png,apple-icon.png,favicon.ico}`, `apps/www/public/brand/ifa-96.png`, `apps/www/lib/site/og-mark.png` — the Ifa app icon, resized from github.com/osessi/ifa apps/desktop/icons-src/ifa.png (Apache-2.0, © Sêssi), used as the logo mark | Apache-2.0 |
-| shadcn/ui | `apps/www/registry/dahomey/ui/{button,input,textarea,label,checkbox,radio-group,switch,select}.tsx` — restyled from the shadcn/ui base-nova components (MIT, © 2023 shadcn) | MIT |
-| shadcn/ui | `apps/www/registry/dahomey/ui/{tabs,accordion,card,badge,avatar,table,kbd}.tsx` — adapted from shadcn/ui (base-nova style), © 2023 shadcn | MIT |
-| shadcn/ui | `apps/www/registry/dahomey/ui/dialog.tsx`, `tooltip.tsx` (adapted from the base-ui components) and the toast API of `toast.tsx` — github.com/shadcn-ui/ui, © 2023 shadcn | MIT |
-| Hairline | `apps/www/registry/dahomey/ui/isometric/engine.ts` — the projection, rounded rings, hull and crease geometry ported from github.com/lucasmarkes/hairline (src/core/iso.ts), © 2026 Lucas Marques | MIT |
+| shadcn/ui | `registry/dahomey/ui/{button,input,textarea,label,checkbox,radio-group,switch,select}.tsx` — restyled from the shadcn/ui base-nova components (MIT, © 2023 shadcn) | MIT |
+| shadcn/ui | `registry/dahomey/ui/{tabs,accordion,card,badge,avatar,table,kbd}.tsx` — adapted from shadcn/ui (base-nova style), © 2023 shadcn | MIT |
+| shadcn/ui | `registry/dahomey/ui/dialog.tsx`, `tooltip.tsx` (adapted from the base-ui components) and the toast API of `toast.tsx` — github.com/shadcn-ui/ui, © 2023 shadcn | MIT |
+| Hairline | `registry/dahomey/ui/isometric/engine.ts` — the projection, rounded rings, hull and crease geometry ported from github.com/lucasmarkes/hairline (src/core/iso.ts), © 2026 Lucas Marques | MIT |
 | SVGL | `apps/www/public/brands/{claude,claude-code,openai-light,openai-dark,cursor-light,cursor-dark,v0-light,v0-dark,windsurf-light,windsurf-dark,copilot-light,copilot-dark,vscode,codex-light,codex-dark}.svg` — the official logos of Claude, Claude Code, OpenAI (for ChatGPT), Cursor, v0, Windsurf, GitHub Copilot, Visual Studio Code and Codex, unmodified copies of svgl.app/library/{claude-ai-icon,claude-code,openai,openai_dark,cursor_light,cursor_dark,v0_light,v0_dark,windsurf-light,windsurf-dark,copilot,copilot_dark,vscode,codex_light,codex_dark}.svg (github.com/pheralb/svgl, collection MIT © 2022 Pablo Hdez), shown as « works with » links; each logo is a trademark of its owner | Trademarks, official assets |
 | Lovable | `apps/www/public/brands/lovable.svg` — the Lovable logomark, the official SVG served at lovable.dev/icon.svg, unmodified, shown as a « works with » link; trademark of Lovable | Trademark, official asset |
 | Bolt | `apps/www/public/brands/bolt.svg` — the Bolt mark, the official SVG served at bolt.new/static/favicon.svg, unmodified, shown as a « works with » link; trademark of StackBlitz | Trademark, official asset |
-| Magic UI | `apps/www/registry/dahomey/ui/motion/{blur-fade,animated-list}.tsx` — adapted from BlurFade and AnimatedList of github.com/magicuidesign/magicui, © Magic UI | MIT |
-| motion-primitives | `apps/www/registry/dahomey/ui/motion/text-effect.tsx` — adapted from TextEffect of github.com/ibelick/motion-primitives, © 2024 ibelick | MIT |
-| Iconimate | `apps/www/registry/dahomey/ui/motion/motion-tokens.ts` — curves and springs adapted from the motion tokens of github.com/smammar100/Iconimate, © 2026 Muhammad Ammar | MIT |
-| Tween UI | `apps/www/registry/dahomey/ui/ui/{focus-frame-button,icon-trail-button}.tsx` — adapted from github.com/StaticMania/tween-ui; `slant-morph-button.tsx` and `loader-line-fold.tsx` follow its Slant Morph Button and Loader Line Fold, rewritten on motion without GSAP. © 2026 StaticMania | MIT |
-| ticket-stub-footer (21st.dev) | `apps/www/registry/dahomey/ui/blocks/ticket-footer.tsx` and the helpers `chamfer`, `typeFrame`, `scramble`, `formatCount` of `apps/www/registry/dahomey/ui/ui/dga.ts` — adapted from « ticket-stub-footer » by @kedhareswer on 21st.dev, © kedhareswer | MIT |
-| input-otp | `apps/www/registry/dahomey/ui/app/otp-input.tsx` — the technique of one transparent input laid over the code cells (paste, SMS autofill, one field for screen readers) follows github.com/guilhermerodz/input-otp and the shadcn/ui input-otp examples; the component itself is written anew without the dependency. © 2023 Guilherme Rodz, © 2023 shadcn | MIT |
-| input-otp | `apps/www/registry/dahomey/ui/connexion/code-input.tsx` — the same technique of one transparent input laid over the code cells (paste, one-time-code autofill, one field for screen readers) follows github.com/guilhermerodz/input-otp; the component is written anew without the dependency. © 2023 Guilherme Rodz | MIT |
-| Google, GitHub | `apps/www/registry/dahomey/ui/connexion/oauth-buttons.tsx` — Google's four-colour « G » and the GitHub mark, drawn as inline SVG in the providers' own colours, used only to name the provider on « Continue with » buttons; trademarks of Google LLC and GitHub, Inc. | Trademarks, official marks |
-| react-credit-cards | `apps/www/registry/dahomey/ui/work/payment-card.tsx` — the behaviour of the card preview (issuer read from the first digits, focus-driven flip to the back for the security code, placeholder dots) follows github.com/amarofashion/react-credit-cards; the component is written anew without the dependency. © 2016 Amaro | MIT |
-| Probo | `apps/www/registry/dahomey/ui/editor/rich-editor.tsx` — the block set and menu structure (slash commands at the start of a block, a bubble over a selection, a toolbar for the table under the caret) follow the RichEditor of github.com/getprobo/probo (packages/ui/src/RichEditor); the code is written anew on Tiptap's free extensions. © 2025 Probo Inc | MIT |
-| Presenton | `apps/www/registry/dahomey/ui/editor/{slide-layouts,slide-editor,presentation-mode}.tsx` — layouts as « id + zod schema with .meta + defaults + component », the editor structure and the presentation keys follow github.com/presenton/presenton (servers/nextjs); modified: rewritten, see each file's header. © Presenton | Apache-2.0 |
+| Magic UI | `registry/dahomey/ui/motion/{blur-fade,animated-list}.tsx` — adapted from BlurFade and AnimatedList of github.com/magicuidesign/magicui, © Magic UI | MIT |
+| motion-primitives | `registry/dahomey/ui/motion/text-effect.tsx` — adapted from TextEffect of github.com/ibelick/motion-primitives, © 2024 ibelick | MIT |
+| Iconimate | `registry/dahomey/ui/motion/motion-tokens.ts` — curves and springs adapted from the motion tokens of github.com/smammar100/Iconimate, © 2026 Muhammad Ammar | MIT |
+| Tween UI | `registry/dahomey/ui/ui/{focus-frame-button,icon-trail-button}.tsx` — adapted from github.com/StaticMania/tween-ui; `slant-morph-button.tsx` and `loader-line-fold.tsx` follow its Slant Morph Button and Loader Line Fold, rewritten on motion without GSAP. © 2026 StaticMania | MIT |
+| ticket-stub-footer (21st.dev) | `registry/dahomey/ui/blocks/ticket-footer.tsx` and the helpers `chamfer`, `typeFrame`, `scramble`, `formatCount` of `registry/dahomey/ui/ui/dga.ts` — adapted from « ticket-stub-footer » by @kedhareswer on 21st.dev, © kedhareswer | MIT |
+| input-otp | `registry/dahomey/ui/app/otp-input.tsx` — the technique of one transparent input laid over the code cells (paste, SMS autofill, one field for screen readers) follows github.com/guilhermerodz/input-otp and the shadcn/ui input-otp examples; the component itself is written anew without the dependency. © 2023 Guilherme Rodz, © 2023 shadcn | MIT |
+| input-otp | `registry/dahomey/ui/connexion/code-input.tsx` — the same technique of one transparent input laid over the code cells (paste, one-time-code autofill, one field for screen readers) follows github.com/guilhermerodz/input-otp; the component is written anew without the dependency. © 2023 Guilherme Rodz | MIT |
+| Google, GitHub | `registry/dahomey/ui/connexion/oauth-buttons.tsx` — Google's four-colour « G » and the GitHub mark, drawn as inline SVG in the providers' own colours, used only to name the provider on « Continue with » buttons; trademarks of Google LLC and GitHub, Inc. | Trademarks, official marks |
+| react-credit-cards | `registry/dahomey/ui/work/payment-card.tsx` — the behaviour of the card preview (issuer read from the first digits, focus-driven flip to the back for the security code, placeholder dots) follows github.com/amarofashion/react-credit-cards; the component is written anew without the dependency. © 2016 Amaro | MIT |
+| Probo | `registry/dahomey/ui/editor/rich-editor.tsx` — the block set and menu structure (slash commands at the start of a block, a bubble over a selection, a toolbar for the table under the caret) follow the RichEditor of github.com/getprobo/probo (packages/ui/src/RichEditor); the code is written anew on Tiptap's free extensions. © 2025 Probo Inc | MIT |
+| Presenton | `registry/dahomey/ui/editor/{slide-layouts,slide-editor,presentation-mode}.tsx` — layouts as « id + zod schema with .meta + defaults + component », the editor structure and the presentation keys follow github.com/presenton/presenton (servers/nextjs); modified: rewritten, see each file's header. © Presenton | Apache-2.0 |
 
-| Probo | `apps/www/registry/dahomey/ui/compliance/*` — the data model of `control-list`, `soa-table` and `trust-center` (framework → controls → measures and their states; the statement of applicability's applicability, justification, maturity levels and four reasons for inclusion; the compliance portal's frameworks, commitments, documents by access level, subprocessors and updates) follows the console and compliance portal of github.com/getprobo/probo (`apps/console/src/pages/organizations/{frameworks,statements-of-applicability}`, `apps/compliance-portal/src`); the components are written anew for Dahomey, without Relay or GraphQL. © 2025 Probo Inc, notice in « Graphiques » below | MIT |
+| Probo | `registry/dahomey/ui/compliance/*` — the data model of `control-list`, `soa-table` and `trust-center` (framework → controls → measures and their states; the statement of applicability's applicability, justification, maturity levels and four reasons for inclusion; the compliance portal's frameworks, commitments, documents by access level, subprocessors and updates) follows the console and compliance portal of github.com/getprobo/probo (`apps/console/src/pages/organizations/{frameworks,statements-of-applicability}`, `apps/compliance-portal/src`); the components are written anew for Dahomey, without Relay or GraphQL. © 2025 Probo Inc, notice in « Graphiques » below | MIT |
 
 ## Hairline (MIT)
 
-The isometric engine (`apps/www/registry/dahomey/ui/isometric/engine.ts`) ports the projection and ring geometry of
+The isometric engine (`registry/dahomey/ui/isometric/engine.ts`) ports the projection and ring geometry of
 https://github.com/lucasmarkes/hairline (`src/core/iso.ts`). The full notice is also at the top of that file.
 
 ```
@@ -81,7 +81,7 @@ installed icon file carries the set's name, licence and copyright.
 Left out on purpose: brand logos (trademarks of their owners, whatever the set's licence),
 and Remix Icon, whose current licence (Remix Icon License v1.0, 2026) forbids redistributing
 the icons as an icon library. The demo of the `icon` item
-(`apps/www/registry/dahomey/examples/icon-demo.tsx`) embeds four Lucide icons (ISC).
+(`registry/dahomey/examples/icon-demo.tsx`) embeds four Lucide icons (ISC).
 
 ## Brand logos (/logos)
 
@@ -214,7 +214,7 @@ SOFTWARE.
 
 ## Signature et émargement (/signature)
 
-The signature family (`apps/www/registry/dahomey/ui/sign/*`) is original Dahomey code. No code from Documenso (AGPL-3.0)
+The signature family (`registry/dahomey/ui/sign/*`) is original Dahomey code. No code from Documenso (AGPL-3.0)
 was used: only its behaviour was studied. The button-to-dialog morph was written from scratch. The family relies on these npm packages, installed as
 dependencies and not copied into the repository:
 
@@ -335,7 +335,7 @@ MIT License. Copyright (c) 2026 Hairline UI. Permission is hereby granted, free 
 
 ## Mascottes (/mascottes)
 
-The mascot engine (`apps/www/registry/dahomey/ui/mascot/*`) builds on the free starter of Hairline Mascots
+The mascot engine (`registry/dahomey/ui/mascot/*`) builds on the free starter of Hairline Mascots
 (`@hairline/mascot`, https://hairlineui.com/mascots), published under the MIT License: Munch the cat, its Plush Fur
 material and its six moods. Taken from it, with its notice kept at the top of each file: the 3D noise volume
 (`noise.ts`), the ray march, SDF primitives, 2D face shapes, body deformation, fur shells and floor shadow (`shader.ts`),
@@ -379,11 +379,11 @@ site and in every map module. Made with Natural Earth. Free vector and raster ma
   subdivisions, West Africa), `ne_10m_populated_places` (cities), downloaded at the v5.1.2 tag of
   github.com/nvkelso/natural-earth-vector and checked by SHA-1 (`apps/www/scripts/maps-build.mjs`).
 - Generated, not committed: `apps/www/public/maps/data/**`. Committed because the site's demos import them:
-  `apps/www/registry/dahomey/ui/maps/data/{bj,west-africa,world}.ts` (simplified TopoJSON, public domain data).
+  `registry/dahomey/ui/maps/data/{bj,west-africa,world}.ts` (simplified TopoJSON, public domain data).
 - No OpenStreetMap data (ODbL) is used. No code or data from shadcnmaps (no licence; map data of undocumented,
   commercial origin) is used: the map components are original Dahomey code.
 
-The map components (`apps/www/registry/dahomey/ui/maps/*`) rely on these npm packages, installed as dependencies and
+The map components (`registry/dahomey/ui/maps/*`) rely on these npm packages, installed as dependencies and
 not copied into the repository:
 
 | Package | Use | Licence |
