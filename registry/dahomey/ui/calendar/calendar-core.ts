@@ -29,12 +29,21 @@ export type EventColor = "primary" | "brand-2" | "brand-3" | "neutral" | (string
 
 export type RecurrenceFrequency = "daily" | "weekly" | "monthly" | "yearly";
 
+/** The nth weekday of the month (1 to 5), or its last one (-1). */
+export type NthWeekday = { weekday: WeekDay; n: 1 | 2 | 3 | 4 | 5 | -1 };
+
 export type Recurrence = {
   freq: RecurrenceFrequency;
   /** Every n days, weeks, months or years. Default 1. */
   interval?: number;
   /** Weekly only: the days it happens on (0 = Sunday). Default: the start's weekday. */
   byWeekday?: WeekDay[];
+  /**
+   * Monthly and yearly only: the nth (or last) weekday of the month, e.g. the 2nd Tuesday
+   * or the last Friday. Default: the start's day of the month. Months without a 5th such
+   * weekday are skipped.
+   */
+  byNthWeekday?: NthWeekday;
   /** Stop after this many occurrences. */
   count?: number;
   /** Last day it may happen (inclusive, read in the display zone). */
@@ -330,17 +339,32 @@ export function expandEvent(event: CalendarEvent, from: Date, to: Date, zone?: s
     return out;
   }
 
+  const nth = rule.byNthWeekday;
   for (let i = 0; i < LIMIT; i++) {
     const monthIndex = rule.freq === "monthly" ? m0 + i * interval : m0;
     const year = rule.freq === "yearly" ? y0 + i * interval : y0 + Math.floor(monthIndex / 12);
     const month = ((monthIndex % 12) + 12) % 12;
-    if (getDaysInMonth(new Date(year, month, 1)) < d0) {
+    const day = nth ? nthWeekdayOfMonth(year, month, nth) : getDaysInMonth(new Date(year, month, 1)) < d0 ? null : d0;
+    // A month without that day (the 31st, a 5th Friday), or one whose day falls before the start.
+    if (day === null || (nth && wallTime(year, month, day, startMinutes, zone) < event.start)) {
       if (wallTime(year, month, 1, 0, zone) >= to) break;
       continue;
     }
-    if (emit(year, month, d0) === "stop") break;
+    if (emit(year, month, day) === "stop") break;
   }
   return out;
+}
+
+/** Day of the month (1 to 31) of the nth or last weekday, or null when that month has none. */
+export function nthWeekdayOfMonth(year: number, month: number, { weekday, n }: NthWeekday): number | null {
+  const daysInMonth = new Date(Date.UTC(year, month + 1, 0)).getUTCDate();
+  if (n === -1) {
+    const lastWd = new Date(Date.UTC(year, month, daysInMonth)).getUTCDay();
+    return daysInMonth - ((lastWd - weekday + 7) % 7);
+  }
+  const firstWd = new Date(Date.UTC(year, month, 1)).getUTCDay();
+  const day = 1 + ((weekday - firstWd + 7) % 7) + (n - 1) * 7;
+  return day <= daysInMonth ? day : null;
 }
 
 /** Every occurrence of every event that touches [from, to), sorted. */

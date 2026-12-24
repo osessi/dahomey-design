@@ -204,6 +204,13 @@ export function describeRecurrence(rule: Recurrence | undefined, start: Date, lo
   const long = weekdayNames(locale, "long");
   const days = (rule.byWeekday?.length ? rule.byWeekday : [d.getDay() as WeekDay]).slice().sort((a, b) => ((a + 6) % 7) - ((b + 6) % 7));
   const isWorkWeek = days.length === 5 && [1, 2, 3, 4, 5].every((x) => days.includes(x as WeekDay));
+  // Monthly / yearly on the nth or last weekday: « le 2e mardi », « on the last Friday ».
+  const nth = rule.byNthWeekday;
+  const nthLabel = nth
+    ? fr
+      ? `le ${nth.n === -1 ? "dernier" : nth.n === 1 ? "1er" : `${nth.n}e`} ${long[nth.weekday]}`
+      : `on the ${["", "first", "second", "third", "fourth", "fifth"][nth.n] ?? "last"} ${long[nth.weekday]}`
+    : "";
   let text: string;
   switch (rule.freq) {
     case "daily":
@@ -219,14 +226,20 @@ export function describeRecurrence(rule: Recurrence | undefined, start: Date, lo
       }
       break;
     case "monthly":
-      text = fr
-        ? `${n === 1 ? "Tous les mois" : `Tous les ${n} mois`} le ${d.getDate()}`
-        : `${n === 1 ? "Monthly" : `Every ${n} months`} on day ${d.getDate()}`;
+      text = nth
+        ? `${fr ? (n === 1 ? "Tous les mois" : `Tous les ${n} mois`) : n === 1 ? "Monthly" : `Every ${n} months`} ${nthLabel}`
+        : fr
+          ? `${n === 1 ? "Tous les mois" : `Tous les ${n} mois`} le ${d.getDate()}`
+          : `${n === 1 ? "Monthly" : `Every ${n} months`} on day ${d.getDate()}`;
       break;
     case "yearly":
-      text = fr
-        ? `Tous les ans le ${fmt(start, locale, zone, { day: "numeric", month: "long" })}`
-        : `Annually on ${fmt(start, locale, zone, { month: "long", day: "numeric" })}`;
+      text = nth
+        ? fr
+          ? `Tous les ans ${nthLabel} de ${fmt(start, locale, zone, { month: "long" })}`
+          : `Annually ${nthLabel} of ${fmt(start, locale, zone, { month: "long" })}`
+        : fr
+          ? `Tous les ans le ${fmt(start, locale, zone, { day: "numeric", month: "long" })}`
+          : `Annually on ${fmt(start, locale, zone, { month: "long", day: "numeric" })}`;
       break;
   }
   if (rule.count) text += fr ? `, ${rule.count} fois` : `, ${rule.count} times`;
