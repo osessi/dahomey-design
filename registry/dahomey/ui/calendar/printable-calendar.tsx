@@ -7,6 +7,11 @@
  * « Imprimer » prints only this sheet, with an @page size rule added just for that print.
  * « Télécharger en PNG » draws the same page with the Canvas 2D API (no dependency).
  *
+ * Holidays come from a country preset (HOLIDAY_PRESETS: Benin, France) or from a list of
+ * your own; the optional panel lets people pick their country, rename, delete and add dates
+ * (local feasts, closures, birthdays). Other countries start empty: write the list, or plug
+ * a lookup in `onSuggestHolidays`.
+ *
  * `beninHolidays(year)` lists the legal holidays of Benin that can be computed: fixed dates
  * and the Christian movable feasts (law 90-019 of 27 July 1990), and the annual traditional
  * religions day (law 97-031 of 20 August 1997, then law 2024-32 of 2 September 2024). The
@@ -19,11 +24,12 @@ import * as React from "react";
 import { cn } from "@/lib/utils";
 import { type CalendarLocale, type WeekDay, weekStartFor, weekdayOrder } from "./calendar-core";
 import { weekdayNames } from "./calendar-i18n";
-import { FOCUS_RING, IconButton, Icons, Segmented, ToolbarButton, useWidth } from "./calendar-ui";
+import { FIELD, FOCUS_RING, IconButton, Icons, Segmented, ToolbarButton, useAnnouncer, useControllableState, useWidth } from "./calendar-ui";
 
 /* ------------------------------------------------------------- holidays */
 
-export type Holiday = { date: string; name: string };
+/** A day written in the calendar. `public`: a legal holiday; `custom`: a local feast, a closure, a birthday. */
+export type Holiday = { date: string /* yyyy-MM-dd */; label: string; kind?: "public" | "custom" };
 
 const key = (y: number, m: number, d: number) => {
   const dt = new Date(Date.UTC(y, m, d));
@@ -61,17 +67,24 @@ const plus = (k: string, days: number) => {
 
 const NAMES = {
   newYear: ["Fête du Nouvel An", "New Year's Day"],
+  newYearFr: ["Jour de l'an", "New Year's Day"],
   religionsEve: ["Veille de la fête des religions traditionnelles", "Eve of Traditional Religions Day"],
   religions: ["Fête des religions traditionnelles", "Traditional Religions Day"],
   easterMonday: ["Lundi de Pâques", "Easter Monday"],
   labour: ["Fête du Travail", "Labour Day"],
+  victory: ["Victoire 1945", "Victory in Europe Day"],
   ascension: ["Ascension", "Ascension Day"],
   whitMonday: ["Lundi de Pentecôte", "Whit Monday"],
   national: ["Fête nationale", "Independence Day"],
+  nationalFr: ["Fête nationale", "National Day"],
   assumption: ["Assomption", "Assumption Day"],
   allSaints: ["Toussaint", "All Saints' Day"],
+  armistice: ["Armistice 1918", "Armistice Day"],
   christmas: ["Noël", "Christmas Day"],
 } as const;
+
+const namer = (locale?: CalendarLocale) => (k: keyof typeof NAMES) => NAMES[k][locale === "en" ? 1 : 0];
+const byDate = (a: Holiday, b: Holiday) => a.date.localeCompare(b.date) || a.label.localeCompare(b.label);
 
 /**
  * Legal holidays of Benin for a year, sorted. Fixed dates and Easter Monday, Ascension and
@@ -80,26 +93,78 @@ const NAMES = {
  * (law 2024-32). Islamic holidays are not computed: add them through `extra`.
  */
 export function beninHolidays(year: number, options: { locale?: CalendarLocale; extra?: Holiday[] } = {}): Holiday[] {
-  const i = options.locale === "en" ? 1 : 0;
-  const n = (k: keyof typeof NAMES) => NAMES[k][i];
+  const n = namer(options.locale);
   const easter = easterSunday(year);
   const list: Holiday[] = [
-    { date: key(year, 0, 1), name: n("newYear") },
-    { date: plus(easter, 1), name: n("easterMonday") },
-    { date: key(year, 4, 1), name: n("labour") },
-    { date: plus(easter, 39), name: n("ascension") },
-    { date: plus(easter, 50), name: n("whitMonday") },
-    { date: key(year, 7, 1), name: n("national") },
-    { date: key(year, 7, 15), name: n("assumption") },
-    { date: key(year, 10, 1), name: n("allSaints") },
-    { date: key(year, 11, 25), name: n("christmas") },
+    { date: key(year, 0, 1), label: n("newYear") },
+    { date: plus(easter, 1), label: n("easterMonday") },
+    { date: key(year, 4, 1), label: n("labour") },
+    { date: plus(easter, 39), label: n("ascension") },
+    { date: plus(easter, 50), label: n("whitMonday") },
+    { date: key(year, 7, 1), label: n("national") },
+    { date: key(year, 7, 15), label: n("assumption") },
+    { date: key(year, 10, 1), label: n("allSaints") },
+    { date: key(year, 11, 25), label: n("christmas") },
   ];
   if (year >= 2025) {
     const jan1 = new Date(Date.UTC(year, 0, 1)).getUTCDay();
     const secondFriday = 1 + ((5 - jan1 + 7) % 7) + 7;
-    list.push({ date: key(year, 0, secondFriday - 1), name: n("religionsEve") }, { date: key(year, 0, secondFriday), name: n("religions") });
-  } else if (year >= 1998) list.push({ date: key(year, 0, 10), name: n("religions") });
-  return [...list, ...(options.extra ?? [])].sort((a, b) => a.date.localeCompare(b.date));
+    list.push({ date: key(year, 0, secondFriday - 1), label: n("religionsEve") }, { date: key(year, 0, secondFriday), label: n("religions") });
+  } else if (year >= 1998) list.push({ date: key(year, 0, 10), label: n("religions") });
+  return [...list.map((h) => ({ ...h, kind: "public" as const })), ...(options.extra ?? [])].sort(byDate);
+}
+
+/**
+ * Legal holidays of France for a year, sorted: the eleven « fêtes légales » of the Code du
+ * travail, article L3133-1 (1 January, Easter Monday, 1 May, 8 May, Ascension, Whit Monday,
+ * 14 July, Assumption, All Saints, 11 November, Christmas). Local days (Alsace-Moselle,
+ * overseas) are not included.
+ */
+export function franceHolidays(year: number, options: { locale?: CalendarLocale } = {}): Holiday[] {
+  const n = namer(options.locale);
+  const easter = easterSunday(year);
+  const list: Holiday[] = [
+    { date: key(year, 0, 1), label: n("newYearFr") },
+    { date: plus(easter, 1), label: n("easterMonday") },
+    { date: key(year, 4, 1), label: n("labour") },
+    { date: key(year, 4, 8), label: n("victory") },
+    { date: plus(easter, 39), label: n("ascension") },
+    { date: plus(easter, 50), label: n("whitMonday") },
+    { date: key(year, 6, 14), label: n("nationalFr") },
+    { date: key(year, 7, 15), label: n("assumption") },
+    { date: key(year, 10, 1), label: n("allSaints") },
+    { date: key(year, 10, 11), label: n("armistice") },
+    { date: key(year, 11, 25), label: n("christmas") },
+  ];
+  return list.map((h) => ({ ...h, kind: "public" as const })).sort(byDate);
+}
+
+export type HolidayPreset = {
+  name: Record<CalendarLocale, string>;
+  holidays: (year: number, locale: CalendarLocale) => Holiday[];
+};
+
+/**
+ * A few countries ready to use. Anything else: pick « Autre pays » and write the list, or
+ * fill it through `onSuggestHolidays`.
+ */
+export const HOLIDAY_PRESETS = {
+  bj: { name: { fr: "Bénin", en: "Benin" }, holidays: (year, locale) => beninHolidays(year, { locale }) },
+  fr: { name: { fr: "France", en: "France" }, holidays: (year, locale) => franceHolidays(year, { locale }) },
+} satisfies Record<string, HolidayPreset>;
+
+/** A key of HOLIDAY_PRESETS, `"none"`, or `"other"` (a country without a preset: the list starts empty). */
+export type HolidayCountry = keyof typeof HOLIDAY_PRESETS | "none" | "other";
+
+const presetOf = (country: string): HolidayPreset | undefined => (HOLIDAY_PRESETS as Record<string, HolidayPreset>)[country];
+const yearOf = (h: Holiday) => Number(h.date.slice(0, 4));
+const sameHoliday = (a: Holiday, b: Holiday) => a.date === b.date && a.label.trim().toLowerCase() === b.label.trim().toLowerCase();
+
+/** Adds `incoming` to `list`, skipping any day already there with the same label. Sorted. */
+export function mergeHolidays(list: Holiday[], incoming: Holiday[]): Holiday[] {
+  const out = [...list];
+  for (const h of incoming) if (/^\d{4}-\d{2}-\d{2}$/.test(h.date) && h.label.trim() && !out.some((o) => sameHoliday(o, h))) out.push({ ...h, label: h.label.trim() });
+  return out.sort(byDate);
 }
 
 /** ISO 8601 week number (weeks start on Monday; week 1 holds the year's first Thursday). */
@@ -135,7 +200,7 @@ export function monthModel(year: number, month: number, weekStartsOn: WeekDay, h
   const lead = (first.getUTCDay() - weekStartsOn + 7) % 7;
   const start = new Date(Date.UTC(year, month, 1 - lead));
   const byDay = new Map<string, string[]>();
-  for (const h of holidays) byDay.set(h.date, [...(byDay.get(h.date) ?? []), h.name]);
+  for (const h of holidays) byDay.set(h.date, [...(byDay.get(h.date) ?? []), h.label]);
   const weeks: MonthModel["weeks"] = [];
   const cursor = new Date(start);
   while (weeks.length < 6) {
@@ -171,8 +236,24 @@ export type PrintableCalendarProps = {
   defaultNotesLines?: number;
   /** ISO week numbers in a column. Default true. */
   defaultWeekNumbers?: boolean;
-  /** Holidays written in their day: a list, or a function of the year (`(y) => beninHolidays(y)`). */
-  holidays?: Holiday[] | ((year: number) => Holiday[]);
+  /** Days written in the calendar (any years). Controlled. */
+  holidays?: Holiday[];
+  /** Initial days when uncontrolled. Default: the preset of the country, around the year shown. */
+  defaultHolidays?: Holiday[];
+  /** Every change to the list: country, rename, delete, add, suggestions, a newly shown year. */
+  onHolidaysChange?: (holidays: Holiday[]) => void;
+  /** Country of the holidays: a key of HOLIDAY_PRESETS, "none" or "other". Controlled. */
+  country?: HolidayCountry;
+  /** Default "none", or "other" when a list is given. */
+  defaultCountry?: HolidayCountry;
+  onCountryChange?: (country: HolidayCountry) => void;
+  /** Show the holiday panel: country, the year's list with rename and delete, add a date. Default false. */
+  editableHolidays?: boolean;
+  /**
+   * Fills the year for the country (a paid lookup, a server call). Only when given, the panel
+   * shows « Compléter avec l'IA »; the answer is merged into the list, without duplicates.
+   */
+  onSuggestHolidays?: (ctx: { country: string; code?: string; year: number; locale: CalendarLocale }) => Promise<Holiday[]>;
   /** Optional art in the header corner (a sector figure, a logo). Printed and exported too. */
   illustration?: React.ReactNode;
   /** Show the toolbar (layout, paper, print, PNG). Default true. */
@@ -195,6 +276,13 @@ export function PrintableCalendar({
   defaultNotesLines = 4,
   defaultWeekNumbers = true,
   holidays,
+  defaultHolidays,
+  onHolidaysChange,
+  country,
+  defaultCountry,
+  onCountryChange,
+  editableHolidays = false,
+  onSuggestHolidays,
   illustration,
   controls = true,
   dpi = 150,
@@ -218,12 +306,29 @@ export function PrintableCalendar({
   const ws = weekStartsOn ?? weekStartFor(locale);
   const id = React.useId().replace(/:/g, "");
 
-  const yearHolidays = React.useMemo(() => (typeof holidays === "function" ? holidays(cursor.year) : (holidays ?? [])), [holidays, cursor.year]);
+  const startCountry: HolidayCountry = defaultCountry ?? (holidays || defaultHolidays ? "other" : "none");
+  const [currentCountry, setCountry] = useControllableState<HolidayCountry>(country, startCountry, onCountryChange);
+  const [list, setList] = useControllableState<Holiday[]>(holidays, () => {
+    if (defaultHolidays) return [...defaultHolidays].sort(byDate);
+    const preset = presetOf(startCountry);
+    return preset ? [-1, 0, 1].flatMap((d) => preset.holidays(cursor.year + d, locale)) : [];
+  }, onHolidaysChange);
+  // Years whose preset is already in the list: a year emptied by hand is not filled again.
+  const [filled] = React.useState(() => new Set([cursor.year - 1, cursor.year, cursor.year + 1, ...list.map(yearOf)]));
+
+  /** The preset of the years around `year`, added once when they first come into view. */
+  const fillAround = (year: number) => {
+    const preset = presetOf(currentCountry);
+    const seen = filled;
+    const missing = [year - 1, year, year + 1].filter((y) => !seen.has(y));
+    missing.forEach((y) => seen.add(y));
+    if (!preset || !missing.length) return;
+    setList((l) => mergeHolidays(l, missing.flatMap((y) => preset.holidays(y, locale))));
+  };
+
+  const yearHolidays = React.useMemo(() => list.filter((h) => yearOf(h) === cursor.year).sort((a, b) => a.date.localeCompare(b.date)), [list, cursor.year]);
   // The month view also shows a few days of the months around it.
-  const nearHolidays = React.useMemo(() => {
-    if (typeof holidays !== "function") return holidays ?? [];
-    return [...holidays(cursor.year - 1), ...yearHolidays, ...holidays(cursor.year + 1)];
-  }, [holidays, yearHolidays, cursor.year]);
+  const nearHolidays = list;
 
   const [pw, ph] = PAPER[paper];
   const [w, h] = orientation === "portrait" ? [pw, ph] : [ph, pw];
@@ -236,8 +341,21 @@ export function PrintableCalendar({
   const month = React.useMemo(() => monthModel(cursor.year, cursor.month, ws, nearHolidays, locale), [cursor, ws, nearHolidays, locale]);
   const big = paper === "A3";
 
-  const step = (n: number) =>
-    setCursor((c) => (layout === "year" ? { ...c, year: c.year + n } : { year: c.year + Math.floor((c.month + n) / 12), month: (((c.month + n) % 12) + 12) % 12 }));
+  const step = (n: number) => {
+    const next = layout === "year" ? { ...cursor, year: cursor.year + n } : { year: cursor.year + Math.floor((cursor.month + n) / 12), month: (((cursor.month + n) % 12) + 12) % 12 };
+    setCursor(next);
+    if (next.year !== cursor.year) fillAround(next.year);
+  };
+
+  const chooseCountry = (next: HolidayCountry) => {
+    if (next === currentCountry) return;
+    setCountry(next);
+    const preset = presetOf(next);
+    const years = [...filled];
+    // Custom days stay; the legal holidays of the previous country go.
+    const custom = list.filter((h) => h.kind === "custom");
+    setList(preset ? mergeHolidays(custom, years.flatMap((y) => preset.holidays(y, locale))) : custom);
+  };
 
   const print = () => {
     const sheet = sheetRef.current;
@@ -393,6 +511,19 @@ export function PrintableCalendar({
         </div>
       )}
 
+      {editableHolidays && (
+        <HolidayPanel
+          year={cursor.year}
+          locale={locale}
+          country={currentCountry}
+          onCountryChange={chooseCountry}
+          list={list}
+          yearList={yearHolidays}
+          onChange={setList}
+          onSuggest={onSuggestHolidays}
+        />
+      )}
+
       <div ref={frameRef} className="w-full overflow-hidden rounded-xl bg-surface-2 p-0" style={{ height: scale ? ((h * 96) / 25.4) * scale : undefined }}>
         {!scale && <div aria-hidden="true" className="aspect-[210/297]" />}
         <div
@@ -448,9 +579,9 @@ export function PrintableCalendar({
               <p className="mb-[1.5mm] text-[2.6mm] font-semibold tracking-[0.08em] uppercase">{fr ? "Jours fériés" : "Holidays"}</p>
               <ul className="columns-3 gap-[6mm] text-[2.5mm] leading-[1.45]" style={{ fontSize: big ? "3.2mm" : undefined }}>
                 {yearHolidays.map((hd) => (
-                  <li key={hd.date + hd.name} className="break-inside-avoid">
+                  <li key={hd.date + hd.label} className="break-inside-avoid">
                     <span className="inline-block w-[14mm] font-semibold tabular-nums">{new Intl.DateTimeFormat(TAG[locale], { day: "numeric", month: "short", timeZone: "UTC" }).format(utc(hd.date))}</span>
-                    {hd.name}
+                    {hd.label}
                   </li>
                 ))}
               </ul>
@@ -458,6 +589,244 @@ export function PrintableCalendar({
           )}
         </div>
       </div>
+    </section>
+  );
+}
+
+const PANEL = {
+  fr: {
+    title: (y: number) => `Jours fériés ${y}`,
+    count: (n: number) => (n === 0 ? "aucune date" : n === 1 ? "1 date" : `${n} dates`),
+    country: "Pays",
+    none: "Aucun",
+    other: "Autre pays",
+    otherName: "Nom du pays",
+    empty: (y: number) => `Aucune date pour ${y}. Ajoute les jours fériés de ton pays ou tes propres dates : fête locale, fermeture, anniversaire.`,
+    rename: (d: string) => `Nom du ${d}`,
+    remove: (l: string, d: string) => `Supprimer ${l || "la date"} (${d})`,
+    custom: "Perso",
+    add: "Ajouter une date",
+    date: "Date",
+    label: "Nom",
+    labelHint: "Fête du quartier, inventaire…",
+    added: (l: string, d: string) => `${l} ajouté le ${d}.`,
+    duplicate: "Cette date est déjà dans la liste.",
+    removed: (l: string) => `${l} supprimé.`,
+    suggest: "Compléter avec l'IA",
+    suggesting: "Recherche…",
+    suggestNeedsCountry: "Choisis un pays d'abord.",
+    suggested: (n: number) => (n === 0 ? "Rien de nouveau à ajouter." : n === 1 ? "1 date ajoutée." : `${n} dates ajoutées.`),
+    suggestError: "La recherche n'a pas abouti. Réessaie dans un instant.",
+  },
+  en: {
+    title: (y: number) => `Holidays ${y}`,
+    count: (n: number) => (n === 0 ? "no dates" : n === 1 ? "1 date" : `${n} dates`),
+    country: "Country",
+    none: "None",
+    other: "Other country",
+    otherName: "Country name",
+    empty: (y: number) => `No dates for ${y}. Add your country's holidays or your own dates: a local feast, a closure, a birthday.`,
+    rename: (d: string) => `Name of ${d}`,
+    remove: (l: string, d: string) => `Delete ${l || "the date"} (${d})`,
+    custom: "Custom",
+    add: "Add a date",
+    date: "Date",
+    label: "Name",
+    labelHint: "Street festival, stocktaking…",
+    added: (l: string, d: string) => `${l} added on ${d}.`,
+    duplicate: "This date is already in the list.",
+    removed: (l: string) => `${l} deleted.`,
+    suggest: "Fill in with AI",
+    suggesting: "Searching…",
+    suggestNeedsCountry: "Pick a country first.",
+    suggested: (n: number) => (n === 0 ? "Nothing new to add." : n === 1 ? "1 date added." : `${n} dates added.`),
+    suggestError: "The search did not go through. Try again in a moment.",
+  },
+} as const;
+
+function HolidayPanel({
+  year,
+  locale,
+  country,
+  onCountryChange,
+  list,
+  yearList,
+  onChange,
+  onSuggest,
+}: {
+  year: number;
+  locale: CalendarLocale;
+  country: HolidayCountry;
+  onCountryChange: (c: HolidayCountry) => void;
+  list: Holiday[];
+  yearList: Holiday[];
+  onChange: (list: Holiday[]) => void;
+  onSuggest?: PrintableCalendarProps["onSuggestHolidays"];
+}) {
+  const t = PANEL[locale];
+  const id = React.useId();
+  const { announce, region } = useAnnouncer();
+  // The latest list, for a suggestion that resolves after edits.
+  const listRef = React.useRef(list);
+  React.useEffect(() => {
+    listRef.current = list;
+  }, [list]);
+  const rows = React.useRef<HTMLUListElement>(null);
+  const dateField = React.useRef<HTMLInputElement>(null);
+  const before = React.useRef("");
+  const [otherName, setOtherName] = React.useState("");
+  const [draft, setDraft] = React.useState({ date: "", label: "" });
+  const [status, setStatus] = React.useState<"idle" | "pending" | "error">("idle");
+  const fmt = (k: string) => new Intl.DateTimeFormat(TAG[locale], { weekday: "short", day: "numeric", month: "long", timeZone: "UTC" }).format(utc(k));
+
+  const preset = presetOf(country);
+  const countryName = preset ? preset.name[locale] : country === "other" ? otherName.trim() : "";
+
+  const rename = (h: Holiday, label: string) => onChange(listRef.current.map((x) => (x === h ? { ...h, label } : x)));
+  const remove = (h: Holiday, index: number) => {
+    onChange(listRef.current.filter((x) => x !== h));
+    announce(t.removed(h.label));
+    // Keep the focus in the list: the next row, or the add form when the list is empty.
+    window.setTimeout(() => {
+      const buttons = rows.current?.querySelectorAll<HTMLButtonElement>("[data-remove]");
+      const next = buttons?.[Math.min(index, buttons.length - 1)];
+      (next ?? dateField.current)?.focus();
+    }, 0);
+  };
+  const add = (e: React.FormEvent) => {
+    e.preventDefault();
+    const entry: Holiday = { date: draft.date, label: draft.label.trim(), kind: "custom" };
+    if (!entry.date || !entry.label) return;
+    const merged = mergeHolidays(listRef.current, [entry]);
+    if (merged.length === listRef.current.length) return announce(t.duplicate);
+    onChange(merged);
+    announce(t.added(entry.label, fmt(entry.date)));
+    setDraft({ date: draft.date, label: "" });
+  };
+  const suggest = async () => {
+    if (!onSuggest || !countryName) return;
+    setStatus("pending");
+    try {
+      const found = await onSuggest({ country: countryName, code: preset ? country : undefined, year, locale });
+      const merged = mergeHolidays(listRef.current, found.map((h) => ({ kind: "public" as const, ...h })));
+      const added = merged.length - listRef.current.length;
+      if (added) onChange(merged);
+      setStatus("idle");
+      announce(t.suggested(added));
+    } catch {
+      setStatus("error");
+    }
+  };
+
+  // Same-day entries keep their order while one is renamed: key by day and rank in the day.
+  const keys = yearList.map((h, i) => `${h.date}-${yearList.slice(0, i).filter((x) => x.date === h.date).length}`);
+
+  return (
+    <section aria-labelledby={`${id}-h`} className="@container grid gap-3 rounded-xl bg-surface-1 p-3">
+      <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
+        <h3 id={`${id}-h`} className="text-[13px] font-semibold">
+          {t.title(year)}
+          <span className="ml-2 font-normal text-muted-foreground">{t.count(yearList.length)}</span>
+        </h3>
+        <label className="flex items-center gap-2 text-[13px]">
+          {t.country}
+          <select
+            value={country}
+            onChange={(e) => onCountryChange(e.target.value as HolidayCountry)}
+            className={cn("h-8 cursor-pointer rounded-md bg-input/70 px-2 text-[13px] [color-scheme:light] dark:[color-scheme:dark]", FOCUS_RING)}
+          >
+            {Object.entries(HOLIDAY_PRESETS).map(([code, p]) => (
+              <option key={code} value={code}>
+                {p.name[locale]}
+              </option>
+            ))}
+            <option value="other">{t.other}</option>
+            <option value="none">{t.none}</option>
+          </select>
+        </label>
+        {country === "other" && (
+          <input value={otherName} onChange={(e) => setOtherName(e.target.value)} aria-label={t.otherName} placeholder={t.otherName} className={cn(FIELD, "h-8 w-44 px-2 text-[13px]")} />
+        )}
+        {onSuggest && (
+          <ToolbarButton
+            onClick={suggest}
+            disabled={status === "pending" || !countryName}
+            aria-busy={status === "pending" || undefined}
+            title={countryName ? undefined : t.suggestNeedsCountry}
+            className="ml-auto bg-surface-2 hover:bg-surface-3"
+          >
+            {status === "pending" ? t.suggesting : t.suggest}
+          </ToolbarButton>
+        )}
+        {status === "error" && (
+          <p role="alert" className="basis-full text-[13px] text-destructive">
+            {t.suggestError}
+          </p>
+        )}
+      </div>
+
+      {yearList.length ? (
+        <ul ref={rows} className="grid max-h-72 gap-1 overflow-y-auto @[44rem]:grid-cols-2 @[44rem]:gap-x-4">
+          {yearList.map((h, i) => {
+            const day = fmt(h.date);
+            return (
+              <li key={keys[i]} className="flex items-center gap-2">
+                <span className="w-28 shrink-0 text-[12px] text-muted-foreground tabular-nums first-letter:uppercase">{day}</span>
+                <input
+                  value={h.label}
+                  aria-label={t.rename(day)}
+                  onFocus={() => (before.current = h.label)}
+                  onChange={(e) => {
+                    // An emptied name falls back to the last one written.
+                    if (e.target.value.trim()) before.current = e.target.value.trim();
+                    rename(h, e.target.value);
+                  }}
+                  onBlur={(e) => {
+                    if (!e.target.value.trim()) rename(h, before.current);
+                    else if (e.target.value !== e.target.value.trim()) rename(h, e.target.value.trim());
+                  }}
+                  className={cn(FIELD, "h-8 bg-transparent px-2 text-[13px] hover:bg-input/70")}
+                />
+                {h.kind === "custom" && <span className="shrink-0 rounded-[5px] bg-surface-2 px-1.5 py-0.5 text-[11px] text-muted-foreground">{t.custom}</span>}
+                <IconButton data-remove="" label={t.remove(h.label, day)} onClick={() => remove(h, i)} className="shrink-0">
+                  {Icons.close()}
+                </IconButton>
+              </li>
+            );
+          })}
+        </ul>
+      ) : (
+        <p className="text-[13px] text-muted-foreground">{t.empty(year)}</p>
+      )}
+
+      <form onSubmit={add} aria-label={t.add} className="flex flex-wrap items-end gap-2">
+        <label className="grid gap-1 text-[12px] text-muted-foreground">
+          {t.date}
+          <input
+            ref={dateField}
+            type="date"
+            required
+            value={draft.date}
+            onChange={(e) => setDraft((d) => ({ ...d, date: e.target.value }))}
+            className={cn(FIELD, "h-8 w-40 px-2 text-[13px] [color-scheme:light] dark:[color-scheme:dark]")}
+          />
+        </label>
+        <label className="grid min-w-40 flex-1 gap-1 text-[12px] text-muted-foreground">
+          {t.label}
+          <input
+            required
+            value={draft.label}
+            placeholder={t.labelHint}
+            onChange={(e) => setDraft((d) => ({ ...d, label: e.target.value }))}
+            className={cn(FIELD, "h-8 px-2 text-[13px]")}
+          />
+        </label>
+        <ToolbarButton type="submit" disabled={!draft.date || !draft.label.trim()} className="bg-surface-2 hover:bg-surface-3">
+          {Icons.plus()}
+          {t.add}
+        </ToolbarButton>
+      </form>
+      {region}
     </section>
   );
 }
@@ -771,7 +1140,7 @@ export function drawSheet(ctx: CanvasRenderingContext2D, d: SheetDrawing) {
       font(2.5 * k, 600);
       ctx.fillText(fmtDay.format(utc(hd.date)), cx, cy);
       font(2.5 * k);
-      ctx.fillText(hd.name, cx + 14 * k, cy, colW - 14 * k);
+      ctx.fillText(hd.label, cx + 14 * k, cy, colW - 14 * k);
     });
   }
 }

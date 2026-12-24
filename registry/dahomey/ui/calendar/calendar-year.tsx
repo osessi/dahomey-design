@@ -29,6 +29,8 @@ export type YearHoliday = {
   /** The day, as a date (read in the display zone) or a `yyyy-MM-dd` key. */
   date: Date | string;
   label: string;
+  /** `public`: a legal holiday; `custom`: a local feast, a closure. Same shape as PrintableCalendar's `Holiday`. */
+  kind?: "public" | "custom";
 };
 
 export type CalendarYearProps = CalendarBaseProps & {
