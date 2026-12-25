@@ -103,7 +103,14 @@ function OrgCard({ node }: { node: OrgNode }) {
           onSubmit={(e) => {
             e.preventDefault();
             const data = new FormData(e.currentTarget);
-            commit(updateNode(tree, node.id, (n) => ({ ...n, name: String(data.get("name") || n.name), role: String(data.get("role") || n.role), kind: String(data.get("kind") || n.kind) })));
+            commit(
+              updateNode(tree, node.id, (n) => ({
+                ...n,
+                name: String(data.get("name") || n.name),
+                role: String(data.get("role") || n.role),
+                kind: String(data.get("kind") || n.kind),
+              })),
+            );
             close();
           }}
           onKeyDown={(e) => {
@@ -137,20 +144,19 @@ function OrgCard({ node }: { node: OrgNode }) {
             <Initials name={node.name} size={30} />
             <p id={`${uid}-${node.id}`} className="min-w-0 flex-1 truncate text-[12.5px] font-semibold tracking-[-0.01em]">
               {node.name}
-              <span className="sr-only">, </span>
-              <span className="block truncate text-[11.5px] font-normal tracking-normal text-muted-foreground">{node.role}</span>
-              {kind ? <span className="sr-only">, {kind.label}</span> : null}
-              {reports ? <span className="sr-only">, {t.reports(reports)}</span> : null}
+              <span className="sr-only">,</span> <span className="block truncate text-[11.5px] font-normal tracking-normal text-muted-foreground">{node.role}</span>
             </p>
-          </div>
-          <div aria-hidden="true" className="flex items-center gap-2 border-t border-[color-mix(in_srgb,var(--foreground)_8%,transparent)] px-2.5 py-1.5">
+          </div>{" "}
+          <div className="flex items-center gap-2 border-t border-[color-mix(in_srgb,var(--foreground)_8%,transparent)] px-2.5 py-1.5">
             {kind ? (
               <span className="flex min-w-0 items-center gap-1.5 font-mono text-[9.5px] tracking-[0.08em] text-muted-foreground uppercase">
                 <span className="size-1.5 shrink-0 rotate-45" style={{ backgroundColor: toneVar(kind.tone) }} />
-                <span className="truncate">{kind.label}</span>
+                <span id={`${uid}-${node.id}-kind`} className="truncate">
+                  {kind.label}
+                </span>
               </span>
-            ) : null}
-            {reports ? <span className="ml-auto shrink-0 font-mono text-[9.5px] text-muted-foreground">{t.reports(reports)}</span> : null}
+            ) : null}{" "}
+            {reports ? <span id={`${uid}-${node.id}-reports`} className="ml-auto shrink-0 font-mono text-[9.5px] text-muted-foreground">{t.reports(reports)}</span> : null}
           </div>
           {editable ? (
             // Pointer shortcuts; the keyboard has Enter, Insert and Delete on the card itself.
@@ -188,33 +194,36 @@ function OrgCard({ node }: { node: OrgNode }) {
 }
 
 function OrgBranch({ node, level, pos, size }: { node: OrgNode; level: number; pos: number; size: number }) {
-  const { focus, editing, editable, uid, hintId, register, onKey, setFocus, go } = useOrg();
+  const { focus, editing, editable, kinds, uid, hintId, register, onKey, setFocus, go } = useOrg();
   const kids = node.children ?? [];
   return (
-    <div
-      role="treeitem"
-      aria-level={level}
-      aria-posinset={pos}
-      aria-setsize={size}
-      aria-expanded={kids.length ? true : undefined}
-      aria-selected={focus === node.id}
-      aria-labelledby={`${uid}-${node.id}`}
-      aria-describedby={editable ? hintId : undefined}
-      tabIndex={focus === node.id && editing !== node.id ? 0 : -1}
-      ref={(el) => register(node.id, el)}
-      onKeyDown={(e) => {
-        if (e.target === e.currentTarget) onKey(e, node);
-      }}
-      onFocus={(e) => {
-        if (e.target === e.currentTarget) setFocus(node.id);
-      }}
-      onClick={(e) => {
-        e.stopPropagation();
-        if (editing !== node.id) go(node.id);
-      }}
-      className="group/node relative flex flex-col items-center rounded-lg outline-none [&:focus-visible>div:first-child]:ring-2 [&:focus-visible>div:first-child]:ring-ring [&:focus-visible>div:first-child]:ring-offset-2 [&:focus-visible>div:first-child]:ring-offset-[var(--surface-2,var(--muted))]"
-    >
-      <OrgCard node={node} />
+    // The item is the card alone; its reports follow it in their own group (the level says the depth).
+    <div role="none" className="flex flex-col items-center">
+      <div
+        role="treeitem"
+        aria-level={level}
+        aria-posinset={pos}
+        aria-setsize={size}
+        aria-expanded={kids.length ? true : undefined}
+        aria-selected={focus === node.id}
+        aria-labelledby={["", ...(kinds.some((k) => k.id === node.kind) ? ["-kind"] : []), ...(kids.length ? ["-reports"] : [])].map((part) => `${uid}-${node.id}${part}`).join(" ")}
+        aria-describedby={editable ? hintId : undefined}
+        tabIndex={focus === node.id && editing !== node.id ? 0 : -1}
+        ref={(el) => register(node.id, el)}
+        onKeyDown={(e) => {
+          if (e.target === e.currentTarget) onKey(e, node);
+        }}
+        onFocus={(e) => {
+          if (e.target === e.currentTarget) setFocus(node.id);
+        }}
+        onClick={(e) => {
+          e.stopPropagation();
+          if (editing !== node.id) go(node.id);
+        }}
+        className="group/node relative rounded-lg outline-none [&:focus-visible>div:first-child]:ring-2 [&:focus-visible>div:first-child]:ring-ring [&:focus-visible>div:first-child]:ring-offset-2 [&:focus-visible>div:first-child]:ring-offset-[var(--surface-2,var(--muted))]"
+      >
+        <OrgCard node={node} />
+      </div>
       {kids.length ? (
         <>
           <span aria-hidden="true" className={cn("h-5 w-px", LINE)} />
@@ -224,7 +233,13 @@ function OrgBranch({ node, level, pos, size }: { node: OrgNode; level: number; p
                 {/* The elbow: half a bar each side, none past the first and last child. */}
                 <span
                   aria-hidden="true"
-                  className={cn("absolute top-0 h-px", LINE, i === 0 ? "left-1/2" : "-left-2", i === kids.length - 1 ? "right-1/2" : "-right-2", kids.length === 1 && "hidden")}
+                  className={cn(
+                    "absolute top-0 h-px",
+                    LINE,
+                    i === 0 ? "left-1/2" : "-left-2",
+                    i === kids.length - 1 ? "right-1/2" : "-right-2",
+                    kids.length === 1 && "hidden",
+                  )}
                 />
                 <span aria-hidden="true" className={cn("absolute top-0 left-1/2 h-5 w-px", LINE)} />
                 <OrgBranch node={c} level={level + 1} pos={i + 1} size={kids.length} />

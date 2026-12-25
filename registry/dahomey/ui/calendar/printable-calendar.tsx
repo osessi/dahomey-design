@@ -871,7 +871,7 @@ function MonthSheet({ model, weekdays, weekNumbers, big, fr }: { model: MonthMod
                 {...(d.holidays.length && d.inMonth ? { "data-tint": "" } : {})}
                 className={cn("border border-border p-[1.5mm] align-top", d.holidays.length && d.inMonth && "bg-surface-2")}
               >
-                <span {...(!d.inMonth ? { "data-muted": "" } : {})} className={cn("block leading-none font-semibold", !d.inMonth && "text-muted-foreground/60")} style={{ fontSize: big ? "5.2mm" : "3.8mm" }}>
+                <span {...(!d.inMonth ? { "data-muted": "" } : {})} className={cn("block leading-none font-semibold", !d.inMonth && "text-muted-foreground")} style={{ fontSize: big ? "5.2mm" : "3.8mm" }}>
                   {d.day}
                 </span>
                 {d.inMonth &&
@@ -912,7 +912,7 @@ function YearSheet({ months, narrow, weekNumbers, big, landscape }: { months: Mo
             {m.weeks.map((w) => (
               <tr key={w.days[0].key}>
                 {weekNumbers && (
-                  <th scope="row" data-muted="" className="text-left font-normal text-muted-foreground/80" style={{ fontSize: `${1.8 * fs}mm` }}>
+                  <th scope="row" data-muted="" className="text-left font-normal text-muted-foreground" style={{ fontSize: `${1.8 * fs}mm` }}>
                     {w.week}
                   </th>
                 )}

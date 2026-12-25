@@ -1,10 +1,10 @@
 "use client";
 
-import { motion, useReducedMotion } from "motion/react";
+import { motion } from "motion/react";
 import * as React from "react";
 import { cn } from "@/lib/utils";
 import { formatNumber, glyphKeys, glyphs, type NumberFormat } from "@/components/dahomey/motion/format-number";
-import { useInView } from "@/components/dahomey/motion/use-in-view";
+import { useInView, usePrefersReducedMotion } from "@/components/dahomey/motion/use-in-view";
 
 const DIGITS = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9];
 
@@ -25,7 +25,7 @@ export type OdometerProps = NumberFormat & {
  */
 export function Odometer({ value, duration = 1.1, step = 0.06, className, ...format }: OdometerProps) {
   const ref = React.useRef<HTMLSpanElement>(null);
-  const reduced = useReducedMotion() ?? false;
+  const reduced = usePrefersReducedMotion();
   const { seen } = useInView(ref, { threshold: 0.4 });
   const text = formatNumber(value, format);
   const list = glyphs(text);

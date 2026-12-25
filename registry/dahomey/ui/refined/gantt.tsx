@@ -353,7 +353,8 @@ export function Gantt({
                       className={cn("relative truncate px-2 text-[11.5px] font-medium", narrow && "absolute left-full pl-2 text-muted-foreground")}
                       style={narrow ? undefined : { color: `color-mix(in oklab, ${tone}, var(--foreground) 55%)` }}
                     >
-                      {t.name}
+                      {/* On its own ground, so the name reads the same over the done part and the rest. */}
+                      {narrow ? t.name : <span className="rounded-sm bg-[var(--surface-1,var(--card))] px-1">{t.name}</span>}
                     </span>
                     {(["start", "end"] as const).map((edge) => (
                       <span

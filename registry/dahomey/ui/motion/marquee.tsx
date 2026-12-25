@@ -1,9 +1,9 @@
 "use client";
 
-import { motion, useAnimationFrame, useMotionValue, useReducedMotion, useSpring } from "motion/react";
+import { motion, useAnimationFrame, useMotionValue, useSpring } from "motion/react";
 import * as React from "react";
 import { cn } from "@/lib/utils";
-import { useInView } from "@/components/dahomey/motion/use-in-view";
+import { useInView, usePrefersReducedMotion } from "@/components/dahomey/motion/use-in-view";
 
 export type MarqueeProps = {
   children: React.ReactNode;
@@ -33,7 +33,7 @@ export type MarqueeProps = {
 export function Marquee({ children, speed = 40, reverse = false, vertical = false, pauseOnHover = true, fade = true, gap = 16, label, className }: MarqueeProps) {
   const root = React.useRef<HTMLDivElement>(null);
   const copy = React.useRef<HTMLDivElement>(null);
-  const reduced = useReducedMotion() ?? false;
+  const reduced = usePrefersReducedMotion();
   const { visible } = useInView(root, { threshold: 0 });
   const [size, setSize] = React.useState(0);
   const [copies, setCopies] = React.useState(2);

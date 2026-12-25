@@ -1,9 +1,9 @@
 "use client";
 
-import { motion, useReducedMotion, type Variants } from "motion/react";
+import { motion, type Variants } from "motion/react";
 import * as React from "react";
 import { DISTANCE, DURATION, EASE } from "@/components/dahomey/motion/motion-tokens";
-import { useInView } from "@/components/dahomey/motion/use-in-view";
+import { useInView, usePrefersReducedMotion } from "@/components/dahomey/motion/use-in-view";
 
 type DivProps = Omit<React.HTMLAttributes<HTMLDivElement>, "onAnimationStart" | "onDrag" | "onDragStart" | "onDragEnd">;
 
@@ -26,7 +26,7 @@ export type StaggerProps = DivProps & {
  */
 export function Stagger({ step = 0.06, delay = 0, threshold = 0.15, as = "div", children, ...props }: StaggerProps) {
   const ref = React.useRef<HTMLDivElement>(null);
-  const reduced = useReducedMotion() ?? false;
+  const reduced = usePrefersReducedMotion();
   const { seen } = useInView(ref, { threshold });
   const variants: Variants = {
     hidden: {},

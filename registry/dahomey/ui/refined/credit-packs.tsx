@@ -153,7 +153,7 @@ export function CreditPacks({
                 <span className="flex items-center justify-between gap-2">
                   <span className="text-[20px] font-semibold tracking-[-0.02em] tabular-nums">{n(p.credits)}</span>
                   {saving > 0 ? (
-                    <span className="font-mono text-[10.5px] text-primary">{t.save(saving)}</span>
+                    <span className="font-mono text-[10.5px] text-[color-mix(in_oklab,var(--primary),var(--foreground)_35%)]">{t.save(saving)}</span>
                   ) : p.tag ? (
                     <span className="font-mono text-[10px] text-muted-foreground uppercase">{p.tag}</span>
                   ) : null}

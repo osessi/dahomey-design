@@ -1,11 +1,11 @@
 "use client";
 
-import { animate, useReducedMotion } from "motion/react";
+import { animate } from "motion/react";
 import * as React from "react";
 import { cn } from "@/lib/utils";
 import { decimalsOf, formatNumber, type NumberFormat } from "@/components/dahomey/motion/format-number";
 import { EASE } from "@/components/dahomey/motion/motion-tokens";
-import { useInView } from "@/components/dahomey/motion/use-in-view";
+import { useInView, usePrefersReducedMotion } from "@/components/dahomey/motion/use-in-view";
 
 export type AnimatedNumberProps = NumberFormat & {
   /** The value to show. */
@@ -25,7 +25,7 @@ export type AnimatedNumberProps = NumberFormat & {
  */
 export function AnimatedNumber({ value, from = 0, duration = 0.9, className, ...format }: AnimatedNumberProps) {
   const ref = React.useRef<HTMLSpanElement>(null);
-  const reduced = useReducedMotion() ?? false;
+  const reduced = usePrefersReducedMotion();
   const { seen } = useInView(ref, { threshold: 0.4 });
   const decimals = format.decimals ?? Math.max(decimalsOf(value), decimalsOf(from));
   const fmt = { ...format, decimals };

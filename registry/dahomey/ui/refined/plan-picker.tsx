@@ -138,7 +138,7 @@ export function PlanPicker({
                 )}
               >
                 {p === "month" ? t.month : t.year}
-                {p === "year" ? <span className="font-mono text-[10px] tracking-[0.04em] text-primary uppercase">{t.yearNote}</span> : null}
+                {p === "year" ? <span className="font-mono text-[10px] tracking-[0.04em] text-[color-mix(in_oklab,var(--primary),var(--foreground)_35%)] uppercase">{t.yearNote}</span> : null}
               </button>
             ))}
           </div>

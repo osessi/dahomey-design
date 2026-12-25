@@ -1,9 +1,10 @@
 "use client";
 
-import { AnimatePresence, motion, useReducedMotion } from "motion/react";
+import { AnimatePresence, motion } from "motion/react";
 import * as React from "react";
 import { cn } from "@/lib/utils";
 import { DURATION, EASE, SPRING } from "@/components/dahomey/motion/motion-tokens";
+import { usePrefersReducedMotion } from "@/components/dahomey/motion/use-in-view";
 
 /** A rosette (eight lobes) in a 24×24 box: Dahomey's mark for a finished step. */
 function rosette(): string {
@@ -47,7 +48,7 @@ export type ProgressStepsProps = {
  * steps change without animation.
  */
 export function ProgressSteps({ steps, done = false, interval = 1100, doneLabel, className }: ProgressStepsProps) {
-  const reduced = useReducedMotion() ?? false;
+  const reduced = usePrefersReducedMotion();
   const [elapsed, setElapsed] = React.useState(0);
   const index = currentStep(steps.length, elapsed, interval, done);
   const finished = index >= steps.length;

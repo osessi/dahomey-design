@@ -1,10 +1,11 @@
 "use client";
 
-import { AnimatePresence, motion, useMotionValue, useReducedMotion, useSpring } from "motion/react";
+import { AnimatePresence, motion, useMotionValue, useSpring } from "motion/react";
 import * as React from "react";
 import { createPortal } from "react-dom";
 import { cn } from "@/lib/utils";
 import { DURATION, EASE, SPRING } from "@/components/dahomey/motion/motion-tokens";
+import { usePrefersReducedMotion } from "@/components/dahomey/motion/use-in-view";
 
 const INTERACTIVE = 'a[href], button, [role="button"], [role="link"], summary, label, select, [data-cursor]';
 const TEXT = 'input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="button"]):not([type="submit"]), textarea, [contenteditable="true"]';
@@ -37,7 +38,7 @@ export type CustomCursorProps = {
  * reduced motion keep the system cursor.
  */
 export function CustomCursor({ scope, size = 30, className }: CustomCursorProps) {
-  const reduced = useReducedMotion() ?? false;
+  const reduced = usePrefersReducedMotion();
   const [fine, setFine] = React.useState(false);
   const [inside, setInside] = React.useState(false);
   const [pressed, setPressed] = React.useState(false);

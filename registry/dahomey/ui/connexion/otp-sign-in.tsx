@@ -10,10 +10,37 @@ import { Button } from "@/components/dahomey/button";
 import { Input } from "@/components/dahomey/input";
 import { Label } from "@/components/dahomey/label";
 import { cn } from "@/lib/utils";
-import { AuthHeader, AuthIcon, AuthLink, FieldMessage, authCopy, emailError, formatCountdown, runAuth, AuthTitle, useAuthPulse, useCountdown, type AuthLocale, type AuthResult } from "./auth-core";
+import { AuthHeader, AuthIcon, AuthLink, FieldMessage, authCopy, formatCountdown, isEmail, runAuth, AuthTitle, useAuthPulse, useCountdown, type AuthLocale, type AuthResult } from "./auth-core";
 import { CodeInput } from "./code-input";
 import { FormError } from "./form-error";
 import { SubmitButton } from "./submit-button";
+
+/** Every text of the screen. `labels` replaces the ones it names; the others keep the locale's own. */
+export type OtpSignInLabels = {
+  title: string;
+  description: React.ReactNode;
+  email: string;
+  emailPlaceholder: string;
+  send: string;
+  codeTitle: string;
+  codeDescription: (email: string, length: number) => React.ReactNode;
+  code: string;
+  verify: string;
+  change: string;
+  resend: string;
+  resendIn: (time: string) => string;
+  resent: string;
+  spam: string;
+  done: string;
+  doneText: (email: string) => string;
+  password: string;
+  failed: string;
+  emailRequired: string;
+  emailInvalid: string;
+  codeIncomplete: (length: number) => string;
+  /** When a handler throws without a message. */
+  error: string;
+};
 
 export type OtpSignInProps = {
   /** Sends a code to the address. */
@@ -36,6 +63,8 @@ export type OtpSignInProps = {
   eyebrow?: React.ReactNode;
   title?: React.ReactNode;
   locale?: AuthLocale;
+  /** Your own wording, text by text. */
+  labels?: Partial<OtpSignInLabels>;
   className?: string;
 };
 
@@ -88,10 +117,22 @@ export function OtpSignIn({
   eyebrow,
   title,
   locale = "fr",
+  labels,
   className,
 }: OtpSignInProps) {
   const t = authCopy(locale);
-  const c = COPY[locale === "en" ? "en" : "fr"];
+  const c: OtpSignInLabels = {
+    ...COPY[locale === "en" ? "en" : "fr"],
+    email: t.email,
+    emailPlaceholder: t.emailPlaceholder,
+    resend: t.resend,
+    resendIn: t.resendIn,
+    emailRequired: t.errors.emailRequired,
+    emailInvalid: t.errors.emailInvalid,
+    codeIncomplete: t.errors.codeIncomplete,
+    error: t.errors.generic,
+    ...labels,
+  };
   const { pulse } = useAuthPulse();
   const id = React.useId();
   const [stage, setStage] = React.useState<"email" | "code" | "done">("email");
@@ -109,13 +150,13 @@ export function OtpSignIn({
   const send = async (e: React.FormEvent) => {
     e.preventDefault();
     if (pending) return;
-    const err = emailError(email, locale);
+    const err = !email.trim() ? c.emailRequired : isEmail(email) ? null : c.emailInvalid;
     setEmailErr(err);
     if (err) return emailRef.current?.focus();
     pulse();
     setPending(true);
     setError(null);
-    const message = await runAuth(onSendCode && (() => onSendCode(email.trim())), t.errors.generic);
+    const message = await runAuth(onSendCode && (() => onSendCode(email.trim())), c.error);
     setPending(false);
     if (message) return setError(message);
     setCode("");
@@ -127,13 +168,13 @@ export function OtpSignIn({
   const verify = async (value: string) => {
     if (pending) return;
     if (value.length < codeLength) {
-      setError(t.errors.codeIncomplete(codeLength));
+      setError(c.codeIncomplete(codeLength));
       return codeRef.current?.focus();
     }
     pulse();
     setPending(true);
     setError(null);
-    const message = await runAuth(onVerify && (() => onVerify(email.trim(), value)), t.errors.generic);
+    const message = await runAuth(onVerify && (() => onVerify(email.trim(), value)), c.error);
     setPending(false);
     if (message) {
       setError(message);
@@ -150,7 +191,7 @@ export function OtpSignIn({
     if (left > 0 || pending) return;
     setError(null);
     const handler = onResend ?? onSendCode;
-    const message = await runAuth(handler && (() => handler(email.trim())), t.errors.generic);
+    const message = await runAuth(handler && (() => handler(email.trim())), c.error);
     if (message) return setError(message);
     setCode("");
     setNotice(c.resent);
@@ -179,7 +220,7 @@ export function OtpSignIn({
           <AuthHeader eyebrow={eyebrow} title={title ?? c.title} description={c.description} />
           <form noValidate onSubmit={send} className="grid gap-4">
             <div className="grid gap-1.5">
-              <Label htmlFor={`${id}-email`}>{t.email}</Label>
+              <Label htmlFor={`${id}-email`}>{c.email}</Label>
               <Input
                 ref={emailRef}
                 id={`${id}-email`}
@@ -187,7 +228,7 @@ export function OtpSignIn({
                 type="email"
                 inputMode="email"
                 autoComplete="email"
-                placeholder={t.emailPlaceholder}
+                placeholder={c.emailPlaceholder}
                 value={email}
                 onChange={(e) => {
                   setEmail(e.target.value);
@@ -254,7 +295,7 @@ export function OtpSignIn({
             </SubmitButton>
             <div className="flex flex-wrap items-center justify-between gap-2">
               <Button type="button" variant="link" size="sm" onClick={() => void resend()} aria-disabled={left > 0 || undefined} className="px-0">
-                {left > 0 ? t.resendIn(formatCountdown(left)) : t.resend}
+                {left > 0 ? c.resendIn(formatCountdown(left)) : c.resend}
               </Button>
               <button
                 type="button"

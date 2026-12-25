@@ -1,9 +1,10 @@
 "use client";
 
-import { AnimatePresence, motion, useReducedMotion } from "motion/react";
+import { AnimatePresence, motion } from "motion/react";
 import * as React from "react";
 import { cn } from "@/lib/utils";
 import { DURATION, EASE } from "@/components/dahomey/motion/motion-tokens";
+import { usePrefersReducedMotion } from "@/components/dahomey/motion/use-in-view";
 
 const PULSE = 1.6;
 
@@ -21,7 +22,7 @@ export type SkeletonProps = {
  * reduced motion.
  */
 export function Skeleton({ index = 0, className, style }: SkeletonProps) {
-  const reduced = useReducedMotion() ?? false;
+  const reduced = usePrefersReducedMotion();
   return (
     <motion.span
       aria-hidden="true"
@@ -62,7 +63,7 @@ export type SkeletonSwapProps = {
  * content rises in. The region is `aria-busy` while loading.
  */
 export function SkeletonSwap({ loading, fallback, children, label = "Chargement", className }: SkeletonSwapProps) {
-  const reduced = useReducedMotion() ?? false;
+  const reduced = usePrefersReducedMotion();
   return (
     <div aria-busy={loading} aria-label={loading ? label : undefined} role={loading ? "status" : undefined} className={cn("grid", className)}>
       <AnimatePresence initial={false} mode="popLayout">

@@ -1,0 +1,205 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dahomey",
+  "homepage": "https://design.dahomey.dev",
+  "items": [
+    {
+      "name": "gaia-search-results-tabs",
+      "type": "registry:ui",
+      "title": "Résultats de recherche en éventail",
+      "description": "Les résultats d'une recherche dans une réponse : photos posées en éventail qui se redressent au survol, sources rangées derrière un bouton, et liste d'articles.",
+      "dependencies": [
+        "motion",
+        "lucide-react",
+        "@radix-ui/react-popover"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/gaia/search-results-tabs.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/gaia/search-results-tabs.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Résultats de recherche en éventail",
+        "description": "Les résultats d'une recherche dans une réponse : photos posées en éventail qui se redressent au survol, sources rangées derrière un bouton, et liste d'articles.",
+        "category": "composants",
+        "source": "gaia",
+        "family": "assistant",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 The Experience Company"
+      }
+    },
+    {
+      "name": "gaia-weather-card",
+      "type": "registry:ui",
+      "title": "Carte météo à prévisions",
+      "description": "Le temps d'une ville sur un fond qui change avec le ciel : température en °C ou °F, prévisions de la semaine et mesures détaillées à déplier.",
+      "dependencies": [
+        "lucide-react",
+        "@radix-ui/react-popover",
+        "@radix-ui/react-tooltip"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/gaia/weather-card.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/gaia/weather-card.tsx"
+        },
+        {
+          "path": "registry/dahomey/gaia/weather-detail-item.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/gaia/weather-detail-item.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Carte météo à prévisions",
+        "description": "Le temps d'une ville sur un fond qui change avec le ciel : température en °C ou °F, prévisions de la semaine et mesures détaillées à déplier.",
+        "category": "composants",
+        "source": "gaia",
+        "family": "widgets",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 The Experience Company"
+      }
+    },
+    {
+      "name": "gaia-pricing-card",
+      "type": "registry:ui",
+      "title": "Carte de tarif en verre",
+      "description": "Une offre sur verre dépoli, posée sur une photo : prix barré, équivalent mensuel, bouton et liste des avantages.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/button.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/gaia/pricing-card.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/gaia/pricing-card.tsx"
+        },
+        {
+          "path": "registry/dahomey/gaia/kit/rosette.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/gaia/kit/rosette.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Carte de tarif en verre",
+        "description": "Une offre sur verre dépoli, posée sur une photo : prix barré, équivalent mensuel, bouton et liste des avantages.",
+        "category": "composants",
+        "source": "gaia",
+        "family": "verre",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 The Experience Company",
+        "review": [
+          "glass"
+        ]
+      }
+    },
+    {
+      "name": "gaia-workflow-card",
+      "type": "registry:ui",
+      "title": "Carte d'automatisation",
+      "description": "Une automatisation et ses outils en pastilles inclinées : déclencheur, nombre d'exécutions, état actif et bouton de lancement.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/gaia/workflow-card.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/gaia/workflow-card.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Carte d'automatisation",
+        "description": "Une automatisation et ses outils en pastilles inclinées : déclencheur, nombre d'exécutions, état actif et bouton de lancement.",
+        "category": "composants",
+        "source": "gaia",
+        "family": "assistant",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 The Experience Company"
+      }
+    },
+    {
+      "name": "gaia-footer-wordmark",
+      "type": "registry:ui",
+      "title": "Nom en trame de points",
+      "description": "Un mot dessiné en points de trame qui gonflent autour du curseur et ondulent au clic ; immobile si les animations sont réduites.",
+      "files": [
+        {
+          "path": "registry/dahomey/gaia/footer-wordmark.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/gaia/footer-wordmark.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Nom en trame de points",
+        "description": "Un mot dessiné en points de trame qui gonflent autour du curseur et ondulent au clic ; immobile si les animations sont réduites.",
+        "category": "composants",
+        "source": "gaia",
+        "family": "texte",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 The Experience Company",
+        "review": [
+          "canvas colours"
+        ]
+      }
+    }
+  ]
+}

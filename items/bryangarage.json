@@ -1,0 +1,289 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dahomey",
+  "homepage": "https://design.dahomey.dev",
+  "items": [
+    {
+      "name": "garage-box-plot-with-limits",
+      "type": "registry:ui",
+      "title": "Boîte à moustaches entre deux limites",
+      "description": "Chaque mesure en point face à deux limites, les mesures marquées nommées et l'écart à la limite la plus proche tracé.",
+      "files": [
+        {
+          "path": "registry/dahomey/bryangarage/box-plot-with-limits.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bryangarage/box-plot-with-limits.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Boîte à moustaches entre deux limites",
+        "description": "Chaque mesure en point face à deux limites, les mesures marquées nommées et l'écart à la limite la plus proche tracé.",
+        "category": "graphiques",
+        "source": "bryangarage",
+        "family": "distributions",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Bryan Oh"
+      }
+    },
+    {
+      "name": "garage-grouped-box-plot",
+      "type": "registry:ui",
+      "title": "Boîtes à moustaches par groupe et marge aux limites",
+      "description": "Plusieurs groupes côte à côte face aux mêmes limites ; la marge de chacun est écrite et le groupe le plus proche d'une limite prend l'accent.",
+      "files": [
+        {
+          "path": "registry/dahomey/bryangarage/grouped-box-plot.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bryangarage/grouped-box-plot.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Boîtes à moustaches par groupe et marge aux limites",
+        "description": "Plusieurs groupes côte à côte face aux mêmes limites ; la marge de chacun est écrite et le groupe le plus proche d'une limite prend l'accent.",
+        "category": "graphiques",
+        "source": "bryangarage",
+        "family": "distributions",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Bryan Oh"
+      }
+    },
+    {
+      "name": "garage-bar-chart",
+      "type": "registry:ui",
+      "title": "Barres horizontales avec limite",
+      "description": "Barres classées de la plus haute à la plus basse, la barre demandée en accent et la part qui dépasse la limite en rouge.",
+      "files": [
+        {
+          "path": "registry/dahomey/bryangarage/bar-chart.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bryangarage/bar-chart.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Barres horizontales avec limite",
+        "description": "Barres classées de la plus haute à la plus basse, la barre demandée en accent et la part qui dépasse la limite en rouge.",
+        "category": "graphiques",
+        "source": "bryangarage",
+        "family": "barres",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Bryan Oh"
+      }
+    },
+    {
+      "name": "garage-stacked-bar-chart",
+      "type": "registry:ui",
+      "title": "Barres empilées par cause",
+      "description": "Chaque barre découpée en trois parts nommées et « Autres », classée par total, avec une infobulle qui liste chaque part.",
+      "files": [
+        {
+          "path": "registry/dahomey/bryangarage/stacked-bar-chart.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bryangarage/stacked-bar-chart.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Barres empilées par cause",
+        "description": "Chaque barre découpée en trois parts nommées et « Autres », classée par total, avec une infobulle qui liste chaque part.",
+        "category": "graphiques",
+        "source": "bryangarage",
+        "family": "barres",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Bryan Oh"
+      }
+    },
+    {
+      "name": "garage-column-chart",
+      "type": "registry:ui",
+      "title": "Colonnes par période avec limite",
+      "description": "Une colonne par période, la plus ancienne d'abord, la période demandée en accent et la part au-dessus de la limite en rouge.",
+      "files": [
+        {
+          "path": "registry/dahomey/bryangarage/column-chart.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bryangarage/column-chart.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Colonnes par période avec limite",
+        "description": "Une colonne par période, la plus ancienne d'abord, la période demandée en accent et la part au-dessus de la limite en rouge.",
+        "category": "graphiques",
+        "source": "bryangarage",
+        "family": "barres",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Bryan Oh",
+        "review": [
+          "canvas colours"
+        ]
+      }
+    },
+    {
+      "name": "garage-line-chart",
+      "type": "registry:ui",
+      "title": "Courbes nommées à leur extrémité",
+      "description": "Deux ou trois courbes dans le temps face à une limite, chacune nommée au bout de sa ligne, un évènement marqué et une infobulle qui les lit toutes.",
+      "files": [
+        {
+          "path": "registry/dahomey/bryangarage/line-chart.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bryangarage/line-chart.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Courbes nommées à leur extrémité",
+        "description": "Deux ou trois courbes dans le temps face à une limite, chacune nommée au bout de sa ligne, un évènement marqué et une infobulle qui les lit toutes.",
+        "category": "graphiques",
+        "source": "bryangarage",
+        "family": "courbes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Bryan Oh",
+        "review": [
+          "canvas colours"
+        ]
+      }
+    },
+    {
+      "name": "garage-sparkline",
+      "type": "registry:ui",
+      "title": "Mini-courbe dans une phrase",
+      "description": "Une tendance dans une ligne de texte : la courbe suit la taille du texte, vire au rouge au-delà de la limite et se lit au clavier.",
+      "files": [
+        {
+          "path": "registry/dahomey/bryangarage/sparkline.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bryangarage/sparkline.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Mini-courbe dans une phrase",
+        "description": "Une tendance dans une ligne de texte : la courbe suit la taille du texte, vire au rouge au-delà de la limite et se lit au clavier.",
+        "category": "graphiques",
+        "source": "bryangarage",
+        "family": "courbes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Bryan Oh",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "garage-sankey",
+      "type": "registry:ui",
+      "title": "Sankey d'une somme étape par étape",
+      "description": "Où va une somme, étape par étape : chaque nœud porte sa valeur, la part demandée prend l'accent et le flux qui dépasse son budget passe en rouge.",
+      "files": [
+        {
+          "path": "registry/dahomey/bryangarage/sankey.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bryangarage/sankey.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Sankey d'une somme étape par étape",
+        "description": "Où va une somme, étape par étape : chaque nœud porte sa valeur, la part demandée prend l'accent et le flux qui dépasse son budget passe en rouge.",
+        "category": "graphiques",
+        "source": "bryangarage",
+        "family": "parts",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Bryan Oh",
+        "review": [
+          "gradient",
+          "canvas colours"
+        ]
+      }
+    },
+    {
+      "name": "garage-donut-chart",
+      "type": "registry:ui",
+      "title": "Anneau de parts nommées",
+      "description": "Cinq parts au plus d'un même tout, chacune nommée avec sa part, la part demandée en accent et les plus petites regroupées dans « Autres ».",
+      "files": [
+        {
+          "path": "registry/dahomey/bryangarage/donut-chart.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bryangarage/donut-chart.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Anneau de parts nommées",
+        "description": "Cinq parts au plus d'un même tout, chacune nommée avec sa part, la part demandée en accent et les plus petites regroupées dans « Autres ».",
+        "category": "graphiques",
+        "source": "bryangarage",
+        "family": "parts",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Bryan Oh",
+        "review": [
+          "canvas colours"
+        ]
+      }
+    },
+    {
+      "name": "garage-scatter-plot",
+      "type": "registry:ui",
+      "title": "Nuage de points avec tendance",
+      "description": "Deux valeurs par point pour voir si elles vont ensemble : les points demandés nommés en accent, une droite de tendance qui dit la force du lien et les points sous la limite en rouge.",
+      "files": [
+        {
+          "path": "registry/dahomey/bryangarage/scatter-plot.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bryangarage/scatter-plot.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Nuage de points avec tendance",
+        "description": "Deux valeurs par point pour voir si elles vont ensemble : les points demandés nommés en accent, une droite de tendance qui dit la force du lien et les points sous la limite en rouge.",
+        "category": "graphiques",
+        "source": "bryangarage",
+        "family": "nuages",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Bryan Oh",
+        "review": [
+          "canvas colours"
+        ]
+      }
+    }
+  ]
+}

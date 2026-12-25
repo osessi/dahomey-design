@@ -1,0 +1,543 @@
+"use client";
+
+/**
+ * Anneau de parts nommées, from Garage UI (https://ui.bryangarage.dev).
+ * Copyright (c) 2026 Bryan Oh. MIT licence.
+ * Adapted for Dahomey Design: Dahomey tokens and paths. See THIRD_PARTY.md.
+ */
+
+// Donut chart · MIT License · (c) 2026 Bryan Oh · https://ui.bryangarage.dev/components/donut-chart
+
+import { useEffect, useId, useLayoutEffect, useRef, useState, type KeyboardEvent, type PointerEvent } from "react";
+
+/**
+ * Where a tooltip goes beside a mouse pointer: its top left 12px right of and
+ * below the pointer, flipped to the pointer's left, or above it, where the box
+ * would leave the chart, then kept inside. In chart pixels.
+ */
+export function tipAtPointer(p: { x: number; y: number }, box: { w: number; h: number }, area: { w: number; h: number }, gap = 12): { x: number; y: number } {
+  const x = p.x + gap + box.w <= area.w ? p.x + gap : p.x - gap - box.w;
+  const y = p.y + gap + box.h <= area.h ? p.y + gap : p.y - gap - box.h;
+  return { x: Math.max(0, Math.min(x, area.w - box.w)), y: Math.max(0, Math.min(y, area.h - box.h)) };
+}
+
+/** Moves the tooltip beside the mouse pointer (`at`, in client pixels), inside `chart`. With no pointer (a tap, a key) it stays on its target. */
+function followPointer(chart: HTMLElement | null, tip: HTMLElement | null, at: { x: number; y: number } | null) {
+  if (!tip) return;
+  if (!chart || !at) return void delete tip.dataset.follow;
+  tip.dataset.follow = "";
+  const c = chart.getBoundingClientRect();
+  const parent = tip.offsetParent ?? chart;
+  const o = parent.getBoundingClientRect();
+  const p = tipAtPointer({ x: at.x - c.left, y: at.y - c.top }, { w: tip.offsetWidth, h: tip.offsetHeight }, { w: c.width, h: c.height }, pxOf(tip, "--garage-tip-offset", 12));
+  const left = p.x + c.left - o.left - parent.clientLeft;
+  // --tip-x is an inline-start offset, so on a right-to-left page it counts from the right
+  const rtl = getComputedStyle(tip).direction === "rtl";
+  tip.style.setProperty("--tip-x", `${rtl ? parent.clientWidth - left - tip.offsetWidth : left}px`);
+  tip.style.setProperty("--tip-y", `${p.y + c.top - o.top - parent.clientTop}px`);
+}
+
+export type Slice = { label: string; value: number; /** One more line for the tooltip, like "3,940 on yearly billing". */ note?: string };
+/** A slice as drawn: Other carries the names it folded in. */
+export type Part = Slice & { folded?: string[] };
+export type Measure = (text: string, bold?: boolean) => number;
+type Format = (v: number) => string;
+
+const plain: Format = (v) => v.toLocaleString("en-US", { maximumFractionDigits: 2 });
+const asList = (h?: string | readonly string[]) => (h == null ? [] : Array.isArray(h) ? h : [h]);
+const and = (xs: readonly string[]) => (xs.length < 2 ? xs.join("") : `${xs.slice(0, -1).join(", ")} and ${xs[xs.length - 1]}`);
+const sum = (xs: readonly { value: number }[]) => +xs.reduce((a, p) => a + p.value, 0).toPrecision(12);
+
+/**
+ * The slices to draw: no non-numbers, zero or negatives, largest first. Past
+ * `max` slices the smallest fold into one Other, drawn last whatever its
+ * size; a slice asked about never folds. A slice already called Other joins it.
+ */
+export function parts(data: readonly Slice[], opts: { max?: number; highlight?: string | readonly string[]; other?: string } = {}): Part[] {
+  const other = opts.other ?? "Other";
+  const max = Math.max(2, Math.floor(opts.max ?? 5));
+  const ok = data.filter((d) => Number.isFinite(d.value) && d.value > 0);
+  const given = ok.filter((d) => d.label === other);
+  const sorted = ok.filter((d) => d.label !== other).sort((a, b) => b.value - a.value);
+  const withOther = (rest: readonly Slice[]): Part[] => {
+    if (!rest.length && !given.length) return [];
+    const folded = rest.map((d) => d.label);
+    return [{ label: other, value: sum([...rest, ...given]), ...(folded.length ? { folded } : {}) }];
+  };
+  if (sorted.length + (given.length ? 1 : 0) <= max) return [...sorted, ...withOther([])];
+  const marked = asList(opts.highlight);
+  const keep = new Set([...new Set([...sorted.filter((d) => marked.includes(d.label)), ...sorted])].slice(0, max - 1));
+  return [...sorted.filter((d) => keep.has(d)), ...withOther(sorted.filter((d) => !keep.has(d)))];
+}
+
+/** Whole percents that add up to 100 (largest remainder). A slice that rounds to nothing reads <1%. */
+export function shares(values: readonly number[]): string[] {
+  const total = values.reduce((a, v) => a + v, 0);
+  if (!total) return values.map(() => "0%");
+  const raw = values.map((v) => (v / total) * 100);
+  const out = raw.map(Math.floor);
+  const left = 100 - out.reduce((a, v) => a + v, 0);
+  // stable: on a tie the earlier (larger) slice gets the point
+  raw.map((v, i) => ({ i, r: v - Math.floor(v) })).sort((a, b) => b.r - a.r).slice(0, left).forEach(({ i }) => out[i]++);
+  return out.map((p, i) => (p === 0 && values[i] > 0 ? "<1%" : `${p}%`));
+}
+
+/** The chart in one sentence, for screen readers. */
+export function describe(data: readonly Slice[], opts: { highlight?: string | readonly string[]; format?: Format; max?: number; other?: string } = {}): string {
+  const fmt = opts.format ?? plain;
+  const ps = parts(data, opts);
+  if (!ps.length) return "Donut chart. Nothing to show yet.";
+  const sh = shares(ps.map((p) => p.value));
+  let out = `Donut chart, ${ps.length} ${ps.length === 1 ? "part" : "parts"}, largest first: ${ps.map((p, i) => `${p.label} ${sh[i]}`).join(", ")}. Total ${fmt(sum(ps))}.`;
+  const o = ps.find((p) => p.folded);
+  if (o) out += ` ${o.label} is ${and(o.folded!)}.`;
+  const marked = asList(opts.highlight);
+  ps.forEach((p, i) => {
+    if (marked.includes(p.label)) out += ` Marked: ${p.label}, ${fmt(p.value)}, ${sh[i]}.`;
+  });
+  return out;
+}
+
+/** Every word the chart draws or says. Pass any of them as labels to rename or translate. */
+export type DonutChartLabels = {
+  /** The slice the smallest fold into. */
+  other: string;
+  /** Tooltip line on Other: the names it holds. */
+  holds: (names: string[]) => string;
+  /** Tooltip line: a share, already written as a percent. */
+  share: (pct: string) => string;
+  /** The sentence screen readers hear for the whole chart. */
+  summary: typeof describe;
+};
+
+export const DONUT_CHART_LABELS: DonutChartLabels = {
+  other: "Other",
+  holds: (names) => `Holds ${names.length > 4 ? `${names.slice(0, 3).join(", ")} and ${names.length - 3} more` : and(names)}`,
+  share: (p) => `${p} of the total`,
+  summary: describe,
+};
+
+const GAP = 2; // px of background between slices, the same at both edges of the ring
+/** px a picked slice grows outward. */
+export const GROW = 4;
+const HOLE = 0.6; // inner radius over outer
+const LINE = 16;
+const PITCH = 20; // label to label, top to top
+const OUT = 24; // ring edge to label text
+const PAD = 16;
+
+const r2 = (n: number) => +n.toFixed(2);
+const pt = (cx: number, cy: number, rad: number, a: number): [number, number] => [r2(cx + rad * Math.sin(a)), r2(cy - rad * Math.cos(a))];
+
+/** One slice of ring from angle a0 to a1 (radians clockwise from 12 o'clock), its edges GAP apart from the next. */
+function arc(cx: number, cy: number, R: number, r: number, a0: number, a1: number, whole: boolean): string {
+  const P = (rad: number, a: number) => pt(cx, cy, rad, a).join(" ");
+  if (whole)
+    return `M${P(R, 0)}A${R} ${R} 0 1 1 ${P(R, Math.PI)}A${R} ${R} 0 1 1 ${P(R, 0)}Z` + `M${P(r, 0)}A${r} ${r} 0 1 0 ${P(r, Math.PI)}A${r} ${r} 0 1 0 ${P(r, 0)}Z`;
+  const mid = (a0 + a1) / 2;
+  // a sliver too thin for its gaps keeps a hairline at its middle
+  const trim = (rad: number) => (a1 - a0 > GAP / rad ? [a0 + GAP / 2 / rad, a1 - GAP / 2 / rad] : [mid - 0.002, mid + 0.002]);
+  const [o0, o1] = trim(R);
+  const [i0, i1] = trim(r);
+  const big = o1 - o0 > Math.PI ? 1 : 0;
+  return `M${P(R, o0)}A${R} ${R} 0 ${big} 1 ${P(R, o1)}L${P(r, i1)}A${r} ${r} 0 ${big} 0 ${P(r, i0)}Z`;
+}
+
+export type Label = { i: number; x: number; y: number; w: number; anchor: "start" | "end"; lead: [number, number][] };
+
+/**
+ * Where everything goes at this width. Labels sit beside the ring, each on a
+ * leader from its slice, right of it for slices on the right and left for the
+ * left; on each side they push apart until none touch. When the names do not
+ * fit beside a ring `size` wide, they drop below it as a list (mode "list")
+ * and the ring takes at most the width.
+ */
+export function layout(opts: { parts: readonly Part[]; width: number; size: number; measure: Measure }) {
+  const { parts: ps, width: W, size, measure } = opts;
+  const total = sum(ps);
+  const sh = shares(ps.map((p) => p.value));
+  let a = 0;
+  const spans = ps.map((p) => {
+    const a0 = a;
+    a += (p.value / total) * 2 * Math.PI;
+    return { a0, a1: a, mid: (a0 + a) / 2 };
+  });
+  const text = ps.map((p, i) => ({ i, w: measure(`${p.label} ${sh[i]}`, true), right: Math.sin(spans[i].mid) > 1e-9 }));
+  const widest = (right: boolean) => Math.max(0, ...text.filter((t) => t.right === right).map((t) => t.w));
+  let R = size / 2;
+  const lo = R + OUT + widest(false);
+  const hi = W - R - OUT - widest(true);
+  const beside = ps.length > 0 && lo <= hi;
+  let cx: number, cy: number, height: number;
+  const labels: Label[] = [];
+  if (beside) {
+    const most = Math.max(...[true, false].map((s) => text.filter((t) => t.right === s).length));
+    height = Math.max(size + 2 * PAD, most * PITCH);
+    cx = Math.min(hi, Math.max(lo, W / 2));
+    cy = height / 2;
+    for (const right of [true, false]) {
+      const side = text
+        .filter((t) => t.right === right)
+        .map((t) => ({ ...t, y: cy - (R + 12) * Math.cos(spans[t.i].mid) - LINE / 2 }))
+        .sort((p, q) => p.y - q.y);
+      // push down past the one above, then back up from the bottom edge
+      side.forEach((s, k) => (s.y = Math.max(s.y, 0, k ? side[k - 1].y + PITCH : 0)));
+      for (let k = side.length - 1; k >= 0; k--) side[k].y = Math.min(side[k].y, k < side.length - 1 ? side[k + 1].y - PITCH : height - LINE);
+      for (const s of side) {
+        const x = right ? cx + R + OUT : cx - R - OUT;
+        const ym = s.y + LINE / 2;
+        const dir = right ? 1 : -1;
+        labels.push({
+          i: s.i,
+          x: r2(x),
+          y: r2(s.y),
+          w: s.w,
+          anchor: right ? "start" : "end",
+          lead: [pt(cx, cy, R + 2, spans[s.i].mid), pt(cx, cy, R + 12, spans[s.i].mid), [r2(x - dir * 10), r2(ym)], [r2(x - dir * 4), r2(ym)]],
+        });
+      }
+    }
+    labels.sort((p, q) => p.i - q.i);
+  } else {
+    R = Math.max(8, Math.min(R, W / 2 - GROW));
+    height = 2 * (R + GROW);
+    cx = W / 2;
+    cy = R + GROW;
+  }
+  const r = R * HOLE;
+  const whole = ps.length === 1;
+  const arcs = spans.map((s) => ({ d: arc(cx, cy, R, r, s.a0, s.a1, whole), dOn: arc(cx, cy, R + GROW, r, s.a0, s.a1, whole), mid: s.mid, a0: s.a0, a1: s.a1 }));
+  return { mode: beside ? ("beside" as const) : ("list" as const), width: W, height, cx: r2(cx), cy: r2(cy), R, r, arcs, labels, shares: sh };
+}
+
+/**
+ * Where a tooltip of this size goes for slice `i`: as close as it can get to
+ * just above the slice's outer edge, inside the chart, never over the slice
+ * itself or its label. Where that spot is taken it slides to the nearest
+ * free one, which puts it beside the slice, or over the hole or the far side
+ * of the ring. It keeps off the other labels too when there is room.
+ */
+export function tipBox(l: ReturnType<typeof layout>, i: number, size: { w: number; h: number }, gap = 12) {
+  const a = l.arcs[i];
+  const outer = l.R + GROW;
+  const [px, py] = pt(l.cx, l.cy, outer, a.mid);
+  // points over the whole slice, no more than 6px apart along the ring
+  const pts: [number, number][] = [];
+  const n = Math.max(2, Math.ceil(((a.a1 - a.a0) * outer) / 6));
+  for (let k = 0; k <= n; k++)
+    for (let rad = l.r; rad <= outer + 0.01; rad += (outer - l.r) / Math.max(1, Math.ceil((outer - l.r) / 6)))
+      pts.push(pt(l.cx, l.cy, rad, a.a0 + ((a.a1 - a.a0) * k) / n));
+  const rect = (b: Label) => [b.anchor === "start" ? b.x : b.x - b.w, b.y, b.w, LINE];
+  const own = l.labels.filter((b) => b.i === i).map(rect);
+  const others = l.labels.filter((b) => b.i !== i).map(rect);
+  const hits = (x: number, y: number, [rx, ry, rw, rh]: number[]) => x < rx + rw && x + size.w > rx && y < ry + rh && y + size.h > ry;
+  const want = { x: px - size.w / 2, y: py - size.h - gap };
+  const maxX = Math.max(0, l.width - size.w);
+  const maxY = Math.max(0, l.height - size.h);
+  const steps = (max: number) => [...Array.from({ length: Math.floor(max / 4) + 1 }, (_, k) => k * 4), max];
+  let best = { left: 0, top: 0, score: Infinity };
+  // ponytail: a 4px grid search, a few ms per pick; fine for five slices
+  for (const x of steps(maxX))
+    for (const y of steps(maxY)) {
+      let score = Math.hypot(x - want.x, y - want.y);
+      if (score >= best.score) continue;
+      if (own.some((r) => hits(x, y, r))) score += 1e4;
+      if (pts.some(([qx, qy]) => qx > x && qx < x + size.w && qy > y && qy < y + size.h)) score += 1e4;
+      score += 200 * others.filter((r) => hits(x, y, r)).length;
+      if (score < best.score) best = { left: x, top: y, score };
+    }
+  return { left: r2(best.left), top: r2(best.top) };
+}
+
+/** The host's font and the two weights the CSS draws with: a --garage-weight token set above the chart wins. */
+type Font = { family: string; regular: string; strong: string };
+const FONT: Font = { family: "sans-serif", regular: "400", strong: "600" };
+function fontOf(el: Element): Font {
+  const cs = getComputedStyle(el);
+  return {
+    family: cs.fontFamily,
+    regular: cs.getPropertyValue("--garage-weight").trim() || FONT.regular,
+    strong: cs.getPropertyValue("--garage-weight-strong").trim() || FONT.strong,
+  };
+}
+
+/** A length token read from the chart, in px, else the default. */
+function pxOf(el: Element | null, name: string, fallback: number): number {
+  const n = el ? parseFloat(getComputedStyle(el).getPropertyValue(name)) : NaN;
+  return Number.isFinite(n) ? n : fallback;
+}
+
+let canvas: CanvasRenderingContext2D | null | undefined;
+/** Text width at 12px in the chart's own font, plus 2px to spare. */
+function measureIn(font: Font): Measure {
+  return (s, bold) => {
+    if (canvas === undefined) canvas = typeof document === "undefined" ? null : document.createElement("canvas").getContext("2d");
+    if (!canvas) return s.length * 7.5;
+    canvas.font = `${bold ? font.strong : font.regular} 12px ${font.family}`;
+    return canvas.measureText(s).width + 2;
+  };
+}
+
+export type DonutChartProps = {
+  /** One slice each. Zero, negative and missing values are left out. */
+  data: readonly Slice[];
+  /** The label, or labels, the question was about: drawn in the accent. They never fold into Other. */
+  highlight?: string | readonly string[];
+  /** Most slices drawn, Other included. Past it the smallest fold into Other. */
+  max?: number;
+  /** Number format for values and the total. Shares are always whole percents. */
+  format?: Format;
+  /** Your own words: Other, tooltip lines, the screen-reader sentence. */
+  labels?: Partial<DonutChartLabels>;
+  /** Width of the ring in px. On a narrow screen it shrinks to fit. */
+  size?: number;
+  className?: string;
+  /** Change it to play the entrance again. */
+  replayKey?: number;
+};
+
+const NONE: Slice[] = [];
+
+export function DonutChart({ data = NONE, highlight, max = 5, format, labels, size = 200, className, replayKey = 0 }: DonutChartProps) {
+  const t = labels ? { ...DONUT_CHART_LABELS, ...labels } : DONUT_CHART_LABELS;
+  const fmt = format ?? plain;
+  const wrap = useRef<HTMLDivElement>(null);
+  const mask = `dnc-sweep-${useId().replace(/[^\w-]/g, "")}`;
+  const [font, setFont] = useState(FONT);
+  const [w, setW] = useState(0);
+  const [phase, setPhase] = useState<"wait" | "play">("wait");
+  const [run, setRun] = useState(0);
+  const [active, setActive] = useState<number | null>(null);
+  const [byKey, setByKey] = useState(false);
+
+  useEffect(() => {
+    const el = wrap.current;
+    if (!el) return;
+    setFont(fontOf(el));
+    const ro = new ResizeObserver(([e]) => setW(Math.round(e.contentRect.width)));
+    ro.observe(el);
+    // the entrance plays once the chart is in view
+    const io = new IntersectionObserver(
+      ([e]) => {
+        if (e.isIntersecting) {
+          setPhase("play");
+          io.disconnect();
+        }
+      },
+      { threshold: 0.25 },
+    );
+    io.observe(el);
+    return () => {
+      ro.disconnect();
+      io.disconnect();
+    };
+  }, []);
+
+  const firstReplay = useRef(replayKey);
+  useEffect(() => {
+    if (replayKey === firstReplay.current) return;
+    firstReplay.current = replayKey;
+    setRun((r) => r + 1);
+    setPhase("play");
+  }, [replayKey]);
+
+  const ps = parts(data, { max, highlight, other: t.other });
+  const lay = w > 0 && ps.length ? layout({ parts: ps, width: w, size, measure: measureIn(font) }) : null;
+  const marked = asList(highlight);
+  // with none asked about, every slice keeps its gray step
+  const fill = (i: number) => (marked.includes(ps[i].label) ? "var(--dnc-highlight)" : `var(--dnc-${Math.min(i + 1, 5)})`);
+  const cur = active != null && active < ps.length ? ps[active] : null;
+  const curShare = cur && lay ? t.share(lay.shares[active!]) : "";
+  const curLines = cur ? [cur.folded && t.holds(cur.folded), cur.note].filter(Boolean) : [];
+
+  const onKey = (e: KeyboardEvent<HTMLDivElement>) => {
+    if (!ps.length) return;
+    const first = Math.max(0, ps.findIndex((p) => marked.includes(p.label)));
+    let next: number | null | undefined;
+    // clockwise is the reading order, so → and ↓ both go to the next slice
+    if (e.key === "ArrowDown" || e.key === "ArrowRight") next = active == null ? first : Math.min(ps.length - 1, active + 1);
+    else if (e.key === "ArrowUp" || e.key === "ArrowLeft") next = active == null ? first : Math.max(0, active - 1);
+    else if (e.key === "Home") next = 0;
+    else if (e.key === "End") next = ps.length - 1;
+    else if (e.key === "Escape") next = null;
+    if (next === undefined) return;
+    e.preventDefault();
+    setByKey(true);
+    setActive(next);
+  };
+  // a mouse picks on hover; a finger picks on lift (a scroll is a cancel, not a lift) and a second tap closes
+  const pick = (i: number) => ({
+    onPointerEnter: (e: PointerEvent) => {
+      if (e.pointerType !== "mouse") return;
+      setByKey(false);
+      setActive(i);
+    },
+    onPointerUp: (e: PointerEvent) => {
+      if (e.pointerType === "mouse") return;
+      setByKey(false);
+      setActive(i === active ? null : i);
+    },
+  });
+
+  const cls = ["dnc", phase === "wait" ? "dnc-wait" : "dnc-play", cur ? "dnc-some" : "", className ?? ""].filter(Boolean).join(" ");
+  const tip = cur && lay ? tipBox(lay, active!, { w: 150, h: 70 }) : null;
+  // once drawn, place it again for its real size
+  const tipEl = useRef<HTMLDivElement>(null);
+  // the tooltip follows a mouse pointer; a tap or a key puts it back on its target
+  const mouse = useRef<{ x: number; y: number } | null>(null);
+  const follow = (e: PointerEvent) => {
+    mouse.current = e.pointerType === "mouse" && e.type !== "pointerleave" ? { x: e.clientX, y: e.clientY } : null;
+    followPointer(wrap.current, tipEl.current, mouse.current);
+  };
+  useLayoutEffect(() => followPointer(wrap.current, tipEl.current, mouse.current));
+  useLayoutEffect(() => {
+    const el = tipEl.current;
+    if (!el || !lay || active == null || !lay.arcs[active]) return;
+    const b = tipBox(lay, active, { w: el.offsetWidth, h: el.offsetHeight }, pxOf(el, "--garage-tip-offset", 12));
+    el.style.left = `${b.left}px`;
+    el.style.top = `${b.top}px`;
+  });
+
+  return (
+    <div
+      ref={wrap}
+      className={cls}
+      role="group"
+      aria-label={t.summary(data, { highlight, format: fmt, max, other: t.other })}
+      tabIndex={0}
+      onKeyDown={(e) => { mouse.current = null; onKey(e); }}
+      onPointerMove={follow}
+      onPointerDown={follow}
+      onPointerLeave={follow}
+      onBlur={() => setActive(null)}
+    >
+      <style href="dnc-donut-chart" precedence="default">{DONUT_CHART_CSS}</style>
+      {lay && (
+        <div key={run} onPointerLeave={(e) => e.pointerType === "mouse" && setActive(null)} aria-hidden="true">
+          <svg viewBox={`0 0 ${lay.width} ${lay.height}`} width={lay.width} height={lay.height}>
+            <defs>
+              {/* the ring is revealed through this: one stroke round it, drawn clockwise from 12 o'clock */}
+              <mask id={mask}>
+                <circle
+                  className="dnc-sweep"
+                  cx={lay.cx}
+                  cy={lay.cy}
+                  r={(lay.R + GROW + lay.r) / 2}
+                  strokeWidth={lay.R + GROW - lay.r + 4}
+                  pathLength={1}
+                  transform={`rotate(-90 ${lay.cx} ${lay.cy})`}
+                />
+              </mask>
+            </defs>
+            <g className="dnc-ring" mask={`url(#${mask})`}>
+              {lay.arcs.map((a, i) => (
+                <path key={i} className={`dnc-arc${i === active ? " dnc-on" : ""}`} d={i === active ? a.dOn : a.d} fillRule="evenodd" style={{ fill: fill(i) }} {...pick(i)} />
+              ))}
+            </g>
+            {lay.labels.map((b) => (
+              <g key={b.i} className={`dnc-label${marked.includes(ps[b.i].label) ? " dnc-hl" : ""}${b.i === active ? " dnc-on" : ""}`} {...pick(b.i)}>
+                <polyline className="dnc-lead" points={b.lead.map((p) => p.join(",")).join(" ")} />
+                <text x={b.x} y={b.y + 12} textAnchor={b.anchor}>
+                  <tspan className="dnc-name">{ps[b.i].label}</tspan>
+                  <tspan className="dnc-share"> {lay.shares[b.i]}</tspan>
+                </text>
+              </g>
+            ))}
+          </svg>
+          {lay.mode === "list" && (
+            <ol className="dnc-list">
+              {ps.map((p, i) => (
+                <li key={i} className={`${marked.includes(p.label) ? "dnc-hl" : ""}${i === active ? " dnc-on" : ""}`.trim() || undefined} {...pick(i)}>
+                  <i style={{ background: fill(i) }} />
+                  <span className="dnc-name">
+                    {p.label}
+                    {[p.folded && t.holds(p.folded), p.note].filter(Boolean).map((s) => (
+                      <small key={s as string}>{s}</small>
+                    ))}
+                  </span>
+                  <span className="dnc-val">{fmt(p.value)}</span>
+                  <span className="dnc-share">{lay.shares[i]}</span>
+                </li>
+              ))}
+            </ol>
+          )}
+        </div>
+      )}
+      {cur && tip && (
+        <div ref={tipEl} className="dnc-tip" style={{ left: tip.left, top: tip.top }} aria-hidden="true">
+          <b>{cur.label}</b>
+          <em>{fmt(cur.value)}</em>
+          <small>{curShare}</small>
+          {curLines.map((s) => (
+            <small key={s}>{s}</small>
+          ))}
+        </div>
+      )}
+      <span className="dnc-sr" aria-live="polite">
+        {byKey && cur ? [`${cur.label}, ${fmt(cur.value)}`, curShare, ...curLines].filter(Boolean).join(". ") + "." : ""}
+      </span>
+    </div>
+  );
+}
+
+// Five gray steps, largest slice faintest so its size does not outweigh the
+// accent and slivers stay visible, and one accent for the slice the question was about. The steps are checked as an ordinal ramp and the accent
+// against each of them for colour-blind separation, in both modes; the names
+// on every slice, not the grays, say which slice is which. The gaps between
+// slices are cut out of the ring, so any background shows through.
+// Defaults sit in :where() so any class on the chart (className) can set the
+// variables; dnc-dark, or a shadcn-style .dark ancestor, switches the preset.
+export const DONUT_CHART_CSS = `
+:where(.dnc,.dnc-theme){
+  --dnc-1:color-mix(in srgb, var(--foreground) 32%, var(--background));--dnc-2:color-mix(in srgb, var(--foreground) 40%, var(--background));--dnc-3:color-mix(in srgb, var(--foreground) 48%, var(--background));--dnc-4:color-mix(in srgb, var(--foreground) 56%, var(--background));--dnc-5:color-mix(in srgb, var(--foreground) 64%, var(--background));--dnc-highlight:var(--garage-accent,var(--primary));--dnc-lead:color-mix(in srgb, var(--foreground) 40%, var(--background));
+  --dnc-text:var(--garage-text,var(--foreground));--dnc-text-muted:var(--garage-text-muted,var(--muted-foreground));--dnc-text-strong:var(--garage-text-strong,var(--foreground));--dnc-tip-bg:var(--garage-tip-bg,var(--foreground));--dnc-tip-text:var(--garage-tip-text,var(--background));
+}
+.dnc{position:relative;font-size:12px;font-weight:var(--garage-weight,400);line-height:16px;color:var(--dnc-text);outline:var(--garage-ring,2px) solid transparent;outline-offset:var(--garage-ring-offset,2px);-webkit-tap-highlight-color:transparent}
+.dnc:focus-visible{box-shadow:0 0 0 var(--garage-ring,2px) var(--dnc-highlight);border-radius:var(--garage-radius,8px)}
+.dnc svg{display:block;margin:0 auto;font:inherit;overflow:visible;touch-action:pan-y}
+.dnc text{font-size:12px;fill:var(--dnc-text)}
+.dnc-share{font-weight:var(--garage-weight-strong,600);fill:var(--dnc-text-strong);color:var(--dnc-text-strong)}
+.dnc-hl .dnc-name{font-weight:var(--garage-weight-strong,600);fill:var(--dnc-text-strong);color:var(--dnc-text-strong)}
+.dnc-lead{fill:none;stroke:var(--dnc-lead);stroke-width:var(--garage-stroke-hair,1px)}
+.dnc-arc,.dnc-label,.dnc-list li{transition:opacity var(--garage-duration-state,.15s) ease}
+.dnc-arc{transition:opacity var(--garage-duration-state,.15s) ease,fill var(--garage-duration-state,.15s) ease,d var(--garage-duration-state,.15s) var(--garage-ease-settle,cubic-bezier(.22,1,.36,1))}
+.dnc-some .dnc-arc:not(.dnc-on),.dnc-some .dnc-label:not(.dnc-on),.dnc-some .dnc-list li:not(.dnc-on){opacity:var(--garage-dim,.35)}
+.dnc-list{display:grid;gap:var(--garage-list-gap,8px);margin:var(--garage-legend-space,16px) 0 0;padding:0;list-style:none}
+.dnc-list li{display:flex;align-items:baseline;gap:var(--garage-swatch-gap,8px)}
+.dnc-list i{flex:none;width:var(--garage-swatch,8px);height:var(--garage-swatch,8px);border-radius:50%;align-self:flex-start;margin-top:4px}
+.dnc-list .dnc-name{flex:1;min-width:0;overflow-wrap:anywhere}
+.dnc-list small{display:block;font-size:12px;font-weight:var(--garage-weight,400);color:var(--dnc-text-muted)}
+.dnc-list .dnc-val{flex:none;color:var(--dnc-text-muted)}
+.dnc-list .dnc-share{flex:none;min-width:36px;text-align:end}
+.dnc-sweep{fill:none;stroke:#fff;stroke-dasharray:1 1}
+.dnc-wait .dnc-sweep{stroke-dashoffset:1}
+.dnc-wait .dnc-label,.dnc-wait .dnc-list{opacity:0}
+.dnc-play .dnc-sweep{animation:dnc-sweep var(--garage-duration-long,.9s) var(--garage-ease-draw,cubic-bezier(.65,0,.35,1)) both}
+@keyframes dnc-sweep{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.dnc-play .dnc-label,.dnc-play .dnc-list{animation:dnc-fade var(--garage-duration-fade,.35s) ease var(--garage-delay-late,.6s) both}
+@keyframes dnc-fade{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){
+  .dnc-wait .dnc-label,.dnc-wait .dnc-list{opacity:1}
+  .dnc-wait .dnc-sweep,.dnc-play .dnc-sweep{animation:none;stroke-dashoffset:0}
+  .dnc-play .dnc-label,.dnc-play .dnc-list{animation:none}
+  .dnc-arc,.dnc-label,.dnc-list li{transition:none}
+}
+.dnc-tip{position:absolute;z-index:2;pointer-events:none;
+  display:grid;gap:var(--garage-tip-gap,4px);width:max-content;min-width:var(--garage-tip-min-width,140px);max-width:var(--garage-tip-max-width,240px);padding:var(--garage-tip-padding,8px 12px);border-radius:var(--garage-radius,8px);background:var(--dnc-tip-bg);color:var(--dnc-tip-text);
+  font-size:12px;line-height:var(--garage-leading-tip,1.35);white-space:nowrap;box-shadow:var(--garage-shadow,0 6px 20px rgba(0,0,0,.18))}
+.dnc-tip[data-follow]{inset-inline-start:var(--tip-x)!important;inset-block-start:var(--tip-y)!important;inset-inline-end:auto!important;inset-block-end:auto!important;margin:0!important;transform:none!important;transition:none!important}
+.dnc-tip b{font-weight:var(--garage-weight-strong,600)}
+.dnc-tip em{font-style:normal}
+.dnc-tip small{font-size:12px;opacity:var(--garage-tip-note,.75);white-space:normal}
+.dnc-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+:where(.dnc-dark .dnc,.dnc.dnc-dark,.dnc-dark .dnc-theme,.dnc-theme.dnc-dark,.dark .dnc,.dark .dnc-theme){
+  --dnc-1:color-mix(in srgb, var(--foreground) 32%, var(--background));--dnc-2:color-mix(in srgb, var(--foreground) 40%, var(--background));--dnc-3:color-mix(in srgb, var(--foreground) 48%, var(--background));--dnc-4:color-mix(in srgb, var(--foreground) 56%, var(--background));--dnc-5:color-mix(in srgb, var(--foreground) 64%, var(--background));--dnc-highlight:var(--garage-accent-dark,var(--primary));--dnc-lead:color-mix(in srgb, var(--foreground) 40%, var(--background));
+  --dnc-text:var(--garage-text-dark,var(--foreground));--dnc-text-muted:var(--garage-text-muted-dark,var(--muted-foreground));--dnc-text-strong:var(--garage-text-strong-dark,var(--foreground));--dnc-tip-bg:var(--garage-tip-bg-dark,var(--foreground));--dnc-tip-text:var(--garage-tip-text-dark,var(--background));
+}
+@media (forced-colors:active){
+.dnc{--garage-dim:1!important;--garage-tip-note:1!important}
+.dnc,.dnc-theme{--dnc-1:CanvasText!important;--dnc-2:CanvasText!important;--dnc-3:CanvasText!important;--dnc-4:CanvasText!important;--dnc-5:CanvasText!important;--dnc-highlight:Highlight!important;--dnc-lead:CanvasText!important;--dnc-text:CanvasText!important;--dnc-text-muted:CanvasText!important;--dnc-text-strong:CanvasText!important;--dnc-tip-bg:Canvas!important;--dnc-tip-text:CanvasText!important}
+.dnc{forced-color-adjust:none}
+.dnc-tip{outline:var(--garage-stroke-hair,1px) solid CanvasText}
+}
+`;

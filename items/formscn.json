@@ -1,0 +1,211 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dahomey",
+  "homepage": "https://design.dahomey.dev",
+  "items": [
+    {
+      "name": "formscn-job-application-form",
+      "type": "registry:block",
+      "title": "Candidature à un poste",
+      "description": "Nom, e-mail, portfolio et lettre de motivation d'au moins 50 caractères : chaque champ se vérifie à l'envoi et dit ce qui manque.",
+      "dependencies": [
+        "react-hook-form",
+        "@hookform/resolvers",
+        "zod"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/button.json",
+        "https://design.dahomey.dev/r/card.json",
+        "https://design.dahomey.dev/r/input.json",
+        "https://design.dahomey.dev/r/label.json",
+        "https://design.dahomey.dev/r/textarea.json",
+        "https://design.dahomey.dev/r/checkbox.json",
+        "https://design.dahomey.dev/r/toast.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/formscn/job-application-form.tsx",
+          "type": "registry:block",
+          "target": "@components/dahomey/formscn/job-application-form.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Candidature à un poste",
+        "description": "Nom, e-mail, portfolio et lettre de motivation d'au moins 50 caractères : chaque champ se vérifie à l'envoi et dit ce qui manque.",
+        "category": "composants",
+        "source": "formscn",
+        "family": "candidatures",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, declared by the author in README.md; no licence file, no copyright line"
+      }
+    },
+    {
+      "name": "formscn-detailed-application-form",
+      "type": "registry:block",
+      "title": "Candidature en trois étapes",
+      "description": "Coordonnées, expérience puis disponibilité : une étape ne s'ouvre que si la précédente est juste, et une barre montre l'avancement.",
+      "dependencies": [
+        "react-hook-form",
+        "@hookform/resolvers",
+        "zod",
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/button.json",
+        "https://design.dahomey.dev/r/card.json",
+        "https://design.dahomey.dev/r/input.json",
+        "https://design.dahomey.dev/r/label.json",
+        "https://design.dahomey.dev/r/textarea.json",
+        "https://design.dahomey.dev/r/select.json",
+        "https://design.dahomey.dev/r/radio-group.json",
+        "https://design.dahomey.dev/r/toast.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/formscn/detailed-application-form.tsx",
+          "type": "registry:block",
+          "target": "@components/dahomey/formscn/detailed-application-form.tsx"
+        },
+        {
+          "path": "registry/dahomey/formscn/progress.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/formscn/progress.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Candidature en trois étapes",
+        "description": "Coordonnées, expérience puis disponibilité : une étape ne s'ouvre que si la précédente est juste, et une barre montre l'avancement.",
+        "category": "composants",
+        "source": "formscn",
+        "family": "etapes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, declared by the author in README.md; no licence file, no copyright line"
+      }
+    },
+    {
+      "name": "formscn-onboarding-wizard-form",
+      "type": "registry:block",
+      "title": "Création de compte en trois étapes",
+      "description": "Compte, profil et préférences l'un après l'autre, avec retour en arrière sans rien perdre et vérification à chaque étape.",
+      "dependencies": [
+        "react-hook-form",
+        "@hookform/resolvers",
+        "zod",
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/button.json",
+        "https://design.dahomey.dev/r/card.json",
+        "https://design.dahomey.dev/r/input.json",
+        "https://design.dahomey.dev/r/label.json",
+        "https://design.dahomey.dev/r/textarea.json",
+        "https://design.dahomey.dev/r/select.json",
+        "https://design.dahomey.dev/r/checkbox.json",
+        "https://design.dahomey.dev/r/toast.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/formscn/onboarding-wizard-form.tsx",
+          "type": "registry:block",
+          "target": "@components/dahomey/formscn/onboarding-wizard-form.tsx"
+        },
+        {
+          "path": "registry/dahomey/formscn/progress.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/formscn/progress.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Création de compte en trois étapes",
+        "description": "Compte, profil et préférences l'un après l'autre, avec retour en arrière sans rien perdre et vérification à chaque étape.",
+        "category": "composants",
+        "source": "formscn",
+        "family": "etapes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, declared by the author in README.md; no licence file, no copyright line"
+      }
+    },
+    {
+      "name": "formscn-support-ticket-form",
+      "type": "registry:block",
+      "title": "Demande d'assistance",
+      "description": "Catégorie, niveau de priorité, objet et description du problème, avec un message d'erreur sous chaque champ oublié.",
+      "dependencies": [
+        "react-hook-form",
+        "@hookform/resolvers",
+        "zod"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/button.json",
+        "https://design.dahomey.dev/r/card.json",
+        "https://design.dahomey.dev/r/input.json",
+        "https://design.dahomey.dev/r/label.json",
+        "https://design.dahomey.dev/r/textarea.json",
+        "https://design.dahomey.dev/r/select.json",
+        "https://design.dahomey.dev/r/radio-group.json",
+        "https://design.dahomey.dev/r/toast.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/formscn/support-ticket-form.tsx",
+          "type": "registry:block",
+          "target": "@components/dahomey/formscn/support-ticket-form.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Demande d'assistance",
+        "description": "Catégorie, niveau de priorité, objet et description du problème, avec un message d'erreur sous chaque champ oublié.",
+        "category": "composants",
+        "source": "formscn",
+        "family": "demandes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, declared by the author in README.md; no licence file, no copyright line"
+      }
+    },
+    {
+      "name": "formscn-event-registration-form",
+      "type": "registry:block",
+      "title": "Inscription à un évènement",
+      "description": "Nom, e-mail professionnel, organisation et régime alimentaire du participant, vérifiés avant l'envoi.",
+      "dependencies": [
+        "react-hook-form",
+        "@hookform/resolvers",
+        "zod"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/button.json",
+        "https://design.dahomey.dev/r/card.json",
+        "https://design.dahomey.dev/r/input.json",
+        "https://design.dahomey.dev/r/label.json",
+        "https://design.dahomey.dev/r/textarea.json",
+        "https://design.dahomey.dev/r/toast.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/formscn/event-registration-form.tsx",
+          "type": "registry:block",
+          "target": "@components/dahomey/formscn/event-registration-form.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Inscription à un évènement",
+        "description": "Nom, e-mail professionnel, organisation et régime alimentaire du participant, vérifiés avant l'envoi.",
+        "category": "composants",
+        "source": "formscn",
+        "family": "demandes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, declared by the author in README.md; no licence file, no copyright line"
+      }
+    }
+  ]
+}

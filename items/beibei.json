@@ -1,0 +1,185 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dahomey",
+  "homepage": "https://design.dahomey.dev",
+  "items": [
+    {
+      "name": "beibei-chat-input",
+      "type": "registry:ui",
+      "title": "Zone de saisie avec mentions, fichiers et suggestions",
+      "description": "Un champ qui grandit avec le texte : « @ » ouvre la liste des personnes, « + » joint photos et fichiers avec leur taille, et des suggestions s'envoient d'un clic.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/beibei/chat-input.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/beibei/chat-input.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Zone de saisie avec mentions, fichiers et suggestions",
+        "description": "Un champ qui grandit avec le texte : « @ » ouvre la liste des personnes, « + » joint photos et fichiers avec leur taille, et des suggestions s'envoient d'un clic.",
+        "category": "composants",
+        "source": "beibei",
+        "family": "agents",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Beibei Zhang"
+      }
+    },
+    {
+      "name": "beibei-chat-panel",
+      "type": "registry:ui",
+      "title": "Conversation d'agent en trois zones",
+      "description": "En-tête, fil et zone de saisie dans une même colonne : le fil suit la dernière réponse tant qu'on reste en bas, et l'agent montre qu'il écrit.",
+      "files": [
+        {
+          "path": "registry/dahomey/beibei/chat-panel.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/beibei/chat-panel.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Conversation d'agent en trois zones",
+        "description": "En-tête, fil et zone de saisie dans une même colonne : le fil suit la dernière réponse tant qu'on reste en bas, et l'agent montre qu'il écrit.",
+        "category": "composants",
+        "source": "beibei",
+        "family": "agents",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Beibei Zhang"
+      }
+    },
+    {
+      "name": "beibei-version-row",
+      "type": "registry:ui",
+      "title": "Lignes de version avec mise à jour disponible",
+      "description": "Pour chaque composant installé, la version en place, la nouvelle s'il y en a une, et une étiquette : à jour, mise à jour disponible, inconnu ou vérification en cours.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/beibei/version-row.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/beibei/version-row.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Lignes de version avec mise à jour disponible",
+        "description": "Pour chaque composant installé, la version en place, la nouvelle s'il y en a une, et une étiquette : à jour, mise à jour disponible, inconnu ou vérification en cours.",
+        "category": "composants",
+        "source": "beibei",
+        "family": "etats",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Beibei Zhang"
+      }
+    },
+    {
+      "name": "beibei-chat-message",
+      "type": "registry:ui",
+      "title": "Message de conversation",
+      "description": "Bulle de l'utilisateur ou de l'agent, avec points d'attente pendant la réponse.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/beibei/chat-message.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/beibei/chat-message.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Message de conversation",
+        "description": "Bulle de l'utilisateur ou de l'agent, avec points d'attente pendant la réponse.",
+        "category": "composants",
+        "source": "beibei",
+        "family": "agents",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Beibei Zhang"
+      }
+    },
+    {
+      "name": "beibei-message-card",
+      "type": "registry:ui",
+      "title": "Avis dans une conversation",
+      "description": "Information, réussite ou avertissement au fil de la conversation, avec une action possible.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/beibei/message-card.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/beibei/message-card.tsx"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Avis dans une conversation",
+        "description": "Information, réussite ou avertissement au fil de la conversation, avec une action possible.",
+        "category": "composants",
+        "source": "beibei",
+        "family": "agents",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Beibei Zhang"
+      }
+    }
+  ]
+}

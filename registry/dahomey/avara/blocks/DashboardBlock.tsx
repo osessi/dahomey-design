@@ -186,7 +186,7 @@ export interface DashboardProps
   /** Where each panel's round "open" button goes. Panels without a link show none. */
   links?: DashboardLinks;
   /** Renders links, e.g. `next/link`. Defaults to a plain `<a>`. */
-  linkComponent?: React.ElementType;
+  linkComponent?: "a" | React.ComponentType<React.ComponentProps<"a">>;
   /** "Now" for the greeting and the activity times. Defaults to the visitor's clock. */
   now?: Date;
 }
@@ -383,7 +383,7 @@ function PanelHeader({
   caption?: string;
   href?: string;
   linkLabel: string;
-  linkComponent: React.ElementType;
+  linkComponent: "a" | React.ComponentType<React.ComponentProps<"a">>;
 }) {
   return (
     <div className="flex items-start justify-between gap-4">
@@ -1168,7 +1168,7 @@ function ActivityPanel({
   activity: DashboardActivity[];
   now: Date | null;
   href?: string;
-  linkComponent: React.ElementType;
+  linkComponent: "a" | React.ComponentType<React.ComponentProps<"a">>;
   className?: string;
 }) {
   const id = useId();
@@ -1359,7 +1359,7 @@ function TrafficSourcesPanel({
   signUps?: number;
   period: DashboardPeriod;
   href?: string;
-  linkComponent: React.ElementType;
+  linkComponent: "a" | React.ComponentType<React.ComponentProps<"a">>;
   className?: string;
 }) {
   const id = useId();
@@ -1446,7 +1446,7 @@ function CountriesPanel({
   shares?: DashboardShare[];
   period: DashboardPeriod;
   href?: string;
-  linkComponent: React.ElementType;
+  linkComponent: "a" | React.ComponentType<React.ComponentProps<"a">>;
   className?: string;
 }) {
   const id = useId();
@@ -1505,7 +1505,7 @@ function TopAuthorsPanel({
   authors: DashboardAuthor[];
   period: DashboardPeriod;
   href?: string;
-  linkComponent: React.ElementType;
+  linkComponent: "a" | React.ComponentType<React.ComponentProps<"a">>;
   className?: string;
 }) {
   const id = useId();
@@ -1970,7 +1970,7 @@ function GlassRoundLink({
 }: {
   href: string;
   label: string;
-  linkComponent: React.ElementType;
+  linkComponent: "a" | React.ComponentType<React.ComponentProps<"a">>;
 }) {
   return (
     <Link href={href} aria-label={label} title={label} className="dg-round size-10">
@@ -2071,7 +2071,7 @@ function GlassKpiCards({
   totals: DashboardTotal[];
   metrics: DashboardMetric[];
   period: DashboardPeriod;
-  linkComponent: React.ElementType;
+  linkComponent: "a" | React.ComponentType<React.ComponentProps<"a">>;
 }) {
   return (
     <section aria-label="Totals" className="grid grid-cols-1 gap-4 @xl:grid-cols-2 @5xl:grid-cols-4 @5xl:gap-5">
@@ -2534,7 +2534,7 @@ function GlassTrafficPanel({
   signUps?: number;
   period: DashboardPeriod;
   href?: string;
-  linkComponent: React.ElementType;
+  linkComponent: "a" | React.ComponentType<React.ComponentProps<"a">>;
   className?: string;
 }) {
   const id = useId();
@@ -2627,7 +2627,7 @@ function GlassCountriesPanel({
   shares?: DashboardShare[];
   period: DashboardPeriod;
   href?: string;
-  linkComponent: React.ElementType;
+  linkComponent: "a" | React.ComponentType<React.ComponentProps<"a">>;
   className?: string;
 }) {
   const id = useId();
@@ -2750,7 +2750,7 @@ function GlassPaymentsPanel({
   payments: DashboardPayment[];
   now: Date | null;
   href?: string;
-  linkComponent: React.ElementType;
+  linkComponent: "a" | React.ComponentType<React.ComponentProps<"a">>;
   className?: string;
 }) {
   const id = useId();
@@ -3109,7 +3109,7 @@ function GlassStageRow({
   item: TimedActivity;
   now: Date | null;
   anchor: string;
-  linkComponent: React.ElementType;
+  linkComponent: "a" | React.ComponentType<React.ComponentProps<"a">>;
 }) {
   const type = ACTIVITY_TYPES[item.type];
   const Icon = type.icon;
@@ -3246,7 +3246,7 @@ function GlassActivityPanel({
   now: Date | null;
   href?: string;
   shortcuts: DashboardShortcut[];
-  linkComponent: React.ElementType;
+  linkComponent: "a" | React.ComponentType<React.ComponentProps<"a">>;
   className?: string;
 }) {
   const id = useId();
@@ -3427,7 +3427,7 @@ function GlassDashboard({
   activity: DashboardActivity[];
   shortcuts: DashboardShortcut[];
   links: DashboardLinks;
-  linkComponent: React.ElementType;
+  linkComponent: "a" | React.ComponentType<React.ComponentProps<"a">>;
   period: DashboardPeriod;
   onPeriodChange: (period: DashboardPeriod) => void;
   onExport: () => void;
@@ -3536,7 +3536,7 @@ function LiquidGlassDashboard({
   activity: DashboardActivity[];
   shortcuts: DashboardShortcut[];
   links: DashboardLinks;
-  linkComponent: React.ElementType;
+  linkComponent: "a" | React.ComponentType<React.ComponentProps<"a">>;
   period: DashboardPeriod;
   onPeriodChange: (period: DashboardPeriod) => void;
   onExport: () => void;

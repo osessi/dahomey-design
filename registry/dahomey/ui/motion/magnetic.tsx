@@ -1,9 +1,10 @@
 "use client";
 
-import { motion, useReducedMotion, useSpring, type MotionValue } from "motion/react";
+import { motion, useSpring, type MotionValue } from "motion/react";
 import * as React from "react";
 import { cn } from "@/lib/utils";
 import { SPRING } from "@/components/dahomey/motion/motion-tokens";
+import { usePrefersReducedMotion } from "@/components/dahomey/motion/use-in-view";
 
 export type MagneticProps = {
   children: React.ReactNode;
@@ -30,7 +31,7 @@ const clamp = (v: number, m: number) => Math.max(-m, Math.min(m, v));
  * motion get the element as is.
  */
 export function Magnetic({ children, strength = 0.35, depth = 0.15, field = 24, max = 14, className }: MagneticProps) {
-  const reduced = useReducedMotion() ?? false;
+  const reduced = usePrefersReducedMotion();
   const x = useSpring(0, SPRING.magnet);
   const y = useSpring(0, SPRING.magnet);
   const ix = useSpring(0, SPRING.magnet);

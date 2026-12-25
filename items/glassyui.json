@@ -1,0 +1,1258 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dahomey",
+  "homepage": "https://design.dahomey.dev",
+  "items": [
+    {
+      "name": "glassy-provider",
+      "type": "registry:ui",
+      "title": "Glass Provider",
+      "description": "Sets the theme and accessibility preferences that every Glassy UI component follows.",
+      "files": [
+        {
+          "path": "registry/dahomey/glassyui/glass-provider.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/glassyui/glass-provider.tsx"
+        },
+        {
+          "path": "registry/dahomey/glassyui/liquid-filters.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/glassyui/liquid-filters.tsx"
+        },
+        {
+          "path": "registry/dahomey/glassyui/lib/preferences.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/glassyui/lib/preferences.ts"
+        },
+        {
+          "path": "registry/dahomey/glassyui/styles/liquid.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/glassyui/styles/liquid.css"
+        }
+      ],
+      "meta": {
+        "title": "Glass Provider",
+        "description": "Sets the theme and accessibility preferences that every Glassy UI component follows.",
+        "category": "composants",
+        "source": "glassyui",
+        "family": "surfaces",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Glassy UI contributors",
+        "review": [
+          "glass"
+        ]
+      }
+    },
+    {
+      "name": "glassy-surface",
+      "type": "registry:ui",
+      "title": "Surface de verre réfractante",
+      "description": "Le matériau nu : une dalle de verre qui floute et, dans Chromium, courbe le décor sur ses bords. Un bouton passe de la réfraction douce à la forte.",
+      "dependencies": [
+        "clsx"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/glassy-provider.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/glassyui/glass-surface.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/glassyui/glass-surface.tsx"
+        },
+        {
+          "path": "registry/dahomey/glassyui/lib/merge-refs.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/glassyui/lib/merge-refs.ts"
+        },
+        {
+          "path": "registry/dahomey/glassyui/lib/refraction-map.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/glassyui/lib/refraction-map.ts"
+        },
+        {
+          "path": "registry/dahomey/glassyui/lib/slab-optics.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/glassyui/lib/slab-optics.ts"
+        },
+        {
+          "path": "registry/dahomey/glassyui/lib/use-refraction-filter.tsx",
+          "type": "registry:hook",
+          "target": "@components/dahomey/glassyui/lib/use-refraction-filter.tsx"
+        },
+        {
+          "path": "registry/dahomey/glassyui/lib/scene-context.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/glassyui/lib/scene-context.ts"
+        }
+      ],
+      "meta": {
+        "title": "Surface de verre réfractante",
+        "description": "Le matériau nu : une dalle de verre qui floute et, dans Chromium, courbe le décor sur ses bords. Un bouton passe de la réfraction douce à la forte.",
+        "category": "composants",
+        "source": "glassyui",
+        "family": "surfaces",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Glassy UI contributors",
+        "review": [
+          "canvas colours"
+        ]
+      }
+    },
+    {
+      "name": "glassy-button",
+      "type": "registry:ui",
+      "title": "Boutons en verre",
+      "description": "Deux boutons de verre : un neutre et un « prononcé », teinté de la couleur principale.",
+      "dependencies": [
+        "@radix-ui/react-slot",
+        "clsx"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/glassy-provider.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/glassyui/glass-button.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/glassyui/glass-button.tsx"
+        },
+        {
+          "path": "registry/dahomey/glassyui/lib/merge-refs.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/glassyui/lib/merge-refs.ts"
+        },
+        {
+          "path": "registry/dahomey/glassyui/lib/refraction-map.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/glassyui/lib/refraction-map.ts"
+        },
+        {
+          "path": "registry/dahomey/glassyui/lib/slab-optics.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/glassyui/lib/slab-optics.ts"
+        },
+        {
+          "path": "registry/dahomey/glassyui/lib/use-refraction-filter.tsx",
+          "type": "registry:hook",
+          "target": "@components/dahomey/glassyui/lib/use-refraction-filter.tsx"
+        },
+        {
+          "path": "registry/dahomey/glassyui/lib/scene-context.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/glassyui/lib/scene-context.ts"
+        }
+      ],
+      "meta": {
+        "title": "Boutons en verre",
+        "description": "Deux boutons de verre : un neutre et un « prononcé », teinté de la couleur principale.",
+        "category": "composants",
+        "source": "glassyui",
+        "family": "controles",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Glassy UI contributors",
+        "review": [
+          "canvas colours"
+        ]
+      }
+    },
+    {
+      "name": "glassy-panel",
+      "type": "registry:ui",
+      "title": "Panneau de verre",
+      "description": "Un conteneur en verre en forme de panneau, de carte ou de pilule, qu'on peut mettre en relief.",
+      "dependencies": [
+        "clsx"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/glassy-surface.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/glassyui/glass-panel.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/glassyui/glass-panel.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Panneau de verre",
+        "description": "Un conteneur en verre en forme de panneau, de carte ou de pilule, qu'on peut mettre en relief.",
+        "category": "composants",
+        "source": "glassyui",
+        "family": "surfaces",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Glassy UI contributors"
+      }
+    },
+    {
+      "name": "glassy-header",
+      "type": "registry:ui",
+      "title": "En-tête de site en verre",
+      "description": "Une barre d'en-tête de verre clair qui courbe la page sur ses bords, avec marque, liens et bouton.",
+      "dependencies": [
+        "clsx"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/glassy-surface.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/glassyui/glass-header.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/glassyui/glass-header.tsx"
+        },
+        {
+          "path": "registry/dahomey/glassyui/lib/merge-refs.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/glassyui/lib/merge-refs.ts"
+        },
+        {
+          "path": "registry/dahomey/glassyui/lib/liquid-motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/glassyui/lib/liquid-motion.ts"
+        },
+        {
+          "path": "registry/dahomey/glassyui/styles/header.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/glassyui/styles/header.css"
+        }
+      ],
+      "meta": {
+        "title": "En-tête de site en verre",
+        "description": "Une barre d'en-tête de verre clair qui courbe la page sur ses bords, avec marque, liens et bouton.",
+        "category": "composants",
+        "source": "glassyui",
+        "family": "navigation",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Glassy UI contributors"
+      }
+    },
+    {
+      "name": "glassy-input",
+      "type": "registry:ui",
+      "title": "Champ de saisie en verre",
+      "description": "Un formulaire court dont le champ est une gélule de verre, avec étiquette et état d'erreur.",
+      "dependencies": [
+        "clsx"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/glassy-provider.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/glassyui/glass-input.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/glassyui/glass-input.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Champ de saisie en verre",
+        "description": "Un formulaire court dont le champ est une gélule de verre, avec étiquette et état d'erreur.",
+        "category": "composants",
+        "source": "glassyui",
+        "family": "controles",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Glassy UI contributors"
+      }
+    },
+    {
+      "name": "glassy-checkbox",
+      "type": "registry:ui",
+      "title": "Cases à cocher en verre",
+      "description": "Des cases à cocher en verre réunies sous une case parente, qui passe par l'état mixte.",
+      "dependencies": [
+        "@radix-ui/react-checkbox",
+        "clsx"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/glassy-provider.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/glassyui/glass-checkbox.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/glassyui/glass-checkbox.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Cases à cocher en verre",
+        "description": "Des cases à cocher en verre réunies sous une case parente, qui passe par l'état mixte.",
+        "category": "composants",
+        "source": "glassyui",
+        "family": "controles",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Glassy UI contributors"
+      }
+    },
+    {
+      "name": "glassy-radio-group",
+      "type": "registry:ui",
+      "title": "Boutons radio en verre",
+      "description": "Un choix exclusif en boutons radio de verre, chaque option avec sa ligne d'explication.",
+      "dependencies": [
+        "@radix-ui/react-radio-group",
+        "clsx"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/glassy-provider.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/glassyui/glass-radio-group.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/glassyui/glass-radio-group.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Boutons radio en verre",
+        "description": "Un choix exclusif en boutons radio de verre, chaque option avec sa ligne d'explication.",
+        "category": "composants",
+        "source": "glassyui",
+        "family": "controles",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Glassy UI contributors"
+      }
+    },
+    {
+      "name": "glassy-textarea",
+      "type": "registry:ui",
+      "title": "Zone de texte en verre",
+      "description": "Une zone de texte en verre qui s'agrandit en tapant, jusqu'à cinq lignes.",
+      "dependencies": [
+        "clsx"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/glassy-provider.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/glassyui/glass-textarea.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/glassyui/glass-textarea.tsx"
+        },
+        {
+          "path": "registry/dahomey/glassyui/lib/merge-refs.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/glassyui/lib/merge-refs.ts"
+        }
+      ],
+      "meta": {
+        "title": "Zone de texte en verre",
+        "description": "Une zone de texte en verre qui s'agrandit en tapant, jusqu'à cinq lignes.",
+        "category": "composants",
+        "source": "glassyui",
+        "family": "controles",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Glassy UI contributors"
+      }
+    },
+    {
+      "name": "glassy-select",
+      "type": "registry:ui",
+      "title": "Liste déroulante en verre",
+      "description": "Une liste déroulante groupée dont le menu est un panneau de verre qui flotte au-dessus de la page.",
+      "dependencies": [
+        "@radix-ui/react-select",
+        "clsx"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/glassy-panel.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/glassyui/glass-select.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/glassyui/glass-select.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Liste déroulante en verre",
+        "description": "Une liste déroulante groupée dont le menu est un panneau de verre qui flotte au-dessus de la page.",
+        "category": "composants",
+        "source": "glassyui",
+        "family": "controles",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Glassy UI contributors"
+      }
+    },
+    {
+      "name": "glassy-tabs",
+      "type": "registry:ui",
+      "title": "Onglets en verre",
+      "description": "Des onglets dont la pastille de verre glisse jusqu'à la section choisie, utilisables aux flèches.",
+      "dependencies": [
+        "@radix-ui/react-tabs",
+        "clsx"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/glassy-panel.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/glassyui/glass-tabs.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/glassyui/glass-tabs.tsx"
+        },
+        {
+          "path": "registry/dahomey/glassyui/lib/liquid-motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/glassyui/lib/liquid-motion.ts"
+        }
+      ],
+      "meta": {
+        "title": "Onglets en verre",
+        "description": "Des onglets dont la pastille de verre glisse jusqu'à la section choisie, utilisables aux flèches.",
+        "category": "composants",
+        "source": "glassyui",
+        "family": "fenetres",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Glassy UI contributors"
+      }
+    },
+    {
+      "name": "glassy-dialog",
+      "type": "registry:ui",
+      "title": "Glass Dialog",
+      "description": "A modal glass dialog with an overlay, a focus trap and a close button.",
+      "dependencies": [
+        "@radix-ui/react-dialog",
+        "clsx"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/glassy-panel.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/glassyui/glass-dialog.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/glassyui/glass-dialog.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Glass Dialog",
+        "description": "A modal glass dialog with an overlay, a focus trap and a close button.",
+        "category": "composants",
+        "source": "glassyui",
+        "family": "surfaces",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Glassy UI contributors"
+      }
+    },
+    {
+      "name": "glassy-popover",
+      "type": "registry:ui",
+      "title": "Bulle ancrée en verre",
+      "description": "Un petit panneau de verre ancré à son bouton, qui se ferme avec Échap ou d'un clic à côté.",
+      "dependencies": [
+        "@radix-ui/react-popover",
+        "clsx"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/glassy-panel.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/glassyui/glass-popover.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/glassyui/glass-popover.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Bulle ancrée en verre",
+        "description": "Un petit panneau de verre ancré à son bouton, qui se ferme avec Échap ou d'un clic à côté.",
+        "category": "composants",
+        "source": "glassyui",
+        "family": "fenetres",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Glassy UI contributors"
+      }
+    },
+    {
+      "name": "glassy-tooltip",
+      "type": "registry:ui",
+      "title": "Infobulle en verre",
+      "description": "Une infobulle de verre qui s'ouvre au survol et quand le bouton reçoit le focus du clavier.",
+      "dependencies": [
+        "@radix-ui/react-tooltip",
+        "clsx"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/glassy-panel.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/glassyui/glass-tooltip.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/glassyui/glass-tooltip.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Infobulle en verre",
+        "description": "Une infobulle de verre qui s'ouvre au survol et quand le bouton reçoit le focus du clavier.",
+        "category": "composants",
+        "source": "glassyui",
+        "family": "fenetres",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Glassy UI contributors"
+      }
+    },
+    {
+      "name": "glassy-toast",
+      "type": "registry:ui",
+      "title": "Glass Toast",
+      "description": "A glass notification for brief updates that screen readers announce.",
+      "dependencies": [
+        "@radix-ui/react-toast",
+        "clsx"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/glassy-panel.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/glassyui/glass-toast.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/glassyui/glass-toast.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Glass Toast",
+        "description": "A glass notification for brief updates that screen readers announce.",
+        "category": "composants",
+        "source": "glassyui",
+        "family": "surfaces",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Glassy UI contributors"
+      }
+    },
+    {
+      "name": "glassy-accordion",
+      "type": "registry:ui",
+      "title": "Accordéon en verre",
+      "description": "Des sections repliables posées sur du verre, qui s'ouvrent en douceur une à la fois.",
+      "dependencies": [
+        "@radix-ui/react-accordion",
+        "clsx"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/glassy-panel.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/glassyui/glass-accordion.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/glassyui/glass-accordion.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Accordéon en verre",
+        "description": "Des sections repliables posées sur du verre, qui s'ouvrent en douceur une à la fois.",
+        "category": "composants",
+        "source": "glassyui",
+        "family": "fenetres",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Glassy UI contributors"
+      }
+    },
+    {
+      "name": "glassy-switch",
+      "type": "registry:ui",
+      "title": "Interrupteurs en verre",
+      "description": "Des interrupteurs dont le bouton devient du verre clair sous le doigt.",
+      "dependencies": [
+        "@radix-ui/react-switch",
+        "clsx"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/glassy-provider.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/glassyui/glass-switch.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/glassyui/glass-switch.tsx"
+        },
+        {
+          "path": "registry/dahomey/glassyui/lib/merge-refs.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/glassyui/lib/merge-refs.ts"
+        },
+        {
+          "path": "registry/dahomey/glassyui/lib/liquid-motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/glassyui/lib/liquid-motion.ts"
+        },
+        {
+          "path": "registry/dahomey/glassyui/lib/refraction-map.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/glassyui/lib/refraction-map.ts"
+        },
+        {
+          "path": "registry/dahomey/glassyui/lib/slab-optics.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/glassyui/lib/slab-optics.ts"
+        },
+        {
+          "path": "registry/dahomey/glassyui/lib/use-refraction-filter.tsx",
+          "type": "registry:hook",
+          "target": "@components/dahomey/glassyui/lib/use-refraction-filter.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Interrupteurs en verre",
+        "description": "Des interrupteurs dont le bouton devient du verre clair sous le doigt.",
+        "category": "composants",
+        "source": "glassyui",
+        "family": "controles",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Glassy UI contributors",
+        "review": [
+          "canvas colours"
+        ]
+      }
+    },
+    {
+      "name": "glassy-slider",
+      "type": "registry:ui",
+      "title": "Curseur de volume en verre",
+      "description": "Un curseur dont le bouton se change en lentille de verre pendant qu'on le tire.",
+      "dependencies": [
+        "@radix-ui/react-slider",
+        "clsx"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/glassy-provider.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/glassyui/glass-slider.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/glassyui/glass-slider.tsx"
+        },
+        {
+          "path": "registry/dahomey/glassyui/lib/merge-refs.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/glassyui/lib/merge-refs.ts"
+        },
+        {
+          "path": "registry/dahomey/glassyui/lib/liquid-motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/glassyui/lib/liquid-motion.ts"
+        }
+      ],
+      "meta": {
+        "title": "Curseur de volume en verre",
+        "description": "Un curseur dont le bouton se change en lentille de verre pendant qu'on le tire.",
+        "category": "composants",
+        "source": "glassyui",
+        "family": "controles",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Glassy UI contributors"
+      }
+    },
+    {
+      "name": "glassy-segmented-control",
+      "type": "registry:ui",
+      "title": "Contrôle segmenté en verre",
+      "description": "Des segments dont l'indicateur de verre glisse d'un choix à l'autre.",
+      "dependencies": [
+        "@radix-ui/react-radio-group",
+        "clsx"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/glassy-provider.json",
+        "https://design.dahomey.dev/r/glassy-panel.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/glassyui/glass-segmented-control.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/glassyui/glass-segmented-control.tsx"
+        },
+        {
+          "path": "registry/dahomey/glassyui/lib/merge-refs.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/glassyui/lib/merge-refs.ts"
+        },
+        {
+          "path": "registry/dahomey/glassyui/lib/liquid-motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/glassyui/lib/liquid-motion.ts"
+        }
+      ],
+      "meta": {
+        "title": "Contrôle segmenté en verre",
+        "description": "Des segments dont l'indicateur de verre glisse d'un choix à l'autre.",
+        "category": "composants",
+        "source": "glassyui",
+        "family": "controles",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Glassy UI contributors"
+      }
+    },
+    {
+      "name": "glassy-badge",
+      "type": "registry:ui",
+      "title": "Badges en verre",
+      "description": "Des badges en verre teinté dans cinq tons, avec ou sans pastille d'état.",
+      "dependencies": [
+        "clsx"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/glassy-provider.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/glassyui/glass-badge.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/glassyui/glass-badge.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Badges en verre",
+        "description": "Des badges en verre teinté dans cinq tons, avec ou sans pastille d'état.",
+        "category": "composants",
+        "source": "glassyui",
+        "family": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Glassy UI contributors"
+      }
+    },
+    {
+      "name": "glassy-progress",
+      "type": "registry:ui",
+      "title": "Glass Progress",
+      "description": "A glass progress bar for known values, with a sweeping state for unknown lengths.",
+      "dependencies": [
+        "clsx"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/glassy-provider.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/glassyui/glass-progress.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/glassyui/glass-progress.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Glass Progress",
+        "description": "A glass progress bar for known values, with a sweeping state for unknown lengths.",
+        "category": "composants",
+        "source": "glassyui",
+        "family": "surfaces",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Glassy UI contributors"
+      }
+    },
+    {
+      "name": "glassy-skeleton",
+      "type": "registry:ui",
+      "title": "Squelettes de chargement en verre",
+      "description": "Des squelettes en verre qui réservent la place d'un profil, puis laissent paraître le contenu chargé.",
+      "dependencies": [
+        "clsx"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/glassy-provider.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/glassyui/glass-skeleton.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/glassyui/glass-skeleton.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Squelettes de chargement en verre",
+        "description": "Des squelettes en verre qui réservent la place d'un profil, puis laissent paraître le contenu chargé.",
+        "category": "composants",
+        "source": "glassyui",
+        "family": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Glassy UI contributors"
+      }
+    },
+    {
+      "name": "glassy-alert",
+      "type": "registry:ui",
+      "title": "Alertes en verre",
+      "description": "Quatre alertes en verre teinté : information, succès, avertissement et erreur, qu'on peut fermer.",
+      "dependencies": [
+        "clsx"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/glassy-provider.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/glassyui/glass-alert.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/glassyui/glass-alert.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Alertes en verre",
+        "description": "Quatre alertes en verre teinté : information, succès, avertissement et erreur, qu'on peut fermer.",
+        "category": "composants",
+        "source": "glassyui",
+        "family": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Glassy UI contributors"
+      }
+    },
+    {
+      "name": "glassy-avatar",
+      "type": "registry:ui",
+      "title": "Avatars en verre",
+      "description": "Des avatars à initiales posés sur un disque de verre, avec pastille de présence, seuls ou en groupe.",
+      "dependencies": [
+        "@radix-ui/react-avatar",
+        "clsx"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/glassy-provider.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/glassyui/glass-avatar.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/glassyui/glass-avatar.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Avatars en verre",
+        "description": "Des avatars à initiales posés sur un disque de verre, avec pastille de présence, seuls ou en groupe.",
+        "category": "composants",
+        "source": "glassyui",
+        "family": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Glassy UI contributors"
+      }
+    },
+    {
+      "name": "glassy-kbd",
+      "type": "registry:ui",
+      "title": "Touches de clavier en verre",
+      "description": "Des raccourcis clavier dessinés en petites touches de verre, alignés dans une liste.",
+      "dependencies": [
+        "clsx"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/glassy-provider.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/glassyui/glass-kbd.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/glassyui/glass-kbd.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Touches de clavier en verre",
+        "description": "Des raccourcis clavier dessinés en petites touches de verre, alignés dans une liste.",
+        "category": "composants",
+        "source": "glassyui",
+        "family": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Glassy UI contributors"
+      }
+    },
+    {
+      "name": "glassy-scroll-area",
+      "type": "registry:ui",
+      "title": "Zone défilante en verre",
+      "description": "Une liste qui défile dans un panneau de verre, avec une barre fine qui apparaît au survol.",
+      "dependencies": [
+        "@radix-ui/react-scroll-area",
+        "clsx"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/glassy-provider.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/glassyui/glass-scroll-area.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/glassyui/glass-scroll-area.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Zone défilante en verre",
+        "description": "Une liste qui défile dans un panneau de verre, avec une barre fine qui apparaît au survol.",
+        "category": "composants",
+        "source": "glassyui",
+        "family": "affichage",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Glassy UI contributors"
+      }
+    },
+    {
+      "name": "glassy-dock",
+      "type": "registry:ui",
+      "title": "Glass Dock",
+      "description": "A row of app icons on a glass shelf, with labels on hover and focus.",
+      "dependencies": [
+        "@radix-ui/react-slot",
+        "clsx"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/glassy-surface.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/glassyui/glass-dock.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/glassyui/glass-dock.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Glass Dock",
+        "description": "A row of app icons on a glass shelf, with labels on hover and focus.",
+        "category": "composants",
+        "source": "glassyui",
+        "family": "surfaces",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Glassy UI contributors"
+      }
+    },
+    {
+      "name": "glassy-breadcrumb",
+      "type": "registry:ui",
+      "title": "Fil d'Ariane en verre",
+      "description": "Un fil d'Ariane posé sur une pilule de verre, avec un menu pour les niveaux masqués.",
+      "dependencies": [
+        "@radix-ui/react-slot",
+        "clsx"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/glassy-provider.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/glassyui/glass-breadcrumb.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/glassyui/glass-breadcrumb.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Fil d'Ariane en verre",
+        "description": "Un fil d'Ariane posé sur une pilule de verre, avec un menu pour les niveaux masqués.",
+        "category": "composants",
+        "source": "glassyui",
+        "family": "navigation",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Glassy UI contributors"
+      }
+    },
+    {
+      "name": "glassy-pagination",
+      "type": "registry:ui",
+      "title": "Pagination en verre",
+      "description": "Une pagination posée sur une pilule de verre, avec page courante, points de suite et flèches.",
+      "dependencies": [
+        "clsx"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/glassy-provider.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/glassyui/glass-pagination.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/glassyui/glass-pagination.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Pagination en verre",
+        "description": "Une pagination posée sur une pilule de verre, avec page courante, points de suite et flèches.",
+        "category": "composants",
+        "source": "glassyui",
+        "family": "navigation",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Glassy UI contributors"
+      }
+    },
+    {
+      "name": "glassy-sheet",
+      "type": "registry:ui",
+      "title": "Panneau du bas en verre",
+      "description": "Un panneau de verre qui monte du bas de l'écran et se ferme en tirant sa poignée.",
+      "dependencies": [
+        "@radix-ui/react-dialog",
+        "clsx"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/glassy-panel.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/glassyui/glass-sheet.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/glassyui/glass-sheet.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Panneau du bas en verre",
+        "description": "Un panneau de verre qui monte du bas de l'écran et se ferme en tirant sa poignée.",
+        "category": "composants",
+        "source": "glassyui",
+        "family": "fenetres",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Glassy UI contributors"
+      }
+    },
+    {
+      "name": "glassy-menu",
+      "type": "registry:ui",
+      "title": "Menu déroulant en verre",
+      "description": "Un menu de verre avec raccourcis clavier, case à cocher, choix exclusifs et action de suppression.",
+      "dependencies": [
+        "@radix-ui/react-dropdown-menu",
+        "clsx"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/glassy-panel.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/glassyui/glass-menu.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/glassyui/glass-menu.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Menu déroulant en verre",
+        "description": "Un menu de verre avec raccourcis clavier, case à cocher, choix exclusifs et action de suppression.",
+        "category": "composants",
+        "source": "glassyui",
+        "family": "fenetres",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Glassy UI contributors"
+      }
+    },
+    {
+      "name": "glassy-command",
+      "type": "registry:ui",
+      "title": "Palette de commandes en verre",
+      "description": "Une palette de commandes en verre avec recherche, groupes et raccourcis, ouverte depuis un bouton.",
+      "dependencies": [
+        "@radix-ui/react-dialog",
+        "clsx",
+        "cmdk"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/glassy-panel.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/glassyui/glass-command.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/glassyui/glass-command.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Palette de commandes en verre",
+        "description": "Une palette de commandes en verre avec recherche, groupes et raccourcis, ouverte depuis un bouton.",
+        "category": "composants",
+        "source": "glassyui",
+        "family": "fenetres",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Glassy UI contributors"
+      }
+    },
+    {
+      "name": "glassy-lens",
+      "type": "registry:ui",
+      "title": "Loupe de verre déplaçable",
+      "description": "Une lentille épaisse qui grossit ce qu'elle survole ; on la fait glisser sur le contenu.",
+      "dependencies": [
+        "clsx"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/glassy-surface.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/glassyui/glass-lens.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/glassyui/glass-lens.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Loupe de verre déplaçable",
+        "description": "Une lentille épaisse qui grossit ce qu'elle survole ; on la fait glisser sur le contenu.",
+        "category": "composants",
+        "source": "glassyui",
+        "family": "surfaces",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Glassy UI contributors"
+      }
+    },
+    {
+      "name": "glassy-scene",
+      "type": "registry:ui",
+      "title": "Scène de gouttes de verre",
+      "description": "Une scène où des gouttes de verre liquide fusionnent et se séparent autour d'un panneau.",
+      "dependencies": [
+        "clsx"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/glassy-provider.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/glassyui/glass-scene.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/glassyui/glass-scene.tsx"
+        },
+        {
+          "path": "registry/dahomey/glassyui/lib/merge-refs.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/glassyui/lib/merge-refs.ts"
+        },
+        {
+          "path": "registry/dahomey/glassyui/lib/scene-context.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/glassyui/lib/scene-context.ts"
+        },
+        {
+          "path": "registry/dahomey/glassyui/lib/scene-renderer.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/glassyui/lib/scene-renderer.ts"
+        },
+        {
+          "path": "registry/dahomey/glassyui/lib/slab-optics.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/glassyui/lib/slab-optics.ts"
+        },
+        {
+          "path": "registry/dahomey/glassyui/lib/liquid-motion.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/glassyui/lib/liquid-motion.ts"
+        }
+      ],
+      "meta": {
+        "title": "Scène de gouttes de verre",
+        "description": "Une scène où des gouttes de verre liquide fusionnent et se séparent autour d'un panneau.",
+        "category": "composants",
+        "source": "glassyui",
+        "family": "surfaces",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Glassy UI contributors",
+        "review": [
+          "canvas colours"
+        ]
+      }
+    },
+    {
+      "name": "glassy-logo-reveal",
+      "type": "registry:ui",
+      "title": "Révélation de logo en verre",
+      "description": "Une boule de verre épais gonfle autour d'une marque, devient une tuile puis s'efface pour laisser la marque nette.",
+      "dependencies": [
+        "clsx"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/glassyui/glass-logo-reveal.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/glassyui/glass-logo-reveal.tsx"
+        },
+        {
+          "path": "registry/dahomey/glassyui/lib/logo-reveal-renderer.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/glassyui/lib/logo-reveal-renderer.ts"
+        },
+        {
+          "path": "registry/dahomey/glassyui/styles/logo-reveal.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/glassyui/styles/logo-reveal.css"
+        }
+      ],
+      "meta": {
+        "title": "Révélation de logo en verre",
+        "description": "Une boule de verre épais gonfle autour d'une marque, devient une tuile puis s'efface pour laisser la marque nette.",
+        "category": "composants",
+        "source": "glassyui",
+        "family": "surfaces",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-08",
+        "licence": "MIT, Copyright (c) 2026 Glassy UI contributors",
+        "review": [
+          "canvas colours"
+        ]
+      }
+    }
+  ]
+}

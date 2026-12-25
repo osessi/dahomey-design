@@ -1,9 +1,9 @@
 "use client";
 
-import { motion, useReducedMotion } from "motion/react";
+import { motion } from "motion/react";
 import * as React from "react";
 import { DISTANCE, DURATION, EASE } from "@/components/dahomey/motion/motion-tokens";
-import { useInView } from "@/components/dahomey/motion/use-in-view";
+import { useInView, usePrefersReducedMotion } from "@/components/dahomey/motion/use-in-view";
 
 export type RevealDirection = "up" | "down" | "left" | "right" | "none";
 
@@ -49,7 +49,7 @@ export function Reveal({
   ...props
 }: RevealProps) {
   const ref = React.useRef<HTMLDivElement>(null);
-  const reduced = useReducedMotion() ?? false;
+  const reduced = usePrefersReducedMotion();
   const { seen, visible } = useInView(ref, { threshold });
   const shown = repeat ? visible : seen;
   const hidden = { opacity: 0, ...OFFSET[direction](distance), ...(blur ? { filter: "blur(6px)" } : {}) };

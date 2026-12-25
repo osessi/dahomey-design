@@ -1,0 +1,499 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dahomey",
+  "homepage": "https://design.dahomey.dev",
+  "items": [
+    {
+      "name": "crenspire-button",
+      "type": "registry:ui",
+      "title": "Button",
+      "description": "Displays a button or a component that looks like a button with glassy variants.",
+      "dependencies": [
+        "@radix-ui/react-slot",
+        "class-variance-authority",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/crenspire/lib/material.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/crenspire/lib/material.css"
+        },
+        {
+          "path": "registry/dahomey/crenspire/lib/material.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/crenspire/lib/material.ts"
+        },
+        {
+          "path": "registry/dahomey/crenspire/button.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/crenspire/button.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Button",
+        "description": "Displays a button or a component that looks like a button with glassy variants.",
+        "category": "composants",
+        "source": "crenspire",
+        "family": "saisie",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) Crenspire Technologies"
+      }
+    },
+    {
+      "name": "crenspire-card",
+      "type": "registry:ui",
+      "title": "Card",
+      "description": "Displays a card with optional glassy variant.",
+      "dependencies": [
+        "class-variance-authority",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/crenspire/lib/material.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/crenspire/lib/material.css"
+        },
+        {
+          "path": "registry/dahomey/crenspire/lib/material.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/crenspire/lib/material.ts"
+        },
+        {
+          "path": "registry/dahomey/crenspire/card.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/crenspire/card.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Card",
+        "description": "Displays a card with optional glassy variant.",
+        "category": "composants",
+        "source": "crenspire",
+        "family": "saisie",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) Crenspire Technologies"
+      }
+    },
+    {
+      "name": "crenspire-popover",
+      "type": "registry:ui",
+      "title": "Popover",
+      "description": "Displays rich content in a portal, triggered by a button with optional glassy variant.",
+      "dependencies": [
+        "@radix-ui/react-popover",
+        "class-variance-authority",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/crenspire/lib/material.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/crenspire/lib/material.css"
+        },
+        {
+          "path": "registry/dahomey/crenspire/lib/material.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/crenspire/lib/material.ts"
+        },
+        {
+          "path": "registry/dahomey/crenspire/popover.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/crenspire/popover.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Popover",
+        "description": "Displays rich content in a portal, triggered by a button with optional glassy variant.",
+        "category": "composants",
+        "source": "crenspire",
+        "family": "saisie",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) Crenspire Technologies"
+      }
+    },
+    {
+      "name": "crenspire-calendar",
+      "type": "registry:ui",
+      "title": "Calendar",
+      "description": "A date field component that allows users to enter and edit date.",
+      "dependencies": [
+        "class-variance-authority",
+        "clsx",
+        "date-fns",
+        "lucide-react",
+        "react-day-picker",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/crenspire-button.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/crenspire/lib/material.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/crenspire/lib/material.css"
+        },
+        {
+          "path": "registry/dahomey/crenspire/lib/material.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/crenspire/lib/material.ts"
+        },
+        {
+          "path": "registry/dahomey/crenspire/calendar.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/crenspire/calendar.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Calendar",
+        "description": "A date field component that allows users to enter and edit date.",
+        "category": "composants",
+        "source": "crenspire",
+        "family": "saisie",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) Crenspire Technologies"
+      }
+    },
+    {
+      "name": "crenspire-chart",
+      "type": "registry:ui",
+      "title": "Graphique en barres sur verre",
+      "description": "Deux séries de barres par mois sur une plaque de verre, avec le détail du mois au survol.",
+      "dependencies": [
+        "class-variance-authority",
+        "clsx",
+        "recharts",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/crenspire/lib/material.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/crenspire/lib/material.css"
+        },
+        {
+          "path": "registry/dahomey/crenspire/lib/material.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/crenspire/lib/material.ts"
+        },
+        {
+          "path": "registry/dahomey/crenspire/chart.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/crenspire/chart.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Graphique en barres sur verre",
+        "description": "Deux séries de barres par mois sur une plaque de verre, avec le détail du mois au survol.",
+        "category": "composants",
+        "source": "crenspire",
+        "family": "contenu",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) Crenspire Technologies"
+      }
+    },
+    {
+      "name": "crenspire-hover-card",
+      "type": "registry:ui",
+      "title": "Carte au survol en verre",
+      "description": "Une petite carte de verre qui s'ouvre au survol d'un lien pour présenter ce qu'il y a derrière.",
+      "dependencies": [
+        "@radix-ui/react-hover-card",
+        "class-variance-authority",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/crenspire/lib/material.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/crenspire/lib/material.css"
+        },
+        {
+          "path": "registry/dahomey/crenspire/lib/material.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/crenspire/lib/material.ts"
+        },
+        {
+          "path": "registry/dahomey/crenspire/hover-card.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/crenspire/hover-card.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Carte au survol en verre",
+        "description": "Une petite carte de verre qui s'ouvre au survol d'un lien pour présenter ce qu'il y a derrière.",
+        "category": "composants",
+        "source": "crenspire",
+        "family": "menus",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) Crenspire Technologies"
+      }
+    },
+    {
+      "name": "crenspire-input-otp",
+      "type": "registry:ui",
+      "title": "Code à six cases en verre",
+      "description": "Six pastilles de verre pour saisir un code reçu par message, avec collage du code entier et case active cerclée.",
+      "dependencies": [
+        "class-variance-authority",
+        "clsx",
+        "input-otp",
+        "lucide-react",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/crenspire/lib/material.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/crenspire/lib/material.css"
+        },
+        {
+          "path": "registry/dahomey/crenspire/lib/material.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/crenspire/lib/material.ts"
+        },
+        {
+          "path": "registry/dahomey/crenspire/input-otp.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/crenspire/input-otp.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Code à six cases en verre",
+        "description": "Six pastilles de verre pour saisir un code reçu par message, avec collage du code entier et case active cerclée.",
+        "category": "composants",
+        "source": "crenspire",
+        "family": "saisie",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) Crenspire Technologies"
+      }
+    },
+    {
+      "name": "crenspire-navigation-menu",
+      "type": "registry:ui",
+      "title": "Menu de navigation en verre",
+      "description": "Une barre de navigation en verre dont une entrée déplie un panneau dépoli avec titres et descriptions.",
+      "dependencies": [
+        "@radix-ui/react-navigation-menu",
+        "class-variance-authority",
+        "clsx",
+        "lucide-react",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/crenspire/lib/material.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/crenspire/lib/material.css"
+        },
+        {
+          "path": "registry/dahomey/crenspire/lib/material.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/crenspire/lib/material.ts"
+        },
+        {
+          "path": "registry/dahomey/crenspire/navigation-menu.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/crenspire/navigation-menu.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Menu de navigation en verre",
+        "description": "Une barre de navigation en verre dont une entrée déplie un panneau dépoli avec titres et descriptions.",
+        "category": "composants",
+        "source": "crenspire",
+        "family": "menus",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) Crenspire Technologies"
+      }
+    },
+    {
+      "name": "crenspire-table",
+      "type": "registry:ui",
+      "title": "Tableau en verre",
+      "description": "Un tableau à colonnes posé sur une plaque de verre dépoli, avec lignes séparées et survol.",
+      "dependencies": [
+        "class-variance-authority",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/crenspire/lib/material.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/crenspire/lib/material.css"
+        },
+        {
+          "path": "registry/dahomey/crenspire/lib/material.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/crenspire/lib/material.ts"
+        },
+        {
+          "path": "registry/dahomey/crenspire/table.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/crenspire/table.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Tableau en verre",
+        "description": "Un tableau à colonnes posé sur une plaque de verre dépoli, avec lignes séparées et survol.",
+        "category": "composants",
+        "source": "crenspire",
+        "family": "contenu",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) Crenspire Technologies"
+      }
+    },
+    {
+      "name": "crenspire-empty-state",
+      "type": "registry:ui",
+      "title": "État vide en verre",
+      "description": "Un panneau de verre pour une liste encore vide : icône, titre, phrase d'aide et bouton.",
+      "dependencies": [
+        "class-variance-authority",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/crenspire/lib/material.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/crenspire/lib/material.css"
+        },
+        {
+          "path": "registry/dahomey/crenspire/lib/material.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/crenspire/lib/material.ts"
+        },
+        {
+          "path": "registry/dahomey/crenspire/empty-state.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/crenspire/empty-state.tsx"
+        }
+      ],
+      "meta": {
+        "title": "État vide en verre",
+        "description": "Un panneau de verre pour une liste encore vide : icône, titre, phrase d'aide et bouton.",
+        "category": "composants",
+        "source": "crenspire",
+        "family": "contenu",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) Crenspire Technologies"
+      }
+    },
+    {
+      "name": "crenspire-date-picker-input",
+      "type": "registry:ui",
+      "title": "Choix de date en verre",
+      "description": "Un bouton de verre qui affiche la date choisie et ouvre un calendrier mensuel dans un panneau dépoli.",
+      "dependencies": [
+        "class-variance-authority",
+        "clsx",
+        "date-fns",
+        "lucide-react",
+        "react-day-picker",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/crenspire-button.json",
+        "https://design.dahomey.dev/r/crenspire-calendar.json",
+        "https://design.dahomey.dev/r/crenspire-popover.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/crenspire/lib/material.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/crenspire/lib/material.css"
+        },
+        {
+          "path": "registry/dahomey/crenspire/lib/material.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/crenspire/lib/material.ts"
+        },
+        {
+          "path": "registry/dahomey/crenspire/date-picker-input.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/crenspire/date-picker-input.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Choix de date en verre",
+        "description": "Un bouton de verre qui affiche la date choisie et ouvre un calendrier mensuel dans un panneau dépoli.",
+        "category": "composants",
+        "source": "crenspire",
+        "family": "saisie",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) Crenspire Technologies"
+      }
+    },
+    {
+      "name": "crenspire-context-menu",
+      "type": "registry:ui",
+      "title": "Menu du clic droit en verre",
+      "description": "Un menu de verre dépoli qui s'ouvre au clic droit sur une carte, avec titre, séparateurs et sous-menus possibles.",
+      "dependencies": [
+        "@radix-ui/react-context-menu",
+        "class-variance-authority",
+        "clsx",
+        "lucide-react",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/crenspire/lib/material.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/crenspire/lib/material.css"
+        },
+        {
+          "path": "registry/dahomey/crenspire/lib/material.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/crenspire/lib/material.ts"
+        },
+        {
+          "path": "registry/dahomey/crenspire/context-menu.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/crenspire/context-menu.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Menu du clic droit en verre",
+        "description": "Un menu de verre dépoli qui s'ouvre au clic droit sur une carte, avec titre, séparateurs et sous-menus possibles.",
+        "category": "composants",
+        "source": "crenspire",
+        "family": "menus",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) Crenspire Technologies"
+      }
+    }
+  ]
+}

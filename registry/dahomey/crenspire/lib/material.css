@@ -1,0 +1,65 @@
+/*
+ * Glass UI (Crenspire), lib/material.css, from Glass UI (Crenspire) (https://glass-ui.crenspire.com).
+ * Glass UI by Crenspire Technologies, declared under the MIT License in the README of github.com/crenspire/glass-ui.
+ * Adapted for Dahomey Design: Dahomey tokens and paths. See THIRD_PARTY.md.
+ */
+/* The layer order of Tailwind, so that utilities still win whichever stylesheet loads first. */
+@layer theme, base, components, utilities;
+
+/* Liquid glass material. Classes come from liquidGlass() in material.ts.
+   The rim is a gradient border-box under a padding-box wash, so no pseudo-elements are used. */
+@layer components {
+  :root {
+    --cglass-rim-hi: rgba(255, 255, 255, 0.8);
+    --cglass-rim-lo: rgba(255, 255, 255, 0.18);
+    --cglass-highlight: rgba(255, 255, 255, 0.6);
+    --cglass-drop: rgba(15, 23, 42, 0.14);
+  }
+  :is(.dark, [data-theme="dark"]) {
+    --cglass-rim-hi: rgba(255, 255, 255, 0.34);
+    --cglass-rim-lo: rgba(255, 255, 255, 0.06);
+    --cglass-highlight: rgba(255, 255, 255, 0.16);
+    --cglass-drop: rgba(0, 0, 0, 0.45);
+  }
+  .cglass {
+    --cglass-tint: transparent;
+    --cglass-tint-amt: 0%;
+    --cglass-wash: color-mix(in oklab, var(--cglass-tint) var(--cglass-tint-amt), var(--cglass-base));
+    color: var(--foreground);
+    border: 1px solid transparent;
+    background:
+      linear-gradient(var(--cglass-wash), var(--cglass-wash)) padding-box,
+      linear-gradient(135deg, var(--cglass-rim-hi), var(--cglass-rim-lo) 35%, var(--cglass-rim-lo) 65%, var(--cglass-rim-hi)) border-box;
+    backdrop-filter: blur(var(--cglass-blur)) saturate(var(--cglass-sat));
+    -webkit-backdrop-filter: blur(var(--cglass-blur)) saturate(var(--cglass-sat));
+    box-shadow: inset 0 1px 0 var(--cglass-highlight), 0 1px 2px var(--cglass-drop), 0 12px 32px -14px var(--cglass-drop);
+  }
+
+  .cglass-regular { --cglass-base: rgba(255, 255, 255, 0.42); --cglass-blur: 16px; --cglass-sat: 180%; }
+  :is(.dark, [data-theme="dark"]) .cglass-regular { --cglass-base: rgba(255, 255, 255, 0.07); }
+  .cglass-clear { --cglass-base: rgba(255, 255, 255, 0.1); --cglass-blur: 2px; --cglass-sat: 150%; }
+  :is(.dark, [data-theme="dark"]) .cglass-clear { --cglass-base: rgba(255, 255, 255, 0.04); }
+  .cglass-tinted { --cglass-tint: var(--primary); --cglass-tint-amt: 55%; --cglass-base: rgba(255, 255, 255, 0.3); --cglass-blur: 12px; --cglass-sat: 180%; color: var(--primary-foreground); }
+  :is(.dark, [data-theme="dark"]) .cglass-tinted { --cglass-base: rgba(30, 32, 40, 0.35); }
+
+  .cglass-surface { border-radius: 28px; }
+  .cglass-sheet { border-radius: 34px; }
+  .cglass-bar, .cglass-control, .cglass-knob, .cglass-inline { border-radius: 9999px; }
+  .cglass-inline { box-shadow: inset 0 1px 0 var(--cglass-highlight); }
+  .cglass-overlay { border-radius: 20px; }
+  .cglass-overlay.cglass-regular { --cglass-base: rgba(255, 255, 255, 0.72); --cglass-blur: 24px; }
+  :is(.dark, [data-theme="dark"]) .cglass-overlay.cglass-regular { --cglass-base: rgba(28, 30, 38, 0.74); }
+
+  .cglass-control { transition: scale 0.45s cubic-bezier(0.34, 1.56, 0.64, 1), background 0.2s; }
+  .cglass-control:active:not(:disabled) { scale: 1.04 0.96; }
+
+
+
+  @media (prefers-reduced-motion: reduce) {
+    .cglass-control { transition: none; }
+    .cglass-control:active:not(:disabled) { scale: none; }
+  }
+  @media (prefers-reduced-transparency: reduce) {
+    .cglass.cglass { --cglass-base: color-mix(in oklab, var(--background) 94%, transparent); backdrop-filter: none; -webkit-backdrop-filter: none; }
+  }
+}

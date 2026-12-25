@@ -1,10 +1,10 @@
 "use client";
 
-import { motion, useReducedMotion } from "motion/react";
+import { motion } from "motion/react";
 import * as React from "react";
 import { cn } from "@/lib/utils";
 import { DURATION, EASE } from "@/components/dahomey/motion/motion-tokens";
-import { useInView } from "@/components/dahomey/motion/use-in-view";
+import { useInView, usePrefersReducedMotion } from "@/components/dahomey/motion/use-in-view";
 
 /** A title's lines: the given list, or a string cut after each sentence. */
 export function titleLines(title: string | readonly string[]): string[] {
@@ -32,7 +32,7 @@ export type RevealTitleProps = {
  */
 export function RevealTitle({ lines, as: Tag = "h2", step = 0.1, delay = 0.1, id, className }: RevealTitleProps) {
   const ref = React.useRef<HTMLHeadingElement>(null);
-  const reduced = useReducedMotion() ?? false;
+  const reduced = usePrefersReducedMotion();
   const { seen } = useInView(ref, { threshold: 0.3 });
   const list = titleLines(lines);
 

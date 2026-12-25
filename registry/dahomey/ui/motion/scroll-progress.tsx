@@ -1,9 +1,10 @@
 "use client";
 
-import { motion, useMotionValueEvent, useReducedMotion, useScroll, useSpring, useTransform } from "motion/react";
+import { motion, useMotionValueEvent, useScroll, useSpring, useTransform } from "motion/react";
 import * as React from "react";
 import { cn } from "@/lib/utils";
 import { SPRING } from "@/components/dahomey/motion/motion-tokens";
+import { usePrefersReducedMotion } from "@/components/dahomey/motion/use-in-view";
 
 export type ScrollProgressProps = {
   /** "bar": a hairline across the top. "ruler": a graduated ruler on the side, with the percentage. Default "bar". */
@@ -35,7 +36,7 @@ export function ScrollProgress({
   label = "Progression de la lecture",
   className,
 }: ScrollProgressProps) {
-  const reduced = useReducedMotion() ?? false;
+  const reduced = usePrefersReducedMotion();
   const { scrollYProgress } = useScroll(container ? { container } : undefined);
   const smooth = useSpring(scrollYProgress, SPRING.follow);
   const progress = reduced ? scrollYProgress : smooth;

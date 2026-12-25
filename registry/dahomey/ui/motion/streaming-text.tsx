@@ -1,9 +1,10 @@
 "use client";
 
-import { motion, useReducedMotion } from "motion/react";
+import { motion } from "motion/react";
 import * as React from "react";
 import { cn } from "@/lib/utils";
 import { CSS_EASE } from "@/components/dahomey/motion/motion-tokens";
+import { usePrefersReducedMotion } from "@/components/dahomey/motion/use-in-view";
 
 export type StreamToken = { kind: "word"; text: string } | { kind: "space"; text: string };
 
@@ -50,7 +51,7 @@ export type StreamingTextProps = {
  * at once.
  */
 export function StreamingText({ text, pace = 70, delay = 0, caret = true, onComplete, className }: StreamingTextProps) {
-  const reduced = useReducedMotion() ?? false;
+  const reduced = usePrefersReducedMotion();
   const tokens = React.useMemo(() => streamTokens(text), [text]);
   const words = tokens.filter((t) => t.kind === "word").length;
   const [shown, setShown] = React.useState(0);

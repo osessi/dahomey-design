@@ -1,0 +1,42 @@
+/**
+ * Deux photos en diagonale, from flexnative (https://ui.flexnative.com/blocks).
+ * Copyright (c) 2026 Felipe Menezes. MIT licence.
+ * Adapted for Dahomey Design: Dahomey tokens and paths. See THIRD_PARTY.md.
+ */
+
+import Balancer from "../../../kit/balancer"
+
+export function Content17() {
+  return (
+    <section className="bg-background w-full">
+      <div className="mx-auto flex max-w-7xl flex-col gap-10 px-6 py-20 sm:gap-14 sm:py-28">
+        <h2 className="text-foreground max-w-xl text-3xl font-medium tracking-tight sm:text-4xl lg:text-5xl">
+          <Balancer>
+            The pieces we keep coming back to, quiet and simple.
+          </Balancer>
+        </h2>
+
+        <div className="grid grid-cols-1 gap-8 md:grid-cols-12 md:gap-x-6">
+          <div className="bg-muted relative aspect-[3/2] w-full overflow-hidden outline outline-foreground/10 md:col-span-6">
+            <img
+              src="/demo-media/photos/kente-metier.webp"
+              alt="Shuttles on a loom"
+              decoding="async"
+              className="size-full object-cover"
+            />
+          </div>
+
+          <div className="bg-muted relative aspect-[4/5] w-3/4 self-end overflow-hidden outline outline-foreground/10 md:col-span-5 md:col-start-8 md:mt-40 md:w-full">
+            <img
+              src="/demo-media/produits/jar.webp"
+              alt="Terracotta jar"
+              loading="lazy"
+              decoding="async"
+              className="size-full object-cover"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+  )
+}

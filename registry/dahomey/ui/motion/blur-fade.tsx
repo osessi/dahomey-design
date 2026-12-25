@@ -6,9 +6,10 @@
  * no AnimatePresence wrapper, a single blur and offset API.
  */
 
-import { motion, useInView, useReducedMotion } from "motion/react";
+import { motion, useInView } from "motion/react";
 import * as React from "react";
 import { DURATION, EASE } from "@/components/dahomey/motion/motion-tokens";
+import { usePrefersReducedMotion } from "@/components/dahomey/motion/use-in-view";
 
 type DivProps = Omit<React.HTMLAttributes<HTMLDivElement>, "onAnimationStart" | "onDrag" | "onDragStart" | "onDragEnd">;
 
@@ -42,7 +43,7 @@ export function BlurFade({
   ...props
 }: BlurFadeProps) {
   const ref = React.useRef<HTMLDivElement>(null);
-  const reduced = useReducedMotion() ?? false;
+  const reduced = usePrefersReducedMotion();
   const seen = useInView(ref, { once: true, margin: "0px 0px -40px 0px" });
   const axis = direction === "left" || direction === "right" ? "x" : "y";
   const sign = direction === "up" || direction === "left" ? 1 : -1;

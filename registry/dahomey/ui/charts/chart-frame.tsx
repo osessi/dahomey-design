@@ -5,7 +5,7 @@
  */
 "use client";
 
-import { animate, useReducedMotion } from "motion/react";
+import { animate } from "motion/react";
 import * as React from "react";
 import { cn } from "@/lib/utils";
 
@@ -37,12 +37,31 @@ export type Entrance = {
   animate: boolean;
 };
 
+const REDUCE = "(prefers-reduced-motion: reduce)";
+const canMatch = () => typeof window !== "undefined" && typeof window.matchMedia === "function";
+
+function subscribeReduced(onChange: () => void) {
+  if (!canMatch()) return () => {};
+  const query = window.matchMedia(REDUCE);
+  query.addEventListener("change", onChange);
+  return () => query.removeEventListener("change", onChange);
+}
+
+/** The reduced-motion preference, live. False on the server and while the page hydrates, so both draw the same. */
+export function usePrefersReducedMotion(): boolean {
+  return React.useSyncExternalStore(
+    subscribeReduced,
+    () => canMatch() && window.matchMedia(REDUCE).matches,
+    () => false,
+  );
+}
+
 /**
  * Plays the entrance once, when a quarter of the chart is in view. Under reduced motion the
  * chart is drawn at once. Without IntersectionObserver (tests, old browsers) it shows at once.
  */
 export function useEntrance(ref: React.RefObject<Element | null>): Entrance {
-  const reduced = useReducedMotion() ?? false;
+  const reduced = usePrefersReducedMotion();
   const [seen, setSeen] = React.useState(false);
   const [noObserver, setNoObserver] = React.useState(false);
   React.useEffect(() => {

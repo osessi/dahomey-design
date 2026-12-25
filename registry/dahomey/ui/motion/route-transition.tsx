@@ -1,10 +1,11 @@
 "use client";
 
-import { motion, useReducedMotion } from "motion/react";
+import { motion } from "motion/react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import * as React from "react";
 import { CSS_EASE, DURATION, EASE } from "@/components/dahomey/motion/motion-tokens";
+import { usePrefersReducedMotion } from "@/components/dahomey/motion/use-in-view";
 
 export type RouteTransitionVariant = "fade" | "rise" | "slide";
 
@@ -56,7 +57,7 @@ export type RouteTransitionProps = {
  * Put it in a layout, around `children`, with `routeKey={usePathname()}`.
  */
 export function RouteTransition({ routeKey, variant = "rise", children, className }: RouteTransitionProps) {
-  const reduced = useReducedMotion() ?? false;
+  const reduced = usePrefersReducedMotion();
   const name = `dh-route-${React.useId().replace(/[^a-zA-Z0-9]/g, "")}`;
   const pending = React.useRef<(() => void) | null>(null);
   const [native, setNative] = React.useState(false);

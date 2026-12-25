@@ -1,0 +1,303 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dahomey",
+  "homepage": "https://design.dahomey.dev",
+  "items": [
+    {
+      "name": "storyboard-base",
+      "type": "registry:lib",
+      "title": "base",
+      "description": "The storyboard kit's stylesheet and motion hooks.",
+      "files": [
+        {
+          "path": "registry/dahomey/storyboard/styles/storyboard.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/storyboard/styles/storyboard.css"
+        },
+        {
+          "path": "registry/dahomey/storyboard/hooks/use-tempo.ts",
+          "type": "registry:hook",
+          "target": "@components/dahomey/storyboard/hooks/use-tempo.ts"
+        },
+        {
+          "path": "registry/dahomey/storyboard/hooks/use-on-twos.ts",
+          "type": "registry:hook",
+          "target": "@components/dahomey/storyboard/hooks/use-on-twos.ts"
+        }
+      ],
+      "docs": "Import it once in your Tailwind entry file, after `@import \"tailwindcss\";`: `@import \"../components/dahomey/storyboard/styles/storyboard.css\";` (adjust the path to your stylesheet).",
+      "meta": {
+        "title": "base",
+        "description": "The storyboard kit's stylesheet and motion hooks.",
+        "category": "composants",
+        "source": "storyboard",
+        "family": "cases",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Laqwan Brodie",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "storyboard-tone-area-chart",
+      "type": "registry:ui",
+      "title": "Graphique d'aire en trame de points",
+      "description": "Aire remplie d'une trame à 45° dont les points s'affinent vers le bas, pic annoté dans une bulle, lecture au survol ou aux flèches du clavier et tableau des données. Le tracé avance par poses, douze par seconde.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/storyboard-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/storyboard/tone-area-chart.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/storyboard/tone-area-chart.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Graphique d'aire en trame de points",
+        "description": "Aire remplie d'une trame à 45° dont les points s'affinent vers le bas, pic annoté dans une bulle, lecture au survol ou aux flèches du clavier et tableau des données. Le tracé avance par poses, douze par seconde.",
+        "category": "composants",
+        "source": "storyboard",
+        "family": "graphiques",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Laqwan Brodie"
+      }
+    },
+    {
+      "name": "storyboard-tone-bar-list",
+      "type": "registry:ui",
+      "title": "Classement en barres tramées",
+      "description": "Lignes classées avec barre en points, en hachures ou en trame serrée, montant et part. Un clic inverse la ligne à l'encre et passe sa barre à la couleur du thème.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/storyboard-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/storyboard/tone-bar-list.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/storyboard/tone-bar-list.tsx"
+        },
+        {
+          "path": "registry/dahomey/storyboard/badge.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/storyboard/badge.tsx"
+        },
+        {
+          "path": "registry/dahomey/storyboard/tag.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/storyboard/tag.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Classement en barres tramées",
+        "description": "Lignes classées avec barre en points, en hachures ou en trame serrée, montant et part. Un clic inverse la ligne à l'encre et passe sa barre à la couleur du thème.",
+        "category": "composants",
+        "source": "storyboard",
+        "family": "graphiques",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Laqwan Brodie"
+      }
+    },
+    {
+      "name": "storyboard-metric",
+      "type": "registry:ui",
+      "title": "Indicateur encré à trame",
+      "description": "Libellé en petites capitales, grande valeur qui compte par poses, écart marqué au surligneur et mini-barres tramées. La valeur s'ajuste à la largeur de sa colonne.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/storyboard-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/storyboard/metric.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/storyboard/metric.tsx"
+        },
+        {
+          "path": "registry/dahomey/storyboard/tone-spark.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/storyboard/tone-spark.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Indicateur encré à trame",
+        "description": "Libellé en petites capitales, grande valeur qui compte par poses, écart marqué au surligneur et mini-barres tramées. La valeur s'ajuste à la largeur de sa colonne.",
+        "category": "composants",
+        "source": "storyboard",
+        "family": "graphiques",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Laqwan Brodie"
+      }
+    },
+    {
+      "name": "storyboard-panel",
+      "type": "registry:ui",
+      "title": "Cases de storyboard",
+      "description": "Cadres à l'encre de 2,5 px numérotés dans l'ordre de lecture, avec paire de cases séparées par une coupe en biais. L'écart entre les cases dit leur lien : paire, même scène ou changement de scène.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/storyboard-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/storyboard/panel.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/storyboard/panel.tsx"
+        },
+        {
+          "path": "registry/dahomey/storyboard/panel-pair.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/storyboard/panel-pair.tsx"
+        },
+        {
+          "path": "registry/dahomey/storyboard/scene.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/storyboard/scene.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Cases de storyboard",
+        "description": "Cadres à l'encre de 2,5 px numérotés dans l'ordre de lecture, avec paire de cases séparées par une coupe en biais. L'écart entre les cases dit leur lien : paire, même scène ou changement de scène.",
+        "category": "composants",
+        "source": "storyboard",
+        "family": "cases",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Laqwan Brodie"
+      }
+    },
+    {
+      "name": "storyboard-segmented-control",
+      "type": "registry:ui",
+      "title": "Sélecteur segmenté à l'encre",
+      "description": "Choix côte à côte dans un cadre encré ; le repère glisse en trois poses et inverse ce qu'il recouvre. Flèches, Début et Fin au clavier.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/storyboard-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/storyboard/segmented-control.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/storyboard/segmented-control.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Sélecteur segmenté à l'encre",
+        "description": "Choix côte à côte dans un cadre encré ; le repère glisse en trois poses et inverse ce qu'il recouvre. Flèches, Début et Fin au clavier.",
+        "category": "composants",
+        "source": "storyboard",
+        "family": "controles",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Laqwan Brodie"
+      }
+    },
+    {
+      "name": "storyboard-exposure-scrubber",
+      "type": "registry:ui",
+      "title": "Feuille d'exposition d'un traitement",
+      "description": "Rejoue un traitement étape par étape comme une feuille d'animation : images, actions, durées et repères, avec lecture, vitesse, trois rythmes et lien vers l'étape qui a mené là.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/storyboard-base.json",
+        "https://design.dahomey.dev/r/storyboard-panel.json",
+        "https://design.dahomey.dev/r/storyboard-segmented-control.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/storyboard/exposure-scrubber.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/storyboard/exposure-scrubber.tsx"
+        },
+        {
+          "path": "registry/dahomey/storyboard/hooks/use-exposure.ts",
+          "type": "registry:hook",
+          "target": "@components/dahomey/storyboard/hooks/use-exposure.ts"
+        }
+      ],
+      "meta": {
+        "title": "Feuille d'exposition d'un traitement",
+        "description": "Rejoue un traitement étape par étape comme une feuille d'animation : images, actions, durées et repères, avec lecture, vitesse, trois rythmes et lien vers l'étape qui a mené là.",
+        "category": "composants",
+        "source": "storyboard",
+        "family": "cases",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Laqwan Brodie"
+      }
+    },
+    {
+      "name": "storyboard-cut-morph",
+      "type": "registry:ui",
+      "title": "Liste réordonnée par raccord",
+      "description": "Au tri, chaque ligne rejoint sa nouvelle place en quelques poses grâce aux transitions de vue du navigateur. Sans leur prise en charge ou en mouvement réduit, le changement est immédiat.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/storyboard-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/storyboard/cut-morph.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/storyboard/cut-morph.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Liste réordonnée par raccord",
+        "description": "Au tri, chaque ligne rejoint sa nouvelle place en quelques poses grâce aux transitions de vue du navigateur. Sans leur prise en charge ou en mouvement réduit, le changement est immédiat.",
+        "category": "composants",
+        "source": "storyboard",
+        "family": "mouvement",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Laqwan Brodie"
+      }
+    },
+    {
+      "name": "storyboard-ink-sequence",
+      "type": "registry:ui",
+      "title": "Dessin encré en quatre temps",
+      "description": "Une planche se dessine sous les yeux : crayon, encre, trame puis numéros de cases, un temps après l'autre. À l'arrêt, le dessin est complet.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/storyboard-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/storyboard/ink-sequence.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/storyboard/ink-sequence.tsx"
+        },
+        {
+          "path": "registry/dahomey/storyboard/ink.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/storyboard/ink.tsx"
+        },
+        {
+          "path": "registry/dahomey/storyboard/ink-pencil.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/storyboard/ink-pencil.ts"
+        }
+      ],
+      "meta": {
+        "title": "Dessin encré en quatre temps",
+        "description": "Une planche se dessine sous les yeux : crayon, encre, trame puis numéros de cases, un temps après l'autre. À l'arrêt, le dessin est complet.",
+        "category": "composants",
+        "source": "storyboard",
+        "family": "mouvement",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Laqwan Brodie"
+      }
+    }
+  ]
+}

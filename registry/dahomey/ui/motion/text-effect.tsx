@@ -6,10 +6,11 @@
  * a "rise" preset, reduced-motion path, the text read whole by screen readers in every mode.
  */
 
-import { AnimatePresence, motion, useReducedMotion, type Variants } from "motion/react";
+import { AnimatePresence, motion, type Variants } from "motion/react";
 import * as React from "react";
 import { cn } from "@/lib/utils";
 import { DURATION, EASE } from "@/components/dahomey/motion/motion-tokens";
+import { usePrefersReducedMotion } from "@/components/dahomey/motion/use-in-view";
 
 export type TextEffectPreset = "fade" | "blur" | "rise" | "slide" | "scale";
 export type TextEffectPer = "char" | "word" | "line";
@@ -67,7 +68,7 @@ export function TextEffect({
   onAnimationComplete,
   className,
 }: TextEffectProps) {
-  const reduced = useReducedMotion() ?? false;
+  const reduced = usePrefersReducedMotion();
   const Tag = motion[as] as typeof motion.p;
 
   if (reduced) {

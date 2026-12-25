@@ -1,0 +1,946 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dahomey",
+  "homepage": "https://design.dahomey.dev",
+  "items": [
+    {
+      "name": "synthkit-synthkit",
+      "type": "registry:lib",
+      "title": "SynthKit base",
+      "description": "A part the listed controls and instruments are made of.",
+      "files": [
+        {
+          "path": "registry/dahomey/synthkit/styles/synthkit.css",
+          "type": "registry:lib",
+          "target": "@components/dahomey/synthkit/styles/synthkit.css"
+        },
+        {
+          "path": "registry/dahomey/synthkit/lib/synthkit.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/synthkit/lib/synthkit.tsx"
+        },
+        {
+          "path": "registry/dahomey/synthkit/lib/glyphs.tsx",
+          "type": "registry:lib",
+          "target": "@components/dahomey/synthkit/lib/glyphs.tsx"
+        }
+      ],
+      "docs": "Import it once in your Tailwind entry file, after `@import \"tailwindcss\";`: `@import \"../components/dahomey/synthkit/styles/synthkit.css\";` (adjust the path to your stylesheet).",
+      "meta": {
+        "title": "SynthKit base",
+        "description": "A part the listed controls and instruments are made of.",
+        "category": "composants",
+        "source": "synthkit",
+        "family": "commandes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Cory Williams",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "synthkit-sounds",
+      "type": "registry:lib",
+      "title": "Sounds",
+      "description": "A part the listed controls and instruments are made of.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/synthkit-synthkit.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/synthkit/lib/sounds.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/synthkit/lib/sounds.ts"
+        }
+      ],
+      "meta": {
+        "title": "Sounds",
+        "description": "A part the listed controls and instruments are made of.",
+        "category": "composants",
+        "source": "synthkit",
+        "family": "commandes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Cory Williams"
+      }
+    },
+    {
+      "name": "synthkit-key",
+      "type": "registry:ui",
+      "title": "Touche mécanique et touche à voyant",
+      "description": "Touche qui s'enfonce dans son logement, simple ou à deux états avec voyant de couleur. Cinq profils de capuchon, dessins ou lettres gravés, légende dessous.",
+      "dependencies": [
+        "@radix-ui/react-toggle"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/synthkit-synthkit.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/synthkit/key.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/synthkit/key.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Touche mécanique et touche à voyant",
+        "description": "Touche qui s'enfonce dans son logement, simple ou à deux états avec voyant de couleur. Cinq profils de capuchon, dessins ou lettres gravés, légende dessous.",
+        "category": "composants",
+        "source": "synthkit",
+        "family": "touches",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Cory Williams"
+      }
+    },
+    {
+      "name": "synthkit-keybed",
+      "type": "registry:ui",
+      "title": "Keybed",
+      "description": "A part the listed controls and instruments are made of.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/synthkit-synthkit.json",
+        "https://design.dahomey.dev/r/synthkit-key.json",
+        "https://design.dahomey.dev/r/synthkit-blank.json",
+        "https://design.dahomey.dev/r/synthkit-case.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/synthkit/keybed.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/synthkit/keybed.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Keybed",
+        "description": "A part the listed controls and instruments are made of.",
+        "category": "composants",
+        "source": "synthkit",
+        "family": "commandes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Cory Williams"
+      }
+    },
+    {
+      "name": "synthkit-segmented",
+      "type": "registry:ui",
+      "title": "Rangée de touches à choix unique",
+      "description": "Touches mécaniques côte à côte dont une seule reste enfoncée, voyant allumé. Chaque choix peut avoir sa couleur de voyant ; flèches au clavier.",
+      "dependencies": [
+        "@radix-ui/react-toggle-group"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/synthkit-synthkit.json",
+        "https://design.dahomey.dev/r/synthkit-key.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/synthkit/segmented.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/synthkit/segmented.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Rangée de touches à choix unique",
+        "description": "Touches mécaniques côte à côte dont une seule reste enfoncée, voyant allumé. Chaque choix peut avoir sa couleur de voyant ; flèches au clavier.",
+        "category": "composants",
+        "source": "synthkit",
+        "family": "segmentes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Cory Williams"
+      }
+    },
+    {
+      "name": "synthkit-fader",
+      "type": "registry:ui",
+      "title": "Curseur de console",
+      "description": "Curseur à course droite, vertical ou horizontal, avec échelle imprimée et valeur pendant le geste. Une version revient au centre quand on la lâche. Flèches, Page, Début et Fin au clavier.",
+      "dependencies": [
+        "@radix-ui/react-slider"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/synthkit-synthkit.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/synthkit/fader.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/synthkit/fader.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Curseur de console",
+        "description": "Curseur à course droite, vertical ou horizontal, avec échelle imprimée et valeur pendant le geste. Une version revient au centre quand on la lâche. Flèches, Page, Début et Fin au clavier.",
+        "category": "composants",
+        "source": "synthkit",
+        "family": "curseurs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Cory Williams"
+      }
+    },
+    {
+      "name": "synthkit-dial",
+      "type": "registry:ui",
+      "title": "Bouton rotatif",
+      "description": "Bouton gradué qui se tourne à la souris, au doigt, à la molette ou aux flèches, avec sa valeur affichée pendant le geste. Six formes de bouton, un léger cran à chaque pas.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/synthkit-synthkit.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/synthkit/dial.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/synthkit/dial.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Bouton rotatif",
+        "description": "Bouton gradué qui se tourne à la souris, au doigt, à la molette ou aux flèches, avec sa valeur affichée pendant le geste. Six formes de bouton, un léger cran à chaque pas.",
+        "category": "composants",
+        "source": "synthkit",
+        "family": "rotatifs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Cory Williams"
+      }
+    },
+    {
+      "name": "synthkit-encoder",
+      "type": "registry:ui",
+      "title": "Bouton rotatif sans fin",
+      "description": "Bouton qui tourne sans butée pour une valeur sans limite, ou qui boucle entre deux bornes. Glisser autour, molette, flèches, Page haut et Page bas ; la valeur s'affiche pendant le geste.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/synthkit-synthkit.json",
+        "https://design.dahomey.dev/r/synthkit-dial.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/synthkit/encoder.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/synthkit/encoder.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Bouton rotatif sans fin",
+        "description": "Bouton qui tourne sans butée pour une valeur sans limite, ou qui boucle entre deux bornes. Glisser autour, molette, flèches, Page haut et Page bas ; la valeur s'affiche pendant le geste.",
+        "category": "composants",
+        "source": "synthkit",
+        "family": "rotatifs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Cory Williams"
+      }
+    },
+    {
+      "name": "synthkit-selector",
+      "type": "registry:ui",
+      "title": "Commutateur rotatif",
+      "description": "Bouton à pointeur qui saute d'une position à l'autre parmi des choix imprimés autour. Clic sur un choix, glisser ou flèches ; annoncé comme un groupe de boutons radio.",
+      "dependencies": [
+        "@radix-ui/react-radio-group"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/synthkit-synthkit.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/synthkit/selector.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/synthkit/selector.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Commutateur rotatif",
+        "description": "Bouton à pointeur qui saute d'une position à l'autre parmi des choix imprimés autour. Clic sur un choix, glisser ou flèches ; annoncé comme un groupe de boutons radio.",
+        "category": "composants",
+        "source": "synthkit",
+        "family": "segmentes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Cory Williams"
+      }
+    },
+    {
+      "name": "synthkit-display",
+      "type": "registry:ui",
+      "title": "Écran d'appareil",
+      "description": "Écran d'affichage en quatre techniques : matrice de points, segments lumineux, segments à cristaux et trait fin. Libellé, valeur, unité et voyants d'état, nets et sans halo.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/synthkit-synthkit.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/synthkit/display.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/synthkit/display.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Écran d'appareil",
+        "description": "Écran d'affichage en quatre techniques : matrice de points, segments lumineux, segments à cristaux et trait fin. Libellé, valeur, unité et voyants d'état, nets et sans halo.",
+        "category": "composants",
+        "source": "synthkit",
+        "family": "ecrans",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Cory Williams"
+      }
+    },
+    {
+      "name": "synthkit-case",
+      "type": "registry:ui",
+      "title": "Case",
+      "description": "A part the listed controls and instruments are made of.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/synthkit-synthkit.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/synthkit/case.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/synthkit/case.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Case",
+        "description": "A part the listed controls and instruments are made of.",
+        "category": "composants",
+        "source": "synthkit",
+        "family": "commandes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Cory Williams"
+      }
+    },
+    {
+      "name": "synthkit-stage",
+      "type": "registry:ui",
+      "title": "Stage",
+      "description": "A part the listed controls and instruments are made of.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/synthkit-synthkit.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/synthkit/stage.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/synthkit/stage.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Stage",
+        "description": "A part the listed controls and instruments are made of.",
+        "category": "composants",
+        "source": "synthkit",
+        "family": "commandes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Cory Williams"
+      }
+    },
+    {
+      "name": "synthkit-blank",
+      "type": "registry:ui",
+      "title": "Blank",
+      "description": "A part the listed controls and instruments are made of.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/synthkit-synthkit.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/synthkit/blank.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/synthkit/blank.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Blank",
+        "description": "A part the listed controls and instruments are made of.",
+        "category": "composants",
+        "source": "synthkit",
+        "family": "commandes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Cory Williams"
+      }
+    },
+    {
+      "name": "synthkit-grille",
+      "type": "registry:ui",
+      "title": "Grille",
+      "description": "A part the listed controls and instruments are made of.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/synthkit-synthkit.json",
+        "https://design.dahomey.dev/r/synthkit-blank.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/synthkit/grille.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/synthkit/grille.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Grille",
+        "description": "A part the listed controls and instruments are made of.",
+        "category": "composants",
+        "source": "synthkit",
+        "family": "commandes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Cory Williams",
+        "review": [
+          "gradient"
+        ]
+      }
+    },
+    {
+      "name": "synthkit-print",
+      "type": "registry:ui",
+      "title": "Print",
+      "description": "A part the listed controls and instruments are made of.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/synthkit-synthkit.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/synthkit/print.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/synthkit/print.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Print",
+        "description": "A part the listed controls and instruments are made of.",
+        "category": "composants",
+        "source": "synthkit",
+        "family": "commandes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Cory Williams"
+      }
+    },
+    {
+      "name": "synthkit-roller",
+      "type": "registry:ui",
+      "title": "Rouleau de choix",
+      "description": "Rouleau imprimé qui défile derrière une fenêtre et se cale sur un choix à la fois. Molette, glisser vertical ou flèches ; l'option choisie est annoncée.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/synthkit-synthkit.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/synthkit/roller.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/synthkit/roller.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Rouleau de choix",
+        "description": "Rouleau imprimé qui défile derrière une fenêtre et se cale sur un choix à la fois. Molette, glisser vertical ou flèches ; l'option choisie est annoncée.",
+        "category": "composants",
+        "source": "synthkit",
+        "family": "segmentes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Cory Williams",
+        "review": [
+          "canvas colours"
+        ]
+      }
+    },
+    {
+      "name": "synthkit-slide-rule",
+      "type": "registry:ui",
+      "title": "Cadran d'accord de radio",
+      "description": "Longue échelle graduée dont l'aiguille glisse d'une station à l'autre, sur une ou plusieurs bandes. L'exemple l'accorde avec un bouton rotatif.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/synthkit-synthkit.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/synthkit/slide-rule.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/synthkit/slide-rule.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Cadran d'accord de radio",
+        "description": "Longue échelle graduée dont l'aiguille glisse d'une station à l'autre, sur une ou plusieurs bandes. L'exemple l'accorde avec un bouton rotatif.",
+        "category": "composants",
+        "source": "synthkit",
+        "family": "ecrans",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Cory Williams"
+      }
+    },
+    {
+      "name": "synthkit-gauge",
+      "type": "registry:ui",
+      "title": "Cadran à aiguille",
+      "description": "Cadran à aiguille avec graduation de niveau sonore ou échelle au choix, zone rouge et voyant de crête. L'aiguille a du poids ; la valeur est annoncée avec son unité.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/synthkit-synthkit.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/synthkit/gauge.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/synthkit/gauge.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Cadran à aiguille",
+        "description": "Cadran à aiguille avec graduation de niveau sonore ou échelle au choix, zone rouge et voyant de crête. L'aiguille a du poids ; la valeur est annoncée avec son unité.",
+        "category": "composants",
+        "source": "synthkit",
+        "family": "aiguilles",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Cory Williams"
+      }
+    },
+    {
+      "name": "synthkit-pad",
+      "type": "registry:ui",
+      "title": "Pad",
+      "description": "A part the listed controls and instruments are made of.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/synthkit-synthkit.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/synthkit/pad.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/synthkit/pad.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Pad",
+        "description": "A part the listed controls and instruments are made of.",
+        "category": "composants",
+        "source": "synthkit",
+        "family": "commandes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Cory Williams"
+      }
+    },
+    {
+      "name": "synthkit-lamp",
+      "type": "registry:ui",
+      "title": "Lamp",
+      "description": "A part the listed controls and instruments are made of.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/synthkit-synthkit.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/synthkit/lamp.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/synthkit/lamp.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Lamp",
+        "description": "A part the listed controls and instruments are made of.",
+        "category": "composants",
+        "source": "synthkit",
+        "family": "commandes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Cory Williams"
+      }
+    },
+    {
+      "name": "synthkit-wheel",
+      "type": "registry:ui",
+      "title": "Molette crantée",
+      "description": "Molette vue par la tranche dont les stries défilent sous le doigt. Elle garde sa position, ou revient au centre avec un léger cran, comme une molette de hauteur.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/synthkit-synthkit.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/synthkit/wheel.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/synthkit/wheel.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Molette crantée",
+        "description": "Molette vue par la tranche dont les stries défilent sous le doigt. Elle garde sa position, ou revient au centre avec un léger cran, comme une molette de hauteur.",
+        "category": "composants",
+        "source": "synthkit",
+        "family": "curseurs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Cory Williams"
+      }
+    },
+    {
+      "name": "synthkit-ribbon",
+      "type": "registry:ui",
+      "title": "Ruban tactile à voyants",
+      "description": "Bande plate qui prend la valeur là où le doigt se pose, suivie par quinze voyants. Avec retour au centre en option ; flèches, Page, Début et Fin au clavier.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/synthkit-synthkit.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/synthkit/ribbon.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/synthkit/ribbon.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Ruban tactile à voyants",
+        "description": "Bande plate qui prend la valeur là où le doigt se pose, suivie par quinze voyants. Avec retour au centre en option ; flèches, Page, Début et Fin au clavier.",
+        "category": "composants",
+        "source": "synthkit",
+        "family": "curseurs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Cory Williams"
+      }
+    },
+    {
+      "name": "synthkit-stick",
+      "type": "registry:ui",
+      "title": "Manche à deux axes",
+      "description": "Petit manche qui règle deux valeurs d'un seul geste et revient au centre quand on le lâche. Les flèches le poussent au clavier et la position est annoncée en toutes lettres.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/synthkit-synthkit.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/synthkit/stick.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/synthkit/stick.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Manche à deux axes",
+        "description": "Petit manche qui règle deux valeurs d'un seul geste et revient au centre quand on le lâche. Les flèches le poussent au clavier et la position est annoncée en toutes lettres.",
+        "category": "composants",
+        "source": "synthkit",
+        "family": "curseurs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Cory Williams"
+      }
+    },
+    {
+      "name": "synthkit-meter",
+      "type": "registry:ui",
+      "title": "Niveau à blocs",
+      "description": "Barre de niveau en petits blocs avec libellé et pourcentage, et un état d'attente quand la durée n'est pas connue. L'attente s'arrête hors écran et en mouvement réduit.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/synthkit-synthkit.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/synthkit/meter.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/synthkit/meter.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Niveau à blocs",
+        "description": "Barre de niveau en petits blocs avec libellé et pourcentage, et un état d'attente quand la durée n'est pas connue. L'attente s'arrête hors écran et en mouvement réduit.",
+        "category": "composants",
+        "source": "synthkit",
+        "family": "niveau",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Cory Williams"
+      }
+    },
+    {
+      "name": "synthkit-slide-switch",
+      "type": "registry:ui",
+      "title": "Interrupteur à glissière",
+      "description": "Petit ergot qui glisse entre deux positions ou plus, chacune imprimée à côté. Clic, glisser ou flèches, avec le nom de la position annoncé.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/synthkit-synthkit.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/synthkit/slide-switch.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/synthkit/slide-switch.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Interrupteur à glissière",
+        "description": "Petit ergot qui glisse entre deux positions ou plus, chacune imprimée à côté. Clic, glisser ou flèches, avec le nom de la position annoncé.",
+        "category": "composants",
+        "source": "synthkit",
+        "family": "interrupteurs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Cory Williams"
+      }
+    },
+    {
+      "name": "synthkit-switch",
+      "type": "registry:ui",
+      "title": "Interrupteur basculant",
+      "description": "Interrupteur à bille dans une gorge, qui se remplit de couleur une fois en marche. Toute la case bascule au clic, avec un libellé imprimé au-dessus.",
+      "dependencies": [
+        "@radix-ui/react-switch"
+      ],
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/synthkit-synthkit.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/synthkit/switch.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/synthkit/switch.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Interrupteur basculant",
+        "description": "Interrupteur à bille dans une gorge, qui se remplit de couleur une fois en marche. Toute la case bascule au clic, avec un libellé imprimé au-dessus.",
+        "category": "composants",
+        "source": "synthkit",
+        "family": "interrupteurs",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Cory Williams"
+      }
+    },
+    {
+      "name": "synthkit-record-player",
+      "type": "registry:ui",
+      "title": "Platine vinyle",
+      "description": "Platine vue de dessus : le disque se lance d'un clic, prend de la vitesse, le bras se pose et avance avec le morceau, à 33 ou 45 tours. La rotation s'arrête hors écran et en mouvement réduit.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/synthkit-synthkit.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/synthkit/record-player.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/synthkit/record-player.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Platine vinyle",
+        "description": "Platine vue de dessus : le disque se lance d'un clic, prend de la vitesse, le bras se pose et avance avec le morceau, à 33 ou 45 tours. La rotation s'arrête hors écran et en mouvement réduit.",
+        "category": "composants",
+        "source": "synthkit",
+        "family": "instruments",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Cory Williams"
+      }
+    },
+    {
+      "name": "synthkit-disc-player",
+      "type": "registry:ui",
+      "title": "Lecteur de disques",
+      "description": "Lecteur à chargement par le dessus : le disque imprimé tourne au clic, son motif se fond avec la vitesse et un voyant s'allume au centre. À l'arrêt hors écran et en mouvement réduit.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/synthkit-synthkit.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/synthkit/disc-player.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/synthkit/disc-player.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Lecteur de disques",
+        "description": "Lecteur à chargement par le dessus : le disque imprimé tourne au clic, son motif se fond avec la vitesse et un voyant s'allume au centre. À l'arrêt hors écran et en mouvement réduit.",
+        "category": "composants",
+        "source": "synthkit",
+        "family": "instruments",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Cory Williams"
+      }
+    },
+    {
+      "name": "synthkit-keypad",
+      "type": "registry:ui",
+      "title": "Pavé numérique mécanique",
+      "description": "Dix-sept touches creusées qui s'enfoncent vraiment, avec grande touche d'entrée en couleur. L'exemple additionne des montants et affiche la saisie sur un écran à segments.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/synthkit-synthkit.json",
+        "https://design.dahomey.dev/r/synthkit-key.json",
+        "https://design.dahomey.dev/r/synthkit-case.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/synthkit/keypad.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/synthkit/keypad.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Pavé numérique mécanique",
+        "description": "Dix-sept touches creusées qui s'enfoncent vraiment, avec grande touche d'entrée en couleur. L'exemple additionne des montants et affiche la saisie sur un écran à segments.",
+        "category": "composants",
+        "source": "synthkit",
+        "family": "paves",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Cory Williams"
+      }
+    },
+    {
+      "name": "synthkit-synth",
+      "type": "registry:ui",
+      "title": "Synthétiseur à une octave",
+      "description": "Clavier d'une octave avec filtre, résonance, volume et glissé entre les notes. L'écran nomme la note tenue ; une petite phrase se joue en boucle et s'enregistre par-dessus. Son calculé dans le navigateur.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/synthkit-synthkit.json",
+        "https://design.dahomey.dev/r/synthkit-key.json",
+        "https://design.dahomey.dev/r/synthkit-dial.json",
+        "https://design.dahomey.dev/r/synthkit-fader.json",
+        "https://design.dahomey.dev/r/synthkit-display.json",
+        "https://design.dahomey.dev/r/synthkit-case.json",
+        "https://design.dahomey.dev/r/synthkit-stage.json",
+        "https://design.dahomey.dev/r/synthkit-grille.json",
+        "https://design.dahomey.dev/r/synthkit-keybed.json",
+        "https://design.dahomey.dev/r/synthkit-sounds.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/synthkit/synth.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/synthkit/synth.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Synthétiseur à une octave",
+        "description": "Clavier d'une octave avec filtre, résonance, volume et glissé entre les notes. L'écran nomme la note tenue ; une petite phrase se joue en boucle et s'enregistre par-dessus. Son calculé dans le navigateur.",
+        "category": "composants",
+        "source": "synthkit",
+        "family": "instruments",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Cory Williams"
+      }
+    },
+    {
+      "name": "synthkit-recorder",
+      "type": "registry:ui",
+      "title": "Enregistreur quatre pistes qui joue",
+      "description": "Façade d'enregistreur avec écran à segments, quatre curseurs de piste, tempo et volume. Lecture lance une boucle de quatre mesures calculée par le navigateur ; chaque curseur règle vraiment sa piste, chaque touche la coupe.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/synthkit-synthkit.json",
+        "https://design.dahomey.dev/r/synthkit-key.json",
+        "https://design.dahomey.dev/r/synthkit-fader.json",
+        "https://design.dahomey.dev/r/synthkit-dial.json",
+        "https://design.dahomey.dev/r/synthkit-switch.json",
+        "https://design.dahomey.dev/r/synthkit-display.json",
+        "https://design.dahomey.dev/r/synthkit-print.json",
+        "https://design.dahomey.dev/r/synthkit-grille.json",
+        "https://design.dahomey.dev/r/synthkit-case.json",
+        "https://design.dahomey.dev/r/synthkit-stage.json",
+        "https://design.dahomey.dev/r/synthkit-sounds.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/synthkit/recorder.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/synthkit/recorder.tsx"
+        },
+        {
+          "path": "registry/dahomey/synthkit/groove.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/synthkit/groove.ts"
+        }
+      ],
+      "meta": {
+        "title": "Enregistreur quatre pistes qui joue",
+        "description": "Façade d'enregistreur avec écran à segments, quatre curseurs de piste, tempo et volume. Lecture lance une boucle de quatre mesures calculée par le navigateur ; chaque curseur règle vraiment sa piste, chaque touche la coupe.",
+        "category": "composants",
+        "source": "synthkit",
+        "family": "instruments",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Cory Williams"
+      }
+    },
+    {
+      "name": "synthkit-groovebox",
+      "type": "registry:ui",
+      "title": "Boîte à rythmes à seize pas",
+      "description": "Quatre percussions sur seize pas à cocher, une pastille à frapper par ligne, tempo, hauteur, durée et décalage du rythme. Les voyants suivent la lecture et tous les sons sont calculés, sans enregistrement.",
+      "registryDependencies": [
+        "https://design.dahomey.dev/r/synthkit-synthkit.json",
+        "https://design.dahomey.dev/r/synthkit-key.json",
+        "https://design.dahomey.dev/r/synthkit-pad.json",
+        "https://design.dahomey.dev/r/synthkit-dial.json",
+        "https://design.dahomey.dev/r/synthkit-encoder.json",
+        "https://design.dahomey.dev/r/synthkit-display.json",
+        "https://design.dahomey.dev/r/synthkit-grille.json",
+        "https://design.dahomey.dev/r/synthkit-lamp.json",
+        "https://design.dahomey.dev/r/synthkit-print.json",
+        "https://design.dahomey.dev/r/synthkit-case.json",
+        "https://design.dahomey.dev/r/synthkit-stage.json",
+        "https://design.dahomey.dev/r/synthkit-sounds.json"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/synthkit/groovebox.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/synthkit/groovebox.tsx"
+        }
+      ],
+      "meta": {
+        "title": "Boîte à rythmes à seize pas",
+        "description": "Quatre percussions sur seize pas à cocher, une pastille à frapper par ligne, tempo, hauteur, durée et décalage du rythme. Les voyants suivent la lecture et tous les sons sont calculés, sans enregistrement.",
+        "category": "composants",
+        "source": "synthkit",
+        "family": "instruments",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Cory Williams"
+      }
+    }
+  ]
+}

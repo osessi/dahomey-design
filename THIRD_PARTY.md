@@ -10,6 +10,9 @@ licence notice is also kept in the file that contains the code.
 | shadcn/ui | `registry/dahomey/ui/{button,input,textarea,label,checkbox,radio-group,switch,select}.tsx` — restyled from the shadcn/ui base-nova components (MIT, © 2023 shadcn) | MIT |
 | shadcn/ui | `registry/dahomey/ui/{tabs,accordion,card,badge,avatar,table,kbd}.tsx` — adapted from shadcn/ui (base-nova style), © 2023 shadcn | MIT |
 | shadcn/ui | `registry/dahomey/ui/dialog.tsx`, `tooltip.tsx` (adapted from the base-ui components) and the toast API of `toast.tsx` — github.com/shadcn-ui/ui, © 2023 shadcn | MIT |
+| Outfit, Playfair Display | `apps/www/cloudflare/studio/logo/fonts/` — glyph outlines of two weights, used by the logo studio; licence texts beside them (© The Outfit Project Authors, © The Playfair Display Project Authors) | SIL OFL 1.1 |
+| Anton, EB Garamond, Fira Sans, Gelasio, Inter, Inter Tight, Libertinus Serif, Montserrat, M PLUS Rounded, Noto Sans, Noto Serif Display, Onest, Overpass, Playpen Sans, Savate, Tektur, Unbounded | `apps/www/public/studio/brand/fonts/` — modified: subset, with the anchors the Fon and Yoruba tones need (`scripts/studio-brand-fonts.py`); no Reserved Font Name; each licence text beside its files | SIL OFL 1.1 |
+| fontkit | npm dependency, reads and subsets the fonts of a brand guide in the browser, github.com/foliojs/fontkit | MIT |
 | Hairline | `registry/dahomey/ui/isometric/engine.ts` — the projection, rounded rings, hull and crease geometry ported from github.com/lucasmarkes/hairline (src/core/iso.ts), © 2026 Lucas Marques | MIT |
 | SVGL | `apps/www/public/brands/{claude,claude-code,openai-light,openai-dark,cursor-light,cursor-dark,v0-light,v0-dark,windsurf-light,windsurf-dark,copilot-light,copilot-dark,vscode,codex-light,codex-dark}.svg` — the official logos of Claude, Claude Code, OpenAI (for ChatGPT), Cursor, v0, Windsurf, GitHub Copilot, Visual Studio Code and Codex, unmodified copies of svgl.app/library/{claude-ai-icon,claude-code,openai,openai_dark,cursor_light,cursor_dark,v0_light,v0_dark,windsurf-light,windsurf-dark,copilot,copilot_dark,vscode,codex_light,codex_dark}.svg (github.com/pheralb/svgl, collection MIT © 2022 Pablo Hdez), shown as « works with » links; each logo is a trademark of its owner | Trademarks, official assets |
 | Lovable | `apps/www/public/brands/lovable.svg` — the Lovable logomark, the official SVG served at lovable.dev/icon.svg, unmodified, shown as a « works with » link; trademark of Lovable | Trademark, official asset |
@@ -266,7 +269,7 @@ code.
 
 ## Sons (/sons)
 
-The sounds are by **Kenney** (https://kenney.nl), dedicated to the public domain under
+The sounds imported through soundcn are by **Kenney** (https://kenney.nl; for SoundKit, see « SoundKit » below), dedicated to the public domain under
 [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Credit is not required; it is given here, on the page
 and in every installed sound file, with thanks. Only these Kenney packs are taken, each checked for its licence
 (the `License.txt` the pack ships, or its page on kenney.nl):
@@ -527,10 +530,16 @@ Used only in the site's demos (previews of imported components), never shipped w
 
 - Source: https://cojeev.com/ui/docs/shape (https://github.com/luv-jeri/cojeev-ui, commit 81f1bc0, `registry/cojeev/lib/signature-shapes.ts` and `registry/cojeev/ui/shape-artwork.tsx`).
 - Licence: MIT, LICENCE of the repository (« MIT License  Copyright (c) 2026 Sanjay Kumar »).
-- Used in: `registry/dahomey/ui/shape-art/` (installed into `components/dahomey/shape-art/`) and the « Studio de formes » page (`/outils/formes`).
+- Used in: `registry/dahomey/ui/shape-art/` (installed into `components/dahomey/shape-art/`) and the « Studio de formes » page (`/studio/formes`).
 - Taken: the contour builder (96-point closed spline) and the twelve signature silhouettes (daisy, petal, aster, sunburst, clover, cloud, pebble, tall pebble, ribbon, scallop, cushion, seed), and the layer model (face, cast shadow, rear outline). Rewritten: theme tokens instead of fixed colours, breathing by point interpolation without a dependency, input validation. The geometric, Dahomey and Fa silhouettes are Dahomey Design's own.
 
 MIT License. Copyright (c) 2026 Sanjay Kumar. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+## wasm-media-encoders and LAME (MP3 export of the sound studio)
+
+- Source: https://github.com/arseneyr/wasm-media-encoders (version 0.7.0), which compiles LAME 3.100 (http://lame.sourceforge.net) to WebAssembly.
+- Licences: the wrapper is MIT (Copyright (c) 2020-2024 arseneyr); LAME is under the GNU Library General Public License, version 2 or later.
+- Used in: `apps/www/public/studio/sound/mp3/`, unmodified and as separate files, loaded only when an MP3 is asked for. Both licence texts and the address of the source are in `LICENSE.txt` beside them. Not part of the registry.
 
 <!-- import-registry:cojeev -->
 ## Cojeev UI
@@ -1887,3 +1896,193 @@ the layouts, their schemas and their drawing are new and show text only (no remo
 Redux and inline Tiptap text for forms generated from the schemas; the presentation mode is rewritten with focus
 management, announcements, swipe, idle controls and reduced-motion support. Presenton's NOTICE file lists only the
 third-party packages of its own build, none of which is used here. Licence: http://www.apache.org/licenses/LICENSE-2.0
+
+<!-- import-registry:gaia -->
+## Gaia UI
+
+- Source: https://ui.heygaia.io, Gaia UI (repository https://github.com/theexperiencecompany/gaia-ui, commit 14e20153ff1fa89897e2e90aa13eb17c69d4b156).
+- Licence: MIT, LICENSE file of the repository (« MIT License  Copyright (c) 2026 The Experience Company »). The whole library is free, with no paid tier.
+- Used in: `registry/dahomey/gaia/`, installed into `components/dahomey/gaia/`: search results, automation card, weather card, glass pricing card, halftone wordmark.
+- Changes: Dahomey's tokens, lucide icons in place of Hugeicons, motion in place of framer-motion, Radix popovers and tooltips, flat colours in place of gradients, no site icon fetched from an outside service, the wordmark without its glow and grain, neutral sample content without any brand.
+
+MIT License. Copyright (c) 2026 The Experience Company. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+<!-- import-registry:storyboard -->
+## Storyboard
+
+- Source: based on FRAME/12 by Laqwan Brodie, https://frame12.dev (repository https://github.com/lbrodie11/frame12, commit 2252d35c54a58354e146651f88e02ad5da9fd758). Not an official FRAME/12 distribution; its name and logo are its author's marks (TRADEMARKS.md) and are not used for these components.
+- Licence: MIT, LICENSE file of the repository (« MIT License  Copyright (c) 2026 Laqwan Brodie »).
+- Used in: `registry/dahomey/storyboard/`, installed into `components/dahomey/storyboard/`: eight pieces, their motion hooks and the stylesheet `styles/storyboard.css` (imported by the site's `app/globals.css`).
+- Changes: renamed classes; the stylesheet reduced to the kept pieces and drawn with Dahomey's tokens; Geist in place of the three OFL faces, which are not copied; previews rewritten.
+
+MIT License. Copyright (c) 2026 Laqwan Brodie. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+<!-- import-registry:bryangarage -->
+## Garage UI
+
+- Source: https://ui.bryangarage.dev, Garage UI (repository https://github.com/BryanOoh/garage-ui, commit 7591df18e095d06843228cc2df5fa282d835606b of 6 December 2026, the only version read; SHA-256 of each file in scripts/import-registry/sources/bryangarage.provenance.json).
+- Licence: MIT, LICENSE file of the repository (« MIT License  Copyright (c) 2026 Bryan Oh »), NOTICE « Garage UI is MIT licensed (see LICENSE). There are no exceptions. », as published at that commit. Later versions add the Commons Clause and none of them is used; their NOTICE states that copies taken while Garage UI was MIT alone stay MIT.
+- Used in: `registry/dahomey/bryangarage/`, installed into `components/dahomey/bryangarage/`: the ten charts (box plots against limits, bars, stacked bars, columns, lines, sparkline in a sentence, Sankey, donut, scatter plot). The site's previews use the mock data of Garage UI's own previews.
+- Changes: colours drawn from Dahomey's tokens, the colour ramps flattened to one colour per role, fonts set to Dahomey's. Model names in the line chart's mock data made neutral.
+
+MIT License. Copyright (c) 2026 Bryan Oh. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+<!-- import-registry:beibei -->
+## Frame Design System
+
+- Source: https://system.beibeidesign.com, Frame Design System by Beibei Zhang (repository https://github.com/BeibeiZhang/frame-design-system, commit 7ae6ff8fbf194c13121de2a65215420dadd2df06; SHA-256 of each file read in scripts/import-registry/sources/beibei.provenance.json).
+- Licence: MIT, LICENSE file of the repository (« MIT License  Copyright (c) 2026 Beibei Zhang »). The README says what it covers: « The exported React component collection is open-source and MIT licensed ». Only files of that collection are used; nothing is taken from the site itself.
+- Used in: `registry/dahomey/beibei/`, installed into `components/dahomey/beibei/`: the chat input, the conversation panel with its message and its notice, the version row.
+- Changes: the generated stylesheet (frame.css) is not installed, its classes are written in Tailwind on Dahomey's tokens; the gradient of the send button and of the field's edge is one flat colour. The previews are written for Dahomey with sample people that do not exist.
+
+MIT License. Copyright (c) 2026 Beibei Zhang. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+<!-- import-registry:formscn -->
+## FormsCN
+
+- Source: https://www.formscn.space/templates, FormsCN (repository https://github.com/AbdullahMukadam/formscn, commit 14782c5bec547af59463903c40a8bf4dd0d8b397).
+- Licence: MIT as declared by the author. The repository holds no licence file: README.md ends with « ## License  MIT », CONTRIBUTING.md speaks of « its MIT License » and the packages' package.json carry "license": "MIT" (read on 2026-12-24). No copyright line is published. The statements and the SHA-256 of every file used are in scripts/import-registry/sources/formscn.provenance.json.
+- Used in: `registry/dahomey/formscn/`, installed into `components/dahomey/formscn/`: five forms and the progress bar of the multi-step ones. The templates tied to a sign-in service are neither read nor used.
+- Changes: Dahomey's fields and tokens, ids unique per form, fields in error marked for assistive technology, an `onSubmit` prop, a plain phone field, sample names and copy made neutral.
+
+## Fonttrio
+
+- Source: https://www.fonttrio.xyz, font pairings by KapishDima (repository https://github.com/kapishdima/fonttrio, commit 8af7098, `registry/pairings`).
+- Licence: MIT, LICENSE file of the repository (« MIT License  Copyright (c) 2026 KapishDima »).
+- Used in: `apps/www/lib/typography/presets.ts` (`PAIRINGS`), shown on `/docs/typographie`: eighteen combinations of three font names (eight, then ten more). No component, page or image of the site is used.
+- Changes: French names; only the three fonts are kept, sizes and spacing stay those of Dahomey's typography presets.
+
+MIT License. Copyright (c) 2026 KapishDima. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+The fonts these pairings add are not Fonttrio's. Each is under the SIL Open Font License 1.1, checked one by one in its
+OFL.txt of https://github.com/google/fonts at ba5b6e57f9ba58c967fbe54dafb5eaa12fcc77c9, and self-hosted by `next/font`:
+
+- Playfair Display: Copyright 2017 The Playfair Display Project Authors (https://github.com/clauseggers/Playfair-Display), with Reserved Font Name "Playfair Display"
+- Cormorant Garamond: Copyright 2015 the Cormorant Project Authors (github.com/CatharsisFonts/Cormorant)
+- Libre Baskerville: Copyright 2012 The Libre Baskerville Project Authors (https://github.com/impallari/Libre-Baskerville) with Reserved Font Name Libre Baskerville.
+- Bricolage Grotesque: Copyright 2022 The Bricolage Grotesque Project Authors (https://github.com/ateliertriay/bricolage)
+- Outfit: Copyright 2021 The Outfit Project Authors (https://github.com/Outfitio/Outfit-Fonts)
+- Space Grotesk: Copyright 2020 The Space Grotesk Project Authors (https://github.com/floriankarsten/space-grotesk)
+- DM Sans: Copyright 2014 The DM Sans Project Authors (https://github.com/googlefonts/dm-fonts)
+- Fira Code: Copyright 2014-2020 The Fira Code Project Authors (https://github.com/tonsky/FiraCode)
+- Unbounded: Copyright 2022 The Unbounded Project Authors (https://github.com/googlefonts/unbounded) (no Reserved Font Name)
+- Archivo Narrow: Copyright 2019 The Archivo Narrow Project Authors (https://github.com/Omnibus-Type/ArchivoNarrow) (no Reserved Font Name)
+- EB Garamond: Copyright 2017 The EB Garamond Project Authors (https://github.com/octaviopardo/EBGaramond12) (no Reserved Font Name)
+- Inter: Copyright 2020 The Inter Project Authors (https://github.com/rsms/inter) (no Reserved Font Name)
+- Inter and EB Garamond are also distributed as complete files, `apps/www/public/fonts/*-complete.woff2`, each with its OFL.txt: the variable TrueType files of google/fonts at the same commit, packed as woff2 with fontTools, glyphs and names unchanged.
+- Fraunces: Copyright 2018 The Fraunces Project Authors (https://github.com/undercasetype/Fraunces) (no Reserved Font Name)
+- Bitter: Copyright 2011 The Bitter Project Authors (https://github.com/solmatas/BitterPro) with Reserved Font Name "Bitter Pro".
+- Space Mono: Copyright 2016 The Space Mono Project Authors (https://github.com/googlefonts/spacemono) (no Reserved Font Name)
+- Source Code Pro: Copyright 2010, 2012 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'. All Rights Reserved. Source is a trademark of Adobe Systems Incorporated in the United States and/or other countries.
+<!-- import-registry:gauge -->
+## Gauge UI
+
+- Source: https://www.gauge-ui.dev, Gauge UI by Thordur (repository https://github.com/thordursk/gauge-ui, commit 116ae959c998f755cea602ed92090484a765b9e5: the registry item gauge, lib/gauge-templates.ts and the Studio's renderer, components/examples).
+- Licence: MIT, LICENSE file of the repository (« MIT License  Copyright (c) 2026 Thordur »). The whole library is free, with no paid tier. The espresso example's Hairline engine is vendored by the repository with its own MIT notice (« MIT License, Copyright (c) 2026 Lucas Marques », github.com/lucasmarkes/hairline), kept in the file.
+- Used in: `registry/dahomey/gauge/`, installed into `components/dahomey/gauge/`: the gauge primitives, the Studio's templates and their renderer, the example dashboards and the parts they use (card, button, switch, scroll area, chart, in-view hook).
+- Changes: Dahomey paths; Hugeicons swapped for lucide-react; cards without drop shadow and with 12 px picture corners; the unlit track colour is a veil of the text colour instead of `muted`; `TemplateGauge`, a few lines that pick a template by id and play it as the site's hero does, added for the catalogue.
+
+MIT License. Copyright (c) 2026 Thordur. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+<!-- import-registry:groot -->
+## Groot Studio
+
+- Source: https://grootstudio.dev, Groot Studio (repository https://github.com/Subhadipjana95/Groot-Studio, commit 9a19614392c818f65a43eb13dcbc921bb93e4273; item list from https://grootstudio.dev/r/registry.json, files read from the repository).
+- Licence: MIT, LICENSE file of the repository (« MIT License  Copyright (c) 2025 Subhadip Jana »). The whole library is free, with no paid tier.
+- Used in: `registry/dahomey/groot/`, installed into `components/dahomey/groot/`: the collection that changes layout (list, cards, stack).
+- Changes: Dahomey paths and colour tokens; the check of a done row drawn as Dahomey's rosette; the demo's brand names and the author's portrait replaced by neutral French labels and Dahomey's own pictures.
+
+MIT License. Copyright (c) 2025 Subhadip Jana. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+<!-- import-registry:flexnative -->
+## flexnative
+
+- Source: https://ui.flexnative.com/blocks, the ui-flx blocks by Felipe Menezes (repository https://github.com/felipemenezes098/ui-flx, commit a312706b085b0690c60721406665276ef20c36ec: the shadcn registry the repository builds in public/r, from its registry/ folder). No paid tier.
+- Licence: MIT for everything in registry/ (README: « The blocks, patterns, forms, illustrations and presets in registry/ are licensed under the MIT license »; registry/LICENSE: « MIT License  Copyright (c) 2026 Felipe Menezes »). The website around them is AGPL-3.0 and is not used.
+- Used in: `registry/dahomey/flexnative/`, installed into `components/dahomey/flexnative/`: the landing-page blocks (heroes, features, bento grids, content sections, call to action, lists) and the spot, scene and sketch illustrations. The shadcn/ui primitives shipped with some items (separator, item, chart, in `ui/`) keep shadcn/ui's MIT licence (Copyright (c) 2023 shadcn).
+- Changes: Dahomey paths and colour tokens, Dahomey's own primitives (button, badge, card, avatar, input, tabs), Geist instead of the serif display face, radii 6/8/12, no drop shadows; react-wrap-balancer replaced by a span with the same balanced wrapping; stock photos replaced by Dahomey photos, product renders and bot portraits; brand and people names in sample copy made neutral.
+
+MIT License. Copyright (c) 2026 Felipe Menezes. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+<!-- import-registry:gamekit -->
+## GameKit UI
+
+- Source: https://www.gamekitui.com, GameKit UI (repository https://github.com/slarity/gamekit-ui, commit 90c2a8d454f2cb237277337d391b245d2c22714f; item list from https://www.gamekitui.com/r/registry.json, files read from the repository).
+- Licence: MIT, LICENSE file of the repository (« MIT License  Copyright (c) 2026 gamekitui contributors »). The whole library is free, with no paid tier.
+- Used in: `registry/dahomey/gamekit/`, installed into `components/dahomey/gamekit/`: the snake, tic-tac-toe, memory and minesweeper games. The recreations of existing commercial games the library also ships are not imported.
+- Changes: Dahomey paths; the end-of-game veils lose their backdrop blur.
+
+MIT License. Copyright (c) 2026 gamekitui contributors. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+<!-- import-registry:glassyui -->
+## Glassy UI
+
+- Source: https://glassyui.com, Glassy UI (repository https://github.com/alexburlis/glassyui, commit afe676047bb23fb15507cfc6f7b167118fe91d25; items from its public registry, registry.json, files under registry/glassyui/).
+- Licence: MIT, LICENSE file of the repository (« MIT License  Copyright (c) 2026 Glassy UI contributors »). Glassy UI Pro (paid templates, in a separate private repository) is not used or read.
+- Used in: `registry/dahomey/glassyui/`, installed into `components/dahomey/glassyui/`: the glass components (surface, panel, header, controls, overlays, dock, lens, scene, logo reveal), with their stylesheets. The site's previews are the docs demos of the repository (src/components/docs/component-demos.tsx, src/components/examples/), over Dahomey photos.
+- Changes: the accent blue (actions, switch) follows Dahomey's primary colour and the prominent glass turns from blue to terracotta; popovers, tooltips and sheets can open inside a given element; neutral sample names in the demos.
+
+MIT License. Copyright (c) 2026 Glassy UI contributors. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+<!-- import-registry:crenspire -->
+## Glass UI (Crenspire)
+
+- Source: https://glass-ui.crenspire.com, Glass UI by Crenspire (repository https://github.com/crenspire/glass-ui, commit e74f533689525b60f28aab1c370ee44416dc508f; items from its public registry, registry.json).
+- Licence: MIT, as the author declares in the repository's README, read on 2026-12-24 (« This project is licensed under the MIT License. »). The repository has no LICENSE file; package.json names Crenspire Technologies as author. The statement and the SHA-256 of every file used are in scripts/import-registry/sources/crenspire.provenance.json.
+- Used in: `registry/dahomey/crenspire/`, installed into `components/dahomey/crenspire/`. The site's previews are the repository's demos (components/demos/), over Dahomey photos.
+- Changes: the glass layer of app/globals.css moves next to material.ts under its own prefix (cglass), without the dock, the lens filter and the toasts; the hover glow and shimmer wrappers are left out; the calendar can open inside a given element; neutral sample names in the demos.
+
+MIT License. Copyright (c) Crenspire Technologies. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+<!-- import-registry:glasscn -->
+## glasscn
+
+- Source: https://glasscn-components.vercel.app, glasscn (repository https://github.com/kostyniuk/glasscn-components, commit 15aa50012e6b7e3c84861e66c41f2b911237c685; items from its public registry, registry.json).
+- Licence: MIT, LICENSE file of the repository (« MIT License  Copyright (c) 2026 Alex Kostyniuk »). The primitives the glass wraps are shadcn/ui's (MIT, « Copyright (c) 2023 shadcn »), as the repository ships them.
+- Used in: `registry/dahomey/glasscn/`, installed into `components/dahomey/glasscn/`. The site's previews are the repository's demos (components/demo/), over Dahomey photos.
+- Changes: the « liquid » treatment loses its tinted radial washes and blue rim; secondary text follows Dahomey's muted colour; a popover can open inside a given element; neutral sample names and no brands in the demos.
+
+MIT License. Copyright (c) 2026 Alex Kostyniuk. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+<!-- import-registry:bigcalendar -->
+## Big Calendar
+
+- Source: https://github.com/lramos33/big-calendar, Big Calendar by Leonardo Ramos (commit d18c9a55b5669bf1d356b0302c21790ed47a5322, `src/calendar` and the `src/components/ui` parts it uses).
+- Licence: MIT, LICENSE file of the repository (« MIT License  Copyright (c) 2025 Leonardo Ramos »).
+- Used in: `registry/dahomey/bigcalendar/`, installed into `components/dahomey/bigcalendar/`: the week and day views with their settings (visible hours, working hours, event style), the person filter and the « happening now » panel.
+- Changes: Dahomey paths and colour tokens; French and English copy, Monday first in French; no drag and drop (react-dnd) and no add or edit dialog; view buttons instead of page links; container queries; accessible names; the current-time line only on today; hours checked before they apply. The sample people and events are Dahomey's.
+
+MIT License. Copyright (c) 2025 Leonardo Ramos. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+## SoundKit (/sons)
+
+- Source: https://soundza.com/soundkit, SoundKit by Soundza (repository https://github.com/soundza/soundkit, commit c9ec55f61fcbc784f1f0d1390c7a6f79b0e68cd4, pinned in `scripts/sounds/build.mjs`).
+- Licence of the sounds: CC0 1.0, LICENSE-AUDIO file of the repository (« The audio in registry/soundza/sounds/ […] and the files it links to are CC0. Each sound was released under CC0 1.0 Universal by its creator, and Soundza dedicates its own edits […] to the public domain ») and the header of each sound module. The code of the repository is MIT (« Copyright (c) 2026 Soundza »); none of it is copied.
+- Used in: 209 sounds of `/sons`, listed one by one in `scripts/sounds/soundkit.mjs`, MP3 files unchanged, credited to Soundza on the page, on each sound's page and in every installed sound file.
+- Not taken: the other sounds of soundza.com, which are under the Soundza Standard License (not CC0); the 25 music beds, whose files are not in the repository; four sounds whose description names a brand; and duplicates, 21 of them Kenney sounds already in the collection.
+<!-- import-registry:threecn -->
+## threecn
+
+- Source: https://threecn.dev, threecn (repository https://github.com/ln-dev7/threecn, commit ce96398ba105f0d75a716cc54b4bcbdb1c637f4e; items from its registry.json).
+- Licence: MIT, LICENSE file of the repository (« MIT License  Copyright (c) 2026 Leonel Ngoya »). The scenes are computed in code: they load no model, texture, environment map, font or data file. They run on three (MIT) and @react-three/fiber (MIT, « Copyright (c) 2019-2025 Poimandres »).
+- Used in: `registry/dahomey/threecn/`, installed into `components/dahomey/threecn/`.
+- Changes: white lights in place of tinted ones, some cameras moved back, one colour per object in place of decorative fades, colours read from Dahomey's tokens in any CSS format, no light added on light, the frame loop stopped off screen, in a hidden tab and under reduced motion, a text alternative, a fallback without WebGL, vertical swipes left to the page, and three's own controls and marching cubes in place of @react-three/drei.
+
+MIT License. Copyright (c) 2026 Leonel Ngoya. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+<!-- import-registry:benday -->
+## Benday
+
+- Source: Benday by Kacem Mathlouthi, https://benday.kacemmathlouthi.dev (repository https://github.com/KacemMathlouthi/benday, commit 04e05f356f83ae36426b698fb08ca5ce2e4643d8).
+- Licence: MIT, LICENSE file of the repository (« MIT License  Copyright (c) 2026 Kacem Mathlouthi »).
+- Used in: `registry/dahomey/benday/`, installed into `components/dahomey/benday/`: one component and its six modules (baking, renderer, presets).
+- Changes: no glow option; theme changes watched on the root element only; preview rewritten with Dahomey's own mark. The documentation site's font is not copied.
+
+MIT License. Copyright (c) 2026 Kacem Mathlouthi. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+<!-- import-registry:synthkit -->
+## SynthKit
+
+- Source: SynthKit by Cory Williams (repository https://github.com/synthkit/synthkit, commit 451aeed52e5c1542301404fbbabbafc4f72f21be). Not an official SynthKit distribution; its name and logo are its author's and are not covered by the licence. The name is used here for credit only.
+- Licence: MIT, LICENSE file of the repository (« MIT License  Copyright (c) 2026 Cory Williams »).
+- Used in: `registry/dahomey/synthkit/`, installed into `components/dahomey/synthkit/`: the kept parts, three instruments, their sounds and the stylesheet `styles/synthkit.css` (imported by the site's `app/globals.css`).
+- Changes: one scoped stylesheet in place of the npm package; no halo round lights; Dahomey's fonts, primary colour and light or dark parts; the display keeps its readouts, without the scenes; the audio context closes with the last part; spinning stops off screen; spoken values on wheels and ribbons; the instruments' numbers removed. The source's fonts are not copied.
+
+MIT License. Copyright (c) 2026 Cory Williams. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.

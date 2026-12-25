@@ -1,0 +1,806 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dahomey",
+  "homepage": "https://design.dahomey.dev",
+  "items": [
+    {
+      "name": "threecn-scene-container",
+      "type": "registry:ui",
+      "title": "Cadre prêt pour vos scènes 3D",
+      "description": "Le cadre commun à toutes les scènes : éclairage neutre, couleurs du thème, rotation à la main, arrêt hors écran, texte de remplacement. Il reste à y poser vos objets.",
+      "dependencies": [
+        "three",
+        "@react-three/fiber"
+      ],
+      "devDependencies": [
+        "@types/three"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/threecn/scene-container.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/threecn/scene-container.tsx"
+        },
+        {
+          "path": "registry/dahomey/threecn/hooks/use-shadcn-theme.ts",
+          "type": "registry:hook",
+          "target": "@components/dahomey/threecn/hooks/use-shadcn-theme.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Cadre prêt pour vos scènes 3D",
+        "description": "Le cadre commun à toutes les scènes : éclairage neutre, couleurs du thème, rotation à la main, arrêt hors écran, texte de remplacement. Il reste à y poser vos objets.",
+        "category": "animations",
+        "source": "threecn",
+        "family": "scenes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Leonel Ngoya",
+        "review": [
+          "canvas colours"
+        ]
+      }
+    },
+    {
+      "name": "threecn-metaballs",
+      "type": "registry:ui",
+      "title": "Bulles liquides qui fusionnent en 3D",
+      "description": "Six masses liquides se rejoignent et se séparent en continu, comme dans une lampe à lave ; nombre, vitesse et finesse réglables.",
+      "dependencies": [
+        "three",
+        "@react-three/fiber"
+      ],
+      "devDependencies": [
+        "@types/three"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/threecn/metaballs.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/threecn/metaballs.tsx"
+        },
+        {
+          "path": "registry/dahomey/threecn/scene-container.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/threecn/scene-container.tsx"
+        },
+        {
+          "path": "registry/dahomey/threecn/hooks/use-shadcn-theme.ts",
+          "type": "registry:hook",
+          "target": "@components/dahomey/threecn/hooks/use-shadcn-theme.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Bulles liquides qui fusionnent en 3D",
+        "description": "Six masses liquides se rejoignent et se séparent en continu, comme dans une lampe à lave ; nombre, vitesse et finesse réglables.",
+        "category": "animations",
+        "source": "threecn",
+        "family": "objets",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Leonel Ngoya",
+        "review": [
+          "canvas colours"
+        ]
+      }
+    },
+    {
+      "name": "threecn-cube-wave",
+      "type": "registry:ui",
+      "title": "Onde sur une grille de cubes",
+      "description": "256 cubes montent et descendent sur une onde partie du centre ; la couleur du thème suit la hauteur de chaque cube.",
+      "dependencies": [
+        "three",
+        "@react-three/fiber"
+      ],
+      "devDependencies": [
+        "@types/three"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/threecn/cube-wave.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/threecn/cube-wave.tsx"
+        },
+        {
+          "path": "registry/dahomey/threecn/scene-container.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/threecn/scene-container.tsx"
+        },
+        {
+          "path": "registry/dahomey/threecn/hooks/use-shadcn-theme.ts",
+          "type": "registry:hook",
+          "target": "@components/dahomey/threecn/hooks/use-shadcn-theme.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Onde sur une grille de cubes",
+        "description": "256 cubes montent et descendent sur une onde partie du centre ; la couleur du thème suit la hauteur de chaque cube.",
+        "category": "animations",
+        "source": "threecn",
+        "family": "scenes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Leonel Ngoya",
+        "review": [
+          "canvas colours"
+        ]
+      }
+    },
+    {
+      "name": "threecn-iso-city",
+      "type": "registry:ui",
+      "title": "Ville miniature qui tourne",
+      "description": "Un quartier de tours tiré au hasard à chaque affichage, sur un plateau tournant ; quelques immeubles prennent la couleur du thème.",
+      "dependencies": [
+        "three",
+        "@react-three/fiber"
+      ],
+      "devDependencies": [
+        "@types/three"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/threecn/iso-city.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/threecn/iso-city.tsx"
+        },
+        {
+          "path": "registry/dahomey/threecn/scene-container.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/threecn/scene-container.tsx"
+        },
+        {
+          "path": "registry/dahomey/threecn/hooks/use-shadcn-theme.ts",
+          "type": "registry:hook",
+          "target": "@components/dahomey/threecn/hooks/use-shadcn-theme.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Ville miniature qui tourne",
+        "description": "Un quartier de tours tiré au hasard à chaque affichage, sur un plateau tournant ; quelques immeubles prennent la couleur du thème.",
+        "category": "animations",
+        "source": "threecn",
+        "family": "scenes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Leonel Ngoya",
+        "review": [
+          "canvas colours"
+        ]
+      }
+    },
+    {
+      "name": "threecn-phyllotaxis",
+      "type": "registry:ui",
+      "title": "Corolle à l'angle d'or",
+      "description": "520 pétales rangés selon l'angle d'or, comme les graines d'un tournesol ; le disque ondule et tourne doucement.",
+      "dependencies": [
+        "three",
+        "@react-three/fiber"
+      ],
+      "devDependencies": [
+        "@types/three"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/threecn/phyllotaxis.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/threecn/phyllotaxis.tsx"
+        },
+        {
+          "path": "registry/dahomey/threecn/scene-container.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/threecn/scene-container.tsx"
+        },
+        {
+          "path": "registry/dahomey/threecn/hooks/use-shadcn-theme.ts",
+          "type": "registry:hook",
+          "target": "@components/dahomey/threecn/hooks/use-shadcn-theme.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Corolle à l'angle d'or",
+        "description": "520 pétales rangés selon l'angle d'or, comme les graines d'un tournesol ; le disque ondule et tourne doucement.",
+        "category": "animations",
+        "source": "threecn",
+        "family": "objets",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Leonel Ngoya",
+        "review": [
+          "canvas colours"
+        ]
+      }
+    },
+    {
+      "name": "threecn-strange-attractor",
+      "type": "registry:ui",
+      "title": "Attracteur étrange d'Aizawa",
+      "description": "La trajectoire de l'attracteur d'Aizawa tracée d'un seul fil, qu'une bille parcourt pendant que la forme tourne.",
+      "dependencies": [
+        "three",
+        "@react-three/fiber"
+      ],
+      "devDependencies": [
+        "@types/three"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/threecn/strange-attractor.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/threecn/strange-attractor.tsx"
+        },
+        {
+          "path": "registry/dahomey/threecn/scene-container.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/threecn/scene-container.tsx"
+        },
+        {
+          "path": "registry/dahomey/threecn/hooks/use-shadcn-theme.ts",
+          "type": "registry:hook",
+          "target": "@components/dahomey/threecn/hooks/use-shadcn-theme.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Attracteur étrange d'Aizawa",
+        "description": "La trajectoire de l'attracteur d'Aizawa tracée d'un seul fil, qu'une bille parcourt pendant que la forme tourne.",
+        "category": "animations",
+        "source": "threecn",
+        "family": "simulations",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Leonel Ngoya",
+        "review": [
+          "canvas colours"
+        ]
+      }
+    },
+    {
+      "name": "threecn-cloth",
+      "type": "registry:ui",
+      "title": "Voile de tissu au vent",
+      "description": "Une étoffe suspendue par le haut, calculée maille par maille, qui se gonfle et ondule sous des rafales réglables.",
+      "dependencies": [
+        "three",
+        "@react-three/fiber"
+      ],
+      "devDependencies": [
+        "@types/three"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/threecn/cloth.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/threecn/cloth.tsx"
+        },
+        {
+          "path": "registry/dahomey/threecn/scene-container.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/threecn/scene-container.tsx"
+        },
+        {
+          "path": "registry/dahomey/threecn/hooks/use-shadcn-theme.ts",
+          "type": "registry:hook",
+          "target": "@components/dahomey/threecn/hooks/use-shadcn-theme.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Voile de tissu au vent",
+        "description": "Une étoffe suspendue par le haut, calculée maille par maille, qui se gonfle et ondule sous des rafales réglables.",
+        "category": "animations",
+        "source": "threecn",
+        "family": "simulations",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Leonel Ngoya",
+        "review": [
+          "canvas colours"
+        ]
+      }
+    },
+    {
+      "name": "threecn-boids",
+      "type": "registry:ui",
+      "title": "Nuée qui vole en groupe",
+      "description": "170 petits cônes suivent trois règles, s'écarter, s'aligner, se rapprocher, et forment d'eux-mêmes une nuée.",
+      "dependencies": [
+        "three",
+        "@react-three/fiber"
+      ],
+      "devDependencies": [
+        "@types/three"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/threecn/boids.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/threecn/boids.tsx"
+        },
+        {
+          "path": "registry/dahomey/threecn/scene-container.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/threecn/scene-container.tsx"
+        },
+        {
+          "path": "registry/dahomey/threecn/hooks/use-shadcn-theme.ts",
+          "type": "registry:hook",
+          "target": "@components/dahomey/threecn/hooks/use-shadcn-theme.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Nuée qui vole en groupe",
+        "description": "170 petits cônes suivent trois règles, s'écarter, s'aligner, se rapprocher, et forment d'eux-mêmes une nuée.",
+        "category": "animations",
+        "source": "threecn",
+        "family": "simulations",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Leonel Ngoya",
+        "review": [
+          "canvas colours"
+        ]
+      }
+    },
+    {
+      "name": "threecn-voronoi-shatter",
+      "type": "registry:ui",
+      "title": "Sphère qui éclate et se reforme",
+      "description": "Une sphère pleine fendue en éclats épais qui s'écartent, pivotent, puis se rassemblent sans laisser de joint.",
+      "dependencies": [
+        "three",
+        "@react-three/fiber"
+      ],
+      "devDependencies": [
+        "@types/three"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/threecn/voronoi-shatter.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/threecn/voronoi-shatter.tsx"
+        },
+        {
+          "path": "registry/dahomey/threecn/scene-container.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/threecn/scene-container.tsx"
+        },
+        {
+          "path": "registry/dahomey/threecn/hooks/use-shadcn-theme.ts",
+          "type": "registry:hook",
+          "target": "@components/dahomey/threecn/hooks/use-shadcn-theme.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Sphère qui éclate et se reforme",
+        "description": "Une sphère pleine fendue en éclats épais qui s'écartent, pivotent, puis se rassemblent sans laisser de joint.",
+        "category": "animations",
+        "source": "threecn",
+        "family": "objets",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Leonel Ngoya",
+        "review": [
+          "canvas colours"
+        ]
+      }
+    },
+    {
+      "name": "threecn-tesseract",
+      "type": "registry:ui",
+      "title": "Hypercube en rotation 4D",
+      "description": "Un cube à quatre dimensions projeté en volume : la cellule du centre grandit et traverse sans fin celle du dehors.",
+      "dependencies": [
+        "three",
+        "@react-three/fiber"
+      ],
+      "devDependencies": [
+        "@types/three"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/threecn/tesseract.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/threecn/tesseract.tsx"
+        },
+        {
+          "path": "registry/dahomey/threecn/scene-container.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/threecn/scene-container.tsx"
+        },
+        {
+          "path": "registry/dahomey/threecn/hooks/use-shadcn-theme.ts",
+          "type": "registry:hook",
+          "target": "@components/dahomey/threecn/hooks/use-shadcn-theme.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Hypercube en rotation 4D",
+        "description": "Un cube à quatre dimensions projeté en volume : la cellule du centre grandit et traverse sans fin celle du dehors.",
+        "category": "animations",
+        "source": "threecn",
+        "family": "objets",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Leonel Ngoya",
+        "review": [
+          "canvas colours"
+        ]
+      }
+    },
+    {
+      "name": "threecn-pendulum-wave",
+      "type": "registry:ui",
+      "title": "Vague de quinze pendules",
+      "description": "Quinze pendules de longueurs croissantes, lâchés ensemble, dessinent des vagues, se brouillent, puis se retrouvent en phase.",
+      "dependencies": [
+        "three",
+        "@react-three/fiber"
+      ],
+      "devDependencies": [
+        "@types/three"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/threecn/pendulum-wave.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/threecn/pendulum-wave.tsx"
+        },
+        {
+          "path": "registry/dahomey/threecn/scene-container.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/threecn/scene-container.tsx"
+        },
+        {
+          "path": "registry/dahomey/threecn/hooks/use-shadcn-theme.ts",
+          "type": "registry:hook",
+          "target": "@components/dahomey/threecn/hooks/use-shadcn-theme.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Vague de quinze pendules",
+        "description": "Quinze pendules de longueurs croissantes, lâchés ensemble, dessinent des vagues, se brouillent, puis se retrouvent en phase.",
+        "category": "animations",
+        "source": "threecn",
+        "family": "simulations",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Leonel Ngoya",
+        "review": [
+          "canvas colours"
+        ]
+      }
+    },
+    {
+      "name": "threecn-pitch-momentum",
+      "type": "registry:ui",
+      "title": "Terrain de football et temps forts",
+      "description": "Un terrain en relief de points où la domination de chaque équipe soulève sa montagne ; les deux fronts se repoussent.",
+      "dependencies": [
+        "three",
+        "@react-three/fiber"
+      ],
+      "devDependencies": [
+        "@types/three"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/threecn/pitch-momentum.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/threecn/pitch-momentum.tsx"
+        },
+        {
+          "path": "registry/dahomey/threecn/scene-container.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/threecn/scene-container.tsx"
+        },
+        {
+          "path": "registry/dahomey/threecn/hooks/use-shadcn-theme.ts",
+          "type": "registry:hook",
+          "target": "@components/dahomey/threecn/hooks/use-shadcn-theme.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Terrain de football et temps forts",
+        "description": "Un terrain en relief de points où la domination de chaque équipe soulève sa montagne ; les deux fronts se repoussent.",
+        "category": "animations",
+        "source": "threecn",
+        "family": "scenes",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2026 Leonel Ngoya",
+        "review": [
+          "canvas colours"
+        ]
+      }
+    }
+  ]
+}

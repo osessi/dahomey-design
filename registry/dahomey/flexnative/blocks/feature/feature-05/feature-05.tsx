@@ -1,0 +1,117 @@
+/**
+ * Présentation d'un objet et de ses atouts, from flexnative (https://ui.flexnative.com/blocks).
+ * Copyright (c) 2026 Felipe Menezes. MIT licence.
+ * Adapted for Dahomey Design: Dahomey tokens and paths. See THIRD_PARTY.md.
+ */
+
+import { ArrowRight, Feather, Leaf, Ruler } from 'lucide-react'
+import Balancer from "../../../kit/balancer"
+
+import { Button } from '@/components/dahomey/button'
+
+const features = [
+  {
+    title: 'Comfort',
+    description:
+      'A curved seat that settles the back through long hours of reading.',
+    icon: Feather,
+  },
+  {
+    title: 'Materials',
+    description:
+      'One block of solid iroko, carved by hand and finished with natural oils.',
+    icon: Leaf,
+  },
+  {
+    title: 'Proportion',
+    description:
+      'A low, generous seat sized for small rooms without feeling small itself.',
+    icon: Ruler,
+  },
+]
+
+const finishes = [
+  { name: 'Chalk', className: 'bg-background' },
+  { name: 'Stone', className: 'bg-muted' },
+  { name: 'Graphite', className: 'bg-muted-foreground' },
+  { name: 'Ink', className: 'bg-foreground' },
+]
+
+export function Feature05() {
+  return (
+    <section className="bg-background w-full overflow-hidden">
+      <div className="mx-auto flex max-w-7xl flex-col gap-12 px-6 py-20 sm:gap-16 sm:py-28">
+        <div className="mx-auto flex max-w-2xl flex-col items-center gap-4 text-center">
+          <h2 className="text-foreground text-3xl font-normal tracking-[0.04em] uppercase sm:text-5xl">
+            <Balancer>The Carved Stool</Balancer>
+          </h2>
+          <p className="text-muted-foreground text-base sm:text-lg">
+            <Balancer>A quiet seat for long afternoons and slow books</Balancer>
+          </p>
+        </div>
+
+        <div className="grid grid-cols-1 items-center gap-12 md:grid-cols-2 lg:grid-cols-[1fr_minmax(0,1.3fr)_1fr] lg:gap-10">
+          <div className="bg-muted relative mx-auto aspect-[4/5] w-full max-w-md overflow-hidden rounded-xl outline outline-foreground/10 md:col-span-2 lg:order-2 lg:col-span-1 lg:max-w-none">
+            <img
+              src="/demo-media/produits/stool.webp"
+              alt="Carved wooden stool"
+              decoding="async"
+              className="size-full object-cover object-center grayscale"
+            />
+          </div>
+
+          <ul className="flex flex-col gap-8 lg:order-1">
+            {features.map((feature) => (
+              <li key={feature.title} className="flex flex-col gap-2">
+                <h3 className="text-foreground flex items-center gap-3 text-base font-medium tracking-[0.06em] uppercase">
+                  <feature.icon
+                    aria-hidden
+                    className="text-muted-foreground size-5"
+                  />
+                  {feature.title}
+                </h3>
+                <p className="text-muted-foreground max-w-xs text-sm leading-relaxed sm:text-base">
+                  {feature.description}
+                </p>
+              </li>
+            ))}
+          </ul>
+
+          <div className="flex flex-col items-start gap-6 lg:order-3">
+            <div className="flex flex-col gap-2">
+              <h3 className="text-foreground text-lg font-medium tracking-[0.04em] uppercase">
+                Royal Seat
+              </h3>
+              <p className="text-muted-foreground max-w-xs text-sm leading-relaxed sm:text-base">
+                A curved seat carved by hand in small batches, ready to
+                ship in four finishes.
+              </p>
+            </div>
+
+            <ul className="flex items-center gap-2">
+              {finishes.map((finish) => (
+                <li key={finish.name}>
+                  <span
+                    title={finish.name}
+                    className={`${finish.className} border-border block size-6 rounded-full border`}
+                  />
+                  <span className="sr-only">{finish.name}</span>
+                </li>
+              ))}
+            </ul>
+
+            <Button
+              size="lg"
+              className="w-fit gap-2 rounded-full px-6"
+              nativeButton={false}
+              render={<a href="#" />}
+            >
+              View details
+              <ArrowRight className="size-4" />
+            </Button>
+          </div>
+        </div>
+      </div>
+    </section>
+  )
+}

@@ -5,11 +5,11 @@
  */
 "use client";
 
-import { animate, useReducedMotion } from "motion/react";
+import { animate } from "motion/react";
 import * as React from "react";
 import { cn } from "@/lib/utils";
 import { type ValueFormat, delta as computeDelta, formatPercent, formatValue } from "./chart-core";
-import { useEntrance } from "./chart-frame";
+import { useEntrance, usePrefersReducedMotion } from "./chart-frame";
 import { Sparkline } from "./sparkline";
 
 export type KpiTileProps = {
@@ -52,7 +52,7 @@ export function KpiTile({
   const fr = locale.startsWith("fr");
   const ref = React.useRef<HTMLDivElement>(null);
   const entrance = useEntrance(ref);
-  const reduced = useReducedMotion() ?? false;
+  const reduced = usePrefersReducedMotion();
   const [shown, setShown] = React.useState<number | null>(null);
   const run = countUp && entrance.animate && !reduced;
 

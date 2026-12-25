@@ -1,0 +1,223 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dahomey",
+  "homepage": "https://design.dahomey.dev",
+  "items": [
+    {
+      "name": "bigcalendar-working-hours",
+      "type": "registry:block",
+      "title": "Semaine aux heures d'ouverture réglables",
+      "description": "Une semaine ou une journée heure par heure : on change à l'écran les heures affichées et les heures d'ouverture de chaque jour, les heures fermées se hachurent, et un panneau dit ce qui a lieu en ce moment.",
+      "dependencies": [
+        "@radix-ui/react-accordion",
+        "@radix-ui/react-avatar",
+        "@radix-ui/react-dialog",
+        "@radix-ui/react-scroll-area",
+        "@radix-ui/react-select",
+        "@radix-ui/react-slot",
+        "@radix-ui/react-switch",
+        "class-variance-authority",
+        "date-fns",
+        "lucide-react",
+        "react-aria-components",
+        "react-day-picker"
+      ],
+      "files": [
+        {
+          "path": "registry/dahomey/bigcalendar/client-container.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bigcalendar/client-container.tsx"
+        },
+        {
+          "path": "registry/dahomey/bigcalendar/header/calendar-header.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bigcalendar/header/calendar-header.tsx"
+        },
+        {
+          "path": "registry/dahomey/bigcalendar/header/date-navigator.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bigcalendar/header/date-navigator.tsx"
+        },
+        {
+          "path": "registry/dahomey/bigcalendar/header/today-button.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bigcalendar/header/today-button.tsx"
+        },
+        {
+          "path": "registry/dahomey/bigcalendar/header/user-select.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bigcalendar/header/user-select.tsx"
+        },
+        {
+          "path": "registry/dahomey/bigcalendar/week-and-day-view/calendar-day-view.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bigcalendar/week-and-day-view/calendar-day-view.tsx"
+        },
+        {
+          "path": "registry/dahomey/bigcalendar/week-and-day-view/calendar-week-view.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bigcalendar/week-and-day-view/calendar-week-view.tsx"
+        },
+        {
+          "path": "registry/dahomey/bigcalendar/week-and-day-view/calendar-time-line.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bigcalendar/week-and-day-view/calendar-time-line.tsx"
+        },
+        {
+          "path": "registry/dahomey/bigcalendar/week-and-day-view/event-block.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bigcalendar/week-and-day-view/event-block.tsx"
+        },
+        {
+          "path": "registry/dahomey/bigcalendar/week-and-day-view/day-view-multi-day-events-row.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bigcalendar/week-and-day-view/day-view-multi-day-events-row.tsx"
+        },
+        {
+          "path": "registry/dahomey/bigcalendar/week-and-day-view/week-view-multi-day-events-row.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bigcalendar/week-and-day-view/week-view-multi-day-events-row.tsx"
+        },
+        {
+          "path": "registry/dahomey/bigcalendar/month-view/month-event-badge.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bigcalendar/month-view/month-event-badge.tsx"
+        },
+        {
+          "path": "registry/dahomey/bigcalendar/dialogs/event-details-dialog.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bigcalendar/dialogs/event-details-dialog.tsx"
+        },
+        {
+          "path": "registry/dahomey/bigcalendar/change-badge-variant-input.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bigcalendar/change-badge-variant-input.tsx"
+        },
+        {
+          "path": "registry/dahomey/bigcalendar/change-visible-hours-input.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bigcalendar/change-visible-hours-input.tsx"
+        },
+        {
+          "path": "registry/dahomey/bigcalendar/change-working-hours-input.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bigcalendar/change-working-hours-input.tsx"
+        },
+        {
+          "path": "registry/dahomey/bigcalendar/contexts/calendar-context.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bigcalendar/contexts/calendar-context.tsx"
+        },
+        {
+          "path": "registry/dahomey/bigcalendar/helpers.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bigcalendar/helpers.ts"
+        },
+        {
+          "path": "registry/dahomey/bigcalendar/interfaces.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bigcalendar/interfaces.ts"
+        },
+        {
+          "path": "registry/dahomey/bigcalendar/types.ts",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bigcalendar/types.ts"
+        },
+        {
+          "path": "registry/dahomey/bigcalendar/ui/accordion.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bigcalendar/ui/accordion.tsx"
+        },
+        {
+          "path": "registry/dahomey/bigcalendar/ui/avatar.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bigcalendar/ui/avatar.tsx"
+        },
+        {
+          "path": "registry/dahomey/bigcalendar/ui/avatar-group.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bigcalendar/ui/avatar-group.tsx"
+        },
+        {
+          "path": "registry/dahomey/bigcalendar/ui/badge.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bigcalendar/ui/badge.tsx"
+        },
+        {
+          "path": "registry/dahomey/bigcalendar/ui/button.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bigcalendar/ui/button.tsx"
+        },
+        {
+          "path": "registry/dahomey/bigcalendar/ui/calendar.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bigcalendar/ui/calendar.tsx"
+        },
+        {
+          "path": "registry/dahomey/bigcalendar/ui/dialog.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bigcalendar/ui/dialog.tsx"
+        },
+        {
+          "path": "registry/dahomey/bigcalendar/ui/scroll-area.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bigcalendar/ui/scroll-area.tsx"
+        },
+        {
+          "path": "registry/dahomey/bigcalendar/ui/select.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bigcalendar/ui/select.tsx"
+        },
+        {
+          "path": "registry/dahomey/bigcalendar/ui/switch.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bigcalendar/ui/switch.tsx"
+        },
+        {
+          "path": "registry/dahomey/bigcalendar/ui/time-input.tsx",
+          "type": "registry:ui",
+          "target": "@components/dahomey/bigcalendar/ui/time-input.tsx"
+        },
+        {
+          "path": "registry/dahomey/bigcalendar/copy.ts",
+          "type": "registry:lib",
+          "target": "@components/dahomey/bigcalendar/copy.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-brand-2": "var(--brand-2)",
+          "color-brand-3": "var(--brand-3)"
+        },
+        "light": {
+          "surface-1": "#ffffff",
+          "surface-2": "#efeee8",
+          "surface-3": "#e6e4dc",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        },
+        "dark": {
+          "surface-1": "#151610",
+          "surface-2": "#1d1f18",
+          "surface-3": "#25271f",
+          "brand-2": "#6f60e6",
+          "brand-3": "#3d9a8b"
+        }
+      },
+      "meta": {
+        "title": "Semaine aux heures d'ouverture réglables",
+        "description": "Une semaine ou une journée heure par heure : on change à l'écran les heures affichées et les heures d'ouverture de chaque jour, les heures fermées se hachurent, et un panneau dit ce qui a lieu en ce moment.",
+        "category": "composants",
+        "source": "bigcalendar",
+        "family": "vues",
+        "pro": false,
+        "isNew": true,
+        "updatedAt": "2026-12-24",
+        "licence": "MIT, Copyright (c) 2025 Leonardo Ramos"
+      }
+    }
+  ]
+}

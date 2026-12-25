@@ -1,9 +1,10 @@
 "use client";
 
-import { AnimatePresence, motion, useReducedMotion } from "motion/react";
+import { AnimatePresence, motion } from "motion/react";
 import * as React from "react";
 import { cn } from "@/lib/utils";
 import { EASE } from "@/components/dahomey/motion/motion-tokens";
+import { usePrefersReducedMotion } from "@/components/dahomey/motion/use-in-view";
 
 /**
  * A closed, smooth blob through `radii.length` points around (12, 12), as cubic Béziers
@@ -46,7 +47,7 @@ export type ThinkingIndicatorProps = {
  * first word); under reduced motion the shape is still and the first word stays.
  */
 export function ThinkingIndicator({ words, interval = 2600, shape = true, className }: ThinkingIndicatorProps) {
-  const reduced = useReducedMotion() ?? false;
+  const reduced = usePrefersReducedMotion();
   const [index, setIndex] = React.useState(0);
   const list = words.filter((w) => w.length > 0);
   const word = list.length ? list[index % list.length] : "";

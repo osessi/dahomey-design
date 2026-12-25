@@ -1,9 +1,10 @@
 "use client";
 
-import { LayoutGroup, motion, useReducedMotion } from "motion/react";
+import { LayoutGroup, motion } from "motion/react";
 import * as React from "react";
 import { cn } from "@/lib/utils";
 import { SPRING } from "@/components/dahomey/motion/motion-tokens";
+import { usePrefersReducedMotion } from "@/components/dahomey/motion/use-in-view";
 
 type Ctx = { id: string; value: string; hovered: string | null; setHovered: (v: string | null) => void; reduced: boolean };
 const MarkerContext = React.createContext<Ctx | null>(null);
@@ -25,7 +26,7 @@ export type ActiveMarkerProps = {
  */
 export function ActiveMarker({ value, follow = true, children, className }: ActiveMarkerProps) {
   const id = React.useId();
-  const reduced = useReducedMotion() ?? false;
+  const reduced = usePrefersReducedMotion();
   const [hovered, setHovered] = React.useState<string | null>(null);
   const ctx = React.useMemo(() => ({ id, value, hovered: follow ? hovered : null, setHovered, reduced }), [id, value, hovered, follow, reduced]);
   return (

@@ -6,11 +6,11 @@
  * a pause off screen, reduced-motion path, list semantics.
  */
 
-import { AnimatePresence, motion, useReducedMotion } from "motion/react";
+import { AnimatePresence, motion } from "motion/react";
 import * as React from "react";
 import { cn } from "@/lib/utils";
 import { SPRING } from "@/components/dahomey/motion/motion-tokens";
-import { useInView } from "@/components/dahomey/motion/use-in-view";
+import { useInView, usePrefersReducedMotion } from "@/components/dahomey/motion/use-in-view";
 
 export type AnimatedListProps = {
   /** The items, in arrival order: each needs a stable `key`. */
@@ -31,7 +31,7 @@ export type AnimatedListProps = {
  */
 export function AnimatedList({ children, interval = 1400, max, label, className }: AnimatedListProps) {
   const ref = React.useRef<HTMLUListElement>(null);
-  const reduced = useReducedMotion() ?? false;
+  const reduced = usePrefersReducedMotion();
   const { visible } = useInView(ref, { threshold: 0.2 });
   const items = React.Children.toArray(children);
   const [count, setCount] = React.useState(1);
